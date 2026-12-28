@@ -30,7 +30,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "rettssaker", "zigzag", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "rettssaker", "zigzag", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
 
 
 class Feil(Exception):
@@ -231,6 +231,9 @@ def kontroller(d):
                 feil.append(f"{side} {y['id']}: bygger på en papirbok som ikke er lest")
             if not set(y.get("maskiner", {}).get("ider", [])) <= {m["id"] for m in d["maskiner"]}:
                 feil.append(f"{side} {y['id']}: ukjent maskin")
+            for r in y.get("maal", {}).get("rader", []):
+                if r["antall"] != int(r["pris"] / r["lonn"] + 0.5):
+                    feil.append(f"{side} {y['id']}: antallet stemmer ikke med pris delt på lønn")
     ider = {m["id"] for m in d["maskiner"]}
     for x in [y for z in d["alder"]["deler"] for y in z["avsnitt"]]:
         if not x["kilder"] or not set(x["kilder"]) <= set(kilder):
