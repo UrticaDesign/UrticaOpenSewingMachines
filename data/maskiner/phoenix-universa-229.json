@@ -1,0 +1,214 @@
+{
+  "id": "phoenix-universa-229",
+  "merke": "Phoenix",
+  "modell": "Universa 229",
+  "klasse": "229",
+  "undermerker": [],
+  "aar_fra": 1932,
+  "aar_til": 1959,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Bielefeld",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "1910",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1932 til 1950-årene",
+        "da": "1932 til 1950'erne",
+        "sv": "1932 till 1950-talet",
+        "en": "1932 to the 1950s",
+        "de": "1932 bis in die 1950er-Jahre"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Bielefeld, Tyskland",
+        "da": "Bielefeld, Tyskland",
+        "sv": "Bielefeld, Tyskland",
+        "en": "Bielefeld, Germany",
+        "de": "Bielefeld, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkking, eller påbygd motor",
+        "da": "Trædedrift eller påbygget motor",
+        "sv": "Trampdrift eller påbyggd motor",
+        "en": "Treadle, or an attached motor",
+        "de": "Tretantrieb oder angebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "1910, med kort og rund kolbe. Ikke den vanlige 130/705 H.",
+        "da": "1910, med kort og rund kolbe. Ikke den almindelige 130/705 H.",
+        "sv": "1910, med kort och rund kolv. Inte den vanliga 130/705 H.",
+        "en": "1910, with a short round shank. Not the ordinary 130/705 H.",
+        "de": "1910, mit kurzem Rundkolben. Nicht die übliche 130/705 H."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Rund kolbe uten flat side. Riktig vei er ikke bekreftet.",
+        "da": "Rund kolbe uden flad side. Den rigtige vej er ikke bekræftet.",
+        "sv": "Rund kolv utan platt sida. Rätt riktning är inte bekräftad.",
+        "en": "Round shank with no flat side. The right way round is not confirmed.",
+        "de": "Rundkolben ohne flache Seite. Die richtige Richtung ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Tidlig zigzagmaskin som må ha en egen nål.",
+    "da": "Tidlig zigzagmaskine, der skal have en egen nål.",
+    "sv": "Tidig sicksackmaskin som måste ha en egen nål.",
+    "en": "Early zigzag machine that needs its own needle.",
+    "de": "Frühe Zickzackmaschine, die eine eigene Nadel braucht."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Universa 229 kom i 1932 og ble laget i Bielefeld til ut i 1950-årene.",
+          "da": "Universa 229 kom i 1932 og blev lavet i Bielefeld til op i 1950'erne.",
+          "sv": "Universa 229 kom 1932 och tillverkades i Bielefeld in på 1950-talet.",
+          "en": "The Universa 229 arrived in 1932 and was made in Bielefeld into the 1950s.",
+          "de": "Die Universa 229 kam 1932 und wurde bis in die 1950er-Jahre in Bielefeld gebaut."
+        },
+        "kilder": [
+          "nmv-phoenix"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den har zigzagsøm og roterende griper. Nålen heter 1910, og den må du skaffe før du begynner.",
+          "da": "Den har zigzagsøm og roterende griber. Nålen hedder 1910, og den skal du skaffe, før du går i gang.",
+          "sv": "Den har sicksacksöm och roterande gripare. Nålen heter 1910, och den behöver du skaffa innan du börjar.",
+          "en": "It has zigzag and a rotary hook. The needle is called 1910, and you need to get one before you start.",
+          "de": "Sie näht Zickzack und hat einen umlaufenden Greifer. Die Nadel heißt 1910 und muss vor dem Nähen besorgt werden."
+        },
+        "kilder": [
+          "nmv-phoenix"
+        ]
+      }
+    ]
+  }
+}

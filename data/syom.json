@@ -1,0 +1,1304 @@
+{
+ "tittel": {
+  "no": "Reparere, sy om og tilpasse klær",
+  "da": "Reparere, sy om og tilpasse tøj",
+  "sv": "Laga, sy om och anpassa kläder",
+  "en": "Mend, remake and alter clothes",
+  "de": "Kleidung flicken, umnähen und anpassen"
+ },
+ "ingress": {
+  "no": "Slik kan du bruke en gammel symaskin til å få klær og sengetøy til å vare lenger. Teknikkene kommer fra maskinenes bruksanvisninger og gamle opplæringsbøker. De fleste kan gjøres med bare rettsøm.",
+  "da": "Sådan kan du bruge en gammel symaskine til at få tøj og sengetøj til at holde længere. Teknikkerne kommer fra maskinernes brugsanvisninger og gamle lærebøger. De fleste kan laves med kun ligesøm.",
+  "sv": "Så kan du använda en gammal symaskin för att få kläder och sängkläder att hålla längre. Teknikerna kommer från maskinernas bruksanvisningar och gamla läroböcker. De flesta går att göra med bara raksöm.",
+  "en": "How to use an old sewing machine to make clothes and bed linen last longer. The techniques come from the machines' own manuals and old textbooks. Most need only a straight stitch.",
+  "de": "So hilft eine alte Nähmaschine, Kleidung und Bettwäsche länger zu nutzen. Die Techniken stammen aus Bedienungsanleitungen und alten Lehrbüchern. Für die meisten genügt der Geradstich."
+ },
+ "trygghet": {
+  "no": "Prøv alltid på en rest eller et skjult sted først. Ta ut knappenåler før nålen når dem, og sy aldri over metall i glidelåser og hekter.",
+  "da": "Prøv altid på en rest eller et skjult sted først. Tag knappenåle ud, før nålen når dem, og sy aldrig over metal i lynlåse og hægter.",
+  "sv": "Prova alltid på en rest eller ett dolt ställe först. Ta bort knappnålar innan nålen når dem och sy aldrig över metall i blixtlås och hyskor.",
+  "en": "Always test on a scrap or a hidden spot first. Remove pins before the needle reaches them, and never sew over metal in zips and hooks.",
+  "de": "Probiere immer zuerst an einem Rest oder einer verdeckten Stelle. Entferne Stecknadeln, bevor die Nadel sie erreicht, und nähe nie über Metall von Reißverschlüssen und Haken."
+ },
+ "deler": [
+  {
+   "id": "reparere",
+   "tittel": {
+    "no": "Reparere",
+    "da": "Reparere",
+    "sv": "Laga",
+    "en": "Mend",
+    "de": "Flicken und Reparieren"
+   },
+   "avsnitt": [
+    {
+     "id": "lapp",
+     "tittel": {
+      "no": "Lapp under et hull",
+      "da": "Lap under et hul",
+      "sv": "Lapp under ett hål",
+      "en": "Patch behind a hole",
+      "de": "Flicken unter einem Loch"
+     },
+     "tekst": {
+      "no": "Når styrke er viktigere enn utseende, som på arbeidsklær, lekeklær og laken.",
+      "da": "Når styrke er vigtigere end udseende, som på arbejdstøj, legetøj og lagner.",
+      "sv": "När styrka är viktigare än utseende, som på arbetskläder, lekkläder och lakan.",
+      "en": "When strength matters more than looks, as on work clothes, play clothes and sheets.",
+      "de": "Wenn Haltbarkeit wichtiger ist als Aussehen, etwa bei Arbeitskleidung, Spielkleidung und Laken."
+     },
+     "trenger": {
+      "no": "Et stykke lignende stoff, gjerne vasket først så det ikke krymper senere.",
+      "da": "Et stykke lignende stof, gerne vasket først, så det ikke krymper senere.",
+      "sv": "En bit liknande tyg, gärna tvättad först så att den inte krymper senare.",
+      "en": "A piece of similar fabric, washed first so it does not shrink later.",
+      "de": "Ein Stück ähnlicher Stoff, möglichst vorgewaschen, damit er später nicht einläuft."
+     },
+     "steg": [
+      {
+       "no": "Klipp bort de frynsete kantene, så hullet blir rundt.",
+       "da": "Klip de flossede kanter væk, så hullet bliver rundt.",
+       "sv": "Klipp bort de fransiga kanterna så att hålet blir runt.",
+       "en": "Trim the ragged edges to make a round hole.",
+       "de": "Schneide die ausgefransten Kanten weg, sodass ein rundes Loch entsteht."
+      },
+      {
+       "no": "Legg lappen under med trådene samme vei som i plagget, og tråkle.",
+       "da": "Læg lappen under med trådene samme vej som i tøjet, og ri den fast.",
+       "sv": "Lägg lappen under med trådarna åt samma håll som i plagget och tråckla.",
+       "en": "Lay the patch underneath with its threads running the same way as the garment, and baste.",
+       "de": "Lege den Flicken mit gleichem Fadenlauf darunter und hefte ihn."
+      },
+      {
+       "no": "Sy fram og tilbake over kanten fra retten til den ligger fast.",
+       "da": "Sy frem og tilbage over kanten fra retsiden, til den ligger fast.",
+       "sv": "Sy fram och tillbaka över kanten från rätsidan tills den sitter fast.",
+       "en": "From the right side, sew back and forth over the edge until it is firm.",
+       "de": "Nähe von rechts über die Kante hin und her, bis sie fest liegt."
+      },
+      {
+       "no": "Klipp bort løst stoff på vrangen. La det være hvis stoffet rundt er svakt.",
+       "da": "Klip løst stof væk på vrangen. Lad det være, hvis stoffet omkring er svagt.",
+       "sv": "Klipp bort löst tyg på avigan. Låt det vara om tyget runt om är svagt.",
+       "en": "Trim loose fabric on the back. Leave it if the fabric around the hole is weak.",
+       "de": "Schneide losen Stoff auf der Rückseite ab. Lass ihn stehen, wenn der Stoff ringsum schwach ist."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "rettsom"
+      },
+      {
+       "side": "sytips",
+       "id": "sparetips"
+      }
+     ],
+     "kilder": [
+      "abc-of-mending"
+     ],
+     "sted": {
+      "abc-of-mending": "9"
+     },
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 120\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 10H235V110H15Z\" fill=\"#d6e8f7\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M80 28H170V92H80Z\" fill=\"#7fb2db\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M104 60Q104 46 125 46Q146 46 146 60Q146 74 125 74Q104 74 104 60Z\" fill=\"#7fb2db\" stroke=\"#10263b\" stroke-width=\"2\"/><path d=\"M92 40H158\" stroke=\"#b3201b\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/><path d=\"M92 48H158\" stroke=\"#b3201b\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/><path d=\"M92 56H158\" stroke=\"#b3201b\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/><path d=\"M92 64H158\" stroke=\"#b3201b\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/><path d=\"M92 72H158\" stroke=\"#b3201b\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/><path d=\"M92 80H158\" stroke=\"#b3201b\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/></svg>"
+    },
+    {
+     "id": "tynnslitt",
+     "tittel": {
+      "no": "Et tynnslitt sted",
+      "da": "Et tyndslidt sted",
+      "sv": "Ett tunnslitet ställe",
+      "en": "A thin, worn spot",
+      "de": "Eine dünn gescheuerte Stelle"
+     },
+     "tekst": {
+      "no": "Før det blir hull i laken, duker og håndklær.",
+      "da": "Før der går hul i lagner, duge og håndklæder.",
+      "sv": "Innan det blir hål i lakan, dukar och handdukar.",
+      "en": "Before a hole forms in sheets, tablecloths and towels.",
+      "de": "Bevor in Laken, Tischdecken und Handtüchern ein Loch entsteht."
+     },
+     "trenger": {
+      "no": "Et tynt, fast stoff til å legge under, stoppetråd og flerstegs zigzag.",
+      "da": "Et tyndt, fast stof til at lægge under, stoppetråd og flertrins zigzag.",
+      "sv": "Ett tunt, fast tyg att lägga under, stopptråd och flerstegs sicksack.",
+      "en": "Thin, firm fabric to put underneath, darning thread and a multi-step zigzag.",
+      "de": "Dünner, fester Stoff zum Unterlegen, Stopfgarn und Mehrfach-Zickzack."
+     },
+     "steg": [
+      {
+       "no": "Legg det tynne stoffet under det slitte stedet.",
+       "da": "Læg det tynde stof under det slidte sted.",
+       "sv": "Lägg det tunna tyget under det slitna stället.",
+       "en": "Put the thin fabric under the worn spot.",
+       "de": "Lege den dünnen Stoff unter die abgenutzte Stelle."
+      },
+      {
+       "no": "Sy fram og tilbake. Flytt stoffet litt til siden for hver rad, så sømmene griper inn i hverandre.",
+       "da": "Sy frem og tilbage. Flyt stoffet lidt til siden for hver række, så sømmene griber ind i hinanden.",
+       "sv": "Sy fram och tillbaka. Flytta tyget lite åt sidan för varje rad så att sömmarna griper in i varandra.",
+       "en": "Sew back and forth. Move the fabric slightly sideways for each row so the rows interlock.",
+       "de": "Nähe hin und her. Verschiebe den Stoff bei jeder Reihe etwas, damit die Reihen ineinandergreifen."
+      }
+     ],
+     "maskiner": {
+      "ider": [
+       "husqvarna-automatic-21"
+      ]
+     },
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "flersteg"
+      }
+     ],
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "sted": {
+      "husqvarna-21e-manual-no": "42"
+     }
+    },
+    {
+     "id": "hull-i-duk",
+     "tittel": {
+      "no": "Vev igjen et hull",
+      "da": "Væv et hul til",
+      "sv": "Väv igen ett hål",
+      "en": "Darn a hole closed",
+      "de": "Ein Loch zustopfen"
+     },
+     "tekst": {
+      "no": "Små hull i duker og håndklær.",
+      "da": "Små huller i duge og håndklæder.",
+      "sv": "Små hål i dukar och handdukar.",
+      "en": "Small holes in tablecloths and towels.",
+      "de": "Kleine Löcher in Tischdecken und Handtüchern."
+     },
+     "trenger": {
+      "no": "Stoppefot, stoppetråd og transportør som kan slås av eller dekkes til.",
+      "da": "Stoppefod, stoppetråd og transportør, der kan slås fra eller dækkes til.",
+      "sv": "Stoppfot, stopptråd och matare som kan kopplas ur eller täckas över.",
+      "en": "Darning foot, darning thread and a feed dog that can be disengaged or covered.",
+      "de": "Stopffuß, Stopfgarn und ein Transporteur, der sich ausschalten oder abdecken lässt."
+     },
+     "steg": [
+      {
+       "no": "Klipp bort alt som er slitt.",
+       "da": "Klip alt det slidte væk.",
+       "sv": "Klipp bort allt som är slitet.",
+       "en": "Cut away everything that is worn.",
+       "de": "Schneide alles Abgenutzte weg."
+      },
+      {
+       "no": "Før stoffet for hånd, så trådene legger seg tett ved siden av hverandre over hullet.",
+       "da": "Før stoffet med hånden, så trådene lægger sig tæt ved siden af hinanden over hullet.",
+       "sv": "För tyget för hand så att trådarna lägger sig tätt intill varandra över hålet.",
+       "en": "Guide the fabric by hand so the threads lie close together across the hole.",
+       "de": "Führe den Stoff von Hand, sodass die Fäden dicht nebeneinander über dem Loch liegen."
+      },
+      {
+       "no": "Snu radene litt utenfor hullet, på ulike steder. Da blir kanten sterk, men ikke tykk.",
+       "da": "Vend rækkerne lidt uden for hullet, på forskellige steder. Så bliver kanten stærk, men ikke tyk.",
+       "sv": "Vänd raderna lite utanför hålet, på olika ställen. Då blir kanten stark men inte tjock.",
+       "en": "Turn the rows a little beyond the hole, at uneven points. That makes the edge strong but not bulky.",
+       "de": "Wende die Reihen etwas außerhalb des Lochs an verschiedenen Stellen. So wird der Rand fest, aber nicht dick."
+      },
+      {
+       "no": "Sy et nytt lag på tvers.",
+       "da": "Sy et nyt lag på tværs.",
+       "sv": "Sy ett nytt lager på tvären.",
+       "en": "Sew a second layer across the first.",
+       "de": "Nähe eine zweite Lage quer darüber."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "zigzag"
+     },
+     "lenker": [
+      {
+       "side": "sytips",
+       "id": "stopping"
+      },
+      {
+       "side": "tilbehor",
+       "id": "broderfot"
+      },
+      {
+       "side": "maskin",
+       "id": "bernina-record-730"
+      }
+     ],
+     "kilder": [
+      "bernina-730-manual"
+     ],
+     "sted": {
+      "bernina-730-manual": "24–26"
+     }
+    },
+    {
+     "id": "strompe",
+     "tittel": {
+      "no": "Stopp en strømpe",
+      "da": "Stop en strømpe",
+      "sv": "Stoppa en strumpa",
+      "en": "Darn a sock",
+      "de": "Eine Socke stopfen"
+     },
+     "tekst": {
+      "no": "Hull i sokker og strømper, på en maskin med friarm.",
+      "da": "Hul i sokker og strømper, på en maskine med friarm.",
+      "sv": "Hål i sockor och strumpor, på en maskin med friarm.",
+      "en": "Holes in socks and stockings, on a free-arm machine.",
+      "de": "Löcher in Socken und Strümpfen, auf einer Freiarmmaschine."
+     },
+     "trenger": {
+      "no": "Friarm, stoppefot og en liten ramme som holder strømpen stram.",
+      "da": "Friarm, stoppefod og en lille ramme, der holder strømpen stram.",
+      "sv": "Friarm, stoppfot och en liten ram som håller strumpan spänd.",
+      "en": "A free arm, a darning foot and a small hoop to hold the sock taut.",
+      "de": "Freiarm, Stopffuß und ein kleiner Rahmen, der die Socke spannt."
+     },
+     "steg": [
+      {
+       "no": "Trekk strømpen inn på friarmen, og spenn hullet midt i rammen.",
+       "da": "Træk strømpen ind på friarmen, og spænd hullet midt i rammen.",
+       "sv": "Trä strumpan på friarmen och spänn hålet mitt i ramen.",
+       "en": "Pull the sock over the free arm and centre the hole in the hoop.",
+       "de": "Ziehe die Socke über den Freiarm und spanne das Loch mittig in den Rahmen."
+      },
+      {
+       "no": "Sy en ring rundt hullet først, så maskene ikke løper.",
+       "da": "Sy først en ring rundt om hullet, så maskerne ikke løber.",
+       "sv": "Sy först en ring runt hålet så att maskorna inte löper.",
+       "en": "Sew a circle around the hole first, so the stitches do not run.",
+       "de": "Nähe zuerst einen Kreis um das Loch, damit keine Maschen laufen."
+      },
+      {
+       "no": "Sy tett på tvers av maskene, og så langs med dem.",
+       "da": "Sy tæt på tværs af maskerne og derefter langs med dem.",
+       "sv": "Sy tätt tvärs över maskorna och sedan längs med dem.",
+       "en": "Sew closely across the knit, then along it.",
+       "de": "Nähe dicht quer zu den Maschen, dann in Maschenrichtung."
+      }
+     ],
+     "maskiner": {
+      "ider": [
+       "bernina-record-730"
+      ]
+     },
+     "lenker": [
+      {
+       "side": "ordliste",
+       "id": "friarm"
+      }
+     ],
+     "kilder": [
+      "bernina-730-manual"
+     ],
+     "sted": {
+      "bernina-730-manual": "26"
+     }
+    },
+    {
+     "id": "laken",
+     "tittel": {
+      "no": "Snu et slitt laken",
+      "da": "Vend et slidt lagen",
+      "sv": "Vänd ett slitet lakan",
+      "en": "Turn a worn sheet sides to middle",
+      "de": "Ein abgenutztes Laken wenden"
+     },
+     "tekst": {
+      "no": "Når lakenet er tynt på midten, men helt langs kantene.",
+      "da": "Når lagnet er tyndt på midten, men helt langs kanterne.",
+      "sv": "När lakanet är tunt på mitten men helt längs kanterna.",
+      "en": "When a sheet is thin in the middle but sound along the edges.",
+      "de": "Wenn das Laken in der Mitte dünn, an den Rändern aber noch gut ist."
+     },
+     "trenger": {
+      "no": "Flerstegs eller vanlig zigzag og tråd som passer til lakenet.",
+      "da": "Flertrins eller almindelig zigzag og tråd, der passer til lagnet.",
+      "sv": "Flerstegs eller vanlig sicksack och tråd som passar till lakanet.",
+      "en": "A multi-step or ordinary zigzag, and thread to match the sheet.",
+      "de": "Mehrfach- oder normaler Zickzack und passendes Garn."
+     },
+     "steg": [
+      {
+       "no": "Klipp lakenet i to på langs, midt i det slitte.",
+       "da": "Klip lagnet over på langs, midt i det slidte.",
+       "sv": "Klipp lakanet itu på längden, mitt i det slitna.",
+       "en": "Cut the sheet in half lengthwise through the worn part.",
+       "de": "Schneide das Laken längs durch die abgenutzte Mitte."
+      },
+      {
+       "no": "Legg de hele ytterkantene litt over hverandre, og sy fast begge.",
+       "da": "Læg de hele yderkanter lidt over hinanden, og sy begge fast.",
+       "sv": "Lägg de hela ytterkanterna lite över varandra och sy fast båda.",
+       "en": "Overlap the sound outer edges slightly and sew both down.",
+       "de": "Lege die guten Außenkanten etwas übereinander und nähe beide fest."
+      },
+      {
+       "no": "Klipp bort det mest slitte ytterst, og sy en fall på hver side.",
+       "da": "Klip det mest slidte yderst væk, og sy en kant på hver side.",
+       "sv": "Klipp bort det mest slitna ytterst och sy en fåll på varje sida.",
+       "en": "Trim the worst of the wear at the new outer edges and hem each side.",
+       "de": "Schneide das am stärksten Abgenutzte außen weg und säume beide Seiten."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "zigzag"
+     },
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "overlappet"
+      },
+      {
+       "side": "sommer",
+       "id": "fall"
+      }
+     ],
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "sted": {
+      "husqvarna-21e-manual-no": "43"
+     },
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 120\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 14H100V106H10Z\" fill=\"#d6e8f7\" stroke=\"#2c6fad\" stroke-width=\"2\"/><rect x=\"47\" y=\"14\" width=\"16\" height=\"92\" fill=\"#9fb9cf\"/><path d=\"M55 6V114\" stroke=\"#10263b\" stroke-width=\"2\" stroke-dasharray=\"2 6\"/><path d=\"M111 60H139M131 53L139 60L131 67\" stroke=\"#10263b\" stroke-width=\"2.5\"/><path d=\"M150 14H195V106H150Z\" fill=\"#d6e8f7\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M195 14H240V106H195Z\" fill=\"#d6e8f7\" stroke=\"#2c6fad\" stroke-width=\"2\"/><rect x=\"150\" y=\"14\" width=\"16\" height=\"92\" fill=\"#9fb9cf\"/><rect x=\"224\" y=\"14\" width=\"16\" height=\"92\" fill=\"#9fb9cf\"/><path d=\"M189 16L201 22L189 29L201 35L189 41L201 47L189 54L201 60L189 66L201 73L189 79L201 85L189 91L201 98L189 104\" stroke=\"#b3201b\" stroke-width=\"2.5\"/></svg>"
+    },
+    {
+     "id": "slitte-kanter",
+     "tittel": {
+      "no": "Slitte kanter og knapphull",
+      "da": "Slidte kanter og knaphuller",
+      "sv": "Slitna kanter och knapphål",
+      "en": "Worn edges and buttonholes",
+      "de": "Abgenutzte Kanten und Knopflöcher"
+     },
+     "tekst": {
+      "no": "Ermer, lommer og jakkekanter som begynner å frynse seg.",
+      "da": "Ærmer, lommer og jakkekanter, der begynder at flosse.",
+      "sv": "Ärmar, fickor och jackkanter som börjar fransa sig.",
+      "en": "Sleeves, pockets and jacket edges that are starting to fray.",
+      "de": "Ärmel, Taschen und Jackenkanten, die auszufransen beginnen."
+     },
+     "trenger": {
+      "no": "Zigzagsøm og tråd i samme farge.",
+      "da": "Zigzagsøm og tråd i samme farve.",
+      "sv": "Sicksacksöm och tråd i samma färg.",
+      "en": "Zigzag stitch and matching thread.",
+      "de": "Zickzackstich und farblich passendes Garn."
+     },
+     "steg": [
+      {
+       "no": "Sy over kanten med den bredeste zigzagen.",
+       "da": "Sy over kanten med den bredeste zigzag.",
+       "sv": "Sy över kanten med den bredaste sicksacken.",
+       "en": "Sew over the edge with the widest zigzag.",
+       "de": "Nähe mit dem breitesten Zickzack über die Kante."
+      },
+      {
+       "no": "Sy rundt et frynsete knapphull med smalere zigzag.",
+       "da": "Sy rundt om et flosset knaphul med smallere zigzag.",
+       "sv": "Sy runt ett fransigt knapphål med smalare sicksack.",
+       "en": "Go around a frayed buttonhole with a narrower zigzag.",
+       "de": "Umnähe ein ausgefranstes Knopfloch mit schmalerem Zickzack."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "zigzag"
+     },
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "zigzag"
+      },
+      {
+       "side": "sommer",
+       "id": "knapphull"
+      }
+     ],
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "sted": {
+      "husqvarna-21e-manual-no": "41"
+     }
+    },
+    {
+     "id": "glidelas",
+     "tittel": {
+      "no": "Sy inn en ny glidelås",
+      "da": "Sy en ny lynlås i",
+      "sv": "Sy i ett nytt blixtlås",
+      "en": "Sew in a new zip",
+      "de": "Einen neuen Reißverschluss einnähen"
+     },
+     "tekst": {
+      "no": "Når glidelåsen er ødelagt, men plagget er helt.",
+      "da": "Når lynlåsen er gået i stykker, men tøjet er helt.",
+      "sv": "När blixtlåset är trasigt men plagget är helt.",
+      "en": "When the zip is broken but the garment is sound.",
+      "de": "Wenn der Reißverschluss kaputt, das Kleidungsstück aber heil ist."
+     },
+     "trenger": {
+      "no": "Glidelås i samme lengde, glidelåsfot og tråkletråd.",
+      "da": "Lynlås i samme længde, lynlåsfod og ritråd.",
+      "sv": "Blixtlås i samma längd, blixtlåsfot och tråckeltråd.",
+      "en": "A zip of the same length, a zipper foot and basting thread.",
+      "de": "Reißverschluss in gleicher Länge, Reißverschlussfuß und Heftgarn."
+     },
+     "steg": [
+      {
+       "no": "Sprett ut den gamle, og se hvordan den satt.",
+       "da": "Spræt den gamle ud, og se, hvordan den sad.",
+       "sv": "Sprätta bort det gamla och se hur det satt.",
+       "en": "Unpick the old zip and note how it was fitted.",
+       "de": "Trenne den alten heraus und merke dir, wie er saß."
+      },
+      {
+       "no": "Tråkle åpningen sammen, press den, og tråkle den nye glidelåsen midt under.",
+       "da": "Ri åbningen sammen, pres den, og ri den nye lynlås fast midt under.",
+       "sv": "Tråckla ihop öppningen, pressa den och tråckla fast det nya blixtlåset mitt under.",
+       "en": "Baste the opening closed, press it, and baste the new zip centred underneath.",
+       "de": "Hefte die Öffnung zu, bügle sie und hefte den neuen Reißverschluss mittig darunter."
+      },
+      {
+       "no": "Sy nesten til glideren. La nålen stå nede, løft foten og flytt glideren forbi.",
+       "da": "Sy næsten hen til skyderen. Lad nålen stå nede, løft foden, og flyt skyderen forbi.",
+       "sv": "Sy nästan fram till löparen. Låt nålen stå nere, lyft foten och flytta löparen förbi.",
+       "en": "Sew almost to the slider. Leave the needle down, lift the foot and move the slider past.",
+       "de": "Nähe fast bis zum Schieber. Lass die Nadel unten, hebe den Fuß und schiebe den Schieber vorbei."
+      },
+      {
+       "no": "Sy ferdig, og ta ut tråklingen.",
+       "da": "Sy færdig, og tag ritråden ud.",
+       "sv": "Sy färdigt och ta bort tråcklingen.",
+       "en": "Finish sewing and remove the basting.",
+       "de": "Nähe zu Ende und entferne den Heftfaden."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "glidelasfot"
+      }
+     ],
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "sted": {
+      "husqvarna-21e-manual-no": "13"
+     }
+    },
+    {
+     "id": "krage",
+     "tittel": {
+      "no": "Vend eller kant en skjortekrage",
+      "da": "Vend eller kant en skjortekrave",
+      "sv": "Vänd eller kanta en skjortkrage",
+      "en": "Turn or bind a shirt collar",
+      "de": "Einen Hemdkragen wenden oder einfassen"
+     },
+     "tekst": {
+      "no": "Når bretten er slitt, men undersiden er fin.",
+      "da": "Når folden er slidt, men undersiden er pæn.",
+      "sv": "När vecket är slitet men undersidan är fin.",
+      "en": "When the fold is worn but the underside is still good.",
+      "de": "Wenn der Umbruch abgenutzt, die Unterseite aber noch gut ist."
+     },
+     "trenger": {
+      "no": "Sprettekniv eller liten saks, knappenåler og rettsøm.",
+      "da": "Opsprætter eller lille saks, knappenåle og ligesøm.",
+      "sv": "Sprättare eller liten sax, knappnålar och raksöm.",
+      "en": "Seam ripper or small scissors, pins and a straight stitch.",
+      "de": "Nahttrenner oder kleine Schere, Stecknadeln und Geradstich."
+     },
+     "steg": [
+      {
+       "no": "Er bare ytterkanten frynset, holder det å sy en rad tett ved kanten eller sette på et skråbånd.",
+       "da": "Er kun yderkanten flosset, er det nok at sy en række tæt ved kanten eller sætte et skråbånd på.",
+       "sv": "Är bara ytterkanten fransig räcker det att sy en rad nära kanten eller sätta på ett snedband.",
+       "en": "If only the outer edge is frayed, sew a row close to the edge or add bias binding.",
+       "de": "Ist nur die Außenkante ausgefranst, genügt eine Naht nahe der Kante oder ein Schrägband."
+      },
+      {
+       "no": "Er bretten slitt, merker du midten og spretter kragen av halslinningen.",
+       "da": "Er folden slidt, mærker du midten og sprætter kraven af halslinningen.",
+       "sv": "Är vecket slitet markerar du mitten och sprättar loss kragen från kragståndet.",
+       "en": "If the fold is worn, mark the centre and unpick the collar from its band.",
+       "de": "Ist der Umbruch abgenutzt, markiere die Mitte und trenne den Kragen vom Steg."
+      },
+      {
+       "no": "Snu kragen. Sy den til yttersiden av linningen, brett innsiden over og sy den ned.",
+       "da": "Vend kraven. Sy den til ydersiden af linningen, fold indersiden over, og sy den ned.",
+       "sv": "Vänd kragen. Sy den mot ståndets utsida, vik insidan över och sy ner den.",
+       "en": "Turn the collar over. Sew it to the outside of the band, fold the inside over and stitch it down.",
+       "de": "Drehe den Kragen um. Nähe ihn an die Außenseite des Stegs, schlage die Innenseite darüber und nähe sie fest."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "kantebandapparat"
+      },
+      {
+       "side": "sytips",
+       "id": "sparetips"
+      }
+     ],
+     "kilder": [
+      "necchi-modern-home-sewing"
+     ],
+     "sted": {
+      "necchi-modern-home-sewing": "253"
+     },
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 120\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 78Q55 56 98 78L108 40Q55 14 2 40Z\" fill=\"#d6e8f7\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M4 40Q55 15 106 40\" stroke=\"#10263b\" stroke-width=\"4\" stroke-dasharray=\"3 5\"/><path d=\"M114 58H142M134 51L142 58L134 65\" stroke=\"#10263b\" stroke-width=\"2.5\"/><path d=\"M152 78Q195 56 238 78L248 40Q195 14 142 40Z\" fill=\"#7fb2db\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M153 72Q195 50 237 72\" stroke=\"#b3201b\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/></svg>"
+    }
+   ]
+  },
+  {
+   "id": "tilpasse",
+   "tittel": {
+    "no": "Tilpasse",
+    "da": "Tilpasse",
+    "sv": "Anpassa",
+    "en": "Alter",
+    "de": "Anpassen"
+   },
+   "avsnitt": [
+    {
+     "id": "lengde",
+     "tittel": {
+      "no": "Legg opp eller ned",
+      "da": "Læg op eller ned",
+      "sv": "Lägg upp eller ner",
+      "en": "Take a hem up or down",
+      "de": "Kürzen oder verlängern"
+     },
+     "tekst": {
+      "no": "Skjørt, kjoler og bukser med feil lengde. Dette er den enkleste endringen.",
+      "da": "Nederdele, kjoler og bukser i forkert længde. Det er den letteste ændring.",
+      "sv": "Kjolar, klänningar och byxor med fel längd. Det är den enklaste ändringen.",
+      "en": "Skirts, dresses and trousers of the wrong length. This is the easiest alteration.",
+      "de": "Röcke, Kleider und Hosen in falscher Länge. Das ist die einfachste Änderung."
+     },
+     "trenger": {
+      "no": "Linjal eller målebånd, knappenåler, strykejern og helst en hjelper.",
+      "da": "Lineal eller målebånd, knappenåle, strygejern og helst en hjælper.",
+      "sv": "Linjal eller måttband, knappnålar, strykjärn och helst en medhjälpare.",
+      "en": "Ruler or tape, pins, an iron and ideally a helper.",
+      "de": "Lineal oder Maßband, Stecknadeln, Bügeleisen und möglichst eine helfende Person."
+     },
+     "steg": [
+      {
+       "no": "Se først om det er nok stoff i fallen.",
+       "da": "Se først, om der er nok stof i kanten.",
+       "sv": "Se först om det finns nog med tyg i fållen.",
+       "en": "First check that there is enough fabric in the hem.",
+       "de": "Prüfe zuerst, ob genug Stoff im Saum ist."
+      },
+      {
+       "no": "Sprett opp fallen og press den flat.",
+       "da": "Spræt kanten op, og pres den flad.",
+       "sv": "Sprätta upp fållen och pressa den platt.",
+       "en": "Unpick the hem and press it flat.",
+       "de": "Trenne den Saum auf und bügle ihn glatt."
+      },
+      {
+       "no": "Ta plagget på, og la noen merke lengden med samme avstand fra gulvet hele veien rundt.",
+       "da": "Tag tøjet på, og lad nogen mærke længden med samme afstand fra gulvet hele vejen rundt.",
+       "sv": "Ta på plagget och låt någon markera längden med samma avstånd från golvet runt om.",
+       "en": "Put it on and have someone mark the length at an even distance from the floor all round.",
+       "de": "Ziehe es an und lass die Länge rundum im gleichen Abstand zum Boden markieren."
+      },
+      {
+       "no": "Brett og sy ny fall, gjerne med blindsøm.",
+       "da": "Fold og sy en ny kant, gerne med blindsøm.",
+       "sv": "Vik och sy en ny fåll, gärna med blindsöm.",
+       "en": "Fold and sew the new hem, for example with a blind stitch.",
+       "de": "Schlage den neuen Saum um und nähe ihn, zum Beispiel mit Blindstich."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "blindsom"
+      },
+      {
+       "side": "sommer",
+       "id": "fall"
+      }
+     ],
+     "kilder": [
+      "lewis-bowers-1955"
+     ],
+     "sted": {
+      "lewis-bowers-1955": "291"
+     }
+    },
+    {
+     "id": "band",
+     "tittel": {
+      "no": "Forleng med et bånd",
+      "da": "Forlæng med et bånd",
+      "sv": "Förläng med ett band",
+      "en": "Lengthen with a band",
+      "de": "Mit einem Streifen verlängern"
+     },
+     "tekst": {
+      "no": "Når det ikke er mer stoff i fallen.",
+      "da": "Når der ikke er mere stof i kanten.",
+      "sv": "När det inte finns mer tyg i fållen.",
+      "en": "When there is no fabric left in the hem.",
+      "de": "Wenn im Saum kein Stoff mehr übrig ist."
+     },
+     "trenger": {
+      "no": "Et stykke stoff i samme tykkelse, i lik eller ulik farge.",
+      "da": "Et stykke stof i samme tykkelse, i ens eller anden farve.",
+      "sv": "En bit tyg i samma tjocklek, i lika eller annan färg.",
+      "en": "Fabric of the same weight, matching or contrasting.",
+      "de": "Stoff in gleicher Stärke, passend oder als Kontrast."
+     },
+     "steg": [
+      {
+       "no": "Velg om båndet skal sitte nederst, et stykke oppe på skjørtet eller i livet.",
+       "da": "Vælg, om båndet skal sidde nederst, et stykke oppe på nederdelen eller i taljen.",
+       "sv": "Välj om bandet ska sitta nertill, en bit upp på kjolen eller i midjan.",
+       "en": "Decide whether the band goes at the hem, partway up the skirt or at the waist.",
+       "de": "Entscheide, ob der Streifen unten, weiter oben am Rock oder in der Taille sitzen soll."
+      },
+      {
+       "no": "Klipp båndet med sømrom oppe og nede.",
+       "da": "Klip båndet med sømrum foroven og forneden.",
+       "sv": "Klipp bandet med sömsmån upptill och nertill.",
+       "en": "Cut the band with seam allowance at top and bottom.",
+       "de": "Schneide den Streifen oben und unten mit Nahtzugabe zu."
+      },
+      {
+       "no": "Sy det på rett mot rett, og press sømmene.",
+       "da": "Sy det på ret mod ret, og pres sømmene.",
+       "sv": "Sy fast det räta mot räta och pressa sömmarna.",
+       "en": "Sew it on with right sides together and press the seams.",
+       "de": "Nähe ihn rechts auf rechts an und bügle die Nähte."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "enkel"
+      }
+     ],
+     "kilder": [
+      "lewis-bowers-1955"
+     ],
+     "sted": {
+      "lewis-bowers-1955": "293"
+     },
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 130\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M35 10H75L95 92H15Z\" fill=\"#d6e8f7\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M111 62H139M131 55L139 62L131 69\" stroke=\"#10263b\" stroke-width=\"2.5\"/><path d=\"M175 10H215L230 72H160Z\" fill=\"#d6e8f7\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M160 72H230L234 90H156Z\" fill=\"#7fb2db\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M156 90H234L238 112H152Z\" fill=\"#d6e8f7\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M160 72H230\" stroke=\"#b3201b\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/><path d=\"M156 90H234\" stroke=\"#b3201b\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/></svg>"
+    },
+    {
+     "id": "sider",
+     "tittel": {
+      "no": "Ta inn eller legg ut i sidene",
+      "da": "Tag ind eller læg ud i siderne",
+      "sv": "Ta in eller lägg ut i sidorna",
+      "en": "Take in or let out the side seams",
+      "de": "Seitennähte enger oder weiter machen"
+     },
+     "tekst": {
+      "no": "Kjoler og skjørt som er for vide eller trange i liv og hofter.",
+      "da": "Kjoler og nederdele, der er for vide eller stramme i talje og hofter.",
+      "sv": "Klänningar och kjolar som är för vida eller trånga i midja och höfter.",
+      "en": "Dresses and skirts that are too loose or tight at waist and hips.",
+      "de": "Kleider und Röcke, die an Taille und Hüfte zu weit oder zu eng sind."
+     },
+     "trenger": {
+      "no": "Knappenåler, strykejern og en hjelper. For å legge ut må det være bredt sømrom.",
+      "da": "Knappenåle, strygejern og en hjælper. For at lægge ud skal der være bredt sømrum.",
+      "sv": "Knappnålar, strykjärn och en medhjälpare. För att lägga ut måste sömsmånen vara bred.",
+      "en": "Pins, an iron and a helper. Letting out needs wide seam allowances.",
+      "de": "Stecknadeln, Bügeleisen und eine helfende Person. Zum Weitermachen braucht es breite Nahtzugaben."
+     },
+     "steg": [
+      {
+       "no": "Se etter hakk i sømrommet og gamle sømmerker før du legger ut. De kan bli synlige.",
+       "da": "Se efter hak i sømrummet og gamle sømmærker, før du lægger ud. De kan blive synlige.",
+       "sv": "Leta efter hack i sömsmånen och gamla sömmärken innan du lägger ut. De kan synas.",
+       "en": "Before letting out, look for clips in the seam allowance and old stitch marks. They may show.",
+       "de": "Suche vor dem Weitermachen nach Einschnitten in der Nahtzugabe und alten Nahtspuren. Sie könnten sichtbar werden."
+      },
+      {
+       "no": "Sprett opp sidesømmene der det trengs, og press dem.",
+       "da": "Spræt sidesømmene op, hvor det er nødvendigt, og pres dem.",
+       "sv": "Sprätta upp sidsömmarna där det behövs och pressa dem.",
+       "en": "Unpick the side seams where needed and press.",
+       "de": "Trenne die Seitennähte an der nötigen Stelle auf und bügle sie."
+      },
+      {
+       "no": "Prøv plagget på vrangen, og fest likt med nåler på begge sider.",
+       "da": "Prøv tøjet med vrangen ud, og sæt nåle ens i begge sider.",
+       "sv": "Prova plagget med avigan ut och nåla lika på båda sidor.",
+       "en": "Try it on inside out and pin both sides equally.",
+       "de": "Probiere es links herum an und stecke beide Seiten gleich ab."
+      },
+      {
+       "no": "Tråkle, prøv igjen og sy. La sømmen gå jevnt over i den gamle.",
+       "da": "Ri, prøv igen, og sy. Lad sømmen gå jævnt over i den gamle.",
+       "sv": "Tråckla, prova igen och sy. Låt sömmen gå jämnt över i den gamla.",
+       "en": "Baste, try on again and sew, blending smoothly into the old seam.",
+       "de": "Hefte, probiere erneut an und nähe. Lass die Naht gleichmäßig in die alte übergehen."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "enkel"
+      }
+     ],
+     "kilder": [
+      "lewis-bowers-1955"
+     ],
+     "sted": {
+      "lewis-bowers-1955": "290–292"
+     },
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 130\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M85 8H165Q160 50 178 122H72Q90 50 85 8Z\" fill=\"#d6e8f7\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M85 8Q90 50 72 122M165 8Q160 50 178 122\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M85 8Q106 52 76 122M165 8Q144 52 174 122\" stroke=\"#b3201b\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/></svg>"
+    },
+    {
+     "id": "monster",
+     "tittel": {
+      "no": "Gjør et mønster lengre eller kortere",
+      "da": "Gør et mønster længere eller kortere",
+      "sv": "Gör ett mönster längre eller kortare",
+      "en": "Lengthen or shorten a pattern",
+      "de": "Einen Schnitt verlängern oder kürzen"
+     },
+     "tekst": {
+      "no": "Når papirmønsteret ikke stemmer med målene dine. Det er lettere å endre papiret enn det ferdige plagget.",
+      "da": "Når papirmønsteret ikke passer til dine mål. Det er lettere at ændre papiret end det færdige tøj.",
+      "sv": "När pappersmönstret inte stämmer med dina mått. Det är lättare att ändra papperet än det färdiga plagget.",
+      "en": "When a paper pattern does not match your measurements. Changing paper is easier than changing the finished garment.",
+      "de": "Wenn der Papierschnitt nicht zu deinen Maßen passt. Papier lässt sich leichter ändern als das fertige Stück."
+     },
+     "trenger": {
+      "no": "Målebånd, silkepapir, teip og et gammelt stoff til prøveplagg.",
+      "da": "Målebånd, silkepapir, tape og et gammelt stof til prøvemodel.",
+      "sv": "Måttband, silkespapper, tejp och ett gammalt tyg till provplagg.",
+      "en": "Tape measure, tissue paper, sticky tape and old fabric for a trial version.",
+      "de": "Maßband, Seidenpapier, Klebeband und alter Stoff für ein Probestück."
+     },
+     "steg": [
+      {
+       "no": "Mål deg selv og mønsterdelene. Husk at mønsteret skal ha litt ekstra vidde, så du kan bevege deg.",
+       "da": "Mål dig selv og mønsterdelene. Husk, at mønsteret skal have lidt ekstra vidde, så du kan bevæge dig.",
+       "sv": "Mät dig själv och mönsterdelarna. Kom ihåg att mönstret ska ha lite extra vidd så att du kan röra dig.",
+       "en": "Measure yourself and the pattern pieces. The pattern should have a little extra room for movement.",
+       "de": "Miss dich und die Schnittteile. Der Schnitt braucht etwas Bewegungsweite."
+      },
+      {
+       "no": "Klipp mønsterdelen over på tvers av trådretningen.",
+       "da": "Klip mønsterdelen over på tværs af trådretningen.",
+       "sv": "Klipp av mönsterdelen tvärs över trådriktningen.",
+       "en": "Cut the pattern piece across, at right angles to the grain line.",
+       "de": "Schneide das Schnittteil quer zum Fadenlauf durch."
+      },
+      {
+       "no": "Lengre: legg papir i mellomrommet. Kortere: legg delene over hverandre. Fest med teip.",
+       "da": "Længere: læg papir i mellemrummet. Kortere: læg delene over hinanden. Sæt fast med tape.",
+       "sv": "Längre: lägg papper i mellanrummet. Kortare: lägg delarna över varandra. Fäst med tejp.",
+       "en": "Longer: put paper in the gap. Shorter: overlap the pieces. Tape in place.",
+       "de": "Länger: Papier in die Lücke legen. Kürzer: Teile überlappen. Mit Klebeband fixieren."
+      },
+      {
+       "no": "Gjør det samme på for- og bakstykket, og sy en prøve i gammelt stoff.",
+       "da": "Gør det samme på for- og bagstykke, og sy en prøve i gammelt stof.",
+       "sv": "Gör likadant på fram- och bakstycket och sy ett prov i gammalt tyg.",
+       "en": "Do the same on front and back, and sew a trial in old fabric.",
+       "de": "Ändere Vorder- und Rückenteil gleich und nähe eine Probe aus altem Stoff."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "lenker": [],
+     "kilder": [
+      "usda-pattern-alteration-1945"
+     ],
+     "sted": {
+      "usda-pattern-alteration-1945": "3–6, 12–14"
+     },
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 130\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 8H90V122H20Z\" fill=\"#fff\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M12 65H98\" stroke=\"#10263b\" stroke-width=\"2\" stroke-dasharray=\"2 6\"/><path d=\"M111 65H139M131 58L139 65L131 72\" stroke=\"#10263b\" stroke-width=\"2.5\"/><path d=\"M155 4H225V52H155Z\" fill=\"#fff\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M155 52H225V78H155Z\" fill=\"#7fb2db\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M155 78H225V126H155Z\" fill=\"#fff\" stroke=\"#2c6fad\" stroke-width=\"2\"/></svg>"
+    }
+   ]
+  },
+  {
+   "id": "sy-om",
+   "tittel": {
+    "no": "Sy om og redesigne",
+    "da": "Sy om og redesigne",
+    "sv": "Sy om och göra nytt",
+    "en": "Remake and redesign",
+    "de": "Umnähen und neu gestalten"
+   },
+   "avsnitt": [
+    {
+     "id": "verdt-det",
+     "tittel": {
+      "no": "Er stoffet verdt arbeidet?",
+      "da": "Er stoffet arbejdet værd?",
+      "sv": "Är tyget värt arbetet?",
+      "en": "Is the fabric worth the work?",
+      "de": "Lohnt sich der Stoff?"
+     },
+     "tekst": {
+      "no": "Før du begynner å sy om noe.",
+      "da": "Før du begynder at sy noget om.",
+      "sv": "Innan du börjar sy om något.",
+      "en": "Before you start remaking anything.",
+      "de": "Bevor du etwas umarbeitest."
+     },
+     "trenger": {
+      "no": "Godt lys og litt tid.",
+      "da": "Godt lys og lidt tid.",
+      "sv": "Bra ljus och lite tid.",
+      "en": "Good light and a little time.",
+      "de": "Gutes Licht und etwas Zeit."
+     },
+     "steg": [
+      {
+       "no": "Dra i stoffet på langs og på tvers flere steder. Ryker det, er det for svakt.",
+       "da": "Træk i stoffet på langs og på tværs flere steder. Går det i stykker, er det for svagt.",
+       "sv": "Dra i tyget på längden och tvären på flera ställen. Brister det är det för svagt.",
+       "en": "Pull the fabric lengthwise and crosswise in several places. If it gives way, it is too weak.",
+       "de": "Ziehe den Stoff an mehreren Stellen längs und quer. Reißt er, ist er zu schwach."
+      },
+      {
+       "no": "Se etter slitte, blanke og falmede steder, og om du kan klippe utenom dem.",
+       "da": "Se efter slidte, blanke og falmede steder, og om du kan klippe uden om dem.",
+       "sv": "Leta efter slitna, blanka och blekta ställen och se om du kan klippa runt dem.",
+       "en": "Look for worn, shiny and faded areas, and whether you can cut around them.",
+       "de": "Suche nach abgenutzten, glänzenden und verblichenen Stellen und prüfe, ob du sie aussparen kannst."
+      },
+      {
+       "no": "Se på vrangen. Ullstoff er ofte som nytt der, og kan snus.",
+       "da": "Se på vrangen. Uldstof er ofte som nyt dér og kan vendes.",
+       "sv": "Titta på avigan. Ylletyg är ofta som nytt där och kan vändas.",
+       "en": "Check the wrong side. Wool often looks new there and can be turned.",
+       "de": "Sieh dir die Rückseite an. Wollstoff ist dort oft wie neu und lässt sich wenden."
+      },
+      {
+       "no": "Tenk over om plagget vil bli brukt nok til at arbeidet lønner seg.",
+       "da": "Overvej, om tøjet vil blive brugt nok til, at arbejdet kan betale sig.",
+       "sv": "Fundera på om plagget kommer att användas så mycket att arbetet lönar sig.",
+       "en": "Ask whether it will be worn enough to repay the work.",
+       "de": "Überlege, ob das Stück genug getragen wird, damit sich die Arbeit lohnt."
+      }
+     ],
+     "maskiner": {},
+     "lenker": [],
+     "kilder": [
+      "lewis-bowers-1955"
+     ],
+     "sted": {
+      "lewis-bowers-1955": "292–294"
+     }
+    },
+    {
+     "id": "sprett-og-klipp",
+     "tittel": {
+      "no": "Sprett, vask og klipp på nytt",
+      "da": "Spræt, vask og klip på ny",
+      "sv": "Sprätta, tvätta och klipp på nytt",
+      "en": "Unpick, wash and recut",
+      "de": "Auftrennen, waschen, neu zuschneiden"
+     },
+     "tekst": {
+      "no": "Grunnoppskriften når et plagg skal bli et helt nytt.",
+      "da": "Grundopskriften, når et stykke tøj skal blive til et helt nyt.",
+      "sv": "Grundreceptet när ett plagg ska bli ett helt nytt.",
+      "en": "The basic method for turning one garment into another.",
+      "de": "Das Grundrezept, wenn aus einem Stück ein ganz neues werden soll."
+     },
+     "trenger": {
+      "no": "Sprettekniv, strykejern og et papirmønster med få, enkle deler.",
+      "da": "Opsprætter, strygejern og et papirmønster med få, enkle dele.",
+      "sv": "Sprättare, strykjärn och ett pappersmönster med få, enkla delar.",
+      "en": "Seam ripper, iron and a paper pattern with few, simple pieces.",
+      "de": "Nahttrenner, Bügeleisen und ein Papierschnitt mit wenigen, einfachen Teilen."
+     },
+     "steg": [
+      {
+       "no": "Sprett plagget helt fra hverandre. Vask og press delene, så ser du hvilke flekker og merker som blir igjen.",
+       "da": "Spræt tøjet helt fra hinanden. Vask og pres delene, så ser du, hvilke pletter og mærker der bliver tilbage.",
+       "sv": "Sprätta isär plagget helt. Tvätta och pressa delarna så ser du vilka fläckar och märken som finns kvar.",
+       "en": "Take the garment completely apart. Wash and press the pieces to see which stains and marks remain.",
+       "de": "Trenne das Stück ganz auf. Wasche und bügle die Teile, dann siehst du, welche Flecken und Spuren bleiben."
+      },
+      {
+       "no": "Finn trådretningen. Stoffet strekker seg minst på langs.",
+       "da": "Find trådretningen. Stoffet strækker sig mindst på langs.",
+       "sv": "Hitta trådriktningen. Tyget töjer sig minst på längden.",
+       "en": "Find the grain. Fabric stretches least lengthwise.",
+       "de": "Finde den Fadenlauf. Der Stoff dehnt sich längs am wenigsten."
+      },
+      {
+       "no": "Legg alle mønsterdelene på før du klipper. Begynn med de største.",
+       "da": "Læg alle mønsterdelene på, før du klipper. Begynd med de største.",
+       "sv": "Lägg ut alla mönsterdelar innan du klipper. Börja med de största.",
+       "en": "Lay out every pattern piece before cutting. Start with the largest.",
+       "de": "Lege alle Schnittteile auf, bevor du schneidest. Beginne mit den größten."
+      },
+      {
+       "no": "Sy som med nytt stoff.",
+       "da": "Sy som med nyt stof.",
+       "sv": "Sy som med nytt tyg.",
+       "en": "Sew as you would with new fabric.",
+       "de": "Nähe wie mit neuem Stoff."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "lenker": [],
+     "kilder": [
+      "lewis-bowers-1955"
+     ],
+     "sted": {
+      "lewis-bowers-1955": "292–293"
+     }
+    },
+    {
+     "id": "barn",
+     "tittel": {
+      "no": "Fra skjørt til barneplagg",
+      "da": "Fra nederdel til børnetøj",
+      "sv": "Från kjol till barnplagg",
+      "en": "From skirt to child's garment",
+      "de": "Vom Rock zum Kinderkleid"
+     },
+     "tekst": {
+      "no": "Et bomulls- eller linskjørt som ikke brukes lenger.",
+      "da": "En bomulds- eller hørnederdel, der ikke bruges længere.",
+      "sv": "En bomulls- eller linnekjol som inte används längre.",
+      "en": "A cotton or linen skirt that is no longer worn.",
+      "de": "Ein Baumwoll- oder Leinenrock, der nicht mehr getragen wird."
+     },
+     "trenger": {
+      "no": "Et enkelt mønster til kittel eller forklekjole, og bånd til kantene.",
+      "da": "Et enkelt mønster til kittel eller forklædekjole og bånd til kanterne.",
+      "sv": "Ett enkelt mönster till kittel eller förklädesklänning och band till kanterna.",
+      "en": "A simple smock or pinafore pattern, and tape for the edges.",
+      "de": "Ein einfacher Schnitt für Kittel oder Trägerkleid und Band für die Kanten."
+     },
+     "steg": [
+      {
+       "no": "Sprett opp fallen og det du trenger av sidesømmene, og press skjørtet flatt.",
+       "da": "Spræt kanten og det nødvendige af sidesømmene op, og pres nederdelen flad.",
+       "sv": "Sprätta upp fållen och det som behövs av sidsömmarna och pressa kjolen platt.",
+       "en": "Unpick the hem and as much of the side seams as needed, and press the skirt flat.",
+       "de": "Trenne den Saum und so viel der Seitennähte wie nötig auf und bügle den Rock flach."
+      },
+      {
+       "no": "Legg mønsteret på de minst slitte delene.",
+       "da": "Læg mønsteret på de mindst slidte dele.",
+       "sv": "Lägg mönstret på de minst slitna delarna.",
+       "en": "Place the pattern on the least worn parts.",
+       "de": "Lege den Schnitt auf die am wenigsten abgenutzten Teile."
+      },
+      {
+       "no": "Sy sidene, og sett bånd rundt hals og ermer.",
+       "da": "Sy siderne, og sæt bånd om hals og ærmer.",
+       "sv": "Sy sidorna och sätt band runt hals och ärmar.",
+       "en": "Sew the sides and bind the neck and sleeves.",
+       "de": "Nähe die Seiten und fasse Hals und Ärmel ein."
+      },
+      {
+       "no": "Lag en dyp fall, så plagget kan legges ned når barnet vokser.",
+       "da": "Lav en dyb kant, så tøjet kan lægges ned, når barnet vokser.",
+       "sv": "Gör en djup fåll så att plagget kan läggas ner när barnet växer.",
+       "en": "Make a deep hem that can be let down as the child grows.",
+       "de": "Nähe einen tiefen Saum, der sich auslassen lässt, wenn das Kind wächst."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "enkel"
+      },
+      {
+       "side": "tilbehor",
+       "id": "kantebandapparat"
+      }
+     ],
+     "kilder": [
+      "gutenberg-needlework-economies",
+      "necchi-modern-home-sewing"
+     ],
+     "sted": {
+      "gutenberg-needlework-economies": "«Making a Child’s Overall from a Narrow Skirt»",
+      "necchi-modern-home-sewing": "214"
+     },
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 130\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M45 8H85L122 122H8Z\" fill=\"#d6e8f7\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M50 40H80L84 50L98 60L92 70L84 66L92 112H38L46 66L38 70L32 60L46 50Z\" stroke=\"#10263b\" stroke-width=\"2\" stroke-dasharray=\"2 6\"/><path d=\"M128 65H156M148 58L156 65L148 72\" stroke=\"#10263b\" stroke-width=\"2.5\"/><path d=\"M185 40H215L219 50L236 60L229 70L219 66L227 112H173L181 66L171 70L164 60L181 50Z\" fill=\"#7fb2db\" stroke=\"#2c6fad\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "dress",
+     "tittel": {
+      "no": "Fra dress eller frakk til noe nytt",
+      "da": "Fra jakkesæt eller frakke til noget nyt",
+      "sv": "Från kostym eller rock till något nytt",
+      "en": "From suit or overcoat to something new",
+      "de": "Vom Anzug oder Mantel zu etwas Neuem"
+     },
+     "tekst": {
+      "no": "Ullklær med godt stoff, men feil størrelse eller snitt.",
+      "da": "Uldtøj med godt stof, men forkert størrelse eller snit.",
+      "sv": "Yllekläder med bra tyg men fel storlek eller snitt.",
+      "en": "Wool clothes with good fabric but the wrong size or cut.",
+      "de": "Wollkleidung aus gutem Stoff, aber in falscher Größe oder Form."
+     },
+     "trenger": {
+      "no": "Mønster til skjørt eller jakke, nytt fôr og knapper.",
+      "da": "Mønster til nederdel eller jakke, nyt for og knapper.",
+      "sv": "Mönster till kjol eller jacka, nytt foder och knappar.",
+      "en": "A skirt or jacket pattern, new lining and buttons.",
+      "de": "Schnitt für Rock oder Jacke, neues Futter und Knöpfe."
+     },
+     "steg": [
+      {
+       "no": "Et par bukser rekker som regel bare til et smalt skjørt med fire deler. En fold foran gir mer plass.",
+       "da": "Et par bukser rækker som regel kun til en smal nederdel med fire dele. Et læg foran giver mere plads.",
+       "sv": "Ett par byxor räcker oftast bara till en smal kjol med fyra delar. Ett veck fram ger mer plats.",
+       "en": "One pair of trousers is usually only enough for a slim four-gore skirt. A front pleat gives more room.",
+       "de": "Eine Hose reicht meist nur für einen schmalen Vierbahnenrock. Eine Falte vorn gibt mehr Weite."
+      },
+      {
+       "no": "Er yttersiden slitt, kan du bruke innsiden av tykt frakkestoff ut.",
+       "da": "Er ydersiden slidt, kan du vende indersiden af tykt frakkestof ud.",
+       "sv": "Är utsidan sliten kan du vända insidan av tjockt rocktyg utåt.",
+       "en": "If the outside is worn, use the inside of thick coating as the new outside.",
+       "de": "Ist die Außenseite abgenutzt, nimm die Innenseite dicken Mantelstoffs nach außen."
+      },
+      {
+       "no": "Må du skjøte, legger du skjøten i en fold eller en søm, så den ser planlagt ut.",
+       "da": "Skal du sætte stykker sammen, lægger du samlingen i et læg eller en søm, så den ser planlagt ud.",
+       "sv": "Måste du skarva lägger du skarven i ett veck eller en söm så att den ser planerad ut.",
+       "en": "If you have to piece the fabric, hide the join in a tuck or seam so it looks intended.",
+       "de": "Musst du anstückeln, lege die Verbindung in eine Falte oder Naht, damit sie gewollt aussieht."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "lenker": [],
+     "kilder": [
+      "necchi-modern-home-sewing"
+     ],
+     "sted": {
+      "necchi-modern-home-sewing": "210–211"
+     }
+    },
+    {
+     "id": "nytt-uttrykk",
+     "tittel": {
+      "no": "Små endringer på en kjole",
+      "da": "Små ændringer på en kjole",
+      "sv": "Små ändringar på en klänning",
+      "en": "Small changes to a dress",
+      "de": "Kleine Änderungen am Kleid"
+     },
+     "tekst": {
+      "no": "Når stoffet er helt, men du er lei av fasongen.",
+      "da": "Når stoffet er helt, men du er træt af faconen.",
+      "sv": "När tyget är helt men du har tröttnat på modellen.",
+      "en": "When the fabric is sound but you are tired of the style.",
+      "de": "Wenn der Stoff heil ist, dir der Schnitt aber nicht mehr gefällt."
+     },
+     "trenger": {
+      "no": "Sprettekniv og litt stoff eller bånd til kantene.",
+      "da": "Opsprætter og lidt stof eller bånd til kanterne.",
+      "sv": "Sprättare och lite tyg eller band till kanterna.",
+      "en": "Seam ripper and a little fabric or tape for the edges.",
+      "de": "Nahttrenner und etwas Stoff oder Band für die Kanten."
+     },
+     "steg": [
+      {
+       "no": "Klipp ned en høy hals, og kant den med bånd eller en smal rysj.",
+       "da": "Klip en høj hals ned, og kant den med bånd eller en smal flæse.",
+       "sv": "Klipp ur en hög hals och kanta den med band eller en smal volang.",
+       "en": "Cut a high neckline lower and finish it with tape or a narrow frill.",
+       "de": "Schneide einen hohen Ausschnitt tiefer und fasse ihn mit Band oder einer schmalen Rüsche ein."
+      },
+      {
+       "no": "Er kjolen slitt under armene, kan den bli en ermeløs selekjole.",
+       "da": "Er kjolen slidt under armene, kan den blive en ærmeløs spencerkjole.",
+       "sv": "Är klänningen sliten under armarna kan den bli en ärmlös hängselklänning.",
+       "en": "If it is worn under the arms, turn it into a sleeveless pinafore.",
+       "de": "Ist es unter den Armen abgenutzt, wird daraus ein ärmelloses Trägerkleid."
+      },
+      {
+       "no": "En sommerkjole kan bli en bluse, og et vidt skjørt kan bli et smalt.",
+       "da": "En sommerkjole kan blive en bluse, og en vid nederdel kan blive smal.",
+       "sv": "En sommarklänning kan bli en blus, och en vid kjol kan bli smal.",
+       "en": "A summer dress can become a blouse, and a full skirt a slim one.",
+       "de": "Aus einem Sommerkleid wird eine Bluse, aus einem weiten Rock ein schmaler."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "rynkeapparat"
+      }
+     ],
+     "kilder": [
+      "lewis-bowers-1955"
+     ],
+     "sted": {
+      "lewis-bowers-1955": "293–294"
+     }
+    },
+    {
+     "id": "to-blir-ett",
+     "tittel": {
+      "no": "To gamle kjoler blir én",
+      "da": "To gamle kjoler bliver til én",
+      "sv": "Två gamla klänningar blir en",
+      "en": "Two old dresses become one",
+      "de": "Aus zwei alten Kleidern wird eines"
+     },
+     "tekst": {
+      "no": "Når ingen av plaggene har nok helt stoff alene.",
+      "da": "Når ingen af kjolerne har nok helt stof alene.",
+      "sv": "När inget av plaggen har tillräckligt med helt tyg.",
+      "en": "When neither garment has enough sound fabric on its own.",
+      "de": "Wenn keines der Stücke allein genug heilen Stoff hat."
+     },
+     "trenger": {
+      "no": "To plagg med farger som passer sammen og omtrent like tykt stoff.",
+      "da": "To stykker tøj med farver, der passer sammen, og omtrent lige tykt stof.",
+      "sv": "Två plagg med färger som passar ihop och ungefär lika tjockt tyg.",
+      "en": "Two garments in colours that go together, of similar weight.",
+      "de": "Zwei Stücke in passenden Farben und ähnlicher Stoffstärke."
+     },
+     "steg": [
+      {
+       "no": "Velg den beste overdelen, og reparer den.",
+       "da": "Vælg den bedste overdel, og reparer den.",
+       "sv": "Välj den bästa överdelen och laga den.",
+       "en": "Choose the better bodice and mend it.",
+       "de": "Wähle das bessere Oberteil und repariere es."
+      },
+      {
+       "no": "Er ermene slitt, klipper du nye av skjørtet.",
+       "da": "Er ærmerne slidte, klipper du nye af nederdelen.",
+       "sv": "Är ärmarna slitna klipper du nya av kjolen.",
+       "en": "If the sleeves are worn, cut new ones from the skirt.",
+       "de": "Sind die Ärmel abgenutzt, schneide neue aus dem Rock."
+      },
+      {
+       "no": "Bruk det andre plagget til forstykker, krage og mansjetter, så fargene går igjen flere steder.",
+       "da": "Brug det andet stykke tøj til forstykker, krave og manchetter, så farverne går igen flere steder.",
+       "sv": "Använd det andra plagget till framstycken, krage och manschetter så att färgerna återkommer.",
+       "en": "Use the other garment for front panels, collar and cuffs, so the colours repeat.",
+       "de": "Nimm das andere Stück für Vorderteile, Kragen und Manschetten, damit sich die Farben wiederholen."
+      }
+     ],
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "lenker": [],
+     "kilder": [
+      "prescott-1892"
+     ],
+     "sted": {
+      "prescott-1892": "43–44"
+     }
+    }
+   ]
+  }
+ ],
+ "litteratur": {
+  "tittel": {
+   "no": "Bøker og hefter",
+   "da": "Bøger og hæfter",
+   "sv": "Böcker och häften",
+   "en": "Books and leaflets",
+   "de": "Bücher und Hefte"
+  },
+  "grupper": {
+   "alle": {
+    "no": "Bøker og hefter",
+    "da": "Bøger og hæfter",
+    "sv": "Böcker och häften",
+    "en": "Books and leaflets",
+    "de": "Bücher und Hefte"
+   }
+  },
+  "liste": [
+   {
+    "kilde": "abc-of-mending",
+    "gruppe": "alle"
+   },
+   {
+    "kilde": "necchi-modern-home-sewing",
+    "gruppe": "alle"
+   },
+   {
+    "kilde": "lewis-bowers-1955",
+    "gruppe": "alle"
+   },
+   {
+    "kilde": "gutenberg-needlework-economies",
+    "gruppe": "alle"
+   },
+   {
+    "kilde": "usda-pattern-alteration-1945",
+    "gruppe": "alle"
+   },
+   {
+    "kilde": "usda-make-overs-1944",
+    "gruppe": "alle"
+   },
+   {
+    "kilde": "prescott-1892",
+    "gruppe": "alle"
+   },
+   {
+    "kilde": "iwm-make-do-and-mend",
+    "gruppe": "alle"
+   },
+   {
+    "kilde": "morgan-alterations-1970",
+    "gruppe": "alle"
+   },
+   {
+    "kilde": "johnson-restyling-1970",
+    "gruppe": "alle"
+   }
+  ]
+ }
+}

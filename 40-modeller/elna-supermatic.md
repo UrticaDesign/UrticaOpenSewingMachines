@@ -60,6 +60,17 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Deler Supermatic-serien i utgaver fra 1952 til 1977. Rund kropp til 1964. Tidlige utgaver har knespak eller fotpedal."
+  - nr: 2460
+    id: "forbrukerrapporten-1972-7"
+    tittel: "Forbrukerrapporten 1972, nr. 7"
+    url: "https://www.nb.no/items/75531ed2578ea1f57b5b38a9ac8e9306"
+    ressurstype: "database"
+    status: "approved"
+    lenkestatus: "ikke_testet"
+    kontrollert_dato: "2026-12-28"
+    sosial_kilde: false
+    rettigheter: "fri"
+    hva_kilden_skrev: "Norsk forbrukerblad med test av fem nye friarmsmaskiner fra 1972: Elna Supermatic, Husqvarna 6030, Necchi Lydia MK2, Pfaff 1222 og Singer 720. Testen står på side 10 til 19. Den er tredje del av en skandinavisk testserie."
 ---
 
 # Elna Supermatic
@@ -89,10 +100,16 @@ Navnet er en forkortelse av «super-automatic». Det var betegnelsen på sting d
 
 Den syr pyntesting med én eller to nåler, og kofferten blir arbeidsbord. (101)
 
+Forbrukerrådet testet to nye Supermatic i 1972, i den senere, kantede formen. Langtidsprøven gikk uten bemerkninger og ga beste karakter, særdeles god. Prisen var 2490 kroner. (2460)
+
+I testen sydde den 21 mønstersømmer, og seks av dem var nyttesømmer. Fem mønsterkammer var innebygd, og seks var løse. Testen fant det tungvint å skifte løse mønsterskiver. (2460)
+
+Den var lett å rense og samlet lite støv. Den fikk beste karakter for begge deler, og for skifte av spole. Dette er en test fra 1972 av nye maskiner, to av hvert merke. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (2460)
+
 
 ## Opplysninger
 
-- **Produsert:** 1952–1964 med rund kropp. Serien fortsatte til 1977. (412)
+- **Produsert:** 1952–1964 med rund kropp. Serien fortsatte til 1977. (412, 2460)
 - **Laget i:** Tavaro S.A., Genève, Sveits (402)
 - **Sting:** Rettsøm, zigzagsøm og mønstersøm med Elna-skiver (101)
 - **Drivverk:** Innebygd motor (101)

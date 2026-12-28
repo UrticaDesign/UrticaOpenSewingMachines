@@ -28,9 +28,9 @@ sources:
     tittel: "Pfaff 38, bruksanvisning"
     url: "https://archive.org/details/pfaff-38-user-manual-de"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Skreddermaskin med rettsøm og zigzagsøm, forover og bakover. Sentralspole, og tråkke eller motorbord. Nål 130 med flat kolbe på 38-6."
@@ -50,9 +50,9 @@ sources:
     tittel: "Pfaff, oversikt over modeller"
     url: "https://www.naehmaschinenverzeichnis.de/verzeichnis-der-naehmaschinen/pfaff/"
     ressurstype: "database"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Oversikt over Pfaff-modeller. Knytter 38-6 til 1936 og omtrent 1940, med flat plate og CB-griper. 138 har roterende griper og flat plate."
@@ -73,6 +73,13 @@ Kraftig skreddermaskin med stor plass under armen, 295 × 130 mm.
 ## Historien
 
 Pfaff 38 var en maskin for skreddere. (413)
+
+Den er kjent fra omkring 1936. (429)
+
+
+## Dette er spesielt
+
+Maskinen fantes i flere spesialutgaver. 38-14 lager hull i blonder, 38-115 syr biser med to nåler, og 38-166 er for luer. (128)
 
 
 ## Opplysninger

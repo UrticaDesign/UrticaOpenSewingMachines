@@ -1,0 +1,214 @@
+{
+  "id": "bernina-540",
+  "merke": "Bernina",
+  "modell": "Favorit 540",
+  "klasse": "540",
+  "undermerker": [
+    "540-2"
+  ],
+  "aar_fra": 1960,
+  "aar_til": 1969,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1960-årene",
+        "da": "1960'erne",
+        "sv": "1960-talet",
+        "en": "1960s",
+        "de": "1960er-Jahre"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm, blindsøm og elleve pyntesting",
+        "da": "Ligesøm, zigzagsøm, blindsøm og elleve pyntesting",
+        "sv": "Raksöm, sicksacksöm, blindsöm och elva dekorstygn",
+        "en": "Straight stitch, zigzag, blind hem and eleven decorative stitches",
+        "de": "Geradstich, Zickzack, Blindstich und elf Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkking. De fleste påbygde motorer passer ikke.",
+        "da": "Trædedrift. De fleste påbyggede motorer passer ikke.",
+        "sv": "Trampdrift. De flesta påbyggda motorer passar inte.",
+        "en": "Treadle. Most attached motors do not fit.",
+        "de": "Tretantrieb. Die meisten Anbaumotoren passen nicht."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Berninas egen spole, som settes inn fra venstre",
+        "da": "Berninas egen spole, der sættes ind fra venstre",
+        "sv": "Berninas egen spole, som sätts in från vänster",
+        "en": "Bernina's own bobbin, inserted from the left",
+        "de": "Berninas eigene Spule, von links eingesetzt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Tannhjul av plast",
+        "da": "Tandhjul af plast",
+        "sv": "Kugghjul av plast",
+        "en": "Plastic gears",
+        "de": "Zahnräder aus Kunststoff"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Tråkkemaskin med pyntesting, fra 1960-årene.",
+    "da": "Trædemaskine med pyntesting, fra 1960'erne.",
+    "sv": "Trampmaskin med dekorstygn, från 1960-talet.",
+    "en": "Treadle machine with decorative stitches, from the 1960s.",
+    "de": "Tretmaschine mit Zierstichen aus den 1960er-Jahren."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Favorit 540 er fra 1960-årene. Selv da fantes det nye maskiner som ble drevet med føttene.",
+          "da": "Favorit 540 er fra 1960'erne. Selv da fandtes der nye maskiner, der blev drevet med fødderne.",
+          "sv": "Favorit 540 är från 1960-talet. Även då fanns det nya maskiner som drevs med fötterna.",
+          "en": "The Favorit 540 is from the 1960s. Even then there were new machines powered by foot.",
+          "de": "Die Favorit 540 stammt aus den 1960er-Jahren. Selbst damals gab es noch neue Maschinen mit Fußantrieb."
+        },
+        "kilder": [
+          "nmv-bernina"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den syr elleve pyntesting og blindsøm uten strøm.",
+          "da": "Den syr elleve pyntesting og blindsøm uden strøm.",
+          "sv": "Den syr elva dekorstygn och blindsöm utan ström.",
+          "en": "It sews eleven decorative stitches and a blind hem without electricity.",
+          "de": "Sie näht elf Zierstiche und Blindstich ganz ohne Strom."
+        },
+        "kilder": [
+          "nmv-bernina"
+        ]
+      }
+    ]
+  }
+}

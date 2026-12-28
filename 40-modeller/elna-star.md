@@ -30,9 +30,9 @@ sources:
     tittel: "Elna Star og Super, bruksanvisning (1971)"
     url: "https://archive.org/details/elna-sewing-machine-manual"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Datert oktober 1971. Gjelder Star 41 og 43 og Super 62 og 64. Nål 705 (15x1), roterende griper, spole ovenfra og fotpedal. Friarm eller flat utgave. Spenningen står på bryterplaten."
@@ -69,6 +69,8 @@ Star-serien ble laget fra 1964 til 1971. Kroppen er elfenbenshvit, og fargen på
 ## Dette er spesielt
 
 Seks sting er bygd inn, sammen med knapphull. I 1968 kom fotpedal med elektronisk styring. (402)
+
+Den finnes både med friarm og i en flat utgave. (132)
 
 
 ## Opplysninger

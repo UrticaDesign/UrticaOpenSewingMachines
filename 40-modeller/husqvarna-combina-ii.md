@@ -29,9 +29,9 @@ sources:
     tittel: "Husqvarna 3220, bruksanvisning"
     url: "https://archive.org/details/husqvarna-3220-user-manual-en"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Friarm, nål 705, løst spolehus og fotpedal. Gir for sakte søm."
@@ -40,9 +40,9 @@ sources:
     tittel: "Husqvarna Combina II 3230, bruksanvisning"
     url: "https://archive.org/details/husqvarna-3230-user-manual-de"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Friarm, nål 705 H og løst spolehus. Spenningen står på et skilt på maskinen. Fabrikken i Huskvarna."
@@ -51,9 +51,9 @@ sources:
     tittel: "Husqvarna 3260, bruksanvisning"
     url: "https://archive.org/details/husqvarna-3260-user-manual-en"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Friarm med løst sybord, nål 705 H med flat side vendt bort fra deg, løst spolehus og kraftgir. Spenningen står på et skilt bak."
@@ -85,6 +85,11 @@ Hvit friarmsmaskin med løst sybord, solgt som 3220, 3230, 3240 og 3260.
 ## Historien
 
 Combina II ble laget fra 1969 til 1979, i flere utgaver med numre fra 3220 til 3260. (503)
+
+
+## Dette er spesielt
+
+Kraftgiret gjør at du kan sy sakte med full kraft. Det er nyttig i tykt stoff og når du trenger god kontroll. (145)
 
 
 ## Opplysninger

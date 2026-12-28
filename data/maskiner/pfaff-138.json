@@ -23,7 +23,7 @@
     }
   ],
   "samme_plattform_som": [],
-  "klon_av": "",
+  "konstruksjon_fra": "",
   "produksjonstall": [],
   "prisutvikling": [],
   "stingtype": [
@@ -54,7 +54,8 @@
         "no": "En kjent maskin er fra 1950. Hele perioden er ikke kjent.",
         "da": "En kendt maskine er fra 1950. Hele perioden kendes ikke.",
         "sv": "En känd maskin är från 1950. Hela perioden är inte känd.",
-        "en": "One known machine is from 1950. The full period is not known."
+        "en": "One known machine is from 1950. The full period is not known.",
+        "de": "Eine bekannte Maschine stammt von 1950. Der ganze Zeitraum ist nicht bekannt."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -66,7 +67,8 @@
         "no": "Kaiserslautern, Tyskland",
         "da": "Kaiserslautern, Tyskland",
         "sv": "Kaiserslautern, Tyskland",
-        "en": "Kaiserslautern, Germany"
+        "en": "Kaiserslautern, Germany",
+        "de": "Kaiserslautern, Deutschland"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -78,7 +80,8 @@
         "no": "Rettsøm og zigzagsøm",
         "da": "Ligesøm og zigzagsøm",
         "sv": "Raksöm och sicksacksöm",
-        "en": "Straight and zigzag"
+        "en": "Straight and zigzag",
+        "de": "Geradstich und Zickzack"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -90,7 +93,8 @@
         "no": "Tråkke eller motor",
         "da": "Trædeværk eller motor",
         "sv": "Trampa eller motor",
-        "en": "Treadle or motor"
+        "en": "Treadle or motor",
+        "de": "Tretantrieb oder Motor"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -103,7 +107,8 @@
         "no": "Flat plate",
         "da": "Flad plade",
         "sv": "Plan bädd",
-        "en": "Flat bed"
+        "en": "Flat bed",
+        "de": "Flachbett"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -115,7 +120,8 @@
         "no": "Roterende griper",
         "da": "Roterende griber",
         "sv": "Roterande gripare",
-        "en": "Rotary hook"
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -127,7 +133,8 @@
         "no": "Avhenger av underklassen: 438 KK, 1308 eller 134 EK",
         "da": "Afhænger af underklassen: 438 KK, 1308 eller 134 EK",
         "sv": "Beror på underklassen: 438 KK, 1308 eller 134 EK",
-        "en": "Depends on the subclass: 438 KK, 1308 or 134 EK"
+        "en": "Depends on the subclass: 438 KK, 1308 or 134 EK",
+        "de": "Hängt von der Unterklasse ab: 438 KK, 1308 oder 134 EK"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -137,7 +144,8 @@
         "no": "Vanlige husholdningsnåler er ikke oppgitt for denne. Finn underklassen på maskinen før du kjøper nåler.",
         "da": "Almindelige husholdningsnåle er ikke angivet for denne. Find underklassen på maskinen, før du køber nåle.",
         "sv": "Vanliga hushållsnålar är inte angivna för den här. Hitta underklassen på maskinen innan du köper nålar.",
-        "en": "Ordinary household needles are not listed for this one. Find the subclass on the machine before buying needles."
+        "en": "Ordinary household needles are not listed for this one. Find the subclass on the machine before buying needles.",
+        "de": "Übliche Haushaltsnadeln sind hier nicht angegeben. Suche die Unterklasse auf der Maschine, bevor du Nadeln kaufst."
       }
     },
     "naalretning": {
@@ -145,7 +153,8 @@
         "no": "Lang rille framover",
         "da": "Lang rille fremad",
         "sv": "Lång ränna framåt",
-        "en": "Long groove forward"
+        "en": "Long groove forward",
+        "de": "Lange Rille nach vorn"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -157,7 +166,8 @@
         "no": "Ingen strøm på tråkkeutgaven. Er det motor på, gjelder motorens merkeplate.",
         "da": "Ingen strøm på trædeudgaven. Er der motor på, gælder motorens mærkeplade.",
         "sv": "Ingen ström på trampmodellen. Sitter det en motor på gäller motorns märkplåt.",
-        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate."
+        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate.",
+        "de": "Kein Strom bei der Tretausführung. Ist ein Motor dran, gilt dessen Typenschild."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -169,7 +179,8 @@
         "no": "Spoletypen er ikke bekreftet",
         "da": "Spoletypen er ikke bekræftet",
         "sv": "Spoltypen är inte bekräftad",
-        "en": "The bobbin type is not confirmed"
+        "en": "The bobbin type is not confirmed",
+        "de": "Der Spulentyp ist nicht bestätigt"
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -179,7 +190,8 @@
     "no": "Rask profesjonell zigzagmaskin i svart lakk.",
     "da": "Hurtig professionel zigzagmaskine i sort lak.",
     "sv": "Snabb professionell sicksackmaskin i svart lack.",
-    "en": "Fast professional zigzag machine in black lacquer."
+    "en": "Fast professional zigzag machine in black lacquer.",
+    "de": "Schnelle professionelle Zickzackmaschine in schwarzem Lack."
   },
   "omtale": {
     "historie": [
@@ -188,7 +200,8 @@
           "no": "Pfaff 138 ble brukt av skreddere, klesfabrikker og vaskerier. En bevart 138-6 U er fra 1950.",
           "da": "Pfaff 138 blev brugt af skræddere, tøjfabrikker og vaskerier. En bevaret 138-6 U er fra 1950.",
           "sv": "Pfaff 138 användes av skräddare, klädfabriker och tvätterier. En bevarad 138-6 U är från 1950.",
-          "en": "The Pfaff 138 was used by tailors, clothing factories and laundries. One surviving 138-6 U is from 1950."
+          "en": "The Pfaff 138 was used by tailors, clothing factories and laundries. One surviving 138-6 U is from 1950.",
+          "de": "Die Pfaff 138 nutzten Schneidereien, Kleiderfabriken und Wäschereien. Eine erhaltene 138-6 U stammt von 1950."
         },
         "kilder": [
           "museum-pfaff-138"
@@ -201,7 +214,8 @@
           "no": "Den er laget for rask zigzagsøm i arbeidslivet, ikke for hjemmebruk. Likevel ble den også levert med tråkke.",
           "da": "Den er lavet til hurtig zigzagsøm i arbejdslivet, ikke til hjemmebrug. Alligevel blev den også leveret med trædeværk.",
           "sv": "Den är gjord för snabb sicksacksöm i arbetslivet, inte för hemmabruk. Ändå levererades den också med trampa.",
-          "en": "It was built for fast zigzag work in the trade, not for the home. Even so, it was also supplied with a treadle."
+          "en": "It was built for fast zigzag work in the trade, not for the home. Even so, it was also supplied with a treadle.",
+          "de": "Sie ist für schnelles Zickzack im Beruf gebaut, nicht für zu Hause. Trotzdem gab es sie auch mit Tretantrieb."
         },
         "kilder": [
           "museum-pfaff-138"

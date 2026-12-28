@@ -1,0 +1,223 @@
+{
+  "id": "bernina-105",
+  "merke": "Bernina",
+  "modell": "105",
+  "klasse": "105",
+  "undermerker": [
+    "KL 105"
+  ],
+  "aar_fra": 1932,
+  "aar_til": 1945,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1932–1945",
+        "da": "1932–1945",
+        "sv": "1932–1945",
+        "en": "1932–1945",
+        "de": "1932–1945"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-bernina",
+        "bernina-historie"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-bernina",
+        "bernina-historie"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Syr forover og bakover. Hvilke andre sting den har, er ikke bekreftet.",
+        "da": "Syr forlæns og baglæns. Hvilke andre sting den har, er ikke bekræftet.",
+        "sv": "Syr framåt och bakåt. Vilka andra stygn den har är inte bekräftat.",
+        "en": "Sews forward and in reverse. Its other stitches are not confirmed.",
+        "de": "Näht vorwärts und rückwärts. Welche weiteren Stiche sie hat, ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "facebook-bernina-105"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkkemaskin på et eksemplar fra 1945",
+        "da": "Trædemaskine på et eksemplar fra 1945",
+        "sv": "Trampmaskin på ett exemplar från 1945",
+        "en": "Treadle on an example from 1945",
+        "de": "Tretmaschine bei einem Exemplar von 1945"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "facebook-bernina-105"
+      ]
+    },
+    "konstruktor": {
+      "tekst": {
+        "no": "Konstruert av Wilhelm Brütsch",
+        "da": "Konstrueret af Wilhelm Brütsch",
+        "sv": "Konstruerad av Wilhelm Brütsch",
+        "en": "Designed by Wilhelm Brütsch",
+        "de": "Konstruiert von Wilhelm Brütsch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-bernina"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "facebook-bernina-105"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Den første husholdningsmaskinen med navnet Bernina.",
+    "da": "Den første husholdningsmaskine med navnet Bernina.",
+    "sv": "Den första hushållsmaskinen med namnet Bernina.",
+    "en": "The first household machine with the Bernina name.",
+    "de": "Die erste Haushaltsmaschine mit dem Namen Bernina."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "105 var den første husholdningsmaskinen som ble solgt som Bernina. Wilhelm Brütsch konstruerte den, og den ble laget på Fritz Gegaufs fabrikk i Steckborn fra 1932.",
+          "da": "105 var den første husholdningsmaskine, der blev solgt som Bernina. Wilhelm Brütsch konstruerede den, og den blev lavet på Fritz Gegaufs fabrik i Steckborn fra 1932.",
+          "sv": "105 var den första hushållsmaskinen som såldes som Bernina. Wilhelm Brütsch konstruerade den, och den tillverkades på Fritz Gegaufs fabrik i Steckborn från 1932.",
+          "en": "The 105 was the first household machine sold as a Bernina. Wilhelm Brütsch designed it, and it was made at Fritz Gegauf's factory in Steckborn from 1932.",
+          "de": "Die 105 war die erste Haushaltsmaschine unter dem Namen Bernina. Wilhelm Brütsch konstruierte sie, gebaut wurde sie ab 1932 in der Fabrik von Fritz Gegauf in Steckborn."
+        },
+        "kilder": [
+          "fiddlebase-bernina",
+          "bernina-historie"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Før dette laget fabrikken maskiner for hullsøm. 105 var det første skrittet inn i hjemmene.",
+          "da": "Før den lavede fabrikken maskiner til hulsøm. 105 var det første skridt ind i hjemmene.",
+          "sv": "Före den tillverkade fabriken maskiner för hålsöm. 105 var det första steget in i hemmen.",
+          "en": "Before it the factory made hemstitching machines. The 105 was its first step into the home.",
+          "de": "Zuvor baute die Fabrik Hohlsaummaschinen. Mit der 105 kam sie erstmals in die Haushalte."
+        },
+        "kilder": [
+          "bernina-historie"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den har roterende griper, kan sy bakover, og transportøren kan senkes. Det var uvanlig moderne for en tråkkemaskin.",
+          "da": "Den har roterende griber, kan sy baglæns, og transportøren kan sænkes. Det var usædvanligt moderne for en trædemaskine.",
+          "sv": "Den har roterande gripare, kan sy bakåt, och mataren kan sänkas. Det var ovanligt modernt för en trampmaskin.",
+          "en": "It has a rotary hook, can sew in reverse, and the feed dogs can be lowered. That was unusually modern for a treadle machine.",
+          "de": "Sie hat einen umlaufenden Greifer, näht rückwärts, und der Transporteur lässt sich versenken. Das war für eine Tretmaschine ungewöhnlich modern."
+        },
+        "kilder": [
+          "facebook-bernina-105"
+        ]
+      }
+    ]
+  }
+}

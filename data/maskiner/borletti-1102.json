@@ -1,0 +1,193 @@
+{
+  "id": "borletti-1102",
+  "merke": "Borletti",
+  "modell": "1102",
+  "klasse": "1102",
+  "undermerker": [],
+  "aar_fra": 1956,
+  "aar_til": null,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Milano",
+      "region": "",
+      "land": "Italia",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fikk designpris i 1956",
+        "da": "Fik designpris i 1956",
+        "sv": "Fick designpris 1956",
+        "en": "Won a design award in 1956",
+        "de": "Designpreis 1956"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Milano, Italia",
+        "da": "Milano, Italien",
+        "sv": "Milano, Italien",
+        "en": "Milano, Italy",
+        "de": "Milano, Italien"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight stitch, zigzag and decorative stitches",
+        "de": "Geradstich, Zickzack und Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssf-borletti-1102"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor med reim",
+        "da": "Motor med rem",
+        "sv": "Motor med rem",
+        "en": "Motor with a belt",
+        "de": "Motor mit Riemen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssf-borletti-1102"
+      ]
+    },
+    "konstruktor": {
+      "tekst": {
+        "no": "Formgitt av Marco Zanuso",
+        "da": "Formgivet af Marco Zanuso",
+        "sv": "Formgiven av Marco Zanuso",
+        "en": "Styled by Marco Zanuso",
+        "de": "Gestaltet von Marco Zanuso"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "adi-borletti-1102"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Italiensk zigzagmaskin med prisbelønt form.",
+    "da": "Italiensk zigzagmaskine med prisbelønnet form.",
+    "sv": "Italiensk sicksackmaskin med prisbelönt form.",
+    "en": "Italian zigzag machine with award-winning styling.",
+    "de": "Italienische Zickzackmaschine mit preisgekrönter Form."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Fratelli Borletti laget maskinen, og Marco Zanuso ga den formen. I 1956 fikk den designprisen Compasso d'Oro.",
+          "da": "Fratelli Borletti lavede maskinen, og Marco Zanuso gav den formen. I 1956 fik den designprisen Compasso d'Oro.",
+          "sv": "Fratelli Borletti tillverkade maskinen och Marco Zanuso gav den formen. 1956 fick den designpriset Compasso d'Oro.",
+          "en": "Fratelli Borletti made the machine and Marco Zanuso gave it its shape. In 1956 it won the Compasso d'Oro design award.",
+          "de": "Fratelli Borletti baute die Maschine, Marco Zanuso gab ihr die Form. 1956 erhielt sie den Designpreis Compasso d'Oro."
+        },
+        "kilder": [
+          "adi-borletti-1102"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Pyntesting lages med mønsterskiver. Nålen kan stå til venstre, i midten eller til høyre.",
+          "da": "Pyntesting laves med mønsterskiver. Nålen kan stå til venstre, i midten eller til højre.",
+          "sv": "Dekorstygn görs med mönsterskivor. Nålen kan stå till vänster, i mitten eller till höger.",
+          "en": "Decorative stitches use pattern discs. The needle can sit left, centre or right.",
+          "de": "Zierstiche entstehen mit Musterscheiben. Die Nadel kann links, mittig oder rechts stehen."
+        },
+        "kilder": [
+          "ssf-borletti-1102"
+        ]
+      }
+    ]
+  }
+}

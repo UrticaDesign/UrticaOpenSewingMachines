@@ -1,0 +1,178 @@
+{
+  "id": "veritas-8014",
+  "merke": "Veritas",
+  "modell": "8014",
+  "klasse": "8014",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Wittenberge",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-veritas-8014"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Wittenberge, Tyskland",
+        "da": "Wittenberge, Tyskland",
+        "sv": "Wittenberge, Tyskland",
+        "en": "Wittenberge, Germany",
+        "de": "Wittenberge, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-veritas-8014"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Stingene er ikke bekreftet",
+        "da": "Stingene er ikke bekræftet",
+        "sv": "Stygnen är inte bekräftade",
+        "en": "The stitches are not confirmed",
+        "de": "Die Stiche sind nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor. Plasseringen er ikke bekreftet.",
+        "da": "Elektrisk motor. Placeringen er ikke bekræftet.",
+        "sv": "Elektrisk motor. Placeringen är inte bekräftad.",
+        "en": "Electric motor. Its position is not confirmed.",
+        "de": "Elektromotor. Seine Lage ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-veritas-8014"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Østtysk maskin fra den store fabrikken i Wittenberge.",
+    "da": "Østtysk maskine fra den store fabrik i Wittenberge.",
+    "sv": "Östtysk maskin från den stora fabriken i Wittenberge.",
+    "en": "East German machine from the large factory in Wittenberge.",
+    "de": "Ostdeutsche Maschine aus dem großen Werk in Wittenberge."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "8014 ble laget av det statseide symaskinverket i Wittenberge i DDR.",
+          "da": "8014 blev lavet af det statsejede symaskineværk i Wittenberge i DDR.",
+          "sv": "8014 tillverkades av det statsägda symaskinsverket i Wittenberge i DDR.",
+          "en": "The 8014 was made by the state-owned sewing machine works at Wittenberge in East Germany.",
+          "de": "Die 8014 wurde vom volkseigenen Nähmaschinenwerk in Wittenberge in der DDR gebaut."
+        },
+        "kilder": [
+          "museum-veritas-8014"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Lite er skrevet ned om akkurat denne modellen, så flere opplysninger er velkomne.",
+          "da": "Der er kun skrevet lidt ned om netop denne model, så flere oplysninger er velkomne.",
+          "sv": "Det finns inte mycket nedskrivet om just den här modellen, så fler uppgifter är välkomna.",
+          "en": "Little is written down about this particular model, so more information is welcome.",
+          "de": "Über genau dieses Modell ist wenig aufgeschrieben, weitere Angaben sind willkommen."
+        },
+        "kilder": [
+          "museum-veritas-8014"
+        ]
+      }
+    ]
+  }
+}

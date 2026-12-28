@@ -1,0 +1,194 @@
+{
+  "id": "singer-404",
+  "merke": "Singer",
+  "modell": "404",
+  "klasse": "404",
+  "undermerker": [],
+  "aar_fra": 1958,
+  "aar_til": 1963,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Anderson, South Carolina",
+      "region": "",
+      "land": "USA",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "singer-401"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "ovenfra",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1958–1963",
+        "da": "1958–1963",
+        "sv": "1958–1963",
+        "en": "1958–1963",
+        "de": "1958–1963"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-singer-400"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Anderson, South Carolina, USA",
+        "da": "Anderson, South Carolina, USA",
+        "sv": "Anderson, South Carolina, USA",
+        "en": "Anderson, South Carolina, USA",
+        "de": "Anderson, South Carolina, USA"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-singer-400",
+        "singer-404-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor",
+        "da": "Indbygget motor",
+        "sv": "Inbyggd motor",
+        "en": "Built-in motor",
+        "de": "Eingebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-singer-400"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i en kapsel som kan tas ut",
+        "da": "Rund spole i en kapsel, der kan tages ud",
+        "sv": "Rund spole i en kapsel som kan tas ut",
+        "en": "Round bobbin in a case that comes out",
+        "de": "Rundspule in einer herausnehmbaren Kapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-404-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-singer-400",
+        "singer-404-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-404-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Mange er laget for 110–120 V og må aldri rett i 230 V.",
+        "da": "Spændingen står på motorens mærkeplade. Mange er lavet til 110–120 V og må aldrig sluttes direkte til 230 V.",
+        "sv": "Spänningen står på motorns märkplåt. Många är gjorda för 110–120 V och får aldrig anslutas direkt till 230 V.",
+        "en": "The voltage is on the motor's rating plate. Many are made for 110–120 V and must never be plugged straight into 230 V.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Viele sind für 110–120 V gebaut und dürfen nie direkt an 230 V."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-404-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Rettsømsmaskin med skrå nål.",
+    "da": "Ligesømsmaskine med skrå nål.",
+    "sv": "Raksömsmaskin med sned nål.",
+    "en": "Straight stitch machine with a slanted needle.",
+    "de": "Geradstichmaschine mit schräger Nadel."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "404 ble laget fra 1958 til 1963 og er rettsømsutgaven av 400-serien.",
+          "da": "404 blev lavet fra 1958 til 1963 og er ligesømsudgaven i 400-serien.",
+          "sv": "404 tillverkades från 1958 till 1963 och är raksömsutförandet i 400-serien.",
+          "en": "The 404 was made from 1958 to 1963 and is the straight stitch version in the 400 series.",
+          "de": "Die 404 wurde von 1958 bis 1963 gebaut und ist die Geradstichausführung der 400er Serie."
+        },
+        "kilder": [
+          "ismacs-singer-400"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Nålplaten kan heves når du skal stoppe eller sy på frihånd.",
+          "da": "Nålepladen kan hæves, når du skal stoppe eller sy på frihånd.",
+          "sv": "Stygnplåten kan höjas när du ska stoppa eller sy på frihand.",
+          "en": "The needle plate can be raised for darning and free-motion sewing.",
+          "de": "Die Stichplatte lässt sich zum Stopfen oder Freihandnähen anheben."
+        },
+        "kilder": [
+          "ismacs-singer-400"
+        ]
+      }
+    ]
+  }
+}

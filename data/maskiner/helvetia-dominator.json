@@ -1,0 +1,198 @@
+{
+  "id": "helvetia-dominator",
+  "merke": "Helvetia",
+  "modell": "Dominator",
+  "klasse": "Dominator",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": 1961,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Luzern",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "helvetia-friarm"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Laget til 1961. Startåret er ikke bekreftet.",
+        "da": "Lavet til 1961. Startåret er ikke bekræftet.",
+        "sv": "Tillverkad till 1961. Startåret är inte bekräftat.",
+        "en": "Made until 1961. The first year is not confirmed.",
+        "de": "Bis 1961 gebaut. Das Anfangsjahr ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-helvetia"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Luzern, Sveits",
+        "da": "Luzern, Schweiz",
+        "sv": "Luzern, Schweiz",
+        "en": "Luzern, Switzerland",
+        "de": "Luzern, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-helvetia"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-helvetia"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor",
+        "da": "Indbygget motor",
+        "sv": "Inbyggd motor",
+        "en": "Built-in motor",
+        "de": "Eingebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-helvetia"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm med bord som skyves på",
+        "da": "Friarm med bord, der skydes på",
+        "sv": "Friarm med bord som skjuts på",
+        "en": "Free arm with a table that slides on",
+        "de": "Freiarm mit aufschiebbarem Tisch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-helvetia"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Sveitsisk friarmsmaskin med zigzagsøm.",
+    "da": "Schweizisk friarmsmaskine med zigzagsøm.",
+    "sv": "Schweizisk friarmsmaskin med sicksacksöm.",
+    "en": "Swiss free-arm machine with zigzag.",
+    "de": "Schweizer Freiarmmaschine mit Zickzack."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Dominator var blant de siste modellene fra Helvetia. Den ble laget til 1961, og da gikk firmaet konkurs.",
+          "da": "Dominator var blandt de sidste modeller fra Helvetia. Den blev lavet til 1961, og så gik firmaet konkurs.",
+          "sv": "Dominator var bland de sista modellerna från Helvetia. Den tillverkades till 1961, då företaget gick i konkurs.",
+          "en": "The Dominator was among Helvetia's last models. It was made until 1961, when the company went bankrupt.",
+          "de": "Die Dominator gehörte zu den letzten Helvetia-Modellen. Sie wurde bis 1961 gebaut, dann ging die Firma in Konkurs."
+        },
+        "kilder": [
+          "nmv-helvetia"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Et bord skyves på friarmen når du trenger større flate.",
+          "da": "Et bord skydes på friarmen, når du har brug for en større flade.",
+          "sv": "Ett bord skjuts på friarmen när du behöver en större yta.",
+          "en": "A table slides onto the free arm when you need a larger surface.",
+          "de": "Ein Tisch wird auf den Freiarm geschoben, wenn mehr Fläche nötig ist."
+        },
+        "kilder": [
+          "nmv-helvetia"
+        ]
+      }
+    ]
+  }
+}

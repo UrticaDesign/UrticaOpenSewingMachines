@@ -1,0 +1,222 @@
+{
+  "id": "pfaff-92",
+  "merke": "Pfaff",
+  "modell": "92",
+  "klasse": "92",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Karlsruhe-Durlach",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "pfaff-74",
+    "pfaff-96-97"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor",
+    "treadle"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-92-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Karlsruhe-Durlach, Tyskland",
+        "da": "Karlsruhe-Durlach, Tyskland",
+        "sv": "Karlsruhe-Durlach, Tyskland",
+        "en": "Karlsruhe-Durlach, Germany",
+        "de": "Karlsruhe-Durlach, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-92-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og nyttesting",
+        "da": "Ligesøm, zigzagsøm og nyttesting",
+        "sv": "Raksöm, sicksacksöm och nyttostygn",
+        "en": "Straight stitch, zigzag and utility stitches",
+        "de": "Geradstich, Zickzack und Nutzstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-92-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor med fotpedal, eller tråkking",
+        "da": "Motor med fodpedal eller trædedrift",
+        "sv": "Motor med fotpedal, eller trampdrift",
+        "en": "Motor with foot control, or treadle",
+        "de": "Motor mit Fußanlasser oder Tretantrieb"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-92-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper på tvers",
+        "da": "Roterende griber på tværs",
+        "sv": "Roterande gripare på tvären",
+        "en": "Rotary hook, set crosswise",
+        "de": "Quer liegender Umlaufgreifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-92-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i spolekapsel",
+        "da": "Rund spole i spolekapsel",
+        "sv": "Rund spole i spolkapsel",
+        "en": "Round bobbin in a bobbin case",
+        "de": "Rundspule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-92-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130 R (130/705 H)",
+        "da": "130 R (130/705 H)",
+        "sv": "130 R (130/705 H)",
+        "en": "130 R (130/705 H)",
+        "de": "130 R (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-92-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-92-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-92-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Maskin med nyttesting for elastiske stoffer.",
+    "da": "Maskine med nyttesting til elastiske stoffer.",
+    "sv": "Maskin med nyttostygn för elastiska tyger.",
+    "en": "Machine with utility stitches for stretch fabrics.",
+    "de": "Maschine mit Nutzstichen für elastische Stoffe."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "92 ble laget i Karlsruhe-Durlach og er beregnet på både faste og elastiske stoffer.",
+          "da": "92 blev lavet i Karlsruhe-Durlach og er beregnet til både faste og elastiske stoffer.",
+          "sv": "92 tillverkades i Karlsruhe-Durlach och är avsedd för både fasta och elastiska tyger.",
+          "en": "The 92 was made in Karlsruhe-Durlach and is meant for both firm and stretch fabrics.",
+          "de": "Die 92 wurde in Karlsruhe-Durlach gebaut und ist für feste und elastische Stoffe gedacht."
+        },
+        "kilder": [
+          "pfaff-92-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Sømmene følger med når stoffet strekkes. Transportøren kan senkes for stopping og brodering.",
+          "da": "Sømmene følger med, når stoffet strækkes. Transportøren kan sænkes til stopning og broderi.",
+          "sv": "Sömmarna följer med när tyget sträcks. Mataren kan sänkas för stoppning och broderi.",
+          "en": "The seams give when the fabric stretches. The feed dogs can be lowered for darning and embroidery.",
+          "de": "Die Nähte dehnen sich mit dem Stoff. Zum Stopfen und Sticken lässt sich der Transporteur versenken."
+        },
+        "kilder": [
+          "pfaff-92-manual"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "id": "haid-neu-minerva",
+  "merke": "Haid & Neu",
+  "modell": "Minerva",
+  "klasse": "Minerva",
+  "undermerker": [],
+  "aar_fra": 1927,
+  "aar_til": null,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Karlsruhe",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "svingskyttel",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Kjent eksemplar fra 1927",
+        "da": "Kendt eksemplar fra 1927",
+        "sv": "Känt exemplar från 1927",
+        "en": "Known example from 1927",
+        "de": "Bekanntes Exemplar von 1927"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Karlsruhe, Tyskland",
+        "da": "Karlsruhe, Tyskland",
+        "sv": "Karlsruhe, Tyskland",
+        "en": "Karlsruhe, Germany",
+        "de": "Karlsruhe, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, også bakover",
+        "da": "Ligesøm, også baglæns",
+        "sv": "Raksöm, även bakåt",
+        "en": "Straight stitch, also in reverse",
+        "de": "Geradstich, auch rückwärts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkkemaskin",
+        "da": "Trædemaskine",
+        "sv": "Trampmaskin",
+        "en": "Treadle",
+        "de": "Tretmaschine"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Svingende skyttel",
+        "da": "Svingskytte",
+        "sv": "Svängskyttel",
+        "en": "Vibrating shuttle",
+        "de": "Schwingschiffchen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Lang spole i skyttel",
+        "da": "Lang spole i skytte",
+        "sv": "Lång spole i skyttel",
+        "en": "Long bobbin in a shuttle",
+        "de": "Langspule im Schiffchen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130/705 H (15x1)",
+        "da": "130/705 H (15x1)",
+        "sv": "130/705 H (15x1)",
+        "en": "130/705 H (15x1)",
+        "de": "130/705 H (15x1)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Tråkkemaskin med skyttel og lang spole.",
+    "da": "Trædemaskine med skytte og lang spole.",
+    "sv": "Trampmaskin med skyttel och lång spole.",
+    "en": "Treadle machine with a shuttle and long bobbin.",
+    "de": "Tretmaschine mit Schiffchen und Langspule."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Minerva ble laget av Haid & Neu i Karlsruhe. Et kjent eksemplar er fra 1927.",
+          "da": "Minerva blev lavet af Haid & Neu i Karlsruhe. Et kendt eksemplar er fra 1927.",
+          "sv": "Minerva tillverkades av Haid & Neu i Karlsruhe. Ett känt exemplar är från 1927.",
+          "en": "The Minerva was made by Haid & Neu in Karlsruhe. One known example is from 1927.",
+          "de": "Die Minerva wurde von Haid & Neu in Karlsruhe gebaut. Ein bekanntes Exemplar stammt von 1927."
+        },
+        "kilder": [
+          "nmv-haid-neu"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den er av den eldre typen med skyttel, men kan likevel sy bakover.",
+          "da": "Den er af den ældre type med skytte, men kan alligevel sy baglæns.",
+          "sv": "Den är av den äldre typen med skyttel men kan ändå sy bakåt.",
+          "en": "It is the older shuttle type, yet it can sew in reverse.",
+          "de": "Sie ist vom älteren Schiffchentyp, kann aber trotzdem rückwärts nähen."
+        },
+        "kilder": [
+          "nmv-haid-neu"
+        ]
+      }
+    ]
+  }
+}

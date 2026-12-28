@@ -1,0 +1,219 @@
+{
+  "id": "wards-urr-260",
+  "merke": "Montgomery Ward",
+  "modell": "URR 260",
+  "klasse": "URR 260",
+  "undermerker": [
+    "Signature"
+  ],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "",
+      "region": "",
+      "land": "Japan",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "universal-knb"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "fotpedal",
+    "knespak"
+  ],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wards-urr-260-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Fabrikken er ikke bekreftet. Maskinen er laget i Japan.",
+        "da": "Fabrikken er ikke bekræftet. Maskinen er lavet i Japan.",
+        "sv": "Fabriken är inte bekräftad. Maskinen är tillverkad i Japan.",
+        "en": "The factory is not confirmed. The machine was made in Japan.",
+        "de": "Das Werk ist nicht bestätigt. Die Maschine wurde in Japan gebaut."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wards-urr-260-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wards-urr-260-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Løst spolehus med rund spole",
+        "da": "Løst spolehus med rund spole",
+        "sv": "Löst spolhus med rund spole",
+        "en": "Removable bobbin case with a round bobbin",
+        "de": "Lose Spulenkapsel mit Rundspule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wards-urr-260-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1, samme mål som 130/705 H",
+        "da": "15x1, samme mål som 130/705 H",
+        "sv": "15x1, samma mått som 130/705 H",
+        "en": "15x1, same size as 130/705 H",
+        "de": "15x1, gleiche Maße wie 130/705 H"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wards-urr-260-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right",
+        "de": "Flache Seite nach rechts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wards-urr-260-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal på bærbar maskin, knespak i møbel",
+        "da": "Fodpedal på bærbar maskine, knæarm i møbel",
+        "sv": "Fotpedal på bärbar maskin, knäspak i möbel",
+        "en": "Foot control on the portable, knee control in a cabinet",
+        "de": "Fußanlasser bei der tragbaren Maschine, Kniehebel im Möbel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wards-urr-260-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor. Hvor den sitter, er ikke bekreftet.",
+        "da": "Elektrisk motor. Hvor den sidder, er ikke bekræftet.",
+        "sv": "Elektrisk motor. Var den sitter är inte bekräftat.",
+        "en": "Electric motor. Where it sits is not confirmed.",
+        "de": "Elektromotor. Wo er sitzt, ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wards-urr-260-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Japansk zigzagmaskin solgt av et amerikansk postordrefirma.",
+    "da": "Japansk zigzagmaskine solgt af et amerikansk postordrefirma.",
+    "sv": "Japansk sicksackmaskin såld av ett amerikanskt postorderföretag.",
+    "en": "Japanese zigzag machine sold by an American mail-order company.",
+    "de": "Japanische Zickzackmaschine, verkauft von einem amerikanischen Versandhaus."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Montgomery Ward var en amerikansk butikkjede og laget ikke maskinen selv. Den kom fra Japan og ble solgt under flere navn.",
+          "da": "Montgomery Ward var en amerikansk butikskæde og lavede ikke maskinen selv. Den kom fra Japan og blev solgt under flere navne.",
+          "sv": "Montgomery Ward var en amerikansk butikskedja och tillverkade inte maskinen själv. Den kom från Japan och såldes under flera namn.",
+          "en": "Montgomery Ward was an American retailer and did not make the machine itself. It came from Japan and was sold under several names.",
+          "de": "Montgomery Ward war ein amerikanischer Händler und baute die Maschine nicht selbst. Sie kam aus Japan und wurde unter mehreren Namen verkauft."
+        },
+        "kilder": [
+          "wards-urr-260-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den fantes med fotpedal i koffert eller med knespak i et møbel.",
+          "da": "Den fås med fodpedal i kuffert eller med knæarm i et møbel.",
+          "sv": "Den fanns med fotpedal i väska eller med knäspak i en möbel.",
+          "en": "It came with a foot control in a case or a knee control in a cabinet.",
+          "de": "Es gab sie mit Fußanlasser im Koffer oder mit Kniehebel im Möbel."
+        },
+        "kilder": [
+          "wards-urr-260-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "En knapp for knapphull gjør begge sidene uten at du snur stoffet.",
+          "da": "En knap til knaphuller laver begge sider, uden at du vender stoffet.",
+          "sv": "Ett vred för knapphål gör båda sidorna utan att du vänder tyget.",
+          "en": "A buttonhole knob makes both sides without turning the fabric.",
+          "de": "Ein Knopf für Knopflöcher näht beide Seiten, ohne dass du den Stoff drehst."
+        },
+        "kilder": [
+          "wards-urr-260-manual"
+        ]
+      }
+    ]
+  }
+}

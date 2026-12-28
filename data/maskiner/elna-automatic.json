@@ -1,0 +1,236 @@
+{
+  "id": "elna-automatic",
+  "merke": "Elna",
+  "modell": "Automatic og ST",
+  "klasse": "Automatic",
+  "undermerker": [
+    "ST"
+  ],
+  "aar_fra": 1959,
+  "aar_til": 1973,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Genève",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal",
+    "knespak"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ovenfra",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1959–1964. Star-utgaven fra 1964 til omtrent 1973",
+        "da": "1959–1964. Star-udgaven fra 1964 til omkring 1973",
+        "sv": "1959–1964. Star-utförandet från 1964 till omkring 1973",
+        "en": "1959–1964. The Star version from 1964 to about 1973",
+        "de": "1959–1964. Star-Ausführung von 1964 bis etwa 1973"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-automatic"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Genève, Sveits",
+        "da": "Genève, Schweiz",
+        "sv": "Genève, Schweiz",
+        "en": "Genève, Switzerland",
+        "de": "Genf, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-elna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting med mønsterskiver",
+        "da": "Ligesøm, zigzagsøm og pyntesting med mønsterskiver",
+        "sv": "Raksöm, sicksacksöm och dekorstygn med mönsterskivor",
+        "en": "Straight stitch, zigzag and decorative stitches with pattern discs",
+        "de": "Geradstich, Zickzack und Zierstiche mit Musterscheiben"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-automatic"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor",
+        "de": "Elektromotor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal eller knespak til 1964, deretter fotpedal",
+        "da": "Fodpedal eller knæarm til 1964, derefter fodpedal",
+        "sv": "Fotpedal eller knäspak till 1964, därefter fotpedal",
+        "en": "Foot control or knee lever until 1964, then foot control",
+        "de": "Fußpedal oder Kniehebel bis 1964, danach Fußpedal"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-automatic"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm. Det finnes også en flat utgave, Plana.",
+        "da": "Friarm. Der findes også en flad udgave, Plana.",
+        "sv": "Friarm. Det finns också ett plant utförande, Plana.",
+        "en": "Free arm. There is also a flat version, Plana.",
+        "de": "Freiarm. Es gibt auch eine flache Ausführung, Plana."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen legges rett i griperen",
+        "da": "Spolen lægges direkte i griberen",
+        "sv": "Spolen läggs direkt i griparen",
+        "en": "The bobbin goes straight into the hook",
+        "de": "Die Spule wird direkt in den Greifer gelegt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot spolen",
+        "da": "Flad side mod spolen",
+        "sv": "Platt sida mot spolen",
+        "en": "Flat side towards the bobbin",
+        "de": "Flache Seite zur Spule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på merkeplaten. Sammenlign med strømnettet.",
+        "da": "Spændingen står på mærkepladen. Sammenlign med elnettet.",
+        "sv": "Spänningen står på märkplåten. Jämför med elnätet.",
+        "en": "The voltage is on the rating plate. Compare it with the mains.",
+        "de": "Die Spannung steht auf dem Typenschild. Vergleiche sie mit dem Stromnetz."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Elna med fem løse mønsterskiver og knapp som skyver skiven ut.",
+    "da": "Elna med fem løse mønsterskiver og knap, der skubber skiven ud.",
+    "sv": "Elna med fem lösa mönsterskivor och en knapp som skjuter ut skivan.",
+    "en": "Elna with five loose pattern discs and a button that pushes the disc out.",
+    "de": "Elna mit fünf losen Musterscheiben und einem Knopf, der die Scheibe auswirft."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Automatic kom i 1959 i beige og ble grå i 1963. Fra 1964 hørte den til Star-serien og fikk senere navnet ST.",
+          "da": "Automatic kom i 1959 i beige og blev grå i 1963. Fra 1964 hørte den til Star-serien og fik senere navnet ST.",
+          "sv": "Automatic kom 1959 i beige och blev grå 1963. Från 1964 hörde den till Star-serien och fick senare namnet ST.",
+          "en": "The Automatic arrived in beige in 1959 and turned grey in 1963. From 1964 it belonged to the Star series and was later named the ST.",
+          "de": "Die Automatic kam 1959 in Beige und wurde 1963 grau. Ab 1964 gehörte sie zur Star-Serie und hieß später ST."
+        },
+        "kilder": [
+          "ismacs-elna-automatic"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Med de første fulgte fem mønsterskiver. Star-utgaven har sju sting innebygd og tar seks skiver i tillegg.",
+          "da": "Med de første fulgte fem mønsterskiver. Star-udgaven har syv indbyggede sting og tager desuden seks skiver.",
+          "sv": "Med de första följde fem mönsterskivor. Star-utförandet har sju inbyggda stygn och tar dessutom sex skivor.",
+          "en": "The first ones came with five pattern discs. The Star version has seven built-in stitches and also takes six discs.",
+          "de": "Den ersten lagen fünf Musterscheiben bei. Die Star-Ausführung hat sieben eingebaute Stiche und nimmt dazu sechs Scheiben."
+        },
+        "kilder": [
+          "ismacs-elna-automatic"
+        ]
+      }
+    ]
+  }
+}

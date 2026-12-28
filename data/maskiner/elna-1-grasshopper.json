@@ -23,7 +23,7 @@
     }
   ],
   "samme_plattform_som": [],
-  "klon_av": "",
+  "konstruksjon_fra": "",
   "produksjonstall": [],
   "prisutvikling": [],
   "stingtype": [
@@ -56,14 +56,16 @@
         "no": "1940–1952",
         "da": "1940–1952",
         "sv": "1940–1952",
-        "en": "1940–1952"
+        "en": "1940–1952",
+        "de": "1940–1952"
       },
       "nivaa": "kildebelagt_utkast",
       "kildemerknad": {
         "no": "Én kilde deler produksjonen i tre serier (1940–46, 1946–49 og 1949–52).",
         "da": "Én kilde deler produktionen i tre serier (1940–46, 1946–49 og 1949–52).",
         "sv": "En källa delar in tillverkningen i tre serier (1940–46, 1946–49 och 1949–52).",
-        "en": "One source divides production into three series (1940–46, 1946–49 and 1949–52)."
+        "en": "One source divides production into three series (1940–46, 1946–49 and 1949–52).",
+        "de": "Eine Quelle teilt die Produktion in drei Serien (1940–46, 1946–49 und 1949–52)."
       },
       "kilder": [
         "ismacs-elna-1",
@@ -75,7 +77,8 @@
         "no": "Tavaro S.A., Genève, Sveits",
         "da": "Tavaro S.A., Genève, Schweiz",
         "sv": "Tavaro S.A., Genève, Schweiz",
-        "en": "Tavaro S.A., Geneva, Switzerland"
+        "en": "Tavaro S.A., Geneva, Switzerland",
+        "de": "Tavaro S.A., Genf, Schweiz"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -88,7 +91,8 @@
         "no": "Rettsøm",
         "da": "Ligesøm",
         "sv": "Raksöm",
-        "en": "Straight stitch"
+        "en": "Straight stitch",
+        "de": "Geradstich"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -100,7 +104,8 @@
         "no": "Innebygd motor",
         "da": "Indbygget motor",
         "sv": "Inbyggd motor",
-        "en": "Built-in motor"
+        "en": "Built-in motor",
+        "de": "Eingebauter Motor"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -114,7 +119,8 @@
         "no": "Knespak",
         "da": "Knæarm",
         "sv": "Knäspak",
-        "en": "Knee lever"
+        "en": "Knee lever",
+        "de": "Kniehebel"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -127,7 +133,8 @@
         "no": "Friarm",
         "da": "Friarm",
         "sv": "Friarm",
-        "en": "Free arm"
+        "en": "Free arm",
+        "de": "Freiarm"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -140,7 +147,8 @@
         "no": "Støpt aluminiumslegering",
         "da": "Støbt aluminiumslegering",
         "sv": "Gjuten aluminiumlegering",
-        "en": "Die-cast aluminium alloy"
+        "en": "Die-cast aluminium alloy",
+        "de": "Aluminiumguss"
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -150,7 +158,8 @@
         "no": "Horisontal roterende griper",
         "da": "Vandret roterende griber",
         "sv": "Horisontell roterande gripare",
-        "en": "Horizontal rotary hook"
+        "en": "Horizontal rotary hook",
+        "de": "Horizontaler Umlaufgreifer"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -162,14 +171,16 @@
         "no": "Elna-spole som legges ned ovenfra",
         "da": "Elna-spole, som lægges ned ovenfra",
         "sv": "Elna-spole som läggs ner uppifrån",
-        "en": "Elna bobbin, dropped in from above"
+        "en": "Elna bobbin, dropped in from above",
+        "de": "Elna-Spule, von oben eingelegt"
       },
       "nivaa": "kildebelagt_utkast",
       "merknad": {
         "no": "Ikke bytt med spoler fra klasse 15 eller 66 uten å ha kontrollert målene.",
         "da": "Skift ikke til spoler fra klasse 15 eller 66 uden at have kontrolleret målene.",
         "sv": "Byt inte till spolar från klass 15 eller 66 utan att ha kontrollerat måtten.",
-        "en": "Do not substitute class 15 or 66 bobbins without checking the dimensions."
+        "en": "Do not substitute class 15 or 66 bobbins without checking the dimensions.",
+        "de": "Nicht gegen Spulen der Klasse 15 oder 66 tauschen, ohne die Maße zu prüfen."
       },
       "kilder": [
         "needlebar-elna",
@@ -181,7 +192,8 @@
         "no": "15x1 (130/705 H)",
         "da": "15x1 (130/705 H)",
         "sv": "15x1 (130/705 H)",
-        "en": "15x1 (130/705 H)"
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -194,14 +206,16 @@
         "no": "Flat side til venstre",
         "da": "Flad side mod venstre",
         "sv": "Platt sida åt vänster",
-        "en": "Flat side to the left"
+        "en": "Flat side to the left",
+        "de": "Flache Seite nach links"
       },
       "nivaa": "kildebelagt_utkast",
       "merknad": {
         "no": "Den nyere Elna Supermatic har flat side bakover.",
         "da": "Den nyere Elna Supermatic har flad side bagud.",
         "sv": "Den nyare Elna Supermatic har platt sida bakåt.",
-        "en": "The later Elna Supermatic has the flat side to the back."
+        "en": "The later Elna Supermatic has the flat side to the back.",
+        "de": "Bei der neueren Elna Supermatic zeigt die flache Seite nach hinten."
       },
       "kilder": [
         "elna-1-manual-es"
@@ -212,7 +226,8 @@
         "no": "Varierer. Les av merkeplaten på din maskin.",
         "da": "Varierer. Aflæs mærkepladen på din maskine.",
         "sv": "Varierar. Läs av märkplåten på din maskin.",
-        "en": "Varies. Read the rating plate on your machine."
+        "en": "Varies. Read the rating plate on your machine.",
+        "de": "Unterschiedlich. Lies das Typenschild deiner Maschine."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -225,7 +240,8 @@
         "no": "Ramón Casas Robert",
         "da": "Ramón Casas Robert",
         "sv": "Ramón Casas Robert",
-        "en": "Ramón Casas Robert"
+        "en": "Ramón Casas Robert",
+        "de": "Ramón Casas Robert"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -237,7 +253,8 @@
     "no": "Liten grønn maskin med friarm og en metallkoffert som blir sybord.",
     "da": "Lille grøn maskine med friarm og en metalkuffert, der bliver til sybord.",
     "sv": "Liten grön maskin med friarm och en metallväska som blir sybord.",
-    "en": "Small green machine with a free arm and a metal case that turns into a sewing table."
+    "en": "Small green machine with a free arm and a metal case that turns into a sewing table.",
+    "de": "Kleine grüne Maschine mit Freiarm und einem Metallkoffer, der zum Nähtisch wird."
   },
   "omtale": {
     "historie": [
@@ -246,7 +263,8 @@
           "no": "Ideen kom i 1933. Den spanske ingeniøren Ramón Casas Robert la merke til at mange spesialmaskiner i industrien hadde en smal, rund arm. Han ville lage noe lignende til hjemmet, og skal ha hatt en prototype klar i 1934.",
           "da": "Ideen kom i 1933. Den spanske ingeniør Ramón Casas Robert lagde mærke til, at mange specialmaskiner i industrien havde en smal, rund arm. Han ville lave noget lignende til hjemmet og skal have haft en prototype klar i 1934.",
           "sv": "Idén kom 1933. Den spanske ingenjören Ramón Casas Robert lade märke till att många specialmaskiner i industrin hade en smal, rund arm. Han ville göra något liknande för hemmet och ska ha haft en prototyp klar 1934.",
-          "en": "The idea came in 1933. The Spanish engineer Ramón Casas Robert noticed that many special industrial machines had a narrow, round arm. He wanted something similar for the home, and is thought to have had a prototype ready in 1934."
+          "en": "The idea came in 1933. The Spanish engineer Ramón Casas Robert noticed that many special industrial machines had a narrow, round arm. He wanted something similar for the home, and is thought to have had a prototype ready in 1934.",
+          "de": "Die Idee kam 1933. Der spanische Ingenieur Ramón Casas Robert bemerkte, dass viele Spezialmaschinen der Industrie einen schmalen, runden Arm hatten. Er wollte etwas Ähnliches für zu Hause und soll 1934 einen Prototyp fertig gehabt haben."
         },
         "kilder": [
           "needlebar-elna"
@@ -257,7 +275,8 @@
           "no": "Den spanske borgerkrigen førte ham til Sveits. Der startet han og noen forretningsmenn firmaet Electrina, som maskinen har navnet sitt fra. Firmaet Tavaro i Genève overtok rettighetene og produserte maskinen. Tavaro laget fra før presise tidsmekanismer for våpenindustrien.",
           "da": "Den spanske borgerkrig førte ham til Schweiz. Der startede han og nogle forretningsmænd firmaet Electrina, som maskinen har sit navn fra. Firmaet Tavaro i Genève overtog rettighederne og producerede maskinen. Tavaro lavede i forvejen præcise tidsmekanismer til våbenindustrien.",
           "sv": "Det spanska inbördeskriget förde honom till Schweiz. Där startade han och några affärsmän företaget Electrina, som maskinen har fått sitt namn från. Företaget Tavaro i Genève tog över rättigheterna och tillverkade maskinen. Tavaro gjorde sedan tidigare exakta tidmekanismer för vapenindustrin.",
-          "en": "The Spanish Civil War took him to Switzerland. There he and some businessmen founded the company Electrina, which gave the machine its name. The company Tavaro in Geneva took over the rights and produced the machine. Tavaro already made precise timing mechanisms for the arms industry."
+          "en": "The Spanish Civil War took him to Switzerland. There he and some businessmen founded the company Electrina, which gave the machine its name. The company Tavaro in Geneva took over the rights and produced the machine. Tavaro already made precise timing mechanisms for the arms industry.",
+          "de": "Der Spanische Bürgerkrieg führte ihn in die Schweiz. Dort gründete er mit einigen Geschäftsleuten die Firma Electrina, von der die Maschine ihren Namen hat. Die Firma Tavaro in Genf übernahm die Rechte und baute die Maschine. Tavaro stellte zuvor präzise Zeitmechanismen für die Rüstungsindustrie her."
         },
         "kilder": [
           "needlebar-elna"
@@ -268,7 +287,8 @@
           "no": "De første maskinene ble solgt i Sveits i 1940. På grunn av krigen startet ikke eksporten før i 1948. Produksjonen tok slutt i 1952, da Elna Supermatic kom.",
           "da": "De første maskiner blev solgt i Schweiz i 1940. På grund af krigen begyndte eksporten først i 1948. Produktionen sluttede i 1952, da Elna Supermatic kom.",
           "sv": "De första maskinerna såldes i Schweiz 1940. På grund av kriget började exporten först 1948. Tillverkningen upphörde 1952, då Elna Supermatic kom.",
-          "en": "The first machines were sold in Switzerland in 1940. Because of the war, export did not start until 1948. Production ended in 1952, when the Elna Supermatic arrived."
+          "en": "The first machines were sold in Switzerland in 1940. Because of the war, export did not start until 1948. Production ended in 1952, when the Elna Supermatic arrived.",
+          "de": "Die ersten Maschinen wurden 1940 in der Schweiz verkauft. Wegen des Krieges begann der Export erst 1948. Die Produktion endete 1952, als die Elna Supermatic kam."
         },
         "kilder": [
           "needlebar-elna"
@@ -281,7 +301,8 @@
           "no": "Den regnes som den første moderne symaskinen for hjemmet med friarm.",
           "da": "Den regnes for den første moderne symaskine til hjemmet med friarm.",
           "sv": "Den räknas som den första moderna symaskinen för hemmet med friarm.",
-          "en": "It is regarded as the first modern household sewing machine with a free arm."
+          "en": "It is regarded as the first modern household sewing machine with a free arm.",
+          "de": "Sie gilt als erste moderne Haushaltsnähmaschine mit Freiarm."
         },
         "kilder": [
           "needlebar-elna"
@@ -292,7 +313,8 @@
           "no": "Kofferten kan brettes ut rundt armen og blir et sybord. Motor og lys er bygd inn, og lette metaller gjør den enkel å flytte.",
           "da": "Kufferten kan foldes ud rundt om armen og bliver til et sybord. Motor og lys er indbygget, og lette metaller gør den nem at flytte.",
           "sv": "Väskan kan vikas ut runt armen och blir ett sybord. Motor och belysning är inbyggda, och lätta metaller gör den enkel att flytta.",
-          "en": "The case folds out around the arm and becomes a sewing table. Motor and light are built in, and light metals make it easy to move."
+          "en": "The case folds out around the arm and becomes a sewing table. Motor and light are built in, and light metals make it easy to move.",
+          "de": "Der Koffer lässt sich um den Arm ausklappen und wird zum Nähtisch. Motor und Licht sind eingebaut, und leichte Metalle machen sie gut tragbar."
         },
         "kilder": [
           "elna-supermatic-manual"
@@ -303,7 +325,8 @@
           "no": "Den er grønn, i en tid da symaskiner flest var svarte med gullpynt.",
           "da": "Den er grøn, i en tid hvor de fleste symaskiner var sorte med guldpynt.",
           "sv": "Den är grön, i en tid då de flesta symaskiner var svarta med gulddekor.",
-          "en": "It is green, at a time when most sewing machines were black with gold decoration."
+          "en": "It is green, at a time when most sewing machines were black with gold decoration.",
+          "de": "Sie ist grün, in einer Zeit, als die meisten Nähmaschinen schwarz mit Golddekor waren."
         },
         "kilder": [
           "needlebar-elna"
@@ -314,7 +337,8 @@
           "no": "Du starter den med kneet. Jo mer du trykker på spaken, desto fortere går den.",
           "da": "Du starter den med knæet. Jo mere du trykker på armen, desto hurtigere går den.",
           "sv": "Du startar den med knät. Ju mer du trycker på spaken, desto fortare går den.",
-          "en": "You start it with your knee. The more you press the lever, the faster it runs."
+          "en": "You start it with your knee. The more you press the lever, the faster it runs.",
+          "de": "Du startest sie mit dem Knie. Je mehr du den Hebel drückst, desto schneller läuft sie."
         },
         "kilder": [
           "elna-1-manual-es"

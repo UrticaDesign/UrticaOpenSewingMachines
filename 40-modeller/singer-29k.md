@@ -29,9 +29,9 @@ sources:
     tittel: "Singer 29-4, bruksanvisning"
     url: "https://archive.org/details/singer-29-4-user-manual-en"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "For sko, lær og tøy. Smal sylinderarm, skyttel som svinger, og tråkke. Nål 29x3 til tøy og 29x4 til lær, med lang rille mot venstre. Foten flytter arbeidet og kan snus."
@@ -40,9 +40,9 @@ sources:
     tittel: "Singer klasse 29"
     url: "https://ismacs.net/singer_sewing_machine_company/model-29-leather-stitching-sewing-machine.html"
     ressurstype: "database"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "29-4 omtrent 1896–1927, 29K1 omtrent 1887–1921 og 29K51 fra 1922. Drives med hånd eller tråkke. Foten mater i alle retninger. Kort eller lang arm."
@@ -59,6 +59,16 @@ Skomakermaskin med lang, smal arm og fot som kan snus.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Klasse 29 ble laget for reparasjon og sying av sko og lær. Den fikk stadig nye utgaver. (450, 148)
+
+
+## Dette er spesielt
+
+Foten flytter arbeidet og kan snus hele veien rundt, så du kan sy i alle retninger. (450, 148)
+
 
 ## Opplysninger
 

@@ -1,0 +1,227 @@
+{
+  "id": "singer-301",
+  "merke": "Singer",
+  "modell": "301 og 301A",
+  "klasse": "301",
+  "undermerker": [
+    "301A"
+  ],
+  "aar_fra": 1951,
+  "aar_til": 1957,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Anderson, South Carolina",
+      "region": "",
+      "land": "USA",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "singer-221-222"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "venstre",
+  "materiale": [
+    "aluminium"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1951–1957",
+        "da": "1951–1957",
+        "sv": "1951–1957",
+        "en": "1951–1957",
+        "de": "1951–1957"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-301",
+        "ssi-anderson"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Anderson, South Carolina, USA",
+        "da": "Anderson, South Carolina, USA",
+        "sv": "Anderson, South Carolina, USA",
+        "en": "Anderson, South Carolina, USA",
+        "de": "Anderson, South Carolina, USA"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-301"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-301-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor med tannhjul, uten rem",
+        "da": "Motor med tandhjul, uden rem",
+        "sv": "Motor med kugghjul, utan rem",
+        "en": "Motor with gears, no belt",
+        "de": "Motor mit Zahnrädern, ohne Riemen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-301",
+        "singer-301-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Samme spole som 221, i spolekapsel",
+        "da": "Samme spole som 221, i spolekapsel",
+        "sv": "Samma spole som 221, i spolkapsel",
+        "en": "Same bobbin as the 221, in a bobbin case",
+        "de": "Gleiche Spule wie bei der 221, in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-301",
+        "singer-301-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-301"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot venstre",
+        "da": "Flad side mod venstre",
+        "sv": "Platt sida åt vänster",
+        "en": "Flat side to the left",
+        "de": "Flache Seite nach links"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-301-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Mange er laget for 110–120 V og må aldri rett i 230 V.",
+        "da": "Spændingen står på motorens mærkeplade. Mange er lavet til 110–120 V og må aldrig sluttes direkte til 230 V.",
+        "sv": "Spänningen står på motorns märkplåt. Många är gjorda för 110–120 V och får aldrig anslutas direkt till 230 V.",
+        "en": "The voltage is on the motor's rating plate. Many are made for 110–120 V and must never be plugged straight into 230 V.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Viele sind für 110–120 V gebaut und dürfen nie direkt an 230 V."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-301-manual"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Aluminium",
+        "da": "Aluminium",
+        "sv": "Aluminium",
+        "en": "Aluminium",
+        "de": "Aluminium"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-301-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Lett maskin i full størrelse med skrå nål.",
+    "da": "Let maskine i fuld størrelse med skrå nål.",
+    "sv": "Lätt maskin i full storlek med sned nål.",
+    "en": "Light full-size machine with a slanted needle.",
+    "de": "Leichte Maschine in voller Größe mit schräger Nadel."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "301 kom i 1951 og ble laget på Singers nye fabrikk i Anderson i Sør-Carolina. Fra 1953 het den 301A.",
+          "da": "301 kom i 1951 og blev lavet på Singers nye fabrik i Anderson i South Carolina. Fra 1953 hed den 301A.",
+          "sv": "301 kom 1951 och tillverkades på Singers nya fabrik i Anderson i South Carolina. Från 1953 hette den 301A.",
+          "en": "The 301 arrived in 1951 and was made at Singer's new factory in Anderson, South Carolina. From 1953 it was called the 301A.",
+          "de": "Die 301 kam 1951 und wurde in Singers neuem Werk in Anderson in South Carolina gebaut. Ab 1953 hieß sie 301A."
+        },
+        "kilder": [
+          "ssi-301",
+          "ssi-anderson"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den var Singers første med skrå nål.",
+          "da": "Den var Singers første med skrå nål.",
+          "sv": "Den var Singers första med sned nål.",
+          "en": "It was Singer's first with a slanted needle.",
+          "de": "Sie war Singers erste mit schräger Nadel."
+        },
+        "kilder": [
+          "ssi-301"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Hodet er i aluminium og veier omtrent 7 kg.",
+          "da": "Hovedet er i aluminium og vejer omkring 7 kg.",
+          "sv": "Huvudet är i aluminium och väger omkring 7 kg.",
+          "en": "The head is aluminium and weighs about 7 kg.",
+          "de": "Das Oberteil ist aus Aluminium und wiegt etwa 7 kg."
+        },
+        "kilder": [
+          "singer-301-manual"
+        ]
+      }
+    ]
+  }
+}

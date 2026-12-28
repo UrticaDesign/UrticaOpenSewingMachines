@@ -1,0 +1,200 @@
+{
+  "id": "pfaff-330",
+  "merke": "Pfaff",
+  "modell": "330",
+  "klasse": "330",
+  "undermerker": [],
+  "aar_fra": 1952,
+  "aar_til": null,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Kaiserslautern",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "pfaff-332"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1952",
+        "da": "1952",
+        "sv": "1952",
+        "en": "1952",
+        "de": "1952"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff",
+        "singer-pfaff-historie"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Kaiserslautern, Tyskland",
+        "da": "Kaiserslautern, Tyskland",
+        "sv": "Kaiserslautern, Tyskland",
+        "en": "Kaiserslautern, Germany",
+        "de": "Kaiserslautern, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor",
+        "da": "Indbygget motor",
+        "sv": "Inbyggd motor",
+        "en": "Built-in motor",
+        "de": "Eingebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm med bord som kan slås ut",
+        "da": "Friarm med bord, der kan slås ud",
+        "sv": "Friarm med bord som kan fällas ut",
+        "en": "Free arm with a fold-out table",
+        "de": "Freiarm mit ausklappbarem Tisch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Friarmsmaskin med zigzagsøm og bord som kan slås ut.",
+    "da": "Friarmsmaskine med zigzagsøm og bord, der kan slås ud.",
+    "sv": "Friarmsmaskin med sicksacksöm och utfällbart bord.",
+    "en": "Free-arm zigzag machine with a fold-out table.",
+    "de": "Zickzackmaschine mit Freiarm und Klapptisch."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Pfaff kom med sin første bærbare maskin med friarm i 1951. 330 er kjent fra året etter.",
+          "da": "Pfaff kom med sin første bærbare maskine med friarm i 1951. 330 er kendt fra året efter.",
+          "sv": "Pfaff kom med sin första bärbara maskin med friarm 1951. 330 är känd från året efter.",
+          "en": "Pfaff brought out its first portable free-arm machine in 1951. The 330 is known from the following year.",
+          "de": "Pfaff brachte 1951 seine erste tragbare Maschine mit Freiarm heraus. Die 330 ist aus dem Jahr danach bekannt."
+        },
+        "kilder": [
+          "singer-pfaff-historie",
+          "nmv-pfaff"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Motoren er bygd inn, og bordet slås ut når du trenger større flate.",
+          "da": "Motoren er bygget ind, og bordet slås ud, når du har brug for en større flade.",
+          "sv": "Motorn är inbyggd, och bordet fälls ut när du behöver en större yta.",
+          "en": "The motor is built in, and the table folds out when you need more surface.",
+          "de": "Der Motor ist eingebaut, und der Tisch lässt sich für mehr Fläche ausklappen."
+        },
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "id": "singer-411-431",
+  "merke": "Singer",
+  "modell": "411G og 431G",
+  "klasse": "431",
+  "undermerker": [
+    "411G",
+    "431G"
+  ],
+  "aar_fra": 1959,
+  "aar_til": 1965,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Karlsruhe",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "singer-401"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster",
+    "kjedesom"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "ovenfra",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "431G fra 1959, 411G 1964–1965",
+        "da": "431G fra 1959, 411G 1964–1965",
+        "sv": "431G från 1959, 411G 1964–1965",
+        "en": "431G from 1959, 411G 1964–1965",
+        "de": "431G ab 1959, 411G 1964–1965"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-singer-400"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Karlsruhe, Tyskland",
+        "da": "Karlsruhe, Tyskland",
+        "sv": "Karlsruhe, Tyskland",
+        "en": "Karlsruhe, Germany",
+        "de": "Karlsruhe, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-singer-400"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting. Noen kan også sy kjedesøm.",
+        "da": "Ligesøm, zigzagsøm og pyntesting. Nogle kan også sy kædesting.",
+        "sv": "Raksöm, sicksacksöm och dekorstygn. Vissa kan även sy kedjestygn.",
+        "en": "Straight stitch, zigzag and decorative stitches. Some can also sew chain stitch.",
+        "de": "Geradstich, Zickzack und Zierstiche. Manche können auch Kettenstich nähen."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-411-431"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor med snekkedrift",
+        "da": "Indbygget motor med snekkedrift",
+        "sv": "Inbyggd motor med snäckdrift",
+        "en": "Built-in motor with worm drive",
+        "de": "Eingebauter Motor mit Schneckengetriebe"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-431-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "431G har friarm når platen tas av. 411G har flat plate.",
+        "da": "431G har friarm, når pladen tages af. 411G har flad plade.",
+        "sv": "431G har friarm när bädden tas av. 411G har plan bädd.",
+        "en": "The 431G has a free arm when the bed is removed. The 411G has a flat bed.",
+        "de": "Die 431G hat bei abgenommener Platte einen Freiarm. Die 411G hat ein Flachbett."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-411-431",
+        "singer-431-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-411-431"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i en kapsel som kan tas ut",
+        "da": "Rund spole i en kapsel, der kan tages ud",
+        "sv": "Rund spole i en kapsel som kan tas ut",
+        "en": "Round bobbin in a case that comes out",
+        "de": "Rundspule in einer herausnehmbaren Kapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-431-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-411-431",
+        "singer-431-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-431-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Tyske søstre til 401, 431G med friarm.",
+    "da": "Tyske søstre til 401, 431G med friarm.",
+    "sv": "Tyska systrar till 401, 431G med friarm.",
+    "en": "German sisters of the 401, the 431G with a free arm.",
+    "de": "Deutsche Schwestern der 401, die 431G mit Freiarm."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "De ble laget på Singers fabrikk i Karlsruhe og bygger på samme idé som 401.",
+          "da": "De blev lavet på Singers fabrik i Karlsruhe og bygger på samme idé som 401.",
+          "sv": "De tillverkades på Singers fabrik i Karlsruhe och bygger på samma idé som 401.",
+          "en": "They were made at Singer's factory in Karlsruhe and build on the same idea as the 401.",
+          "de": "Sie wurden in Singers Werk in Karlsruhe gebaut und beruhen auf derselben Idee wie die 401."
+        },
+        "kilder": [
+          "ssi-411-431",
+          "ismacs-singer-400"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Noen kan settes opp til kjedesøm med en egen stingplate.",
+          "da": "Nogle kan sættes op til kædesting med en særlig stingplade.",
+          "sv": "Vissa kan ställas om till kedjestygn med en särskild stygnplåt.",
+          "en": "Some can be set up for chain stitch with a special throat plate.",
+          "de": "Manche lassen sich mit einer eigenen Stichplatte auf Kettenstich umrüsten."
+        },
+        "kilder": [
+          "ssi-411-431"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Åtte mønstre er bygd inn, og løse skiver gir flere.",
+          "da": "Otte mønstre er bygget ind, og løse skiver giver flere.",
+          "sv": "Åtta mönster är inbyggda, och lösa skivor ger fler.",
+          "en": "Eight patterns are built in, and loose discs give more.",
+          "de": "Acht Muster sind eingebaut, lose Scheiben ergeben weitere."
+        },
+        "kilder": [
+          "ssi-411-431"
+        ]
+      }
+    ]
+  }
+}

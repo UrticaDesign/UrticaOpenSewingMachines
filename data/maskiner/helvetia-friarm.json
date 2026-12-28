@@ -1,0 +1,210 @@
+{
+  "id": "helvetia-friarm",
+  "merke": "Helvetia",
+  "modell": "friarm (1947)",
+  "klasse": "friarm",
+  "undermerker": [],
+  "aar_fra": 1947,
+  "aar_til": null,
+  "datering_type": "introduksjon",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Luzern",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "CB",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1947",
+        "da": "Fra 1947",
+        "sv": "Från 1947",
+        "en": "From 1947",
+        "de": "Ab 1947"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-helvetia"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Luzern, Sveits",
+        "da": "Luzern, Schweiz",
+        "sv": "Luzern, Schweiz",
+        "en": "Luzern, Switzerland",
+        "de": "Luzern, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-helvetia"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, også bakover",
+        "da": "Ligesøm, også baglæns",
+        "sv": "Raksöm, även bakåt",
+        "en": "Straight stitch, also in reverse",
+        "de": "Geradstich, auch rückwärts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-helvetia",
+        "wayward-helvetia"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor under foten",
+        "da": "Motor under foden",
+        "sv": "Motor under foten",
+        "en": "Motor under the base",
+        "de": "Motor unter dem Sockel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wayward-helvetia"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-helvetia",
+        "wayward-helvetia"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende CB-griper",
+        "da": "Oscillerende CB-griber",
+        "sv": "Oscillerande CB-gripare",
+        "en": "Oscillating CB hook",
+        "de": "Schwingender CB-Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-helvetia"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Liten rettsømsmaskin med friarm.",
+    "da": "Lille ligesømsmaskine med friarm.",
+    "sv": "Liten raksömsmaskin med friarm.",
+    "en": "Small straight stitch machine with a free arm.",
+    "de": "Kleine Geradstichmaschine mit Freiarm."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Helvetias første maskin med friarm kom i 1947 og ble laget i Luzern.",
+          "da": "Helvetias første maskine med friarm kom i 1947 og blev lavet i Luzern.",
+          "sv": "Helvetias första maskin med friarm kom 1947 och tillverkades i Luzern.",
+          "en": "Helvetia's first free-arm machine arrived in 1947 and was made in Lucerne.",
+          "de": "Helvetias erste Freiarmmaschine kam 1947 und wurde in Luzern gebaut."
+        },
+        "kilder": [
+          "nmv-helvetia"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Friarmen gjør det lettere å sy ermer og bukseben. Transportøren kan senkes for stopping.",
+          "da": "Friarmen gør det lettere at sy ærmer og bukseben. Transportøren kan sænkes til stopning.",
+          "sv": "Friarmen gör det lättare att sy ärmar och byxben. Mataren kan sänkas för stoppning.",
+          "en": "The free arm makes sleeves and trouser legs easier to sew. The feed dogs can be lowered for darning.",
+          "de": "Der Freiarm erleichtert das Nähen von Ärmeln und Hosenbeinen. Zum Stopfen lässt sich der Transporteur versenken."
+        },
+        "kilder": [
+          "wayward-helvetia"
+        ]
+      }
+    ]
+  }
+}

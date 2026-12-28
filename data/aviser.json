@@ -1,0 +1,610 @@
+{
+ "kontrollert": "2026-12-28",
+ "tema": [
+  {
+   "id": "symaskin",
+   "navn": {
+    "no": "Symaskiner",
+    "da": "Symaskiner",
+    "sv": "Symaskiner",
+    "en": "Sewing machines",
+    "de": "Nähmaschinen"
+   },
+   "ord": {
+    "no": "symaskin",
+    "da": "symaskine",
+    "sv": "symaskin",
+    "fi": "ompelukone",
+    "nl": "naaimachine",
+    "de": "Nähmaschine",
+    "fr": "machine à coudre",
+    "en": "sewing machine",
+    "is": "saumavél"
+   }
+  },
+  {
+   "id": "avbetaling",
+   "navn": {
+    "no": "Kjøp på avbetaling",
+    "da": "Køb på afbetaling",
+    "sv": "Köp på avbetalning",
+    "en": "Buying on instalments",
+    "de": "Ratenkauf"
+   },
+   "ord": {
+    "no": "symaskin avbetaling",
+    "da": "symaskine afbetaling",
+    "sv": "symaskin avbetalning",
+    "fi": "ompelukone vähittäismaksu",
+    "nl": "naaimachine afbetaling",
+    "de": "Nähmaschine Ratenzahlung",
+    "fr": "machine à coudre crédit",
+    "en": "sewing machine instalment",
+    "is": "saumavél afborgun"
+   }
+  },
+  {
+   "id": "krig",
+   "navn": {
+    "no": "Krig og rasjonering",
+    "da": "Krig og rationering",
+    "sv": "Krig och ransonering",
+    "en": "War and rationing",
+    "de": "Krieg und Rationierung"
+   },
+   "ord": {
+    "no": "symaskin rasjonering",
+    "da": "symaskine rationering",
+    "sv": "symaskin ransonering",
+    "fi": "ompelukone säännöstely",
+    "nl": "naaimachine distributie",
+    "de": "Nähmaschine Bezugschein",
+    "fr": "machine à coudre rationnement",
+    "en": "sewing machine rationing",
+    "is": "saumavél skömmtun"
+   }
+  },
+  {
+   "id": "fabrikk",
+   "navn": {
+    "no": "Arbeid i symaskinfabrikken",
+    "da": "Arbejde på symaskinefabrikken",
+    "sv": "Arbete i symaskinsfabriken",
+    "en": "Work in the sewing machine factory",
+    "de": "Arbeit in der Nähmaschinenfabrik"
+   },
+   "ord": {
+    "no": "symaskinfabrikk arbeidere",
+    "da": "symaskinefabrik arbejdere",
+    "sv": "symaskinsfabrik arbetare",
+    "fi": "ompelukonetehdas",
+    "nl": "naaimachinefabriek arbeiders",
+    "de": "Nähmaschinenfabrik Arbeiter",
+    "fr": "machines à coudre usine ouvriers",
+    "en": "sewing machine factory workers",
+    "is": "saumavél verksmiðja"
+   }
+  },
+  {
+   "id": "streik",
+   "navn": {
+    "no": "Streik",
+    "da": "Strejke",
+    "sv": "Strejk",
+    "en": "Strikes",
+    "de": "Streik"
+   },
+   "ord": {
+    "no": "symaskinfabrikk streik",
+    "da": "symaskinefabrik strejke",
+    "sv": "symaskinsfabrik strejk",
+    "fi": "ompelukonetehdas lakko",
+    "nl": "naaimachinefabriek staking",
+    "de": "Nähmaschinenfabrik Streik",
+    "fr": "machines à coudre grève",
+    "en": "sewing machine factory strike",
+    "is": "saumavél verkfall"
+   }
+  },
+  {
+   "id": "skole",
+   "navn": {
+    "no": "Kurs og skole",
+    "da": "Kurser og skole",
+    "sv": "Kurser och skola",
+    "en": "Classes and school",
+    "de": "Kurse und Schule"
+   },
+   "ord": {
+    "no": "symaskin sykurs",
+    "da": "symaskine sykursus",
+    "sv": "symaskin sykurs",
+    "fi": "ompelukone ompelukurssi",
+    "nl": "naaimachine naaicursus",
+    "de": "Nähmaschine Nähkurs",
+    "fr": "machine à coudre cours de couture",
+    "en": "sewing machine sewing class",
+    "is": "saumavél saumanámskeið"
+   }
+  },
+  {
+   "id": "test",
+   "navn": {
+    "no": "Tester og råd til kjøpere",
+    "da": "Test og råd til købere",
+    "sv": "Tester och råd till köpare",
+    "en": "Tests and advice for buyers",
+    "de": "Tests und Rat für Käufer"
+   },
+   "ord": {
+    "no": "symaskin test",
+    "da": "symaskine test",
+    "sv": "symaskin test",
+    "fi": "ompelukone testi",
+    "nl": "naaimachine test",
+    "de": "Nähmaschine Test",
+    "fr": "machine à coudre essai comparatif",
+    "en": "sewing machine test",
+    "is": "saumavél prófun"
+   }
+  }
+ ],
+ "sprak": {
+  "no": {
+   "no": "norsk",
+   "da": "norsk",
+   "sv": "norska",
+   "en": "Norwegian",
+   "de": "Norwegisch"
+  },
+  "da": {
+   "no": "dansk",
+   "da": "dansk",
+   "sv": "danska",
+   "en": "Danish",
+   "de": "Dänisch"
+  },
+  "sv": {
+   "no": "svensk",
+   "da": "svensk",
+   "sv": "svenska",
+   "en": "Swedish",
+   "de": "Schwedisch"
+  },
+  "fi": {
+   "no": "finsk",
+   "da": "finsk",
+   "sv": "finska",
+   "en": "Finnish",
+   "de": "Finnisch"
+  },
+  "is": {
+   "no": "islandsk",
+   "da": "islandsk",
+   "sv": "isländska",
+   "en": "Icelandic",
+   "de": "Isländisch"
+  },
+  "en": {
+   "no": "engelsk",
+   "da": "engelsk",
+   "sv": "engelska",
+   "en": "English",
+   "de": "Englisch"
+  },
+  "de": {
+   "no": "tysk",
+   "da": "tysk",
+   "sv": "tyska",
+   "en": "German",
+   "de": "Deutsch"
+  },
+  "nl": {
+   "no": "nederlandsk",
+   "da": "nederlandsk",
+   "sv": "nederländska",
+   "en": "Dutch",
+   "de": "Niederländisch"
+  },
+  "fr": {
+   "no": "fransk",
+   "da": "fransk",
+   "sv": "franska",
+   "en": "French",
+   "de": "Französisch"
+  }
+ },
+ "sok": [
+  {
+   "id": "nb-aviser",
+   "navn": "Nasjonalbiblioteket: aviser",
+   "omraade": {
+    "no": "Norge",
+    "da": "Norge",
+    "sv": "Norge",
+    "en": "Norway",
+    "de": "Norwegen"
+   },
+   "sprak": "no",
+   "url": "https://www.nb.no/search?q={q}&mediatype=aviser",
+   "mellomrom": "%20",
+   "status": "ikke_provd",
+   "adgang": "delvis",
+   "adgang_om": {
+    "no": "Mange eldre aviser er åpne for alle. Nyere utgaver kan være sperret utenfor Norge, eller må leses på et bibliotek.",
+    "da": "Mange ældre aviser er åbne for alle. Nyere udgaver kan være spærret uden for Norge eller skal læses på et bibliotek.",
+    "sv": "Många äldre tidningar är öppna för alla. Nyare nummer kan vara spärrade utanför Norge eller måste läsas på ett bibliotek.",
+    "en": "Many older papers are open to everyone. Newer issues may be blocked outside Norway or have to be read in a library.",
+    "de": "Viele ältere Zeitungen sind für alle offen. Neuere Ausgaben können außerhalb Norwegens gesperrt sein oder müssen in einer Bibliothek gelesen werden."
+   }
+  },
+  {
+   "id": "nb-tidsskrift",
+   "navn": "Nasjonalbiblioteket: blader og tidsskrifter",
+   "omraade": {
+    "no": "Norge",
+    "da": "Norge",
+    "sv": "Norge",
+    "en": "Norway",
+    "de": "Norwegen"
+   },
+   "sprak": "no",
+   "url": "https://www.nb.no/search?q={q}&mediatype=tidsskrift",
+   "mellomrom": "%20",
+   "status": "ikke_provd",
+   "adgang": "delvis",
+   "adgang_om": {
+    "no": "Forbrukerrapporten er åpen for alle, i de utgavene vi har sett på. Andre blader kan være sperret utenfor Norge.",
+    "da": "Forbrukerrapporten er åben for alle i de numre, vi har set på. Andre blade kan være spærret uden for Norge.",
+    "sv": "Forbrukerrapporten är öppen för alla i de nummer vi har tittat på. Andra tidskrifter kan vara spärrade utanför Norge.",
+    "en": "The consumer magazine Forbrukerrapporten is open to everyone in the issues we have looked at. Other magazines may be blocked outside Norway.",
+    "de": "Die Verbraucherzeitschrift Forbrukerrapporten ist in den Ausgaben, die wir angesehen haben, für alle offen. Andere Zeitschriften können außerhalb Norwegens gesperrt sein."
+   }
+  },
+  {
+   "id": "mediestream",
+   "navn": "Mediestream",
+   "omraade": {
+    "no": "Danmark",
+    "da": "Danmark",
+    "sv": "Danmark",
+    "en": "Denmark",
+    "de": "Dänemark"
+   },
+   "sprak": "da",
+   "url": "https://www2.statsbiblioteket.dk/mediestream/avis/search/{q}",
+   "mellomrom": "%20",
+   "status": "ikke_provd",
+   "adgang": "delvis",
+   "adgang_om": {
+    "no": "Eldre aviser kan leses hjemmefra. Nyere er vernet og leses på utvalgte bibliotek i Danmark.",
+    "da": "Ældre aviser kan læses hjemmefra. Nyere er beskyttede og læses på udvalgte biblioteker i Danmark.",
+    "sv": "Äldre tidningar kan läsas hemifrån. Nyare är skyddade och läses på utvalda bibliotek i Danmark.",
+    "en": "Older papers can be read from home. Newer ones are protected and read at selected libraries in Denmark.",
+    "de": "Ältere Zeitungen sind von zu Hause lesbar. Neuere sind geschützt und nur in ausgewählten Bibliotheken in Dänemark lesbar."
+   }
+  },
+  {
+   "id": "kb-se",
+   "navn": "Svenska tidningar",
+   "omraade": {
+    "no": "Sverige",
+    "da": "Sverige",
+    "sv": "Sverige",
+    "en": "Sweden",
+    "de": "Schweden"
+   },
+   "sprak": "sv",
+   "url": "https://tidningar.kb.se/?q={q}",
+   "mellomrom": "%20",
+   "status": "ikke_provd",
+   "adgang": "delvis",
+   "adgang_om": {
+    "no": "Aviser eldre enn 100 år er åpne for alle. Nyere kan bare leses i Sverige, i full utgave på et bibliotek.",
+    "da": "Aviser ældre end 100 år er åbne for alle. Nyere kan kun læses i Sverige, i fuld udgave på et bibliotek.",
+    "sv": "Tidningar äldre än 100 år är öppna för alla. Nyare kan bara läsas i Sverige, i full version på ett bibliotek.",
+    "en": "Papers older than 100 years are open to everyone. Newer ones can only be read in Sweden, in full at a library.",
+    "de": "Zeitungen, die älter als 100 Jahre sind, stehen allen offen. Neuere sind nur in Schweden lesbar, vollständig in einer Bibliothek."
+   }
+  },
+  {
+   "id": "digi-fi",
+   "navn": "Digi, Finlands nasjonalbibliotek",
+   "omraade": {
+    "no": "Finland",
+    "da": "Finland",
+    "sv": "Finland",
+    "en": "Finland",
+    "de": "Finnland"
+   },
+   "sprak": "fi",
+   "url": "https://digi.kansalliskirjasto.fi/search?query={q}",
+   "mellomrom": "%20",
+   "status": "ikke_provd",
+   "adgang": "delvis",
+   "adgang_om": {
+    "no": "De eldste er åpne. For 1930 og senere trengs som regel innlogging fra et finsk universitet eller bibliotek.",
+    "da": "De ældste er åbne. For 1930 og senere kræves som regel login fra et finsk universitet eller bibliotek.",
+    "sv": "De äldsta är öppna. För 1930 och senare krävs oftast inloggning från ett finskt universitet eller bibliotek.",
+    "en": "The oldest are open. From 1930 on you usually need a login from a Finnish university or library.",
+    "de": "Die ältesten sind offen. Ab 1930 braucht man meist einen Zugang über eine finnische Universität oder Bibliothek."
+   }
+  },
+  {
+   "id": "timarit",
+   "navn": "Tímarit.is",
+   "omraade": {
+    "no": "Island",
+    "da": "Island",
+    "sv": "Island",
+    "en": "Iceland",
+    "de": "Island"
+   },
+   "sprak": "is",
+   "url": "https://timarit.is/?q={q}",
+   "mellomrom": "%20",
+   "status": "ikke_provd",
+   "adgang": "ukjent",
+   "adgang_om": {
+    "no": "Vi har ikke fått sjekket hva som er åpent.",
+    "da": "Vi har ikke kunnet tjekke, hvad der er åbent.",
+    "sv": "Vi har inte kunnat kontrollera vad som är öppet.",
+    "en": "We have not been able to check what is open.",
+    "de": "Wir konnten nicht prüfen, was offen ist."
+   }
+  },
+  {
+   "id": "zeitungsportal",
+   "navn": "Deutsches Zeitungsportal",
+   "omraade": {
+    "no": "Tyskland",
+    "da": "Tyskland",
+    "sv": "Tyskland",
+    "en": "Germany",
+    "de": "Deutschland"
+   },
+   "sprak": "de",
+   "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/search?query={q}",
+   "mellomrom": "%20",
+   "status": "provd",
+   "adgang": "fri",
+   "adgang_om": {
+    "no": "Kan leses hjemmefra.",
+    "da": "Kan læses hjemmefra.",
+    "sv": "Kan läsas hemifrån.",
+    "en": "Can be read from home.",
+    "de": "Von zu Hause lesbar."
+   }
+  },
+  {
+   "id": "anno",
+   "navn": "ANNO",
+   "omraade": {
+    "no": "Østerrike",
+    "da": "Østrig",
+    "sv": "Österrike",
+    "en": "Austria",
+    "de": "Österreich"
+   },
+   "sprak": "de",
+   "url": "https://anno.onb.ac.at/anno-suche#searchMode=simple&query={q}",
+   "mellomrom": "%20",
+   "status": "ikke_provd",
+   "adgang": "fri",
+   "adgang_om": {
+    "no": "Kan leses hjemmefra.",
+    "da": "Kan læses hjemmefra.",
+    "sv": "Kan läsas hemifrån.",
+    "en": "Can be read from home.",
+    "de": "Von zu Hause lesbar."
+   }
+  },
+  {
+   "id": "enewspaper-ch",
+   "navn": "e-newspaperarchives.ch",
+   "omraade": {
+    "no": "Sveits",
+    "da": "Schweiz",
+    "sv": "Schweiz",
+    "en": "Switzerland",
+    "de": "Schweiz"
+   },
+   "sprak": "de",
+   "url": "https://www.e-newspaperarchives.ch/?a=q&txq={q}",
+   "mellomrom": "+",
+   "status": "ikke_provd",
+   "adgang": "ukjent",
+   "adgang_om": {
+    "no": "Aviser på tysk, fransk, italiensk og retoromansk. Vi har ikke fått sjekket hva som er åpent.",
+    "da": "Aviser på tysk, fransk, italiensk og rætoromansk. Vi har ikke kunnet tjekke, hvad der er åbent.",
+    "sv": "Tidningar på tyska, franska, italienska och rätoromanska. Vi har inte kunnat kontrollera vad som är öppet.",
+    "en": "Papers in German, French, Italian and Romansh. We have not been able to check what is open.",
+    "de": "Zeitungen auf Deutsch, Französisch, Italienisch und Rätoromanisch. Wir konnten nicht prüfen, was offen ist."
+   }
+  },
+  {
+   "id": "delpher",
+   "navn": "Delpher",
+   "omraade": {
+    "no": "Nederland",
+    "da": "Holland",
+    "sv": "Nederländerna",
+    "en": "The Netherlands",
+    "de": "Niederlande"
+   },
+   "sprak": "nl",
+   "url": "https://www.delpher.nl/nl/kranten/results?query={q}",
+   "mellomrom": "+",
+   "status": "ikke_provd",
+   "adgang": "fri",
+   "adgang_om": {
+    "no": "Noe nyere materiale kan være sperret.",
+    "da": "Noget nyere materiale kan være spærret.",
+    "sv": "En del nyare material kan vara spärrat.",
+    "en": "Some newer material may be blocked.",
+    "de": "Manches neuere Material kann gesperrt sein."
+   }
+  },
+  {
+   "id": "delpher-blader",
+   "navn": "Delpher: blader og tidsskrifter",
+   "omraade": {
+    "no": "Nederland",
+    "da": "Holland",
+    "sv": "Nederländerna",
+    "en": "The Netherlands",
+    "de": "Niederlande"
+   },
+   "sprak": "nl",
+   "url": "https://www.delpher.nl/nl/tijdschriften/results?query={q}",
+   "mellomrom": "+",
+   "status": "ikke_provd",
+   "adgang": "fri",
+   "adgang_om": {
+    "no": "Noe nyere materiale kan være sperret.",
+    "da": "Noget nyere materiale kan være spærret.",
+    "sv": "En del nyare material kan vara spärrat.",
+    "en": "Some newer material may be blocked.",
+    "de": "Manches neuere Material kann gesperrt sein."
+   }
+  },
+  {
+   "id": "gallica",
+   "navn": "Gallica",
+   "omraade": {
+    "no": "Frankrike",
+    "da": "Frankrig",
+    "sv": "Frankrike",
+    "en": "France",
+    "de": "Frankreich"
+   },
+   "sprak": "fr",
+   "url": "https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&query={q}",
+   "mellomrom": "%20",
+   "status": "ikke_provd",
+   "adgang": "fri",
+   "adgang_om": {
+    "no": "Kan leses hjemmefra.",
+    "da": "Kan læses hjemmefra.",
+    "sv": "Kan läsas hemifrån.",
+    "en": "Can be read from home.",
+    "de": "Von zu Hause lesbar."
+   }
+  },
+  {
+   "id": "trove",
+   "navn": "Trove",
+   "omraade": {
+    "no": "Australia",
+    "da": "Australien",
+    "sv": "Australien",
+    "en": "Australia",
+    "de": "Australien"
+   },
+   "sprak": "en",
+   "url": "https://trove.nla.gov.au/search/category/newspapers?keyword={q}",
+   "mellomrom": "%20",
+   "status": "ikke_provd",
+   "adgang": "fri",
+   "adgang_om": {
+    "no": "Kan leses hjemmefra.",
+    "da": "Kan læses hjemmefra.",
+    "sv": "Kan läsas hemifrån.",
+    "en": "Can be read from home.",
+    "de": "Von zu Hause lesbar."
+   }
+  },
+  {
+   "id": "paperspast",
+   "navn": "Papers Past",
+   "omraade": {
+    "no": "New Zealand",
+    "da": "New Zealand",
+    "sv": "Nya Zeeland",
+    "en": "New Zealand",
+    "de": "Neuseeland"
+   },
+   "sprak": "en",
+   "url": "https://paperspast.natlib.govt.nz/newspapers?query={q}",
+   "mellomrom": "+",
+   "status": "ikke_provd",
+   "adgang": "fri",
+   "adgang_om": {
+    "no": "Kan leses hjemmefra.",
+    "da": "Kan læses hjemmefra.",
+    "sv": "Kan läsas hemifrån.",
+    "en": "Can be read from home.",
+    "de": "Von zu Hause lesbar."
+   }
+  },
+  {
+   "id": "chronicling",
+   "navn": "Chronicling America",
+   "omraade": {
+    "no": "USA",
+    "da": "USA",
+    "sv": "USA",
+    "en": "United States",
+    "de": "USA"
+   },
+   "sprak": "en",
+   "url": "https://www.loc.gov/collections/chronicling-america/?q={q}",
+   "mellomrom": "+",
+   "status": "ikke_provd",
+   "adgang": "fri",
+   "adgang_om": {
+    "no": "Kan leses hjemmefra.",
+    "da": "Kan læses hjemmefra.",
+    "sv": "Kan läsas hemifrån.",
+    "en": "Can be read from home.",
+    "de": "Von zu Hause lesbar."
+   }
+  },
+  {
+   "id": "ia",
+   "navn": "Internet Archive",
+   "omraade": {
+    "no": "Hele verden",
+    "da": "Hele verden",
+    "sv": "Hela världen",
+    "en": "Worldwide",
+    "de": "Weltweit"
+   },
+   "sprak": "en",
+   "url": "https://archive.org/search?query={q}",
+   "mellomrom": "+",
+   "status": "ikke_provd",
+   "adgang": "konto",
+   "adgang_om": {
+    "no": "Mye er åpent. Noen blader og bøker må lånes, og da trenger du en gratis konto.",
+    "da": "Meget er åbent. Nogle blade og bøger skal lånes, og så skal du bruge en gratis konto.",
+    "sv": "Mycket är öppet. En del tidskrifter och böcker måste lånas, och då behöver du ett gratis konto.",
+    "en": "Much is open. Some magazines and books have to be borrowed, which needs a free account.",
+    "de": "Vieles ist offen. Manche Zeitschriften und Bücher muss man ausleihen, dafür braucht man ein kostenloses Konto."
+   }
+  },
+  {
+   "id": "newspapersg",
+   "navn": "NewspaperSG",
+   "omraade": {
+    "no": "Singapore",
+    "da": "Singapore",
+    "sv": "Singapore",
+    "en": "Singapore",
+    "de": "Singapur"
+   },
+   "sprak": "en",
+   "url": "https://eresources.nlb.gov.sg/newspapers/search?query={q}",
+   "mellomrom": "%20",
+   "status": "ikke_provd",
+   "adgang": "ukjent",
+   "adgang_om": {
+    "no": "Vi har ikke fått sjekket hva som er åpent.",
+    "da": "Vi har ikke kunnet tjekke, hvad der er åbent.",
+    "sv": "Vi har inte kunnat kontrollera vad som är öppet.",
+    "en": "We have not been able to check what is open.",
+    "de": "Wir konnten nicht prüfen, was offen ist."
+   }
+  }
+ ]
+}

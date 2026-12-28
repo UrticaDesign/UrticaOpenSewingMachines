@@ -1,0 +1,186 @@
+{
+  "id": "koehler-11-30",
+  "merke": "Köhler",
+  "modell": "11-30",
+  "klasse": "11",
+  "undermerker": [],
+  "aar_fra": 1950,
+  "aar_til": null,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Altenburg",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Bruksanvisningen er oppført med 1950",
+        "da": "Brugsanvisningen er registreret med 1950",
+        "sv": "Bruksanvisningen är registrerad med 1950",
+        "en": "The manual is listed with 1950",
+        "de": "Die Anleitung ist mit 1950 verzeichnet"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "koehler-11-30-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Altenburg, Tyskland",
+        "da": "Altenburg, Tyskland",
+        "sv": "Altenburg, Tyskland",
+        "en": "Altenburg, Germany",
+        "de": "Altenburg, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "koehler-11-30-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, også bakover",
+        "da": "Ligesøm, også baglæns",
+        "sv": "Raksöm, även bakåt",
+        "en": "Straight stitch, also in reverse",
+        "de": "Geradstich, auch rückwärts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "koehler-11-30-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Finnes som tråkkemaskin",
+        "da": "Findes som trædemaskine",
+        "sv": "Finns som trampmaskin",
+        "en": "Available as a treadle",
+        "de": "Als Tretmaschine erhältlich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "koehler-11-30-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i spolekapsel",
+        "da": "Rund spole i spolekapsel",
+        "sv": "Rund spole i spolkapsel",
+        "en": "Round bobbin in a bobbin case",
+        "de": "Rundspule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "koehler-11-30-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130/705 H (15x1)",
+        "da": "130/705 H (15x1)",
+        "sv": "130/705 H (15x1)",
+        "en": "130/705 H (15x1)",
+        "de": "130/705 H (15x1)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "koehler-11-30-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Østtysk rettsømsmaskin med rund spole.",
+    "da": "Østtysk ligesømsmaskine med rund spole.",
+    "sv": "Östtysk raksömsmaskin med rund spole.",
+    "en": "East German straight stitch machine with a round bobbin.",
+    "de": "Ostdeutsche Geradstichmaschine mit Rundspule."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Köhler var en symaskinfabrikk i Altenburg, samme by som Vesta. Bruksanvisningen til 11-30 er oppført med året 1950.",
+          "da": "Köhler var en symaskinefabrik i Altenburg, samme by som Vesta. Brugsanvisningen til 11-30 er registreret med året 1950.",
+          "sv": "Köhler var en symaskinsfabrik i Altenburg, samma stad som Vesta. Bruksanvisningen till 11-30 är registrerad med året 1950.",
+          "en": "Köhler was a sewing machine factory in Altenburg, the same town as Vesta. The 11-30 manual is listed with the year 1950.",
+          "de": "Köhler war eine Nähmaschinenfabrik in Altenburg, derselben Stadt wie Vesta. Die Anleitung der 11-30 ist mit dem Jahr 1950 verzeichnet."
+        },
+        "kilder": [
+          "koehler-11-30-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den tar vanlige nåler, 130/705 H. Det gjør den enkel å bruke i dag.",
+          "da": "Den bruger almindelige nåle, 130/705 H. Det gør den nem at bruge i dag.",
+          "sv": "Den tar vanliga nålar, 130/705 H. Det gör den enkel att använda i dag.",
+          "en": "It takes ordinary needles, 130/705 H, which makes it easy to use today.",
+          "de": "Sie nimmt gewöhnliche Nadeln, 130/705 H. Das macht sie heute leicht benutzbar."
+        },
+        "kilder": [
+          "koehler-11-30-manual"
+        ]
+      }
+    ]
+  }
+}

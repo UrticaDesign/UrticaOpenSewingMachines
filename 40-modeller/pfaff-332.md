@@ -28,9 +28,9 @@ sources:
     tittel: "Pfaff 332-260, bruksanvisning"
     url: "https://archive.org/details/pfaff-332-260-a-user-manual-de"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "332-260 er 332-6 med mønsterautomat bygd inn i overarmen. Mønster stilles inn på en skive med bokstavene A–D."
@@ -50,9 +50,9 @@ sources:
     tittel: "Nähmaschine Pfaff 332"
     url: "https://rlp.museum-digital.de/object/124948"
     ressurstype: "museum"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "ikke_testet"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "fri"
     hva_kilden_skrev: "Fra omtrent 1958, laget i Kaiserslautern. Bærbar friarmsmaskin med innebygd motor, beige aluminiumskropp og nedfellbart bord."
@@ -84,6 +84,15 @@ Bærbar friarmsmaskin i beige aluminium med et bord som kan felles ned.
 ## Historien
 
 Pfaff 332 er friarmsutgaven av Pfaff 230. Den ble laget både med og uten automatisk mønstersøm. (413)
+
+En bevart maskin er laget i Kaiserslautern omkring 1958. (428)
+
+
+## Dette er spesielt
+
+332-260 har mønsterautomaten bygd inn i overarmen. Du velger mønster med en skive merket A til D og syv lengder. (126)
+
+Et bord på siden felles ned og gjør arbeidsflaten større når du ikke trenger friarmen. (428)
 
 
 ## Opplysninger

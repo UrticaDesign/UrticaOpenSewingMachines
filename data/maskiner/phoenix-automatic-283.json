@@ -1,0 +1,201 @@
+{
+  "id": "phoenix-automatic-283",
+  "merke": "Phoenix",
+  "modell": "Automatic 283",
+  "klasse": "283",
+  "undermerker": [
+    "283F"
+  ],
+  "aar_fra": 1950,
+  "aar_til": 1959,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Bielefeld",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "phoenix-universa-229"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "1738",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1950-årene",
+        "da": "1950'erne",
+        "sv": "1950-talet",
+        "en": "1950s",
+        "de": "1950er-Jahre"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Bielefeld, Tyskland",
+        "da": "Bielefeld, Tyskland",
+        "sv": "Bielefeld, Tyskland",
+        "en": "Bielefeld, Germany",
+        "de": "Bielefeld, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight stitch, zigzag and decorative stitches",
+        "de": "Geradstich, Zickzack und Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor. Plasseringen er ikke bekreftet.",
+        "da": "Motor. Placeringen er ikke bekræftet.",
+        "sv": "Motor. Placeringen är inte bekräftad.",
+        "en": "Motor. Its position is not confirmed.",
+        "de": "Motor. Seine Lage ist nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "283 har flat plate, 283F har friarm",
+        "da": "283 har flad plade, 283F har friarm",
+        "sv": "283 har plan bädd, 283F har friarm",
+        "en": "The 283 has a flat bed, the 283F a free arm",
+        "de": "Die 283 hat ein Flachbett, die 283F einen Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "1738. Ikke den vanlige 130/705 H.",
+        "da": "1738. Ikke den almindelige 130/705 H.",
+        "sv": "1738. Inte den vanliga 130/705 H.",
+        "en": "1738. Not the ordinary 130/705 H.",
+        "de": "1738. Nicht die übliche 130/705 H."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Zigzagmaskin med pyntesting fra sjabloner.",
+    "da": "Zigzagmaskine med pyntesting fra skabeloner.",
+    "sv": "Sicksackmaskin med dekorstygn från schabloner.",
+    "en": "Zigzag machine with decorative stitches from templates.",
+    "de": "Zickzackmaschine mit Zierstichen aus Schablonen."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Automatic 283 kom i 1950-årene. 283F er samme maskin med friarm.",
+          "da": "Automatic 283 kom i 1950'erne. 283F er samme maskine med friarm.",
+          "sv": "Automatic 283 kom på 1950-talet. 283F är samma maskin med friarm.",
+          "en": "The Automatic 283 arrived in the 1950s. The 283F is the same machine with a free arm.",
+          "de": "Die Automatic 283 kam in den 1950er-Jahren. Die 283F ist dieselbe Maschine mit Freiarm."
+        },
+        "kilder": [
+          "nmv-phoenix"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Pyntestingene styres av sjabloner. Nålen heter 1738, så se etter det nummeret når du kjøper.",
+          "da": "Pyntestingene styres af skabeloner. Nålen hedder 1738, så kig efter det nummer, når du køber.",
+          "sv": "Dekorstygnen styrs av schabloner. Nålen heter 1738, så leta efter det numret när du köper.",
+          "en": "Templates control the decorative stitches. The needle is called 1738, so look for that number when buying.",
+          "de": "Schablonen steuern die Zierstiche. Die Nadel heißt 1738, achte beim Kauf auf diese Nummer."
+        },
+        "kilder": [
+          "nmv-phoenix"
+        ]
+      }
+    ]
+  }
+}

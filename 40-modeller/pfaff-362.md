@@ -30,9 +30,9 @@ sources:
     tittel: "Pfaff 362 Automatic, bruksanvisning"
     url: "https://archive.org/details/pfaff-362-a-user-manual-de"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "362-261 Automatic har friarm, roterende griper på tvers, løst spolehus og nål 130 R med flat side bakover. Innebygd nåletreder, og Stopmatic som stopper med nålen oppe."
@@ -75,6 +75,13 @@ Friarmsmaskin med nåletreder og en arbeidsplate som kan felles ned.
 ## Historien
 
 Pfaff 362 er friarmsutgaven av Pfaff 260. (413)
+
+
+## Dette er spesielt
+
+362 Automatic har innebygd nåletreder. Stopmatic stopper maskinen med nålen oppe, så stoffet er lett å ta ut. (127)
+
+Transportøren kan senkes når du vil stoppe eller brodere. (127)
 
 
 ## Opplysninger

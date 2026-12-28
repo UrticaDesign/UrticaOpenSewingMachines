@@ -1,0 +1,191 @@
+{
+  "id": "janome-525",
+  "merke": "Janome",
+  "modell": "New Home 525",
+  "klasse": "New Home 525",
+  "undermerker": [
+    "New Home"
+  ],
+  "aar_fra": 1975,
+  "aar_til": null,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "",
+      "region": "",
+      "land": "Japan",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "janome-532"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Solgt i Storbritannia i 1975",
+        "da": "Solgt i Storbritannien i 1975",
+        "sv": "Såld i Storbritannien 1975",
+        "en": "Sold in the UK in 1975",
+        "de": "1975 in Großbritannien verkauft"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-525-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Fabrikken er ikke bekreftet. Janome holdt til i Tokyo i Japan.",
+        "da": "Fabrikken er ikke bekræftet. Janome holdt til i Tokyo i Japan.",
+        "sv": "Fabriken är inte bekräftad. Janome höll till i Tokyo i Japan.",
+        "en": "The factory is not confirmed. Janome was based in Tokyo, Japan.",
+        "de": "Das Werk ist nicht bestätigt. Janome hatte seinen Sitz in Tokio in Japan."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-historie"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-525-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Løst spolehus med rund spole",
+        "da": "Løst spolehus med rund spole",
+        "sv": "Löst spolhus med rund spole",
+        "en": "Removable bobbin case with a round bobbin",
+        "de": "Lose Spulenkapsel mit Rundspule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-525-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Påbygd motor med reim",
+        "da": "Påbygget motor med rem",
+        "sv": "Påbyggd motor med rem",
+        "en": "Attached motor with a belt",
+        "de": "Angebauter Motor mit Riemen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-525-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right",
+        "de": "Flache Seite nach rechts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-525-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Enkel zigzagmaskin fra Janome, solgt i Europa på 1970-tallet.",
+    "da": "Enkel zigzagmaskine fra Janome, solgt i Europa i 1970'erne.",
+    "sv": "Enkel sicksackmaskin från Janome, såld i Europa på 1970-talet.",
+    "en": "Simple Janome zigzag machine sold in Europe in the 1970s.",
+    "de": "Einfache Zickzackmaschine von Janome, in den 1970er Jahren in Europa verkauft."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "525 ble solgt i Storbritannia i 1975 med begge navnene, Janome og New Home.",
+          "da": "525 blev solgt i Storbritannien i 1975 med begge navne, Janome og New Home.",
+          "sv": "525 såldes i Storbritannien 1975 med båda namnen, Janome och New Home.",
+          "en": "The 525 was sold in the UK in 1975 under both names, Janome and New Home.",
+          "de": "Die 525 wurde 1975 in Großbritannien unter beiden Namen verkauft, Janome und New Home."
+        },
+        "kilder": [
+          "janome-525-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Lyset er koblet rett til strømmen. Lyser det, vet du at maskinen fortsatt er tilkoblet.",
+          "da": "Lyset er koblet direkte til strømmen. Lyser det, ved du, at maskinen stadig er tilsluttet.",
+          "sv": "Lampan är kopplad direkt till strömmen. Lyser den vet du att maskinen fortfarande är ansluten.",
+          "en": "The light is wired straight to the supply. If it is on, you know the machine is still connected.",
+          "de": "Das Licht hängt direkt am Strom. Leuchtet es, weißt du, dass die Maschine noch angeschlossen ist."
+        },
+        "kilder": [
+          "janome-525-manual"
+        ]
+      }
+    ]
+  }
+}

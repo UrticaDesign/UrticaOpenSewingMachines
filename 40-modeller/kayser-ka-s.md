@@ -30,9 +30,9 @@ sources:
     tittel: "Kayser KA-S Automatic, bruksanvisning"
     url: "https://archive.org/details/kayser_ka-s_automatic_bedienungsanleitung"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Nål 705 med flat kolbe, løst spolehus, tråkke eller motor med fotpedal, og fem doble mønsterskiver. Karlsruhe-Durlach. Kontroller spenningen før bruk."
@@ -41,9 +41,9 @@ sources:
     tittel: "Kayser, oversikt over modeller"
     url: "https://www.naehmaschinenverzeichnis.de/verzeichnis-der-naehmaschinen/kayser/"
     ressurstype: "database"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "KA-S har flat plate, CB-griper og nålesystem 705. Oppgir ikke årstall."
@@ -60,6 +60,16 @@ Automatisk mønstersøm med doble skiver.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Firmaet Kayser ble slått sammen med firmaet Gritzner. KA-S ble produsert på fabrikken til Gritzner-Kayser i Karlsruhe-Durlach. (135, 431)
+
+
+## Dette er spesielt
+
+Fem doble skiver gir ti ulike mønstre. (135)
+
 
 ## Opplysninger
 

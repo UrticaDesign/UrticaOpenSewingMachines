@@ -1,0 +1,199 @@
+{
+  "id": "podolsk-1-m",
+  "merke": "Podolsk",
+  "modell": "1-M",
+  "klasse": "1-M",
+  "undermerker": [],
+  "aar_fra": 1961,
+  "aar_til": 1961,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Podolsk",
+      "region": "",
+      "land": "Sovjetunionen (Russland)",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "podolsk-1-a"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "haandsveiv",
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "venstre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Bruksanvisningen er fra 1961",
+        "da": "Brugsanvisningen er fra 1961",
+        "sv": "Bruksanvisningen är från 1961",
+        "en": "The manual is from 1961",
+        "de": "Die Anleitung ist von 1961"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "podolsk-1m-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Podolsk, Sovjetunionen (Russland)",
+        "da": "Podolsk, Sovjetunionen (Rusland)",
+        "sv": "Podolsk, Sovjetunionen (Ryssland)",
+        "en": "Podolsk, Soviet Union (Russia)",
+        "de": "Podolsk, Sowjetunion (Russland)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "podolsk-1m-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, også bakover",
+        "da": "Ligesøm, også baglæns",
+        "sv": "Raksöm, även bakåt",
+        "en": "Straight stitch, also in reverse",
+        "de": "Geradstich, auch rückwärts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "podolsk-1m-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Håndsveiv, tråkking eller elektrisk",
+        "da": "Håndsving, trædedrift eller elektrisk",
+        "sv": "Handvev, trampdrift eller elektrisk",
+        "en": "Hand crank, treadle or electric",
+        "de": "Handkurbel, Tretantrieb oder elektrisch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "podolsk-1m-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot venstre",
+        "da": "Flad side mod venstre",
+        "sv": "Platt sida åt vänster",
+        "en": "Flat side to the left",
+        "de": "Flache Seite nach links"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "podolsk-1m-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Sovjetisk rettsømsmaskin, også merket PMZ.",
+    "da": "Sovjetisk ligesømsmaskine, også mærket PMZ.",
+    "sv": "Sovjetisk raksömsmaskin, även märkt PMZ.",
+    "en": "Soviet straight stitch machine, also marked PMZ.",
+    "de": "Sowjetische Geradstichmaschine, auch mit PMZ gekennzeichnet."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Podolsk 1-M ble laget på samme fabrikk som Tsjajka. Bruksanvisningen er fra 1961.",
+          "da": "Podolsk 1-M blev lavet på samme fabrik som Tsjajka. Brugsanvisningen er fra 1961.",
+          "sv": "Podolsk 1-M tillverkades på samma fabrik som Tjajka. Bruksanvisningen är från 1961.",
+          "en": "The Podolsk 1-M was made at the same factory as the Chaika. The manual is from 1961.",
+          "de": "Die Podolsk 1-M kam aus demselben Werk wie die Tschaika. Die Anleitung ist von 1961."
+        },
+        "kilder": [
+          "podolsk-1m-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den kunne kjøpes med håndsveiv, med tråkke i bord eller skap, eller som elektrisk maskin. Hodet veier 11,5 kilo.",
+          "da": "Den kunne købes med håndsving, med trædeværk i bord eller skab eller som elektrisk maskine. Hovedet vejer 11,5 kilo.",
+          "sv": "Den kunde köpas med handvev, med trampa i bord eller skåp eller som elektrisk maskin. Huvudet väger 11,5 kilo.",
+          "en": "It could be bought with a hand crank, with a treadle in a table or cabinet, or as an electric machine. The head weighs 11.5 kilos.",
+          "de": "Es gab sie mit Handkurbel, mit Tretantrieb in Tisch oder Schrank oder als elektrische Maschine. Der Kopf wiegt 11,5 Kilo."
+        },
+        "kilder": [
+          "podolsk-1m-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Nålens flate side skal vende mot venstre. På mange andre maskiner er det omvendt, så se etter før du bytter nål.",
+          "da": "Nålens flade side skal vende mod venstre. På mange andre maskiner er det omvendt, så se efter, før du skifter nål.",
+          "sv": "Nålens platta sida ska vara vänd åt vänster. På många andra maskiner är det tvärtom, så titta efter innan du byter nål.",
+          "en": "The flat side of the needle must face left. On many other machines it is the other way round, so check before you change the needle.",
+          "de": "Die flache Nadelseite muss nach links zeigen. Bei vielen anderen Maschinen ist es umgekehrt, also schau vor dem Nadelwechsel nach."
+        },
+        "kilder": [
+          "podolsk-1m-manual"
+        ]
+      }
+    ]
+  }
+}

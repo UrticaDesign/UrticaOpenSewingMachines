@@ -16,7 +16,7 @@
     "usikkerhetsintervall",
     "lokaliteter",
     "samme_plattform_som",
-    "klon_av",
+    "konstruksjon_fra",
     "produksjonstall",
     "prisutvikling",
     "stingtype",
@@ -157,7 +157,7 @@
         "pattern": "^[a-z0-9-]+$"
       }
     },
-    "klon_av": {
+    "konstruksjon_fra": {
       "type": "string",
       "pattern": "^[a-z0-9-]*$"
     },
@@ -378,7 +378,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -392,6 +393,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -417,7 +421,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -431,6 +436,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -441,7 +449,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -455,6 +464,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -476,7 +488,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -490,6 +503,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -515,7 +531,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -529,6 +546,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -539,7 +559,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -553,6 +574,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -574,7 +598,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -588,6 +613,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -613,7 +641,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -627,6 +656,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -637,7 +669,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -651,6 +684,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -672,7 +708,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -686,6 +723,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -711,7 +751,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -725,6 +766,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -735,7 +779,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -749,6 +794,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -770,7 +818,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -784,6 +833,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -809,7 +861,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -823,6 +876,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -833,7 +889,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -847,6 +904,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -868,7 +928,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -882,6 +943,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -907,7 +971,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -921,6 +986,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -931,7 +999,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -945,6 +1014,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -966,7 +1038,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -980,6 +1053,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1005,7 +1081,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1019,6 +1096,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1029,7 +1109,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1043,6 +1124,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1064,7 +1148,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1078,6 +1163,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1103,7 +1191,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1117,6 +1206,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1127,7 +1219,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1141,6 +1234,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1162,7 +1258,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1176,6 +1273,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1201,7 +1301,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1215,6 +1316,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1225,7 +1329,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1239,6 +1344,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1260,7 +1368,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1274,6 +1383,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1299,7 +1411,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1313,6 +1426,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1323,7 +1439,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1337,6 +1454,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1358,7 +1478,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1372,6 +1493,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1397,7 +1521,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1411,6 +1536,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1421,7 +1549,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1435,6 +1564,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1456,7 +1588,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1470,6 +1603,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1495,7 +1631,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1509,6 +1646,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1519,7 +1659,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1533,6 +1674,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1554,7 +1698,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1568,6 +1713,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1593,7 +1741,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1607,6 +1756,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1617,7 +1769,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1631,6 +1784,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1652,7 +1808,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1666,6 +1823,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1691,7 +1851,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1705,6 +1866,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1715,7 +1879,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1729,6 +1894,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1750,7 +1918,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1764,6 +1933,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1789,7 +1961,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1803,6 +1976,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1813,7 +1989,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1827,6 +2004,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1848,7 +2028,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1862,6 +2043,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1887,7 +2071,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1901,6 +2086,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1911,7 +2099,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1925,6 +2114,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1946,7 +2138,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1960,6 +2153,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -1985,7 +2181,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -1999,6 +2196,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -2009,7 +2209,8 @@
                 "no",
                 "da",
                 "sv",
-                "en"
+                "en",
+                "de"
               ],
               "additionalProperties": false,
               "properties": {
@@ -2023,6 +2224,9 @@
                   "type": "string"
                 },
                 "en": {
+                  "type": "string"
+                },
+                "de": {
                   "type": "string"
                 }
               }
@@ -2037,7 +2241,8 @@
         "no",
         "da",
         "sv",
-        "en"
+        "en",
+        "de"
       ],
       "additionalProperties": false,
       "properties": {
@@ -2051,6 +2256,9 @@
           "type": "string"
         },
         "en": {
+          "type": "string"
+        },
+        "de": {
           "type": "string"
         }
       }
@@ -2079,7 +2287,8 @@
                   "no",
                   "da",
                   "sv",
-                  "en"
+                  "en",
+                  "de"
                 ],
                 "additionalProperties": false,
                 "properties": {
@@ -2093,6 +2302,9 @@
                     "type": "string"
                   },
                   "en": {
+                    "type": "string"
+                  },
+                  "de": {
                     "type": "string"
                   }
                 }
@@ -2122,7 +2334,8 @@
                   "no",
                   "da",
                   "sv",
-                  "en"
+                  "en",
+                  "de"
                 ],
                 "additionalProperties": false,
                 "properties": {
@@ -2136,6 +2349,9 @@
                     "type": "string"
                   },
                   "en": {
+                    "type": "string"
+                  },
+                  "de": {
                     "type": "string"
                   }
                 }

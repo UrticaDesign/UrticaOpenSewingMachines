@@ -29,9 +29,9 @@ sources:
     tittel: "Pfaff, oversikt over modeller"
     url: "https://www.naehmaschinenverzeichnis.de/verzeichnis-der-naehmaschinen/pfaff/"
     ressurstype: "database"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Oversikt over Pfaff-modeller. Knytter 38-6 til 1936 og omtrent 1940, med flat plate og CB-griper. 138 har roterende griper og flat plate."
@@ -48,6 +48,16 @@ Tråkkemaskin med rund spole, forløperen til Pfaff 30.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Pfaff 103 kom før Pfaff 30 og bygger på en griper av typen Wheeler & Wilson. (429)
+
+
+## Dette er spesielt
+
+Den trenger egne nåler som er kortere enn de vanlige. (429)
+
 
 ## Opplysninger
 

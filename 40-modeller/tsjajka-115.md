@@ -29,9 +29,9 @@ sources:
     tittel: "Tsjajka 115-1, bruksanvisning (1972)"
     url: "https://archive.org/details/ussr-1972-sewing-machine-chayka-115-1-marked"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Rettsøm og zigzagsøm opptil 5,5 mm. Tråkke i skap på hjul, løst spolehus, oscillerende griper og senkbar transportør. Flat side av nålen vender bakover. Lampe på 220 V."
@@ -40,9 +40,9 @@ sources:
     tittel: "Podolsk Mechanical Plant"
     url: "https://en.wikipedia.org/wiki/Podolsk_Mechanical_Plant"
     ressurstype: "database"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "ikke_testet"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "aapen_lisens"
     hva_kilden_skrev: "Fabrikken ble startet av Singer i 1900 og senere overtatt av staten. Symaskiner ble laget igjen fra slutten av 1945."
@@ -73,7 +73,14 @@ Sovjetisk zigzagmaskin i skap på hjul, også skrevet Chayka og Чайка («m�
 
 ## Historien
 
+Fabrikken i Podolsk ble bygd opp av firmaet Singer rundt 1900. Senere tok staten over, og fra slutten av 1945 ble det laget symaskiner der igjen. (438)
+
 Etter krigen fikk fabrikken utstyr fra Singers tidligere fabrikk i Wittenberge. (439)
+
+
+## Dette er spesielt
+
+Rettsømmen kan flyttes til høyre eller venstre. Transportøren kan kobles ut når du stopper eller broderer. (139)
 
 
 ## Opplysninger

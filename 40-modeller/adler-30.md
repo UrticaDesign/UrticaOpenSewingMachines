@@ -29,9 +29,9 @@ sources:
     tittel: "Adler 30, bruksanvisning"
     url: "https://archive.org/details/adler-30-de-en-fr-es"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "30-10 bruker nål 332 L, mens 30-50 og 30-70 bruker 332 LLG. Trykkfoten kan dreies, så maskinen syr i alle retninger. Fot- eller motordrift. Kontroller spenningen mot motorskiltet."
@@ -40,9 +40,9 @@ sources:
     tittel: "Adler, oversikt over modeller"
     url: "https://www.naehmaschinenverzeichnis.de/verzeichnis-der-naehmaschinen/adler/"
     ressurstype: "database"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Plasserer 30-1 omkring 1905, med nålesystem 332 (29x3)."
@@ -73,7 +73,14 @@ Skomakermaskin med trykkfot som kan dreies.
 
 ## Historien
 
+Adler 30 kom omkring 1905. (435)
+
 Den ble produsert på fabrikken til firmaet Kochs Adler i Bielefeld, for skomakere og lærarbeid. (436)
+
+
+## Dette er spesielt
+
+Trykkfoten flytter stoffet og kan dreies. Slik syr maskinen i alle retninger uten at du snur arbeidet. (138)
 
 
 ## Opplysninger

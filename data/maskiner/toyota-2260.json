@@ -1,0 +1,229 @@
+{
+  "id": "toyota-2260",
+  "merke": "Toyota",
+  "modell": "2260 og 2640",
+  "klasse": "2260 og 2640",
+  "undermerker": [
+    "Privileg 5006"
+  ],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "",
+      "region": "",
+      "land": "Japan",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "toyota-2260-manual",
+        "toyota-historie-aichi"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Fabrikken er ikke bekreftet. Toyota laget symaskiner i Japan.",
+        "da": "Fabrikken er ikke bekræftet. Toyota lavede symaskiner i Japan.",
+        "sv": "Fabriken är inte bekräftad. Toyota tillverkade symaskiner i Japan.",
+        "en": "The factory is not confirmed. Toyota made sewing machines in Japan.",
+        "de": "Das Werk ist nicht bestätigt. Toyota baute Nähmaschinen in Japan."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "toyota-historie-aichi"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og elastiske sting",
+        "da": "Ligesøm, zigzagsøm og elastiske sting",
+        "sv": "Raksöm, sicksacksöm och elastiska stygn",
+        "en": "Straight stitch, zigzag and stretch stitches",
+        "de": "Geradstich, Zickzack und elastische Stiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "toyota-2260-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm med bord som kan tas av",
+        "da": "Friarm med aftageligt bord",
+        "sv": "Friarm med löstagbart bord",
+        "en": "Free arm with a removable table",
+        "de": "Freiarm mit abnehmbarem Tisch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "toyota-2260-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Løst spolehus med rund spole",
+        "da": "Løst spolehus med rund spole",
+        "sv": "Löst spolhus med rund spole",
+        "en": "Removable bobbin case with a round bobbin",
+        "de": "Lose Spulenkapsel mit Rundspule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "toyota-2260-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side vendt bort fra deg",
+        "da": "Flad side vendt væk fra dig",
+        "sv": "Platt sida vänd bort från dig",
+        "en": "Flat side facing away from you",
+        "de": "Flache Seite von dir weg"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "toyota-2260-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control",
+        "de": "Fußanlasser"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "toyota-2260-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor. Hvor den sitter, er ikke bekreftet.",
+        "da": "Elektrisk motor. Hvor den sidder, er ikke bekræftet.",
+        "sv": "Elektrisk motor. Var den sitter är inte bekräftat.",
+        "en": "Electric motor. Where it sits is not confirmed.",
+        "de": "Elektromotor. Wo er sitzt, ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "toyota-2260-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Friarmsmaskin med elastiske sting, også solgt som Privileg 5006.",
+    "da": "Friarmsmaskine med elastiske sting, også solgt som Privileg 5006.",
+    "sv": "Friarmsmaskin med elastiska stygn, även såld som Privileg 5006.",
+    "en": "Free-arm machine with stretch stitches, also sold as Privileg 5006.",
+    "de": "Freiarmmaschine mit elastischen Stichen, auch als Privileg 5006 verkauft."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Toyotas symaskiner har sin bakgrunn i en flyfabrikk. Etter krigen gikk fabrikken over til fredelige varer, og den første symaskinen het HA-1.",
+          "da": "Toyotas symaskiner har deres baggrund i en flyfabrik. Efter krigen gik fabrikken over til fredelige varer, og den første symaskine hed HA-1.",
+          "sv": "Toyotas symaskiner har sin bakgrund i en flygplansfabrik. Efter kriget gick fabriken över till fredliga varor, och den första symaskinen hette HA-1.",
+          "en": "Toyota's sewing machines have their roots in an aircraft factory. After the war it switched to peacetime goods, and the first sewing machine was called HA-1.",
+          "de": "Toyotas Nähmaschinen gehen auf ein Flugzeugwerk zurück. Nach dem Krieg stellte es auf Friedensgüter um, die erste Nähmaschine hieß HA-1."
+        },
+        "kilder": [
+          "toyota-historie-aichi"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "I Tyskland ble den samme maskinen solgt som Privileg 5006.",
+          "da": "I Tyskland blev den samme maskine solgt som Privileg 5006.",
+          "sv": "I Tyskland såldes samma maskin som Privileg 5006.",
+          "en": "In Germany the same machine was sold as the Privileg 5006.",
+          "de": "In Deutschland wurde dieselbe Maschine als Privileg 5006 verkauft."
+        },
+        "kilder": [
+          "toyota-2260-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Maskinen har tre lengder rettsøm, fire slags zigzagsøm og flere elastiske sting på én velger.",
+          "da": "Maskinen har tre længder ligesøm, fire slags zigzagsøm og flere elastiske sting på én vælger.",
+          "sv": "Maskinen har tre längder raksöm, fyra slags sicksacksöm och flera elastiska stygn på en väljare.",
+          "en": "It has three straight stitch lengths, four kinds of zigzag and several stretch stitches on one selector.",
+          "de": "Sie hat drei Geradstichlängen, vier Zickzackarten und mehrere elastische Stiche an einem Wähler."
+        },
+        "kilder": [
+          "toyota-2260-manual"
+        ]
+      }
+    ]
+  }
+}

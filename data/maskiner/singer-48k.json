@@ -21,7 +21,7 @@
     }
   ],
   "samme_plattform_som": [],
-  "klon_av": "",
+  "konstruksjon_fra": "",
   "produksjonstall": [],
   "prisutvikling": [],
   "stingtype": [
@@ -51,7 +51,8 @@
         "no": "1900–1913",
         "da": "1900–1913",
         "sv": "1900–1913",
-        "en": "1900–1913"
+        "en": "1900–1913",
+        "de": "1900–1913"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -63,7 +64,8 @@
         "no": "Clydebank (Kilbowie), Skottland",
         "da": "Clydebank (Kilbowie), Skotland",
         "sv": "Clydebank (Kilbowie), Skottland",
-        "en": "Clydebank (Kilbowie), Scotland"
+        "en": "Clydebank (Kilbowie), Scotland",
+        "de": "Clydebank (Kilbowie), Schottland"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -75,7 +77,8 @@
         "no": "Rettsøm",
         "da": "Ligesøm",
         "sv": "Raksöm",
-        "en": "Straight stitch"
+        "en": "Straight stitch",
+        "de": "Geradstich"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -87,7 +90,8 @@
         "no": "Tråkke eller håndsveiv",
         "da": "Trædeværk eller håndsving",
         "sv": "Trampa eller handvev",
-        "en": "Treadle or hand crank"
+        "en": "Treadle or hand crank",
+        "de": "Tretantrieb oder Handkurbel"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -97,7 +101,8 @@
         "no": "48K1 og 48K3 har tråkke. 48K2 og 48K4 har håndsveiv.",
         "da": "48K1 og 48K3 har trædeværk. 48K2 og 48K4 har håndsving.",
         "sv": "48K1 och 48K3 har trampa. 48K2 och 48K4 har handvev.",
-        "en": "The 48K1 and 48K3 are treadles. The 48K2 and 48K4 are hand cranks."
+        "en": "The 48K1 and 48K3 are treadles. The 48K2 and 48K4 are hand cranks.",
+        "de": "48K1 und 48K3 haben Tretantrieb. 48K2 und 48K4 haben eine Handkurbel."
       }
     },
     "arm": {
@@ -105,7 +110,8 @@
         "no": "Flat plate",
         "da": "Flad plade",
         "sv": "Plan bädd",
-        "en": "Flat bed"
+        "en": "Flat bed",
+        "de": "Flachbett"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -117,7 +123,8 @@
         "no": "Skyttel som går i rett bane",
         "da": "Skyttel, der går i lige bane",
         "sv": "Skyttel som går i rak bana",
-        "en": "Shuttle in a straight race"
+        "en": "Shuttle in a straight race",
+        "de": "Schiffchen mit gerader Bahn"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -129,7 +136,8 @@
         "no": "Lang, smal spole i en skyttel",
         "da": "Lang, smal spole i en skyttel",
         "sv": "Lång, smal spole i en skyttel",
-        "en": "Long, narrow bobbin in a shuttle"
+        "en": "Long, narrow bobbin in a shuttle",
+        "de": "Lange, schmale Spule im Schiffchen"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -141,7 +149,8 @@
         "no": "15x1 (130/705 H)",
         "da": "15x1 (130/705 H)",
         "sv": "15x1 (130/705 H)",
-        "en": "15x1 (130/705 H)"
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -153,7 +162,8 @@
         "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
         "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
         "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
-        "en": "Which way the needle faces is not confirmed"
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -163,7 +173,8 @@
         "no": "Ingen strøm med tråkke eller håndsveiv. Er det satt på motor eller lampe, gjelder merkeplaten på den.",
         "da": "Ingen strøm med trædeværk eller håndsving. Er der sat motor eller lampe på, gælder mærkepladen på den.",
         "sv": "Ingen ström med trampa eller handvev. Har motor eller lampa satts på gäller märkplåten på den.",
-        "en": "No electricity with treadle or hand crank. If a motor or lamp has been added, go by its rating plate."
+        "en": "No electricity with treadle or hand crank. If a motor or lamp has been added, go by its rating plate.",
+        "de": "Kein Strom bei Tretantrieb oder Handkurbel. Ist ein Motor oder eine Lampe angebaut, gilt deren Typenschild."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -175,7 +186,8 @@
     "no": "Skotsk Singer med rett skyttelbane og blomsterdekor.",
     "da": "Skotsk Singer med lige skyttelbane og blomsterdekoration.",
     "sv": "Skotsk Singer med rak skyttelbana och blomsterdekor.",
-    "en": "Scottish Singer with a straight shuttle race and floral decoration."
+    "en": "Scottish Singer with a straight shuttle race and floral decoration.",
+    "de": "Schottische Singer mit gerader Schiffchenbahn und Blumendekor."
   },
   "omtale": {
     "historie": [
@@ -184,7 +196,8 @@
           "no": "48K ble laget i årene 1900–1913, og bare på Singers fabrikk Kilbowie i Clydebank.",
           "da": "48K blev lavet i årene 1900–1913 og kun på Singers fabrik Kilbowie i Clydebank.",
           "sv": "48K tillverkades åren 1900–1913, och bara på Singers fabrik Kilbowie i Clydebank.",
-          "en": "The 48K was made in 1900–1913, and only at Singer's Kilbowie factory in Clydebank."
+          "en": "The 48K was made in 1900–1913, and only at Singer's Kilbowie factory in Clydebank.",
+          "de": "Die 48K wurde 1900–1913 gebaut, und nur in Singers Werk Kilbowie in Clydebank."
         },
         "kilder": [
           "ssi-48"
@@ -197,7 +210,8 @@
           "no": "Alle har samme dekor, kalt Ottoman Carnation. Maskiner solgt i India har i tillegg en stjerne midt på platen.",
           "da": "Alle har samme dekoration, kaldet Ottoman Carnation. Maskiner solgt i Indien har desuden en stjerne midt på pladen.",
           "sv": "Alla har samma dekor, kallad Ottoman Carnation. Maskiner som såldes i Indien har dessutom en stjärna mitt på plattan.",
-          "en": "All have the same decoration, called Ottoman Carnation. Machines sold in India also have a star in the middle of the bed."
+          "en": "All have the same decoration, called Ottoman Carnation. Machines sold in India also have a star in the middle of the bed.",
+          "de": "Alle haben dasselbe Dekor, Ottoman Carnation genannt. In Indien verkaufte Maschinen haben zusätzlich einen Stern mitten auf dem Bett."
         },
         "kilder": [
           "ssi-48"

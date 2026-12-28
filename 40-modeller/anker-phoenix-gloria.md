@@ -30,9 +30,9 @@ sources:
     tittel: "Anker-Phoenix Gloria Automatic og ZZ, bruksanvisning"
     url: "https://archive.org/details/anker-phoenix-gloria-a-zz-user-manual-de"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Nål 705, løst spolehus og fotpedal. Motor for 110 eller 220 V, eller tråkke. Omtaler også en friarmsutgave. Bielefeld."
@@ -41,9 +41,9 @@ sources:
     tittel: "Phoenix, oversikt over modeller"
     url: "https://www.naehmaschinenverzeichnis.de/verzeichnis-der-naehmaschinen/phoenix/"
     ressurstype: "database"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Gloria har aluminiumskropp, og friarmsutgaven Automatic har ti mønsterskiver. Oppgir ikke årstall."
@@ -75,6 +75,11 @@ Lett maskin i aluminium, i utgavene Automatic og ZZ.
 ## Historien
 
 Anker og Phoenix i Bielefeld slo seg sammen i 1958–59. Symaskinene tok slutt i 1969. (512)
+
+
+## Dette er spesielt
+
+Automatic med friarm har ti skiver til mønstersøm. (432)
 
 
 ## Opplysninger

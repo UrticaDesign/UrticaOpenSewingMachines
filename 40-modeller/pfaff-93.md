@@ -41,9 +41,9 @@ sources:
     tittel: "Pfaff 93, bruksanvisning"
     url: "https://archive.org/details/pfaff-93-user-manual-de"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Friarm med zigzagsøm, roterende griper, løst spolehus, fotpedal og nål 130 med flat side bakover. Oppgir fabrikken i Karlsruhe-Durlach."
@@ -60,6 +60,16 @@ Friarmsmaskin med nyttesting og strekksting.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Pfaff 93 er knyttet til fabrikken i Karlsruhe-Durlach, der Gritzner-Kayser holdt til. (130, 122)
+
+
+## Dette er spesielt
+
+Friarmen er særlig nyttig når du skal stoppe hull i smale, rørformede plagg. Griperen tåler over 1200 sting i minuttet. (130)
+
 
 ## Opplysninger
 

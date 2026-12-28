@@ -1,0 +1,463 @@
+{
+ "tittel": {
+  "no": "Reklame og kjønnsroller",
+  "da": "Reklame og kønsroller",
+  "sv": "Reklam och könsroller",
+  "en": "Advertising and gender roles",
+  "de": "Werbung und Geschlechterrollen"
+ },
+ "ingress": {
+  "no": "Hvem viste symaskinannonsene, og hva lovet de? Her beskriver vi annonsene med egne ord. Vi viser ikke bildene.",
+  "da": "Hvem viste symaskineannoncerne, og hvad lovede de? Her beskriver vi annoncerne med egne ord. Vi viser ikke billederne.",
+  "sv": "Vilka visade symaskinsannonserna, och vad lovade de? Här beskriver vi annonserna med egna ord. Vi visar inte bilderna.",
+  "en": "Who did sewing machine advertisements show, and what did they promise? Here we describe them in our own words. We do not show the pictures.",
+  "de": "Wen zeigten die Nähmaschinenanzeigen, und was versprachen sie? Hier beschreiben wir sie mit eigenen Worten. Die Bilder zeigen wir nicht."
+ },
+ "forbehold": {
+  "no": "En annonse viser hva et firma ville selge. Den viser ikke hvordan folk levde.",
+  "da": "En annonce viser, hvad et firma ville sælge. Den viser ikke, hvordan folk levede.",
+  "sv": "En annons visar vad ett företag ville sälja. Den visar inte hur människor levde.",
+  "en": "An advertisement shows what a company wanted to sell. It does not show how people lived.",
+  "de": "Eine Anzeige zeigt, was eine Firma verkaufen wollte. Sie zeigt nicht, wie die Menschen lebten."
+ },
+ "deler": [
+  {
+   "id": "kort",
+   "tittel": {
+    "no": "Små kort med store løfter",
+    "da": "Små kort med store løfter",
+    "sv": "Små kort med stora löften",
+    "en": "Small cards, big promises",
+    "de": "Kleine Karten, große Versprechen"
+   },
+   "avsnitt": [
+    {
+     "id": "uten-maskin",
+     "tittel": {
+      "no": "Kort uten symaskin",
+      "da": "Kort uden symaskine",
+      "sv": "Kort utan symaskin",
+      "en": "Cards without a machine",
+      "de": "Karten ohne Maschine"
+     },
+     "tekst": {
+      "no": "På 1800-tallet delte firmaene ut små reklamekort. De fleste viste ikke symaskinen i det hele tatt. De viste kattunger, hester, blomster, barn og kvinner i moteklær.",
+      "da": "I 1800-tallet delte firmaerne små reklamekort ud. De fleste viste slet ikke symaskinen. De viste killinger, heste, blomster, børn og kvinder i modetøj.",
+      "sv": "På 1800-talet delade företagen ut små reklamkort. De flesta visade inte symaskinen alls. De visade kattungar, hästar, blommor, barn och kvinnor i modekläder.",
+      "en": "In the 19th century companies handed out small trade cards. Most did not show the sewing machine at all. They showed kittens, horses, flowers, children and women in fashionable clothes.",
+      "de": "Im 19. Jahrhundert verteilten die Firmen kleine Werbekarten. Die meisten zeigten die Nähmaschine gar nicht. Sie zeigten Kätzchen, Pferde, Blumen, Kinder und Frauen in modischer Kleidung."
+     },
+     "kilder": [
+      "ismacs-reklamekort"
+     ]
+    },
+    {
+     "id": "farger",
+     "tittel": {
+      "no": "Farger gjorde kortene til pynt",
+      "da": "Farver gjorde kortene pyntelige",
+      "sv": "Färger gjorde korten dekorativa",
+      "en": "Colour made the cards decorative",
+      "de": "Farbe machte die Karten dekorativ"
+     },
+     "tekst": {
+      "no": "De første kortene var som regel trykt i én farge. Fra midten av 1870-tallet kom trykk i flere farger, og kortene ble mer til pynt.",
+      "da": "De første kort var som regel trykt i én farve. Fra midten af 1870'erne kom tryk i flere farver, og kortene blev mere til pynt.",
+      "sv": "De första korten var oftast tryckta i en färg. Från mitten av 1870-talet kom tryck i flera färger, och korten blev mer till prydnad.",
+      "en": "The first cards were usually printed in one colour. From the mid-1870s printing in several colours arrived, and the cards became more decorative.",
+      "de": "Die ersten Karten waren meist einfarbig gedruckt. Ab Mitte der 1870er Jahre gab es Druck in mehreren Farben, und die Karten wurden dekorativer."
+     },
+     "kilder": [
+      "ismacs-reklamekort"
+     ]
+    },
+    {
+     "id": "barn",
+     "tittel": {
+      "no": "Barn ved maskinen",
+      "da": "Børn ved maskinen",
+      "sv": "Barn vid maskinen",
+      "en": "Children at the machine",
+      "de": "Kinder an der Maschine"
+     },
+     "tekst": {
+      "no": "Noen kort viste barn som sydde. Det kan leses som et løfte: Er det så lett at et barn klarer det, klarer du det også.",
+      "da": "Nogle kort viste børn, der syede. Det kan læses som et løfte: Er det så let, at et barn kan, så kan du også.",
+      "sv": "Några kort visade barn som sydde. Det kan läsas som ett löfte: Är det så lätt att ett barn klarar det, så klarar du det också.",
+      "en": "Some cards showed children sewing. It can be read as a promise: if it is easy enough for a child, you can do it too.",
+      "de": "Manche Karten zeigten nähende Kinder. Das lässt sich als Versprechen lesen: Wenn es ein Kind kann, kannst du es auch."
+     },
+     "kilder": [
+      "ismacs-reklamekort"
+     ]
+    },
+    {
+     "id": "verden",
+     "tittel": {
+      "no": "Hele verden ved en Singer",
+      "da": "Hele verden ved en Singer",
+      "sv": "Hela världen vid en Singer",
+      "en": "The whole world at a Singer",
+      "de": "Die ganze Welt an einer Singer"
+     },
+     "tekst": {
+      "no": "Til verdensutstillingen i Chicago i 1893 laget Singer en kortserie med mennesker fra mange land i folkedrakt. Budskapet var at maskinen fantes overalt. Tekstene bakpå bygget på datidens rasetenkning, og vi gjengir dem ikke.",
+      "da": "Til verdensudstillingen i Chicago i 1893 lavede Singer en kortserie med mennesker fra mange lande i folkedragt. Budskabet var, at maskinen fandtes overalt. Teksterne på bagsiden byggede på datidens racetænkning, og vi gengiver dem ikke.",
+      "sv": "Till världsutställningen i Chicago 1893 gjorde Singer en kortserie med människor från många länder i folkdräkt. Budskapet var att maskinen fanns överallt. Texterna på baksidan byggde på dåtidens rastänkande, och vi återger dem inte.",
+      "en": "For the 1893 world's fair in Chicago, Singer made a series of cards with people from many countries in traditional dress. The message was that the machine was everywhere. The texts on the back relied on the racial thinking of the time, and we do not repeat them.",
+      "de": "Zur Weltausstellung in Chicago 1893 gab Singer eine Kartenserie mit Menschen aus vielen Ländern in Tracht heraus. Die Botschaft war, dass es die Maschine überall gab. Die Texte auf der Rückseite beruhten auf dem Rassendenken der Zeit, und wir geben sie nicht wieder."
+     },
+     "kilder": [
+      "wisconsin-singer-kort"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hvem",
+   "tittel": {
+    "no": "Hvem annonsene viste",
+    "da": "Hvem annoncerne viste",
+    "sv": "Vilka annonserna visade",
+    "en": "Who the advertisements showed",
+    "de": "Wen die Anzeigen zeigten"
+   },
+   "avsnitt": [
+    {
+     "id": "kvinner",
+     "tittel": {
+      "no": "Mest kvinner",
+      "da": "Mest kvinder",
+      "sv": "Mest kvinnor",
+      "en": "Mostly women",
+      "de": "Meist Frauen"
+     },
+     "tekst": {
+      "no": "Britiske annonser fra 1850- til 1870-tallet viste mest kvinner. Maskinene fikk navn som Princess, Cleopatra og Belgravia, etter en fin bydel i London. Navnene skulle få maskinen til å virke kvinnelig og fornem.",
+      "da": "Britiske annoncer fra 1850'erne til 1870'erne viste mest kvinder. Maskinerne fik navne som Princess, Cleopatra og Belgravia, efter en fin bydel i London. Navnene skulle få maskinen til at virke kvindelig og fornem.",
+      "sv": "Brittiska annonser från 1850- till 1870-talet visade mest kvinnor. Maskinerna fick namn som Princess, Cleopatra och Belgravia, efter en fin stadsdel i London. Namnen skulle få maskinen att verka kvinnlig och förnäm.",
+      "en": "British advertisements from the 1850s to the 1870s mostly showed women. Machines were given names such as Princess, Cleopatra and Belgravia, after a smart district of London. The names were meant to make the machine seem feminine and refined.",
+      "de": "Britische Anzeigen von den 1850er bis zu den 1870er Jahren zeigten meist Frauen. Die Maschinen hießen Princess, Cleopatra oder Belgravia, nach einem vornehmen Viertel in London. Die Namen sollten die Maschine weiblich und vornehm wirken lassen."
+     },
+     "kilder": [
+      "yen-viktoriansk-2014"
+     ]
+    },
+    {
+     "id": "ektemannen",
+     "tittel": {
+      "no": "Mannen skulle betale",
+      "da": "Manden skulle betale",
+      "sv": "Mannen skulle betala",
+      "en": "The husband was to pay",
+      "de": "Der Mann sollte zahlen"
+     },
+     "tekst": {
+      "no": "Noen annonser snakket til mannen. I 1868 ble han bedt om å kjøpe en maskin til kona, søsteren eller en venn. En annen annonse samme år antydet at en omtenksom ektemann burde gjøre det.",
+      "da": "Nogle annoncer talte til manden. I 1868 blev han bedt om at købe en maskine til konen, søsteren eller en ven. En anden annonce samme år antydede, at en omsorgsfuld ægtemand burde gøre det.",
+      "sv": "Några annonser talade till mannen. 1868 uppmanades han att köpa en maskin till hustrun, systern eller en vän. En annan annons samma år antydde att en omtänksam make borde göra det.",
+      "en": "Some advertisements spoke to the man. In 1868 he was asked to buy a machine for his wife, his sister or a friend. Another that year hinted that a caring husband ought to do so.",
+      "de": "Manche Anzeigen sprachen den Mann an. 1868 sollte er eine Maschine für seine Frau, seine Schwester oder jemanden aus dem Freundeskreis kaufen. Eine andere Anzeige aus demselben Jahr deutete an, ein fürsorglicher Ehemann müsse das tun."
+     },
+     "kilder": [
+      "yen-viktoriansk-2014"
+     ]
+    },
+    {
+     "id": "bruden",
+     "tittel": {
+      "no": "Bruden og kona som sa fra",
+      "da": "Bruden og konen, der sagde fra",
+      "sv": "Bruden och hustrun som sa ifrån",
+      "en": "The bride, and the wife who spoke up",
+      "de": "Die Braut und die Frau, die sich wehrte"
+     },
+     "tekst": {
+      "no": "Amerikanske kort viste bruder som fikk symaskin i gave av mannen. Et annet kort snudde rollene med humor: Kona krever ny symaskin, ellers vil hun skilles.",
+      "da": "Amerikanske kort viste brude, der fik en symaskine i gave af manden. Et andet kort vendte rollerne med humor: Konen kræver en ny symaskine, ellers vil hun skilles.",
+      "sv": "Amerikanska kort visade brudar som fick en symaskin i present av mannen. Ett annat kort vände på rollerna med humor: Hustrun kräver en ny symaskin, annars vill hon skiljas.",
+      "en": "American cards showed brides given a sewing machine by their husbands. Another card turned the roles around with humour: the wife demands a new machine, or she wants a divorce.",
+      "de": "Amerikanische Karten zeigten Bräute, die vom Mann eine Nähmaschine geschenkt bekamen. Eine andere Karte drehte die Rollen mit Humor um: Die Frau verlangt eine neue Maschine, sonst will sie die Scheidung."
+     },
+     "kilder": [
+      "friedrichs-sewing-modernity-2018"
+     ]
+    },
+    {
+     "id": "merket",
+     "tittel": {
+      "no": "Kvinnen i det røde merket",
+      "da": "Kvinden i det røde mærke",
+      "sv": "Kvinnan i det röda märket",
+      "en": "The woman in the red emblem",
+      "de": "Die Frau im roten Zeichen"
+     },
+     "tekst": {
+      "no": "Fra 1870 brukte Singer en stor rød S med en kvinne som syr. Merket var i bruk minst til 1920. Slik ble en syende kvinne selve tegnet på firmaet.",
+      "da": "Fra 1870 brugte Singer et stort rødt S med en kvinde, der syr. Mærket var i brug mindst til 1920. Sådan blev en syende kvinde selve tegnet på firmaet.",
+      "sv": "Från 1870 använde Singer ett stort rött S med en kvinna som syr. Märket användes minst till 1920. Så blev en syende kvinna själva tecknet för företaget.",
+      "en": "From 1870 Singer used a large red S with a woman sewing. The emblem was in use until at least 1920. A woman sewing thus became the very sign of the company.",
+      "de": "Ab 1870 verwendete Singer ein großes rotes S mit einer nähenden Frau. Das Zeichen war mindestens bis 1920 in Gebrauch. So wurde eine nähende Frau zum Zeichen der Firma."
+     },
+     "kilder": [
+      "europeana-singer"
+     ]
+    },
+    {
+     "id": "wriezen",
+     "tittel": {
+      "no": "Et hefte fra butikken",
+      "da": "Et hæfte fra butikken",
+      "sv": "Ett häfte från butiken",
+      "en": "A booklet from the shop",
+      "de": "Ein Heft aus dem Laden"
+     },
+     "tekst": {
+      "no": "Rundt 1910 delte en Singer-butikk i den tyske byen Wriezen ut et hefte med ti maskiner. På forsiden sitter en kvinne i langt skjørt og syr.",
+      "da": "Omkring 1910 delte en Singer-butik i den tyske by Wriezen et hæfte med ti maskiner ud. På forsiden sidder en kvinde i lang nederdel og syr.",
+      "sv": "Omkring 1910 delade en Singer-butik i den tyska staden Wriezen ut ett häfte med tio maskiner. På omslaget sitter en kvinna i lång kjol och syr.",
+      "en": "Around 1910 a Singer shop in the German town of Wriezen gave out a booklet with ten machines. On the cover a woman in a long skirt sits sewing.",
+      "de": "Um 1910 verteilte ein Singer-Geschäft in Wriezen ein Heft mit zehn Maschinen. Auf dem Umschlag sitzt eine Frau in langem Rock und näht."
+     },
+     "kilder": [
+      "lgv-singer-brosjyre-1910"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lofter",
+   "tittel": {
+    "no": "Hva annonsene lovet",
+    "da": "Hvad annoncerne lovede",
+    "sv": "Vad annonserna lovade",
+    "en": "What the advertisements promised",
+    "de": "Was die Anzeigen versprachen"
+   },
+   "avsnitt": [
+    {
+     "id": "tid",
+     "tittel": {
+      "no": "Tid og en god venninne",
+      "da": "Tid og en god veninde",
+      "sv": "Tid och en god väninna",
+      "en": "Time and a good friend",
+      "de": "Zeit und eine gute Freundin"
+     },
+     "tekst": {
+      "no": "Annonsene lovet spart tid. På 1860- og 1870-tallet ble maskinen også kalt en venn og en god tjener.",
+      "da": "Annoncerne lovede sparet tid. I 1860'erne og 1870'erne blev maskinen også kaldt en ven og en god tjener.",
+      "sv": "Annonserna lovade sparad tid. På 1860- och 1870-talet kallades maskinen också en vän och en god tjänare.",
+      "en": "The advertisements promised saved time. In the 1860s and 1870s the machine was also called a friend and a good servant.",
+      "de": "Die Anzeigen versprachen Zeitersparnis. In den 1860er und 1870er Jahren hieß die Maschine auch Freundin und gute Dienerin."
+     },
+     "kilder": [
+      "yen-viktoriansk-2014"
+     ]
+    },
+    {
+     "id": "mor",
+     "tittel": {
+      "no": "Sy og passe barn",
+      "da": "Sy og passe børn",
+      "sv": "Sy och passa barn",
+      "en": "Sew and mind the children",
+      "de": "Nähen und Kinder hüten"
+     },
+     "tekst": {
+      "no": "En amerikansk annonse viste hvordan mor kunne sy og passe barn samtidig. En annen viste maskinen som et lite skrivebord, nesten som på et kontor, men hjemme.",
+      "da": "En amerikansk annonce viste, hvordan mor kunne sy og passe børn på samme tid. En anden viste maskinen som et lille skrivebord, næsten som på et kontor, men hjemme.",
+      "sv": "En amerikansk annons visade hur mamma kunde sy och passa barn samtidigt. En annan visade maskinen som ett litet skrivbord, nästan som på ett kontor, men hemma.",
+      "en": "One American advertisement showed how a mother could sew and mind children at the same time. Another showed the machine like a small desk, almost as in an office, but at home.",
+      "de": "Eine amerikanische Anzeige zeigte, wie die Mutter gleichzeitig nähen und Kinder hüten konnte. Eine andere zeigte die Maschine wie einen kleinen Schreibtisch, fast wie im Büro, aber zu Hause."
+     },
+     "kilder": [
+      "friedrichs-sewing-modernity-2018"
+     ]
+    },
+    {
+     "id": "broderi",
+     "tittel": {
+      "no": "Søm som kunst",
+      "da": "Syning som kunst",
+      "sv": "Sömnad som konst",
+      "en": "Sewing as art",
+      "de": "Nähen als Kunst"
+     },
+     "tekst": {
+      "no": "Tidlig på 1890-tallet fikk Singer en egen broderiavdeling. Den laget utstillinger og reklame i mange land. Broderi ble vist som kunst, langt fra arbeidet i fabrikkene.",
+      "da": "Tidligt i 1890'erne fik Singer en egen broderiafdeling. Den lavede udstillinger og reklame i mange lande. Broderi blev vist som kunst, langt fra arbejdet på fabrikkerne.",
+      "sv": "I början av 1890-talet fick Singer en egen broderiavdelning. Den gjorde utställningar och reklam i många länder. Broderi visades som konst, långt från arbetet i fabrikerna.",
+      "en": "In the early 1890s Singer got its own embroidery department. It made exhibitions and advertising in many countries. Embroidery was shown as art, far from the work in factories.",
+      "de": "Anfang der 1890er Jahre bekam Singer eine eigene Stickereiabteilung. Sie machte Ausstellungen und Werbung in vielen Ländern. Stickerei wurde als Kunst gezeigt, weit weg von der Arbeit in den Fabriken."
+     },
+     "kilder": [
+      "cruz-marketing-hearth-2014"
+     ]
+    },
+    {
+     "id": "lys",
+     "tittel": {
+      "no": "Skån øynene",
+      "da": "Skån øjnene",
+      "sv": "Skona ögonen",
+      "en": "Spare your eyes",
+      "de": "Schone die Augen"
+     },
+     "tekst": {
+      "no": "I 1924 reklamerte Singer i Tyskland for elektrisk lys til symaskinen. Løftet var at øynene ble mindre slitne.",
+      "da": "I 1924 reklamerede Singer i Tyskland for elektrisk lys til symaskinen. Løftet var, at øjnene blev skånet.",
+      "sv": "1924 gjorde Singer i Tyskland reklam för elektriskt ljus till symaskinen. Löftet var att ögonen skonades.",
+      "en": "In 1924 Singer in Germany advertised an electric light for the sewing machine. The promise was that it spared the eyes.",
+      "de": "1924 warb Singer in Deutschland für ein elektrisches Licht an der Nähmaschine. Das Versprechen war, dass es die Augen schont."
+     },
+     "kilder": [
+      "mek-singer-sylys-1924"
+     ]
+    },
+    {
+     "id": "ny",
+     "tittel": {
+      "no": "Helt ny",
+      "da": "Helt ny",
+      "sv": "Helt ny",
+      "en": "All new",
+      "de": "Ganz neu"
+     },
+     "tekst": {
+      "no": "Rundt 1940 lovet et reklameblad for Elna den første helt nye symaskinen på femti år. Det var firmaets egne ord.",
+      "da": "Omkring 1940 lovede et reklameblad for Elna den første helt nye symaskine i halvtreds år. Det var firmaets egne ord.",
+      "sv": "Omkring 1940 lovade ett reklamblad för Elna den första helt nya symaskinen på femtio år. Det var företagets egna ord.",
+      "en": "Around 1940 a leaflet for the Elna promised the first all-new sewing machine in fifty years. Those were the company's own words.",
+      "de": "Um 1940 versprach ein Werbeblatt für die Elna die erste ganz neue Nähmaschine seit fünfzig Jahren. Das waren die Worte der Firma."
+     },
+     "kilder": [
+      "mfg-elna-blad-1940"
+     ],
+     "maskiner": {
+      "ider": [
+       "elna-1-grasshopper"
+      ]
+     }
+    },
+    {
+     "id": "baerbar",
+     "tittel": {
+      "no": "Lett å ta med",
+      "da": "Let at tage med",
+      "sv": "Lätt att ta med",
+      "en": "Easy to carry",
+      "de": "Leicht mitzunehmen"
+     },
+     "tekst": {
+      "no": "I 1956 bestilte Zündapp et reklamebilde av en kvinne med symaskinkofferten i hånden. Bildet viser maskinen som noe du kan ta med deg.",
+      "da": "I 1956 bestilte Zündapp et reklamebillede af en kvinde med symaskinekufferten i hånden. Billedet viser maskinen som noget, du kan tage med dig.",
+      "sv": "1956 beställde Zündapp en reklambild av en kvinna med symaskinsväskan i handen. Bilden visar maskinen som något du kan ta med dig.",
+      "en": "In 1956 Zündapp commissioned an advertising photo of a woman with the sewing machine case in her hand. It shows the machine as something you can take with you.",
+      "de": "1956 gab Zündapp ein Werbefoto einer Frau mit dem Nähmaschinenkoffer in der Hand in Auftrag. Das Bild zeigt die Maschine als etwas, das man mitnehmen kann."
+     },
+     "kilder": [
+      "dtm-zuendapp-foto-1956"
+     ],
+     "maskiner": {
+      "ider": [
+       "zuendapp-elcona"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "utenfor",
+   "tittel": {
+    "no": "Det annonsene ikke viste",
+    "da": "Det, annoncerne ikke viste",
+    "sv": "Det som annonserna inte visade",
+    "en": "What the advertisements left out",
+    "de": "Was die Anzeigen nicht zeigten"
+   },
+   "avsnitt": [
+    {
+     "id": "lonnsarbeid",
+     "tittel": {
+      "no": "Søm for å tjene penger",
+      "da": "Syning for at tjene penge",
+      "sv": "Sömnad för att tjäna pengar",
+      "en": "Sewing for money",
+      "de": "Nähen für Geld"
+     },
+     "tekst": {
+      "no": "Britiske annonser snakket gjerne om fine stuer. Men midt på 1870-tallet gikk minst halvparten av maskinene til hjemmene til fattigere familier, som sydde for å tjene penger.",
+      "da": "Britiske annoncer talte gerne om fine stuer. Men midt i 1870'erne gik mindst halvdelen af maskinerne til hjemmene til fattigere familier, der syede for at tjene penge.",
+      "sv": "Brittiska annonser talade gärna om fina salonger. Men i mitten av 1870-talet gick minst hälften av hemmens maskiner till fattigare familjer, som sydde för att tjäna pengar.",
+      "en": "British advertisements liked to talk about elegant rooms. But by the mid-1870s at least half of the machines sold to homes went to poorer families, who sewed to earn money.",
+      "de": "Britische Anzeigen sprachen gern von feinen Salons. Doch Mitte der 1870er Jahre ging mindestens die Hälfte der Maschinen für Haushalte an ärmere Familien, die nähten, um Geld zu verdienen."
+     },
+     "kilder": [
+      "yen-viktoriansk-2014"
+     ]
+    },
+    {
+     "id": "selgerne",
+     "tittel": {
+      "no": "Ikke bare reklame",
+      "da": "Ikke kun reklame",
+      "sv": "Inte bara reklam",
+      "en": "Not only advertising",
+      "de": "Nicht nur Werbung"
+     },
+     "tekst": {
+      "no": "Reklamen forklarer ikke alt. En forsker mener at Singer lyktes ute i verden på grunn av selgerne og servicen, ikke fordi firmaet reklamerte mye.",
+      "da": "Reklamen forklarer ikke alt. En forsker mener, at Singer fik succes ude i verden på grund af sælgerne og servicen, ikke fordi firmaet reklamerede meget.",
+      "sv": "Reklamen förklarar inte allt. En forskare menar att Singer lyckades ute i världen tack vare försäljarna och servicen, inte för att företaget gjorde mycket reklam.",
+      "en": "Advertising does not explain everything. One researcher argues that Singer succeeded around the world because of its sellers and service, not because it advertised a lot.",
+      "de": "Werbung erklärt nicht alles. Ein Forscher meint, dass Singer weltweit wegen der Vertreter und des Service Erfolg hatte, nicht wegen vieler Werbung."
+     },
+     "kilder": [
+      "godley-selling"
+     ]
+    },
+    {
+     "id": "kurs",
+     "tittel": {
+      "no": "Kurs og konkurranser",
+      "da": "Kurser og konkurrencer",
+      "sv": "Kurser och tävlingar",
+      "en": "Lessons and contests",
+      "de": "Kurse und Wettbewerbe"
+     },
+     "tekst": {
+      "no": "I USA i 1958 brukte Singer omkring tre millioner dollar i året på annonser. Firmaet hadde også gratis kurs for 363 000 kvinner i året, og sykonkurranser med premier.",
+      "da": "I USA i 1958 brugte Singer omkring tre millioner dollar om året på annoncer. Firmaet havde også gratis kurser for 363.000 kvinder om året og sykonkurrencer med præmier.",
+      "sv": "I USA 1958 lade Singer omkring tre miljoner dollar om året på annonser. Företaget hade också gratis kurser för 363 000 kvinnor om året och sytävlingar med priser.",
+      "en": "In the USA in 1958 Singer spent about three million dollars a year on advertising. It also gave free lessons to 363,000 women a year and ran sewing contests with prizes.",
+      "de": "In den USA gab Singer 1958 rund drei Millionen Dollar im Jahr für Anzeigen aus. Die Firma bot auch jährlich 363.000 Frauen kostenlose Kurse und Nähwettbewerbe mit Preisen an."
+     },
+     "kilder": [
+      "time-sew-and-reap-1958"
+     ]
+    },
+    {
+     "id": "singapore",
+     "tittel": {
+      "no": "Prøv hjemme i fem dager",
+      "da": "Prøv hjemme i fem dage",
+      "sv": "Prova hemma i fem dagar",
+      "en": "Try it at home for five days",
+      "de": "Fünf Tage zu Hause testen"
+     },
+     "tekst": {
+      "no": "I Singapore på 1950-tallet kunne folk leie en Singer for omkring 12 dollar i måneden. De kunne også prøve den gratis hjemme i fem dager. De fleste kvinnene der sydde klærne sine selv.",
+      "da": "I Singapore i 1950'erne kunne folk leje en Singer for omkring 12 dollar om måneden. De kunne også prøve den gratis hjemme i fem dage. De fleste kvinder dér syede selv deres tøj.",
+      "sv": "I Singapore på 1950-talet kunde folk hyra en Singer för omkring 12 dollar i månaden. De kunde också prova den gratis hemma i fem dagar. De flesta kvinnor där sydde sina egna kläder.",
+      "en": "In Singapore in the 1950s people could hire a Singer for about 12 dollars a month. They could also try it free at home for five days. Most women there made their own clothes.",
+      "de": "In Singapur konnte man in den 1950er Jahren eine Singer für etwa 12 Dollar im Monat mieten. Man konnte sie auch fünf Tage kostenlos zu Hause testen. Die meisten Frauen dort nähten ihre Kleidung selbst."
+     },
+     "kilder": [
+      "nms-singer-annonse-1960"
+     ]
+    }
+   ]
+  }
+ ]
+}

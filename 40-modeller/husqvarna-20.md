@@ -29,9 +29,9 @@ sources:
     tittel: "Husqvarna 20 Zig-Zag, bruksanvisning"
     url: "https://archive.org/details/husqvarna-20-zig-zag-user-manual-en"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Bruksanvisning for zigzagmaskinen i klasse 20. Skanningen er delvis dreid, så den er bare lest i utdrag."

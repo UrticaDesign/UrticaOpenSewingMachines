@@ -40,9 +40,9 @@ sources:
     tittel: "Necchi Supernova, servicehåndbok"
     url: "https://archive.org/details/manualzilla-id-6013349"
     ressurstype: "service_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Oscillerende griper, løst spolehus, innebygd motor i armen med to hastigheter, og automatikk øverst i armen. Bare brukt til fakta om oppbygningen."
@@ -62,9 +62,9 @@ sources:
     tittel: "BU Supernova"
     url: "https://www.adidesignmuseum.org/en/collection/bu-supernova-sewing-machine/"
     ressurstype: "museum"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Formgitt av Marcello Nizzoli. Fikk designprisen Compasso d'Oro i 1954."
@@ -107,6 +107,13 @@ Italiensk designmaskin med mønsterautomat i armen.
 ## Historien
 
 Supernova kom i 1953. (427)
+
+Marcello Nizzoli tegnet formen. Selve maskinene ble produsert av firmaet Necchi. Supernova fikk designprisen Compasso d'Oro i 1954. (437)
+
+
+## Dette er spesielt
+
+Skiver øverst i armen lager mønstrene. Motoren sitter inne i armen og har to hastigheter. (207)
 
 
 ## Opplysninger

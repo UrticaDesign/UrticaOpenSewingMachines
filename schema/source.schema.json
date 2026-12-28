@@ -22,7 +22,8 @@
     "rettigheter",
     "lenkestatus",
     "lenke_testet",
-    "hva_kilden_skrev"
+    "hva_kilden_skrev",
+    "tilgang"
   ],
   "properties": {
     "id": {
@@ -120,7 +121,9 @@
         "forum_post",
         "video",
         "offentlig_veiledning",
-        "forskning"
+        "forskning",
+        "laerebok",
+        "bok"
       ]
     },
     "sosial_kilde": {
@@ -128,7 +131,7 @@
     },
     "originalsprak": {
       "type": "string",
-      "pattern": "^(no|da|sv|en|de|nl|it|es|sh|fr|ru|ja)(, (no|da|sv|en|de|nl|it|es|sh|fr|ru|ja))*$"
+      "pattern": "^(no|da|sv|en|de|nl|it|es|sh|fr|ru|ja|fi|pl|cs|hu|ro|tr|pt|zh|ko|ca|und)(, (no|da|sv|en|de|nl|it|es|sh|fr|ru|ja|fi|pl|cs|hu|ro|tr|pt|zh|ko|ca|und))*$"
     },
     "utgitt": {
       "type": "string"
@@ -138,7 +141,8 @@
       "enum": [
         "approved",
         "unchecked",
-        "rejected"
+        "rejected",
+        "on_hold"
       ]
     },
     "kontrollert_av": {
@@ -194,7 +198,8 @@
             "no",
             "da",
             "sv",
-            "en"
+            "en",
+            "de"
           ],
           "additionalProperties": false,
           "properties": {
@@ -208,6 +213,9 @@
               "type": "string"
             },
             "en": {
+              "type": "string"
+            },
+            "de": {
               "type": "string"
             }
           }
@@ -238,7 +246,8 @@
         "no",
         "da",
         "sv",
-        "en"
+        "en",
+        "de"
       ],
       "additionalProperties": false,
       "properties": {
@@ -252,6 +261,9 @@
           "type": "string"
         },
         "en": {
+          "type": "string"
+        },
+        "de": {
           "type": "string"
         }
       }
@@ -267,12 +279,148 @@
       "enum": [
         "hele",
         "deler",
-        "sammendrag"
+        "sammendrag",
+        "ikke_lest",
+        "ikke_notert"
       ],
-      "description": "Hvor mye av en forskningstekst som er lest."
+      "description": "Hvor mye av kilden KI har lest. «ikke_notert» er bare for eldre kilder der det ikke ble skrevet ned."
     },
     "betalingsmur": {
       "type": "boolean"
+    },
+    "sammendrag": {
+      "type": "object",
+      "description": "Innholdet gjengitt med egne ord på alle språkene. Aldri en oversettelse av vernet tekst.",
+      "required": [
+        "tittel",
+        "avsnitt"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tittel": {
+          "type": "object",
+          "required": [
+            "no",
+            "da",
+            "sv",
+            "en",
+            "de"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "no": {
+              "type": "string"
+            },
+            "da": {
+              "type": "string"
+            },
+            "sv": {
+              "type": "string"
+            },
+            "en": {
+              "type": "string"
+            },
+            "de": {
+              "type": "string"
+            }
+          }
+        },
+        "avsnitt": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "no",
+              "da",
+              "sv",
+              "en",
+              "de"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "no": {
+                "type": "string"
+              },
+              "da": {
+                "type": "string"
+              },
+              "sv": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              },
+              "de": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "neste_side": {
+      "type": "string",
+      "pattern": "^https://",
+      "description": "Lenke til neste side når kilden går over to nettsider."
+    },
+    "andre_lenker": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^https://"
+      },
+      "description": "Andre lenker til samme kilde."
+    },
+    "nb_tilgang": {
+      "type": "string",
+      "enum": [
+        "alle",
+        "norge",
+        "nb",
+        "papir"
+      ],
+      "description": "Hvem som kan lese kilden hos Nasjonalbiblioteket."
+    },
+    "bok": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "forfatter",
+        "forlag",
+        "sted",
+        "isbn",
+        "emne",
+        "referanse_fra",
+        "referanse_type",
+        "merknad"
+      ],
+      "properties": {
+        "forfatter": {
+          "type": "string"
+        },
+        "forlag": {
+          "type": "string"
+        },
+        "sted": {
+          "type": "string"
+        },
+        "isbn": {
+          "type": "string"
+        },
+        "emne": {
+          "type": "string"
+        },
+        "referanse_fra": {
+          "type": "string"
+        },
+        "referanse_type": {
+          "type": "string"
+        },
+        "merknad": {
+          "type": "string"
+        }
+      },
+      "description": "Opplysninger om en trykt bok."
     }
   }
 }

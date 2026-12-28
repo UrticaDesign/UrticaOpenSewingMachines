@@ -1,0 +1,237 @@
+{
+  "id": "bernina-125",
+  "merke": "Bernina",
+  "modell": "125",
+  "klasse": "125",
+  "undermerker": [
+    "125-S",
+    "125-J"
+  ],
+  "aar_fra": 1945,
+  "aar_til": 1963,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "knespak"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "CB",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "ukjent",
+  "materiale": [
+    "aluminium"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1945 til 1957 eller 1963. Opplysningene er ulike.",
+        "da": "Fra 1945 til 1957 eller 1963. Oplysningerne er forskellige.",
+        "sv": "Från 1945 till 1957 eller 1963. Uppgifterna skiljer sig åt.",
+        "en": "From 1945 to 1957 or 1963. Accounts differ.",
+        "de": "Von 1945 bis 1957 oder 1963. Die Angaben unterscheiden sich."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina",
+        "fiddlebase-bernina",
+        "bernina-historie"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina",
+        "fiddlebase-bernina"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm opptil 4 mm",
+        "da": "Ligesøm og zigzagsøm op til 4 mm",
+        "sv": "Raksöm och sicksacksöm upp till 4 mm",
+        "en": "Straight stitch and zigzag up to 4 mm",
+        "de": "Geradstich und Zickzack bis 4 mm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor med rund gummireim",
+        "da": "Elektrisk motor med rund gummirem",
+        "sv": "Elektrisk motor med rund gummirem",
+        "en": "Electric motor with a round rubber belt",
+        "de": "Elektromotor mit rundem Gummiriemen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina",
+        "fiddlebase-bernina"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Knespak på de nyere utgavene",
+        "da": "Knæarm på de nyere udgaver",
+        "sv": "Knäspak på de nyare utförandena",
+        "en": "Knee lever on the later versions",
+        "de": "Kniehebel bei den späteren Ausführungen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina",
+        "fiddlebase-bernina"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende CB-griper",
+        "da": "Oscillerende CB-griber",
+        "sv": "Oscillerande CB-gripare",
+        "en": "Oscillating CB hook",
+        "de": "Schwingender CB-Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "130/705 H (15x1)",
+        "da": "130/705 H (15x1)",
+        "sv": "130/705 H (15x1)",
+        "en": "130/705 H (15x1)",
+        "de": "130/705 H (15x1)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Den første bærbare zigzagmaskinen med friarm fra Bernina.",
+    "da": "Den første bærbare zigzagmaskine med friarm fra Bernina.",
+    "sv": "Den första bärbara sicksackmaskinen med friarm från Bernina.",
+    "en": "Bernina's first portable free-arm zigzag machine.",
+    "de": "Berninas erste tragbare Zickzackmaschine mit Freiarm."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "125 kom i 1945 og var Berninas første elektriske zigzagmaskin med friarm.",
+          "da": "125 kom i 1945 og var Berninas første elektriske zigzagmaskine med friarm.",
+          "sv": "125 kom 1945 och var Berninas första elektriska sicksackmaskin med friarm.",
+          "en": "The 125 arrived in 1945 and was Bernina's first electric free-arm zigzag machine.",
+          "de": "Die 125 kam 1945 und war Berninas erste elektrische Zickzackmaschine mit Freiarm."
+        },
+        "kilder": [
+          "fiddlebase-bernina",
+          "bernina-historie"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Med litt øvelse kan du lage omtrent femten pyntesting manuelt.",
+          "da": "Med lidt øvelse kan du lave omkring femten pyntesting manuelt.",
+          "sv": "Med lite övning kan du göra omkring femton dekorstygn manuellt.",
+          "en": "With some practice you can make about fifteen decorative stitches by hand control.",
+          "de": "Mit etwas Übung gelingen etwa fünfzehn Zierstiche von Hand gesteuert."
+        },
+        "kilder": [
+          "nmv-bernina"
+        ]
+      }
+    ]
+  }
+}

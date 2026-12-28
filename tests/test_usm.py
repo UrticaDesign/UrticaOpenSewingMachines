@@ -27,14 +27,94 @@ class Data(unittest.TestCase):
         self.assertEqual(usm.mangler_sprak({k: v for k, v in usm.les("web/utkast.json").items() if k != "ui"}), [])
         self.assertTrue(set(usm.les("web/utkast.json")["ui"]) <= set(usm.les("web/ui.json")))
         for k, rad in {**usm.les("web/ui.json"), **{"utkast " + k: v for k, v in usm.les("web/utkast.json")["ui"].items()}}.items():
-            self.assertTrue(len(rad) == 4 and all(rad), k)
+            self.assertTrue(len(rad) == 5 and all(rad), k)
             felt = [sorted(re.findall(r"\{\w+\}", x)) for x in rad]
             self.assertTrue(all(f == felt[0] for f in felt), k)
 
     def test_maskinene_er_med(self):
         ider = {m["id"] for m in self.d["maskiner"]}
-        self.assertEqual(len(ider), 52)
+        self.assertEqual(len(ider), 123)
         self.assertLessEqual({"elna-1-grasshopper", "singer-201k", "japansk-ha-1", "pfaff-31", "necchi-bu"}, ider)
+
+    def test_historien_viser_bare_godkjente_kilder(self):
+        ukontrollert(self.d["kilder"])
+        self.assertEqual([x for _, l in usm.historiedeler(usm.bare_godkjent(self.d)["historie"]) for x in l], [])
+        ett = self.d["historie"]["deler"][0]["avsnitt"][0]
+        for k in self.d["kilder"]:
+            if k["id"] in ett["kilder"]:
+                k["status"] = "approved"
+        ut = [x for _, l in usm.historiedeler(usm.bare_godkjent(self.d)["historie"]) for x in l]
+        self.assertIn(ett["tekst"], [x["tekst"] for x in ut])
+        self.assertTrue(all(set(x["kilder"]) <= set(ett["kilder"]) for x in ut))
+
+    def test_sytips_viser_bare_godkjente_kilder(self):
+        ukontrollert(self.d["kilder"])
+        s = usm.bare_godkjent(self.d)["sytips"]
+        self.assertEqual((usm.sytipsliste(s), s["kursboker"]["liste"]), ([], []))
+        self.d["sytips"]["deler"][0]["avsnitt"][0]["kilder"] = ["finnes-ikke"]
+        self.assertTrue(any("sytips" in x for x in usm.kontroller(self.d)))
+
+    def test_virker_viser_bare_godkjente_kilder(self):
+        ukontrollert(self.d["kilder"])
+        self.assertEqual(usm.virkerliste(usm.bare_godkjent(self.d)["virker"]), [])
+        self.d["virker"]["steg"][0]["kilder"] = ["finnes-ikke"]
+        self.assertTrue(any("virker" in x for x in usm.kontroller(self.d)))
+
+    def test_stedene_paa_kartet_har_gyldige_kilder(self):
+        kilder = {k["id"] for k in self.d["kilder"]}
+        self.assertEqual(usm.kontroller_steder(self.d["steder"], kilder), [])
+        ukontrollert(self.d["kilder"])
+        self.assertTrue(all(not p["kilder"] for p in usm.bare_godkjent(self.d)["steder"]["steder"]))
+        self.d["steder"]["steder"][0]["kilder"] = ["finnes-ikke"]
+        self.assertEqual(len(usm.kontroller_steder(self.d["steder"], kilder)), 1)
+
+    def test_singer_fabrikkene_har_kilder_og_hele_aar(self):
+        kilder = {k["id"] for k in self.d["kilder"]}
+        self.assertEqual(usm.kontroller_singer_fabrikker(self.d, kilder), [])
+        ukontrollert(self.d["kilder"])
+        self.assertEqual(usm.bare_godkjent(self.d)["singer_fabrikker"], [])
+        self.d["singer_fabrikker"][0]["avsnitt"][0]["kilder"] = ["finnes-ikke"]
+        self.d["singer_fabrikker"][1]["fra"] = 1999
+        self.assertEqual(len(usm.kontroller_singer_fabrikker(self.d, kilder)), 2)
+
+    def test_nye_sider_viser_bare_godkjente_kilder(self):
+        ukontrollert(self.d["kilder"])
+        for side in [s for s in usm.TEMASIDER if s in self.d]:
+            self.assertEqual(usm.bare_godkjent(self.d).get(side, {"deler": []})["deler"], [])
+            self.d[side]["deler"][0]["avsnitt"][0]["kilder"] = ["finnes-ikke"]
+            self.assertTrue(any(side in x for x in usm.kontroller(self.d)))
+
+    def test_ingen_tekst_bygger_paa_uleste_papirboker(self):
+        bok = next(k["id"] for k in self.d["kilder"] if k.get("bok"))
+        self.d["krig"]["deler"][0]["avsnitt"][0]["kilder"] = [bok]
+        self.assertTrue(any("papirbok" in x for x in usm.kontroller(self.d)))
+
+    def test_trygg_bruk_er_ikke_med_foer_fagperson_har_sjekket(self):
+        if "tryggbruk" not in self.d:
+            self.skipTest("siden er ikke med i denne kopien")
+        for k in self.d["kilder"]:
+            k["status"] = "approved"
+        for ut in (usm.bare_godkjent(self.d), usm.uten_trygg_bruk(self.d)):
+            self.assertNotIn("tryggbruk", ut)
+            self.assertNotIn("meti-asbest-2005", json.dumps(ut))
+
+    def test_kilde_paa_vent_teller_ikke_som_godkjent(self):
+        k = next(k for k in self.d["kilder"] if k["status"] == "approved")
+        k["status"] = "on_hold"
+        self.assertEqual(usm.kontroller(self.d), [])
+        self.assertNotIn(k["id"], [x["id"] for x in usm.bare_godkjent(self.d)["kilder"]])
+
+    def test_sommer_og_tilbehor_viser_bare_godkjente_kilder(self):
+        ukontrollert(self.d["kilder"])
+        ut = usm.bare_godkjent(self.d)
+        self.assertEqual([y for x in ut["sommer"]["grupper"] for y in x["sommer"]] + [y for x in ut["tilbehor"]["deler"] for y in x["avsnitt"]], [])
+        self.d["sommer"]["grupper"][0]["sommer"][0]["figur"] = '<svg xmlns="http://www.w3.org/2000/svg"><script/></svg>'
+        self.assertTrue(any("ikke er tillatt" in x for x in usm.kontroller(self.d)))
+
+    def test_tidslinjen_lenker_til_steder_som_finnes(self):
+        self.assertEqual(usm.kontroller_tidslinje(self.d), [])
+        self.d["historie"]["tidslinje"][0]["til"] = "maskin-finnes-ikke"
+        self.assertEqual(len(usm.kontroller_tidslinje(self.d)), 1)
 
     def test_utkastet_stopper_ved_avviste_kilder(self):
         for status, kode in (("rejected", 1), ("unchecked", 0)):
@@ -42,7 +122,7 @@ class Data(unittest.TestCase):
                 for navn in ("data", "schema", "web"):
                     shutil.copytree(ROT / navn, Path(mappe) / navn)
                 shutil.copy(ROT / "VERSION", mappe)
-                kilder = [k for k in usm.les("data/kilder.json") if k["status"] != "rejected"]
+                kilder = [dict(k, status="unchecked", avvist_grunn="", kontrollert_dato="") if k["status"] == "rejected" else k for k in usm.les("data/kilder.json")]
                 if status == "rejected":
                     kilder[0].update(status=status, avvist_grunn="HEMMELIG GRUNN", kontrollert_dato="2026-12-28")
                 (Path(mappe) / "data/kilder.json").write_text(usm.dumps(kilder), encoding="utf-8")
@@ -141,6 +221,35 @@ class Offentlig(unittest.TestCase):
         self.assertEqual(m["naal_flat_side"], "venstre")
         self.assertNotIn("merknad", m["belegg"].get("griper", {}))
 
+    def test_stikkord_regnes_ut_og_bare_godkjente_blir_med_ut(self):
+        d = usm.last()
+        grupper, per = usm.stikkord(d)
+        navn = {o["id"]: o["navn"] for g in grupper for o in g["ord"]}
+        self.assertEqual(set(per), {k["id"] for k in d["kilder"]})
+        self.assertTrue({i for l in per.values() for i in l} <= set(navn))
+        self.assertTrue(all(set(n) == set(usm.SPRAAK) and all(n.values()) for n in navn.values()))
+        k = copy.deepcopy(d["kilder"][0])
+        k.update(id="ny-kilde", tittel="Singer 28", status="approved")
+        k["hva_kilden_skrev"]["no"] = "Laget 1912–1931 med håndsveiv, uten motor. Zigzagsøm er ikke nevnt."
+        d["kilder"].append(k)
+        ny = usm.stikkord(d)[1]["ny-kilde"]
+        self.assertTrue({"merke-singer", "haandsveiv", "tid-1910", "tid-1920", "tid-1930"} <= set(ny))
+        self.assertFalse({"motor", "zigzag", "tid-1940"} & set(ny))
+        k["status"] = "unchecked"
+        self.assertNotIn("ny-kilde", usm.stikkord(usm.bare_godkjent(d))[1])
+
+    def test_stikkord_varsler_og_stopper_feil(self):
+        d = usm.last()
+        k = copy.deepcopy(d["kilder"][0])
+        k.update(id="tom", tittel="Katalog", sammendrag=None)
+        k["hva_kilden_skrev"]["no"] = "Innholdet er ikke lest."
+        d["kilder"].append(k)
+        self.assertIn("tom", usm.uten_emneord(d))
+        r = usm.les("data/stikkord.json")
+        r["grupper"][0]["ord"][0]["finn"] = "("
+        r["legg_til"]["tom"] = ["finnesikke"]
+        self.assertEqual(len(usm.kontroller_stikkord(r, {})), 2)
+
 
 class Kommandoer(unittest.TestCase):
     def setUp(self):
@@ -171,7 +280,7 @@ class Kommandoer(unittest.TestCase):
     def test_hele_veien_til_offentlig(self):
         self.assertEqual(self.avgjorelse().returncode, 0)
         ok = dict(ok=True, navn="Test Person", dato="2026-12-28")
-        (self.mappe / "data/publisering.json").write_text(json.dumps(dict(elektrofaglig_godkjent=ok, dsb_avklart=ok, oversettelse_en_kontrollert=ok, oversettelse_da_kontrollert=ok, oversettelse_sv_kontrollert=ok, kontaktadresse="test@example.org")), encoding="utf-8")
+        (self.mappe / "data/publisering.json").write_text(json.dumps(dict(elektrofaglig_godkjent=ok, dsb_avklart=ok, oversettelse_en_kontrollert=ok, oversettelse_da_kontrollert=ok, oversettelse_sv_kontrollert=ok, oversettelse_de_kontrollert=ok, kontaktadresse="test@example.org")), encoding="utf-8")
         r = self.kjor("offentlig")
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertTrue((self.mappe / "dist/SHA256SUMS").exists())

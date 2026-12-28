@@ -34,7 +34,7 @@ Utkastet er åpent for alle på [urticadesign.github.io/UrticaOpenSewingMachines
 
 1. Åpne `dist/redaktor.html` og velg avansert visning og Kilder. Les hver kilde, og godkjenn eller avvis den. KI kan ikke gjøre dette.
 2. På nettsiden lagres avgjørelsene automatisk i samlingen `avgjorelser` i sidens database. Hent dem derfra før hver ny bygging. I den frittstående filen lastes de ned. Før dem inn: `python3 tools/usm.py avgjorelser avgjorelser.json`
-3. Fyll ut `data/publisering.json`: elektrofaglig godkjenning, avklaring med DSB, kontroll av engelsk, dansk og svensk tekst og kontaktadresse.
+3. Fyll ut `data/publisering.json`: elektrofaglig godkjenning, avklaring med DSB, kontroll av engelsk, dansk, svensk og tysk tekst og kontaktadresse.
 4. Bygg: `python3 tools/usm.py offentlig`. Byggingen stopper og forteller hva som mangler. Alt uten godkjent kilde utelates fra filen.
 
 ## Endre innhold
@@ -56,6 +56,10 @@ Hver kilde har et fast nummer i feltet `nr`. Hundretallet viser typen:
 | 701–799 | Forskning, avhandlinger og studentoppgaver (krever feltet `tilgang`: hele, deler eller sammendrag) |
 
 Legg inn en ny kilde uten `nr`, og kjør `python3 tools/usm.py nummer`. Når 199 er brukt, fortsetter bruksanvisningene på 1100. Slett aldri en kilde som har fått nummer. Avvis den i stedet, så nummeret ikke brukes om igjen.
+
+### Stikkord
+
+Kildene får stikkord av seg selv hver gang siden bygges. Merker, land, steder, tid, type og språk hentes fra dataene, og emnene fra reglene i `data/stikkord.json`, som leser tittelen og den norske omtalen. `kontroller` varsler når en kilde ikke har noe emneord. Legg da til en regel i `finn`, eller skriv kilden inn under `legg_til`. Et feil stikkord tas bort under `fjern`. Ordskyene teller bare godkjente kilder.
 
 `merknad` vises alltid. Det som handler om kildene, skrives i `kildemerknad` og vises bare i avansert visning. Krever en lisens at opphavspersonen navngis der innholdet står, må navnet også vises i enkel visning.
 

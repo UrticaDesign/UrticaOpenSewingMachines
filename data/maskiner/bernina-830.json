@@ -1,0 +1,231 @@
+{
+  "id": "bernina-830",
+  "merke": "Bernina",
+  "modell": "Record 830",
+  "klasse": "830",
+  "undermerker": [],
+  "aar_fra": 1971,
+  "aar_til": null,
+  "datering_type": "introduksjon",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-record-730"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "CB",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1971, bestselger i elleve år",
+        "da": "Fra 1971, bestseller i elleve år",
+        "sv": "Från 1971, storsäljare i elva år",
+        "en": "From 1971, best seller for eleven years",
+        "de": "Ab 1971, elf Jahre lang Verkaufsschlager"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-historie",
+        "nmv-bernina"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-historie",
+        "nmv-bernina"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight stitch, zigzag and decorative stitches",
+        "de": "Geradstich, Zickzack und Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor",
+        "da": "Indbygget motor",
+        "sv": "Inbyggd motor",
+        "en": "Built-in motor",
+        "de": "Eingebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Elektronisk fotpedal. Knespaken løfter trykkfoten.",
+        "da": "Elektronisk fodpedal. Knæarmen løfter trykfoden.",
+        "sv": "Elektronisk fotpedal. Knäspaken lyfter pressarfoten.",
+        "en": "Electronic foot control. The knee lever lifts the presser foot.",
+        "de": "Elektronischer Fußanlasser. Der Kniehebel hebt den Nähfuß."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-historie",
+        "nmv-bernina"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende CB-griper",
+        "da": "Oscillerende CB-griber",
+        "sv": "Oscillerande CB-gripare",
+        "en": "Oscillating CB hook",
+        "de": "Schwingender CB-Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Friarmsmaskin med mange sting, på markedet fra 1971.",
+    "da": "Friarmsmaskine med mange sting, på markedet fra 1971.",
+    "sv": "Friarmsmaskin med många stygn, på marknaden från 1971.",
+    "en": "Free-arm machine with many stitches, on the market from 1971.",
+    "de": "Freiarmmaschine mit vielen Stichen, ab 1971 auf dem Markt."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "830 kom i 1971 med ny form. Den var firmaets mest solgte maskin i elleve år.",
+          "da": "830 kom i 1971 med ny form. Den var firmaets mest solgte maskine i elleve år.",
+          "sv": "830 kom 1971 med ny form. Den var företagets mest sålda maskin i elva år.",
+          "en": "The 830 arrived in 1971 with a new shape. It was the company's best seller for eleven years.",
+          "de": "Die 830 kam 1971 in neuer Form. Elf Jahre lang war sie das meistverkaufte Modell der Firma."
+        },
+        "kilder": [
+          "bernina-historie",
+          "nmv-bernina"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Knespaken løfter trykkfoten, så du har begge hendene fri til stoffet. Med tilbehør veier den omtrent 15 kg.",
+          "da": "Knæarmen løfter trykfoden, så du har begge hænder fri til stoffet. Med tilbehør vejer den omkring 15 kg.",
+          "sv": "Knäspaken lyfter pressarfoten så att du har båda händerna fria för tyget. Med tillbehör väger den omkring 15 kg.",
+          "en": "The knee lever lifts the presser foot, leaving both hands free for the fabric. With accessories it weighs about 15 kg.",
+          "de": "Der Kniehebel hebt den Nähfuß, so bleiben beide Hände für den Stoff frei. Mit Zubehör wiegt sie etwa 15 kg."
+        },
+        "kilder": [
+          "nmv-bernina"
+        ]
+      }
+    ]
+  }
+}

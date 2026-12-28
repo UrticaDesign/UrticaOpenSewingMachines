@@ -1,0 +1,204 @@
+{
+  "id": "janome-532",
+  "merke": "Janome",
+  "modell": "New Home 532",
+  "klasse": "New Home 532",
+  "undermerker": [
+    "New Home"
+  ],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "",
+      "region": "",
+      "land": "Japan",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "janome-525"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Etter 1960. Nøyaktig år er ikke bekreftet.",
+        "da": "Efter 1960. Det præcise år er ikke bekræftet.",
+        "sv": "Efter 1960. Exakt år är inte bekräftat.",
+        "en": "After 1960. The exact year is not confirmed.",
+        "de": "Nach 1960. Das genaue Jahr ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "new-home-532-manual",
+        "janome-historie"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Fabrikken er ikke bekreftet. Janome holdt til i Tokyo i Japan.",
+        "da": "Fabrikken er ikke bekræftet. Janome holdt til i Tokyo i Japan.",
+        "sv": "Fabriken är inte bekräftad. Janome höll till i Tokyo i Japan.",
+        "en": "The factory is not confirmed. Janome was based in Tokyo, Japan.",
+        "de": "Das Werk ist nicht bestätigt. Janome hatte seinen Sitz in Tokio in Japan."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-historie"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "new-home-532-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Løst spolehus med rund spole",
+        "da": "Løst spolehus med rund spole",
+        "sv": "Löst spolhus med rund spole",
+        "en": "Removable bobbin case with a round bobbin",
+        "de": "Lose Spulenkapsel mit Rundspule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "new-home-532-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Påbygd motor med reim",
+        "da": "Påbygget motor med rem",
+        "sv": "Påbyggd motor med rem",
+        "en": "Attached motor with a belt",
+        "de": "Angebauter Motor mit Riemen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "new-home-532-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Zigzagmaskin fra Janome, solgt med det amerikanske navnet New Home.",
+    "da": "Zigzagmaskine fra Janome, solgt med det amerikanske navn New Home.",
+    "sv": "Sicksackmaskin från Janome, såld under det amerikanska namnet New Home.",
+    "en": "Zigzag machine from Janome, sold under the American name New Home.",
+    "de": "Zickzackmaschine von Janome, verkauft unter dem amerikanischen Namen New Home."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "New Home var et gammelt amerikansk symaskinfirma. Janome i Tokyo kjøpte det i 1960, og 532 er en av de første maskinene som ble solgt med New Home-navnet etterpå.",
+          "da": "New Home var et gammelt amerikansk symaskinefirma. Janome i Tokyo købte det i 1960, og 532 er en af de første maskiner, der blev solgt med New Home-navnet bagefter.",
+          "sv": "New Home var ett gammalt amerikanskt symaskinsföretag. Janome i Tokyo köpte det 1960, och 532 är en av de första maskinerna som såldes under namnet New Home därefter.",
+          "en": "New Home was an old American sewing machine company. Janome of Tokyo bought it in 1960, and the 532 is one of the first machines sold under the New Home name afterwards.",
+          "de": "New Home war eine alte amerikanische Nähmaschinenfirma. Janome aus Tokio kaufte sie 1960, und die 532 ist eine der ersten danach unter diesem Namen verkauften Maschinen."
+        },
+        "kilder": [
+          "janome-historie",
+          "new-home-532-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Står det New Home på en zigzagmaskin fra denne tiden, kan den altså være japansk og ikke amerikansk.",
+          "da": "Står der New Home på en zigzagmaskine fra denne tid, kan den altså være japansk og ikke amerikansk.",
+          "sv": "Står det New Home på en sicksackmaskin från den här tiden kan den alltså vara japansk och inte amerikansk.",
+          "en": "So a zigzag machine of this period marked New Home may be Japanese rather than American.",
+          "de": "Eine Zickzackmaschine dieser Zeit mit der Aufschrift New Home kann also japanisch statt amerikanisch sein."
+        },
+        "kilder": [
+          "janome-historie",
+          "new-home-532-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "En stopper hjelper deg med å holde riktig bredde når du syr knapphull.",
+          "da": "En stopper hjælper dig med at holde den rigtige bredde, når du syr knaphuller.",
+          "sv": "Ett stopp hjälper dig att hålla rätt bredd när du syr knapphål.",
+          "en": "A stop helps you keep the right width when sewing buttonholes.",
+          "de": "Ein Anschlag hilft dir, beim Knopfloch die richtige Breite zu halten."
+        },
+        "kilder": [
+          "new-home-532-manual"
+        ]
+      }
+    ]
+  }
+}

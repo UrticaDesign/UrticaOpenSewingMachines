@@ -29,9 +29,9 @@ sources:
     tittel: "Naumann-oversikt"
     url: "https://www.naehmaschinenverzeichnis.de/verzeichnis-der-naehmaschinen/naumann-bis-1945-seidel-naumann/"
     ressurstype: "database"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Klasse 9 er bygd fra 1930. Den har tråkke, svingende skyttel, flat plate og nål 705. Den syr bare rettsøm og har ikke feste for motor. Skyttelspoler er vanskelige å få tak i."
@@ -48,6 +48,16 @@ Tysk tråkkemaskin som bare syr rettsøm.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Klasse 9 ble laget fra 1930 av firmaet Seidel & Naumann. (453)
+
+
+## Dette er spesielt
+
+Trykket på trykkfoten kan justeres, og tråden føres jevnt når du spoler. (453)
+
 
 ## Opplysninger
 

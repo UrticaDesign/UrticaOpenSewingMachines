@@ -1,0 +1,1531 @@
+{
+ "_forklaring": "Stikkordene settes av reglene i «finn» (regulære uttrykk, små bokstaver) på tittel og omtale av hver kilde. Se README.",
+ "grupper": [
+  {
+   "id": "arbeid",
+   "tittel": {
+    "no": "Arbeid og fabrikk",
+    "da": "Arbejde og fabrik",
+    "sv": "Arbete och fabrik",
+    "en": "Work and factory",
+    "de": "Arbeit und Fabrik"
+   },
+   "ord": [
+    {
+     "id": "fabrikk",
+     "navn": {
+      "no": "fabrikk",
+      "da": "fabrik",
+      "sv": "fabrik",
+      "en": "factory",
+      "de": "Fabrik"
+     },
+     "finn": "fabrikk|\\bfactory|fabrik\\b|werke?\\b|verksted"
+    },
+    {
+     "id": "arbeidere",
+     "navn": {
+      "no": "arbeidere og ansatte",
+      "da": "arbejdere og ansatte",
+      "sv": "arbetare och anställda",
+      "en": "workers and staff",
+      "de": "Arbeiter und Angestellte"
+     },
+     "finn": "\\barbeidere|fabrikkarbeid|\\bansatte|\\bansatt\\b|\\bworkers\\b|\\barbeideren?\\b|syerske|employees"
+    },
+    {
+     "id": "kvinnearbeid",
+     "navn": {
+      "no": "kvinner i arbeid",
+      "da": "kvinder i arbejde",
+      "sv": "kvinnor i arbete",
+      "en": "women at work",
+      "de": "Frauenarbeit"
+     },
+     "finn": "kvinnelige? arbeid|kvinner (som sydde|holdt|ble ansatt|arbeidet|var|som polerte|blant arbeid|produksjon)|av dem kvinner|bare kvinner|kvinners arbeid|syersker|hemsömmersk|women needlework|frauenarbeit|women wage|employment(s)? of women|contribution of women|menn og kvinner|kvinner og menn|hadde mange kvinner|kvinner som polerte|lønn til kvinner|kvinnoarbete|women workers|women industrial"
+    },
+    {
+     "id": "lonn",
+     "navn": {
+      "no": "lønn",
+      "da": "løn",
+      "sv": "lön",
+      "en": "wages",
+      "de": "Lohn"
+     },
+     "finn": "\\blønn|ukelønn|timelønn|akkord\\b|kroner i uken|dollar i uken|wages|minimum wage"
+    },
+    {
+     "id": "arbeidsforhold",
+     "navn": {
+      "no": "arbeidsforhold",
+      "da": "arbejdsforhold",
+      "sv": "arbetsförhållanden",
+      "en": "working conditions",
+      "de": "Arbeitsbedingungen"
+     },
+     "finn": "arbeidsforhold|arbeidstid|arbeidsuken|timer om dagen|sweated|labour|dårlige kår"
+    },
+    {
+     "id": "firmahistorie",
+     "navn": {
+      "no": "firmaenes historie",
+      "da": "firmaernes historie",
+      "sv": "företagens historia",
+      "en": "company histories",
+      "de": "Firmengeschichte"
+     },
+     "finn": "firma(et)?s? (egen )?historie|\\begen historie|grunnl(agt|a)|startet (firmaet|en symaskin|i |sammen)|firmaet (ble|går|begynte|startet)|\\bble startet|vår historie"
+    },
+    {
+     "id": "streik",
+     "navn": {
+      "no": "streik",
+      "da": "strejke",
+      "sv": "strejk",
+      "en": "strikes",
+      "de": "Streik"
+     },
+     "finn": "\\bstrei[kt]|\\bstrike"
+    },
+    {
+     "id": "fagforening",
+     "navn": {
+      "no": "fagforening",
+      "da": "fagforening",
+      "sv": "fackförening",
+      "en": "trade unions",
+      "de": "Gewerkschaft"
+     },
+     "finn": "fagforening|trade union|fagbeveg|tillitsvalgt|arbeiderbeveg|forening fra|skredderforbund|syerskernes forening"
+    },
+    {
+     "id": "hjemmearbeid",
+     "navn": {
+      "no": "betalt søm hjemme",
+      "da": "betalt syarbejde hjemme",
+      "sv": "betald sömnad i hemmet",
+      "en": "paid sewing at home",
+      "de": "Heimarbeit"
+     },
+     "finn": "hjemmearbeid|hjemmeindustri|home ?work\\b|homework|hemarbete|hemindustri|sydde hjemme (mot|på)|hemsömmersk|heimarbeit|syersker var vanlige"
+    },
+    {
+     "id": "tvangsarbeid",
+     "navn": {
+      "no": "tvangsarbeid",
+      "da": "tvangsarbejde",
+      "sv": "tvångsarbete",
+      "en": "forced labour",
+      "de": "Zwangsarbeit"
+     },
+     "finn": "tvangsarbeid|ostarbeiter|krigsfange|zwangsarbeit"
+    },
+    {
+     "id": "boliger",
+     "navn": {
+      "no": "arbeiderboliger",
+      "da": "arbejderboliger",
+      "sv": "arbetarbostäder",
+      "en": "workers' housing",
+      "de": "Arbeiterwohnungen"
+     },
+     "finn": "bolig(er|lån)|barnekrybbe"
+    },
+    {
+     "id": "samlebaand",
+     "navn": {
+      "no": "samlebånd og produksjon",
+      "da": "samlebånd og produktion",
+      "sv": "löpande band och tillverkning",
+      "en": "assembly line and production",
+      "de": "Fließband und Produktion"
+     },
+     "finn": "samlebånd|maskiner (om dagen|i uken|i året|i måneden)|masseprodus|\\bfrest\\b|assembling|serieproduksjon|produksjonstall|millioner? (sy)?maskiner|laget \\d[\\d ]+ (sy)?maskiner"
+    },
+    {
+     "id": "nedleggelse",
+     "navn": {
+      "no": "nedleggelse og konkurs",
+      "da": "lukning og konkurs",
+      "sv": "nedläggning och konkurs",
+      "en": "closure and bankruptcy",
+      "de": "Schließung und Konkurs"
+     },
+     "finn": "konkurs|avviklet|\\bstengt|stengte|gikk under|oppløst|closing|nedskjæring|oppsigels|nedlagt"
+    },
+    {
+     "id": "overtakelse",
+     "navn": {
+      "no": "sammenslåing og salg",
+      "da": "fusion og salg",
+      "sv": "sammanslagning och försäljning",
+      "en": "mergers and takeovers",
+      "de": "Fusion und Übernahme"
+     },
+     "finn": "slått sammen|overtok(?! (ledelsen|farens|i \\d))|overtatt|\\bkjøpte?\\b[^.]*(firmaet|elna|gritzner|jones|new home)|kjøpt av|solgt til|gikk sammen med"
+    },
+    {
+     "id": "kooperativ",
+     "navn": {
+      "no": "arbeidereid og samvirke",
+      "da": "arbejderejet og andelsforetagende",
+      "sv": "arbetarägt och kooperativt",
+      "en": "worker-owned and co-operative",
+      "de": "Genossenschaft"
+     },
+     "finn": "kooperativ|arbeiderne eide|samvirke(t|\\b)"
+    },
+    {
+     "id": "statlig",
+     "navn": {
+      "no": "statlig eie",
+      "da": "statseje",
+      "sv": "statligt ägande",
+      "en": "state ownership",
+      "de": "Staatsbetrieb"
+     },
+     "finn": "staten overtok(?! (ledelsen|farens|i \\d))|overtatt av staten|tatt over av staten|ble statlige|\\bveb\\b|nasjonaliser"
+    },
+    {
+     "id": "opplaering",
+     "navn": {
+      "no": "lærlinger og yrkesopplæring",
+      "da": "lærlinge og erhvervsuddannelse",
+      "sv": "lärlingar och yrkesutbildning",
+      "en": "apprentices and training",
+      "de": "Lehrlinge und Ausbildung"
+     },
+     "finn": "lærling|yrkesskole|trade school|egen opplæring|yrkesopplæring"
+    }
+   ]
+  },
+  {
+   "id": "hendelser",
+   "tittel": {
+    "no": "Krig, krise og samfunn",
+    "da": "Krig, krise og samfund",
+    "sv": "Krig, kris och samhälle",
+    "en": "War, crisis and society",
+    "de": "Krieg, Krise und Gesellschaft"
+   },
+   "ord": [
+    {
+     "id": "krig1",
+     "navn": {
+      "no": "første verdenskrig",
+      "da": "første verdenskrig",
+      "sv": "första världskriget",
+      "en": "First World War",
+      "de": "Erster Weltkrieg"
+     },
+     "finn": "første verdenskrig|world war i\\b|1914[-–]18"
+    },
+    {
+     "id": "krig2",
+     "navn": {
+      "no": "andre verdenskrig",
+      "da": "anden verdenskrig",
+      "sv": "andra världskriget",
+      "en": "Second World War",
+      "de": "Zweiter Weltkrieg"
+     },
+     "finn": "(under|i) andre verdenskrig|world war ii|ww2|second world war|under krigen|tvangsarbeid|begge verdenskrigene|nazis|nationalsozial|wartime|wwii|fra 1939 til 1945|bombet i 194"
+    },
+    {
+     "id": "etterkrig",
+     "navn": {
+      "no": "etterkrigstiden",
+      "da": "efterkrigstiden",
+      "sv": "efterkrigstiden",
+      "en": "post-war years",
+      "de": "Nachkriegszeit"
+     },
+     "finn": "etter (andre verdens)?krigen|etterkrig|post-?war|krigserstatning|etter 1945|slutten av 1945|nachkrieg"
+    },
+    {
+     "id": "vaapen",
+     "navn": {
+      "no": "våpen og krigsproduksjon",
+      "da": "våben og krigsproduktion",
+      "sv": "vapen och krigsproduktion",
+      "en": "arms and war production",
+      "de": "Waffen und Kriegsproduktion"
+     },
+     "finn": "våpen|ammunisjon|krigsproduksjon|tennrør|granat|munition|pistol|gevær|flyfabrikk|flydeler|aircraft"
+    },
+    {
+     "id": "krise",
+     "navn": {
+      "no": "kriser og arbeidsløshet",
+      "da": "kriser og arbejdsløshed",
+      "sv": "kriser och arbetslöshet",
+      "en": "crises and unemployment",
+      "de": "Krisen und Arbeitslosigkeit"
+     },
+     "finn": "\\bkrisen?\\b|arbeidsløs|dagpenger|usolgt|\\bwpa\\b|depression|mistet arbeidet"
+    },
+    {
+     "id": "rasjonering",
+     "navn": {
+      "no": "rasjonering og mangel",
+      "da": "rationering og mangel",
+      "sv": "ransonering och brist",
+      "en": "rationing and shortage",
+      "de": "Rationierung und Mangel"
+     },
+     "finn": "rasjonering|mangel på (symaskiner|stoff|materialer)|make do|utility|sparetiltak"
+    },
+    {
+     "id": "eksport",
+     "navn": {
+      "no": "eksport og import",
+      "da": "eksport og import",
+      "sv": "export och import",
+      "en": "exports and imports",
+      "de": "Export und Import"
+     },
+     "finn": "eksport|\\bimport|innført"
+    },
+    {
+     "id": "verdensmarked",
+     "navn": {
+      "no": "symaskinen i verden",
+      "da": "symaskinen i verden",
+      "sv": "symaskinen i världen",
+      "en": "sewing machines worldwide",
+      "de": "Nähmaschinen weltweit"
+     },
+     "finn": "hele verden|around the world|verdensmarked|\\bglobal|kulturmøte|osmanske|indian sewing|kolonial|transnational"
+    }
+   ]
+  },
+  {
+   "id": "hjemmesom",
+   "tittel": {
+    "no": "Hjemmesøm, skole og klær",
+    "da": "Hjemmesyning, skole og tøj",
+    "sv": "Hemsömnad, skola och kläder",
+    "en": "Home sewing, school and clothes",
+    "de": "Nähen zu Hause, Schule und Kleidung"
+   },
+   "ord": [
+    {
+     "id": "hjemmesom",
+     "navn": {
+      "no": "hjemmesøm",
+      "da": "hjemmesyning",
+      "sv": "hemsömnad",
+      "en": "home sewing",
+      "de": "Nähen zu Hause"
+     },
+     "finn": "hjemmesøm|home sewing|sydde (sin|klær|selv)|sy selv|sewing at home|home dressmaking|husmødre|sy klær|dressmaking"
+    },
+    {
+     "id": "skole",
+     "navn": {
+      "no": "skole og undervisning",
+      "da": "skole og undervisning",
+      "sv": "skola och undervisning",
+      "en": "school and teaching",
+      "de": "Schule und Unterricht"
+     },
+     "finn": "\\bskole(n|r|bok|planer)?\\b|undervisning|lærerveiledning|\\belevene?\\b|flickskol|teacher|kursplan|husstellundervisning|skolekjole|handicraft for girls"
+    },
+    {
+     "id": "laerebok",
+     "navn": {
+      "no": "sybøker og kurs",
+      "da": "sybøger og kurser",
+      "sv": "syböcker och kurser",
+      "en": "sewing books and courses",
+      "de": "Nähbücher und Kurse"
+     },
+     "finn": "lærebok|kurshefte|\\bkurs\\b|\\bcourse\\b|sybok|sybøker|textbook|øvelser|selvstudium|en bok om søm|syskole"
+    },
+    {
+     "id": "monstre",
+     "navn": {
+      "no": "symønstre",
+      "da": "symønstre",
+      "sv": "symönster",
+      "en": "sewing patterns",
+      "de": "Schnittmuster"
+     },
+     "finn": "mønsterpapir|mønsterblad|symønst|\\bpatterns\\b|schnittmuster|mönster för|\\bpatron"
+    },
+    {
+     "id": "klaer",
+     "navn": {
+      "no": "klær og mote",
+      "da": "tøj og mode",
+      "sv": "kläder och mode",
+      "en": "clothes and fashion",
+      "de": "Kleidung und Mode"
+     },
+     "finn": "\\bmoten?\\b|\\bklær\\b|kjole|fashion|clothing|\\bplagg|garderobe|jeans|clothes|barneklær"
+    },
+    {
+     "id": "lapping",
+     "navn": {
+      "no": "lapping, stopping og omsøm",
+      "da": "lapning, stopning og omsyning",
+      "sv": "lappning, stoppning och omsömnad",
+      "en": "mending and making over",
+      "de": "Flicken und Umnähen"
+     },
+     "finn": "lapping|\\bstopping|\\bstoppe\\b|omsydd|omsøm|sy om|mending|make-?over|gjenbruk av klær|reparasjon av klær"
+    },
+    {
+     "id": "broderi",
+     "navn": {
+      "no": "broderi og pynt",
+      "da": "broderi og pynt",
+      "sv": "broderi och dekorsömnad",
+      "en": "embroidery",
+      "de": "Stickerei"
+     },
+     "finn": "broder|embroider|stickerei"
+    },
+    {
+     "id": "faller",
+     "navn": {
+      "no": "faller, kanter og føtter",
+      "da": "sømme, kanter og trykfødder",
+      "sv": "fållar, kanter och pressarfötter",
+      "en": "hems, edges and feet",
+      "de": "Säume, Kanten und Füße"
+     },
+     "finn": "\\bfall(er|efot|desting)?\\b|kantebånd|rynkefot|tilleggsføtter|glidelås|attachments|\\bføtter\\b"
+    },
+    {
+     "id": "gardiner",
+     "navn": {
+      "no": "gardiner og utstyr til hjemmet",
+      "da": "gardiner og boligtekstiler",
+      "sv": "gardiner och hemtextil",
+      "en": "curtains and furnishings",
+      "de": "Gardinen und Heimtextilien"
+     },
+     "finn": "gardin|draperies|sengetøy|\\blaken\\b|putevar|slipcover"
+    },
+    {
+     "id": "minner",
+     "navn": {
+      "no": "minner og fortellinger",
+      "da": "minder og fortællinger",
+      "sv": "minnen och berättelser",
+      "en": "memories and stories",
+      "de": "Erinnerungen und Erzählungen"
+     },
+     "finn": "\\bminne(r|ne)\\b|ansatte forteller|intervju|zeitzeug|muistett|memories|lydopptak"
+    },
+    {
+     "id": "kvinneliv",
+     "navn": {
+      "no": "kvinners liv",
+      "da": "kvinders liv",
+      "sv": "kvinnors liv",
+      "en": "women's lives",
+      "de": "Frauenleben"
+     },
+     "finn": "kvinners roller|kvinneliv|femininity|domesticity|jenters liv|kvinnekultur|kvinnokultur|history of women|husmødre|women's magazines|ukeblader? for kvinner|en ulykke for de kvinnelige"
+    },
+    {
+     "id": "historie",
+     "navn": {
+      "no": "symaskinens historie",
+      "da": "symaskinens historie",
+      "sv": "symaskinens historia",
+      "en": "history of the sewing machine",
+      "de": "Geschichte der Nähmaschine"
+     },
+     "finn": "symaskinens historie|historien om symaskinen|symaskin-historie|tidslinje|history of the sewing|story of the sewing|the sewing machine$|tidlige symaskiner|første symaskinene|symaskinen: |sosial historie|social history|sozialgeschichte"
+    },
+    {
+     "id": "utbredelse",
+     "navn": {
+      "no": "symaskiner i husholdningene",
+      "da": "symaskiner i husholdningerne",
+      "sv": "symaskiner i hushållen",
+      "en": "sewing machines in households",
+      "de": "Nähmaschinen in Haushalten"
+     },
+     "finn": "prosent av (husholdning|svenske hushold|husmødre|symaskinene|kvinnene)|husholdningene i"
+    },
+    {
+     "id": "yrkessom",
+     "navn": {
+      "no": "skreddere og syindustri",
+      "da": "skræddere og syindustri",
+      "sv": "skräddare och sömnadsindustri",
+      "en": "tailors and the clothing trade",
+      "de": "Schneiderei und Nähindustrie"
+     },
+     "finn": "skredder|konfeksjon|syindustri|syfabrikk|systue|tailor|klesfabrikk|vaskeri|sewing trades"
+    }
+   ]
+  },
+  {
+   "id": "maskinen",
+   "tittel": {
+    "no": "Maskinen og stingene",
+    "da": "Maskinen og stingene",
+    "sv": "Maskinen och stygnen",
+    "en": "The machine and its stitches",
+    "de": "Die Maschine und ihre Stiche"
+   },
+   "ord": [
+    {
+     "id": "rettsom",
+     "navn": {
+      "no": "rettsøm",
+      "da": "ligesøm",
+      "sv": "raksöm",
+      "en": "straight stitch",
+      "de": "Geradstich"
+     },
+     "finn": "rettsøm|vanlig tostrådssøm|syr rett|straight stitch"
+    },
+    {
+     "id": "zigzag",
+     "navn": {
+      "no": "zigzagsøm",
+      "da": "zigzagsøm",
+      "sv": "sicksacksöm",
+      "en": "zigzag",
+      "de": "Zickzack"
+     },
+     "finn": "zig-?\\s?zag|zickzack|sicksack"
+    },
+    {
+     "id": "pyntesting",
+     "navn": {
+      "no": "mønster- og pyntesting",
+      "da": "mønster- og pyntesting",
+      "sv": "mönster- och dekorsöm",
+      "en": "decorative stitches",
+      "de": "Zierstiche"
+     },
+     "finn": "pyntes|pyntesting|mønsters(kiv|øm|kala|ats)|mønsterhjul|mønstervelger|mønsterautomat|automatiske mønstre|innebygde (mønstre|sting)|kamsatser|automatisk mønster|mønstre (lages|velges|stilles)"
+    },
+    {
+     "id": "nyttesting",
+     "navn": {
+      "no": "elastiske sting og nyttesting",
+      "da": "elastiske sting og nyttesting",
+      "sv": "elastiska sömmar och nyttosöm",
+      "en": "stretch and utility stitches",
+      "de": "Stretch- und Nutzstiche"
+     },
+     "finn": "elastisk|nyttest|nytte- og"
+    },
+    {
+     "id": "knapphull",
+     "navn": {
+      "no": "knapphull",
+      "da": "knaphul",
+      "sv": "knapphål",
+      "en": "buttonholes",
+      "de": "Knopflöcher"
+     },
+     "finn": "knapphull|buttonhole"
+    },
+    {
+     "id": "kjedesting",
+     "navn": {
+      "no": "kjedesting",
+      "da": "kædesting",
+      "sv": "kedjestygn",
+      "en": "chain stitch",
+      "de": "Kettenstich"
+     },
+     "finn": "kjedest|kjedesøm|chain ?stitch|kettenstich"
+    },
+    {
+     "id": "laasesting",
+     "navn": {
+      "no": "låsesting",
+      "da": "låsesting",
+      "sv": "låsstygn",
+      "en": "lockstitch",
+      "de": "Steppstich"
+     },
+     "finn": "låsest|lock ?stitch|steppesting|sting med undertråd"
+    },
+    {
+     "id": "friarm",
+     "navn": {
+      "no": "friarm",
+      "da": "friarm",
+      "sv": "friarm",
+      "en": "free arm",
+      "de": "Freiarm"
+     },
+     "finn": "friarm|free.?arm|freiarm|sylinderarm"
+    },
+    {
+     "id": "griper",
+     "navn": {
+      "no": "griper",
+      "da": "griber",
+      "sv": "gripare",
+      "en": "hook",
+      "de": "Greifer"
+     },
+     "finn": "griper(en|type|timing)?\\b|sentralspole"
+    },
+    {
+     "id": "skyttel",
+     "navn": {
+      "no": "skyttel",
+      "da": "skytte",
+      "sv": "skyttel",
+      "en": "shuttle",
+      "de": "Schiffchen"
+     },
+     "finn": "skyttel|ringschiff|shuttle|ringskyttel"
+    },
+    {
+     "id": "spole",
+     "navn": {
+      "no": "spole",
+      "da": "spole",
+      "sv": "spole",
+      "en": "bobbin",
+      "de": "Spule"
+     },
+     "finn": "\\bspole|løst spolehus|bobbin|sentralspole"
+    },
+    {
+     "id": "naal",
+     "navn": {
+      "no": "nål",
+      "da": "nål",
+      "sv": "nål",
+      "en": "needle",
+      "de": "Nadel"
+     },
+     "finn": "\\bnål(?!s)|nålesystem|\\bnåler\\b"
+    },
+    {
+     "id": "transportor",
+     "navn": {
+      "no": "transportør og mating",
+      "da": "transportør og fremføring",
+      "sv": "matare och matning",
+      "en": "feed dogs",
+      "de": "Transporteur"
+     },
+     "finn": "transportør|mateverk|stoffmating|\\bidt\\b|foten (flytter|mater)"
+    },
+    {
+     "id": "bakover",
+     "navn": {
+      "no": "sying bakover",
+      "da": "syning baglæns",
+      "sv": "sömnad bakåt",
+      "en": "reverse sewing",
+      "de": "Rückwärtsnähen"
+     },
+     "finn": "bakoversøm|syr (også )?bakover|sying bakover|kan sy bakover|forover og bakover|sy(ing|r) forover"
+    },
+    {
+     "id": "traadspenning",
+     "navn": {
+      "no": "trådspenning og tråing",
+      "da": "trådspænding og trådning",
+      "sv": "trådspänning och trädning",
+      "en": "tension and threading",
+      "de": "Fadenspannung und Einfädeln"
+     },
+     "finn": "trådspenning|nåletreder|\\btråing|thread tension|tres fra"
+    },
+    {
+     "id": "traakke",
+     "navn": {
+      "no": "tråkke",
+      "da": "trædemaskine",
+      "sv": "trampmaskin",
+      "en": "treadle",
+      "de": "Tretantrieb"
+     },
+     "finn": "tråkk|fottråkke|trå(maskin|drift|me)|fotdrift|treadle|fotbrett|\\btrå(r|ing uten)?\\b"
+    },
+    {
+     "id": "haandsveiv",
+     "navn": {
+      "no": "håndsveiv",
+      "da": "håndsving",
+      "sv": "handvev",
+      "en": "hand crank",
+      "de": "Handkurbel"
+     },
+     "finn": "håndsveiv|hånddrev|hand ?crank"
+    },
+    {
+     "id": "motor",
+     "navn": {
+      "no": "elektrisk motor",
+      "da": "elektrisk motor",
+      "sv": "elektrisk motor",
+      "en": "electric motor",
+      "de": "Elektromotor"
+     },
+     "finn": "motor(en|er|dekselet)?\\b|elektriske? (sy)?maskin|elektrisk |fotpedal|motordrift"
+    },
+    {
+     "id": "elektronikk",
+     "navn": {
+      "no": "elektronikk",
+      "da": "elektronik",
+      "sv": "elektronik",
+      "en": "electronics",
+      "de": "Elektronik"
+     },
+     "finn": "elektronisk|mikroprosessor|electronic"
+    },
+    {
+     "id": "baerbar",
+     "navn": {
+      "no": "bærbare og små maskiner",
+      "da": "bærbare og små maskiner",
+      "sv": "bärbara och små maskiner",
+      "en": "portable and small machines",
+      "de": "tragbare und kleine Maschinen"
+     },
+     "finn": "bærbar|portable|trekvart størrelse|featherweight"
+    },
+    {
+     "id": "materiale",
+     "navn": {
+      "no": "støpejern og aluminium",
+      "da": "støbejern og aluminium",
+      "sv": "gjutjärn och aluminium",
+      "en": "cast iron and aluminium",
+      "de": "Gusseisen und Aluminium"
+     },
+     "finn": "støpejern|alumini|cast iron"
+    },
+    {
+     "id": "industri",
+     "navn": {
+      "no": "industrimaskiner",
+      "da": "industrimaskiner",
+      "sv": "industrimaskiner",
+      "en": "industrial machines",
+      "de": "Industrienähmaschinen"
+     },
+     "finn": "industrimaskin|konfeksjonsfabrikk|industrial (sewing )?machine|\\bskreddermaskin|zigzagmaskin for skreddere"
+    },
+    {
+     "id": "laer",
+     "navn": {
+      "no": "lær og sko",
+      "da": "læder og sko",
+      "sv": "läder och skor",
+      "en": "leather and shoes",
+      "de": "Leder und Schuhe"
+     },
+     "finn": "\\blær\\b|skomaker|\\bsko\\b|leather"
+    },
+    {
+     "id": "virkemaate",
+     "navn": {
+      "no": "slik virker maskinen",
+      "da": "sådan virker maskinen",
+      "sv": "så fungerar maskinen",
+      "en": "how it works",
+      "de": "Funktionsweise"
+     },
+     "finn": "forklarer (låsest|kjedest|hvordan maskinsøm|zigzag)|skåret opp|gjennomskåret|snittmodell|how a sewing machine|mechanics of the|hvordan tråd og spole virker|mekanikken vises"
+    }
+   ]
+  },
+  {
+   "id": "stell",
+   "tittel": {
+    "no": "Stell, reparasjon og alder",
+    "da": "Pleje, reparation og alder",
+    "sv": "Skötsel, reparation och ålder",
+    "en": "Care, repair and age",
+    "de": "Pflege, Reparatur und Alter"
+   },
+   "ord": [
+    {
+     "id": "olje",
+     "navn": {
+      "no": "olje og smøring",
+      "da": "olie og smøring",
+      "sv": "olja och smörjning",
+      "en": "oil and lubrication",
+      "de": "Öl und Schmierung"
+     },
+     "finn": "\\bolje|smøring|smøre|symaskinolje|motorfett|\\boil\\b|\\boljet"
+    },
+    {
+     "id": "rens",
+     "navn": {
+      "no": "rensing og stell",
+      "da": "rensning og pleje",
+      "sv": "rengöring och skötsel",
+      "en": "cleaning and care",
+      "de": "Reinigung und Pflege"
+     },
+     "finn": "\\brens|vedlikehold|\\bstell\\b|wartung|cleaning|sewing machine care|vedligehold"
+    },
+    {
+     "id": "reim",
+     "navn": {
+      "no": "reim og drift",
+      "da": "rem og drift",
+      "sv": "rem och drift",
+      "en": "belts and drive",
+      "de": "Riemen und Antrieb"
+     },
+     "finn": "\\breim|kilerem|\\brem(men|skift)?\\b|lærreim|tannhjul|snekkedrift"
+    },
+    {
+     "id": "justering",
+     "navn": {
+      "no": "justering",
+      "da": "justering",
+      "sv": "justering",
+      "en": "adjustment",
+      "de": "Einstellung"
+     },
+     "finn": "\\bjuster|innstilling av|gripertiming|adjusting"
+    },
+    {
+     "id": "feil",
+     "navn": {
+      "no": "feilsøking",
+      "da": "fejlfinding",
+      "sv": "felsökning",
+      "en": "troubleshooting",
+      "de": "Fehlersuche"
+     },
+     "finn": "feilsøking|vanlige feil|kapittel om feil|feilårsak|troubleshoot"
+    },
+    {
+     "id": "reparasjon",
+     "navn": {
+      "no": "reparasjon og restaurering",
+      "da": "reparation og restaurering",
+      "sv": "reparation och restaurering",
+      "en": "repair and restoration",
+      "de": "Reparatur und Restaurierung"
+     },
+     "finn": "reparasjon(?! (av|og gjenbruk av) klær)|reparere|restor|restaurer|satt fast|refurbish|\\brepair|tas fra hverandre"
+    },
+    {
+     "id": "deler",
+     "navn": {
+      "no": "deler og reservedeler",
+      "da": "dele og reservedele",
+      "sv": "delar och reservdelar",
+      "en": "parts and spares",
+      "de": "Teile und Ersatzteile"
+     },
+     "finn": "reservedel|delekort|deleliste|spare parts|få tak i"
+    },
+    {
+     "id": "stromsikkerhet",
+     "navn": {
+      "no": "spenning og elektrisk sikkerhet",
+      "da": "spænding og elsikkerhed",
+      "sv": "spänning och elsäkerhet",
+      "en": "voltage and electrical safety",
+      "de": "Spannung und elektrische Sicherheit"
+     },
+     "finn": "\\bspenning(en)?\\b|voltall|\\d v\\b|ledning(er|ene)\\b|strømnett|støpsel|merkeplate|jordet"
+    },
+    {
+     "id": "serienummer",
+     "navn": {
+      "no": "serienummer og alder",
+      "da": "serienummer og alder",
+      "sv": "serienummer och ålder",
+      "en": "serial numbers and dating",
+      "de": "Seriennummer und Alter"
+     },
+     "finn": "serienum|serial number|dating|\\bdaterer"
+    },
+    {
+     "id": "kjop",
+     "navn": {
+      "no": "råd om kjøp av gammel maskin",
+      "da": "råd om køb af gammel maskine",
+      "sv": "råd om köp av gammal maskin",
+      "en": "advice on buying an old machine",
+      "de": "Rat zum Kauf alter Maschinen"
+     },
+     "finn": "kjøp av brukt|råder kjøpere|to buy|on buying|to assess|anbefal(er|es)[^.]*(maskin|singer)"
+    },
+    {
+     "id": "aarsmodeller",
+     "navn": {
+      "no": "når modellene ble laget",
+      "da": "hvornår modellerne blev lavet",
+      "sv": "när modellerna tillverkades",
+      "en": "when the models were made",
+      "de": "Bauzeiten der Modelle"
+     },
+     "finn": "produksjon \\d|\\boppgir (produksjon|[^.]*\\bfra (omtrent )?\\d{4})|ble laget (fra |til |omtrent )*(\\d{4}|mellom)|\\bkom i (1[89]\\d\\d)|konstruert omkring|\\d{4}[–-]\\d{4}, |konstruert i|serien \\d{4}|daterer|omtrent \\d{4}[–-]"
+    }
+   ]
+  },
+  {
+   "id": "stoff",
+   "tittel": {
+    "no": "Arkiv, bilder og tester",
+    "da": "Arkiver, billeder og test",
+    "sv": "Arkiv, bilder och tester",
+    "en": "Archives, pictures and tests",
+    "de": "Archive, Bilder und Tests"
+   },
+   "ord": [
+    {
+     "id": "arkiv",
+     "navn": {
+      "no": "arkiv",
+      "da": "arkiver",
+      "sv": "arkiv",
+      "en": "archives",
+      "de": "Archive"
+     },
+     "finn": "\\barkiv(mappe|liste|et|esker)?\\b(?! i tyskland)|årsrapport|avisutklipp|\\bpapers\\b|\\brecords\\b|pressemappe"
+    },
+    {
+     "id": "foto",
+     "navn": {
+      "no": "bilder og film",
+      "da": "billeder og film",
+      "sv": "bilder och film",
+      "en": "pictures and film",
+      "de": "Bilder und Film"
+     },
+     "finn": "\\bfoto(grafi|grafier)?\\b|\\bfilm\\b|stumfilm|pressebilde|flyfoto|undervisningsfilm|photo"
+    },
+    {
+     "id": "test",
+     "navn": {
+      "no": "forbrukertester",
+      "da": "forbrugertest",
+      "sv": "konsumenttester",
+      "en": "consumer tests",
+      "de": "Verbrauchertests"
+     },
+     "finn": "forbrukerrapport|forbrukerblad|warentest|consumer (reports|bulletin)|\\btestet\\b|råd och rön"
+    },
+    {
+     "id": "avis",
+     "navn": {
+      "no": "aviser og blader",
+      "da": "aviser og blade",
+      "sv": "tidningar och tidskrifter",
+      "en": "newspapers and magazines",
+      "de": "Zeitungen und Zeitschriften"
+     },
+     "finn": "avisartikkel|\\bavise?(n|r)?\\b|ukeblad|juleblad|tidning"
+    },
+    {
+     "id": "leksikon",
+     "navn": {
+      "no": "leksikon",
+      "da": "leksikon",
+      "sv": "uppslagsböcker",
+      "en": "encyclopaedias",
+      "de": "Lexika"
+     },
+     "finn": "leksikon|konversations|familjebok|encyclop|store opfindelser"
+    },
+    {
+     "id": "museer",
+     "navn": {
+      "no": "museumsgjenstander",
+      "da": "museumsgenstande",
+      "sv": "museiföremål",
+      "en": "museum objects",
+      "de": "Museumsstücke"
+     },
+     "finn": "\\bmuse(um|et|ets|er|ene)\\b|inventarnummer|inv\\. |tek[as]\\d"
+    },
+    {
+     "id": "samling",
+     "navn": {
+      "no": "samlere og grupper",
+      "da": "samlere og grupper",
+      "sv": "samlare och grupper",
+      "en": "collectors and groups",
+      "de": "Sammler und Gruppen"
+     },
+     "finn": "diskusjonsgruppe|\\bsamler|collectors|medlemm?er i gruppen|en eier|\\beieren hadde|\\beier av"
+    }
+   ]
+  },
+  {
+   "id": "salg",
+   "tittel": {
+    "no": "Salg, reklame og design",
+    "da": "Salg, reklame og design",
+    "sv": "Försäljning, reklam och design",
+    "en": "Sales, advertising and design",
+    "de": "Verkauf, Werbung und Design"
+   },
+   "ord": [
+    {
+     "id": "avbetaling",
+     "navn": {
+      "no": "avbetaling og leie",
+      "da": "afbetaling og leje",
+      "sv": "avbetalning och uthyrning",
+      "en": "instalments and hire",
+      "de": "Ratenkauf und Miete"
+     },
+     "finn": "avbetaling|install?ment|dollar i uken|leide symaskin|utleide|leie av maskin|leie av symaskin|hire.purchase|på kreditt"
+    },
+    {
+     "id": "reklame",
+     "navn": {
+      "no": "annonser og reklame",
+      "da": "annoncer og reklame",
+      "sv": "annonser och reklam",
+      "en": "advertising",
+      "de": "Werbung"
+     },
+     "finn": "annonse|reklame|advert|werbung|plakat"
+    },
+    {
+     "id": "priser",
+     "navn": {
+      "no": "priser",
+      "da": "priser",
+      "sv": "priser",
+      "en": "prices",
+      "de": "Preise"
+     },
+     "finn": "prisliste|\\bpris(en|er|ene)?\\b|kostet|kvittering|price"
+    },
+    {
+     "id": "forhandler",
+     "navn": {
+      "no": "selgere og forhandlere",
+      "da": "sælgere og forhandlere",
+      "sv": "försäljare och återförsäljare",
+      "en": "sellers and dealers",
+      "de": "Verkäufer und Händler"
+     },
+     "finn": "\\bselger|forhandler(en|e|ne)?\\b|\\bagenter\\b|salgsapparat|sales system|salgssystem|selling the|marketing"
+    },
+    {
+     "id": "navneskilt",
+     "navn": {
+      "no": "solgt under andre navn",
+      "da": "solgt under andre navne",
+      "sv": "sålda under andra namn",
+      "en": "sold under other names",
+      "de": "unter anderem Namen verkauft"
+     },
+     "finn": "solgt (som|under)|navneskilt|badged|eget navn på maskin|mange navn|andre navn|uten merkenavn"
+    },
+    {
+     "id": "design",
+     "navn": {
+      "no": "design og designere",
+      "da": "design og designere",
+      "sv": "design och formgivare",
+      "en": "design and designers",
+      "de": "Design und Gestalter"
+     },
+     "finn": "formgitt|\\bdesign|tegnet av|strømlinje|compasso"
+    },
+    {
+     "id": "dekor",
+     "navn": {
+      "no": "dekor og farger",
+      "da": "dekoration og farver",
+      "sv": "dekor och färger",
+      "en": "decoration and colours",
+      "de": "Dekor und Farben"
+     },
+     "finn": "\\bdekor|gullstrip|gulldekor|\\blakk\\b|lysegrønn|\\bbeige\\b|decal"
+    },
+    {
+     "id": "utstilling",
+     "navn": {
+      "no": "utstillinger og messer",
+      "da": "udstillinger og messer",
+      "sv": "utställningar och mässor",
+      "en": "exhibitions and fairs",
+      "de": "Ausstellungen und Messen"
+     },
+     "finn": "utstilling|\\bmessen\\b|exhibition"
+    },
+    {
+     "id": "moebler",
+     "navn": {
+      "no": "kasser, skap og møbler",
+      "da": "kasser, skabe og møbler",
+      "sv": "lådor, skåp och möbler",
+      "en": "cases, cabinets and furniture",
+      "de": "Kästen, Schränke und Möbel"
+     },
+     "finn": "\\bskap(et)?\\b|møbel|møbler|trelokk|\\bkabinett|\\bkasser?\\b|cabinet"
+    },
+    {
+     "id": "bygning",
+     "navn": {
+      "no": "bygninger og arkitektur",
+      "da": "bygninger og arkitektur",
+      "sv": "byggnader och arkitektur",
+      "en": "buildings and architecture",
+      "de": "Gebäude und Architektur"
+     },
+     "finn": "singer building|singer tower|arkitekt|klokketårn|\\btårnet\\b|flyfoto|plantegning"
+    }
+   ]
+  },
+  {
+   "id": "rett",
+   "tittel": {
+    "no": "Oppfinnelser, patent og rett",
+    "da": "Opfindelser, patent og ret",
+    "sv": "Uppfinningar, patent och rätt",
+    "en": "Inventions, patents and law",
+    "de": "Erfindungen, Patente und Recht"
+   },
+   "ord": [
+    {
+     "id": "oppfinnelse",
+     "navn": {
+      "no": "oppfinnelsen av symaskinen",
+      "da": "opfindelsen af symaskinen",
+      "sv": "uppfinningen av symaskinen",
+      "en": "invention of the sewing machine",
+      "de": "Erfindung der Nähmaschine"
+     },
+     "finn": "oppfinn|invention|thimonnier|elias howe|\\bhowe\\b|walter hunt|uppfinning|opfindelse|development of the sewing"
+    },
+    {
+     "id": "konstruktor",
+     "navn": {
+      "no": "konstruktører",
+      "da": "konstruktører",
+      "sv": "konstruktörer",
+      "en": "designers and engineers",
+      "de": "Konstrukteure"
+     },
+     "finn": "konstruert[^.]*av|konstruerte|konstruktør|ledet utviklingen|utviklet av"
+    },
+    {
+     "id": "patent",
+     "navn": {
+      "no": "patenter",
+      "da": "patenter",
+      "sv": "patent",
+      "en": "patents",
+      "de": "Patente"
+     },
+     "finn": "patent"
+    },
+    {
+     "id": "rettssak",
+     "navn": {
+      "no": "rettssaker",
+      "da": "retssager",
+      "sv": "rättsfall",
+      "en": "court cases",
+      "de": "Gerichtsverfahren"
+     },
+     "finn": "\\bdom(men|mer|meren)?\\b|saksøk|\\brettssak|united states v|[a-zæøå.)]{3} v\\. [a-z]|\\bdocket|domstol|høyesterett"
+    },
+    {
+     "id": "varemerke",
+     "navn": {
+      "no": "varemerker og opprinnelse",
+      "da": "varemærker og oprindelse",
+      "sv": "varumärken och ursprung",
+      "en": "trade marks and origin",
+      "de": "Marken und Herkunft"
+     },
+     "finn": "varemerke|trade.?mark|opprinnelsesland|hvilket land de kom fra|vern av navnet"
+    },
+    {
+     "id": "lisens",
+     "navn": {
+      "no": "lisens",
+      "da": "licens",
+      "sv": "licens",
+      "en": "licences",
+      "de": "Lizenz"
+     },
+     "finn": "\\b(på|med|gi|utenlandsk) lisens|licen[sc]e"
+    },
+    {
+     "id": "lov",
+     "navn": {
+      "no": "lover og vedtak",
+      "da": "love og beslutninger",
+      "sv": "lagar och beslut",
+      "en": "laws and rulings",
+      "de": "Gesetze und Beschlüsse"
+     },
+     "finn": "\\blov(en|er|regler)?\\b|\\bvedtak|påbyr|påbud|forbudt|forbød|fredsavtale|underhuset|kongressen|executive order|federal register|\\bact of\\b|tariff"
+    },
+    {
+     "id": "standard",
+     "navn": {
+      "no": "standardisering og kvalitet",
+      "da": "standardisering og kvalitet",
+      "sv": "standardisering och kvalitet",
+      "en": "standards and quality",
+      "de": "Normung und Qualität"
+     },
+     "finn": "standard(iser|tegning|ene)|kvalitetskontroll|quality|標準"
+    }
+   ]
+  }
+ ],
+ "merker": [
+  {
+   "id": "duerkopp",
+   "navn": "Dürkopp"
+  },
+  {
+   "id": "wheeler-wilson",
+   "navn": "Wheeler & Wilson"
+  },
+  {
+   "id": "white",
+   "navn": "White",
+   "finn": "White (Sewing|Consolidated|i Cleveland)|\\bWhite-"
+  },
+  {
+   "id": "new-home",
+   "navn": "New Home"
+  },
+  {
+   "id": "kenmore",
+   "navn": "Kenmore"
+  },
+  {
+   "id": "juki",
+   "navn": "Juki",
+   "finn": "JUKI|Juki"
+  },
+  {
+   "id": "hurtu",
+   "navn": "Hurtu"
+  },
+  {
+   "id": "peugeot",
+   "navn": "Peugeot"
+  },
+  {
+   "id": "oliva",
+   "navn": "Oliva"
+  },
+  {
+   "id": "raymond",
+   "navn": "Raymond",
+   "finn": "Raymond(?! (Loewy|Plumley))"
+  },
+  {
+   "id": "wanzer",
+   "navn": "Wanzer"
+  },
+  {
+   "id": "pinnock",
+   "navn": "Pinnock"
+  },
+  {
+   "id": "mora",
+   "navn": "Mora",
+   "finn": "Mora Mekaniska|i Mora\\b"
+  },
+  {
+   "id": "usha",
+   "navn": "Usha",
+   "finn": "USHA|Usha"
+  },
+  {
+   "id": "winselmann",
+   "navn": "Winselmann"
+  },
+  {
+   "id": "clemens-mueller",
+   "navn": "Clemens Müller"
+  },
+  {
+   "id": "vigorelli",
+   "navn": "Vigorelli"
+  },
+  {
+   "id": "union-special",
+   "navn": "Union Special"
+  },
+  {
+   "id": "morse",
+   "navn": "Morse"
+  },
+  {
+   "id": "privileg",
+   "navn": "Privileg"
+  },
+  {
+   "id": "greist",
+   "navn": "Greist"
+  },
+  {
+   "id": "grover-baker",
+   "navn": "Grover & Baker"
+  },
+  {
+   "id": "howe",
+   "navn": "Howe",
+   "finn": "Howe Machine|Howe Sewing|Howe-maskin"
+  }
+ ],
+ "land": [
+  {
+   "navn": {
+    "no": "Tyskland",
+    "da": "Tyskland",
+    "sv": "Tyskland",
+    "en": "Germany",
+    "de": "Deutschland"
+   },
+   "finn": "Tyskland|DDR"
+  },
+  {
+   "navn": {
+    "no": "USA",
+    "da": "USA",
+    "sv": "USA",
+    "en": "USA",
+    "de": "USA"
+   },
+   "finn": "USA"
+  },
+  {
+   "navn": {
+    "no": "Sveits",
+    "da": "Schweiz",
+    "sv": "Schweiz",
+    "en": "Switzerland",
+    "de": "Schweiz"
+   },
+   "finn": "Sveits"
+  },
+  {
+   "navn": {
+    "no": "Sverige",
+    "da": "Sverige",
+    "sv": "Sverige",
+    "en": "Sweden",
+    "de": "Schweden"
+   },
+   "finn": "Sverige"
+  },
+  {
+   "navn": {
+    "no": "Norge",
+    "da": "Norge",
+    "sv": "Norge",
+    "en": "Norway",
+    "de": "Norwegen"
+   },
+   "finn": "Norge"
+  },
+  {
+   "navn": {
+    "no": "Danmark",
+    "da": "Danmark",
+    "sv": "Danmark",
+    "en": "Denmark",
+    "de": "Dänemark"
+   },
+   "finn": "Danmark"
+  },
+  {
+   "navn": {
+    "no": "Finland",
+    "da": "Finland",
+    "sv": "Finland",
+    "en": "Finland",
+    "de": "Finnland"
+   },
+   "finn": "Finland"
+  },
+  {
+   "navn": {
+    "no": "Storbritannia",
+    "da": "Storbritannien",
+    "sv": "Storbritannien",
+    "en": "United Kingdom",
+    "de": "Vereinigtes Königreich"
+   },
+   "finn": "Storbritannia|England|Skottland|Britain"
+  },
+  {
+   "navn": {
+    "no": "Japan",
+    "da": "Japan",
+    "sv": "Japan",
+    "en": "Japan",
+    "de": "Japan"
+   },
+   "finn": "Japan"
+  },
+  {
+   "navn": {
+    "no": "Italia",
+    "da": "Italien",
+    "sv": "Italien",
+    "en": "Italy",
+    "de": "Italien"
+   },
+   "finn": "Italia"
+  },
+  {
+   "navn": {
+    "no": "Spania",
+    "da": "Spanien",
+    "sv": "Spanien",
+    "en": "Spain",
+    "de": "Spanien"
+   },
+   "finn": "Spania"
+  },
+  {
+   "navn": {
+    "no": "Frankrike",
+    "da": "Frankrig",
+    "sv": "Frankrike",
+    "en": "France",
+    "de": "Frankreich"
+   },
+   "finn": "Frankrike"
+  },
+  {
+   "navn": {
+    "no": "Russland",
+    "da": "Rusland",
+    "sv": "Ryssland",
+    "en": "Russia",
+    "de": "Russland"
+   },
+   "finn": "Russland|Sovjetunionen|Det russiske riket"
+  }
+ ],
+ "legg_til": {
+  "victory-symaskiner-1942": [
+   "krig2",
+   "vaapen"
+  ],
+  "wikipedia-vsm-group": [
+   "overtakelse"
+  ],
+  "silverbobbin-viking": [
+   "navneskilt"
+  ],
+  "gutenberg-fun-to-sew-dress-1961": [
+   "laerebok",
+   "klaer"
+  ],
+  "mortenson-museumsnumre-124": [
+   "historie",
+   "fabrikk",
+   "museer"
+  ],
+  "nb-saeverud-symaskinen": [
+   "historie"
+  ],
+  "geneve-tavaro-1995": [
+   "arbeidere"
+  ],
+  "ismacs-elna-historie": [
+   "firmahistorie",
+   "konstruktor"
+  ],
+  "industriemuseum-singer-skilt": [
+   "reklame",
+   "museer"
+  ],
+  "ismacs-singer-jubileum": [
+   "aarsmodeller",
+   "dekor"
+  ],
+  "porcelainmarks-drp": [
+   "serienummer",
+   "varemerke"
+  ],
+  "ismacs-sanders-deler": [
+   "deler"
+  ],
+  "tfsr-cymru": [
+   "reparasjon"
+  ],
+  "singer-jernbanen-1888": [
+   "avbetaling"
+  ],
+  "nb-sifo-kjop-og-bruk": [
+   "utbredelse"
+  ],
+  "landgrave-mexico-2014": [
+   "avbetaling"
+  ],
+  "iwamoto-utbredelse-2007": [
+   "utbredelse"
+  ],
+  "unrra-rapport-3-1945": [
+   "etterkrig"
+  ],
+  "museum-csepel-30": [
+   "museer"
+  ],
+  "scap-summation-13-1946": [
+   "samlebaand",
+   "etterkrig"
+  ],
+  "state-dept-894-54-1947": [
+   "patent"
+  ]
+ },
+ "fjern": {
+  "museum-pfaff-130-side": [
+   "merke-singer"
+  ],
+  "scapin-1990-1949": [
+   "reparasjon",
+   "design"
+  ],
+  "scapin-1726-1947": [
+   "design"
+  ],
+  "singer-zigzagger-1949": [
+   "monstre"
+  ]
+ },
+ "merkeregler": {
+  "Universal": "Universal KNB|navnet Universal",
+  "Naumann": "Naumann",
+  "Haid & Neu": "Haid (&|und|og) Neu",
+  "Frister & Rossmann": "Frister (&|und|og) Ro(ss|ß)mann",
+  "Podolsk": "Podolsk",
+  "Köhler": "Köhler",
+  "Montgomery Ward": "Montgomery Ward",
+  "Janome": "Janome|ジャノメ",
+  "Brother": "Brother(?!s)|ブラザー",
+  "Riccar": "Riccar|リッカー",
+  "Singer": "Singer|シンガー|Зингер",
+  "Adler": "(?<!Belvedere )Adler",
+  "Tula": "Tula",
+  "Tsjajka": "Tsjajka|Чайка"
+ },
+ "slaa_sammen": {
+  "Skottland, Storbritannia": "Storbritannia",
+  "England, Storbritannia": "Storbritannia"
+ }
+}

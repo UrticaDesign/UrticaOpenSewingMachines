@@ -1,0 +1,205 @@
+{
+  "id": "morse-4300",
+  "merke": "Toyota",
+  "modell": "Morse 4300 «Fotomatic III»",
+  "klasse": "Morse 4300 «Fotomatic III»",
+  "undermerker": [
+    "Morse"
+  ],
+  "aar_fra": 1960,
+  "aar_til": 1965,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Nagoya",
+      "region": "",
+      "land": "Japan",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "morse-4400"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Tidlig på 1960-tallet",
+        "da": "Først i 1960'erne",
+        "sv": "Början av 1960-talet",
+        "en": "Early 1960s",
+        "de": "Anfang der 1960er Jahre"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4300-manual",
+        "tightacres-morse"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Nagoya, Japan",
+        "da": "Nagoya, Japan",
+        "sv": "Nagoya, Japan",
+        "en": "Nagoya, Japan",
+        "de": "Nagoya, Japan"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4300-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight stitch, zigzag and decorative stitches",
+        "de": "Geradstich, Zickzack und Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4300-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Løst spolehus med rund spole",
+        "da": "Løst spolehus med rund spole",
+        "sv": "Löst spolhus med rund spole",
+        "en": "Removable bobbin case with a round bobbin",
+        "de": "Lose Spulenkapsel mit Rundspule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4300-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1, samme mål som 130/705 H",
+        "da": "15x1, samme mål som 130/705 H",
+        "sv": "15x1, samma mått som 130/705 H",
+        "en": "15x1, same size as 130/705 H",
+        "de": "15x1, gleiche Maße wie 130/705 H"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4300-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4300-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor. Hvor den sitter, er ikke bekreftet.",
+        "da": "Elektrisk motor. Hvor den sidder, er ikke bekræftet.",
+        "sv": "Elektrisk motor. Var den sitter är inte bekräftat.",
+        "en": "Electric motor. Where it sits is not confirmed.",
+        "de": "Elektromotor. Wo er sitzt, ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4300-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Tung zigzagmaskin som viser stinget på en liten skjerm.",
+    "da": "Tung zigzagmaskine, der viser stinget på en lille skærm.",
+    "sv": "Tung sicksackmaskin som visar stygnet på en liten skärm.",
+    "en": "Heavy zigzag machine that shows the stitch on a small screen.",
+    "de": "Schwere Zickzackmaschine, die den Stich auf einem kleinen Schirm zeigt."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Det amerikanske firmaet Morse solgte maskinen, men den ble laget på Toyotas fabrikk i Nagoya. Elektriske deler, kasser og møbler ble laget i USA.",
+          "da": "Det amerikanske firma Morse solgte maskinen, men den blev lavet på Toyotas fabrik i Nagoya. Elektriske dele, kasser og møbler blev lavet i USA.",
+          "sv": "Det amerikanska företaget Morse sålde maskinen, men den tillverkades på Toyotas fabrik i Nagoya. Elektriska delar, väskor och möbler tillverkades i USA.",
+          "en": "The American company Morse sold the machine, but it was made at Toyota's factory in Nagoya. Electrical parts, cases and furniture were made in the USA.",
+          "de": "Die amerikanische Firma Morse verkaufte die Maschine, gebaut wurde sie im Toyota-Werk in Nagoya. Elektrische Teile, Koffer und Möbel kamen aus den USA."
+        },
+        "kilder": [
+          "morse-4300-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Bildet av stinget kommer opp på en skjerm før du begynner å sy. Mønstrene trenger ingen løse skiver.",
+          "da": "Billedet af stinget vises på en skærm, før du begynder at sy. Mønstrene kræver ingen løse skiver.",
+          "sv": "Bilden av stygnet visas på en skärm innan du börjar sy. Mönstren kräver inga lösa skivor.",
+          "en": "A picture of the stitch appears on a screen before you start. The patterns need no loose discs.",
+          "de": "Vor dem Nähen erscheint ein Bild des Stichs auf einem Schirm. Für die Muster brauchst du keine losen Scheiben."
+        },
+        "kilder": [
+          "morse-4300-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den er laget av metall og er tung.",
+          "da": "Den er lavet af metal og er tung.",
+          "sv": "Den är gjord av metall och är tung.",
+          "en": "It is made of metal and is heavy.",
+          "de": "Sie ist aus Metall und schwer."
+        },
+        "kilder": [
+          "tightacres-morse"
+        ]
+      }
+    ]
+  }
+}

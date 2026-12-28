@@ -1,0 +1,1209 @@
+{
+ "tittel": {
+  "no": "Sytips og øvelser",
+  "da": "Sytips og øvelser",
+  "sv": "Sytips och övningar",
+  "en": "Sewing tips and exercises",
+  "de": "Nähtipps und Übungen"
+ },
+ "ingress": {
+  "no": "Tips fra gamle symaskinmanualer og lærebøker, skrevet med egne ord. Har du en ny gammel maskin, kan du begynne med øvelsene.",
+  "da": "Tips fra gamle symaskinmanualer og lærebøger, skrevet med egne ord. Har du fået en gammel maskine, kan du begynde med øvelserne.",
+  "sv": "Tips från gamla symaskinsmanualer och läroböcker, skrivna med egna ord. Har du fått en gammal maskin kan du börja med övningarna.",
+  "en": "Tips from old sewing machine manuals and textbooks, in our own words. If an old machine is new to you, start with the exercises.",
+  "de": "Tipps aus alten Nähmaschinenanleitungen und Lehrbüchern, in eigenen Worten. Ist eine alte Maschine neu für dich, beginne mit den Übungen."
+ },
+ "trygghet": {
+  "no": "Sy bare på en maskin som er kontrollert og trygg å bruke. Hold fingrene unna nålen, og slå av maskinen før du bytter nål eller fot.",
+  "da": "Sy kun på en maskine, der er kontrolleret og sikker at bruge. Hold fingrene væk fra nålen, og sluk maskinen, før du skifter nål eller fod.",
+  "sv": "Sy bara på en maskin som är kontrollerad och säker att använda. Håll fingrarna borta från nålen och stäng av maskinen innan du byter nål eller fot.",
+  "en": "Only sew on a machine that has been checked and is safe to use. Keep your fingers away from the needle, and switch off before changing the needle or foot.",
+  "de": "Nähe nur mit einer Maschine, die geprüft und sicher ist. Halte die Finger von der Nadel fern und schalte die Maschine aus, bevor du Nadel oder Fuß wechselst."
+ },
+ "deler": [
+  {
+   "id": "sytips",
+   "tittel": {
+    "no": "Sytips",
+    "da": "Sytips",
+    "sv": "Sytips",
+    "en": "Sewing tips",
+    "de": "Nähtipps"
+   },
+   "avsnitt": [
+    {
+     "tittel": {
+      "no": "Prøvesy på en rest",
+      "da": "Prøvesy på en rest",
+      "sv": "Provsy på en rest",
+      "en": "Test on a scrap",
+      "de": "Auf einem Rest probenähen"
+     },
+     "tekst": {
+      "no": "Sy noen sting på en rest av samme stoff før du begynner. Da ser du om nål, tråd, stinglengde og trådspenning passer.",
+      "da": "Sy nogle sting på en rest af samme stof, før du begynder. Så ser du, om nål, tråd, stinglængde og trådspænding passer.",
+      "sv": "Sy några stygn på en rest av samma tyg innan du börjar. Då ser du om nål, tråd, stygnlängd och trådspänning passar.",
+      "en": "Sew a few stitches on a scrap of the same fabric before you start. This shows whether the needle, thread, stitch length and tension suit it.",
+      "de": "Nähe ein paar Stiche auf einem Rest desselben Stoffs, bevor du beginnst. So siehst du, ob Nadel, Faden, Stichlänge und Fadenspannung passen."
+     },
+     "kilder": [
+      "husqvarna-3260-manual-en",
+      "gritzner-gu-manual"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "La maskinen flytte stoffet",
+      "da": "Lad maskinen flytte stoffet",
+      "sv": "Låt maskinen mata fram tyget",
+      "en": "Let the machine move the fabric",
+      "de": "Die Maschine den Stoff bewegen lassen"
+     },
+     "tekst": {
+      "no": "Styr stoffet med hendene, men ikke dra i det. Hvis du drar, kan nålen bli bøyd eller brekke.",
+      "da": "Styr stoffet med hænderne, men træk ikke i det. Hvis du trækker, kan nålen blive bøjet eller knække.",
+      "sv": "Styr tyget med händerna, men dra inte i det. Om du drar kan nålen böjas eller gå av.",
+      "en": "Guide the fabric with your hands, but do not pull it. Pulling can bend or break the needle.",
+      "de": "Führe den Stoff mit den Händen, aber ziehe nicht daran. Durch Ziehen kann die Nadel verbiegen oder brechen."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "gritzner-gu-manual"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Snu pent i et hjørne",
+      "da": "Vend pænt i et hjørne",
+      "sv": "Vänd snyggt i ett hörn",
+      "en": "Turn a neat corner",
+      "de": "Eine Ecke sauber nähen"
+     },
+     "tekst": {
+      "no": "Stopp med nålen nede i hjørnet. Løft trykkfoten, drei stoffet rundt nålen, senk foten og sy videre.",
+      "da": "Stop med nålen nede i hjørnet. Løft trykfoden, drej stoffet om nålen, sænk foden, og sy videre.",
+      "sv": "Stanna med nålen nere i hörnet. Lyft pressarfoten, vrid tyget runt nålen, sänk foten och sy vidare.",
+      "en": "Stop with the needle down in the corner. Lift the presser foot, turn the fabric around the needle, lower the foot and sew on.",
+      "de": "Halte mit der Nadel unten in der Ecke an. Hebe den Nähfuß, drehe den Stoff um die Nadel, senke den Fuß und nähe weiter."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Bruk trykkfoten som linjal",
+      "da": "Brug trykfoden som lineal",
+      "sv": "Använd pressarfoten som linjal",
+      "en": "Use the presser foot as a ruler",
+      "de": "Den Nähfuß als Lineal nutzen"
+     },
+     "tekst": {
+      "no": "La stoffkanten følge kanten av trykkfoten hele veien. Da blir sømmen like bred. Mål avstanden fra nålen til kanten på din egen fot, for den varierer.",
+      "da": "Lad stofkanten følge kanten af trykfoden hele vejen. Så bliver sømmen lige bred. Mål afstanden fra nålen til kanten på din egen fod, for den varierer.",
+      "sv": "Låt tygkanten följa pressarfotens kant hela vägen. Då blir sömmen lika bred. Mät avståndet från nålen till kanten på din egen fot, för det varierar.",
+      "en": "Keep the fabric edge along the edge of the presser foot all the way. The seam will then be an even width. Measure from the needle to the edge of your own foot, because it varies.",
+      "de": "Führe die Stoffkante immer am Rand des Nähfußes entlang. So wird die Naht gleichmäßig breit. Miss den Abstand von der Nadel zum Rand an deinem eigenen Fuß, denn er ist verschieden."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Tykke steder: bruk håndhjulet",
+      "da": "Tykke steder: brug håndhjulet",
+      "sv": "Tjocka ställen: använd handhjulet",
+      "en": "Thick spots: use the handwheel",
+      "de": "Dicke Stellen: mit dem Handrad nähen"
+     },
+     "tekst": {
+      "no": "Der flere sømmer møtes, kan nålen brekke. Drei håndhjulet sakte for hånd over det tykke stedet.",
+      "da": "Hvor flere sømme mødes, kan nålen knække. Drej håndhjulet langsomt med hånden hen over det tykke sted.",
+      "sv": "Där flera sömmar möts kan nålen gå av. Vrid handhjulet långsamt för hand över det tjocka stället.",
+      "en": "The needle can break where several seams meet. Turn the handwheel slowly by hand over the thick spot.",
+      "de": "Wo mehrere Nähte zusammentreffen, kann die Nadel brechen. Drehe das Handrad an der dicken Stelle langsam von Hand."
+     },
+     "kilder": [
+      "gritzner-gu-manual"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Tynt stoff: legg silkepapir under",
+      "da": "Tyndt stof: læg silkepapir under",
+      "sv": "Tunt tyg: lägg silkespapper under",
+      "en": "Thin fabric: put tissue paper underneath",
+      "de": "Dünner Stoff: Seidenpapier unterlegen"
+     },
+     "tekst": {
+      "no": "Bruk lett trykk på trykkfoten og hold stoffet lett strukket uten å dra. Legg tynt silkepapir under hvis stoffet ikke vil ligge rolig. Prøv først på en rest at papiret er lett å fjerne.",
+      "da": "Brug let tryk på trykfoden, og hold stoffet let udspændt uden at trække. Læg tyndt silkepapir under, hvis stoffet ikke vil ligge roligt. Prøv først på en rest, om papiret er let at fjerne.",
+      "sv": "Använd lätt tryck på pressarfoten och håll tyget lätt sträckt utan att dra. Lägg tunt silkespapper under om tyget inte ligger stilla. Prova först på en rest att papperet är lätt att ta bort.",
+      "en": "Use light presser foot pressure and hold the fabric gently taut without pulling. Put thin tissue paper underneath if the fabric will not lie still. First check on a scrap that the paper comes away easily.",
+      "de": "Nähe mit leichtem Nähfußdruck und halte den Stoff leicht gespannt, ohne zu ziehen. Lege dünnes Seidenpapier unter, wenn der Stoff nicht ruhig liegt. Prüfe zuerst an einem Rest, ob sich das Papier leicht entfernen lässt."
+     },
+     "kilder": [
+      "gritzner-gu-manual"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Trikot trenger en søm som gir etter",
+      "da": "Trikot kræver en søm, der giver efter",
+      "sv": "Trikå behöver en söm som ger efter",
+      "en": "Knits need a seam that gives",
+      "de": "Trikot braucht eine dehnbare Naht"
+     },
+     "tekst": {
+      "no": "Sy trikot med zigzag og en rett, spiss nål. Blir sømmen ikke elastisk nok, gjør du stingene bredere og kortere.",
+      "da": "Sy trikot med zigzag og en lige, spids nål. Bliver sømmen ikke elastisk nok, gør du stingene bredere og kortere.",
+      "sv": "Sy trikå med sicksack och en rak, spetsig nål. Om sömmen inte blir elastisk nog gör du stygnen bredare och kortare.",
+      "en": "Sew knits with a zigzag stitch and a straight, sharp needle. If the seam does not stretch enough, make the stitches wider and shorter.",
+      "de": "Nähe Trikot mit Zickzack und einer geraden, spitzen Nadel. Ist die Naht nicht dehnbar genug, stelle die Stiche breiter und kürzer ein."
+     },
+     "kilder": [
+      "bernina-730-manual"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Klipp hjørnet før du bruker fallefoten",
+      "da": "Klip hjørnet, før du bruger sømfolderen",
+      "sv": "Klipp hörnet innan du använder fållvikaren",
+      "en": "Clip the corner before using a hemmer foot",
+      "de": "Vor dem Säumen die Ecke abschneiden"
+     },
+     "tekst": {
+      "no": "Klipp av et lite hjørne av stoffet. Da glir det lettere inn i fallefoten.",
+      "da": "Klip et lille hjørne af stoffet. Så glider det lettere ind i sømfolderen.",
+      "sv": "Klipp av ett litet hörn av tyget. Då glider det lättare in i fållvikaren.",
+      "en": "Cut off a small corner of the fabric. It then slides into the hemmer foot more easily.",
+      "de": "Schneide eine kleine Ecke des Stoffs ab. Dann gleitet er leichter in den Säumer."
+     },
+     "kilder": [
+      "pfaff-230-manual-de"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Strikktråd på spolen",
+      "da": "Elastiktråd på spolen",
+      "sv": "Resårtråd på spolen",
+      "en": "Elastic thread on the bobbin",
+      "de": "Gummifaden auf der Spule"
+     },
+     "tekst": {
+      "no": "Vil du rynke med strikktråd, spoler du den for hånd. Bruk vanlig tråd oppe og lange sting.",
+      "da": "Vil du rynke med elastiktråd, spoler du den i hånden. Brug almindelig tråd foroven og lange sting.",
+      "sv": "Om du vill rynka med resårtråd spolar du den för hand. Använd vanlig tråd upptill och långa stygn.",
+      "en": "To gather with elastic thread, wind it onto the bobbin by hand. Use ordinary thread on top and long stitches.",
+      "de": "Zum Kräuseln mit Gummifaden spulst du ihn von Hand auf. Nimm oben normalen Faden und lange Stiche."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "elna-supermatic-manual"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sparetips",
+   "tittel": {
+    "no": "Sparetips og reparasjon",
+    "da": "Sparetips og reparation",
+    "sv": "Spartips och lagning",
+    "en": "Saving and mending",
+    "de": "Sparen und Flicken"
+   },
+   "avsnitt": [
+    {
+     "tittel": {
+      "no": "Forsterk før det ryker",
+      "da": "Forstærk, før det går i stykker",
+      "sv": "Förstärk innan det går sönder",
+      "en": "Strengthen it before it tears",
+      "de": "Verstärken, bevor es reißt"
+     },
+     "tekst": {
+      "no": "Sy noen sømmer over lommekanter og andre steder som slites, mens plagget ennå er nytt.",
+      "da": "Sy nogle sømme over lommekanter og andre steder, der slides, mens tøjet stadig er nyt.",
+      "sv": "Sy några sömmar över fickkanter och andra ställen som slits, medan plagget ännu är nytt.",
+      "en": "Sew a few lines over pocket edges and other places that wear, while the garment is still new.",
+      "de": "Nähe ein paar Nähte über Taschenkanten und andere beanspruchte Stellen, solange das Kleidungsstück noch neu ist."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Reparer små hull med en gang",
+      "da": "Reparer små huller med det samme",
+      "sv": "Laga små hål direkt",
+      "en": "Mend small holes at once",
+      "de": "Kleine Löcher sofort flicken"
+     },
+     "tekst": {
+      "no": "Se over klær og sengetøy jevnlig. Et lite hull tar kort tid å reparere og synes mindre etterpå. Sy før plagget brukes igjen.",
+      "da": "Se tøj og sengetøj efter jævnligt. Et lille hul tager kort tid at reparere og ses mindre bagefter. Sy, før tøjet bruges igen.",
+      "sv": "Se över kläder och sängkläder regelbundet. Ett litet hål går snabbt att laga och syns mindre efteråt. Sy innan plagget används igen.",
+      "en": "Check clothes and bedding regularly. A small hole is quick to mend and shows less afterwards. Mend it before the item is used again.",
+      "de": "Sieh Kleidung und Bettwäsche regelmäßig durch. Ein kleines Loch ist schnell geflickt und fällt danach weniger auf. Flicke es, bevor das Stück wieder benutzt wird."
+     },
+     "kilder": [
+      "abc-of-mending"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Rift i ullstoff",
+      "da": "Flænge i uldstof",
+      "sv": "Reva i ylletyg",
+      "en": "A tear in wool",
+      "de": "Riss im Wollstoff"
+     },
+     "tekst": {
+      "no": "Legg et stykke tynt, fast stoff under riften. Legg trådene til rette, og sy over med tråd som ligner stoffet. Bruk zigzag med flere små sting hvis maskinen har det.",
+      "da": "Læg et stykke tyndt, fast stof under flængen. Læg trådene på plads, og sy over med tråd, der ligner stoffet. Brug zigzag med flere små sting, hvis maskinen har det.",
+      "sv": "Lägg en bit tunt, fast tyg under revan. Lägg trådarna till rätta och sy över med tråd som liknar tyget. Använd sicksack med flera små stygn om maskinen har det.",
+      "en": "Put a piece of thin, firm fabric under the tear. Lay the threads straight and sew over it with thread that matches. Use a multi-step zigzag if your machine has one.",
+      "de": "Lege ein Stück dünnen, festen Stoff unter den Riss. Ordne die Fäden und nähe mit passendem Garn darüber. Nimm den Mehrfach-Zickzackstich, wenn die Maschine ihn hat."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Lapp på trikot",
+      "da": "Lap på trikot",
+      "sv": "Lapp på trikå",
+      "en": "A patch on knitwear",
+      "de": "Flicken auf Trikot"
+     },
+     "tekst": {
+      "no": "Klipp en lapp av gammelt trikotstoff og fest den over hullet. Sy den på med zigzag, så sømmen kan strekke seg. Klipp bort det slitte stoffet på vrangen til slutt.",
+      "da": "Klip en lap af gammelt trikotstof, og sæt den fast over hullet. Sy den på med zigzag, så sømmen kan strække sig. Klip det slidte stof på vrangen væk til sidst.",
+      "sv": "Klipp en lapp av gammalt trikåtyg och fäst den över hålet. Sy fast den med sicksack så att sömmen kan töjas. Klipp till sist bort det slitna tyget på avigsidan.",
+      "en": "Cut a patch from old knit fabric and fix it over the hole. Sew it on with zigzag so the seam can stretch. Finally, trim away the worn fabric on the wrong side.",
+      "de": "Schneide einen Flicken aus altem Trikot und befestige ihn über dem Loch. Nähe ihn mit Zickzack auf, damit sich die Naht dehnen kann. Schneide zuletzt den verschlissenen Stoff auf der linken Seite weg."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Slitt håndklekant",
+      "da": "Slidt håndklædekant",
+      "sv": "Sliten handdukskant",
+      "en": "A worn towel edge",
+      "de": "Ausgefranste Handtuchkante"
+     },
+     "tekst": {
+      "no": "Når kanten begynner å frynse seg, bretter du den én gang og syr to eller tre rader. Er kanten for smal, syr du på et smalt bånd.",
+      "da": "Når kanten begynder at flosse, folder du den én gang og syr to eller tre rækker. Er kanten for smal, syr du et smalt bånd på.",
+      "sv": "När kanten börjar fransa sig viker du den en gång och syr två eller tre rader. Är kanten för smal syr du på ett smalt band.",
+      "en": "When the edge starts to fray, turn it once and sew two or three rows. If it is too narrow, sew on a narrow tape.",
+      "de": "Wenn die Kante ausfranst, schlage sie einmal um und nähe zwei oder drei Reihen. Ist sie zu schmal, nähe ein schmales Band an."
+     },
+     "kilder": [
+      "abc-of-mending"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Slitt brett på putevar",
+      "da": "Slidt fold på pudebetræk",
+      "sv": "Slitet veck på örngott",
+      "en": "A worn fold on a pillowcase",
+      "de": "Durchgescheuerte Falte am Kissenbezug"
+     },
+     "tekst": {
+      "no": "Sprett opp fallen der den krysser bretten. Sy en ny sidesøm innenfor det slitte stedet, og sy fallen igjen.",
+      "da": "Pil sømmen op, hvor den krydser folden. Sy en ny sidesøm inden for det slidte sted, og sy sømmen igen.",
+      "sv": "Sprätta upp fållen där den korsar vecket. Sy en ny sidsöm innanför det slitna stället och sy igen fållen.",
+      "en": "Unpick the hem where it crosses the fold. Sew a new side seam just inside the worn line, then sew the hem again.",
+      "de": "Trenne den Saum dort auf, wo er die Falte kreuzt. Nähe innerhalb der dünnen Stelle eine neue Seitennaht und schließe den Saum wieder."
+     },
+     "kilder": [
+      "abc-of-mending"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Snu skjortekragen",
+      "da": "Vend skjortekraven",
+      "sv": "Vänd skjortkragen",
+      "en": "Turn a shirt collar",
+      "de": "Den Hemdkragen wenden"
+     },
+     "tekst": {
+      "no": "Er kragen slitt på den ene siden, kan du sprette den av, snu den og sy den på igjen.",
+      "da": "Er kraven slidt på den ene side, kan du pille den af, vende den og sy den på igen.",
+      "sv": "Är kragen sliten på ena sidan kan du sprätta av den, vända den och sy på den igen.",
+      "en": "If the collar is worn on one side, unpick it, turn it over and sew it back on.",
+      "de": "Ist der Kragen auf einer Seite verschlissen, trenne ihn ab, wende ihn und nähe ihn wieder an."
+     },
+     "kilder": [
+      "abc-of-mending"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Ta vare på knapper og lås",
+      "da": "Gem knapper og lukninger",
+      "sv": "Spara knappar och knäppen",
+      "en": "Save buttons and fasteners",
+      "de": "Knöpfe und Verschlüsse aufheben"
+     },
+     "tekst": {
+      "no": "Klipp av trykknapper, hekter og andre lukninger før du kaster et plagg. De kan brukes igjen.",
+      "da": "Klip trykknapper, hægter og andre lukninger af, før du smider tøj ud. De kan bruges igen.",
+      "sv": "Klipp av tryckknappar, hakar och andra knäppen innan du slänger ett plagg. De kan användas igen.",
+      "en": "Cut off snaps, hooks and other fasteners before you throw a garment away. They can be used again.",
+      "de": "Schneide Druckknöpfe, Haken und andere Verschlüsse ab, bevor du ein Kleidungsstück wegwirfst. Sie lassen sich wieder verwenden."
+     },
+     "kilder": [
+      "abc-of-mending"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Bruk stoffet om igjen",
+      "da": "Brug stoffet igen",
+      "sv": "Använd tyget igen",
+      "en": "Use the fabric again",
+      "de": "Stoff wiederverwenden"
+     },
+     "tekst": {
+      "no": "Under andre verdenskrig ble gamle tepper og dresser sydd om til kjoler, skjørt og jakker i Storbritannia. Slitte plagg har ofte gode stoffstykker igjen.",
+      "da": "Under anden verdenskrig blev gamle tæpper og jakkesæt syet om til kjoler, nederdele og jakker i Storbritannien. Slidt tøj har ofte gode stykker stof tilbage.",
+      "sv": "Under andra världskriget syddes gamla filtar och kostymer om till klänningar, kjolar och jackor i Storbritannien. Slitna plagg har ofta bra tygbitar kvar.",
+      "en": "During the Second World War, old blankets and suits in Britain were made into dresses, skirts and jackets. Worn clothes often still have good pieces of fabric.",
+      "de": "Im Zweiten Weltkrieg wurden in Großbritannien aus alten Decken und Anzügen Kleider, Röcke und Jacken genäht. Abgetragene Kleidung hat oft noch gute Stoffstücke."
+     },
+     "kilder": [
+      "iwm-make-do-and-mend"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "La stoffsaksen klippe bare stoff",
+      "da": "Brug kun stofsaksen til stof",
+      "sv": "Låt tygsaxen bara klippa tyg",
+      "en": "Keep fabric scissors for fabric",
+      "de": "Die Stoffschere nur für Stoff nehmen"
+     },
+     "tekst": {
+      "no": "Papir og vått stoff gjør saksen sløv. En egen saks til stoff holder seg skarp lenger.",
+      "da": "Papir og vådt stof gør saksen sløv. En særskilt saks til stof holder sig skarp længere.",
+      "sv": "Papper och vått tyg gör saxen slö. En egen sax till tyg håller sig vass längre.",
+      "en": "Paper and wet cloth blunt the blades. A pair kept only for fabric stays sharp longer.",
+      "de": "Papier und nasser Stoff machen die Schere stumpf. Eine eigene Schere für Stoff bleibt länger scharf."
+     },
+     "kilder": [
+      "home-sewing-aids-1943"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Små hjelpemidler du har hjemme",
+      "da": "Små hjælpemidler, du har hjemme",
+      "sv": "Små hjälpmedel du har hemma",
+      "en": "Handy things you already have",
+      "de": "Kleine Helfer aus dem Haushalt"
+     },
+     "tekst": {
+      "no": "Lag et mål av papp med hakk, så blir alle faller like brede. En magnet samler nåler som har falt på gulvet. Et gammelt laken under stolen fanger trådrester.",
+      "da": "Lav et mål af pap med hakker, så alle sømme bliver lige brede. En magnet samler nåle, der er faldet på gulvet. Et gammelt lagen under stolen fanger trådrester.",
+      "sv": "Gör ett mått av kartong med hack så blir alla fållar lika breda. En magnet samlar upp nålar som fallit på golvet. Ett gammalt lakan under stolen fångar trådrester.",
+      "en": "Cut notches in a piece of card to make a gauge, so all hems come out the same width. A magnet picks up dropped pins. An old sheet under the chair catches thread ends.",
+      "de": "Schneide Kerben in ein Stück Pappe, dann werden alle Säume gleich breit. Ein Magnet sammelt heruntergefallene Nadeln auf. Ein altes Laken unter dem Stuhl fängt Fadenreste."
+     },
+     "kilder": [
+      "home-sewing-aids-1943"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gamle-rad",
+   "advarsel": true,
+   "tittel": {
+    "no": "Gamle råd du ikke bør følge",
+    "da": "Gamle råd, du ikke bør følge",
+    "sv": "Gamla råd du inte bör följa",
+    "en": "Old advice not to follow",
+    "de": "Alte Ratschläge, die du nicht befolgen solltest"
+   },
+   "avsnitt": [
+    {
+     "tittel": {
+      "no": "Parafin og bensin til rensing",
+      "da": "Petroleum og benzin til rensning",
+      "sv": "Fotogen och bensin för rengöring",
+      "en": "Cleaning with kerosene or petrol",
+      "de": "Reinigen mit Petroleum oder Benzin"
+     },
+     "tekst": {
+      "no": "Bøker fra 1914 til 1940-tallet anbefaler parafin eller bensin mot størknet olje. Ikke gjør det. Dampen kan ta fyr. Følg rådene om rensing på siden for stell.",
+      "da": "Bøger fra 1914 til 1940'erne anbefaler petroleum eller benzin mod størknet olie. Lad være. Dampene kan antændes. Følg rådene om rensning på siden om pleje.",
+      "sv": "Böcker från 1914 till 1940-talet rekommenderar fotogen eller bensin mot stelnad olja. Gör inte det. Ångorna kan antändas. Följ råden om rengöring på sidan om skötsel.",
+      "en": "Books from 1914 to the 1940s recommend kerosene or petrol for hardened oil. Do not do this. The vapour can catch fire. Follow the cleaning advice on the care page.",
+      "de": "Bücher von 1914 bis in die 1940er-Jahre empfehlen Petroleum oder Benzin gegen verharztes Öl. Tu das nicht. Die Dämpfe können sich entzünden. Folge den Reinigungstipps auf der Pflegeseite."
+     },
+     "kilder": [
+      "singer-laerebok-1930",
+      "ontario-sewing-1914",
+      "usda-sewing-machine-care"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Å sy over knappenåler",
+      "da": "At sy hen over knappenåle",
+      "sv": "Att sy över knappnålar",
+      "en": "Sewing over pins",
+      "de": "Über Stecknadeln nähen"
+     },
+     "tekst": {
+      "no": "Necchi skrev i 1951 at trykkfoten kunne gå over knappenåler. Singers lærebok advarte mot det. Ta ut knappenålene før du syr over stedet. En nål som brekker, kan treffe øyet.",
+      "da": "Necchi skrev i 1951, at trykfoden kunne gå hen over knappenåle. Singers lærebog advarede imod det. Tag knappenålene ud, før du syr over stedet. En nål, der knækker, kan ramme øjet.",
+      "sv": "Necchi skrev 1951 att pressarfoten kunde gå över knappnålar. Singers lärobok varnade för det. Ta bort knappnålarna innan du syr över stället. En nål som går av kan träffa ögat.",
+      "en": "Necchi wrote in 1951 that the presser foot could pass over pins. Singer's textbook warned against it. Take the pins out before you sew over the spot. A breaking needle can hit your eye.",
+      "de": "Necchi schrieb 1951, der Nähfuß könne über Stecknadeln laufen. Singers Lehrbuch warnte davor. Nimm die Stecknadeln heraus, bevor du die Stelle nähst. Eine brechende Nadel kann ins Auge gehen."
+     },
+     "kilder": [
+      "necchi-bu-manual",
+      "singer-laerebok-1930"
+     ]
+    },
+    {
+     "tittel": {
+      "no": "Barberblad til å sprette med",
+      "da": "Barberblade til at pille sømme op med",
+      "sv": "Rakblad för att sprätta sömmar",
+      "en": "Unpicking seams with a razor blade",
+      "de": "Nähte mit der Rasierklinge auftrennen"
+     },
+     "tekst": {
+      "no": "Et råd fra 1943 var å sprette sømmer med gamle barberblad. Bruk en sprettekniv i stedet. Den har skaft og er tryggere å holde.",
+      "da": "Et råd fra 1943 var at pille sømme op med gamle barberblade. Brug en opsprætter i stedet. Den har skaft og er sikrere at holde.",
+      "sv": "Ett råd från 1943 var att sprätta sömmar med gamla rakblad. Använd en sprättare i stället. Den har skaft och är säkrare att hålla.",
+      "en": "Advice from 1943 was to unpick seams with old razor blades. Use a seam ripper instead. It has a handle and is safer to hold.",
+      "de": "Ein Rat von 1943 war, Nähte mit alten Rasierklingen aufzutrennen. Nimm stattdessen einen Nahttrenner. Er hat einen Griff und ist sicherer."
+     },
+     "kilder": [
+      "home-sewing-aids-1943"
+     ]
+    }
+   ]
+  }
+ ],
+ "ovelser": {
+  "tittel": {
+   "no": "Øvelser: lær å bruke maskinen",
+   "da": "Øvelser: lær at bruge maskinen",
+   "sv": "Övningar: lär dig använda maskinen",
+   "en": "Exercises: learn to use the machine",
+   "de": "Übungen: die Maschine kennenlernen"
+  },
+  "liste": [
+   {
+    "id": "tra-uten-trad",
+    "tittel": {
+     "no": "Trå uten tråd",
+     "da": "Træd uden tråd",
+     "sv": "Trampa utan tråd",
+     "en": "Treadle without thread",
+     "de": "Treten ohne Faden"
+    },
+    "trenger": {
+     "no": "En tråmaskin. Ingen tråd og ikke noe stoff.",
+     "da": "En trædemaskine. Ingen tråd og intet stof.",
+     "sv": "En trampmaskin. Ingen tråd och inget tyg.",
+     "en": "A treadle machine. No thread and no fabric.",
+     "de": "Eine Tretmaschine. Kein Faden und kein Stoff."
+    },
+    "steg": [
+     {
+      "no": "Ta ut tråden og løft trykkfoten.",
+      "da": "Tag tråden ud, og løft trykfoden.",
+      "sv": "Ta ut tråden och lyft pressarfoten.",
+      "en": "Take out the thread and lift the presser foot.",
+      "de": "Nimm den Faden heraus und hebe den Nähfuß."
+     },
+     {
+      "no": "Sett begge føttene på pedalen.",
+      "da": "Sæt begge fødder på pedalen.",
+      "sv": "Sätt båda fötterna på trampan.",
+      "en": "Put both feet on the treadle.",
+      "de": "Stelle beide Füße auf das Trittbrett."
+     },
+     {
+      "no": "Drei håndhjulet lett mot deg med høyre hånd, og begynn å trå.",
+      "da": "Drej håndhjulet let mod dig med højre hånd, og begynd at træde.",
+      "sv": "Vrid handhjulet lätt mot dig med höger hand och börja trampa.",
+      "en": "Turn the handwheel gently towards you with your right hand and start treadling.",
+      "de": "Drehe das Handrad mit der rechten Hand leicht zu dir und fange an zu treten."
+     },
+     {
+      "no": "Øv til farten er jevn.",
+      "da": "Øv dig, til farten er jævn.",
+      "sv": "Öva tills farten är jämn.",
+      "en": "Practise until the speed is even.",
+      "de": "Übe, bis das Tempo gleichmäßig ist."
+     }
+    ],
+    "kilder": [
+     "gritzner-gu-manual"
+    ]
+   },
+   {
+    "id": "start-og-stopp",
+    "tittel": {
+     "no": "Start og stopp med motor",
+     "da": "Start og stop med motor",
+     "sv": "Starta och stanna med motor",
+     "en": "Start and stop with a motor",
+     "de": "Anfahren und Anhalten mit Motor"
+    },
+    "trenger": {
+     "no": "En maskin med fotpedal eller knestyring. Ingen tråd.",
+     "da": "En maskine med fodpedal eller knæstyring. Ingen tråd.",
+     "sv": "En maskin med fotpedal eller knäreglage. Ingen tråd.",
+     "en": "A machine with a foot pedal or knee lever. No thread.",
+     "de": "Eine Maschine mit Fußpedal oder Kniehebel. Kein Faden."
+    },
+    "steg": [
+     {
+      "no": "Løft trykkfoten.",
+      "da": "Løft trykfoden.",
+      "sv": "Lyft pressarfoten.",
+      "en": "Lift the presser foot.",
+      "de": "Hebe den Nähfuß."
+     },
+     {
+      "no": "Trykk lett, og slipp. Kjenn hvor mye trykk som skal til.",
+      "da": "Tryk let, og slip. Mærk, hvor meget tryk der skal til.",
+      "sv": "Tryck lätt och släpp. Känn hur mycket tryck som behövs.",
+      "en": "Press lightly, then let go. Feel how much pressure it takes.",
+      "de": "Drücke leicht und lass los. Spüre, wie viel Druck nötig ist."
+     },
+     {
+      "no": "Øv på sakte og raskere fart. Hold ikke igjen håndhjulet mens du trykker.",
+      "da": "Øv dig i langsom og hurtigere fart. Hold ikke igen på håndhjulet, mens du trykker.",
+      "sv": "Öva på långsam och snabbare fart. Håll inte emot handhjulet medan du trycker.",
+      "en": "Practise slow and faster speeds. Do not hold the handwheel while you press.",
+      "de": "Übe langsames und schnelleres Tempo. Halte das Handrad nicht fest, während du drückst."
+     }
+    ],
+    "kilder": [
+     "lewis-bowers-1955"
+    ]
+   },
+   {
+    "id": "linjer-pa-papir",
+    "tittel": {
+     "no": "Følg linjer på papir",
+     "da": "Følg linjer på papir",
+     "sv": "Följ linjer på papper",
+     "en": "Follow lines on paper",
+     "de": "Linien auf Papier folgen"
+    },
+    "trenger": {
+     "no": "Linjert papir og en gammel nål. Ingen tråd. Bytt nål før du syr i stoff.",
+     "da": "Linjeret papir og en gammel nål. Ingen tråd. Skift nål, før du syr i stof.",
+     "sv": "Linjerat papper och en gammal nål. Ingen tråd. Byt nål innan du syr i tyg.",
+     "en": "Lined paper and an old needle. No thread. Change the needle before sewing fabric.",
+     "de": "Liniertes Papier und eine alte Nadel. Kein Faden. Wechsle die Nadel, bevor du Stoff nähst."
+    },
+    "steg": [
+     {
+      "no": "Legg papiret under trykkfoten og senk foten.",
+      "da": "Læg papiret under trykfoden, og sænk foden.",
+      "sv": "Lägg papperet under pressarfoten och sänk foten.",
+      "en": "Put the paper under the presser foot and lower the foot.",
+      "de": "Lege das Papier unter den Nähfuß und senke ihn."
+     },
+     {
+      "no": "Sy sakte langs linjen. Hullene viser hvor du traff.",
+      "da": "Sy langsomt langs linjen. Hullerne viser, hvor du ramte.",
+      "sv": "Sy långsamt längs linjen. Hålen visar var du träffade.",
+      "en": "Sew slowly along the line. The holes show how close you were.",
+      "de": "Nähe langsam an der Linie entlang. Die Löcher zeigen, wie genau du warst."
+     },
+     {
+      "no": "Gå videre når du klarer å følge linjen hele veien.",
+      "da": "Gå videre, når du kan følge linjen hele vejen.",
+      "sv": "Gå vidare när du kan följa linjen hela vägen.",
+      "en": "Move on when you can follow the line all the way.",
+      "de": "Mach weiter, wenn du der Linie ganz folgen kannst."
+     }
+    ],
+    "kilder": [
+     "singer-laerebok-1930",
+     "ontario-sewing-1914",
+     "lewis-bowers-1955"
+    ]
+   },
+   {
+    "id": "hjorner-og-kurver",
+    "tittel": {
+     "no": "Hjørner og kurver på papir",
+     "da": "Hjørner og kurver på papir",
+     "sv": "Hörn och kurvor på papper",
+     "en": "Corners and curves on paper",
+     "de": "Ecken und Kurven auf Papier"
+    },
+    "trenger": {
+     "no": "Papir med en firkant og en bølge. Ingen tråd.",
+     "da": "Papir med en firkant og en bølge. Ingen tråd.",
+     "sv": "Papper med en fyrkant och en våg. Ingen tråd.",
+     "en": "Paper with a square and a wavy line. No thread.",
+     "de": "Papier mit einem Viereck und einer Wellenlinie. Kein Faden."
+    },
+    "steg": [
+     {
+      "no": "Sy rundt firkanten. Stopp med nålen nede i hvert hjørne, løft foten, drei papiret og senk foten.",
+      "da": "Sy rundt om firkanten. Stop med nålen nede i hvert hjørne, løft foden, drej papiret, og sænk foden.",
+      "sv": "Sy runt fyrkanten. Stanna med nålen nere i varje hörn, lyft foten, vrid papperet och sänk foten.",
+      "en": "Sew around the square. Stop with the needle down in each corner, lift the foot, turn the paper and lower the foot.",
+      "de": "Nähe um das Viereck. Halte in jeder Ecke mit der Nadel unten an, hebe den Fuß, drehe das Papier und senke den Fuß."
+     },
+     {
+      "no": "Sy langs bølgen. Gå saktere enn på rett linje, og drei papiret litt etter litt.",
+      "da": "Sy langs bølgen. Sy langsommere end på en lige linje, og drej papiret lidt efter lidt.",
+      "sv": "Sy längs vågen. Sy långsammare än på en rak linje och vrid papperet lite i taget.",
+      "en": "Sew along the wave. Go slower than on a straight line, and turn the paper little by little.",
+      "de": "Nähe an der Welle entlang. Nähe langsamer als auf der Geraden und drehe das Papier nach und nach."
+     }
+    ],
+    "kilder": [
+     "singer-laerebok-1930",
+     "lewis-bowers-1955"
+    ]
+   },
+   {
+    "id": "rette-sommer",
+    "tittel": {
+     "no": "Rette sømmer i stoff",
+     "da": "Lige sømme i stof",
+     "sv": "Raka sömmar i tyg",
+     "en": "Straight seams in fabric",
+     "de": "Gerade Nähte in Stoff"
+    },
+    "trenger": {
+     "no": "To lag fast bomullsstoff, gjerne stripet, og tråd.",
+     "da": "To lag fast bomuldsstof, gerne stribet, og tråd.",
+     "sv": "Två lager fast bomullstyg, gärna randigt, och tråd.",
+     "en": "Two layers of firm cotton, striped if you have it, and thread.",
+     "de": "Zwei Lagen fester Baumwollstoff, am besten gestreift, und Faden."
+    },
+    "steg": [
+     {
+      "no": "Sy langs stripene først.",
+      "da": "Sy langs striberne først.",
+      "sv": "Sy längs ränderna först.",
+      "en": "Sew along the stripes first.",
+      "de": "Nähe zuerst an den Streifen entlang."
+     },
+     {
+      "no": "Sy flere rader tett ved siden av hverandre på ensfarget stoff.",
+      "da": "Sy flere rækker tæt ved siden af hinanden på ensfarvet stof.",
+      "sv": "Sy flera rader tätt intill varandra på enfärgat tyg.",
+      "en": "Sew several rows close together on plain fabric.",
+      "de": "Nähe mehrere Reihen dicht nebeneinander auf einfarbigen Stoff."
+     },
+     {
+      "no": "Bruk kanten av trykkfoten som mål, så avstanden blir lik.",
+      "da": "Brug kanten af trykfoden som mål, så afstanden bliver ens.",
+      "sv": "Använd pressarfotens kant som mått så att avståndet blir lika.",
+      "en": "Use the edge of the presser foot as a gauge to keep the distance even.",
+      "de": "Nutze den Rand des Nähfußes als Maß, damit der Abstand gleich bleibt."
+     }
+    ],
+    "kilder": [
+     "ontario-sewing-1914",
+     "singer-laerebok-1930",
+     "lewis-bowers-1955"
+    ]
+   },
+   {
+    "id": "tradspenning",
+    "tittel": {
+     "no": "Se hva trådspenningen gjør",
+     "da": "Se, hvad trådspændingen gør",
+     "sv": "Se vad trådspänningen gör",
+     "en": "See what thread tension does",
+     "de": "Sehen, was die Fadenspannung bewirkt"
+    },
+    "trenger": {
+     "no": "En stoffrest. Bruk gjerne ulik farge på overtråd og undertråd.",
+     "da": "En stofrest. Brug gerne forskellig farve til overtråd og undertråd.",
+     "sv": "En tygrest. Använd gärna olika färg på övertråd och undertråd.",
+     "en": "A scrap of fabric. Different colours for the upper and lower thread help.",
+     "de": "Ein Stoffrest. Verschiedene Farben für Ober- und Unterfaden helfen."
+    },
+    "steg": [
+     {
+      "no": "Skriv ned hvor spenningen står nå.",
+      "da": "Skriv ned, hvor spændingen står nu.",
+      "sv": "Skriv upp var spänningen står nu.",
+      "en": "Write down the present tension setting.",
+      "de": "Notiere die jetzige Einstellung."
+     },
+     {
+      "no": "Sy en rad med altfor løs overtråd. Overtråden blir trukket ned på undersiden.",
+      "da": "Sy en række med alt for løs overtråd. Overtråden bliver trukket ned på undersiden.",
+      "sv": "Sy en rad med alldeles för lös övertråd. Övertråden dras ner på undersidan.",
+      "en": "Sew a row with the upper thread far too loose. The upper thread is pulled to the underside.",
+      "de": "Nähe eine Reihe mit viel zu lockerem Oberfaden. Der Oberfaden wird auf die Unterseite gezogen."
+     },
+     {
+      "no": "Sy en rad med for stram overtråd. Nå blir undertråden trukket opp.",
+      "da": "Sy en række med for stram overtråd. Nu bliver undertråden trukket op.",
+      "sv": "Sy en rad med för hårt spänd övertråd. Nu dras undertråden upp.",
+      "en": "Sew a row with the upper thread too tight. Now the lower thread is pulled up.",
+      "de": "Nähe eine Reihe mit zu straffem Oberfaden. Jetzt wird der Unterfaden nach oben gezogen."
+     },
+     {
+      "no": "Still spenningen slik at sømmen ser lik ut på begge sider.",
+      "da": "Indstil spændingen, så sømmen ser ens ud på begge sider.",
+      "sv": "Ställ in spänningen så att sömmen ser likadan ut på båda sidor.",
+      "en": "Set the tension so the seam looks the same on both sides.",
+      "de": "Stelle die Spannung so ein, dass die Naht auf beiden Seiten gleich aussieht."
+     }
+    ],
+    "kilder": [
+     "husqvarna-3260-manual-en",
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "id": "trekantproven",
+    "tittel": {
+     "no": "Trekantprøven",
+     "da": "Trekantprøven",
+     "sv": "Triangelprovet",
+     "en": "The triangle test",
+     "de": "Die Dreiecksprobe"
+    },
+    "trenger": {
+     "no": "En rest av stoffet du skal bruke, brettet dobbelt.",
+     "da": "En rest af det stof, du skal bruge, foldet dobbelt.",
+     "sv": "En rest av tyget du ska använda, vikt dubbelt.",
+     "en": "A scrap of the fabric you will use, folded double.",
+     "de": "Ein Rest des Stoffs, den du verwendest, doppelt gelegt."
+    },
+    "steg": [
+     {
+      "no": "Sy en trekant: én side langs trådretningen, én på tvers og én på skrå.",
+      "da": "Sy en trekant: én side langs trådretningen, én på tværs og én på skrå.",
+      "sv": "Sy en triangel: en sida längs trådriktningen, en tvärs och en på snedden.",
+      "en": "Sew a triangle: one side along the grain, one across it and one on the bias.",
+      "de": "Nähe ein Dreieck: eine Seite im Fadenlauf, eine quer und eine schräg dazu."
+     },
+     {
+      "no": "Merk hvilken side som lå opp.",
+      "da": "Markér, hvilken side der lå opad.",
+      "sv": "Märk vilken sida som låg uppåt.",
+      "en": "Mark which side was on top.",
+      "de": "Markiere, welche Seite oben lag."
+     },
+     {
+      "no": "Se på begge sider. Juster stinglengde og spenning til alle tre sidene er jevne.",
+      "da": "Se på begge sider. Justér stinglængde og spænding, til alle tre sider er jævne.",
+      "sv": "Titta på båda sidor. Justera stygnlängd och spänning tills alla tre sidorna är jämna.",
+      "en": "Look at both sides. Adjust stitch length and tension until all three sides are even.",
+      "de": "Sieh dir beide Seiten an. Passe Stichlänge und Spannung an, bis alle drei Seiten gleichmäßig sind."
+     }
+    ],
+    "kilder": [
+     "lewis-bowers-1955"
+    ]
+   },
+   {
+    "id": "zigzag",
+    "tittel": {
+     "no": "Bli kjent med zigzag",
+     "da": "Lær zigzag at kende",
+     "sv": "Lär känna sicksack",
+     "en": "Get to know zigzag",
+     "de": "Den Zickzackstich kennenlernen"
+    },
+    "trenger": {
+     "no": "En maskin med zigzagsøm og fast, vevd bomull.",
+     "da": "En maskine med zigzagsøm og fast, vævet bomuld.",
+     "sv": "En maskin med sicksacksöm och fast, vävd bomull.",
+     "en": "A zigzag machine and firm woven cotton.",
+     "de": "Eine Zickzackmaschine und fester Baumwollstoff."
+    },
+    "steg": [
+     {
+      "no": "Sy en rad med de bredeste og lengste stingene.",
+      "da": "Sy en række med de bredeste og længste sting.",
+      "sv": "Sy en rad med de bredaste och längsta stygnen.",
+      "en": "Sew a row with the widest and longest stitches.",
+      "de": "Nähe eine Reihe mit den breitesten und längsten Stichen."
+     },
+     {
+      "no": "Gjør stingene smalere og kortere for hver rad. Skriv innstillingen på stoffet ved siden av.",
+      "da": "Gør stingene smallere og kortere for hver række. Skriv indstillingen på stoffet ved siden af.",
+      "sv": "Gör stygnen smalare och kortare för varje rad. Skriv inställningen på tyget bredvid.",
+      "en": "Make the stitches narrower and shorter with each row. Write the setting on the fabric beside it.",
+      "de": "Mache die Stiche mit jeder Reihe schmaler und kürzer. Schreibe die Einstellung daneben auf den Stoff."
+     },
+     {
+      "no": "Nålen må være oppe når du endrer bredde eller nålestilling.",
+      "da": "Nålen skal være oppe, når du ændrer bredde eller nåleposition.",
+      "sv": "Nålen måste vara uppe när du ändrar bredd eller nålläge.",
+      "en": "The needle must be up when you change the width or needle position.",
+      "de": "Die Nadel muss oben sein, wenn du Breite oder Nadelposition änderst."
+     }
+    ],
+    "kilder": [
+     "necchi-modern-home-sewing"
+    ]
+   },
+   {
+    "id": "fall-pa-kjokkenhandkle",
+    "tittel": {
+     "no": "Fall på et stripet kjøkkenhåndkle",
+     "da": "Søm på et stribet viskestykke",
+     "sv": "Fåll på en randig kökshandduk",
+     "en": "Hem a striped tea towel",
+     "de": "Ein gestreiftes Geschirrtuch säumen"
+    },
+    "trenger": {
+     "no": "Et stripet stoffstykke. Du sitter igjen med noe nyttig.",
+     "da": "Et stykke stribet stof. Du ender med noget nyttigt.",
+     "sv": "Ett stycke randigt tyg. Du får något användbart.",
+     "en": "A piece of striped fabric. You end up with something useful.",
+     "de": "Ein Stück gestreifter Stoff. Am Ende hast du etwas Nützliches."
+    },
+    "steg": [
+     {
+      "no": "Brett kanten to ganger, helt ut til hjørnet.",
+      "da": "Fold kanten to gange, helt ud til hjørnet.",
+      "sv": "Vik kanten två gånger, ända ut till hörnet.",
+      "en": "Turn the edge twice, right out to the corner.",
+      "de": "Schlage die Kante bis zur Ecke zweimal um."
+     },
+     {
+      "no": "Pass på at stripene møtes i bretten. Da ser du om fallen er rett.",
+      "da": "Sørg for, at striberne mødes i folden. Så ser du, om sømmen er lige.",
+      "sv": "Se till att ränderna möts i vecket. Då ser du om fållen är rak.",
+      "en": "Make sure the stripes meet at the fold. This shows whether the hem is straight.",
+      "de": "Achte darauf, dass die Streifen am Umschlag zusammentreffen. So siehst du, ob der Saum gerade ist."
+     },
+     {
+      "no": "Sy langs innerkanten uten å strekke stoffet.",
+      "da": "Sy langs inderkanten uden at strække stoffet.",
+      "sv": "Sy längs innerkanten utan att sträcka tyget.",
+      "en": "Sew along the inner edge without stretching the fabric.",
+      "de": "Nähe an der Innenkante entlang, ohne den Stoff zu dehnen."
+     }
+    ],
+    "kilder": [
+     "singer-laerebok-1930"
+    ]
+   },
+   {
+    "id": "stopping",
+    "tittel": {
+     "no": "Stopp et hull i et gammelt håndkle",
+     "da": "Stop et hul i et gammelt håndklæde",
+     "sv": "Stoppa ett hål i en gammal handduk",
+     "en": "Darn a hole in an old towel",
+     "de": "Ein Loch in einem alten Handtuch stopfen"
+    },
+    "trenger": {
+     "no": "Et gammelt håndkle, broderramme, stoppetråd og eventuelt stoppefot. Øv på dette før du reparerer noe du er glad i.",
+     "da": "Et gammelt håndklæde, broderiramme, stoppetråd og eventuelt stoppefod. Øv dig på dette, før du reparerer noget, du holder af.",
+     "sv": "En gammal handduk, broderbåge, stopptråd och eventuellt stoppfot. Öva på detta innan du lagar något du är rädd om.",
+     "en": "An old towel, an embroidery hoop, darning thread and a darning foot if you have one. Practise on this before mending something you care about.",
+     "de": "Ein altes Handtuch, ein Stickrahmen, Stopfgarn und, wenn vorhanden, ein Stopffuß. Übe daran, bevor du etwas flickst, das dir wichtig ist."
+    },
+    "steg": [
+     {
+      "no": "Spenn stoffet godt i rammen. Senk transportøren, og gjør overtråden litt løsere enn vanlig.",
+      "da": "Spænd stoffet godt ud i rammen. Sænk transportøren, og gør overtråden lidt løsere end normalt.",
+      "sv": "Spänn tyget väl i bågen. Sänk mataren och gör övertråden lite lösare än vanligt.",
+      "en": "Stretch the fabric firmly in the hoop. Lower the feed dog and set the upper thread a little looser than usual.",
+      "de": "Spanne den Stoff fest in den Rahmen. Versenke den Transporteur und stelle den Oberfaden etwas lockerer als sonst."
+     },
+     {
+      "no": "Senk trykkfoten, også når du bruker stoppefot. Ellers blir det løkker på undersiden.",
+      "da": "Sænk trykfoden, også når du bruger stoppefod. Ellers kommer der løkker på undersiden.",
+      "sv": "Sänk pressarfoten, även när du använder stoppfot. Annars blir det öglor på undersidan.",
+      "en": "Lower the presser foot lever, even with a darning foot. Otherwise loops form underneath.",
+      "de": "Senke den Nähfußhebel, auch beim Stopffuß. Sonst entstehen Schlingen auf der Unterseite."
+     },
+     {
+      "no": "Sy fram og tilbake over hullet på tvers med lange sting. Flytt rammen selv.",
+      "da": "Sy frem og tilbage over hullet på tværs med lange sting. Flyt selv rammen.",
+      "sv": "Sy fram och tillbaka tvärs över hålet med långa stygn. Flytta bågen själv.",
+      "en": "Sew back and forth across the hole with long stitches. You move the hoop yourself.",
+      "de": "Nähe mit langen Stichen quer über das Loch hin und her. Den Rahmen bewegst du selbst."
+     },
+     {
+      "no": "Sy så på langs med korte sting. Flytt rammen sakte. Hold fingrene på rammen, unna nålen.",
+      "da": "Sy så på langs med korte sting. Flyt rammen langsomt. Hold fingrene på rammen, væk fra nålen.",
+      "sv": "Sy sedan på längden med korta stygn. Flytta bågen långsamt. Håll fingrarna på bågen, bort från nålen.",
+      "en": "Then sew lengthwise with short stitches. Move the hoop slowly. Keep your fingers on the hoop, away from the needle.",
+      "de": "Nähe dann längs mit kurzen Stichen. Bewege den Rahmen langsam. Lass die Finger am Rahmen, weg von der Nadel."
+     }
+    ],
+    "kilder": [
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "id": "tell-stingene",
+    "tittel": {
+     "no": "Tell stingene",
+     "da": "Tæl stingene",
+     "sv": "Räkna stygnen",
+     "en": "Count the stitches",
+     "de": "Die Stiche zählen"
+    },
+    "trenger": {
+     "no": "En tråmaskin uten tråd. En fin øvelse å gjøre sammen med barn.",
+     "da": "En trædemaskine uden tråd. En god øvelse at lave sammen med børn.",
+     "sv": "En trampmaskin utan tråd. En bra övning att göra tillsammans med barn.",
+     "en": "A treadle machine without thread. A good exercise to do with children.",
+     "de": "Eine Tretmaschine ohne Faden. Eine schöne Übung zusammen mit Kindern."
+    },
+    "steg": [
+     {
+      "no": "Løft trykkfoten. Drei det store hjulet under bordet sakte én runde.",
+      "da": "Løft trykfoden. Drej det store hjul under bordet langsomt én omgang.",
+      "sv": "Lyft pressarfoten. Vrid det stora hjulet under bordet långsamt ett varv.",
+      "en": "Lift the presser foot. Turn the large wheel under the table slowly once around.",
+      "de": "Hebe den Nähfuß. Drehe das große Rad unter dem Tisch langsam einmal herum."
+     },
+     {
+      "no": "Tell hvor mange ganger nålen går ned. I et skoleforsøk fra 1914 var svaret fire.",
+      "da": "Tæl, hvor mange gange nålen går ned. I et skoleforsøg fra 1914 var svaret fire.",
+      "sv": "Räkna hur många gånger nålen går ner. I ett skolförsök från 1914 var svaret fyra.",
+      "en": "Count how many times the needle goes down. In a school experiment from 1914 the answer was four.",
+      "de": "Zähle, wie oft die Nadel nach unten geht. In einem Schulversuch von 1914 war die Antwort vier."
+     },
+     {
+      "no": "Mål rundt begge hjulene. Hvor mye større er det store? Det forklarer tallet.",
+      "da": "Mål rundt om begge hjul. Hvor meget større er det store? Det forklarer tallet.",
+      "sv": "Mät runt båda hjulen. Hur mycket större är det stora? Det förklarar talet.",
+      "en": "Measure around both wheels. How much bigger is the large one? That explains the number.",
+      "de": "Miss den Umfang beider Räder. Wie viel größer ist das große? Das erklärt die Zahl."
+     }
+    ],
+    "kilder": [
+     "singer-mechanics-1914"
+    ]
+   },
+   {
+    "id": "les-hoyt",
+    "tittel": {
+     "no": "Lær maskinen to og to",
+     "da": "Lær maskinen to og to",
+     "sv": "Lär maskinen två och två",
+     "en": "Learn the machine in pairs",
+     "de": "Die Maschine zu zweit lernen"
+    },
+    "trenger": {
+     "no": "Bruksanvisningen til maskinen, og en venn.",
+     "da": "Brugsanvisningen til maskinen og en ven.",
+     "sv": "Maskinens bruksanvisning och en vän.",
+     "en": "The machine's manual and a friend.",
+     "de": "Die Anleitung der Maschine und eine zweite Person."
+    },
+    "steg": [
+     {
+      "no": "Én leser et kort avsnitt høyt og langsomt.",
+      "da": "Én læser et kort afsnit højt og langsomt.",
+      "sv": "En läser ett kort avsnitt högt och långsamt.",
+      "en": "One of you reads a short section aloud, slowly.",
+      "de": "Eine Person liest einen kurzen Abschnitt langsam vor."
+     },
+     {
+      "no": "Den andre gjør det på maskinen.",
+      "da": "Den anden gør det på maskinen.",
+      "sv": "Den andra gör det på maskinen.",
+      "en": "The other does it on the machine.",
+      "de": "Die andere führt es an der Maschine aus."
+     },
+     {
+      "no": "Bytt plass, og ta samme avsnitt en gang til.",
+      "da": "Byt plads, og tag samme afsnit en gang til.",
+      "sv": "Byt plats och ta samma avsnitt en gång till.",
+      "en": "Swap places and do the same section again.",
+      "de": "Tauscht die Plätze und wiederholt denselben Abschnitt."
+     }
+    ],
+    "kilder": [
+     "liljestrand-singer"
+    ]
+   },
+   {
+    "id": "fra-lapp-til-putevar",
+    "tittel": {
+     "no": "Fra øvelapp til putevar",
+     "da": "Fra øvelap til pudebetræk",
+     "sv": "Från övningslapp till örngott",
+     "en": "From practice scrap to pillowcase",
+     "de": "Vom Übungsstück zum Kissenbezug"
+    },
+    "trenger": {
+     "no": "Stoffrester først, så stoff til ting du trenger. Rekkefølgen er hentet fra en svensk skoleplan fra 1904.",
+     "da": "Stofrester først, så stof til ting, du har brug for. Rækkefølgen kommer fra en svensk skoleplan fra 1904.",
+     "sv": "Tygrester först, sedan tyg till saker du behöver. Ordningen kommer från en svensk läroplan från 1904.",
+     "en": "Scraps first, then fabric for things you need. The order comes from a Swedish school plan from 1904.",
+     "de": "Zuerst Stoffreste, dann Stoff für Dinge, die du brauchst. Die Reihenfolge stammt aus einem schwedischen Lehrplan von 1904."
+    },
+    "steg": [
+     {
+      "no": "Øv på lapper til sømmene er jevne.",
+      "da": "Øv dig på lapper, til sømmene er jævne.",
+      "sv": "Öva på lappar tills sömmarna är jämna.",
+      "en": "Practise on scraps until your seams are even.",
+      "de": "Übe auf Stoffresten, bis die Nähte gleichmäßig sind."
+     },
+     {
+      "no": "Sy et laken. Det gir lange, rette sømmer.",
+      "da": "Sy et lagen. Det giver lange, lige sømme.",
+      "sv": "Sy ett lakan. Det ger långa, raka sömmar.",
+      "en": "Sew a sheet. It gives you long, straight seams.",
+      "de": "Nähe ein Laken. Das ergibt lange, gerade Nähte."
+     },
+     {
+      "no": "Fall et håndkle, gjerne med fallefot.",
+      "da": "Sy kanten på et håndklæde, gerne med sømfolder.",
+      "sv": "Fålla en handduk, gärna med fållvikare.",
+      "en": "Hem a towel, with a hemmer foot if you have one.",
+      "de": "Säume ein Handtuch, wenn möglich mit dem Säumer."
+     },
+     {
+      "no": "Sy et putevar.",
+      "da": "Sy et pudebetræk.",
+      "sv": "Sy ett örngott.",
+      "en": "Sew a pillowcase.",
+      "de": "Nähe einen Kissenbezug."
+     }
+    ],
+    "kilder": [
+     "eneroth-1904"
+    ]
+   }
+  ]
+ },
+ "kursboker": {
+  "tittel": {
+   "no": "Kursbøker og lærebøker",
+   "da": "Kursusbøger og lærebøger",
+   "sv": "Kursböcker och läroböcker",
+   "en": "Course books and textbooks",
+   "de": "Kursbücher und Lehrbücher"
+  },
+  "liste": [
+   {
+    "kilde": "eneroth-1904",
+    "gruppe": "nybegynner"
+   },
+   {
+    "kilde": "singer-laerebok-1930",
+    "gruppe": "nybegynner"
+   },
+   {
+    "kilde": "ontario-sewing-1914",
+    "gruppe": "nybegynner"
+   },
+   {
+    "kilde": "lewis-bowers-1955",
+    "gruppe": "nybegynner"
+   },
+   {
+    "kilde": "necchi-modern-home-sewing",
+    "gruppe": "zigzag"
+   },
+   {
+    "kilde": "singer-650-670-manual-sv",
+    "gruppe": "zigzag"
+   },
+   {
+    "kilde": "greist-1957",
+    "gruppe": "tilbehor"
+   },
+   {
+    "kilde": "abc-of-mending",
+    "gruppe": "reparasjon"
+   },
+   {
+    "kilde": "woolman-1908",
+    "gruppe": "handsom"
+   },
+   {
+    "kilde": "singer-mechanics-1914",
+    "gruppe": "teknikk"
+   },
+   {
+    "kilde": "air-service-1919",
+    "gruppe": "teknikk"
+   },
+   {
+    "kilde": "singer-teachers-textbook-1957",
+    "gruppe": "nybegynner"
+   },
+   {
+    "kilde": "singer-dressmaking-course-1961",
+    "gruppe": "nybegynner"
+   }
+  ],
+  "grupper": {
+   "nybegynner": {
+    "no": "For nybegynnere",
+    "da": "For begyndere",
+    "sv": "För nybörjare",
+    "en": "For beginners",
+    "de": "Für Anfänger"
+   },
+   "zigzag": {
+    "no": "Zigzagmaskiner",
+    "da": "Zigzagmaskiner",
+    "sv": "Sicksackmaskiner",
+    "en": "Zigzag machines",
+    "de": "Zickzackmaschinen"
+   },
+   "tilbehor": {
+    "no": "Tilleggsføtter",
+    "da": "Ekstra fødder",
+    "sv": "Extra fötter",
+    "en": "Attachments",
+    "de": "Zusatzfüße"
+   },
+   "reparasjon": {
+    "no": "Reparasjon av klær",
+    "da": "Reparation af tøj",
+    "sv": "Lagning av kläder",
+    "en": "Mending clothes",
+    "de": "Kleidung flicken"
+   },
+   "handsom": {
+    "no": "Håndsøm",
+    "da": "Håndsyning",
+    "sv": "Handsömnad",
+    "en": "Hand sewing",
+    "de": "Handnähen"
+   },
+   "teknikk": {
+    "no": "Teknikk og fag",
+    "da": "Teknik og fag",
+    "sv": "Teknik och yrke",
+    "en": "Mechanics and trade",
+    "de": "Technik und Beruf"
+   }
+  }
+ }
+}

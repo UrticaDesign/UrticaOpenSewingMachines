@@ -1,0 +1,262 @@
+{
+  "id": "bernina-530",
+  "merke": "Bernina",
+  "modell": "Record 530",
+  "klasse": "530",
+  "undermerker": [
+    "530-1",
+    "530-2"
+  ],
+  "aar_fra": 1954,
+  "aar_til": 1963,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-532",
+    "bernina-record-730"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "knespak",
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "spolehus",
+  "gripertype": "CB",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "bak",
+  "materiale": [
+    "aluminium"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1954–1963",
+        "da": "1954–1963",
+        "sv": "1954–1963",
+        "en": "1954–1963",
+        "de": "1954–1963"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-bernina",
+        "nmv-bernina",
+        "bernina-historie"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-bernina",
+        "nmv-bernina"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm, pyntesting og halvautomatisk knapphull",
+        "da": "Ligesøm, zigzagsøm, pyntesting og halvautomatisk knaphul",
+        "sv": "Raksöm, sicksacksöm, dekorstygn och halvautomatiskt knapphål",
+        "en": "Straight stitch, zigzag, decorative stitches and semi-automatic buttonhole",
+        "de": "Geradstich, Zickzack, Zierstiche und halbautomatisches Knopfloch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina",
+        "fiddlebase-bernina",
+        "bernina-530-532-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor bak",
+        "da": "Indbygget motor bagpå",
+        "sv": "Inbyggd motor baktill",
+        "en": "Motor built in at the rear",
+        "de": "Hinten eingebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina",
+        "bernina-530-532-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Knespak eller pedal, etter utgave",
+        "da": "Knæarm eller pedal, efter udgave",
+        "sv": "Knäspak eller pedal, beroende på utförande",
+        "en": "Knee lever or pedal, depending on the version",
+        "de": "Kniehebel oder Pedal, je nach Ausführung"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-530-532-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina",
+        "bernina-530-532-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende CB-griper",
+        "da": "Oscillerende CB-griber",
+        "sv": "Oscillerande CB-gripare",
+        "en": "Oscillating CB hook",
+        "de": "Schwingender CB-Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Vanlig rund spole i spolekapsel",
+        "da": "Almindelig rund spole i spolekapsel",
+        "sv": "Vanlig rund spole i spolkapsel",
+        "en": "Ordinary round bobbin in a bobbin case",
+        "de": "Gewöhnliche Rundspule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina",
+        "bernina-530-532-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130/705 H (15x1)",
+        "da": "130/705 H (15x1)",
+        "sv": "130/705 H (15x1)",
+        "en": "130/705 H (15x1)",
+        "de": "130/705 H (15x1)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-530-532-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-530-532-manual"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Kropp av aluminium, og tannhjul av plast",
+        "da": "Krop af aluminium og tandhjul af plast",
+        "sv": "Kropp av aluminium och kugghjul av plast",
+        "en": "Aluminium body, plastic gears",
+        "de": "Gehäuse aus Aluminium, Zahnräder aus Kunststoff"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Første maskin i Record-serien, med friarm og pyntesting.",
+    "da": "Første maskine i Record-serien, med friarm og pyntesting.",
+    "sv": "Första maskinen i Record-serien, med friarm och dekorstygn.",
+    "en": "First in the Record series, with a free arm and decorative stitches.",
+    "de": "Die erste der Record-Reihe, mit Freiarm und Zierstichen."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "530 kom i 1954. Trykkfoten klikkes fast, og det var nytt. Det gjør det raskt å bytte fot.",
+          "da": "530 kom i 1954. Trykfoden klikkes fast, og det var nyt. Det gør det hurtigt at skifte fod.",
+          "sv": "530 kom 1954. Pressarfoten snäpps fast, och det var nytt. Det gör det snabbt att byta fot.",
+          "en": "The 530 arrived in 1954. The presser foot clips on, which was new and makes changing feet quick.",
+          "de": "Die 530 kam 1954. Der Nähfuß wird aufgesteckt, das war neu und macht den Wechsel schnell."
+        },
+        "kilder": [
+          "fiddlebase-bernina",
+          "bernina-historie"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den veier omtrent 13 kg. Tannhjulene er av plast.",
+          "da": "Den vejer omkring 13 kg. Tandhjulene er af plast.",
+          "sv": "Den väger omkring 13 kg. Kugghjulen är av plast.",
+          "en": "It weighs about 13 kg. The gears are plastic.",
+          "de": "Sie wiegt etwa 13 kg. Die Zahnräder sind aus Kunststoff."
+        },
+        "kilder": [
+          "nmv-bernina"
+        ]
+      }
+    ]
+  }
+}

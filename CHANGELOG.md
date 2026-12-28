@@ -1,8 +1,99 @@
 # Endringslogg
 
-## Ikke utgitt
+## 0.16.0 – 2026-12-28
 
+- Papirbøker om symaskiner har fått en egen liste under Kilder.
+- Nye sider: Sy om og reparere klær, Symønstre og sybøker, Da zigzagmaskinene kom, Reklame og kjønnsroller, Design og dekor, Minner og arv, På skolen, Krig og krise, Resten av verden, og Maskiner for andre behov.
+- Resultater fra Forbrukerrapportens tester i 1970 og 1972 på tre modellsider.
+- Stikkord og ordskyer fra de godkjente kildene.
+- Menyen ligger bak en knapp på alle skjermer og har fått en egen gruppe for steder og arkiver.
+
+## 0.15.0 – 2026-12-28
+
+- Ny knapp «På vent» ved siden av Godkjenn og Avvis, med egen liste under Kilder.
+- Ny side med ferdige søk i gamle aviser og blader.
+- Nye sider: Finn alderen på maskinen, Reparere framfor å kaste, Kjøp på avbetaling, og Symaskinen i retten.
+- Flere nye kilder, blant annet forskning på andre språk enn engelsk.
+
+## 0.14.0 – 2026-12-28
+
+- Ny side: Tilbehør og teknikker, om føtter, apparater og broderi på symaskin.
+- Ny side: Sømmer, med tegninger, navn på alle språkene og hvilke maskiner som kan sy dem.
+- 49 nye kilder, blant annet fra Nasjonalbiblioteket, Belgia og Sveits.
+- En kilde kan gå over to nettsider og ha lenke til begge.
+
+## 0.13.0 – 2026-12-28
+
+- Hver kilde har et merke som sier om KI har lest den: hele, delvis, bare sammendraget, ikke lest eller ikke notert.
+- Ny side: Singers fabrikker etter krigen, med kart.
+- Tidslinjen begynner med de første symaskinene. Historien har nye deler om begynnelsen, gjenoppbyggingen etter krigen og navn som forvirrer.
+- 64 nye kilder, blant annet fra Danmark, Project Gutenberg og New York Public Library.
+
+## 0.12.0 – 2026-12-28
+
+- Ny side: Kart over stedene som er nevnt i kildene og tekstene. Trykk på et sted for å se kildene, modellene og historien derfra. Kartet ligger i filen og henter ingenting fra nettet.
+- Sammendrag av en forskningsartikkel om Singer i Det osmanske riket.
+- 17 kilder fra Projekt Runeberg.
+
+## 0.11.0 – 2026-12-28
+
+- Ny side: Slik virker symaskinen, med figurer og en animasjon av stinget.
+- Historie og Tidslinje er utvidet med krigen, omstilling og fabrikkene i Øst-Europa.
+- 15 kilder fra amerikanske myndigheter og domstoler, og en svensk avhandling om hjemmearbeidere.
+- Ny side: Sytips, med sytips, sparetips, øvelser for nybegynnere og gamle råd du ikke bør følge.
+- Ni østeuropeiske merker: Podolsk, Tula, Lada, Minerva, Łucznik, Bagat, Cugir, Csepel og Textima. Sju av modellene har fått egen side.
+- 103 nye kilder som ikke er sjekket ennå: arkiver, biblioteker, arbeiderbevegelsen, Øst-Europa, praktiske guider, lærebøker og Sverige.
+- Menyen ligger bak en knapp på mobil og nettbrett, og er delt i fire grupper.
+
+## 0.10.0 – 2026-12-28
+
+- Tysk er lagt til som femte språk i alle utgavene. Oversettelsen er laget med KI og er ikke kontrollert av et menneske.
+- Ny side: Museer, med ferdige søk i museenes samlinger og museer du kan besøke.
+- Hver godkjent kilde har sin egen side: kort om innholdet, hva kilden er brukt til, og opplysninger om kilden.
+- Kildenumrene i teksten er små og hevet.
+- 36 generelle kilder om symaskiner, blant annet forskning fra Norden, Tyskland, Japan og USA. De er ikke sjekket ennå.
+- Ny side: Tidslinje, der hver hendelse lenker videre til modellen, merket eller historien.
+- Ny side: Historie, om fabrikkene, konstruktørene, arbeiderne og teknikken.
+- 15 nye modelltegninger, blant annet alle de japanske maskinene.
+- Nøytrale ord om de japanske maskinene: «japansk klasse 15-maskin» og «samme konstruksjon som Singer 15».
+- Kilder som kan koste penger, og kilder KI ikke har lest, er merket.
+- Ni kilder om Singer 15 og den japanske HA-1.
+- 32 kilder fra Wikipedia om merkene og fabrikkene.
+- Rettet: opplysningen om at Vesta laget våpen fra 1935, sto ikke i kilden og er fjernet.
+
+## 0.9.0 – 2026-12-28
+
+- Tolv japanske maskiner: Brother Opus 141, Janome New Home 532 og 525, Janome 360/361, Riccar 108 og 104B/330, Morse 4300 og 4400 (laget av Toyota), Toyota 2260/2640, Nelco Deluxe, Montgomery Ward URR 260 og Universal KNB.
+- Sidene forteller hvem som laget maskinen når den ble solgt under et annet navn.
+
+## 0.8.2 – 2026-12-28
+
+- Tolv nye Pfaff: B, Ringschiff, H, 12, 34-6, 330, 74, 92, 96/97, 285–297, 1211/1212 og 1221/1222.
+- Forskningsartikler på andre språk kan ha innholdet gjengitt med egne ord på alle språkene i verktøyet.
+- 24 kilder om Singer-fabrikken i Clydebank og Singer Building i New York. De er ikke sjekket ennå.
+- Nye modelltegninger, og tegninger i maskinenes egne farger.
+
+## 0.8.1 – 2026-12-28
+
+- Ti nye Bernina: 105, 117, 121, 125, 530, 532, Favorit 540, 600/700, Minimatic 707 og Record 830.
+
+## 0.8.0 – 2026-12-28
+
+- Femten maskiner fra mindre europeiske merker: Alfa, Borletti, Haid & Neu, Helvetia, Köhler, Meister, Phoenix, Vesta, Veritas og Zündapp.
+- Ti nye merkekort med tekst om merket og fabrikken.
+- Ny side «Grupper» med lenker til 21 grupper for gamle symaskiner. Merkesidene viser gruppene for sitt merke.
 - Åpent utkast på GitHub Pages, bygd med `usm.py utkast`. Det er tydelig merket, har ikke med rådene om strøm, har ingen knapper for å godkjenne kilder og tar aldri med avviste kilder.
+
+## 0.7.1 – 2026-12-28
+
+- Ni nye Singer: 221/222K Featherweight, 185K, 301, 206/306, 319K, 401, 404, 411G/431G og 237.
+- Ni nye modelltegninger.
+
+## 0.7.0 – 2026-12-28
+
+- Seks nye Elna: Transforma, Rettsøm og EC, Zig-Zag, Automatic, Special og Lotus.
+- Forsiden viser ett kort per merke, med kort tekst og tegning av den mest kjente modellen.
+- Merkesidene begynner med litt om merket. Tekst og ikon ligger i data/merker.json.
 
 ## 0.6.0 – 2026-12-28
 

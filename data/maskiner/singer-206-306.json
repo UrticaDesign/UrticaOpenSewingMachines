@@ -1,0 +1,205 @@
+{
+  "id": "singer-206-306",
+  "merke": "Singer",
+  "modell": "206 og 306",
+  "klasse": "306",
+  "undermerker": [
+    "206K",
+    "306K",
+    "306W",
+    "306M"
+  ],
+  "aar_fra": 1936,
+  "aar_til": 1961,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Clydebank (Kilbowie)",
+      "region": "",
+      "land": "Skottland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "singer-319"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "206x13",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "206 1936–1953, 306K 1954–1961",
+        "da": "206 1936–1953, 306K 1954–1961",
+        "sv": "206 1936–1953, 306K 1954–1961",
+        "en": "206 1936–1953, 306K 1954–1961",
+        "de": "206 1936–1953, 306K 1954–1961"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-306",
+        "ssi-206"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Clydebank (Kilbowie), Skottland",
+        "da": "Clydebank (Kilbowie), Skotland",
+        "sv": "Clydebank (Kilbowie), Skottland",
+        "en": "Clydebank (Kilbowie), Scotland",
+        "de": "Clydebank (Kilbowie), Schottland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-306"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm. Noen 306 har også mønsterskiver.",
+        "da": "Ligesøm og zigzagsøm. Nogle 306 har også mønsterskiver.",
+        "sv": "Raksöm och sicksacksöm. Vissa 306 har även mönsterskivor.",
+        "en": "Straight stitch and zigzag. Some 306s also take pattern discs.",
+        "de": "Geradstich und Zickzack. Manche 306 haben auch Musterscheiben."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-306",
+        "ssi-206",
+        "singer-306-manual-nl"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Påbygd motor",
+        "da": "Påbygget motor",
+        "sv": "Påbyggd motor",
+        "en": "Attached motor",
+        "de": "Angebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-306"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Stor spole (20U) i spolekapsel. Maskinen må vippes bakover for å bytte den.",
+        "da": "Stor spole (20U) i spolekapsel. Maskinen skal vippes bagover for at skifte den.",
+        "sv": "Stor spole (20U) i spolkapsel. Maskinen måste fällas bakåt för att byta den.",
+        "en": "Large bobbin (20U) in a bobbin case. The machine must be tipped back to change it.",
+        "de": "Große Spule (20U) in einer Spulenkapsel. Zum Wechseln muss die Maschine nach hinten gekippt werden."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-306",
+        "ssi-206"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "206x13. Bruk aldri 15x1, det kan skade maskinen.",
+        "da": "206x13. Brug aldrig 15x1, det kan skade maskinen.",
+        "sv": "206x13. Använd aldrig 15x1, det kan skada maskinen.",
+        "en": "206x13. Never use 15x1, it can damage the machine.",
+        "de": "206x13. Nie 15x1 verwenden, das kann die Maschine beschädigen."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-306",
+        "ssi-206",
+        "singer-306-manual-nl"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-306-manual-nl"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Singer med zigzagsøm som må ha egne nåler.",
+    "da": "Singer med zigzagsøm, der skal have egne nåle.",
+    "sv": "Singer med sicksacksöm som måste ha egna nålar.",
+    "en": "Singer zigzag machine that needs its own needles.",
+    "de": "Singer mit Zickzack, die eigene Nadeln braucht."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "206 kom i 1936 og omtales som Singers første husholdningsmaskin med zigzagsøm. 306 overtok i 1954, med samme mekanikk i en kropp av aluminium.",
+          "da": "206 kom i 1936 og omtales som Singers første husholdningsmaskine med zigzagsøm. 306 tog over i 1954 med samme mekanik i en krop af aluminium.",
+          "sv": "206 kom 1936 och beskrivs som Singers första hushållsmaskin med sicksacksöm. 306 tog över 1954, med samma mekanik i en kropp av aluminium.",
+          "en": "The 206 arrived in 1936 and is described as Singer's first household machine with zigzag. The 306 took over in 1954, with the same mechanism in an aluminium body.",
+          "de": "Die 206 kam 1936 und gilt als Singers erste Haushaltsmaschine mit Zickzack. Die 306 folgte 1954 mit derselben Mechanik in einem Aluminiumgehäuse."
+        },
+        "kilder": [
+          "ssi-206",
+          "ssi-306"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Nålen heter 206x13 og har kortere spiss enn vanlige nåler. En vanlig nål kan gi alvorlig skade på maskinen.",
+          "da": "Nålen hedder 206x13 og har kortere spids end almindelige nåle. En almindelig nål kan give alvorlig skade på maskinen.",
+          "sv": "Nålen heter 206x13 och har kortare spets än vanliga nålar. En vanlig nål kan ge allvarliga skador på maskinen.",
+          "en": "The needle is called 206x13 and has a shorter point than ordinary needles. An ordinary needle can seriously damage the machine.",
+          "de": "Die Nadel heißt 206x13 und hat eine kürzere Spitze als übliche Nadeln. Eine normale Nadel kann die Maschine schwer beschädigen."
+        },
+        "kilder": [
+          "ssi-306"
+        ]
+      }
+    ]
+  }
+}

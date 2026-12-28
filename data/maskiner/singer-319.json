@@ -1,0 +1,209 @@
+{
+  "id": "singer-319",
+  "merke": "Singer",
+  "modell": "319K og 320K",
+  "klasse": "319",
+  "undermerker": [
+    "320K"
+  ],
+  "aar_fra": 1956,
+  "aar_til": 1961,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Clydebank (Kilbowie)",
+      "region": "",
+      "land": "Skottland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "singer-206-306"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "206x13",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1956–1961",
+        "da": "1956–1961",
+        "sv": "1956–1961",
+        "en": "1956–1961",
+        "de": "1956–1961"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-319"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Clydebank (Kilbowie), Skottland",
+        "da": "Clydebank (Kilbowie), Skotland",
+        "sv": "Clydebank (Kilbowie), Skottland",
+        "en": "Clydebank (Kilbowie), Scotland",
+        "de": "Clydebank (Kilbowie), Schottland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-319"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight stitch, zigzag and decorative stitches",
+        "de": "Geradstich, Zickzack und Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-319"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Påbygd motor",
+        "da": "Påbygget motor",
+        "sv": "Påbyggd motor",
+        "en": "Attached motor",
+        "de": "Angebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-319"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "319K har flat plate, 320K har friarm",
+        "da": "319K har flad plade, 320K har friarm",
+        "sv": "319K har plan bädd, 320K har friarm",
+        "en": "The 319K has a flat bed, the 320K a free arm",
+        "de": "Die 319K hat ein Flachbett, die 320K einen Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-319"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Stor spole (20U) i spolekapsel",
+        "da": "Stor spole (20U) i spolekapsel",
+        "sv": "Stor spole (20U) i spolkapsel",
+        "en": "Large bobbin (20U) in a bobbin case",
+        "de": "Große Spule (20U) in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-319"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "206x13. Bruk aldri 15x1, det kan skade maskinen.",
+        "da": "206x13. Brug aldrig 15x1, det kan skade maskinen.",
+        "sv": "206x13. Använd aldrig 15x1, det kan skada maskinen.",
+        "en": "206x13. Never use 15x1, it can damage the machine.",
+        "de": "206x13. Nie 15x1 verwenden, das kann die Maschine beschädigen."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-319"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-319"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Zigzagmaskin med taster på toppen for mønstrene.",
+    "da": "Zigzagmaskine med taster på toppen til mønstrene.",
+    "sv": "Sicksackmaskin med tangenter på toppen för mönstren.",
+    "en": "Zigzag machine with keys on top for the patterns.",
+    "de": "Zickzackmaschine mit Tasten oben für die Muster."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "319K ble laget i Kilbowie fra 1956 til 1961. 320K er samme maskin med friarm og kom i 1958.",
+          "da": "319K blev lavet i Kilbowie fra 1956 til 1961. 320K er samme maskine med friarm og kom i 1958.",
+          "sv": "319K tillverkades i Kilbowie från 1956 till 1961. 320K är samma maskin med friarm och kom 1958.",
+          "en": "The 319K was made at Kilbowie from 1956 to 1961. The 320K is the same machine with a free arm and arrived in 1958.",
+          "de": "Die 319K wurde von 1956 bis 1961 in Kilbowie gebaut. Die 320K ist dieselbe Maschine mit Freiarm und kam 1958."
+        },
+        "kilder": [
+          "ssi-319"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Mønstrene velges med taster som på et lite piano. I tillegg fulgte det med 25 løse skiver.",
+          "da": "Mønstrene vælges med taster som på et lille klaver. Desuden fulgte der 25 løse skiver med.",
+          "sv": "Mönstren väljs med tangenter som på ett litet piano. Dessutom följde 25 lösa skivor med.",
+          "en": "You choose patterns with keys like those on a small piano. It also came with 25 loose discs.",
+          "de": "Die Muster wählst du mit Tasten wie an einem kleinen Klavier. Dazu gab es 25 lose Scheiben."
+        },
+        "kilder": [
+          "ssi-319"
+        ]
+      }
+    ]
+  }
+}

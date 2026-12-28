@@ -1,0 +1,268 @@
+{
+  "id": "singer-221-222",
+  "merke": "Singer",
+  "modell": "221 og 222K «Featherweight»",
+  "klasse": "221",
+  "undermerker": [
+    "221",
+    "221K",
+    "221J",
+    "222K"
+  ],
+  "aar_fra": 1933,
+  "aar_til": 1969,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Elizabethport, New Jersey",
+      "region": "",
+      "land": "USA",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "singer-301"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "ukjent",
+  "materiale": [
+    "aluminium"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "221 fra 1933 til slutten av 1960-årene, 222K 1953–1961",
+        "da": "221 fra 1933 til slutningen af 1960'erne, 222K 1953–1961",
+        "sv": "221 från 1933 till slutet av 1960-talet, 222K 1953–1961",
+        "en": "221 from 1933 to the late 1960s, 222K 1953–1961",
+        "de": "221 von 1933 bis Ende der 1960er Jahre, 222K 1953–1961"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wikipedia-featherweight",
+        "ssi-221",
+        "ssi-222"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Elizabethport, New Jersey, USA",
+        "da": "Elizabethport, New Jersey, USA",
+        "sv": "Elizabethport, New Jersey, USA",
+        "en": "Elizabethport, New Jersey, USA",
+        "de": "Elizabethport, New Jersey, USA"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wikipedia-featherweight"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-222"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor som er fast montert på maskinen",
+        "da": "Motor, der er fast monteret på maskinen",
+        "sv": "Motor som sitter fast på maskinen",
+        "en": "Motor fixed to the machine",
+        "de": "Fest an der Maschine montierter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-221k-service"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "221 har flat plate. På 222K kan en del av platen tas av, så den får friarm.",
+        "da": "221 har flad plade. På 222K kan en del af pladen tages af, så den får friarm.",
+        "sv": "221 har plan bädd. På 222K kan en del av bädden tas av så att den får friarm.",
+        "en": "The 221 has a flat bed. On the 222K part of the bed comes off to give a free arm.",
+        "de": "Die 221 hat ein Flachbett. Bei der 222K lässt sich ein Teil des Betts abnehmen, dann hat sie einen Freiarm."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-222"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-221k-service",
+        "wikipedia-featherweight"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Egen Featherweight-spole i spolekapsel",
+        "da": "Egen Featherweight-spole i spolekapsel",
+        "sv": "Egen Featherweight-spole i spolkapsel",
+        "en": "Its own Featherweight bobbin in a bobbin case",
+        "de": "Eigene Featherweight-Spule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-221",
+        "ssi-222"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-221",
+        "ssi-222",
+        "singer-221k-service"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Aluminium",
+        "da": "Aluminium",
+        "sv": "Aluminium",
+        "en": "Aluminium",
+        "de": "Aluminium"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wikipedia-featherweight"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Liten, svart og lett maskin med klaff på siden.",
+    "da": "Lille, sort og let maskine med klap på siden.",
+    "sv": "Liten, svart och lätt maskin med klaff på sidan.",
+    "en": "Small, black, light machine with a flap at the side.",
+    "de": "Kleine, schwarze und leichte Maschine mit seitlicher Klappe."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Featherweight kom i 1933 og ble vist på verdensutstillingen året etter. Den bygger på en bærbar maskin fra 1928, konstruert av Raymond Plumley og Richard Hohmann i et annet firma.",
+          "da": "Featherweight kom i 1933 og blev vist på verdensudstillingen året efter. Den bygger på en bærbar maskine fra 1928, konstrueret af Raymond Plumley og Richard Hohmann i et andet firma.",
+          "sv": "Featherweight kom 1933 och visades på världsutställningen året efter. Den bygger på en bärbar maskin från 1928, konstruerad av Raymond Plumley och Richard Hohmann på ett annat företag.",
+          "en": "The Featherweight arrived in 1933 and was shown at the World's Fair the year after. It builds on a portable machine from 1928, designed by Raymond Plumley and Richard Hohmann at another company.",
+          "de": "Die Featherweight kam 1933 und wurde im Jahr darauf auf der Weltausstellung gezeigt. Sie beruht auf einer tragbaren Maschine von 1928, konstruiert von Raymond Plumley und Richard Hohmann in einer anderen Firma."
+        },
+        "kilder": [
+          "ssi-221",
+          "wikipedia-featherweight"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Maskinene ble laget på Singers fabrikker i USA, Skottland og Canada.",
+          "da": "Maskinerne blev lavet på Singers fabrikker i USA, Skotland og Canada.",
+          "sv": "Maskinerna tillverkades på Singers fabriker i USA, Skottland och Kanada.",
+          "en": "The machines were made at Singer's factories in the USA, Scotland and Canada.",
+          "de": "Gebaut wurden die Maschinen in Singers Werken in den USA, Schottland und Kanada."
+        },
+        "kilder": [
+          "ssi-221",
+          "wikipedia-featherweight"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Kroppen er støpt i aluminium og veier omtrent 5 kg.",
+          "da": "Kroppen er støbt i aluminium og vejer omkring 5 kg.",
+          "sv": "Kroppen är gjuten i aluminium och väger omkring 5 kg.",
+          "en": "The body is cast aluminium and weighs about 5 kg.",
+          "de": "Das Gehäuse ist aus Aluminiumguss und wiegt etwa 5 kg."
+        },
+        "kilder": [
+          "wikipedia-featherweight"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "222K har friarm til ermer og bukseben, og transportøren kan senkes for stopping. Det ble laget omtrent 100 000 av den.",
+          "da": "222K har friarm til ærmer og bukseben, og transportøren kan sænkes til stopning. Der blev lavet omkring 100.000 af den.",
+          "sv": "222K har friarm för ärmar och byxben, och mataren kan sänkas för stoppning. Det tillverkades omkring 100 000 av den.",
+          "en": "The 222K has a free arm for sleeves and trouser legs, and the feed dogs can be lowered for darning. About 100,000 were made.",
+          "de": "Die 222K hat einen Freiarm für Ärmel und Hosenbeine, und der Transporteur lässt sich zum Stopfen versenken. Etwa 100 000 wurden gebaut."
+        },
+        "kilder": [
+          "ssi-222"
+        ]
+      }
+    ]
+  }
+}

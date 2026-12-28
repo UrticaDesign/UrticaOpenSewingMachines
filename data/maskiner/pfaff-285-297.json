@@ -1,0 +1,224 @@
+{
+  "id": "pfaff-285-297",
+  "merke": "Pfaff",
+  "modell": "285, 294, 296 og 297",
+  "klasse": "294",
+  "undermerker": [
+    "285",
+    "294",
+    "296",
+    "297"
+  ],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Karlsruhe-Durlach",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor",
+    "treadle"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-285-297-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Karlsruhe-Durlach, Tyskland",
+        "da": "Karlsruhe-Durlach, Tyskland",
+        "sv": "Karlsruhe-Durlach, Tyskland",
+        "en": "Karlsruhe-Durlach, Germany",
+        "de": "Karlsruhe-Durlach, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-285-297-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og nyttesting",
+        "da": "Ligesøm, zigzagsøm og nyttesting",
+        "sv": "Raksöm, sicksacksöm och nyttostygn",
+        "en": "Straight stitch, zigzag and utility stitches",
+        "de": "Geradstich, Zickzack und Nutzstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-285-297-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor med fotpedal, eller tråkking",
+        "da": "Motor med fodpedal eller trædedrift",
+        "sv": "Motor med fotpedal, eller trampdrift",
+        "en": "Motor with foot control, or treadle",
+        "de": "Motor mit Fußanlasser oder Tretantrieb"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-285-297-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper på tvers",
+        "da": "Roterende griber på tværs",
+        "sv": "Roterande gripare på tvären",
+        "en": "Rotary hook, set crosswise",
+        "de": "Quer liegender Umlaufgreifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-285-297-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i spolekapsel",
+        "da": "Rund spole i spolekapsel",
+        "sv": "Rund spole i spolkapsel",
+        "en": "Round bobbin in a bobbin case",
+        "de": "Rundspule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-285-297-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130 R (130/705 H)",
+        "da": "130 R (130/705 H)",
+        "sv": "130 R (130/705 H)",
+        "en": "130 R (130/705 H)",
+        "de": "130 R (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-285-297-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-285-297-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Finnes med friarm og med flat plate",
+        "da": "Findes med friarm og med flad plade",
+        "sv": "Finns med friarm och med plan bädd",
+        "en": "Made with a free arm and with a flat bed",
+        "de": "Mit Freiarm und mit Flachbett erhältlich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-285-297-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Familie av maskiner med elastiske sømmer.",
+    "da": "Familie af maskiner med elastiske sømme.",
+    "sv": "Familj av maskiner med elastiska sömmar.",
+    "en": "Family of machines with stretch seams.",
+    "de": "Maschinenfamilie mit elastischen Nähten."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "De fire modellene deler bruksanvisning og ble laget i Karlsruhe-Durlach. De har ulike sømmer.",
+          "da": "De fire modeller deler brugsanvisning og blev lavet i Karlsruhe-Durlach. De har forskellige sømme.",
+          "sv": "De fyra modellerna delar bruksanvisning och tillverkades i Karlsruhe-Durlach. De har olika sömmar.",
+          "en": "The four models share a manual and were made in Karlsruhe-Durlach. They have different seams.",
+          "de": "Die vier Modelle teilen sich eine Anleitung und wurden in Karlsruhe-Durlach gebaut. Sie haben unterschiedliche Nähte."
+        },
+        "kilder": [
+          "pfaff-285-297-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "294, 296 og 297 har elastisk søm. 296 og 297 har også stretchsømmer til sammensying og kanter.",
+          "da": "294, 296 og 297 har elastisk søm. 296 og 297 har også stretchsømme til sammensyning og kanter.",
+          "sv": "294, 296 och 297 har elastisk söm. 296 och 297 har även stretchsömmar för hopsömnad och kanter.",
+          "en": "The 294, 296 and 297 have an elastic seam. The 296 and 297 also have stretch seams for joining and edges.",
+          "de": "294, 296 und 297 haben die Elastic-Naht. 296 und 297 haben auch Stretchnähte zum Verbinden und für Kanten."
+        },
+        "kilder": [
+          "pfaff-285-297-manual"
+        ]
+      }
+    ]
+  }
+}

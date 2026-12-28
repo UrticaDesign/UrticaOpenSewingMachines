@@ -1,0 +1,173 @@
+{
+  "id": "textima-saalfeld-h54a",
+  "merke": "Textima",
+  "modell": "Saalfeld H54a",
+  "klasse": "H54a",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Saalfeld",
+      "region": "",
+      "land": "DDR (Tyskland)",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "saalfeld-h54a-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Saalfeld, DDR (Tyskland)",
+        "da": "Saalfeld, DDR (Tyskland)",
+        "sv": "Saalfeld, DDR (Tyskland)",
+        "en": "Saalfeld, East Germany",
+        "de": "Saalfeld, DDR (Deutschland)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "saalfeld-h54a-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, også bakover",
+        "da": "Ligesøm, også baglæns",
+        "sv": "Raksöm, även bakåt",
+        "en": "Straight stitch, also in reverse",
+        "de": "Geradstich, auch rückwärts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "saalfeld-h54a-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkkemaskin",
+        "da": "Trædemaskine",
+        "sv": "Trampmaskin",
+        "en": "Treadle",
+        "de": "Tretmaschine"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "saalfeld-h54a-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "705",
+        "da": "705",
+        "sv": "705",
+        "en": "705",
+        "de": "705"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "saalfeld-h54a-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right",
+        "de": "Flache Seite nach rechts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "saalfeld-h54a-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Østtysk tråkkemaskin fra Saalfeld.",
+    "da": "Østtysk trædemaskine fra Saalfeld.",
+    "sv": "Östtysk trampmaskin från Saalfeld.",
+    "en": "East German treadle machine from Saalfeld.",
+    "de": "Ostdeutsche Tretmaschine aus Saalfeld."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Transportøren kan senkes når du skal stoppe eller brodere.",
+          "da": "Transportøren kan sænkes, når du skal stoppe eller brodere.",
+          "sv": "Mataren kan sänkas när du ska stoppa eller brodera.",
+          "en": "The feed dogs can be lowered for darning and embroidery.",
+          "de": "Der Transporteur lässt sich zum Stopfen und Sticken versenken."
+        },
+        "kilder": [
+          "saalfeld-h54a-manual"
+        ]
+      }
+    ]
+  }
+}

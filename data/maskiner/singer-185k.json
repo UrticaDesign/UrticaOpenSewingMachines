@@ -1,0 +1,198 @@
+{
+  "id": "singer-185k",
+  "merke": "Singer",
+  "modell": "185K",
+  "klasse": "185",
+  "undermerker": [
+    "185",
+    "185J"
+  ],
+  "aar_fra": 1958,
+  "aar_til": 1963,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Clydebank (Kilbowie)",
+      "region": "",
+      "land": "Skottland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "singer-99k"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "ovenfra",
+  "gripertype": "",
+  "spolesystem": "66",
+  "naalesystem": "15x1",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1958–1963",
+        "da": "1958–1963",
+        "sv": "1958–1963",
+        "en": "1958–1963",
+        "de": "1958–1963"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-185"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Clydebank (Kilbowie), Skottland",
+        "da": "Clydebank (Kilbowie), Skotland",
+        "sv": "Clydebank (Kilbowie), Skottland",
+        "en": "Clydebank (Kilbowie), Scotland",
+        "de": "Clydebank (Kilbowie), Schottland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-185"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Påbygd motor",
+        "da": "Påbygget motor",
+        "sv": "Påbyggd motor",
+        "en": "Attached motor",
+        "de": "Angebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-185"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Klasse 66, legges ned ovenfra",
+        "da": "Klasse 66, lægges ned ovenfra",
+        "sv": "Klass 66, läggs ner uppifrån",
+        "en": "Class 66, drop-in",
+        "de": "Klasse 66, von oben eingelegt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-185",
+        "singer-185-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-185",
+        "singer-185-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right",
+        "de": "Flache Seite nach rechts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-185",
+        "singer-185-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Mange er laget for 110–120 V og må aldri rett i 230 V.",
+        "da": "Spændingen står på motorens mærkeplade. Mange er lavet til 110–120 V og må aldrig sluttes direkte til 230 V.",
+        "sv": "Spänningen står på motorns märkplåt. Många är gjorda för 110–120 V och får aldrig anslutas direkt till 230 V.",
+        "en": "The voltage is on the motor's rating plate. Many are made for 110–120 V and must never be plugged straight into 230 V.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Viele sind für 110–120 V gebaut und dürfen nie direkt an 230 V."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-185-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Avrundet utgave av 99K i lysebrunt og brunt.",
+    "da": "Afrundet udgave af 99K i lysebrunt og brunt.",
+    "sv": "Rundat utförande av 99K i ljusbrunt och brunt.",
+    "en": "Rounded version of the 99K in tan and brown.",
+    "de": "Abgerundete Ausführung der 99K in Hellbraun und Braun."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "185K ble laget i Kilbowie fra 1958 til 1963. Under det nye skallet sitter den samme mekanikken som i 99K.",
+          "da": "185K blev lavet i Kilbowie fra 1958 til 1963. Under den nye skal sidder den samme mekanik som i 99K.",
+          "sv": "185K tillverkades i Kilbowie från 1958 till 1963. Under det nya skalet sitter samma mekanik som i 99K.",
+          "en": "The 185K was made at Kilbowie from 1958 to 1963. Under the new shell is the same mechanism as in the 99K.",
+          "de": "Die 185K wurde von 1958 bis 1963 in Kilbowie gebaut. Unter dem neuen Gehäuse steckt dieselbe Mechanik wie in der 99K."
+        },
+        "kilder": [
+          "ssi-185"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Utgavene fra USA og Canada er grønne. Den skotske er lysebrun og brun.",
+          "da": "Udgaverne fra USA og Canada er grønne. Den skotske er lysebrun og brun.",
+          "sv": "Utförandena från USA och Kanada är gröna. Den skotska är ljusbrun och brun.",
+          "en": "The versions from the USA and Canada are green. The Scottish one is tan and brown.",
+          "de": "Die Ausführungen aus den USA und Kanada sind grün. Die schottische ist hellbraun und braun."
+        },
+        "kilder": [
+          "ssi-185"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "id": "singer-237",
+  "merke": "Singer",
+  "modell": "237",
+  "klasse": "237",
+  "undermerker": [],
+  "aar_fra": 1965,
+  "aar_til": null,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Monza",
+      "region": "",
+      "land": "Italia",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "hoyre",
+  "materiale": [
+    "metall"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra midten av 1960-årene. En bruksanvisning er fra 1965.",
+        "da": "Fra midten af 1960'erne. En brugsanvisning er fra 1965.",
+        "sv": "Från mitten av 1960-talet. En bruksanvisning är från 1965.",
+        "en": "From the mid-1960s. One manual is from 1965.",
+        "de": "Ab Mitte der 1960er Jahre. Eine Anleitung stammt von 1965."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "tightacres-237",
+        "singer-237-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Monza, Italia",
+        "da": "Monza, Italien",
+        "sv": "Monza, Italien",
+        "en": "Monza, Italy",
+        "de": "Monza, Italien"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "tightacres-237"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-237-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor bak på maskinen",
+        "da": "Motor bag på maskinen",
+        "sv": "Motor baktill på maskinen",
+        "en": "Motor at the back of the machine",
+        "de": "Motor hinten an der Maschine"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-237-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i spolekapsel",
+        "da": "Rund spole i spolekapsel",
+        "sv": "Rund spole i spolkapsel",
+        "en": "Round bobbin in a bobbin case",
+        "de": "Rundspule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-237-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-237-manual",
+        "tightacres-237"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right",
+        "de": "Flache Seite nach rechts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-237-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Metall",
+        "da": "Metal",
+        "sv": "Metall",
+        "en": "Metal",
+        "de": "Metall"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "tightacres-237"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Enkel og solid zigzagmaskin fra Italia.",
+    "da": "Enkel og solid zigzagmaskine fra Italien.",
+    "sv": "Enkel och stabil sicksackmaskin från Italien.",
+    "en": "Simple, solid zigzag machine from Italy.",
+    "de": "Einfache und solide Zickzackmaschine aus Italien."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "237 ble laget på Singers fabrikk i Monza i Italia midt på 1960-tallet.",
+          "da": "237 blev lavet på Singers fabrik i Monza i Italien midt i 1960'erne.",
+          "sv": "237 tillverkades på Singers fabrik i Monza i Italien i mitten av 1960-talet.",
+          "en": "The 237 was made at Singer's factory in Monza, Italy, in the mid-1960s.",
+          "de": "Die 237 wurde Mitte der 1960er Jahre in Singers Werk in Monza in Italien gebaut."
+        },
+        "kilder": [
+          "tightacres-237"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den er nesten helt i metall, også innvendig, og er derfor tung.",
+          "da": "Den er næsten helt i metal, også indvendigt, og er derfor tung.",
+          "sv": "Den är nästan helt i metall, även inuti, och är därför tung.",
+          "en": "It is almost all metal, inside too, which makes it heavy.",
+          "de": "Sie ist fast ganz aus Metall, auch innen, und daher schwer."
+        },
+        "kilder": [
+          "tightacres-237"
+        ]
+      }
+    ]
+  }
+}

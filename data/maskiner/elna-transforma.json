@@ -1,0 +1,224 @@
+{
+  "id": "elna-transforma",
+  "merke": "Elna",
+  "modell": "Transforma",
+  "klasse": "Transforma",
+  "undermerker": [],
+  "aar_fra": 1952,
+  "aar_til": 1963,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Genève",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal",
+    "knespak"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1952–1963",
+        "da": "1952–1963",
+        "sv": "1952–1963",
+        "en": "1952–1963",
+        "de": "1952–1963"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-ss"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Genève, Sveits",
+        "da": "Genève, Schweiz",
+        "sv": "Genève, Schweiz",
+        "en": "Genève, Switzerland",
+        "de": "Genf, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-elna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-ss"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor",
+        "de": "Elektromotor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-ss"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal eller knespak",
+        "da": "Fodpedal eller knæarm",
+        "sv": "Fotpedal eller knäspak",
+        "en": "Foot control or knee lever",
+        "de": "Fußpedal oder Kniehebel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-ss"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-ss"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på merkeplaten. Sammenlign med strømnettet.",
+        "da": "Spændingen står på mærkepladen. Sammenlign med elnettet.",
+        "sv": "Spänningen står på märkplåten. Jämför med elnätet.",
+        "en": "The voltage is on the rating plate. Compare it with the mains.",
+        "de": "Die Spannung steht auf dem Typenschild. Vergleiche sie mit dem Stromnetz."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Rettsømsmaskin med friarm, først lysegrønn og senere beige.",
+    "da": "Ligesømsmaskine med friarm, først lysegrøn og senere beige.",
+    "sv": "Raksömsmaskin med friarm, först ljusgrön och senare beige.",
+    "en": "Straight stitch free-arm machine, first light green and later beige.",
+    "de": "Geradstichmaschine mit Freiarm, zuerst hellgrün und später beige."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Transforma kom i 1952, samme år som Supermatic, og ble laget til 1963.",
+          "da": "Transforma kom i 1952, samme år som Supermatic, og blev lavet til 1963.",
+          "sv": "Transforma kom 1952, samma år som Supermatic, och tillverkades till 1963.",
+          "en": "The Transforma arrived in 1952, the same year as the Supermatic, and was made until 1963.",
+          "de": "Die Transforma kam 1952, im selben Jahr wie die Supermatic, und wurde bis 1963 gebaut."
+        },
+        "kilder": [
+          "ismacs-elna-ss",
+          "needlebar-elna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den syr bare rettsøm. Fargen røper alderen: lysegrønn til 1958, beige med brun bunnplate etterpå.",
+          "da": "Den syr kun ligesøm. Farven afslører alderen: lysegrøn til 1958, beige med brun bundplade derefter.",
+          "sv": "Den syr bara raksöm. Färgen avslöjar åldern: ljusgrön till 1958, beige med brun bottenplatta därefter.",
+          "en": "It sews straight stitch only. The colour tells its age: light green until 1958, beige with a brown base plate after that.",
+          "de": "Sie näht nur Geradstich. Die Farbe verrät das Alter: hellgrün bis 1958, danach beige mit brauner Bodenplatte."
+        },
+        "kilder": [
+          "ismacs-elna-ss"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Tilbehøret ligger i en boks som passer inn under friarmen.",
+          "da": "Tilbehøret ligger i en boks, der passer ind under friarmen.",
+          "sv": "Tillbehören ligger i en låda som passar in under friarmen.",
+          "en": "The accessories are kept in a box that fits under the free arm.",
+          "de": "Das Zubehör liegt in einem Kasten, der unter den Freiarm passt."
+        },
+        "kilder": [
+          "ismacs-elna-ss"
+        ]
+      }
+    ]
+  }
+}

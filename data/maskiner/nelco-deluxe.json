@@ -1,0 +1,185 @@
+{
+  "id": "nelco-deluxe",
+  "merke": "Nelco",
+  "modell": "Deluxe Zig Zag",
+  "klasse": "Deluxe Zig Zag",
+  "undermerker": [],
+  "aar_fra": 1962,
+  "aar_til": null,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "",
+      "region": "",
+      "land": "Japan",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Omtrent 1962",
+        "da": "Omkring 1962",
+        "sv": "Omkring 1962",
+        "en": "About 1962",
+        "de": "Etwa 1962"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nelco-deluxe-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Fabrikken og landet er ikke bekreftet. Andre Nelco-maskiner er laget i Japan.",
+        "da": "Fabrikken og landet er ikke bekræftet. Andre Nelco-maskiner er lavet i Japan.",
+        "sv": "Fabriken och landet är inte bekräftade. Andra Nelco-maskiner är tillverkade i Japan.",
+        "en": "The factory and country are not confirmed. Other Nelco machines were made in Japan.",
+        "de": "Werk und Land sind nicht bestätigt. Andere Nelco-Maschinen wurden in Japan gebaut."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "possumjim-nelco"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nelco-deluxe-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Løst spolehus med rund spole",
+        "da": "Løst spolehus med rund spole",
+        "sv": "Löst spolhus med rund spole",
+        "en": "Removable bobbin case with a round bobbin",
+        "de": "Lose Spulenkapsel mit Rundspule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nelco-deluxe-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right",
+        "de": "Flache Seite nach rechts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nelco-deluxe-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor. Hvor den sitter, er ikke bekreftet.",
+        "da": "Elektrisk motor. Hvor den sidder, er ikke bekræftet.",
+        "sv": "Elektrisk motor. Var den sitter är inte bekräftat.",
+        "en": "Electric motor. Where it sits is not confirmed.",
+        "de": "Elektromotor. Wo er sitzt, ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nelco-deluxe-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Zigzagmaskin fra begynnelsen av 1960-årene, solgt med navnet Nelco.",
+    "da": "Zigzagmaskine fra begyndelsen af 1960'erne, solgt med navnet Nelco.",
+    "sv": "Sicksackmaskin från början av 1960-talet, såld under namnet Nelco.",
+    "en": "Zigzag machine from the early 1960s, sold under the name Nelco.",
+    "de": "Zickzackmaschine vom Anfang der 1960er Jahre, verkauft unter dem Namen Nelco."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Heftet som fulgte med maskinen, er oppført med 1962. Hvilken fabrikk som laget den, er ikke kjent her.",
+          "da": "Hæftet, der fulgte med maskinen, er registreret med 1962. Hvilken fabrik der lavede den, vides ikke her.",
+          "sv": "Häftet som följde med maskinen är registrerat med 1962. Vilken fabrik som tillverkade den är inte känt här.",
+          "en": "The booklet that came with the machine is listed as 1962. Which factory made it is not known here.",
+          "de": "Das Heft zur Maschine ist mit 1962 verzeichnet. Welches Werk sie baute, ist hier nicht bekannt."
+        },
+        "kilder": [
+          "nelco-deluxe-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Transportøren har tre høyder: en for vanlig søm, en for tynne stoffer og en helt nede for stopping og knapper.",
+          "da": "Transportøren har tre højder: en til almindelig søm, en til tynde stoffer og en helt nede til stopning og knapper.",
+          "sv": "Mataren har tre höjder: en för vanlig söm, en för tunna tyger och en helt nere för stoppning och knappar.",
+          "en": "The feed dogs have three heights: one for normal sewing, one for thin fabrics and one right down for darning and buttons.",
+          "de": "Der Transporteur hat drei Höhen: für normales Nähen, für dünne Stoffe und ganz unten zum Stopfen und für Knöpfe."
+        },
+        "kilder": [
+          "nelco-deluxe-manual"
+        ]
+      }
+    ]
+  }
+}

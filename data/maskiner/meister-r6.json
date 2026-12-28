@@ -1,0 +1,239 @@
+{
+  "id": "meister-r6",
+  "merke": "Meister",
+  "modell": "R6",
+  "klasse": "R6",
+  "undermerker": [],
+  "aar_fra": 1953,
+  "aar_til": null,
+  "datering_type": "introduksjon",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Schweinfurt",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "ukjent",
+  "materiale": [
+    "aluminium"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1953",
+        "da": "Fra 1953",
+        "sv": "Från 1953",
+        "en": "From 1953",
+        "de": "Ab 1953"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-meister"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Schweinfurt, Tyskland",
+        "da": "Schweinfurt, Tyskland",
+        "sv": "Schweinfurt, Tyskland",
+        "en": "Schweinfurt, Germany",
+        "de": "Schweinfurt, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-meister"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-meister"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor med friksjonshjul",
+        "da": "Motor med friktionshjul",
+        "sv": "Motor med friktionshjul",
+        "en": "Motor with a friction wheel",
+        "de": "Motor mit Reibrad"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-meister"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-meister"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper som går én gang rundt per sting",
+        "da": "Roterende griber, der går én gang rundt per sting",
+        "sv": "Roterande gripare som går ett varv per stygn",
+        "en": "Rotary hook turning once per stitch",
+        "de": "Umlaufender Greifer mit einer Umdrehung pro Stich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-meister"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130/705 H (15x1)",
+        "da": "130/705 H (15x1)",
+        "sv": "130/705 H (15x1)",
+        "en": "130/705 H (15x1)",
+        "de": "130/705 H (15x1)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-meister"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Aluminium",
+        "da": "Aluminium",
+        "sv": "Aluminium",
+        "en": "Aluminium",
+        "de": "Aluminium"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-meister"
+      ]
+    },
+    "konstruktor": {
+      "tekst": {
+        "no": "Utviklingen ble ledet av Paul O. Rutishauser",
+        "da": "Udviklingen blev ledet af Paul O. Rutishauser",
+        "sv": "Utvecklingen leddes av Paul O. Rutishauser",
+        "en": "Development was led by Paul O. Rutishauser",
+        "de": "Die Entwicklung leitete Paul O. Rutishauser"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-meister"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Friarmsmaskin i aluminium med bred zigzagsøm.",
+    "da": "Friarmsmaskine i aluminium med bred zigzagsøm.",
+    "sv": "Friarmsmaskin i aluminium med bred sicksacksöm.",
+    "en": "Free-arm machine in aluminium with a wide zigzag.",
+    "de": "Freiarmmaschine aus Aluminium mit breitem Zickzack."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "R6 kom i 1953. Paul O. Rutishauser ledet utviklingen, og maskinen ble laget på fabrikken i Schweinfurt.",
+          "da": "R6 kom i 1953. Paul O. Rutishauser ledede udviklingen, og maskinen blev lavet på fabrikken i Schweinfurt.",
+          "sv": "R6 kom 1953. Paul O. Rutishauser ledde utvecklingen, och maskinen tillverkades på fabriken i Schweinfurt.",
+          "en": "The R6 arrived in 1953. Paul O. Rutishauser led its development, and it was made at the factory in Schweinfurt.",
+          "de": "Die R6 kam 1953. Paul O. Rutishauser leitete die Entwicklung, gebaut wurde sie im Werk in Schweinfurt."
+        },
+        "kilder": [
+          "nmv-meister"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Zigzagsømmen kan bli 6 mm bred. Griperen går én gang rundt for hvert sting.",
+          "da": "Zigzagsømmen kan blive 6 mm bred. Griberen går én gang rundt for hvert sting.",
+          "sv": "Sicksacksömmen kan bli 6 mm bred. Griparen går ett varv för varje stygn.",
+          "en": "The zigzag can be 6 mm wide. The hook turns once for every stitch.",
+          "de": "Der Zickzack kann 6 mm breit werden. Der Greifer läuft pro Stich einmal um."
+        },
+        "kilder": [
+          "nmv-meister"
+        ]
+      }
+    ]
+  }
+}

@@ -28,9 +28,9 @@ sources:
     tittel: "Jones Family CS"
     url: "https://collectionswa.net.au/items/507419d3-e0b3-4305-9ca4-aabd9c1ded16"
     ressurstype: "museum"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Maskin datert til 1932, merket «Family C.S» og «Guide Bridge Factory Manchester». William Jones åpnet fabrikken i Guide Bridge i 1869. Brother overtok symaskinene i 1960-årene."
@@ -39,9 +39,9 @@ sources:
     tittel: "Jones Family CS, del 1"
     url: "https://www.fiddlebase.com/british-machines/jones-co/jones-family-cs-machines-part-1/"
     ressurstype: "nettside"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Fra 1893 til omtrent 1941. Den første modellen med svingskyttel fra Jones. Navnet «Queen Alexandra» ble brukt fra 1901 til 1925. Mange utgaver med ulik dekor."
@@ -50,9 +50,9 @@ sources:
     tittel: "Nåler til Jones Family CS"
     url: "http://lizzielenard-vintagesewing.blogspot.com/2012/10/needles-for-jones-family-cs.html"
     ressurstype: "blogg"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "En eier skriver at Jones bruker nåler med rund kolbe, ikke den vanlige typen med flat side."
@@ -69,6 +69,16 @@ Engelsk symaskin med svingskyttel, ofte med håndsveiv.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Family CS var den første maskinen med svingskyttel fra firmaet Jones. Den kom i 1893 og ble laget på fabrikken i Guide Bridge ved Manchester. (526, 451)
+
+
+## Dette er spesielt
+
+Fra 1901 til 1925 het en utgave «Queen Alexandra», etter den britiske dronningen. (526)
+
 
 ## Opplysninger
 

@@ -1,0 +1,222 @@
+{
+  "id": "bernina-532",
+  "merke": "Bernina",
+  "modell": "532",
+  "klasse": "532",
+  "undermerker": [
+    "532-2"
+  ],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-530"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "knespak",
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-530-532-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-530-532-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og knapphull",
+        "da": "Ligesøm, zigzagsøm og knaphul",
+        "sv": "Raksöm, sicksacksöm och knapphål",
+        "en": "Straight stitch, zigzag and buttonhole",
+        "de": "Geradstich, Zickzack und Knopfloch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-530-532-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor bak",
+        "da": "Indbygget motor bagpå",
+        "sv": "Inbyggd motor baktill",
+        "en": "Motor built in at the rear",
+        "de": "Hinten eingebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-530-532-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Knespak eller pedal, etter utgave",
+        "da": "Knæarm eller pedal, efter udgave",
+        "sv": "Knäspak eller pedal, beroende på utförande",
+        "en": "Knee lever or pedal, depending on the version",
+        "de": "Kniehebel oder Pedal, je nach Ausführung"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-530-532-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-530-532-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i spolekapsel",
+        "da": "Rund spole i spolekapsel",
+        "sv": "Rund spole i spolkapsel",
+        "en": "Round bobbin in a bobbin case",
+        "de": "Rundspule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-530-532-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130/705 H (15x1)",
+        "da": "130/705 H (15x1)",
+        "sv": "130/705 H (15x1)",
+        "en": "130/705 H (15x1)",
+        "de": "130/705 H (15x1)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-530-532-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-530-532-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Enklere søster av 530, uten pyntesting.",
+    "da": "Enklere søster til 530, uden pyntesting.",
+    "sv": "Enklare syster till 530, utan dekorstygn.",
+    "en": "Simpler sister of the 530, without decorative stitches.",
+    "de": "Einfachere Schwester der 530, ohne Zierstiche."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "532 er søstermodellen til 530. De to deler bruksanvisning.",
+          "da": "532 er søstermodellen til 530. De to deler brugsanvisning.",
+          "sv": "532 är systermodellen till 530. De två delar bruksanvisning.",
+          "en": "The 532 is the sister model of the 530. The two share a manual.",
+          "de": "Die 532 ist das Schwestermodell der 530. Beide teilen sich eine Anleitung."
+        },
+        "kilder": [
+          "bernina-530-532-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den har zigzagsøm og knapphull, men ikke automatikk for pyntesting.",
+          "da": "Den har zigzagsøm og knaphul, men ikke automatik til pyntesting.",
+          "sv": "Den har sicksacksöm och knapphål, men ingen automatik för dekorstygn.",
+          "en": "It has zigzag and buttonholes but no automatic decorative stitches.",
+          "de": "Sie hat Zickzack und Knopfloch, aber keine Zierstichautomatik."
+        },
+        "kilder": [
+          "bernina-530-532-manual"
+        ]
+      }
+    ]
+  }
+}

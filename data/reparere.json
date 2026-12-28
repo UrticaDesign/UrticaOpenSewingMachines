@@ -1,0 +1,447 @@
+{
+ "tittel": {
+  "no": "Reparere framfor å kaste",
+  "da": "Reparere frem for at smide ud",
+  "sv": "Laga i stället för att slänga",
+  "en": "Repair rather than throw away",
+  "de": "Reparieren statt wegwerfen"
+ },
+ "ingress": {
+  "no": "En gammel symaskin som står stille, er ikke nødvendigvis ødelagt. Her kan du lese om levetid, vanlige feil, reservedeler og miljø.",
+  "da": "En gammel symaskine, der står stille, er ikke nødvendigvis ødelagt. Her kan du læse om levetid, almindelige fejl, reservedele og miljø.",
+  "sv": "En gammal symaskin som står stilla är inte nödvändigtvis trasig. Här kan du läsa om livslängd, vanliga fel, reservdelar och miljö.",
+  "en": "An old sewing machine that has stopped is not necessarily broken. Here you can read about lifespan, common faults, spare parts and the environment.",
+  "de": "Eine alte Nähmaschine, die stillsteht, ist nicht unbedingt kaputt. Hier geht es um Lebensdauer, häufige Fehler, Ersatzteile und Umwelt."
+ },
+ "trygghet": {
+  "no": "Siden gir ingen råd om elektriske reparasjoner. Har maskinen motor, lys eller ledning, må en fagperson kontrollere den før den kobles til strøm.",
+  "da": "Siden giver ingen råd om elektriske reparationer. Har maskinen motor, lys eller ledning, skal en fagperson kontrollere den, før den sluttes til strøm.",
+  "sv": "Sidan ger inga råd om elektriska reparationer. Har maskinen motor, lampa eller sladd måste en fackman kontrollera den innan den ansluts till ström.",
+  "en": "This page gives no advice on electrical repairs. If the machine has a motor, light or cord, a qualified person must check it before it is connected to power.",
+  "de": "Diese Seite gibt keine Ratschläge zu elektrischen Reparaturen. Hat die Maschine Motor, Licht oder Kabel, muss eine Fachkraft sie prüfen, bevor sie an den Strom kommt."
+ },
+ "deler": [
+  {
+   "id": "levetid",
+   "tittel": {
+    "no": "Hvor lenge varer den?",
+    "da": "Hvor længe holder den?",
+    "sv": "Hur länge håller den?",
+    "en": "How long does it last?",
+    "de": "Wie lange hält sie?"
+   },
+   "avsnitt": [
+    {
+     "tittel": {
+      "no": "40 år eller mer",
+      "da": "40 år eller mere",
+      "sv": "40 år eller mer",
+      "en": "40 years or more",
+      "de": "40 Jahre oder mehr"
+     },
+     "tekst": {
+      "no": "En amerikansk veiledning fra 1950 regnet med at en symaskin i hjemmet skulle vare i 40 år eller mer. Mange ble satt bort som utslitte, selv om de bare trengte rengjøring, olje og små justeringer.",
+      "da": "En amerikansk vejledning fra 1950 regnede med, at en symaskine i hjemmet skulle holde i 40 år eller mere. Mange blev sat væk som udslidte, selv om de kun trængte til rengøring, olie og små justeringer.",
+      "sv": "En amerikansk vägledning från 1950 räknade med att en symaskin i hemmet skulle hålla i 40 år eller mer. Många ställdes undan som utslitna, fast de bara behövde rengöring, olja och små justeringar.",
+      "en": "An American guide from 1950 expected a household sewing machine to last 40 years or more. Many were put aside as worn out when they only needed cleaning, oil and small adjustments.",
+      "de": "Eine amerikanische Anleitung von 1950 rechnete damit, dass eine Haushaltsnähmaschine 40 Jahre oder länger hält. Viele wurden als verschlissen weggestellt, obwohl sie nur Reinigung, Öl und kleine Einstellungen brauchten."
+     },
+     "kilder": [
+      "nebraska-ec791"
+     ],
+     "id": "levetid-1"
+    },
+    {
+     "tittel": {
+      "no": "Over hundre år gamle",
+      "da": "Over hundrede år gamle",
+      "sv": "Över hundra år gamla",
+      "en": "More than a hundred years old",
+      "de": "Über hundert Jahre alt"
+     },
+     "tekst": {
+      "no": "John Niles reparerer symaskiner i Florida. I 2024 fortalte han at de fleste maskinene han arbeider med, er 70 til 120 år gamle. De fleste virket ikke da han fikk dem, men kunne settes i stand.",
+      "da": "John Niles reparerer symaskiner i Florida. I 2024 fortalte han, at de fleste af de maskiner, han arbejder med, er 70 til 120 år gamle. De fleste virkede ikke, da han fik dem, men kunne sættes i stand.",
+      "sv": "John Niles lagar symaskiner i Florida. År 2024 berättade han att de flesta maskiner han arbetar med är 70 till 120 år gamla. De flesta fungerade inte när han fick dem, men gick att sätta i stånd.",
+      "en": "John Niles repairs sewing machines in Florida. In 2024 he said that most of the machines he works on are 70 to 120 years old. Most did not work when he got them, but could be put in order.",
+      "de": "John Niles repariert Nähmaschinen in Florida. 2024 erzählte er, dass die meisten Maschinen, an denen er arbeitet, 70 bis 120 Jahre alt sind. Die meisten liefen nicht, als er sie bekam, ließen sich aber instand setzen."
+     },
+     "kilder": [
+      "times-union-niles-2024"
+     ],
+     "id": "levetid-2"
+    }
+   ]
+  },
+  {
+   "id": "reparasjon",
+   "tittel": {
+    "no": "Kan den repareres?",
+    "da": "Kan den repareres?",
+    "sv": "Går den att laga?",
+    "en": "Can it be repaired?",
+    "de": "Lässt sie sich reparieren?"
+   },
+   "avsnitt": [
+    {
+     "tittel": {
+      "no": "Sju av ti ble reparert",
+      "da": "Syv af ti blev repareret",
+      "sv": "Sju av tio blev lagade",
+      "en": "Seven in ten were repaired",
+      "de": "Sieben von zehn wurden repariert"
+     },
+     "tekst": {
+      "no": "Repair Café er møtesteder der frivillige hjelper folk med å reparere ting. I 2020 opplyste de at 73 prosent av symaskinene folk kom med, ble reparert. 11 prosent kunne ikke repareres. For resten fikk eieren råd eller beskjed om hvilken del som manglet. Tallene gjelder symaskiner av alle aldre.",
+      "da": "Repair Café er mødesteder, hvor frivillige hjælper folk med at reparere ting. I 2020 oplyste de, at 73 procent af de symaskiner, folk kom med, blev repareret. 11 procent kunne ikke repareres. For resten fik ejeren råd eller besked om, hvilken del der manglede. Tallene gælder symaskiner i alle aldre.",
+      "sv": "Repair Café är mötesplatser där frivilliga hjälper folk att laga saker. År 2020 uppgav de att 73 procent av symaskinerna som folk kom med blev lagade. 11 procent gick inte att laga. För resten fick ägaren råd eller besked om vilken del som saknades. Siffrorna gäller symaskiner i alla åldrar.",
+      "en": "Repair Cafés are meeting places where volunteers help people repair things. In 2020 they reported that 73 per cent of the sewing machines people brought in were repaired. 11 per cent could not be fixed. For the rest, the owner got advice or was told which part was needed. The figures cover sewing machines of all ages.",
+      "de": "Repair-Cafés sind Treffpunkte, an denen Freiwillige beim Reparieren helfen. 2020 meldeten sie, dass 73 Prozent der mitgebrachten Nähmaschinen repariert wurden. 11 Prozent ließen sich nicht reparieren. Bei den übrigen bekamen die Besitzer Rat oder erfuhren, welches Teil fehlte. Die Zahlen gelten für Nähmaschinen jeden Alters."
+     },
+     "kilder": [
+      "repaircafe-symaskin-2020"
+     ],
+     "id": "reparasjon-1"
+    },
+    {
+     "tittel": {
+      "no": "Blant tingene som oftest lar seg reparere",
+      "da": "Blandt de ting, der oftest kan repareres",
+      "sv": "Bland det som oftast går att laga",
+      "en": "Among the things most often fixed",
+      "de": "Unter den am häufigsten reparierbaren Dingen"
+     },
+     "tekst": {
+      "no": "I Storbritannia ble 68 prosent av symaskinene reparert på slike treff fra august 2023 til juli 2024. Bare én annen type gjenstand hadde høyere andel.",
+      "da": "I Storbritannien blev 68 procent af symaskinerne repareret ved den slags arrangementer fra august 2023 til juli 2024. Kun én anden slags genstand havde en højere andel.",
+      "sv": "I Storbritannien blev 68 procent av symaskinerna lagade på sådana träffar från augusti 2023 till juli 2024. Bara en annan typ av föremål hade en högre andel.",
+      "en": "In the United Kingdom, 68 per cent of the sewing machines were repaired at events like these from August 2023 to July 2024. Only one other kind of item had a higher share.",
+      "de": "In Großbritannien wurden bei solchen Treffen von August 2023 bis Juli 2024 68 Prozent der Nähmaschinen repariert. Nur eine andere Art von Gegenständen hatte einen höheren Anteil."
+     },
+     "kilder": [
+      "restart-uk-2024"
+     ],
+     "id": "reparasjon-2"
+    },
+    {
+     "tittel": {
+      "no": "De vanligste feilene",
+      "da": "De mest almindelige fejl",
+      "sv": "De vanligaste felen",
+      "en": "The most common faults",
+      "de": "Die häufigsten Fehler"
+     },
+     "tekst": {
+      "no": "Hos Repair Café var dette de fem vanligste problemene: trådspenningen, spoleapparatet, nålen, smuss og manglende olje, og ødelagte tannhjul.",
+      "da": "Hos Repair Café var dette de fem mest almindelige problemer: trådspændingen, spoleapparatet, nålen, snavs og manglende olie samt ødelagte tandhjul.",
+      "sv": "Hos Repair Café var detta de fem vanligaste problemen: trådspänningen, spolapparaten, nålen, smuts och brist på olja samt trasiga kugghjul.",
+      "en": "At Repair Cafés, these were the five most common problems: thread tension, the bobbin winder, the needle, dirt and lack of oil, and broken gears.",
+      "de": "In den Repair-Cafés waren dies die fünf häufigsten Probleme: die Fadenspannung, der Spuler, die Nadel, Schmutz und fehlendes Öl sowie gebrochene Zahnräder."
+     },
+     "kilder": [
+      "repaircafe-symaskin-2020"
+     ],
+     "id": "reparasjon-3"
+    },
+    {
+     "tittel": {
+      "no": "Eldre er ofte lettere å reparere",
+      "da": "Ældre er ofte lettere at reparere",
+      "sv": "Äldre är ofta lättare att laga",
+      "en": "Older ones are often easier to repair",
+      "de": "Ältere sind oft leichter zu reparieren"
+     },
+     "tekst": {
+      "no": "De som reparerer hos Repair Café, sier at maskiner laget før 2000 ofte er lettere å reparere enn nyere. De nyere kan trenge en ny databrikke, og den er vanskelig å bytte selv.",
+      "da": "De, der reparerer hos Repair Café, siger, at maskiner fra før 2000 ofte er lettere at reparere end nyere. De nyere kan have brug for en ny chip, og den er svær at skifte selv.",
+      "sv": "De som lagar hos Repair Café säger att maskiner tillverkade före 2000 ofta är lättare att laga än nyare. De nyare kan behöva ett nytt datorchip, och det är svårt att byta själv.",
+      "en": "The repairers at Repair Cafés say that machines made before 2000 are often easier to repair than newer ones. The newer ones may need a new chip, which is hard for owners to replace.",
+      "de": "Die Reparierenden in den Repair-Cafés sagen, dass Maschinen aus der Zeit vor 2000 oft leichter zu reparieren sind als neuere. Neuere brauchen manchmal einen neuen Chip, den man selbst kaum tauschen kann."
+     },
+     "kilder": [
+      "repaircafe-symaskin-2020"
+     ],
+     "id": "reparasjon-4"
+    },
+    {
+     "tittel": {
+      "no": "Et eksempel",
+      "da": "Et eksempel",
+      "sv": "Ett exempel",
+      "en": "An example",
+      "de": "Ein Beispiel"
+     },
+     "tekst": {
+      "no": "En Veritas 8014/29 satt fast, og nålen traff stingplaten. Etter olje på de bevegelige delene og riktig høyde på nålstangen kunne den brukes igjen.",
+      "da": "En Veritas 8014/29 sad fast, og nålen ramte stingpladen. Efter olie på de bevægelige dele og den rette højde på nålestangen kunne den bruges igen.",
+      "sv": "En Veritas 8014/29 hade kärvat, och nålen slog i stygnplåten. Med olja på de rörliga delarna och rätt höjd på nålstången gick den att använda igen.",
+      "en": "A Veritas 8014/29 was stuck, and the needle hit the needle plate. With oil on the moving parts and the needle bar at the right height, it could be used again.",
+      "de": "Eine Veritas 8014/29 saß fest, und die Nadel traf die Stichplatte. Mit Öl an den beweglichen Teilen und der richtigen Höhe der Nadelstange war sie wieder brauchbar."
+     },
+     "kilder": [
+      "dh0hqn-veritas-8014"
+     ],
+     "id": "reparasjon-5"
+    }
+   ]
+  },
+  {
+   "id": "reservedeler",
+   "tittel": {
+    "no": "Reservedeler",
+    "da": "Reservedele",
+    "sv": "Reservdelar",
+    "en": "Spare parts",
+    "de": "Ersatzteile"
+   },
+   "avsnitt": [
+    {
+     "tittel": {
+      "no": "Ofte her det stopper",
+      "da": "Ofte her, det stopper",
+      "sv": "Ofta här det tar stopp",
+      "en": "Often where it stops",
+      "de": "Oft scheitert es daran"
+     },
+     "tekst": {
+      "no": "Når en reparasjon mislykkes, er det ofte fordi en del mangler, ikke lages lenger eller er for dyr. Det gjelder alle slags ting, ikke bare symaskiner.",
+      "da": "Når en reparation mislykkes, er det ofte, fordi en del mangler, ikke laves længere eller er for dyr. Det gælder alle slags ting, ikke kun symaskiner.",
+      "sv": "När en reparation misslyckas beror det ofta på att en del saknas, inte tillverkas längre eller är för dyr. Det gäller alla sorters saker, inte bara symaskiner.",
+      "en": "When a repair fails, it is often because a part is missing, no longer made or too expensive. This applies to all kinds of items, not only sewing machines.",
+      "de": "Wenn eine Reparatur scheitert, liegt es oft daran, dass ein Teil fehlt, nicht mehr hergestellt wird oder zu teuer ist. Das gilt für alle möglichen Dinge, nicht nur für Nähmaschinen."
+     },
+     "kilder": [
+      "repairmonitor-2022",
+      "restart-uk-2024"
+     ],
+     "id": "reservedeler-1"
+    },
+    {
+     "tittel": {
+      "no": "Deler fra andre maskiner",
+      "da": "Dele fra andre maskiner",
+      "sv": "Delar från andra maskiner",
+      "en": "Parts from other machines",
+      "de": "Teile aus anderen Maschinen"
+     },
+     "tekst": {
+      "no": "Et amerikansk verksted skriver at produsentene ofte slutter å lage deler til maskiner som er over 30 år gamle. Verkstedet tar vare på ødelagte maskiner og henter brukte deler fra dem. Slike deler er også slitte. En maskin som ikke kan reddes, kan altså hjelpe en annen.",
+      "da": "Et amerikansk værksted skriver, at producenterne ofte holder op med at lave dele til maskiner, der er over 30 år gamle. Værkstedet gemmer ødelagte maskiner og henter brugte dele fra dem. Den slags dele er også slidte. En maskine, der ikke kan reddes, kan altså hjælpe en anden.",
+      "sv": "En amerikansk verkstad skriver att tillverkarna ofta slutar göra delar till maskiner som är över 30 år gamla. Verkstaden sparar trasiga maskiner och hämtar begagnade delar från dem. Sådana delar är också slitna. En maskin som inte går att rädda kan alltså hjälpa en annan.",
+      "en": "An American workshop writes that manufacturers often stop making parts for machines more than 30 years old. The workshop keeps broken machines and takes used parts from them. Such parts are worn too. So a machine that cannot be saved may help another.",
+      "de": "Eine amerikanische Werkstatt schreibt, dass Hersteller oft keine Teile mehr für Maschinen machen, die über 30 Jahre alt sind. Die Werkstatt hebt defekte Maschinen auf und entnimmt ihnen gebrauchte Teile. Auch solche Teile sind abgenutzt. Eine Maschine, die nicht zu retten ist, kann also einer anderen helfen."
+     },
+     "kilder": [
+      "sewingmachineman-boneyard"
+     ],
+     "id": "reservedeler-2"
+    },
+    {
+     "tittel": {
+      "no": "Laget for hånd",
+      "da": "Lavet i hånden",
+      "sv": "Gjorda för hand",
+      "en": "Made by hand",
+      "de": "Von Hand gemacht"
+     },
+     "tekst": {
+      "no": "Noen lager delene selv. Rob Sanders i Australia har blant annet laget trådpinner, håndtak til håndsveiver og skyveplater. Noen deler tar minutter, andre mange timer med fil.",
+      "da": "Nogle laver delene selv. Rob Sanders i Australien har blandt andet lavet trådpinde, greb til håndsving og skydeplader. Nogle dele tager minutter, andre mange timer med fil.",
+      "sv": "Några gör delarna själva. Rob Sanders i Australien har bland annat gjort trådpinnar, handtag till handvevar och skjutplåtar. Vissa delar tar minuter, andra många timmar med fil.",
+      "en": "Some people make the parts themselves. Rob Sanders in Australia has made spool pins, handles for hand cranks and slide plates, among other things. Some parts take minutes, others many hours of filing.",
+      "de": "Manche stellen die Teile selbst her. Rob Sanders in Australien hat unter anderem Garnrollenstifte, Griffe für Handkurbeln und Schieberplatten gemacht. Manche Teile dauern Minuten, andere viele Stunden mit der Feile."
+     },
+     "kilder": [
+      "ismacs-sanders-deler"
+     ],
+     "id": "reservedeler-3"
+    },
+    {
+     "tittel": {
+      "no": "Skrevet ut i plast",
+      "da": "Printet i plast",
+      "sv": "Utskrivna i plast",
+      "en": "Printed in plastic",
+      "de": "Aus Kunststoff gedruckt"
+     },
+     "tekst": {
+      "no": "Noen deler tegnes på nytt og skrives ut på 3D-skriver. Det finnes for eksempel et tannhjul til Bernina Record 730 og en zigzagkam til Singer 411G. Vi har ikke prøvd delene og vet ikke hvor lenge de varer.",
+      "da": "Nogle dele tegnes på ny og printes på en 3D-printer. Der findes for eksempel et tandhjul til Bernina Record 730 og en zigzagkam til Singer 411G. Vi har ikke prøvet delene og ved ikke, hvor længe de holder.",
+      "sv": "Vissa delar ritas på nytt och skrivs ut på 3D-skrivare. Det finns till exempel ett kugghjul till Bernina Record 730 och en sicksackkam till Singer 411G. Vi har inte provat delarna och vet inte hur länge de håller.",
+      "en": "Some parts are redrawn and made on a 3D printer. Examples are a gear for the Bernina Record 730 and a zigzag cam for the Singer 411G. We have not tried the parts and do not know how long they last.",
+      "de": "Manche Teile werden neu gezeichnet und mit dem 3D-Drucker hergestellt. Es gibt zum Beispiel ein Zahnrad für die Bernina Record 730 und eine Zickzack-Kurvenscheibe für die Singer 411G. Wir haben die Teile nicht ausprobiert und wissen nicht, wie lange sie halten."
+     },
+     "kilder": [
+      "printables-bernina-730-tannhjul",
+      "hackaday-singer-411g"
+     ],
+     "id": "reservedeler-4"
+    }
+   ]
+  },
+  {
+   "id": "miljo",
+   "tittel": {
+    "no": "Miljø",
+    "da": "Miljø",
+    "sv": "Miljö",
+    "en": "Environment",
+    "de": "Umwelt"
+   },
+   "forbehold": {
+    "no": "Vi har ikke funnet noen undersøkelse som måler miljøbelastningen fra symaskiner. Derfor oppgir vi ingen tall for hva du sparer.",
+    "da": "Vi har ikke fundet nogen undersøgelse, der måler miljøbelastningen fra symaskiner. Derfor angiver vi ingen tal for, hvad du sparer.",
+    "sv": "Vi har inte hittat någon undersökning som mäter miljöbelastningen från symaskiner. Därför anger vi inga siffror för vad du sparar.",
+    "en": "We have found no study that measures the environmental impact of sewing machines. That is why we give no figures for what you save.",
+    "de": "Wir haben keine Untersuchung gefunden, die die Umweltbelastung durch Nähmaschinen misst. Deshalb nennen wir keine Zahlen dazu, was man spart."
+   },
+   "avsnitt": [
+    {
+     "tittel": {
+      "no": "Som regel best å reparere",
+      "da": "Som regel bedst at reparere",
+      "sv": "Oftast bäst att laga",
+      "en": "Repair is usually best",
+      "de": "Reparieren ist meist besser"
+     },
+     "tekst": {
+      "no": "Den tyske miljøetaten Umweltbundesamt skriver at det som regel er bedre for miljøet å reparere enn å kjøpe nytt, med få unntak. Rådet gjelder ting i hjemmet generelt.",
+      "da": "Den tyske miljøstyrelse Umweltbundesamt skriver, at det som regel er bedre for miljøet at reparere end at købe nyt, med få undtagelser. Rådet gælder ting i hjemmet generelt.",
+      "sv": "Den tyska miljömyndigheten Umweltbundesamt skriver att det oftast är bättre för miljön att laga än att köpa nytt, med få undantag. Rådet gäller saker i hemmet i allmänhet.",
+      "en": "The German environment agency, Umweltbundesamt, writes that repairing is usually better for the environment than buying new, with few exceptions. The advice is about household items in general.",
+      "de": "Das Umweltbundesamt schreibt, dass Reparieren meist umweltverträglicher ist als ein Neukauf, mit wenigen Ausnahmen. Der Rat gilt allgemein für Dinge im Haushalt."
+     },
+     "kilder": [
+      "uba-reparaturen"
+     ],
+     "id": "miljo-1"
+    },
+    {
+     "tittel": {
+      "no": "Det meste kan ligge i produksjonen",
+      "da": "Det meste kan ligge i produktionen",
+      "sv": "Det mesta kan ligga i tillverkningen",
+      "en": "Most of it may lie in production",
+      "de": "Das meiste kann in der Herstellung liegen"
+     },
+     "tekst": {
+      "no": "Forbrugerrådet Tænk i Danmark skriver at mye elektronikk belaster klima og miljø mest når det lages og kastes, ikke når det brukes. Da hjelper det å bruke det man har, lenger.",
+      "da": "Forbrugerrådet Tænk skriver, at meget elektronik belaster klima og miljø mest, når det fremstilles og smides ud, ikke når det bruges. Så hjælper det at bruge det, man har, i længere tid.",
+      "sv": "Forbrugerrådet Tænk i Danmark skriver att mycket elektronik belastar klimat och miljö mest när den tillverkas och slängs, inte när den används. Då hjälper det att använda det man har längre.",
+      "en": "The Danish consumer council, Forbrugerrådet Tænk, writes that many electronic products affect the climate and environment most when they are made and thrown away, not when they are used. Using what you have for longer then helps.",
+      "de": "Der dänische Verbraucherrat Forbrugerrådet Tænk schreibt, dass viele Elektronikgeräte Klima und Umwelt vor allem bei Herstellung und Entsorgung belasten, nicht beim Gebrauch. Dann hilft es, Vorhandenes länger zu nutzen."
+     },
+     "kilder": [
+      "taenk-reparere-2022"
+     ],
+     "id": "miljo-2"
+    },
+    {
+     "tittel": {
+      "no": "Det finnes unntak",
+      "da": "Der findes undtagelser",
+      "sv": "Det finns undantag",
+      "en": "There are exceptions",
+      "de": "Es gibt Ausnahmen"
+     },
+     "tekst": {
+      "no": "Det europeiske miljøbyrået skriver at lengre levetid ikke alltid er best for ting som forurenser mest mens de brukes, som biler med forbrenningsmotor. Byrået sier også at det finnes lite data om hvor lenge ting varer.",
+      "da": "Det Europæiske Miljøagentur skriver, at længere levetid ikke altid er bedst for ting, der forurener mest, mens de bruges, som biler med forbrændingsmotor. Agenturet siger også, at der kun findes få data om, hvor længe ting holder.",
+      "sv": "Europeiska miljöbyrån skriver att längre livslängd inte alltid är bäst för saker som förorenar mest när de används, som bilar med förbränningsmotor. Byrån säger också att det finns få data om hur länge saker håller.",
+      "en": "The European Environment Agency writes that a longer life is not always best for things that pollute most while in use, such as cars with combustion engines. It also says there is little data on how long products last.",
+      "de": "Die Europäische Umweltagentur schreibt, dass eine längere Lebensdauer nicht immer das Beste ist, wenn etwas vor allem beim Gebrauch die Umwelt belastet, etwa Autos mit Verbrennungsmotor. Sie sagt auch, dass es wenig Daten zur Lebensdauer von Produkten gibt."
+     },
+     "kilder": [
+      "eea-product-lifespans-2024"
+     ],
+     "id": "miljo-3"
+    }
+   ]
+  },
+  {
+   "id": "videre",
+   "tittel": {
+    "no": "Når du ikke vil ha den lenger",
+    "da": "Når du ikke vil have den længere",
+    "sv": "När du inte vill ha den längre",
+    "en": "When you no longer want it",
+    "de": "Wenn du sie nicht mehr haben möchtest"
+   },
+   "avsnitt": [
+    {
+     "tittel": {
+      "no": "Den kan få et nytt liv",
+      "da": "Den kan få et nyt liv",
+      "sv": "Den kan få ett nytt liv",
+      "en": "It can have a new life",
+      "de": "Sie kann ein neues Leben bekommen"
+     },
+     "tekst": {
+      "no": "Tools for Self Reliance Cymru i Wales setter i stand symaskiner folk ikke vil ha lenger, både manuelle og elektriske. På 40 år har de sendt 22 containere med verktøy og symaskiner til Tanzania, der blant andre skreddere får dem.",
+      "da": "Tools for Self Reliance Cymru i Wales sætter symaskiner i stand, som folk ikke vil have længere, både manuelle og elektriske. På 40 år har de sendt 22 containere med værktøj og symaskiner til Tanzania, hvor blandt andre skræddere får dem.",
+      "sv": "Tools for Self Reliance Cymru i Wales rustar upp symaskiner som folk inte vill ha längre, både manuella och elektriska. På 40 år har de skickat 22 containrar med verktyg och symaskiner till Tanzania, där bland andra skräddare får dem.",
+      "en": "Tools for Self Reliance Cymru in Wales refurbishes sewing machines that people no longer want, both manual and electric. Over 40 years they have sent 22 containers of tools and sewing machines to Tanzania, where tailors and others receive them.",
+      "de": "Tools for Self Reliance Cymru in Wales setzt Nähmaschinen instand, die niemand mehr haben möchte, manuelle wie elektrische. In 40 Jahren hat die Organisation 22 Container mit Werkzeug und Nähmaschinen nach Tansania geschickt, wo unter anderem Schneiderinnen und Schneider sie erhalten."
+     },
+     "kilder": [
+      "tfsr-cymru"
+     ],
+     "id": "videre-1"
+    },
+    {
+     "tittel": {
+      "no": "Når reparasjon ikke lønner seg",
+      "da": "Når reparation ikke kan betale sig",
+      "sv": "När det inte lönar sig att laga",
+      "en": "When repair does not pay",
+      "de": "Wenn sich eine Reparatur nicht lohnt"
+     },
+     "tekst": {
+      "no": "En dansk symaskinbutikk råder til å vurdere en annen maskin hvis deler ikke kan skaffes, hvis maskinen er svært slitt også etter service, eller hvis reparasjonen koster nesten like mye som en bedre ny maskin. Butikken selger selv nye maskiner.",
+      "da": "En dansk symaskinebutik råder til at overveje en anden maskine, hvis dele ikke kan skaffes, hvis maskinen er meget slidt også efter service, eller hvis reparationen koster næsten lige så meget som en bedre ny maskine. Butikken sælger selv nye maskiner.",
+      "sv": "En dansk symaskinsbutik råder till att överväga en annan maskin om delar inte går att få tag på, om maskinen är mycket sliten även efter service eller om reparationen kostar nästan lika mycket som en bättre ny maskin. Butiken säljer själv nya maskiner.",
+      "en": "A Danish sewing machine shop advises considering another machine if parts cannot be found, if the machine is very worn even after a service, or if the repair costs nearly as much as a better new machine. The shop sells new machines itself.",
+      "de": "Ein dänisches Nähmaschinengeschäft rät, über eine andere Maschine nachzudenken, wenn Teile nicht zu beschaffen sind, wenn die Maschine auch nach der Wartung stark verschlissen ist oder wenn die Reparatur fast so viel kostet wie eine bessere neue. Das Geschäft verkauft selbst neue Maschinen."
+     },
+     "kilder": [
+      "symaskinetorvet-reparere"
+     ],
+     "id": "videre-2"
+    }
+   ]
+  },
+  {
+   "id": "regler",
+   "tittel": {
+    "no": "Retten til å få reparert",
+    "da": "Retten til at få repareret",
+    "sv": "Rätten att få lagat",
+    "en": "The right to repair",
+    "de": "Das Recht auf Reparatur"
+   },
+   "avsnitt": [
+    {
+     "tittel": {
+      "no": "Nye regler i EU",
+      "da": "Nye regler i EU",
+      "sv": "Nya regler i EU",
+      "en": "New rules in the EU",
+      "de": "Neue Regeln in der EU"
+     },
+     "tekst": {
+      "no": "Fra 31. juli 2026 må produsenter i EU tilby reparasjon av noen typer varer, for eksempel vaskemaskiner og telefoner, også etter at garantiperioden er over. Vi har ikke sett symaskiner nevnt blant varene, men har ikke lest hele loven.",
+      "da": "Fra 31. juli 2026 skal producenter i EU tilbyde reparation af nogle typer varer, for eksempel vaskemaskiner og telefoner, også efter at garantiperioden er slut. Vi har ikke set symaskiner nævnt blandt varerne, men har ikke læst hele loven.",
+      "sv": "Från den 31 juli 2026 måste tillverkare i EU erbjuda reparation av vissa typer av varor, till exempel tvättmaskiner och telefoner, även efter att garantitiden har gått ut. Vi har inte sett symaskiner nämnas bland varorna, men har inte läst hela lagen.",
+      "en": "From 31 July 2026, manufacturers in the EU must offer repair of some types of goods, such as washing machines and phones, even after the guarantee period has ended. We have not seen sewing machines mentioned among them, but have not read the whole law.",
+      "de": "Seit dem 31. Juli 2026 müssen Hersteller in der EU für einige Warenarten, etwa Waschmaschinen und Telefone, auch nach Ablauf der Gewährleistung Reparaturen anbieten. Nähmaschinen haben wir unter diesen Waren nicht erwähnt gesehen, wir haben aber nicht das ganze Gesetz gelesen."
+     },
+     "kilder": [
+      "eu-reparasjonsdirektiv",
+      "uba-reparaturen"
+     ],
+     "id": "regler-1"
+    }
+   ]
+  }
+ ]
+}

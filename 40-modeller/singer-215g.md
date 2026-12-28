@@ -30,9 +30,9 @@ sources:
     tittel: "Singer 215 G4–G6, bruksanvisning"
     url: "https://archive.org/details/singer_215_gebrauchsanweisung_instruction_manual"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Nål 15x1, sentralspole, sying forover og bakover og senkbar transportør. Tråkke, med motor som tilbehør."
@@ -41,9 +41,9 @@ sources:
     tittel: "Singer 215G"
     url: "https://www.singersewinginfo.co.uk/215g"
     ressurstype: "database"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Laget i Karlsruhe. Rettsøm, oscillerende griper, støpejern og serienummer som begynner med PA."
@@ -75,6 +75,13 @@ Tysk Singer i støpejern. Serienummeret begynner med PA.
 ## Historien
 
 Firmaet Singer overtok symaskinfabrikken Haid und Neu i Karlsruhe i 1954 og drev den til 1982. (434)
+
+215G ble produsert på denne fabrikken i Karlsruhe. (433)
+
+
+## Dette er spesielt
+
+Transportøren kan senkes, så du kan stoppe og brodere fritt. (137)
 
 
 ## Opplysninger

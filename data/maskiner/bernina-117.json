@@ -1,0 +1,236 @@
+{
+  "id": "bernina-117",
+  "merke": "Bernina",
+  "modell": "117",
+  "klasse": "117",
+  "undermerker": [
+    "117K",
+    "117L"
+  ],
+  "aar_fra": 1938,
+  "aar_til": 1945,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "287 WH",
+  "naal_flat_side": "ukjent",
+  "materiale": [
+    "metall"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1938–1945",
+        "da": "1938–1945",
+        "sv": "1938–1945",
+        "en": "1938–1945",
+        "de": "1938–1945"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-bernina",
+        "nmv-bernina",
+        "bernina-historie"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-bernina",
+        "nmv-bernina"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm. 117L har også tre pyntesting.",
+        "da": "Ligesøm og zigzagsøm. 117L har også tre pyntesting.",
+        "sv": "Raksöm och sicksacksöm. 117L har även tre dekorstygn.",
+        "en": "Straight stitch and zigzag. The 117L also has three decorative stitches.",
+        "de": "Geradstich und Zickzack. Die 117L hat auch drei Zierstiche."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkking, eller påbygd motor",
+        "da": "Trædedrift eller påbygget motor",
+        "sv": "Trampdrift eller påbyggd motor",
+        "en": "Treadle, or an attached motor",
+        "de": "Tretantrieb oder angebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Dobbeltomløpsgriper",
+        "da": "Dobbeltomløbsgriber",
+        "sv": "Dubbelvarvsgripare",
+        "en": "Double rotary hook",
+        "de": "Doppelumlaufgreifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Berninas egen spole, 22 mm i diameter på 117K. Vanlige spoler passer ikke.",
+        "da": "Berninas egen spole, 22 mm i diameter på 117K. Almindelige spoler passer ikke.",
+        "sv": "Berninas egen spole, 22 mm i diameter på 117K. Vanliga spolar passar inte.",
+        "en": "Bernina's own bobbin, 22 mm across on the 117K. Ordinary bobbins do not fit.",
+        "de": "Berninas eigene Spule, bei der 117K 22 mm Durchmesser. Gewöhnliche Spulen passen nicht."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "287 WH. Ikke den vanlige 130/705 H.",
+        "da": "287 WH. Ikke den almindelige 130/705 H.",
+        "sv": "287 WH. Inte den vanliga 130/705 H.",
+        "en": "287 WH. Not the ordinary 130/705 H.",
+        "de": "287 WH. Nicht die übliche 130/705 H."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Metall",
+        "da": "Metal",
+        "sv": "Metall",
+        "en": "Metal",
+        "de": "Metall"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Berninas første maskin med zigzagsøm.",
+    "da": "Berninas første maskine med zigzagsøm.",
+    "sv": "Berninas första maskin med sicksacksöm.",
+    "en": "Bernina's first zigzag machine.",
+    "de": "Berninas erste Zickzackmaschine."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "117 kom i 1938 og var den første zigzagmaskinen fra Bernina.",
+          "da": "117 kom i 1938 og var den første zigzagmaskine fra Bernina.",
+          "sv": "117 kom 1938 och var den första sicksackmaskinen från Bernina.",
+          "en": "The 117 arrived in 1938 and was the first zigzag machine from Bernina.",
+          "de": "Die 117 kam 1938 und war die erste Zickzackmaschine von Bernina."
+        },
+        "kilder": [
+          "fiddlebase-bernina",
+          "bernina-historie"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Både kroppen og tannhjulene er i metall, og den veier omtrent 16 kg. Den trenger egen spole og egen nål.",
+          "da": "Både kroppen og tandhjulene er i metal, og den vejer omkring 16 kg. Den skal have egen spole og egen nål.",
+          "sv": "Både kroppen och kugghjulen är i metall, och den väger omkring 16 kg. Den behöver egen spole och egen nål.",
+          "en": "Both the body and the gears are metal, and it weighs about 16 kg. It needs its own bobbin and needle.",
+          "de": "Gehäuse und Zahnräder sind aus Metall, sie wiegt etwa 16 kg. Sie braucht eine eigene Spule und Nadel."
+        },
+        "kilder": [
+          "nmv-bernina"
+        ]
+      }
+    ]
+  }
+}

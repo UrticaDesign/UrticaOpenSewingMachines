@@ -1,0 +1,234 @@
+{
+  "id": "pfaff-1212",
+  "merke": "Pfaff",
+  "modell": "1211 og 1212",
+  "klasse": "1212",
+  "undermerker": [
+    "1212",
+    "1211"
+  ],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Kaiserslautern",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "pfaff-1222"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "ukjent",
+  "materiale": [
+    "aluminium"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Fabrikken er ikke bekreftet. Pfaff holdt til i Kaiserslautern.",
+        "da": "Fabrikken er ikke bekræftet. Pfaff holdt til i Kaiserslautern.",
+        "sv": "Fabriken är inte bekräftad. Pfaff höll till i Kaiserslautern.",
+        "en": "The factory is not confirmed. Pfaff was based in Kaiserslautern.",
+        "de": "Das Werk ist nicht bestätigt. Pfaff hatte seinen Sitz in Kaiserslautern."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og nyttesting",
+        "da": "Ligesøm, zigzagsøm og nyttesting",
+        "sv": "Raksöm, sicksacksöm och nyttostygn",
+        "en": "Straight stitch, zigzag and utility stitches",
+        "de": "Geradstich, Zickzack und Nutzstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor med elektronisk fartsstyring",
+        "da": "Indbygget motor med elektronisk hastighedsstyring",
+        "sv": "Inbyggd motor med elektronisk hastighetsstyrning",
+        "en": "Built-in motor with electronic speed control",
+        "de": "Eingebauter Motor mit elektronischer Drehzahlregelung"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "1212 har friarm, 1211 har flat plate",
+        "da": "1212 har friarm, 1211 har flad plade",
+        "sv": "1212 har friarm, 1211 har plan bädd",
+        "en": "The 1212 has a free arm, the 1211 a flat bed",
+        "de": "Die 1212 hat einen Freiarm, die 1211 ein Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper på tvers",
+        "da": "Roterende griber på tværs",
+        "sv": "Roterande gripare på tvären",
+        "en": "Rotary hook, set crosswise",
+        "de": "Quer liegender Umlaufgreifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i spolekapsel",
+        "da": "Rund spole i spolekapsel",
+        "sv": "Rund spole i spolkapsel",
+        "en": "Round bobbin in a bobbin case",
+        "de": "Rundspule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130 R (130/705 H)",
+        "da": "130 R (130/705 H)",
+        "sv": "130 R (130/705 H)",
+        "en": "130 R (130/705 H)",
+        "de": "130 R (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Støpt lettmetall",
+        "da": "Støbt letmetal",
+        "sv": "Gjuten lättmetall",
+        "en": "Cast light metal",
+        "de": "Leichtmetallguss"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Laget for 110 V, 220 V eller begge. Sjekk merkeplaten.",
+        "da": "Lavet til 110 V, 220 V eller begge. Tjek mærkepladen.",
+        "sv": "Gjord för 110 V, 220 V eller båda. Kontrollera märkplåten.",
+        "en": "Made for 110 V, 220 V or both. Check the rating plate.",
+        "de": "Für 110 V, 220 V oder beides gebaut. Prüfe das Typenschild."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Enklere søstre til 1221 og 1222, uten mating ovenfra.",
+    "da": "Enklere søstre til 1221 og 1222, uden transport ovenfra.",
+    "sv": "Enklare systrar till 1221 och 1222, utan matning uppifrån.",
+    "en": "Simpler sisters of the 1221 and 1222, without the upper feed.",
+    "de": "Einfachere Schwestern von 1221 und 1222, ohne Obertransport."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "1211 og 1212 er bygd på samme måte som 1221 og 1222, men uten mating ovenfra.",
+          "da": "1211 og 1212 er bygget på samme måde som 1221 og 1222, men uden transport ovenfra.",
+          "sv": "1211 och 1212 är byggda på samma sätt som 1221 och 1222, men utan matning uppifrån.",
+          "en": "The 1211 and 1212 are built like the 1221 and 1222 but without the upper feed.",
+          "de": "1211 und 1212 sind wie 1221 und 1222 aufgebaut, aber ohne Obertransport."
+        },
+        "kilder": [
+          "pfaff-1222-service"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Fem nyttesting er bygd inn. 1211 veier litt over 8 kg.",
+          "da": "Fem nyttesting er bygget ind. 1211 vejer lidt over 8 kg.",
+          "sv": "Fem nyttostygn är inbyggda. 1211 väger drygt 8 kg.",
+          "en": "Five utility stitches are built in. The 1211 weighs just over 8 kg.",
+          "de": "Fünf Nutzstiche sind eingebaut. Die 1211 wiegt gut 8 kg."
+        },
+        "kilder": [
+          "pfaff-1222-service"
+        ]
+      }
+    ]
+  }
+}

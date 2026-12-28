@@ -10,7 +10,7 @@
   python3 tools/usm.py nummer                gir nye kilder et fast nummer
   python3 tools/usm.py lenker                tester lenkene (krever nett) og oppdaterer bare lenkestatus
 """
-import base64, copy, datetime, hashlib, json, os, re, sys, urllib.error, urllib.request
+import base64, copy, datetime, hashlib, json, os, re, sys, unicodedata, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -21,20 +21,22 @@ FELT = {
     "sted": {"lokaliteter": []}, "sting": {"stingtype": []}, "drivverk": {"drivverk": []}, "betjening": {"betjening": []},
     "arm": {"arm": "ukjent"}, "materiale": {"materiale": []}, "griper": {"gripertype": ""},
     "spole": {"spoleplassering": "ukjent", "spolesystem": ""}, "naal": {"naalesystem": ""}, "naalretning": {"naal_flat_side": "ukjent"},
-    "tilbehor": {"tilbehor": []}, "plattform": {"klon_av": ""},
+    "tilbehor": {"tilbehor": []}, "plattform": {"konstruksjon_fra": ""},
     "spenning": {"spenning": {"volt": None, "stromtype": "ukjent", "merkeplate": ""}},
 }
 
 
 # Hundretallet i kildenummeret viser typen. Når 100–199 er fullt, fortsetter bruksanvisninger på 1100–1199.
-GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4,
-          "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7}
+GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
+          "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
+# Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
+TEMASIDER = ("alder", "reparere", "avbetaling", "rettssaker", "zigzag", "reklame", "design", "minner", "skolen", "krig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
 
 
 class Feil(Exception):
     pass
 
-SPRAAK = ("no", "da", "sv", "en")
+SPRAAK = ("no", "da", "sv", "en", "de")
 
 
 def les(sti):
@@ -63,7 +65,8 @@ def last():
     return {
         "maskiner": [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROT / "data/maskiner").glob("*.json"))],
         "kilder": les("data/kilder.json"), "sikkerhet": les("data/sikkerhet.json"), "sjekkliste": les("data/sjekkliste.json"),
-        "raad": les("data/raad.json"), "ordliste": les("data/ordliste.json"), "merker": les("data/merker.json"),
+        "raad": les("data/raad.json"), "ordliste": les("data/ordliste.json"), "merker": les("data/merker.json"), "historie": les("data/historie.json"), "sytips": les("data/sytips.json"), # Siden om trygg bruk kan utelates der koden er åpen, til en fagperson har sjekket den.
+        **{s: les(f"data/{s}.json") for s in TEMASIDER if s != "tryggbruk" or (ROT / "data/tryggbruk.json").exists()}, "tilbehor": les("data/tilbehor.json"), "sommer": les("data/sommer.json"), "steder": les("data/steder.json"), "singer_fabrikker": les("data/singer_fabrikker.json"), "virker": les("data/virker.json"),
         "tegninger": tegninger(),
     }
 
@@ -169,7 +172,7 @@ def kontroller(d):
                 belegg(x, f"{n}.omtale.{del_}")
                 if not set(x.get("kilder", [])) <= brukt:
                     feil.append(f"{n}.omtale.{del_}: kilden må også stå ved en opplysning")
-        for i in m.get("samme_plattform_som", []) + ([m["klon_av"]] if m.get("klon_av") else []):
+        for i in m.get("samme_plattform_som", []) + ([m["konstruksjon_fra"]] if m.get("konstruksjon_fra") else []):
             if i not in ider:
                 feil.append(f"{n}: viser til ukjent maskin «{i}»")
         if m.get("aar_fra") and m.get("aar_til") and m["aar_fra"] > m["aar_til"]:
@@ -180,10 +183,13 @@ def kontroller(d):
         if k.get("ressurstype") == "forskning" and "tilgang" not in k:
             feil.append(f"kilde {k.get('id')}: forskning må si hvor mye som er lest (tilgang)")
     for merke, x in d["merker"].items():
-        for y in x["fabrikk"]:
-            belegg(y, f"merke {merke}.fabrikk")
-        if merke not in {m.get("merke") for m in d["maskiner"]}:
-            feil.append(f"merke {merke}: har ingen maskiner")
+        for del_ in ("kort", "om", "fabrikk"):
+            for y in x[del_]:
+                belegg(y, f"merke {merke}.{del_}")
+        if x["ikon"] and x["ikon"] not in {m.get("id") for m in d["maskiner"] if m.get("merke") == merke}:
+            feil.append(f"merke {merke}: ikon er ikke en av merkets maskiner")
+        if merke not in {m.get("merke") for m in d["maskiner"]} and not (x["kort"] and x["mangler"]):
+            feil.append(f"merke {merke}: har verken maskiner eller tekst og kjente modeller")
         for y in x["mangler"]:
             if not y.get("modell") or not y.get("kilder") or not set(y["kilder"]) <= set(kilder):
                 feil.append(f"merke {merke}: «{y.get('modell')}» mangler navn eller gyldig kilde")
@@ -201,13 +207,152 @@ def kontroller(d):
                     feil.append(f"tegning {i}: har innhold som ikke er tillatt")
         except ET.ParseError:
             feil.append(f"tegning {i}: er ikke gyldig SVG")
+    for navn, avsnitt in historiedeler(d["historie"]):
+        for i, x in enumerate(avsnitt):
+            belegg(x, f"historie {navn} {i + 1}")
+            if not x.get("tekst"):
+                feil.append(f"historie {navn} {i + 1}: mangler tekst")
+    feil += kontroller_tidslinje(d)
+    feil += kontroller_steder(d["steder"], kilder)
+    feil += kontroller_singer_fabrikker(d, kilder)
+    for x in sytipsliste(d["sytips"]):
+        if not x["kilder"] or not set(x["kilder"]) <= set(kilder):
+            feil.append(f"sytips «{x['tittel']['no']}»: mangler gyldig kilde")
+    for x in virkerliste(d["virker"]):
+        if not x["kilder"] or not set(x["kilder"]) <= set(kilder):
+            feil.append(f"virker «{(x.get('tittel') or x['tekst'])['no'][:40]}»: mangler gyldig kilde")
+    feil += kontroller_stikkord(les("data/stikkord.json"), kilder)
+    feil += kontroller_sommer(d, kilder)
+    for side in (s for s in TEMASIDER if s in d):
+        for y in [y for x in d[side]["deler"] for y in x["avsnitt"]]:
+            if not y["kilder"] or not set(y["kilder"]) <= set(kilder):
+                feil.append(f"{side} {y['id']}: mangler gyldig kilde")
+            if any(kilder[i].get("bok") and kilder[i]["tilgang"] == "ikke_lest" for i in y["kilder"] if i in kilder):
+                feil.append(f"{side} {y['id']}: bygger på en papirbok som ikke er lest")
+            if not set(y.get("maskiner", {}).get("ider", [])) <= {m["id"] for m in d["maskiner"]}:
+                feil.append(f"{side} {y['id']}: ukjent maskin")
+    ider = {m["id"] for m in d["maskiner"]}
+    for x in [y for z in d["alder"]["deler"] for y in z["avsnitt"]]:
+        if not x["kilder"] or not set(x["kilder"]) <= set(kilder):
+            feil.append(f"alder {x['id']}: mangler gyldig kilde")
+        if x.get("oppslag", x["kilder"][0] if x["kilder"] else "") not in x["kilder"] or x.get("maskin", next(iter(ider))) not in ider:
+            feil.append(f"alder {x['id']}: ukjent oppslag eller maskin")
+    for x in d["sytips"]["kursboker"]["liste"]:
+        if x["kilde"] not in kilder or x["gruppe"] not in d["sytips"]["kursboker"]["grupper"]:
+            feil.append(f"kursbok {x['kilde']}: ukjent kilde eller gruppe")
     for i, r in enumerate(raadliste(d["raad"])):
         belegg(r, f"råd {i + 1}")
     return feil
 
 
+TEMA = {"fabrikk", "arbeid", "teknikk", "strom", "krig", "japan"}
+
+
+def merke_id(merke):
+    """Samme adresse som merkeId i web/app.js."""
+    x = "".join(c for c in unicodedata.normalize("NFD", merke.lower().replace("ł", "l")) if not unicodedata.combining(c))
+    return "merke-" + re.sub(r"[^a-z0-9]+", "-", x).strip("-")
+
+
+def tidslinjemaal(d):
+    """Stedene i verktøyet en hendelse kan lenke til."""
+    return ({"maskin-" + str(m.get("id")) for m in d["maskiner"]} | {merke_id(str(m.get("merke"))) for m in d["maskiner"]}
+            | {"historie-" + x["id"] for x in d["historie"]["deler"]} | {"zigzag"})
+
+
+def kontroller_tidslinje(d):
+    feil, maal, merker = [], tidslinjemaal(d), {m.get("merke") for m in d["maskiner"]}
+    for x in d["historie"]["tidslinje"]:
+        n = f"tidslinje {x['aar']} «{x['tekst']['no'][:40]}»"
+        if not re.fullmatch(r"\d{4}", x["aar"]):
+            feil.append(f"{n}: året må være fire sifre")
+        if x["til"] not in maal:
+            feil.append(f"{n}: lenker til ukjent sted «{x['til']}»")
+        if not x["tema"] or not set(x["tema"]) <= TEMA or not set(x["merker"]) <= merker:
+            feil.append(f"{n}: ukjent tema eller merke")
+    for x in d["historie"]["deler"]:
+        for i, a in enumerate(x["avsnitt"]):
+            feil += [f"historie {x['id']} {i + 1}: lenker til ukjent sted «{r}»" for r in a.get("til", []) if r not in maal]
+    return feil
+
+
+def kontroller_steder(s, kilder):
+    """Hvert sted på kartet må ha navn, gyldig posisjon og bare kilder som finnes. Er alle kildene tatt ut, står stedet igjen for historien og modellene."""
+    feil, sett = [], set()
+    if not re.fullmatch(r"[Mlz0-9 -]+", s["kart"]["land"]):
+        feil.append("steder: kartet har ugyldige tegn")
+    for p in s["steder"]:
+        if p["id"] in sett or not re.fullmatch(r"[a-z0-9-]+", p["id"]):
+            feil.append(f"sted {p['id']}: id-en er ugyldig eller brukt to ganger")
+        sett.add(p["id"])
+        if p["type"] not in ("by", "region", "land") or not (-57 <= p["lat"] <= 80 and -180 <= p["lon"] <= 180):
+            feil.append(f"sted {p['id']}: ugyldig type eller posisjon")
+        ukjent = [i for i in p["kilder"] if i not in kilder]
+        if ukjent:
+            feil.append(f"sted {p['id']}: ukjent kilde {', '.join(ukjent)}")
+    return feil
+
+
+def kontroller_singer_fabrikker(d, kilder):
+    """Hver fabrikk må ha kjent type, gyldig posisjon, år i rekkefølge og kilder som finnes. Mangler åpningsår eller sluttår, står feltet tomt (null), og «sist» er det siste året vi har funnet."""
+    feil, sett, steder = [], set(), {p["id"] for p in d["steder"]["steder"]}
+    for p in d["singer_fabrikker"]:
+        n = f"Singer-fabrikk {p['id']}"
+        if p["id"] in sett or not re.fullmatch(r"[a-z0-9-]+", p["id"]):
+            feil.append(f"{n}: id-en er ugyldig eller brukt to ganger")
+        sett.add(p["id"])
+        if p["type"] not in ("egen", "samarbeid", "tapt") or ("tapt" in p) != (p["type"] == "tapt"):
+            feil.append(f"{n}: ukjent type, eller tapsår som ikke passer til typen")
+        if not (-57 <= p["lat"] <= 80 and -180 <= p["lon"] <= 180) or p["sted"] not in steder:
+            feil.append(f"{n}: ugyldig posisjon eller ukjent sted")
+        aar = [x for x in (p["fra"], p.get("tapt"), p["til"]) if x is not None]
+        if aar != sorted(aar) or not isinstance(p["sist"], int) or p["sist"] < 1945 or (p["til"] is not None and p["sist"] != p["til"]):
+            feil.append(f"{n}: årene henger ikke sammen")
+        for y in p["avsnitt"]:
+            ukjent = [i for i in y["kilder"] if i not in kilder]
+            if ukjent or not y["kilder"] or not y["tekst"]:
+                feil.append(f"{n}: mangler tekst eller gyldig kilde {', '.join(ukjent)}")
+    return feil
+
+
+def kontroller_sommer(d, kilder):
+    """Sidene om tilbehør og sømmer: gyldige kilder, lenker som finnes, og tegninger uten kode."""
+    feil, t, s = [], d["tilbehor"], d["sommer"]
+    alle = [("tilbehor", y) for x in t["deler"] for y in x["avsnitt"]] + [("sommer", y) for x in s["grupper"] for y in x["sommer"]]
+    alle += [(side, y) for side in TEMASIDER if side in d for x in d[side]["deler"] for y in x["avsnitt"] if "figur" in y or "lenker" in y]
+    maal = {(a, y["id"]) for a, y in alle} | {("ordliste", x["id"]) for x in d["ordliste"]} | {("maskin", m.get("id")) for m in d["maskiner"]}
+    for side, y in alle:
+        n = f"{side} {y['id']}"
+        if not y["kilder"] or not set(y["kilder"]) <= set(kilder):
+            feil.append(f"{n}: mangler gyldig kilde")
+        feil += [f"{n}: lenker til ukjent sted {x['side']}-{x['id']}" for x in y["lenker"] if x["side"] not in ("sytips", "virker", *TEMASIDER) and (x["side"], x["id"]) not in maal]
+        if "figur" in y:
+            for e in ET.fromstring(y["figur"]).iter():
+                if e.tag.split("}")[-1] not in ("svg", "g", "path", "rect", "circle", "ellipse", "line", "text") or any(a.lower().startswith("on") or "href" in a or a == "style" for a in e.attrib):
+                    feil.append(f"{n}: tegningen har innhold som ikke er tillatt")
+    for b, x in [(b, x) for b in (t["litteratur"], d["monstre"]["litteratur"], d["syom"]["litteratur"]) for x in b["liste"]]:
+        if x["kilde"] not in kilder or x["gruppe"] not in b["grupper"]:
+            feil.append(f"litteratur {x['kilde']}: ukjent kilde eller gruppe")
+    return feil
+
+
+def sytipsliste(s):
+    """Alle tips og øvelser på sytipssiden."""
+    return [y for x in s["deler"] for y in x["avsnitt"]] + s["ovelser"]["liste"]
+
+
+def virkerliste(v):
+    """Alle steg, avsnitt og typer på siden «Slik virker symaskinen»."""
+    return v["steg"] + [y for x in v["deler"] for y in x["avsnitt"] + x.get("typer", [])]
+
+
+def historiedeler(h):
+    """Tidslinjen og hver del av historiesiden, som (navn, avsnitt)."""
+    return [("tidslinje", h["tidslinje"])] + [(x["id"], x["avsnitt"]) for x in h["deler"]]
+
+
 def mangler_sprak(x, sti=""):
-    """Finner tekster som ikke står på alle fire språk."""
+    """Finner tekster som ikke står på alle fem språk."""
     if isinstance(x, dict) and "no" in x and "en" in x:
         fylt = [bool(x.get(k)) for k in SPRAAK]
         return [f"{sti}: teksten mangler på et av språkene"] if any(fylt) and not all(fylt) else []
@@ -247,9 +392,164 @@ def kontroller_salg(s, maskiner):
     return feil
 
 
+def kontroller_grupper(grupper, maskiner):
+    """Lenker til grupper: https, kjent merke og maskin, og ingen medlemstall eller navn på personer."""
+    feil, merker, ider = [], {m.get("merke") for m in maskiner}, {m.get("id") for m in maskiner}
+    lov = {"id", "navn", "url", "plattform", "spraak", "merker", "maskiner", "status", "innmelding", "om"}
+    for g in grupper:
+        if not re.match(r"https://[^\s/]+/", g["url"]) or set(g) - lov or g["status"] not in ("aapnet", "innlogging", "ikke_aapnet") or g["innmelding"] not in ("", "soknad", "aapen"):
+            feil.append(f"grupper: {g['id']} har ugyldig lenke, status eller felt")
+        feil += [f"grupper: {g['id']} viser til ukjent «{x}»" for x in g["merker"] + g["maskiner"] if x not in merker | ider]
+    return feil
+
+
+def kontroller_museer(m):
+    """Museumslenkene må være https, søkene må ha plass til søkeordet, og vi sier fra om søket er prøvd."""
+    feil = []
+    for x in m["sok"]:
+        if not re.fullmatch(r"https://[a-z0-9.-]+/[^\s{}]*\{q\}[^\s{}]*", x["url"]) or x["mellomrom"] not in ("+", "%20") or x["status"] not in ("provd", "ikke_provd"):
+            feil.append(f"museer: søket hos {x['navn']} er ugyldig")
+    feil += [f"museer: lenken til {x['navn']} er ugyldig" for x in m["besok"] if not re.match(r"https://[^\s/]+/", x["url"])]
+    return feil
+
+
+def kontroller_aviser(a):
+    """Avislenkene må være https, og hvert arkiv må ha søkeord på sitt eget språk og et kjent svar på om det er åpent."""
+    feil = []
+    for x in a["sok"]:
+        if not re.fullmatch(r"https://[a-z0-9.-]+/[^\s{}]*\{q\}[^\s{}]*", x["url"]) or x["mellomrom"] not in ("+", "%20") or x["status"] not in ("provd", "ikke_provd") or x["adgang"] not in ("fri", "delvis", "konto", "ukjent"):
+            feil.append(f"aviser: søket hos {x['navn']} er ugyldig")
+        feil += [f"aviser: temaet {t['id']} mangler søkeord på {x['sprak']}" for t in a["tema"] if not t["ord"].get(x["sprak"])]
+    return feil
+
+
+# ---------- stikkord ----------
+AAR = r"(1[789]\d\d)(?![\d.]\d|\d|-tallet| (?:ansatte|arbeidere|sting|maskiner|kroner|patenter|gjenstander|kvinner|kilder|mark|pund|dollar|personer|andre)\b)"
+
+
+def stikkordtekst(k):
+    """Tittel og omtale på norsk. Setninger som bare sier hva som mangler eller ikke er lest, er tatt bort."""
+    s = k.get("sammendrag") or {}
+    tekst = [k["hva_kilden_skrev"]["no"]] + [x["no"] for x in s.get("avsnitt", [])] + ([s["tittel"]["no"]] if s else [])
+    setninger = [x for t in tekst for x in re.split(r"(?<=[.!?]) (?=[A-ZÆØÅ])", t)
+                 if not re.search(r"\bKI\b|\b(ikke|ingen|bare|uten)\b[^.]*\b(nevnt|oppgi\w*|lest|omtal\w*|gjennomgått|undersøkt|sagt|sier|leses|vises)\b|mangler\b|Lenken |Siden er ", x)]
+    return k["tittel"] + ". " + " ".join(setninger)
+
+
+def aarstiaar(tekst):
+    """Tiårene fra 1790 til 1979 som er nevnt, også tiårene mellom to årstall i «1940–1952» og «fra 1940 til 1952»."""
+    ut = {int(a) // 10 * 10 for a in re.findall(r"(?<![\d.,:-])" + AAR, tekst) if 1790 <= int(a) < 1980}
+    for a, b in re.findall(r"(?<![\d.,:-])(1[789]\d\d)(?:-årene)?(?:[–-]| (?:til|to|og til)(?: omtrent)? )(\d{4}|\d{2})(?!\d)", tekst):
+        b = int(b) if len(b) == 4 else int(a[:2] + b)
+        if 1790 <= int(a) <= b <= 2030:
+            ut |= {n for n in range(int(a) // 10 * 10, min(b, 1979) + 1, 10)}
+    return sorted(ut)
+
+
+def stikkord(d):
+    """Setter stikkord på hver kilde ut fra reglene i data/stikkord.json. Alt regnes ut på nytt ved hver bygging, så nye kilder kommer med av seg selv.
+
+    Returnerer (grupper med navn til visning, {kilde-id: [stikkord-id]}).
+    """
+    r, ui = les("data/stikkord.json"), les("web/ui.json")
+    plass = {"no": 0, "en": 1, "da": 2, "sv": 3, "de": 4}
+    likt = lambda n: {s: n for s in SPRAAK}
+    fra_ui = lambda k: {s: ui[k][plass[s]] for s in SPRAAK}
+    treff = {k["id"]: set() for k in d["kilder"]}
+    tekst = {k["id"]: stikkordtekst(k) for k in d["kilder"]}
+    navn = {g: {} for g in ("merke", "land", "sted", "tid", "type", "spraak")}
+
+    def sett(gruppe, id_, visning, kilder):
+        navn[gruppe][f"{gruppe}-{id_}"] = visning
+        for i in kilder:
+            if i in treff:
+                treff[i].add(f"{gruppe}-{id_}")
+
+    # Merker: navnet i tittel eller omtale, eller kilden er brukt om høyst tre merker.
+    brukt = {}
+    for m in d["maskiner"]:
+        for i in {i for b in m["belegg"].values() for i in b["kilder"]}:
+            brukt.setdefault(i, set()).add(m["merke"])
+    for x, m in d["merker"].items():
+        for i in {i for del_ in ("kort", "om", "fabrikk") for y in m[del_] for i in y["kilder"]}:
+            brukt.setdefault(i, set()).add(x)
+    merker = {x: r["merkeregler"].get(x, re.escape(x)) for x in {*d["merker"], *(m["merke"] for m in d["maskiner"])} - {"Flere merker", "Anker-Phoenix"}}
+    merker.update({x["navn"]: x.get("finn", re.escape(x["navn"])) for x in r["merker"]})
+    for x, regel in merker.items():
+        finn = re.compile(rf"(?<!\w)(?:{regel})(?:s?(?!\w)|(?<=\W))")
+        sett("merke", merke_id(x)[6:], likt(x), {i for i, t in tekst.items() if finn.search(t)} | {i for i, m in brukt.items() if x in m and len(m) <= 3})
+
+    # Steder fra kartet, og landene de ligger i. Er landet ukjent, står stedet bare som sted.
+    land = {x["navn"]["no"]: {"navn": x["navn"], "kilder": {i for i, t in tekst.items() if re.search(rf"(?<!\w)(?:{x['finn']})s?(?!\w)", t)}} for x in r["land"]}
+    for p in d["steder"]["steder"]:
+        kilder = set(p["kilder"]) | {i for i, t in tekst.items() if p["type"] == "by" and any(re.search(rf"(?<!\w){re.escape(o)}s?(?!\w)", t) for o in p["ord"])}
+        if p["type"] != "land":
+            sett("sted", p["id"], p["navn"], kilder)
+        l = p["land"] or (p["navn"] if p["type"] == "land" else None)
+        if l:
+            n = r["slaa_sammen"].get(l["no"], l["no"])
+            land.setdefault(n, {"navn": l, "kilder": set()})["kilder"] |= kilder
+    for n, x in land.items():
+        sett("land", merke_id(n)[6:], x["navn"], x["kilder"])
+
+    for i, t in tekst.items():
+        for a in aarstiaar(t):
+            sett("tid", a, {s: v.replace("{n}", str(a)) for s, v in fra_ui("tl_tiaar").items()}, [i])
+    for k in d["kilder"]:
+        sett("type", k["ressurstype"], fra_ui("ty_" + k["ressurstype"]), [k["id"]])
+        for s in k["originalsprak"].split(", "):
+            sett("spraak", s, fra_ui("spr_" + s), [k["id"]])
+
+    grupper = []
+    for g in r["grupper"]:
+        for o in g["ord"]:
+            finn = re.compile(o["finn"])
+            for i, t in tekst.items():
+                if any(not re.search(r"\b(ikke|ingen|uten|aldri|verken)( \w+)?( \w+)? $", t[:x.start()].lower()) for x in finn.finditer(t.lower())):
+                    treff[i].add(o["id"])
+        grupper.append({"id": g["id"], "tittel": g["tittel"], "ord": [{"id": o["id"], "navn": o["navn"]} for o in g["ord"]]})
+    for i, l in r["legg_til"].items():
+        treff.get(i, set()).update(l)
+    for i, l in r["fjern"].items():
+        treff.get(i, set()).difference_update(l)
+    grupper = [{"id": g, "tittel": fra_ui("sg_" + g), "ord": [{"id": i, "navn": n} for i, n in navn[g].items()]} for g in ("merke",)] + grupper + [
+        {"id": g, "tittel": fra_ui("sg_" + g), "ord": [{"id": i, "navn": n} for i, n in sorted(navn[g].items())]} for g in ("land", "sted", "tid", "type", "spraak")]
+    i_bruk = set().union(*treff.values()) if treff else set()
+    for g in grupper:
+        g["ord"] = [o for o in g["ord"] if o["id"] in i_bruk]
+    rekkefolge = {o["id"]: n for n, o in enumerate(o for g in grupper for o in g["ord"])}
+    return [g for g in grupper if g["ord"]], {i: sorted(l, key=rekkefolge.get) for i, l in treff.items()}
+
+
+def uten_emneord(d):
+    """Kilder som bare har stikkord for merke, sted, tid, type eller språk. De trenger en ny regel eller en linje i «legg_til»."""
+    emner = {o["id"] for g in les("data/stikkord.json")["grupper"] for o in g["ord"]}
+    return [i for i, l in stikkord(d)[1].items() if not emner & set(l)]
+
+
+def kontroller_stikkord(r, kilder):
+    feil, sett_ = [], set()
+    for g in r["grupper"]:
+        for o in g["ord"]:
+            if o["id"] in sett_ or not re.fullmatch(r"[a-z0-9]+", o["id"]):
+                feil.append(f"stikkord {o['id']}: id-en er ugyldig eller brukt to ganger")
+            sett_.add(o["id"])
+            try:
+                re.compile(o["finn"])
+            except re.error as e:
+                feil.append(f"stikkord {o['id']}: ugyldig regel ({e})")
+    for felt in ("legg_til", "fjern"):
+        for i, l in r[felt].items():
+            ukjent = [x for x in l if x not in sett_ and "-" not in x]
+            if ukjent:
+                feil.append(f"stikkord {felt} {i}: ukjent stikkord {', '.join(ukjent)}")
+    return feil
+
+
 def krev_gyldig(d):
-    salg = les("data/salg.json")
-    feil = kontroller(d) + mangler_sprak(d) + mangler_sprak(salg, "salg") + kontroller_salg(salg, d["maskiner"]) + kontroller_innsending(les("data/innsending.json"))
+    salg, grupper, museer = les("data/salg.json"), les("data/grupper.json"), les("data/museer.json")
+    aviser = les("data/aviser.json")
+    feil = kontroller_grupper(grupper, d["maskiner"]) + mangler_sprak(grupper, "grupper") + kontroller(d) + mangler_sprak(d) + mangler_sprak(salg, "salg") + kontroller_salg(salg, d["maskiner"]) + kontroller_innsending(les("data/innsending.json")) + mangler_sprak(museer, "museer") + kontroller_museer(museer) + mangler_sprak({"tema": [x["navn"] for x in aviser["tema"]], "sok": aviser["sok"]}, "aviser") + kontroller_aviser(aviser)
     if feil:
         raise Feil("Data har feil:\n  " + "\n  ".join(feil))
 
@@ -280,7 +580,7 @@ def bare_godkjent(d):
             if k not in m["belegg"]:
                 m.update(copy.deepcopy(tom))
         if len(m["belegg"]) != antall:
-            m.update(kjennetegn={"no": "", "da": "", "sv": "", "en": ""}, undermerker=[], samme_plattform_som=[])
+            m.update(kjennetegn={"no": "", "da": "", "sv": "", "en": "", "de": ""}, undermerker=[], samme_plattform_som=[])
         m["omtale"] = {k: [x for x in v if set(x["kilder"]) <= god] for k, v in m["omtale"].items()}
         m["produksjonstall"] = [x for x in m["produksjonstall"] if set(x["kilder"]) & god]
         m["prisutvikling"] = [x for x in m["prisutvikling"] if set(x["kilder"]) & god]
@@ -291,12 +591,50 @@ def bare_godkjent(d):
         d["tegninger"] = {k: {i: x for i, x in v.items() if i in igjen} for k, v in d["tegninger"].items()}
     for m in ut:
         m["samme_plattform_som"] = [i for i in m["samme_plattform_som"] if i in igjen]
-        m["klon_av"] = m["klon_av"] if m["klon_av"] in igjen else ""
+        m["konstruksjon_fra"] = m["konstruksjon_fra"] if m["konstruksjon_fra"] in igjen else ""
     for x in d["merker"].values():
-        x["fabrikk"] = [y for y in x["fabrikk"] if set(y["kilder"]) <= god]
+        for del_ in ("kort", "om", "fabrikk"):
+            x[del_] = [y for y in x[del_] if set(y["kilder"]) <= god]
         for y in x["mangler"]:
             y["kilder"] = [i for i in y["kilder"] if i in god]
         x["mangler"] = [y for y in x["mangler"] if y["kilder"]]
+    hist = d["historie"]
+    hist["tidslinje"] = [x for x in hist["tidslinje"] if set(x["kilder"]) <= god]
+    for x in hist["deler"]:
+        x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
+    hist["deler"] = [x for x in hist["deler"] if x["avsnitt"]]
+    for p in d["steder"]["steder"]:
+        p["kilder"] = [i for i in p["kilder"] if i in god]
+    # Første avsnitt bærer årstallene. Uten det vises ikke fabrikken.
+    d["singer_fabrikker"] = [x for x in d["singer_fabrikker"] if set(x["avsnitt"][0]["kilder"]) <= god]
+    for x in d["singer_fabrikker"]:
+        x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
+    if "tryggbruk" in d and not trygg_bruk_sjekket():
+        d = uten_trygg_bruk(d)
+    for side in (s for s in TEMASIDER if s in d):
+        for x in d[side]["deler"]:
+            x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
+        d[side]["deler"] = [x for x in d[side]["deler"] if x["avsnitt"]]
+    for x in d["tilbehor"]["deler"]:
+        x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
+    for side in ("tilbehor", "monstre", "syom"):
+        d[side]["litteratur"]["liste"] = [y for y in d[side]["litteratur"]["liste"] if y["kilde"] in god]
+    for x in d["sommer"]["grupper"]:
+        x["sommer"] = [y for y in x["sommer"] if set(y["kilder"]) <= god]
+    s = d["sytips"]
+    for x in s["deler"]:
+        x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
+    s["deler"] = [x for x in s["deler"] if x["avsnitt"]]
+    s["ovelser"]["liste"] = [y for y in s["ovelser"]["liste"] if set(y["kilder"]) <= god]
+    s["kursboker"]["liste"] = [y for y in s["kursboker"]["liste"] if y["kilde"] in god]
+    v = d["virker"]
+    if not all(set(x["kilder"]) <= god for x in v["steg"]):
+        v["steg"] = []  # stinget vises bare når hele rekken er godkjent
+    for x in v["deler"]:
+        x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
+        if "typer" in x:
+            x["typer"] = [y for y in x["typer"] if set(y["kilder"]) <= god]
+    v["deler"] = [x for x in v["deler"] if x["avsnitt"]]
     r = d["raad"]
     r["start"] = [x for x in r["start"] if silt(x)]
     r["feil"] = [x for x in r["feil"] if silt(x)]
@@ -306,6 +644,23 @@ def bare_godkjent(d):
     for k in d["kilder"]:
         for felt in ("avvist_grunn", "registrert_av", "registrert_dato"):
             k.pop(felt, None)
+    return d
+
+
+def trygg_bruk_sjekket():
+    x = les("data/publisering.json").get("trygg_bruk_sjekket", {})
+    return bool(x.get("ok") and x.get("navn") and x.get("dato"))
+
+
+def uten_trygg_bruk(d):
+    """Returnerer en kopi uten siden om trygg bruk og uten kildene som bare den bruker."""
+    d = copy.deepcopy(d)
+    side = d.pop("tryggbruk", {"deler": []})
+    resten = json.dumps({k: v for k, v in d.items() if k not in ("kilder", "steder")}, ensure_ascii=False)
+    bort = {i for x in side["deler"] for y in x["avsnitt"] for i in y["kilder"] if f'"{i}"' not in resten}
+    d["kilder"] = [k for k in d["kilder"] if k["id"] not in bort]
+    for p in d["steder"]["steder"]:
+        p["kilder"] = [i for i in p["kilder"] if i not in bort]
     return d
 
 
@@ -326,8 +681,10 @@ def html(d, utgave, csp=True):
     if utgave == "utkast":
         ui.update(les("web/utkast.json")["ui"])
         ui = {k: v for k, v in ui.items() if not re.match(r"(stopp_|trygg|r_|har_motor|salg_trygg|m_trygg)", k)}
-    d = dict(d, ui=ui, ord=les("web/ord.json"), salg=les("data/salg.json"), innsending=les("data/innsending.json"), utgave=utgave, bygd=datetime.date.today().isoformat(), versjon=(ROT / "VERSION").read_text().strip(),
+    d = dict(d, ui=ui, ord=les("web/ord.json"), salg=les("data/salg.json"), grupper=les("data/grupper.json"), museer=les("data/museer.json"), aviser=les("data/aviser.json"), innsending=les("data/innsending.json"), utgave=utgave, bygd=datetime.date.today().isoformat(), versjon=(ROT / "VERSION").read_text().strip(),
              kontakt=les("data/publisering.json")["kontaktadresse"])
+    grupper, per = stikkord(d)
+    d.update(stikkord=grupper, kilder=[dict(k, stikkord=per[k["id"]]) for k in d["kilder"]])
     # «<» kodes, så tekst i dataene aldri kan avslutte script-elementet.
     data = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
     sha = lambda s: "'sha256-" + base64.b64encode(hashlib.sha256(s.encode("utf-8")).digest()).decode() + "'"
@@ -335,6 +692,15 @@ def html(d, utgave, csp=True):
     meta = f'<meta http-equiv="Content-Security-Policy" content="{regel}">' if csp else ""
     ut = {"CSP": meta, "CSS": css, "JS": js, "DATA": data}
     return re.sub(r"\{\{(CSP|CSS|JS|DATA)\}\}", lambda m: ut[m.group(1)], mal)
+
+
+def kontroller_alt():
+    d = last()
+    krev_gyldig(d)
+    print("Alt er gyldig.")
+    uten = [k for k in uten_emneord(d) if next(x for x in d["kilder"] if x["id"] == k)["status"] != "rejected"]
+    if uten:
+        print(f"Varsel: {len(uten)} kilder har ikke noe emneord. Se «Stikkord» i README.\n  " + "\n  ".join(uten))
 
 
 def redaktor():
@@ -350,6 +716,11 @@ def utkast():
     krev_gyldig(d)
     if any(k["status"] == "rejected" for k in d["kilder"]):
         raise Feil("Utkastet ble ikke bygd: data/kilder.json har avviste kilder. De skal bare ligge i den private listen.")
+    if not trygg_bruk_sjekket():
+        d = uten_trygg_bruk(d)
+    for k in d["kilder"]:
+        if k["status"] == "on_hold":  # «på vent» er bare for redaktøren
+            k.update(status="unchecked", kontrollert_av="", kontrollert_dato="")
     skriv("docs/index.html", html(uten_stromraad(d), "utkast"))
     skriv("docs/.nojekyll", "")
     print(f"Bygde docs/index.html med {len(d['maskiner'])} maskiner.")
@@ -361,7 +732,8 @@ def offentlig():
     p, mangler = les("data/publisering.json"), []
     for k, tekst in (("elektrofaglig_godkjent", "sikkerhetstekstene er ikke godkjent av en elektrofaglig person"),
                      ("dsb_avklart", "DSBs krav er ikke avklart"), ("oversettelse_en_kontrollert", "engelsk sikkerhetstekst er ikke kontrollert"),
-                     ("oversettelse_da_kontrollert", "dansk sikkerhetstekst er ikke kontrollert"), ("oversettelse_sv_kontrollert", "svensk sikkerhetstekst er ikke kontrollert")):
+                     ("oversettelse_da_kontrollert", "dansk sikkerhetstekst er ikke kontrollert"), ("oversettelse_sv_kontrollert", "svensk sikkerhetstekst er ikke kontrollert"),
+                     ("oversettelse_de_kontrollert", "tysk sikkerhetstekst er ikke kontrollert")):
         if not (p[k]["ok"] and p[k]["navn"] and p[k]["dato"]):
             mangler.append(tekst)
     if not p["kontaktadresse"]:
@@ -424,7 +796,7 @@ def notat(m, d):
     l += ["", "## Opplysninger", ""]
     for k, b in m["belegg"].items():
         l.append(f"- **{navn['f_' + k][0]}:** {b['tekst']['no']} ({', '.join(str(n) for n in sorted(kilder[i]['nr'] for i in b['kilder'])) or 'mangler kilde'})" + (f". {b['merknad']['no']}" if b.get("merknad") else ""))
-    koblet = m["samme_plattform_som"] + ([m["klon_av"]] if m["klon_av"] else [])
+    koblet = m["samme_plattform_som"] + ([m["konstruksjon_fra"]] if m["konstruksjon_fra"] else [])
     if koblet:
         l += ["", "## Beslektede maskiner", ""] + [f"- [[{i}]]" for i in koblet]
     l += ["", "## Ansvar", "", d["sikkerhet"]["ansvar"]["no"], ""]
@@ -448,6 +820,8 @@ def nummer():
     kilder = les("data/kilder.json")
     for i, k in enumerate(kilder):
         if "nr" not in k:
+            if k.get("tilgang", "ikke_notert") == "ikke_notert":
+                raise Feil(f"{k['id']}: nye kilder må si hvor mye som er lest (tilgang)")
             g = GRUPPE[k["ressurstype"]]
             nr = neste_nummer(g, [x["nr"] for x in kilder if "nr" in x])
             kilder[i] = {"id": k["id"], "nr": nr, **k}
@@ -478,7 +852,7 @@ def lenker():
 
 
 def main(arg):
-    kommandoer = {"kontroller": lambda: (krev_gyldig(last()), print("Alt er gyldig.")), "redaktor": redaktor, "utkast": utkast, "offentlig": offentlig, "notater": notater, "nummer": nummer, "lenker": lenker}
+    kommandoer = {"kontroller": kontroller_alt, "redaktor": redaktor, "utkast": utkast, "offentlig": offentlig, "notater": notater, "nummer": nummer, "lenker": lenker}
     try:
         if len(arg) == 2 and arg[0] == "avgjorelser":
             avgjorelser(arg[1])

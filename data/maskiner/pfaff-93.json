@@ -21,7 +21,7 @@
     }
   ],
   "samme_plattform_som": [],
-  "klon_av": "",
+  "konstruksjon_fra": "",
   "produksjonstall": [],
   "prisutvikling": [],
   "stingtype": [
@@ -51,7 +51,8 @@
         "no": "Årstallet er ikke bekreftet",
         "da": "Årstallet er ikke bekræftet",
         "sv": "Årtalet är inte bekräftat",
-        "en": "The year is not confirmed"
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -61,7 +62,8 @@
         "no": "Karlsruhe-Durlach, Tyskland",
         "da": "Karlsruhe-Durlach, Tyskland",
         "sv": "Karlsruhe-Durlach, Tyskland",
-        "en": "Karlsruhe-Durlach, Germany"
+        "en": "Karlsruhe-Durlach, Germany",
+        "de": "Karlsruhe-Durlach, Deutschland"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -74,7 +76,8 @@
         "no": "Rettsøm, zigzagsøm og strekksting",
         "da": "Ligesøm, zigzagsøm og stræksting",
         "sv": "Raksöm, sicksacksöm och stretchstygn",
-        "en": "Straight, zigzag and stretch stitches"
+        "en": "Straight, zigzag and stretch stitches",
+        "de": "Geradstich, Zickzack und Stretchstiche"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -86,7 +89,8 @@
         "no": "Elektrisk motor",
         "da": "Elektrisk motor",
         "sv": "Elektrisk motor",
-        "en": "Electric motor"
+        "en": "Electric motor",
+        "de": "Elektromotor"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -96,7 +100,8 @@
         "no": "Hvor motoren sitter, er ikke bekreftet.",
         "da": "Hvor motoren sidder, er ikke bekræftet.",
         "sv": "Var motorn sitter är inte bekräftat.",
-        "en": "Where the motor sits is not confirmed."
+        "en": "Where the motor sits is not confirmed.",
+        "de": "Wo der Motor sitzt, ist nicht bestätigt."
       }
     },
     "betjening": {
@@ -104,7 +109,8 @@
         "no": "Fotpedal",
         "da": "Fodpedal",
         "sv": "Fotpedal",
-        "en": "Foot control"
+        "en": "Foot control",
+        "de": "Fußanlasser"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -116,7 +122,8 @@
         "no": "Friarm",
         "da": "Friarm",
         "sv": "Friarm",
-        "en": "Free arm"
+        "en": "Free arm",
+        "de": "Freiarm"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -128,7 +135,8 @@
         "no": "Roterende griper",
         "da": "Roterende griber",
         "sv": "Roterande gripare",
-        "en": "Rotary hook"
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -140,7 +148,8 @@
         "no": "Spole i løst spolehus",
         "da": "Spole i løs spolekapsel",
         "sv": "Spole i lös spolkapsel",
-        "en": "Bobbin in a removable case"
+        "en": "Bobbin in a removable case",
+        "de": "Spule in loser Spulenkapsel"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -152,7 +161,8 @@
         "no": "System 130 (130/705 H)",
         "da": "System 130 (130/705 H)",
         "sv": "System 130 (130/705 H)",
-        "en": "System 130 (130/705 H)"
+        "en": "System 130 (130/705 H)",
+        "de": "System 130 (130/705 H)"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -164,7 +174,8 @@
         "no": "Flat side bakover, lang rille mot deg",
         "da": "Flad side bagud, lang rille mod dig",
         "sv": "Platt sida bakåt, lång ränna mot dig",
-        "en": "Flat side to the back, long groove towards you"
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -176,7 +187,8 @@
         "no": "Sammenlign voltallet på maskinens merkeplate med strømnettet",
         "da": "Sammenlign spændingen på maskinens mærkeplade med elnettet",
         "sv": "Jämför spänningen på maskinens märkplåt med elnätet",
-        "en": "Compare the voltage on the machine's plate with the mains"
+        "en": "Compare the voltage on the machine's plate with the mains",
+        "de": "Vergleiche die Spannung auf dem Typenschild mit dem Stromnetz"
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -186,7 +198,8 @@
     "no": "Friarmsmaskin med nyttesting og strekksting.",
     "da": "Friarmsmaskine med nyttesting og stræksting.",
     "sv": "Friarmsmaskin med nyttostygn och stretchstygn.",
-    "en": "Free-arm machine with utility and stretch stitches."
+    "en": "Free-arm machine with utility and stretch stitches.",
+    "de": "Freiarmmaschine mit Nutzstichen und Stretchstichen."
   },
   "omtale": {
     "historie": [
@@ -195,7 +208,8 @@
           "no": "Pfaff 93 er knyttet til fabrikken i Karlsruhe-Durlach, der Gritzner-Kayser holdt til.",
           "da": "Pfaff 93 er knyttet til fabrikken i Karlsruhe-Durlach, hvor Gritzner-Kayser holdt til.",
           "sv": "Pfaff 93 är knuten till fabriken i Karlsruhe-Durlach, där Gritzner-Kayser höll till.",
-          "en": "The Pfaff 93 is linked to the works in Karlsruhe-Durlach, the home of Gritzner-Kayser."
+          "en": "The Pfaff 93 is linked to the works in Karlsruhe-Durlach, the home of Gritzner-Kayser.",
+          "de": "Die Pfaff 93 wird mit dem Werk in Karlsruhe-Durlach verbunden, wo Gritzner-Kayser saß."
         },
         "kilder": [
           "pfaff-93-manual-de",
@@ -209,7 +223,8 @@
           "no": "Friarmen er særlig nyttig når du skal stoppe hull i smale, rørformede plagg. Griperen tåler over 1200 sting i minuttet.",
           "da": "Friarmen er særlig nyttig, når du skal stoppe huller i smalle, rørformede stykker tøj. Griberen tåler over 1200 sting i minuttet.",
           "sv": "Friarmen är särskilt användbar när du ska stoppa hål i smala, rörformade plagg. Griparen tål över 1200 stygn i minuten.",
-          "en": "The free arm is especially useful for darning narrow, tubular garments. The hook copes with over 1200 stitches a minute."
+          "en": "The free arm is especially useful for darning narrow, tubular garments. The hook copes with over 1200 stitches a minute.",
+          "de": "Der Freiarm hilft besonders beim Stopfen von Löchern in schmalen, röhrenförmigen Kleidungsstücken. Der Greifer verträgt über 1200 Stiche pro Minute."
         },
         "kilder": [
           "pfaff-93-manual-de"
