@@ -198,34 +198,6 @@
      ]
     },
     {
-     "id": "singer-206-usa",
-     "ar": "1951",
-     "land": "US",
-     "tittel": {
-      "no": "Sent til USA",
-      "da": "Sent til USA",
-      "sv": "Sent till USA",
-      "en": "Late to the USA",
-      "de": "Spät in den USA"
-     },
-     "tekst": {
-      "no": "I rettssaken om patentene ble det oppgitt at 206 ble laget i Tyskland alt fra omtrent 1934. I USA begynte Singer å selge den først i 1951.",
-      "da": "I retssagen om patenterne blev det oplyst, at 206 blev lavet i Tyskland allerede fra omkring 1934. I USA begyndte Singer først at sælge den i 1951.",
-      "sv": "I rättegången om patenten uppgavs att 206 tillverkades i Tyskland redan från omkring 1934. I USA började Singer sälja den först 1951.",
-      "en": "The court case about the patents stated that the 206 was made in Germany from as early as about 1934. Singer did not start selling it in the USA until 1951.",
-      "de": "Im Prozess um die Patente hieß es, die 206 sei schon ab etwa 1934 in Deutschland gebaut worden. In den USA verkaufte Singer sie erst ab 1951."
-     },
-     "kilder": [
-      "us-v-singer-sdny-1962"
-     ],
-     "lenker": [
-      {
-       "side": "maskin",
-       "id": "singer-206-306"
-      }
-     ]
-    },
-    {
      "id": "bernina",
      "ar": "1938",
      "land": "CH",
@@ -556,15 +528,305 @@
    ]
   },
   {
-   "id": "monstre",
+   "id": "nytte",
    "tittel": {
-    "no": "Kammer og automatiske mønstre",
-    "da": "Kamme og automatiske mønstre",
-    "sv": "Kammar och automatiska mönster",
-    "en": "Cams and automatic patterns",
-    "de": "Kurvenscheiben und automatische Muster"
+    "no": "Nyttesømmer",
+    "da": "Nyttesømme",
+    "sv": "Nyttosömmar",
+    "en": "Utility stitches",
+    "de": "Nutzstiche"
    },
    "avsnitt": [
+    {
+     "id": "nytte-hva",
+     "ar": "1971",
+     "land": "NO",
+     "tittel": {
+      "no": "Sømmer som gjør en jobb",
+      "da": "Sømme der gør et stykke arbejde",
+      "sv": "Sömmar som gör ett jobb",
+      "en": "Stitches that do a job",
+      "de": "Stiche mit einer Aufgabe"
+     },
+     "tekst": {
+      "no": "Da nålen kunne gå til siden, kunne maskinen sy mer enn rette sømmer. Nyttesømmer legger opp, fester, lapper og hindrer rakning, og er ikke ment som pynt. I 1971 ble åtte maskiner testet i Norge. De hadde to til fire nyttesømmer hver, og alle hadde blindsøm.",
+      "da": "Da nålen kunne gå til siden, kunne maskinen sy mere end lige sømme. Nyttesømme lægger op, hæfter, lapper og forhindrer trævling og er ikke ment som pynt. I 1971 blev otte maskiner testet i Norge. De havde to til fire nyttesømme hver, og alle havde blindsøm.",
+      "sv": "När nålen kunde gå åt sidan kunde maskinen sy mer än raka sömmar. Nyttosömmar fållar, fäster, lappar och hindrar fransning, och är inte tänkta som prydnad. År 1971 testades åtta maskiner i Norge. De hade två till fyra nyttosömmar var, och alla hade blindsöm.",
+      "en": "Once the needle could move sideways, the machine could sew more than straight seams. Utility stitches hem, attach, patch and stop fraying, and are not meant as decoration. In 1971 eight machines were tested in Norway. Each had two to four utility stitches, and all had a blind stitch.",
+      "de": "Als sich die Nadel seitwärts bewegen konnte, waren mehr als gerade Nähte möglich. Nutzstiche säumen, befestigen, flicken und verhindern das Ausfransen und sind nicht als Zierde gedacht. 1971 wurden in Norwegen acht Maschinen getestet. Jede hatte zwei bis vier Nutzstiche, und alle hatten einen Blindstich."
+     },
+     "kilder": [
+      "forbrukerrapporten-1971-8"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "bernina-707"
+      },
+      {
+       "side": "maskin",
+       "id": "pfaff-96-97"
+      },
+      {
+       "side": "sommer",
+       "id": "blindsom"
+      }
+     ]
+    },
+    {
+     "id": "nytte-grense",
+     "tittel": {
+      "no": "Grensen er uklar",
+      "da": "Grænsen er uklar",
+      "sv": "Gränsen är oklar",
+      "en": "The line is blurred",
+      "de": "Die Grenze ist unscharf"
+     },
+     "tekst": {
+      "no": "Det er ikke alltid klart hva som er nyttesøm, og hva som er pynt. En forfatter som skriver om søm, forklarte i 2017 at nyttesømmer først og fremst er praktiske, men at noen også kan brukes som pynt.",
+      "da": "Det er ikke altid klart, hvad der er nyttesøm, og hvad der er pynt. En forfatter, der skriver om syning, forklarede i 2017, at nyttesømme først og fremmest er praktiske, men at nogle også kan bruges som pynt.",
+      "sv": "Det är inte alltid klart vad som är nyttosöm och vad som är prydnad. En författare som skriver om sömnad förklarade 2017 att nyttosömmar främst är praktiska, men att några också kan användas som prydnad.",
+      "en": "It is not always clear what is a utility stitch and what is decoration. In 2017 a writer on sewing explained that utility stitches are mainly practical, but that some can also be used for decoration.",
+      "de": "Nicht immer ist klar, was Nutzstich und was Zierde ist. Ein Autor, der über das Nähen schreibt, erklärte 2017, Nutzstiche seien vor allem praktisch, einige könnten aber auch als Zierde dienen."
+     },
+     "kilder": [
+      "quiltsocial-nyttesommer-2017"
+     ]
+    },
+    {
+     "id": "nytte-elna",
+     "ar": "1966",
+     "land": "CH",
+     "tittel": {
+      "no": "Elna Special",
+      "da": "Elna Special",
+      "sv": "Elna Special",
+      "en": "Elna Special",
+      "de": "Elna Special"
+     },
+     "tekst": {
+      "no": "Elna laget en egen serie med noen få nyttesømmer i tillegg til zigzag. Den begynte i 1966 med fire, og SP fra 1972 hadde sju.",
+      "da": "Elna lavede en særlig serie med nogle få nyttesømme ud over zigzag. Den begyndte i 1966 med fire, og SP fra 1972 havde syv.",
+      "sv": "Elna tillverkade en egen serie med några få nyttosömmar utöver sicksack. Den började 1966 med fyra, och SP från 1972 hade sju.",
+      "en": "Elna made a separate series with a few utility stitches besides zigzag. It began in 1966 with four, and the SP from 1972 had seven.",
+      "de": "Elna baute eine eigene Serie mit einigen Nutzstichen neben dem Zickzack. Sie begann 1966 mit vier, und die SP von 1972 hatte sieben."
+     },
+     "kilder": [
+      "ismacs-elna-special"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "elna-special"
+      }
+     ]
+    },
+    {
+     "id": "nytte-elastisk",
+     "ar": "1971",
+     "tittel": {
+      "no": "For stoff som strekker seg",
+      "da": "Til stof der strækker sig",
+      "sv": "För tyg som töjer sig",
+      "en": "For stretchy fabric",
+      "de": "Für dehnbare Stoffe"
+     },
+     "tekst": {
+      "no": "Flere av nyttesømmene er laget for trikot og andre elastiske stoffer. Flerstegs zigzag fester strikk og lapper. Overlocksømmen syr sammen og kaster over kanten, men er ikke det samme som søm fra en overlockmaskin.",
+      "da": "Flere af nyttesømmene er lavet til trikot og andre elastiske stoffer. Flertrins zigzag fæstner elastik og lapper. Overlocksømmen syr sammen og kaster over kanten, men er ikke det samme som søm fra en overlockmaskine.",
+      "sv": "Flera av nyttosömmarna är gjorda för trikå och andra elastiska tyger. Flerstegs sicksack fäster resår och lappar. Overlocksömmen syr ihop och kastar över kanten, men är inte detsamma som söm från en overlockmaskin.",
+      "en": "Several utility stitches are made for jersey and other stretchy fabrics. Multi-step zigzag attaches elastic and patches holes. The overlock-type stitch joins and finishes the edge, but is not the same as stitching from an overlocker.",
+      "de": "Mehrere Nutzstiche sind für Trikot und andere dehnbare Stoffe gedacht. Mehrfach-Zickzack befestigt Gummiband und flickt. Der Overlockstich näht zusammen und versäubert, ist aber nicht dasselbe wie die Naht einer Overlockmaschine."
+     },
+     "kilder": [
+      "forbrukerrapporten-1971-8"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "flersteg"
+      },
+      {
+       "side": "sommer",
+       "id": "overlock"
+      }
+     ]
+    },
+    {
+     "id": "nytte-frem-tilbake",
+     "ar": "1972",
+     "tittel": {
+      "no": "Stoffet går fram og tilbake",
+      "da": "Stoffet går frem og tilbage",
+      "sv": "Tyget går fram och tillbaka",
+      "en": "The fabric moves back and forth",
+      "de": "Der Stoff läuft vor und zurück"
+     },
+     "tekst": {
+      "no": "Noen maskiner mater stoffet fram og tilbake mens de syr. Da kan de lage en tredobbelt rettsøm, som er sterk og kan strekke seg. Den passer til ermer og buksebak.",
+      "da": "Nogle maskiner fører stoffet frem og tilbage, mens de syr. Så kan de lave en tredobbelt ligesøm, som er stærk og kan strække sig. Den passer til ærmer og buksebag.",
+      "sv": "Vissa maskiner matar tyget fram och tillbaka medan de syr. Då kan de göra en tredubbel raksöm, som är stark och kan töjas. Den passar till ärmar och byxbak.",
+      "en": "Some machines feed the fabric back and forth while sewing. They can then make a triple straight stitch, which is strong and can stretch. It suits sleeves and trouser seats.",
+      "de": "Manche Maschinen bewegen den Stoff beim Nähen vor und zurück. So entsteht ein dreifacher Geradstich, der fest und dehnbar ist. Er eignet sich für Ärmel und Hosenboden."
+     },
+     "kilder": [
+      "forbrukerrapporten-1972-7"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "elna-supermatic"
+      },
+      {
+       "side": "maskin",
+       "id": "pfaff-1222"
+      },
+      {
+       "side": "sommer",
+       "id": "forsterket-rettsom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pynt",
+   "tittel": {
+    "no": "Dekorative sømmer",
+    "da": "Dekorative sømme",
+    "sv": "Dekorativa sömmar",
+    "en": "Decorative stitches",
+    "de": "Zierstiche"
+   },
+   "avsnitt": [
+    {
+     "id": "pynt-for-hand",
+     "tittel": {
+      "no": "Pynt du styrte selv",
+      "da": "Pynt du selv styrede",
+      "sv": "Prydnad du styrde själv",
+      "en": "Decoration you guided yourself",
+      "de": "Zierde von Hand gesteuert"
+     },
+     "tekst": {
+      "no": "Du kunne lage pynt også uten automatiske mønstre. På Pfaff 130 vekslet du mellom rettsøm og zigzag, og endret bredde og lengde underveis.",
+      "da": "Du kunne også lave pynt uden automatiske mønstre. På Pfaff 130 skiftede du mellem ligesøm og zigzag og ændrede bredde og længde undervejs.",
+      "sv": "Du kunde göra prydnadssömmar även utan automatiska mönster. På Pfaff 130 växlade du mellan raksöm och sicksack och ändrade bredd och längd under tiden.",
+      "en": "You could make decorative stitching even without automatic patterns. On the Pfaff 130 you switched between straight stitch and zigzag, changing width and length as you went.",
+      "de": "Auch ohne automatische Muster konnte man verzieren. An der Pfaff 130 wechselte man zwischen Geradstich und Zickzack und änderte dabei Breite und Länge."
+     },
+     "kilder": [
+      "pfaff-130-manual"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "pfaff-130"
+      }
+     ]
+    },
+    {
+     "id": "pynt-tettsom",
+     "tittel": {
+      "no": "Applikasjon og monogram",
+      "da": "Applikation og monogram",
+      "sv": "Applikation och monogram",
+      "en": "Appliqué and monograms",
+      "de": "Applikation und Monogramm"
+     },
+     "tekst": {
+      "no": "Når zigzagstingene ligger tett i tett, dekker de stoffet helt. Slik kan du sy på figurer av stoff eller lage bokstaver.",
+      "da": "Når zigzagstingene ligger tæt, dækker de stoffet helt. Sådan kan du sy stoffigurer på eller lave bogstaver.",
+      "sv": "När sicksackstygnen ligger tätt täcker de tyget helt. Så kan du sy fast tygfigurer eller göra bokstäver.",
+      "en": "When the zigzag stitches lie close together, they cover the fabric completely. You can use this to sew on fabric shapes or make letters.",
+      "de": "Liegen die Zickzackstiche dicht an dicht, decken sie den Stoff ganz ab. So kannst du Stoffmotive aufnähen oder Buchstaben sticken."
+     },
+     "kilder": [
+      "singer-650-670-manual-sv"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "tettsom"
+      },
+      {
+       "side": "tilbehor",
+       "id": "applikasjon"
+      },
+      {
+       "side": "tilbehor",
+       "id": "monogram"
+      }
+     ]
+    },
+    {
+     "id": "pynt-to-naler",
+     "tittel": {
+      "no": "Pynt med to nåler",
+      "da": "Pynt med to nåle",
+      "sv": "Prydnad med två nålar",
+      "en": "Decoration with two needles",
+      "de": "Zierde mit zwei Nadeln"
+     },
+     "tekst": {
+      "no": "Elna Supermatic kunne sy pyntesømmer med én eller to nåler. Løse skiver bestemte mønsteret.",
+      "da": "Elna Supermatic kunne sy pyntesømme med én eller to nåle. Løse skiver bestemte mønstret.",
+      "sv": "Elna Supermatic kunde sy prydnadssömmar med en eller två nålar. Lösa skivor bestämde mönstret.",
+      "en": "The Elna Supermatic could sew decorative stitches with one or two needles. Removable discs set the pattern.",
+      "de": "Die Elna Supermatic konnte Zierstiche mit einer oder zwei Nadeln nähen. Lose Scheiben bestimmten das Muster."
+     },
+     "kilder": [
+      "elna-supermatic-manual"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "elna-supermatic"
+      },
+      {
+       "side": "sommer",
+       "id": "monstersom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monstre",
+   "tittel": {
+    "no": "Fra løse kamskiver til sømvelgere",
+    "da": "Fra løse kamskiver til sømvælgere",
+    "sv": "Från lösa kamskivor till sömväljare",
+    "en": "From loose cams to stitch selectors",
+    "de": "Von losen Kurvenscheiben zur Stichwahl"
+   },
+   "avsnitt": [
+    {
+     "id": "kam-hva",
+     "tittel": {
+      "no": "Hva kamskiven gjør",
+      "da": "Hvad kamskiven gør",
+      "sv": "Vad kamskivan gör",
+      "en": "What the cam does",
+      "de": "Was die Kurvenscheibe macht"
+     },
+     "tekst": {
+      "no": "En kamskive har en ujevn kant. En liten arm følger kanten og flytter nålen til siden. På Elna Supermatic styrte enkle skiver bare bredden på stingene, mens doble også flyttet stoffet fram og tilbake.",
+      "da": "En kamskive har en ujævn kant. En lille arm følger kanten og flytter nålen til siden. På Elna Supermatic styrede enkle skiver kun stingenes bredde, mens dobbelte også flyttede stoffet frem og tilbage.",
+      "sv": "En kamskiva har en ojämn kant. En liten arm följer kanten och flyttar nålen i sidled. På Elna Supermatic styrde enkla skivor bara stygnens bredd, medan dubbla också flyttade tyget fram och tillbaka.",
+      "en": "A cam is a disc with an uneven edge. A small arm follows the edge and moves the needle sideways. On the Elna Supermatic single discs only controlled stitch width, while double discs also moved the fabric back and forth.",
+      "de": "Eine Kurvenscheibe hat einen ungleichmäßigen Rand. Ein kleiner Arm folgt ihm und bewegt die Nadel seitwärts. Bei der Elna Supermatic steuerten einfache Scheiben nur die Stichbreite, doppelte bewegten auch den Stoff vor und zurück."
+     },
+     "kilder": [
+      "elna-supermatic-manual",
+      "needlebar-elna"
+     ],
+     "lenker": [
+      {
+       "side": "virker"
+      }
+     ]
+    },
     {
      "id": "tre-typer",
      "tittel": {
@@ -620,22 +882,48 @@
      ]
     },
     {
+     "id": "kam-skive",
+     "tittel": {
+      "no": "Velg på en skive",
+      "da": "Vælg på en skive",
+      "sv": "Välj på en ratt",
+      "en": "Choose on a dial",
+      "de": "Wählen an der Scheibe"
+     },
+     "tekst": {
+      "no": "På Pfaff 230 med automatikk valgte du pyntesømmen på en skive på maskinen. Hvert mønster kunne sys i sju lengder. En maskin som var klargjort for det, kunne få automatikken satt inn senere.",
+      "da": "På Pfaff 230 med automatik valgte du pyntesømmen på en skive på maskinen. Hvert mønster kunne sys i syv længder. En maskine, der var klargjort til det, kunne få automatikken sat i senere.",
+      "sv": "På Pfaff 230 med automatik valde du prydnadssömmen med en ratt på maskinen. Varje mönster kunde sys i sju längder. En maskin som var förberedd för det kunde få automatiken monterad senare.",
+      "en": "On the automatic Pfaff 230 you chose the decorative stitch on a dial on the machine. Each pattern could be sewn in seven lengths. A machine prepared for it could have the automatic unit fitted later.",
+      "de": "Bei der Pfaff 230 mit Automatik wählte man den Zierstich an einer Scheibe an der Maschine. Jedes Muster ließ sich in sieben Längen nähen. Eine vorbereitete Maschine konnte die Automatik später erhalten."
+     },
+     "kilder": [
+      "pfaff-230-manual-de"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "pfaff-230"
+      }
+     ]
+    },
+    {
      "id": "innebygd",
      "ar": "1955",
      "land": "SE",
      "tittel": {
-      "no": "Mønstre i maskinen",
-      "da": "Mønstre i maskinen",
-      "sv": "Mönster i maskinen",
-      "en": "Patterns inside the machine",
-      "de": "Muster in der Maschine"
+      "no": "Ikke i én rett linje",
+      "da": "Ikke i én lige linje",
+      "sv": "Inte i en rak linje",
+      "en": "Not in a straight line",
+      "de": "Nicht geradlinig"
      },
      "tekst": {
-      "no": "Husqvarna Automatic 21 kom i 1955 med mønstrene bygd inn. I 1961 kom utgaver med løse mønsterhjul.",
-      "da": "Husqvarna Automatic 21 kom i 1955 med mønstrene bygget ind. I 1961 kom udgaver med løse mønsterhjul.",
-      "sv": "Husqvarna Automatic 21 kom 1955 med mönstren inbyggda. År 1961 kom versioner med lösa mönsterhjul.",
-      "en": "The Husqvarna Automatic 21 came in 1955 with the patterns built in. Versions with removable pattern wheels followed in 1961.",
-      "de": "Die Husqvarna Automatic 21 kam 1955 mit eingebauten Mustern. 1961 folgten Ausführungen mit auswechselbaren Musterrädern."
+      "no": "Utviklingen gikk ikke bare fra løst til innebygd. Husqvarna Automatic 21 hadde mønstrene bygd inn da den kom i 1955. Utgavene fra 1961 hadde løse mønsterhjul.",
+      "da": "Udviklingen gik ikke kun fra løst til indbygget. Husqvarna Automatic 21 havde mønstrene bygget ind, da den kom i 1955. Udgaverne fra 1961 havde løse mønsterhjul.",
+      "sv": "Utvecklingen gick inte bara från löst till inbyggt. Husqvarna Automatic 21 hade mönstren inbyggda när den kom 1955. Versionerna från 1961 hade lösa mönsterhjul.",
+      "en": "Development did not only go from loose to built-in. The Husqvarna Automatic 21 had its patterns built in when it came in 1955. The versions from 1961 had removable pattern wheels.",
+      "de": "Die Entwicklung verlief nicht nur von lose zu eingebaut. Die Husqvarna Automatic 21 hatte 1955 eingebaute Muster. Die Ausführungen ab 1961 hatten auswechselbare Musterräder."
      },
      "kilder": [
       "heltborg-husqvarna"
@@ -675,6 +963,355 @@
       {
        "side": "maskin",
        "id": "singer-401"
+      }
+     ]
+    },
+    {
+     "id": "kam-1972",
+     "ar": "1972",
+     "land": "NO",
+     "tittel": {
+      "no": "Begge deler side om side",
+      "da": "Begge dele side om side",
+      "sv": "Båda sorterna sida vid sida",
+      "en": "Both kinds side by side",
+      "de": "Beides nebeneinander"
+     },
+     "tekst": {
+      "no": "I 1972 fantes begge løsningene i nye maskiner. Pfaff 1222 hadde alle mønstrene innebygd. Elna Supermatic hadde fem innebygde og seks løse kamskiver, og Singer 720 hadde seks innebygde og 16 løse. En norsk test fant det tungvint å skifte skiver på Elna.",
+      "da": "I 1972 fandtes begge løsninger i nye maskiner. Pfaff 1222 havde alle mønstre indbygget. Elna Supermatic havde fem indbyggede og seks løse kamskiver, og Singer 720 havde seks indbyggede og 16 løse. En norsk test fandt det besværligt at skifte skiver på Elna.",
+      "sv": "År 1972 fanns båda lösningarna i nya maskiner. Pfaff 1222 hade alla mönster inbyggda. Elna Supermatic hade fem inbyggda och sex lösa kamskivor, och Singer 720 hade sex inbyggda och 16 lösa. Ett norskt test fann det omständligt att byta skivor på Elna.",
+      "en": "In 1972 new machines used both solutions. The Pfaff 1222 had all its patterns built in. The Elna Supermatic had five built-in and six loose cams, and the Singer 720 had six built in and 16 loose. A Norwegian test found changing discs on the Elna awkward.",
+      "de": "1972 gab es beide Lösungen in neuen Maschinen. Die Pfaff 1222 hatte alle Muster eingebaut. Die Elna Supermatic hatte fünf eingebaute und sechs lose Kurvenscheiben, die Singer 720 sechs eingebaute und 16 lose. Ein norwegischer Test fand den Scheibenwechsel an der Elna umständlich."
+     },
+     "kilder": [
+      "forbrukerrapporten-1972-7"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "pfaff-1222"
+      },
+      {
+       "side": "maskin",
+       "id": "elna-supermatic"
+      }
+     ]
+    },
+    {
+     "id": "kam-elektronikk",
+     "ar": "1976",
+     "tittel": {
+      "no": "Mønstre i et minne",
+      "da": "Mønstre i en hukommelse",
+      "sv": "Mönster i ett minne",
+      "en": "Patterns in a memory",
+      "de": "Muster im Speicher"
+     },
+     "tekst": {
+      "no": "Singer Futura fra 1976 hadde en mikroprosessor. Minnet rommet 25 mønstre og to programmer for knapphull.",
+      "da": "Singer Futura fra 1976 havde en mikroprocessor. Hukommelsen rummede 25 mønstre og to programmer til knaphuller.",
+      "sv": "Singer Futura från 1976 hade en mikroprocessor. Minnet rymde 25 mönster och två program för knapphål.",
+      "en": "The Singer Futura from 1976 had a microprocessor. Its memory held 25 patterns and two buttonhole programs.",
+      "de": "Die Singer Futura von 1976 hatte einen Mikroprozessor. Der Speicher enthielt 25 Muster und zwei Knopflochprogramme."
+     },
+     "kilder": [
+      "sciencemuseum-futura"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antall",
+   "tittel": {
+    "no": "Antall sømmer som salgsargument",
+    "da": "Antal sømme som salgsargument",
+    "sv": "Antal sömmar som säljargument",
+    "en": "Number of stitches as a selling point",
+    "de": "Die Zahl der Stiche als Verkaufsargument"
+   },
+   "avsnitt": [
+    {
+     "id": "antall-pfaff",
+     "ar": "1956",
+     "land": "NZ",
+     "tittel": {
+      "no": "«Hundrevis» av sømmer",
+      "da": "»Hundredvis« af sømme",
+      "sv": "”Hundratals” sömmar",
+      "en": "‘Hundreds’ of stitches",
+      "de": "„Hunderte“ von Stichen"
+     },
+     "tekst": {
+      "no": "En annonse for Pfaff på New Zealand i 1956 lovet hundrevis av dekorative sømmer. Du valgte dem på en skive, uten løse deler. Et nøyaktig tall sto ikke der.",
+      "da": "En annonce for Pfaff i New Zealand i 1956 lovede hundredvis af dekorative sømme. Du valgte dem på en skive uden løse dele. Der stod ikke noget nøjagtigt tal.",
+      "sv": "En annons för Pfaff på Nya Zeeland 1956 lovade hundratals dekorativa sömmar. Du valde dem på en skiva, utan lösa delar. Någon exakt siffra angavs inte.",
+      "en": "A Pfaff advertisement in New Zealand in 1956 promised hundreds of decorative stitches. You chose them on a dial, with no loose parts. It gave no exact number.",
+      "de": "Eine Anzeige für Pfaff in Neuseeland versprach 1956 Hunderte Zierstiche. Man wählte sie an einer Scheibe, ohne lose Teile. Eine genaue Zahl stand nicht dabei."
+     },
+     "kilder": [
+      "nzlistener-pfaff-1956"
+     ]
+    },
+    {
+     "id": "antall-necchi",
+     "ar": "1959",
+     "land": "NZ",
+     "tittel": {
+      "no": "Over 200 000 sømmer",
+      "da": "Over 200.000 sømme",
+      "sv": "Över 200 000 sömmar",
+      "en": "Over 200,000 stitches",
+      "de": "Über 200 000 Stiche"
+     },
+     "tekst": {
+      "no": "I 1959 lovet en annonse i Christchurch at en Necchi kunne sy over 200 000 ulike broderisømmer. Det er reklamens tall. Vi har ikke funnet noen test som bekrefter det.",
+      "da": "I 1959 lovede en annonce i Christchurch, at en Necchi kunne sy over 200.000 forskellige broderisømme. Det er reklamens tal. Vi har ikke fundet nogen test, der bekræfter det.",
+      "sv": "År 1959 lovade en annons i Christchurch att en Necchi kunde sy över 200 000 olika broderisömmar. Det är reklamens siffra. Vi har inte hittat något test som bekräftar den.",
+      "en": "In 1959 an advertisement in Christchurch promised that a Necchi could sew over 200,000 different embroidery stitches. That is the advertiser’s figure. We have not found a test that confirms it.",
+      "de": "1959 versprach eine Anzeige in Christchurch, eine Necchi könne über 200 000 verschiedene Stickstiche nähen. Das ist die Zahl der Werbung. Einen Test, der sie bestätigt, haben wir nicht gefunden."
+     },
+     "kilder": [
+      "press-necchi-1959"
+     ]
+    },
+    {
+     "id": "antall-tester",
+     "ar": "1972",
+     "land": "NO",
+     "tittel": {
+      "no": "Det testene talte",
+      "da": "Det testene talte",
+      "sv": "Det testerna räknade",
+      "en": "What the tests counted",
+      "de": "Was die Tests zählten"
+     },
+     "tekst": {
+      "no": "Norske tester telte langt færre. I 1971 hadde åtte maskiner 2 til 15 mønstersømmer. I 1972 hadde fem andre 9 til 46, og bare fire til sju av dem ble regnet som nyttesømmer. Det var ikke de samme maskinene som i annonsene.",
+      "da": "Norske test talte langt færre. I 1971 havde otte maskiner 2 til 15 mønstersømme. I 1972 havde fem andre 9 til 46, og kun fire til syv af dem blev regnet som nyttesømme. Det var ikke de samme maskiner som i annoncerne.",
+      "sv": "Norska tester räknade långt färre. År 1971 hade åtta maskiner 2 till 15 mönstersömmar. År 1972 hade fem andra 9 till 46, och bara fyra till sju av dem räknades som nyttosömmar. Det var inte samma maskiner som i annonserna.",
+      "en": "Norwegian tests counted far fewer. In 1971 eight machines had 2 to 15 pattern stitches. In 1972 five others had 9 to 46, and only four to seven of these were counted as utility stitches. They were not the same machines as in the advertisements.",
+      "de": "Norwegische Tests zählten weit weniger. 1971 hatten acht Maschinen 2 bis 15 Musterstiche. 1972 hatten fünf andere 9 bis 46, und nur vier bis sieben davon galten als Nutzstiche. Es waren nicht dieselben Maschinen wie in den Anzeigen."
+     },
+     "kilder": [
+      "forbrukerrapporten-1971-8",
+      "forbrukerrapporten-1972-7"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "pfaff-1222"
+      },
+      {
+       "side": "maskin",
+       "id": "elna-supermatic"
+      }
+     ]
+    },
+    {
+     "id": "antall-brukt",
+     "ar": "1957",
+     "land": "US",
+     "tittel": {
+      "no": "Hvor mye ble de brukt?",
+      "da": "Hvor meget blev de brugt?",
+      "sv": "Hur mycket användes de?",
+      "en": "How much were they used?",
+      "de": "Wie oft wurden sie genutzt?"
+     },
+     "tekst": {
+      "no": "Det vet vi lite om. I en undersøkelse fra Nampa i USA i 1957 svarte 107 hjem. Bare ti hadde zigzagmaskin. Åtte av de ti hadde sydd applikasjon, og fem hadde brodert. Fire av fem i hele undersøkelsen brukte maskinen til å lappe. Tall for Norden har vi ikke funnet.",
+      "da": "Det ved vi kun lidt om. I en undersøgelse fra Nampa i USA i 1957 svarede 107 hjem. Kun ti havde zigzagmaskine. Otte af de ti havde syet applikation, og fem havde broderet. Fire ud af fem i hele undersøgelsen brugte maskinen til at lappe. Tal for Norden har vi ikke fundet.",
+      "sv": "Det vet vi lite om. I en undersökning från Nampa i USA 1957 svarade 107 hem. Bara tio hade sicksackmaskin. Åtta av de tio hade sytt applikation, och fem hade broderat. Fyra av fem i hela undersökningen använde maskinen till att lappa. Siffror för Norden har vi inte hittat.",
+      "en": "We know little about this. In a survey in Nampa, USA, in 1957, 107 homes replied. Only ten had a zigzag machine. Eight of the ten had sewn appliqué and five had embroidered. Four out of five in the whole survey used the machine for patching. We have found no figures for the Nordic countries.",
+      "de": "Darüber wissen wir wenig. Bei einer Umfrage in Nampa in den USA antworteten 1957 107 Haushalte. Nur zehn hatten eine Zickzackmaschine. Acht der zehn hatten Applikationen genäht, fünf hatten gestickt. Vier von fünf aller Befragten flickten mit der Maschine. Zahlen für Nordeuropa haben wir nicht gefunden."
+     },
+     "kilder": [
+      "rhodes-uses-1957"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "singer",
+   "tittel": {
+    "no": "Hva Singer gjorde",
+    "da": "Hvad Singer gjorde",
+    "sv": "Vad Singer gjorde",
+    "en": "What Singer did",
+    "de": "Was Singer tat"
+   },
+   "avsnitt": [
+    {
+     "id": "singer-206-usa",
+     "ar": "1951",
+     "land": "US",
+     "tittel": {
+      "no": "Sent til USA",
+      "da": "Sent til USA",
+      "sv": "Sent till USA",
+      "en": "Late to the USA",
+      "de": "Spät in den USA"
+     },
+     "tekst": {
+      "no": "I rettssaken om patentene ble det oppgitt at 206 ble laget i Tyskland alt fra omtrent 1934. I USA begynte Singer å selge den først i 1951.",
+      "da": "I retssagen om patenterne blev det oplyst, at 206 blev lavet i Tyskland allerede fra omkring 1934. I USA begyndte Singer først at sælge den i 1951.",
+      "sv": "I rättegången om patenten uppgavs att 206 tillverkades i Tyskland redan från omkring 1934. I USA började Singer sälja den först 1951.",
+      "en": "The court case about the patents stated that the 206 was made in Germany from as early as about 1934. Singer did not start selling it in the USA until 1951.",
+      "de": "Im Prozess um die Patente hieß es, die 206 sei schon ab etwa 1934 in Deutschland gebaut worden. In den USA verkaufte Singer sie erst ab 1951."
+     },
+     "kilder": [
+      "us-v-singer-sdny-1962"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "singer-206-306"
+      }
+     ]
+    },
+    {
+     "id": "singer-andel",
+     "ar": "1958",
+     "land": "US",
+     "tittel": {
+      "no": "Mistet halve markedsandelen",
+      "da": "Mistede halvdelen af markedsandelen",
+      "sv": "Förlorade halva marknadsandelen",
+      "en": "Lost half its share",
+      "de": "Der halbe Marktanteil ging verloren"
+     },
+     "tekst": {
+      "no": "Rundt 1948 solgte Singer omtrent to av tre symaskiner i USA. I 1958 var det én av tre. Maskiner fra andre land, blant annet Necchi, hadde vunnet terreng.",
+      "da": "Omkring 1948 solgte Singer omkring to ud af tre symaskiner i USA. I 1958 var det én ud af tre. Maskiner fra andre lande, blandt andet Necchi, havde vundet terræn.",
+      "sv": "Omkring 1948 sålde Singer ungefär två av tre symaskiner i USA. År 1958 var det en av tre. Maskiner från andra länder, bland annat Necchi, hade vunnit mark.",
+      "en": "Around 1948 Singer sold about two out of three sewing machines in the USA. By 1958 it was one in three. Machines from other countries, including Necchi, had gained ground.",
+      "de": "Um 1948 verkaufte Singer etwa zwei von drei Nähmaschinen in den USA. 1958 war es eine von drei. Maschinen aus anderen Ländern, darunter Necchi, hatten aufgeholt."
+     },
+     "kilder": [
+      "time-sew-and-reap-1958"
+     ]
+    },
+    {
+     "id": "singer-modeller",
+     "ar": "1957",
+     "land": "US",
+     "tittel": {
+      "no": "Nye modeller på rad",
+      "da": "Nye modeller på stribe",
+      "sv": "Nya modeller i rad",
+      "en": "One new model after another",
+      "de": "Ein neues Modell nach dem anderen"
+     },
+     "tekst": {
+      "no": "Singer svarte med nye zigzagmaskiner: 306 i 1954, 319 i 1956 og 401 i 1957. Av 401 ble det solgt omtrent 74 500 i USA det første året og 155 400 i 1959.",
+      "da": "Singer svarede med nye zigzagmaskiner: 306 i 1954, 319 i 1956 og 401 i 1957. Af 401 blev der solgt omkring 74.500 i USA det første år og 155.400 i 1959.",
+      "sv": "Singer svarade med nya sicksackmaskiner: 306 år 1954, 319 år 1956 och 401 år 1957. Av 401 såldes omkring 74 500 i USA det första året och 155 400 år 1959.",
+      "en": "Singer responded with new zigzag machines: the 306 in 1954, the 319 in 1956 and the 401 in 1957. About 74,500 of the 401 were sold in the USA in the first year and 155,400 in 1959.",
+      "de": "Singer reagierte mit neuen Zickzackmaschinen: 306 (1954), 319 (1956) und 401 (1957). Von der 401 wurden in den USA im ersten Jahr etwa 74 500 verkauft, 1959 waren es 155 400."
+     },
+     "kilder": [
+      "us-v-singer-sdny-1962"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "singer-206-306"
+      },
+      {
+       "side": "maskin",
+       "id": "singer-319"
+      },
+      {
+       "side": "maskin",
+       "id": "singer-401"
+      }
+     ]
+    },
+    {
+     "id": "singer-kurs",
+     "ar": "1958",
+     "land": "US",
+     "tittel": {
+      "no": "Reklame og gratis kurs",
+      "da": "Reklame og gratis kurser",
+      "sv": "Reklam och gratis kurser",
+      "en": "Advertising and free lessons",
+      "de": "Werbung und kostenlose Kurse"
+     },
+     "tekst": {
+      "no": "Singer brukte 3 millioner dollar i året på reklame i USA. I 1700 butikker fikk 363 000 kvinner i året gratis opplæring på maskinen. Firmaet holdt også sykonkurranser med premier.",
+      "da": "Singer brugte 3 millioner dollar om året på reklame i USA. I 1700 butikker fik 363.000 kvinder om året gratis undervisning i maskinen. Firmaet holdt også sykonkurrencer med præmier.",
+      "sv": "Singer lade 3 miljoner dollar om året på reklam i USA. I 1 700 butiker fick 363 000 kvinnor om året gratis lektioner på maskinen. Företaget höll också sytävlingar med priser.",
+      "en": "Singer spent 3 million dollars a year on advertising in the USA. In 1,700 shops, 363,000 women a year were given free machine lessons. The company also ran sewing contests with prizes.",
+      "de": "Singer gab in den USA 3 Millionen Dollar im Jahr für Werbung aus. In 1700 Läden erhielten jährlich 363 000 Frauen kostenlosen Unterricht an der Maschine. Die Firma veranstaltete auch Nähwettbewerbe mit Preisen."
+     },
+     "kilder": [
+      "time-sew-and-reap-1958"
+     ],
+     "lenker": [
+      {
+       "side": "avbetaling"
+      }
+     ]
+    },
+    {
+     "id": "singer-priser",
+     "ar": "1961",
+     "land": "US",
+     "tittel": {
+      "no": "En maskin til hver pris",
+      "da": "En maskine til enhver pris",
+      "sv": "En maskin i varje prisklass",
+      "en": "A machine at every price",
+      "de": "Eine Maschine für jeden Preis"
+     },
+     "tekst": {
+      "no": "I annonser fra 1961 kostet Singer-maskinene fra 49,50 til 299,50 dollar. De billigste sydde bare rettsøm. Zigzag kostet minst 149,50. Den dyreste ble solgt med hundrevis av dekorative sømmer.",
+      "da": "I annoncer fra 1961 kostede Singer-maskinerne fra 49,50 til 299,50 dollar. De billigste syede kun ligesøm. Zigzag kostede mindst 149,50. Den dyreste blev solgt med hundredvis af dekorative sømme.",
+      "sv": "I annonser från 1961 kostade Singers maskiner från 49,50 till 299,50 dollar. De billigaste sydde bara raksöm. Sicksack kostade minst 149,50. Den dyraste såldes med hundratals dekorativa sömmar.",
+      "en": "In advertisements from 1961 Singer machines cost from 49.50 to 299.50 dollars. The cheapest sewed only straight stitch. Zigzag cost at least 149.50. The most expensive was sold on its hundreds of decorative stitches.",
+      "de": "In Anzeigen von 1961 kosteten Singer-Maschinen 49,50 bis 299,50 Dollar. Die billigsten nähten nur Geradstich. Zickzack kostete mindestens 149,50. Die teuerste wurde mit Hunderten Zierstichen beworben."
+     },
+     "kilder": [
+      "clickamericana-1960-symaskiner"
+     ],
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "zigzagapparat"
+      }
+     ]
+    },
+    {
+     "id": "singer-kjop",
+     "ar": "1957",
+     "land": "US",
+     "tittel": {
+      "no": "Kjøpte et patent",
+      "da": "Købte et patent",
+      "sv": "Köpte ett patent",
+      "en": "Bought a patent",
+      "de": "Kaufte ein Patent"
+     },
+     "tekst": {
+      "no": "Singer kjøpte rettighetene til et zigzagpatent fra Gegauf for 90 000 dollar. Så gikk firmaet til sak mot importører av japanske maskiner, som kostet omtrent 100 dollar mindre enn Singers billigste automatiske. Høyesterett mente i 1963 at avtalene ulovlig skulle stenge japanske konkurrenter ute.",
+      "da": "Singer købte rettighederne til et zigzagpatent fra Gegauf for 90.000 dollar. Så gik firmaet til sag mod importører af japanske maskiner, som kostede omkring 100 dollar mindre end Singers billigste automatiske. Højesteret mente i 1963, at aftalerne ulovligt skulle holde japanske konkurrenter ude.",
+      "sv": "Singer köpte rättigheterna till ett sicksackpatent från Gegauf för 90 000 dollar. Sedan stämde företaget importörer av japanska maskiner, som kostade omkring 100 dollar mindre än Singers billigaste automatiska. Högsta domstolen ansåg 1963 att avtalen olagligt skulle hålla japanska konkurrenter ute.",
+      "en": "Singer bought the rights to a zigzag patent from Gegauf for 90,000 dollars. It then sued importers of Japanese machines, which cost about 100 dollars less than Singer’s cheapest automatic. In 1963 the Supreme Court held that the agreements were an unlawful attempt to keep Japanese competitors out.",
+      "de": "Singer kaufte Gegauf die Rechte an einem Zickzackpatent für 90 000 Dollar ab. Dann verklagte die Firma Importeure japanischer Maschinen, die etwa 100 Dollar weniger kosteten als Singers billigste Automatik. Der Oberste Gerichtshof sah darin 1963 einen rechtswidrigen Versuch, japanische Konkurrenz auszuschließen."
+     },
+     "kilder": [
+      "us-v-singer-1963"
+     ],
+     "lenker": [
+      {
+       "side": "zigzag",
+       "id": "klage"
+      },
+      {
+       "side": "zigzag",
+       "id": "dom"
       }
      ]
     }

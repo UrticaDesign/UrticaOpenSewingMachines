@@ -31,7 +31,7 @@
       "en": "workers and staff",
       "de": "Arbeiter und Angestellte"
      },
-     "finn": "\\barbeidere|fabrikkarbeid|\\bansatte|\\bansatt\\b|\\bworkers\\b|\\barbeideren?\\b|syerske|employees"
+     "finn": "\\barbeidere|fabrikkarbeid|\\bansatte|\\bansatt\\b|\\bworkers\\b|\\barbeideren?\\b|syerske|employees|der arbeiter\\b"
     },
     {
      "id": "kvinnearbeid",
@@ -97,7 +97,7 @@
       "en": "trade unions",
       "de": "Gewerkschaft"
      },
-     "finn": "fagforening|trade union|fagbeveg|tillitsvalgt|arbeiderbeveg|forening fra|skredderforbund|syerskernes forening"
+     "finn": "fagforening|trade union|fagbeveg|tillitsvalgt|arbeiderbeveg|forening fra|skredderforbund|syerskernes forening|fackligt"
     },
     {
      "id": "hjemmearbeid",
@@ -285,7 +285,7 @@
       "en": "exports and imports",
       "de": "Export und Import"
      },
-     "finn": "eksport|\\bimport|innført"
+     "finn": "eksport|\\bimport|innført|foreign markets|einfuhr|海外市場"
     },
     {
      "id": "verdensmarked",
@@ -352,7 +352,7 @@
       "en": "sewing patterns",
       "de": "Schnittmuster"
      },
-     "finn": "mønsterpapir|mønsterblad|symønst|\\bpatterns\\b|schnittmuster|mönster för|\\bpatron"
+     "finn": "mønsterpapir|mønsterblad|symønst|\\bpatterns\\b|schnittmuster|mönster för|\\bpatron|papirmønster|mønsterforming|tilskjæring"
     },
     {
      "id": "klaer",
@@ -374,7 +374,7 @@
       "en": "mending and making over",
       "de": "Flicken und Umnähen"
      },
-     "finn": "lapping|\\bstopping|\\bstoppe\\b|omsydd|omsøm|sy om|mending|make-?over|gjenbruk av klær|reparasjon av klær"
+     "finn": "lapping|\\bstopping|\\bstoppe\\b|omsydd|omsøm|sy om|mending|make-?over|gjenbruk av klær|reparasjon av klær|\\balterations\\b"
     },
     {
      "id": "broderi",
@@ -396,7 +396,7 @@
       "en": "hems, edges and feet",
       "de": "Säume, Kanten und Füße"
      },
-     "finn": "\\bfall(er|efot|desting)?\\b|kantebånd|rynkefot|tilleggsføtter|glidelås|attachments|\\bføtter\\b"
+     "finn": "\\bfall(er|efot|desting)?\\b|kantebånd|rynkefot|tilleggsføtter|glidelås|attachments|\\bføtter\\b|machine (feet|attachment)|sewing machine accessory|serger accessories"
     },
     {
      "id": "gardiner",
@@ -440,7 +440,7 @@
       "en": "history of the sewing machine",
       "de": "Geschichte der Nähmaschine"
      },
-     "finn": "symaskinens historie|historien om symaskinen|symaskin-historie|tidslinje|history of the sewing|story of the sewing|the sewing machine$|tidlige symaskiner|første symaskinene|symaskinen: |sosial historie|social history|sozialgeschichte"
+     "finn": "symaskinens historie|historien om symaskinen|symaskin-historie|tidslinje|history of the sewing|story of the sewing|the sewing machine$|tidlige symaskiner|første symaskinene|symaskinen: |sosial historie|social history|sozialgeschichte|geschichte der nähmaschine|zur geschichte|entwicklung der nähmaschine|symaskinens utveckling|symaskinens århundrade|in de loop der tijden"
     },
     {
      "id": "utbredelse",
@@ -639,7 +639,7 @@
       "en": "tension and threading",
       "de": "Fadenspannung und Einfädeln"
      },
-     "finn": "trådspenning|nåletreder|\\btråing|thread tension|tres fra"
+     "finn": "trådspenning|nåletreder|\\btråing|thread tension|tres fra|tension adjustment"
     },
     {
      "id": "traakke",
@@ -716,7 +716,7 @@
       "en": "industrial machines",
       "de": "Industrienähmaschinen"
      },
-     "finn": "industrimaskin|konfeksjonsfabrikk|industrial (sewing )?machine|\\bskreddermaskin|zigzagmaskin for skreddere"
+     "finn": "industrimaskin|konfeksjonsfabrikk|industrial (sewing )?machine|\\bskreddermaskin|zigzagmaskin for skreddere|industrisøm"
     },
     {
      "id": "laer",
@@ -739,6 +739,28 @@
       "de": "Funktionsweise"
      },
      "finn": "forklarer (låsest|kjedest|hvordan maskinsøm|zigzag)|skåret opp|gjennomskåret|snittmodell|how a sewing machine|mechanics of the|hvordan tråd og spole virker|mekanikken vises"
+    },
+    {
+     "id": "barnemaskin",
+     "navn": {
+      "no": "barnesymaskiner",
+      "da": "børnesymaskiner",
+      "sv": "barnsymaskiner",
+      "en": "toy sewing machines",
+      "de": "Kindernähmaschinen"
+     },
+     "finn": "barnesymaskin|barnemaskin|\\btoy\\b|kindernähmaschine|kinder-nähmaschine"
+    },
+    {
+     "id": "seil",
+     "navn": {
+      "no": "seil og telt",
+      "da": "sejl og telte",
+      "sv": "segel och tält",
+      "en": "sails and tents",
+      "de": "Segel und Zelte"
+     },
+     "finn": "seilmak|seilloft|sail ?maker|sailmaking|\\btelt\\b"
     }
    ]
   },
@@ -816,7 +838,7 @@
       "en": "repair and restoration",
       "de": "Reparatur und Restaurierung"
      },
-     "finn": "reparasjon(?! (av|og gjenbruk av) klær)|reparere|restor|restaurer|satt fast|refurbish|\\brepair|tas fra hverandre"
+     "finn": "reparasjon(?! (av|og gjenbruk av) klær)|reparere|restor|restaurer|satt fast|refurbish|\\brepair|tas fra hverandre|reparateur|service (manual|book)\\.|mechaniker"
     },
     {
      "id": "deler",
@@ -860,7 +882,7 @@
       "en": "advice on buying an old machine",
       "de": "Rat zum Kauf alter Maschinen"
      },
-     "finn": "kjøp av brukt|råder kjøpere|to buy|on buying|to assess|anbefal(er|es)[^.]*(maskin|singer)"
+     "finn": "kjøp av brukt|råder kjøpere|to buy|on buying|to assess|anbefal(er|es)[^.]*(maskin|singer)|köpråd|kjøpsråd|einkauf von"
     },
     {
      "id": "aarsmodeller",
@@ -916,7 +938,7 @@
       "en": "consumer tests",
       "de": "Verbrauchertests"
      },
-     "finn": "forbrukerrapport|forbrukerblad|warentest|consumer (reports|bulletin)|\\btestet\\b|råd och rön"
+     "finn": "forbrukerrapport|forbrukerblad|warentest|consumer (reports|bulletin)|\\btestet\\b|råd och rön|testresultat|marknadsöversikt"
     },
     {
      "id": "avis",
@@ -960,7 +982,7 @@
       "en": "collectors and groups",
       "de": "Sammler und Gruppen"
      },
-     "finn": "diskusjonsgruppe|\\bsamler|collectors|medlemm?er i gruppen|en eier|\\beieren hadde|\\beier av"
+     "finn": "diskusjonsgruppe|\\bsamler|collectors|medlemm?er i gruppen|en eier|\\beieren hadde|\\beier av|collector'?s guide|für sammler|colección|value guide|antique (american )?sewing|veteran sewing"
     }
    ]
   },
@@ -983,7 +1005,7 @@
       "en": "instalments and hire",
       "de": "Ratenkauf und Miete"
      },
-     "finn": "avbetaling|install?ment|dollar i uken|leide symaskin|utleide|leie av maskin|leie av symaskin|hire.purchase|på kreditt"
+     "finn": "avbetaling|install?ment|dollar i uken|leide symaskin|utleide|leie av maskin|leie av symaskin|hire.purchase|på kreditt|ratengeschäft|abzahlung"
     },
     {
      "id": "reklame",
@@ -1016,7 +1038,7 @@
       "en": "sellers and dealers",
       "de": "Verkäufer und Händler"
      },
-     "finn": "\\bselger|forhandler(en|e|ne)?\\b|\\bagenter\\b|salgsapparat|sales system|salgssystem|selling the|marketing"
+     "finn": "\\bselger|forhandler(en|e|ne)?\\b|\\bagenter\\b|salgsapparat|sales system|salgssystem|selling the|marketing|nähmaschinen-handel|hemförsäljning"
     },
     {
      "id": "navneskilt",
@@ -1491,6 +1513,215 @@
   ],
   "state-dept-894-54-1947": [
    "patent"
+  ],
+  "usda-pattern-alteration-1945": [
+   "monstre"
+  ],
+  "moksnes-monsterforming-1953": [
+   "monstre"
+  ],
+  "andersen-tilskjaering-1969": [
+   "monstre"
+  ],
+  "lgv-singer-brosjyre-1910": [
+   "reklame"
+  ],
+  "fredriksson-textilslojd-2024": [
+   "skole"
+  ],
+  "mkgandhi-symaskin": [
+   "verdensmarked"
+  ],
+  "morales-lican-antay-2025": [
+   "forhandler",
+   "opplaering",
+   "verdensmarked"
+  ],
+  "kaikki-cherehani": [
+   "leksikon"
+  ],
+  "nb-symaskin-1952": [
+   "foto"
+  ],
+  "van-zante-1961": [
+   "kjop"
+  ],
+  "aberdeen-seilmaker-singer": [
+   "museer"
+  ],
+  "nb-borsemakeren-halden": [
+   "historie"
+  ],
+  "bok-brandon-1977": [
+   "firmahistorie"
+  ],
+  "bok-brandon-1996": [
+   "firmahistorie"
+  ],
+  "bok-brandon-pl-2006": [
+   "firmahistorie"
+  ],
+  "bok-bissell-1999": [
+   "firmahistorie"
+  ],
+  "bok-eastley-1983": [
+   "firmahistorie"
+  ],
+  "bok-askaroff-frister": [
+   "firmahistorie"
+  ],
+  "bok-askaroff-husqvarna": [
+   "firmahistorie"
+  ],
+  "bok-askaroff-wanzer": [
+   "firmahistorie"
+  ],
+  "bok-mai-1999": [
+   "firmahistorie"
+  ],
+  "bok-saalfeld-1960": [
+   "firmahistorie"
+  ],
+  "bok-altenburg-1961": [
+   "firmahistorie"
+  ],
+  "bok-wittenberge-1978": [
+   "firmahistorie"
+  ],
+  "bok-dickens-british": [
+   "firmahistorie"
+  ],
+  "bok-gilbert-1970": [
+   "historie"
+  ],
+  "bok-kjellander-1956": [
+   "historie"
+  ],
+  "bok-duncan-1980": [
+   "historie"
+  ],
+  "bok-iwamoto-2014": [
+   "historie"
+  ],
+  "bok-davies-1976": [
+   "verdensmarked",
+   "eksport"
+  ],
+  "bok-delacruz-2021": [
+   "kvinneliv",
+   "verdensmarked"
+  ],
+  "bok-wightman-1996": [
+   "serienummer"
+  ],
+  "bok-singer-recognition-1982": [
+   "serienummer"
+  ],
+  "bok-head-1982": [
+   "samling"
+  ],
+  "bok-law-handbook": [
+   "samling"
+  ],
+  "bok-barnett-1982": [
+   "samling"
+  ],
+  "bok-landgraf-1987": [
+   "samling"
+  ],
+  "bok-landgraf-en": [
+   "samling"
+  ],
+  "bok-wilhelm-2002": [
+   "samling"
+  ],
+  "bok-hamerslag-1982": [
+   "samling"
+  ],
+  "bok-wilhelm-fransk": [
+   "samling"
+  ],
+  "bok-dmv-1912": [
+   "arbeidsforhold",
+   "arbeidere",
+   "fabrikk"
+  ],
+  "bok-kohler-1913": [
+   "fabrikk"
+  ],
+  "bok-eulner-1913": [
+   "fabrikk"
+  ],
+  "bok-stockmann-1931": [
+   "fabrikk"
+  ],
+  "bok-lepper-1920": [
+   "fabrikk"
+  ],
+  "bok-tokyo-1980": [
+   "fabrikk"
+  ],
+  "bok-muchow-1999": [
+   "fabrikk"
+  ],
+  "bok-kaukinen-1995": [
+   "nyttesting"
+  ],
+  "bok-sjosten-1992": [
+   "minner",
+   "kvinneliv"
+  ],
+  "bok-cyborg-1996": [
+   "kvinneliv"
+  ],
+  "bok-heyndrickx-egem": [
+   "museer",
+   "historie"
+  ],
+  "bok-yoshida-1950": [
+   "laerebok"
+  ],
+  "bok-lucking-1985": [
+   "laerebok"
+  ],
+  "bok-kunkel-1997": [
+   "laerebok"
+  ],
+  "bok-giordano-1997": [
+   "laerebok"
+  ],
+  "bok-blodget-2013": [
+   "laerebok"
+  ],
+  "bok-nkti-1979": [
+   "laerebok"
+  ],
+  "bok-gardiner-2022": [
+   "laerebok"
+  ],
+  "bok-ladbury-1987": [
+   "laerebok"
+  ],
+  "bok-bakken-1983": [
+   "laerebok"
+  ],
+  "bok-tobisch-2018": [
+   "laerebok"
+  ],
+  "bok-barber-1979": [
+   "laerebok"
+  ],
+  "bok-nebel-1937": [
+   "laerebok"
+  ],
+  "bok-vasbinder-2013": [
+   "laerebok"
+  ],
+  "bok-eggert-1961": [
+   "laerebok"
+  ],
+  "bok-urquhart-1881": [
+   "laerebok"
   ]
  },
  "fjern": {
