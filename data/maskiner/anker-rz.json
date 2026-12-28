@@ -1,0 +1,233 @@
+{
+  "id": "anker-rz",
+  "merke": "Anker",
+  "modell": "RZ",
+  "klasse": "RZ",
+  "undermerker": [],
+  "aar_fra": 1950,
+  "aar_til": 1959,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Bielefeld",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "ekstern_motor",
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "287",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1950-årene",
+        "da": "1950'erne",
+        "sv": "1950-talet",
+        "en": "1950s"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-anker",
+        "hobbyschneiderin-anker-rz"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Anker-Werke A.-G., Bielefeld, Tyskland",
+        "da": "Anker-Werke A.-G., Bielefeld, Tyskland",
+        "sv": "Anker-Werke A.-G., Bielefeld, Tyskland",
+        "en": "Anker-Werke A.-G., Bielefeld, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "anker-rz-manual",
+        "fiddlebase-anker"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight and zigzag"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "anker-rz-manual",
+        "anker-rz-manual-en",
+        "naehfabrik-anker-rz"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor eller tråkke. Motor kan være ettermontert.",
+        "da": "Motor eller trædeværk. Motoren kan være eftermonteret.",
+        "sv": "Motor eller trampa. Motorn kan vara eftermonterad.",
+        "en": "Motor or treadle. A motor may have been added later."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "anker-rz-manual-en",
+        "hobbyschneiderin-anker-rz",
+        "naehfabrik-anker-rz"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Formen på armen er ikke bekreftet",
+        "da": "Armens form er ikke bekræftet",
+        "sv": "Armens form är inte bekräftad",
+        "en": "Arm type not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "anker-rz-manual",
+        "anker-rz-manual-en"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "System 287",
+        "da": "System 287",
+        "sv": "System 287",
+        "en": "System 287"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "anker-rz-manual",
+        "nmv-anker",
+        "anker-rz-manual-en",
+        "hobbyschneiderin-anker-rz"
+      ],
+      "merknad": {
+        "no": "Vanlige 130/705-nåler er feil her. RZ Automatic bruker derimot 705.",
+        "da": "Almindelige 130/705-nåle er forkerte her. RZ Automatic bruger derimod 705.",
+        "sv": "Vanliga 130/705-nålar är fel här. RZ Automatic använder däremot 705.",
+        "en": "Ordinary 130/705 needles are wrong here. The RZ Automatic, however, takes 705."
+      },
+      "kildemerknad": {
+        "no": "Kildene er uenige: 287 på tysk, 16x87 på engelsk. En forumtråd skriver at de siste maskinene tar 705/130. Kontroller hva som står på din maskin.",
+        "da": "Kilderne er uenige: 287 på tysk, 16x87 på engelsk. En forumtråd skriver, at de sidste maskiner bruger 705/130. Kontrollér, hvad der står på din maskine.",
+        "sv": "Källorna är oense: 287 på tyska, 16x87 på engelska. En forumtråd skriver att de sista maskinerna tar 705/130. Kontrollera vad som står på din maskin.",
+        "en": "The sources disagree: 287 in German, 16x87 in English. A forum thread says the last machines take 705/130. Check what your machine says."
+      }
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Lang rille mot deg",
+        "da": "Lang rille mod dig",
+        "sv": "Lång ränna mot dig",
+        "en": "Long groove towards you"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "anker-rz-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Les av merkeplaten på din maskin.",
+        "da": "Varierer. Aflæs mærkepladen på din maskine.",
+        "sv": "Varierar. Läs av märkplåten på din maskin.",
+        "en": "Varies. Read the rating plate on your machine."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Syr zigzagsøm og bruker en annen nål enn de fleste husholdningsmaskiner.",
+    "da": "Syr zigzagsøm og bruger en anden nål end de fleste husholdningsmaskiner.",
+    "sv": "Syr sicksacksöm och använder en annan nål än de flesta hushållsmaskiner.",
+    "en": "Zigzag machine that takes a different needle from most household machines."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Anker RZ er fra 1950-årene.",
+          "da": "Anker RZ er fra 1950'erne.",
+          "sv": "Anker RZ är från 1950-talet.",
+          "en": "The Anker RZ is from the 1950s."
+        },
+        "kilder": [
+          "nmv-anker"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Nålen kan stå til venstre, i midten eller til høyre. Det hjelper når du syr tett inntil en kant eller lager knapphull.",
+          "da": "Nålen kan stå til venstre, i midten eller til højre. Det hjælper, når du syr tæt ind til en kant eller laver knaphuller.",
+          "sv": "Nålen kan stå till vänster, i mitten eller till höger. Det hjälper när du syr tätt intill en kant eller gör knapphål.",
+          "en": "The needle can sit left, centre or right. That helps when you sew close to an edge or make buttonholes."
+        },
+        "kilder": [
+          "anker-rz-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Transportøren kan senkes, så du kan stoppe og brodere fritt.",
+          "da": "Transportøren kan sænkes, så du kan stoppe og brodere frit.",
+          "sv": "Mataren kan sänkas, så att du kan stoppa och brodera fritt.",
+          "en": "The feed can be lowered, so you can darn and embroider freely."
+        },
+        "kilder": [
+          "anker-rz-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den bruker nålsystem 287, ikke den vanlige typen 130/705. Kontroller nålen før du kjøper nye.",
+          "da": "Den bruger nålesystem 287, ikke den almindelige type 130/705. Kontrollér nålen, før du køber nye.",
+          "sv": "Den använder nålsystem 287, inte den vanliga typen 130/705. Kontrollera nålen innan du köper nya.",
+          "en": "It uses needle system 287, not the common 130/705 type. Check the needle before you buy new ones."
+        },
+        "kilder": [
+          "anker-rz-manual"
+        ]
+      }
+    ]
+  }
+}

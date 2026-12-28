@@ -1,0 +1,221 @@
+{
+  "id": "kayser-ka-s",
+  "merke": "Kayser",
+  "modell": "KA-S Automatic",
+  "klasse": "KA-S",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Karlsruhe-Durlach",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "oscillerende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Karlsruhe-Durlach, Tyskland",
+        "da": "Karlsruhe-Durlach, Tyskland",
+        "sv": "Karlsruhe-Durlach, Tyskland",
+        "en": "Karlsruhe-Durlach, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kayser-ka-s-manual-de",
+        "nmv-kayser"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og mønstersøm",
+        "da": "Ligesøm, zigzagsøm og mønstersøm",
+        "sv": "Raksöm, sicksacksöm och mönstersöm",
+        "en": "Straight, zigzag and pattern stitches"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kayser-ka-s-manual-de"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke eller motor",
+        "da": "Trædeværk eller motor",
+        "sv": "Trampa eller motor",
+        "en": "Treadle or motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kayser-ka-s-manual-de"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kayser-ka-s-manual-de"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-kayser"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende sentralspolegriper",
+        "da": "Oscillerende centralspolegriber",
+        "sv": "Oscillerande centralspolgripare",
+        "en": "Oscillating central bobbin hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-kayser"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kayser-ka-s-manual-de"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 (130/705 H)",
+        "da": "705 (130/705 H)",
+        "sv": "705 (130/705 H)",
+        "en": "705 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kayser-ka-s-manual-de",
+        "nmv-kayser"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bakover",
+        "da": "Flad side bagud",
+        "sv": "Platt sida bakåt",
+        "en": "Flat side to the back"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kayser-ka-s-manual-de"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Sammenlign voltallet på maskinens merkeplate med strømnettet",
+        "da": "Sammenlign spændingen på maskinens mærkeplade med elnettet",
+        "sv": "Jämför spänningen på maskinens märkplåt med elnätet",
+        "en": "Compare the voltage on the machine's plate with the mains"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kayser-ka-s-manual-de"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Automatisk mønstersøm med doble skiver.",
+    "da": "Automatisk mønstersøm med dobbelte skiver.",
+    "sv": "Automatisk mönstersöm med dubbla skivor.",
+    "en": "Automatic pattern stitching with double cams."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Firmaet Kayser ble slått sammen med firmaet Gritzner. KA-S ble produsert på fabrikken til Gritzner-Kayser i Karlsruhe-Durlach.",
+          "da": "Firmaet Kayser blev lagt sammen med firmaet Gritzner. KA-S blev produceret på fabrikken hos Gritzner-Kayser i Karlsruhe-Durlach.",
+          "sv": "Företaget Kayser slogs samman med företaget Gritzner. KA-S tillverkades på fabriken hos Gritzner-Kayser i Karlsruhe-Durlach.",
+          "en": "The company Kayser merged with the company Gritzner. The KA-S was produced at the Gritzner-Kayser factory in Karlsruhe-Durlach."
+        },
+        "kilder": [
+          "kayser-ka-s-manual-de",
+          "nmv-kayser"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Fem doble skiver gir ti ulike mønstre.",
+          "da": "Fem dobbelte skiver giver ti forskellige mønstre.",
+          "sv": "Fem dubbla skivor ger tio olika mönster.",
+          "en": "Five double cams give ten different patterns."
+        },
+        "kilder": [
+          "kayser-ka-s-manual-de"
+        ]
+      }
+    ]
+  }
+}

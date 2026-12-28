@@ -1,0 +1,220 @@
+{
+  "id": "pfaff-93",
+  "merke": "Pfaff",
+  "modell": "93",
+  "klasse": "93",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Karlsruhe-Durlach",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "spolehus",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Karlsruhe-Durlach, Tyskland",
+        "da": "Karlsruhe-Durlach, Tyskland",
+        "sv": "Karlsruhe-Durlach, Tyskland",
+        "en": "Karlsruhe-Durlach, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-93-manual-de",
+        "gritzner-gu-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og strekksting",
+        "da": "Ligesøm, zigzagsøm og stræksting",
+        "sv": "Raksöm, sicksacksöm och stretchstygn",
+        "en": "Straight, zigzag and stretch stitches"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-93-manual-de"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-93-manual-de"
+      ],
+      "merknad": {
+        "no": "Hvor motoren sitter, er ikke bekreftet.",
+        "da": "Hvor motoren sidder, er ikke bekræftet.",
+        "sv": "Var motorn sitter är inte bekräftat.",
+        "en": "Where the motor sits is not confirmed."
+      }
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-93-manual-de"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-93-manual-de"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-93-manual-de"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-93-manual-de"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "System 130 (130/705 H)",
+        "da": "System 130 (130/705 H)",
+        "sv": "System 130 (130/705 H)",
+        "en": "System 130 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-93-manual-de"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bakover, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-93-manual-de"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Sammenlign voltallet på maskinens merkeplate med strømnettet",
+        "da": "Sammenlign spændingen på maskinens mærkeplade med elnettet",
+        "sv": "Jämför spänningen på maskinens märkplåt med elnätet",
+        "en": "Compare the voltage on the machine's plate with the mains"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Friarmsmaskin med nyttesting og strekksting.",
+    "da": "Friarmsmaskine med nyttesting og stræksting.",
+    "sv": "Friarmsmaskin med nyttostygn och stretchstygn.",
+    "en": "Free-arm machine with utility and stretch stitches."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Pfaff 93 er knyttet til fabrikken i Karlsruhe-Durlach, der Gritzner-Kayser holdt til.",
+          "da": "Pfaff 93 er knyttet til fabrikken i Karlsruhe-Durlach, hvor Gritzner-Kayser holdt til.",
+          "sv": "Pfaff 93 är knuten till fabriken i Karlsruhe-Durlach, där Gritzner-Kayser höll till.",
+          "en": "The Pfaff 93 is linked to the works in Karlsruhe-Durlach, the home of Gritzner-Kayser."
+        },
+        "kilder": [
+          "pfaff-93-manual-de",
+          "gritzner-gu-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Friarmen er særlig nyttig når du skal stoppe hull i smale, rørformede plagg. Griperen tåler over 1200 sting i minuttet.",
+          "da": "Friarmen er særlig nyttig, når du skal stoppe huller i smalle, rørformede stykker tøj. Griberen tåler over 1200 sting i minuttet.",
+          "sv": "Friarmen är särskilt användbar när du ska stoppa hål i smala, rörformade plagg. Griparen tål över 1200 stygn i minuten.",
+          "en": "The free arm is especially useful for darning narrow, tubular garments. The hook copes with over 1200 stitches a minute."
+        },
+        "kilder": [
+          "pfaff-93-manual-de"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Maskinpost i UrticaOpenSewingMachines",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "merke",
+    "undermerker",
+    "modell",
+    "klasse",
+    "aar_fra",
+    "aar_til",
+    "datering_type",
+    "dato_presisjon",
+    "usikkerhetsintervall",
+    "lokaliteter",
+    "samme_plattform_som",
+    "klon_av",
+    "produksjonstall",
+    "prisutvikling",
+    "stingtype",
+    "drivverk",
+    "betjening",
+    "arm",
+    "spoleplassering",
+    "gripertype",
+    "spolesystem",
+    "naalesystem",
+    "naal_flat_side",
+    "materiale",
+    "tilbehor",
+    "spenning",
+    "belegg",
+    "kjennetegn",
+    "omtale"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "merke": {
+      "type": "string"
+    },
+    "undermerker": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "modell": {
+      "type": "string"
+    },
+    "klasse": {
+      "type": "string"
+    },
+    "aar_fra": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1800,
+      "maximum": 2000
+    },
+    "aar_til": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1800,
+      "maximum": 2000
+    },
+    "datering_type": {
+      "type": "string",
+      "enum": [
+        "produksjonsaar",
+        "introduksjon",
+        "patentdato",
+        "serienummer_tildeling",
+        "dokumentert_eksemplar",
+        "estimat",
+        "ukjent"
+      ]
+    },
+    "dato_presisjon": {
+      "type": "string",
+      "enum": [
+        "eksakt_dato",
+        "maaned_aar",
+        "aar",
+        "intervall",
+        "ukjent"
+      ]
+    },
+    "usikkerhetsintervall": {
+      "type": "string"
+    },
+    "lokaliteter": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "rolle",
+          "land"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "rolle": {
+            "type": "string",
+            "enum": [
+              "fabrikk",
+              "produksjonsland",
+              "salgssted",
+              "museum",
+              "arkiv"
+            ]
+          },
+          "by": {
+            "type": "string"
+          },
+          "region": {
+            "type": "string"
+          },
+          "land": {
+            "type": "string"
+          },
+          "lat": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "lon": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "koordinat_presisjon": {
+            "type": "string",
+            "enum": [
+              "eksakt",
+              "by",
+              "region",
+              "land",
+              "ukjent"
+            ]
+          }
+        }
+      }
+    },
+    "samme_plattform_som": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      }
+    },
+    "klon_av": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]*$"
+    },
+    "produksjonstall": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "antall",
+          "tidsrom",
+          "kilder"
+        ],
+        "properties": {
+          "antall": {
+            "type": "integer"
+          },
+          "tidsrom": {
+            "type": "string"
+          },
+          "fabrikk": {
+            "type": "string"
+          },
+          "datering_type": {
+            "type": "string"
+          },
+          "usikkerhet": {
+            "type": "string"
+          },
+          "kilder": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            }
+          }
+        }
+      }
+    },
+    "prisutvikling": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "aar",
+          "belop",
+          "valuta",
+          "land",
+          "kilder"
+        ],
+        "properties": {
+          "aar": {
+            "type": "integer"
+          },
+          "belop": {
+            "type": "number"
+          },
+          "valuta": {
+            "type": "string"
+          },
+          "land": {
+            "type": "string"
+          },
+          "betaling": {
+            "type": "string",
+            "enum": [
+              "kontant",
+              "avbetaling"
+            ]
+          },
+          "kilder": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            }
+          }
+        }
+      }
+    },
+    "stingtype": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "rettsom",
+          "zigzag",
+          "kam_monster"
+        ]
+      }
+    },
+    "drivverk": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "haandsveiv",
+          "treadle",
+          "ekstern_motor",
+          "integrert_motor"
+        ]
+      }
+    },
+    "betjening": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "knespak",
+          "fotpedal"
+        ]
+      }
+    },
+    "arm": {
+      "type": "string",
+      "enum": [
+        "friarm",
+        "flat",
+        "ukjent"
+      ]
+    },
+    "spoleplassering": {
+      "type": "string",
+      "enum": [
+        "ovenfra",
+        "spolehus",
+        "ukjent"
+      ]
+    },
+    "gripertype": {
+      "type": "string"
+    },
+    "spolesystem": {
+      "type": "string"
+    },
+    "naalesystem": {
+      "type": "string"
+    },
+    "naal_flat_side": {
+      "type": "string",
+      "enum": [
+        "venstre",
+        "hoyre",
+        "bak",
+        "ukjent"
+      ]
+    },
+    "materiale": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "stopejern",
+          "aluminium",
+          "metall"
+        ]
+      }
+    },
+    "tilbehor": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "spenning": {
+      "type": "object",
+      "required": [
+        "volt",
+        "stromtype",
+        "merkeplate"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "volt": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "stromtype": {
+          "type": "string",
+          "enum": [
+            "ac",
+            "dc",
+            "ac_dc",
+            "ukjent"
+          ]
+        },
+        "merkeplate": {
+          "type": "string"
+        }
+      }
+    },
+    "belegg": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "aar",
+        "sting",
+        "drivverk",
+        "naal",
+        "spole",
+        "spenning"
+      ],
+      "properties": {
+        "aar": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "sted": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "sting": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "drivverk": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "betjening": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "arm": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "materiale": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "griper": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "spole": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "naal": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "naalretning": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "trykkfot": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "plattform": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "konstruktor": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "patent": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "tilbehor": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "spenning": {
+          "type": "object",
+          "required": [
+            "tekst",
+            "nivaa",
+            "kilder"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tekst": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "nivaa": {
+              "type": "string",
+              "enum": [
+                "bekreftet",
+                "kildebelagt_utkast",
+                "trenger_kilde"
+              ]
+            },
+            "kilder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            },
+            "merknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            },
+            "kildemerknad": {
+              "type": "object",
+              "required": [
+                "no",
+                "da",
+                "sv",
+                "en"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "no": {
+                  "type": "string"
+                },
+                "da": {
+                  "type": "string"
+                },
+                "sv": {
+                  "type": "string"
+                },
+                "en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "kjennetegn": {
+      "type": "object",
+      "required": [
+        "no",
+        "da",
+        "sv",
+        "en"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "no": {
+          "type": "string"
+        },
+        "da": {
+          "type": "string"
+        },
+        "sv": {
+          "type": "string"
+        },
+        "en": {
+          "type": "string"
+        }
+      }
+    },
+    "omtale": {
+      "type": "object",
+      "required": [
+        "historie",
+        "spesielt"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "historie": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "tekst",
+              "kilder"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "tekst": {
+                "type": "object",
+                "required": [
+                  "no",
+                  "da",
+                  "sv",
+                  "en"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "no": {
+                    "type": "string"
+                  },
+                  "da": {
+                    "type": "string"
+                  },
+                  "sv": {
+                    "type": "string"
+                  },
+                  "en": {
+                    "type": "string"
+                  }
+                }
+              },
+              "kilder": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "spesielt": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "tekst",
+              "kilder"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "tekst": {
+                "type": "object",
+                "required": [
+                  "no",
+                  "da",
+                  "sv",
+                  "en"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "no": {
+                    "type": "string"
+                  },
+                  "da": {
+                    "type": "string"
+                  },
+                  "sv": {
+                    "type": "string"
+                  },
+                  "en": {
+                    "type": "string"
+                  }
+                }
+              },
+              "kilder": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

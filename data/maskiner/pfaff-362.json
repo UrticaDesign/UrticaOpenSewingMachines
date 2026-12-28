@@ -1,0 +1,242 @@
+{
+  "id": "pfaff-362",
+  "merke": "Pfaff",
+  "modell": "362",
+  "klasse": "362",
+  "undermerker": [
+    "362-261"
+  ],
+  "aar_fra": 1955,
+  "aar_til": 1965,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Gjelder modellgruppen.",
+  "lokaliteter": [
+    {
+      "rolle": "produksjonsland",
+      "by": "",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "land"
+    }
+  ],
+  "samme_plattform_som": [
+    "pfaff-260",
+    "pfaff-360"
+  ],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "spolehus",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Omtrent 1955–1965",
+        "da": "Cirka 1955–1965",
+        "sv": "Ungefär 1955–1965",
+        "en": "About 1955–1965"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kutak-230"
+      ],
+      "kildemerknad": {
+        "no": "Tidsrommet gjelder hele modellgruppen, ikke 362 alene.",
+        "da": "Tidsrummet gælder hele modelgruppen, ikke 362 alene.",
+        "sv": "Tidsperioden gäller hela modellgruppen, inte bara 362.",
+        "en": "The period covers the whole model group, not the 362 alone."
+      }
+    },
+    "sted": {
+      "tekst": {
+        "no": "Tyskland. Hvilken fabrikk er ikke bekreftet.",
+        "da": "Tyskland. Hvilken fabrik er ikke bekræftet.",
+        "sv": "Tyskland. Vilken fabrik är inte bekräftat.",
+        "en": "Germany. The factory is not confirmed."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og mønstersøm",
+        "da": "Ligesøm, zigzagsøm og mønstersøm",
+        "sv": "Raksöm, sicksacksöm och mönstersöm",
+        "en": "Straight, zigzag and pattern stitches"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-362-manual-de"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-362-manual-de"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-362-manual-de",
+        "wikipedia-pfaff"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper på tvers",
+        "da": "Roterende griber på tværs",
+        "sv": "Roterande gripare på tvären",
+        "en": "Transverse rotary hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-362-manual-de"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-362-manual-de"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130 R (130/705 H)",
+        "da": "130 R (130/705 H)",
+        "sv": "130 R (130/705 H)",
+        "en": "130 R (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-362-manual-de"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bakover, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-362-manual-de"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Sammenlign voltallet på maskinens merkeplate med strømnettet",
+        "da": "Sammenlign spændingen på maskinens mærkeplade med elnettet",
+        "sv": "Jämför spänningen på maskinens märkplåt med elnätet",
+        "en": "Compare the voltage on the machine's plate with the mains"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-362-manual-de"
+      ],
+      "merknad": {
+        "no": "Hvor motoren sitter, er ikke bekreftet.",
+        "da": "Hvor motoren sidder, er ikke bekræftet.",
+        "sv": "Var motorn sitter är inte bekräftat.",
+        "en": "Where the motor sits is not confirmed."
+      }
+    }
+  },
+  "kjennetegn": {
+    "no": "Friarmsmaskin med nåletreder og en arbeidsplate som kan felles ned.",
+    "da": "Friarmsmaskine med nåletråder og en arbejdsplade, der kan klappes ned.",
+    "sv": "Friarmsmaskin med nålpåträdare och en arbetsskiva som kan fällas ner.",
+    "en": "Free-arm machine with needle threader and a fold-down sewing plate."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Pfaff 362 er friarmsutgaven av Pfaff 260.",
+          "da": "Pfaff 362 er friarmsudgaven af Pfaff 260.",
+          "sv": "Pfaff 362 är friarmsutförandet av Pfaff 260.",
+          "en": "The Pfaff 362 is the free-arm version of the Pfaff 260."
+        },
+        "kilder": [
+          "wikipedia-pfaff"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "362 Automatic har innebygd nåletreder. Stopmatic stopper maskinen med nålen oppe, så stoffet er lett å ta ut.",
+          "da": "362 Automatic har indbygget nåletråder. Stopmatic stopper maskinen med nålen oppe, så stoffet er let at tage ud.",
+          "sv": "362 Automatic har inbyggd nålpåträdare. Stopmatic stannar maskinen med nålen uppe, så att tyget är lätt att ta ut.",
+          "en": "The 362 Automatic has a built-in needle threader. Stopmatic stops the machine with the needle up, so the fabric is easy to remove."
+        },
+        "kilder": [
+          "pfaff-362-manual-de"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Transportøren kan senkes når du vil stoppe eller brodere.",
+          "da": "Transportøren kan sænkes, når du vil stoppe eller brodere.",
+          "sv": "Mataren kan sänkas när du vill stoppa eller brodera.",
+          "en": "The feed can be lowered for darning or embroidery."
+        },
+        "kilder": [
+          "pfaff-362-manual-de"
+        ]
+      }
+    ]
+  }
+}

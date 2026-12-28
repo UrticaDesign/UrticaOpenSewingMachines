@@ -1,0 +1,280 @@
+{
+  "id": "necchi-bu",
+  "merke": "Necchi",
+  "modell": "BU",
+  "klasse": "BU",
+  "undermerker": [
+    "BU Nova",
+    "BU Mira"
+  ],
+  "aar_fra": 1932,
+  "aar_til": 1951,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Pavia",
+      "region": "",
+      "land": "Italia",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "ekstern_motor",
+    "treadle"
+  ],
+  "betjening": [
+    "knespak",
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "oscillerende",
+  "spolesystem": "15",
+  "naalesystem": "15x1",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1932. Fortsatt i salg i 1951.",
+        "da": "Fra 1932. Stadig i salg i 1951.",
+        "sv": "Från 1932. Fortfarande till salu 1951.",
+        "en": "From 1932. Still sold in 1951."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "quilting-necchi",
+        "necchi-bu-manual",
+        "necchi-historie",
+        "wikipedia-necchi",
+        "fiddlebase-necchi"
+      ],
+      "kildemerknad": {
+        "no": "1932 bygger på én blogg. Bruksanvisningen er fra 1951. Sluttåret er ikke kjent.",
+        "da": "1932 bygger på én blog. Brugsanvisningen er fra 1951. Slutåret kendes ikke.",
+        "sv": "1932 bygger på en enda blogg. Bruksanvisningen är från 1951. Slutåret är inte känt.",
+        "en": "1932 relies on one blog. The manual is from 1951. The end year is not known."
+      }
+    },
+    "sted": {
+      "tekst": {
+        "no": "Vittorio Necchi S.p.A., Pavia, Italia",
+        "da": "Vittorio Necchi S.p.A., Pavia, Italien",
+        "sv": "Vittorio Necchi S.p.A., Pavia, Italien",
+        "en": "Vittorio Necchi S.p.A., Pavia, Italy"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "necchi-service",
+        "necchi-historie"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight and zigzag"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "necchi-bu-manual",
+        "necchi-historie",
+        "wikipedia-necchi"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor med reim, eller tråkke",
+        "da": "Motor med rem, eller trædeværk",
+        "sv": "Motor med rem, eller trampa",
+        "en": "Belt-driven motor, or treadle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "necchi-bu-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Knestyring eller fotpedal",
+        "da": "Knæstyring eller fodpedal",
+        "sv": "Knästyrning eller fotpedal",
+        "en": "Knee or foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "necchi-bu-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende griper",
+        "da": "Oscillerende griber",
+        "sv": "Oscillerande gripare",
+        "en": "Oscillating shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "necchi-service"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Klasse 15 i løst spolehus",
+        "da": "Klasse 15 i løs spolekapsel",
+        "sv": "Klass 15 i lös spolkapsel",
+        "en": "Class 15 in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "quilting-necchi",
+        "necchi-bu-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "necchi-bu-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side til høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "necchi-bu-manual"
+      ]
+    },
+    "trykkfot": {
+      "tekst": {
+        "no": "Høyt feste",
+        "da": "Højt skaft",
+        "sv": "Högt fäste",
+        "en": "High shank"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "quilting-necchi"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Nettet skal ligge innenfor 10 V fra tallet på motoren.",
+        "da": "Varierer. Elnettet skal ligge inden for 10 V fra tallet på motoren.",
+        "sv": "Varierar. Elnätet ska ligga inom 10 V från talet på motorn.",
+        "en": "Varies. The mains must be within 10 V of the figure on the motor."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "necchi-bu-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Tidlig husholdningsmaskin med zigzagsøm og reimdrevet motor.",
+    "da": "Tidlig husholdningsmaskine med zigzagsøm og remdrevet motor.",
+    "sv": "Tidig hushållsmaskin med sicksacksöm och remdriven motor.",
+    "en": "Early household zigzag machine with a belt-driven motor."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "BU kom i 1932, og bokstavene står for en maskin med zigzagsøm. Senere fulgte BU Nova og BU Mira. De har navneskilt, mens de tidlige maskinene mangler det.",
+          "da": "BU kom i 1932, og bogstaverne står for en maskine med zigzagsøm. Senere fulgte BU Nova og BU Mira. De har navneskilt, mens de tidlige maskiner mangler det.",
+          "sv": "BU kom 1932, och bokstäverna står för en maskin med sicksacksöm. Senare följde BU Nova och BU Mira. De har namnskylt, medan de tidiga maskinerna saknar den.",
+          "en": "The BU came in 1932, and the letters stand for a machine with zigzag. BU Nova and BU Mira followed later. They carry a badge, while the early machines do not."
+        },
+        "kilder": [
+          "quilting-necchi"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Foten kan stå i en egen stilling for stopping og brodering. Den heter «Ricamo», som er italiensk for broderi, og ordet står bak på frontplaten.",
+          "da": "Foden kan stå i en særlig stilling til stopning og broderi. Den hedder «Ricamo», som er italiensk for broderi, og ordet står bag på frontpladen.",
+          "sv": "Foten kan stå i ett särskilt läge för stoppning och broderi. Det heter ”Ricamo”, som är italienska för broderi, och ordet står på frontplåtens baksida.",
+          "en": "The presser foot has a separate position for darning and embroidery. It is called “Ricamo”, Italian for embroidery, and the word is marked on the back of the face plate."
+        },
+        "kilder": [
+          "necchi-bu-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Stingplaten løftes rett av uten skruer, så det er enkelt å gjøre rent under den.",
+          "da": "Stingpladen løftes lige af uden skruer, så det er nemt at gøre rent under den.",
+          "sv": "Stygnplåten lyfts rakt av utan skruvar, så det är enkelt att göra rent under den.",
+          "en": "The needle plate lifts straight off without screws, which makes cleaning under it easy."
+        },
+        "kilder": [
+          "necchi-bu-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Undertråden kan spoles mens du syr, fordi maskinen har to snellepinner.",
+          "da": "Undertråden kan spoles, mens du syr, fordi maskinen har to trådpinde.",
+          "sv": "Undertråden kan spolas medan du syr, eftersom maskinen har två trådrullepinnar.",
+          "en": "You can wind a bobbin while sewing, because the machine has two spool pins."
+        },
+        "kilder": [
+          "necchi-bu-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "BU Mira kan sy pyntesting automatisk med et løst mønsterhjul, kalt Wonder Wheel.",
+          "da": "BU Mira kan sy pyntesting automatisk med et løst mønsterhjul, kaldet Wonder Wheel.",
+          "sv": "BU Mira kan sy dekorstygn automatiskt med ett löst mönsterhjul, kallat Wonder Wheel.",
+          "en": "The BU Mira can sew decorative stitches automatically with a removable pattern wheel, called the Wonder Wheel."
+        },
+        "kilder": [
+          "quilting-necchi"
+        ]
+      }
+    ]
+  }
+}

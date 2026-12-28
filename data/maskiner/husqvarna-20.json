@@ -1,0 +1,211 @@
+{
+  "id": "husqvarna-20",
+  "merke": "Husqvarna",
+  "modell": "20 Zig-Zag",
+  "klasse": "20",
+  "undermerker": [
+    "20"
+  ],
+  "aar_fra": 1953,
+  "aar_til": 1955,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Huskvarna",
+      "region": "",
+      "land": "Sverige",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [
+    "stopejern"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1953–1955",
+        "da": "1953–1955",
+        "sv": "1953–1955",
+        "en": "1953–1955"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna",
+        "singer-husqvarna-historie"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Huskvarna, Sverige",
+        "da": "Huskvarna, Sverige",
+        "sv": "Huskvarna, Sverige",
+        "en": "Huskvarna, Sweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-husqvarna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight and zigzag"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-20-manual-en",
+        "heltborg-husqvarna"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "hobbyschneiderin-husqvarna",
+        "nmv-husqvarna"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Kropp i støpejern",
+        "da": "Krop i støbejern",
+        "sv": "Kropp i gjutjärn",
+        "en": "Cast-iron body"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-husqvarna-historie"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Nåløyet vender mot deg når du sitter foran maskinen",
+        "da": "Nåleøjet vender mod dig, når du sidder foran maskinen",
+        "sv": "Nålsögat vetter mot dig när du sitter framför maskinen",
+        "en": "The needle's eye faces you when you sit in front of the machine"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-20-manual-en"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Sammenlign voltallet på maskinens merkeplate med strømnettet",
+        "da": "Sammenlign spændingen på maskinens mærkeplade med elnettet",
+        "sv": "Jämför spänningen på maskinens märkplåt med elnätet",
+        "en": "Compare the voltage on the machine's plate with the mains"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spoletypen er ikke bekreftet",
+        "da": "Spoletypen er ikke bekræftet",
+        "sv": "Spoltypen är inte bekräftad",
+        "en": "The bobbin type is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor",
+        "da": "Indbygget motor",
+        "sv": "Inbyggd motor",
+        "en": "Built-in motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-husqvarna"
+      ],
+      "kildemerknad": {
+        "no": "Kilden viser utgaven 20 E.",
+        "da": "Kilden viser udgaven 20 E.",
+        "sv": "Källan visar utförandet 20 E.",
+        "en": "The source shows the 20 E version."
+      }
+    }
+  },
+  "kjennetegn": {
+    "no": "Tidlig Husqvarna med friarm og zigzagsøm.",
+    "da": "Tidlig Husqvarna med friarm og zigzagsøm.",
+    "sv": "Tidig Husqvarna med friarm och sicksacksöm.",
+    "en": "Early Husqvarna with free arm and zigzag."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Husqvarna 20 ble laget fra 1953 til 1955. Den regnes som Husqvarnas første zigzagmaskin for private.",
+          "da": "Husqvarna 20 blev lavet fra 1953 til 1955. Den regnes for Husqvarnas første zigzagmaskine til private.",
+          "sv": "Husqvarna 20 tillverkades från 1953 till 1955. Den räknas som Husqvarnas första sicksackmaskin för privatpersoner.",
+          "en": "The Husqvarna 20 was made from 1953 to 1955. It is regarded as Husqvarna's first zigzag machine for private use."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Maskinen har gir, og griperen er laget for ikke å sette seg fast.",
+          "da": "Maskinen har gear, og griberen er lavet, så den ikke sætter sig fast.",
+          "sv": "Maskinen har växel, och griparen är gjord för att inte fastna.",
+          "en": "The machine has a gearshift, and the hook is designed not to jam."
+        },
+        "kilder": [
+          "singer-husqvarna-historie"
+        ]
+      }
+    ]
+  }
+}

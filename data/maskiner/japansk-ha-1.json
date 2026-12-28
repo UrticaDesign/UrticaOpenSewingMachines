@@ -1,0 +1,267 @@
+{
+  "id": "japansk-ha-1",
+  "merke": "Flere merker",
+  "modell": "Japansk HA-1 (15-klone)",
+  "klasse": "15",
+  "undermerker": [
+    "Piedmont",
+    "Crown",
+    "Liberty",
+    "Queen",
+    "Victor"
+  ],
+  "aar_fra": 1946,
+  "aar_til": 1969,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "«Etter andre verdenskrig». Sluttåret er ikke dokumentert.",
+  "lokaliteter": [
+    {
+      "rolle": "produksjonsland",
+      "by": "",
+      "region": "",
+      "land": "Japan",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "land"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "singer-15-88-89",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "oscillerende, vertikal",
+  "spolesystem": "15",
+  "naalesystem": "15x1",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Etter andre verdenskrig, trolig til slutten av 1960-tallet",
+        "da": "Efter anden verdenskrig, formentlig til slutningen af 1960'erne",
+        "sv": "Efter andra världskriget, troligen till slutet av 1960-talet",
+        "en": "After the Second World War, probably until the late 1960s"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ha1-manual",
+        "needlebar-badged"
+      ],
+      "merknad": {
+        "no": "Årene i filteret er et anslag.",
+        "da": "Årene i filteret er et skøn.",
+        "sv": "Åren i filtret är en uppskattning.",
+        "en": "The years used in the filter are an estimate."
+      }
+    },
+    "sted": {
+      "tekst": {
+        "no": "Japan og andre land i Øst-Asia",
+        "da": "Japan og andre lande i Østasien",
+        "sv": "Japan och andra länder i Östasien",
+        "en": "Japan and other countries in East Asia"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ha1-manual",
+        "needlebar-badged"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, forover og bakover",
+        "da": "Ligesøm, frem og tilbage",
+        "sv": "Raksöm, framåt och bakåt",
+        "en": "Straight stitch, forward and reverse"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ha1-manual",
+        "needlebar-badged"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Påbygd motor, ofte montert i mottakerlandet",
+        "da": "Påbygget motor, ofte monteret i modtagerlandet",
+        "sv": "Påbyggd motor, ofta monterad i mottagarlandet",
+        "en": "Attached motor, often fitted in the destination country"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-badged"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Vertikal oscillerende griper",
+        "da": "Lodret oscillerende griber",
+        "sv": "Vertikal oscillerande gripare",
+        "en": "Vertical oscillating hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-badged"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Klasse 15 i løst spolehus",
+        "da": "Klasse 15 i løs spolekapsel",
+        "sv": "Klass 15 i lös spolkapsel",
+        "en": "Class 15 in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ha1-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1, 705 eller HAx1",
+        "da": "15x1, 705 eller HAx1",
+        "sv": "15x1, 705 eller HAx1",
+        "en": "15x1, 705 or HAx1"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ha1-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ha1-manual"
+      ]
+    },
+    "trykkfot": {
+      "tekst": {
+        "no": "Lavt skaft",
+        "da": "Lavt skaft",
+        "sv": "Lågt fäste",
+        "en": "Low shank"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-badged"
+      ]
+    },
+    "plattform": {
+      "tekst": {
+        "no": "Mekanisk klone av eldre Singer 15, solgt under hundrevis av navn",
+        "da": "Mekanisk klon af ældre Singer 15, solgt under hundredvis af navne",
+        "sv": "Mekanisk klon av äldre Singer 15, såld under hundratals namn",
+        "en": "Mechanical clone of the older Singer 15, sold under hundreds of names"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ha1-manual"
+      ],
+      "merknad": {
+        "no": "Navnet på maskinen sier derfor lite om hvem som laget den.",
+        "da": "Navnet på maskinen siger derfor ikke meget om, hvem der har lavet den.",
+        "sv": "Namnet på maskinen säger därför inte mycket om vem som tillverkade den.",
+        "en": "The name on the machine therefore says little about who made it."
+      }
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Kan være laget for 100 V eller 110 V. Les av motorskiltet.",
+        "da": "Kan være lavet til 100 V eller 110 V. Aflæs motorskiltet.",
+        "sv": "Kan vara gjord för 100 V eller 110 V. Läs av motorskylten.",
+        "en": "May be made for 100 V or 110 V. Read the motor plate."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Ligner en Singer 15, men har et annet navn og flat side av nålen mot høyre.",
+    "da": "Ligner en Singer 15, men har et andet navn og nålens flade side mod højre.",
+    "sv": "Liknar en Singer 15 men har ett annat namn och nålens platta sida åt höger.",
+    "en": "Looks like a Singer 15, but carries another name and has the flat side of the needle to the right."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Japanske fabrikker laget maskinene for forhandlere i mange land, og forhandleren valgte navnet. Derfor kan like maskiner hete Crown, Liberty, Queen eller Victor.",
+          "da": "Japanske fabrikker lavede maskinerne til forhandlere i mange lande, og forhandleren valgte navnet. Derfor kan ens maskiner hedde Crown, Liberty, Queen eller Victor.",
+          "sv": "Japanska fabriker tillverkade maskinerna för återförsäljare i många länder, och återförsäljaren valde namnet. Därför kan likadana maskiner heta Crown, Liberty, Queen eller Victor.",
+          "en": "Japanese factories made these machines for retailers in many countries, and the retailer chose the name. That is why similar machines can be called Crown, Liberty, Queen or Victor."
+        },
+        "kilder": [
+          "needlebar-badged"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Ofte ble bare selve maskinhodet sendt ut av Japan. Motor, kasse og pedal ble satt på i landet der maskinen ble solgt.",
+          "da": "Ofte blev kun selve maskinhovedet sendt ud af Japan. Motor, kasse og pedal blev sat på i det land, hvor maskinen blev solgt.",
+          "sv": "Ofta skickades bara själva maskinhuvudet från Japan. Motor, låda och pedal sattes på i landet där maskinen såldes.",
+          "en": "Often only the machine head was shipped from Japan. Motor, case and pedal were fitted in the country where the machine was sold."
+        },
+        "kilder": [
+          "needlebar-badged"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "På slutten av 1950-tallet laget 125 japanske firmaer symaskiner. I 1969 var det 25 igjen, men da sto Japan for over halvparten av salget i USA.",
+          "da": "I slutningen af 1950'erne lavede 125 japanske firmaer symaskiner. I 1969 var der 25 tilbage, men da stod Japan for over halvdelen af salget i USA.",
+          "sv": "I slutet av 1950-talet tillverkade 125 japanska firmor symaskiner. 1969 var 25 kvar, men då stod Japan för över hälften av försäljningen i USA.",
+          "en": "In the late 1950s, 125 Japanese companies made sewing machines. By 1969 only 25 were left, but Japan then supplied more than half of sales in the USA."
+        },
+        "kilder": [
+          "needlebar-badged"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den ligner Singer 15, men er ikke en ren kopi. På en maskin solgt som Piedmont er lampen bygd inn, dekkplaten er hengslet, og ringen rundt griperen løsnes med klips.",
+          "da": "Den ligner Singer 15, men er ikke en ren kopi. På en maskine solgt som Piedmont er lampen indbygget, dækpladen er hængslet, og ringen omkring griberen løsnes med klips.",
+          "sv": "Den liknar Singer 15 men är inte en ren kopia. På en maskin såld som Piedmont är lampan inbyggd, täckplåten är gångjärnsförsedd och ringen runt griparen lossas med clips.",
+          "en": "It resembles the Singer 15 but is not a straight copy. On a machine sold as Piedmont, the lamp is built in, the cover plate is hinged, and the ring around the hook is released with clips."
+        },
+        "kilder": [
+          "needlebar-badged"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den samme maskinen har en knapp som senker transportøren til to høyder. Detaljene kan være annerledes på din.",
+          "da": "Den samme maskine har en knap, der sænker transportøren til to højder. Detaljerne kan være anderledes på din.",
+          "sv": "Samma maskin har en knapp som sänker mataren till två höjder. Detaljerna kan vara annorlunda på din.",
+          "en": "The same machine has a knob that lowers the feed dogs to two heights. Details may differ on yours."
+        },
+        "kilder": [
+          "needlebar-badged"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "id": "husqvarna-automatic-21",
+  "merke": "Husqvarna",
+  "modell": "Automatic 21",
+  "klasse": "21",
+  "undermerker": [
+    "21-1",
+    "21-2",
+    "21A",
+    "21E",
+    "Viking"
+  ],
+  "aar_fra": 1955,
+  "aar_til": 1966,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Kildene er uenige om når 21A kom (1958 eller 1961).",
+  "lokaliteter": [
+    {
+      "rolle": "produksjonsland",
+      "by": "",
+      "region": "",
+      "land": "Sverige",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "land"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "spolehus",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [
+    "metall"
+  ],
+  "tilbehor": [
+    "5 nåler",
+    "tvillingnål",
+    "6 spoler",
+    "knapphullsfot",
+    "stoppefot",
+    "mønsterhjul"
+  ],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1955–1966, alle varianter samlet",
+        "da": "1955–1966, alle varianter samlet",
+        "sv": "1955–1966, alla varianter tillsammans",
+        "en": "1955–1966, all variants together"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Sverige",
+        "da": "Sverige",
+        "sv": "Sverige",
+        "en": "Sweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-husqvarna",
+        "fiddlebase-husqvarna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og mønstersøm",
+        "da": "Ligesøm, zigzagsøm og mønstersøm",
+        "sv": "Raksöm, sicksacksöm och mönstersöm",
+        "en": "Straight, zigzag and pattern stitches"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21a-manual",
+        "husqvarna-21e-manual-no"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor med to kileremmer",
+        "da": "Elektrisk motor med to kileremme",
+        "sv": "Elektrisk motor med två kilremmar",
+        "en": "Electric motor with two V-belts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kutak-21"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21a-manual",
+        "husqvarna-21e-manual-no"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Metall, med motordeksel av plast",
+        "da": "Metal, med motordæksel af plast",
+        "sv": "Metall, med motorkåpa av plast",
+        "en": "Metal, with a plastic motor housing"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kutak-21"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kildemerknad": {
+        "no": "Gjelder 21E. De andre utgavene er ikke kontrollert.",
+        "da": "Gælder 21E. De andre udgaver er ikke kontrolleret.",
+        "sv": "Gäller 21E. De andra utförandena är inte kontrollerade.",
+        "en": "Applies to the 21E. The other versions have not been checked."
+      },
+      "kilder": [
+        "husqvarna-21e-manual-no"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kildemerknad": {
+        "no": "Gjelder 21E. De andre utgavene er ikke kontrollert.",
+        "da": "Gælder 21E. De andre udgaver er ikke kontrolleret.",
+        "sv": "Gäller 21E. De andra utförandena är inte kontrollerade.",
+        "en": "Applies to the 21E. The other versions have not been checked."
+      },
+      "kilder": [
+        "husqvarna-21e-manual-no"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side vender bort fra deg, lang rille mot deg",
+        "da": "Flad side vender væk fra dig, lang rille mod dig",
+        "sv": "Platt sida vetter bort från dig, lång ränna mot dig",
+        "en": "Flat side away from you, long groove towards you"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kildemerknad": {
+        "no": "Gjelder 21E. De andre utgavene er ikke kontrollert.",
+        "da": "Gælder 21E. De andre udgaver er ikke kontrolleret.",
+        "sv": "Gäller 21E. De andra utförandena är inte kontrollerade.",
+        "en": "Applies to the 21E. The other versions have not been checked."
+      },
+      "kilder": [
+        "husqvarna-21e-manual-no"
+      ]
+    },
+    "tilbehor": {
+      "tekst": {
+        "no": "Mønsterhjul på 21A og 21E. Dessuten nåler, spoler og spesialføtter.",
+        "da": "Mønsterhjul på 21A og 21E. Desuden nåle, spoler og specialfødder.",
+        "sv": "Mönsterhjul på 21A och 21E. Dessutom nålar, spolar och specialfötter.",
+        "en": "Pattern wheels on 21A and 21E. Also needles, bobbins and special feet."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna",
+        "husqvarna-21a-manual",
+        "kutak-21"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Les av merkeplaten på din maskin.",
+        "da": "Varierer. Aflæs mærkepladen på din maskine.",
+        "sv": "Varierar. Läs av märkplåten på din maskin.",
+        "en": "Varies. Read the rating plate on your machine."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Grønn friarmsmaskin i metall med zigzagsøm og mønstersøm.",
+    "da": "Grøn friarmsmaskine i metal med zigzagsøm og mønstersøm.",
+    "sv": "Grön friarmsmaskin i metall med sicksacksöm och mönstersöm.",
+    "en": "Green metal free-arm machine with zigzag and pattern stitches."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Klasse 21 kom i 1955. De to første utgavene, 21-1 og 21-2, hadde mønstrene bygd inn. I 1961 tok 21A og 21E over, og de ble laget til 1966. Årene er ikke helt sikre.",
+          "da": "Klasse 21 kom i 1955. De to første udgaver, 21-1 og 21-2, havde mønstrene indbygget. I 1961 tog 21A og 21E over, og de blev lavet til 1966. Årene er ikke helt sikre.",
+          "sv": "Klass 21 kom 1955. De två första utförandena, 21-1 och 21-2, hade mönstren inbyggda. 1961 tog 21A och 21E över, och de tillverkades till 1966. Åren är inte helt säkra.",
+          "en": "Class 21 came in 1955. The first two versions, 21-1 and 21-2, had the patterns built in. The 21A and 21E took over in 1961 and were made until 1966. The years are not quite certain."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "21A og 21E har løse mønsterhjul, merket A, B og C. Hvert hjul gir fem ulike sting.",
+          "da": "21A og 21E har løse mønsterhjul, mærket A, B og C. Hvert hjul giver fem forskellige sting.",
+          "sv": "21A och 21E har lösa mönsterhjul, märkta A, B och C. Varje hjul ger fem olika stygn.",
+          "en": "The 21A and 21E have removable pattern wheels, marked A, B and C. Each wheel gives five different stitches."
+        },
+        "kilder": [
+          "heltborg-husqvarna",
+          "kutak-21"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Nesten hele maskinen er av metall. Den er tung, og står derfor støtt. Bare motordekselet er av plast.",
+          "da": "Næsten hele maskinen er af metal. Den er tung og står derfor stabilt. Kun motordækslet er af plast.",
+          "sv": "Nästan hela maskinen är av metall. Den är tung och står därför stadigt. Bara motorkåpan är av plast.",
+          "en": "Nearly the whole machine is metal. It is heavy and therefore stands firmly. Only the motor housing is plastic."
+        },
+        "kilder": [
+          "kutak-21"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Transportøren kan senkes når du vil styre stoffet selv.",
+          "da": "Transportøren kan sænkes, når du vil styre stoffet selv.",
+          "sv": "Mataren kan sänkas när du vill styra tyget själv.",
+          "en": "The feed can be lowered when you want to guide the fabric yourself."
+        },
+        "kilder": [
+          "husqvarna-21a-manual"
+        ]
+      }
+    ]
+  }
+}

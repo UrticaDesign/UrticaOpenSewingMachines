@@ -1,0 +1,234 @@
+{
+  "id": "singer-15-88-89",
+  "merke": "Singer",
+  "modell": "15-88 og 15-89",
+  "klasse": "15",
+  "undermerker": [
+    "15-88",
+    "15-89",
+    "15K"
+  ],
+  "aar_fra": 1933,
+  "aar_til": 1941,
+  "datering_type": "introduksjon",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Gjelder 15-88. 15-89 mangler eget årstall.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Elizabeth (Elizabethport)",
+      "region": "",
+      "land": "USA",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle",
+    "haandsveiv"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "oscillerende",
+  "spolesystem": "15",
+  "naalesystem": "15x1",
+  "naal_flat_side": "venstre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1933–41 for 15-88",
+        "da": "1933–41 for 15-88",
+        "sv": "1933–41 för 15-88",
+        "en": "1933–41 for the 15-88"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-15",
+        "needlebar-15"
+      ],
+      "kildemerknad": {
+        "no": "15-89 mangler eget årstall i kilden.",
+        "da": "15-89 mangler eget årstal i kilden.",
+        "sv": "15-89 saknar eget årtal i källan.",
+        "en": "The source gives no separate year for the 15-89."
+      }
+    },
+    "sted": {
+      "tekst": {
+        "no": "Klasse 15 ble laget blant annet i Elizabethport i USA",
+        "da": "Klasse 15 blev blandt andet lavet i Elizabethport i USA",
+        "sv": "Klass 15 tillverkades bland annat i Elizabethport i USA",
+        "en": "Class 15 was made in Elizabethport in the USA, among other places"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-15"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, forover og bakover",
+        "da": "Ligesøm, frem og tilbage",
+        "sv": "Raksöm, framåt och bakåt",
+        "en": "Straight stitch, forward and reverse"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-15-88-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke på 15-88, håndsveiv på 15-89",
+        "da": "Trædeværk på 15-88, håndsving på 15-89",
+        "sv": "Trampa på 15-88, handvev på 15-89",
+        "en": "Treadle on the 15-88, hand crank on the 15-89"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-15-88-manual",
+        "needlebar-15"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende skyttel",
+        "da": "Oscillerende skyttel",
+        "sv": "Oscillerande skyttel",
+        "en": "Oscillating shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-15-88-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Klasse 15 i løst spolehus",
+        "da": "Klasse 15 i løs spolekapsel",
+        "sv": "Klass 15 i lös spolkapsel",
+        "en": "Class 15 in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-15"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-15-88-manual",
+        "ssi-15"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot venstre",
+        "da": "Flad side mod venstre",
+        "sv": "Platt sida åt vänster",
+        "en": "Flat side to the left"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-15-88-manual"
+      ],
+      "merknad": {
+        "no": "Motsatt av japanske HA-1. Det er en god måte å skille dem på.",
+        "da": "Modsat japanske HA-1. Det er en god måde at skelne dem på.",
+        "sv": "Tvärtemot japanska HA-1. Det är ett bra sätt att skilja dem åt.",
+        "en": "The opposite of the Japanese HA-1. It is a good way to tell them apart."
+      }
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Grunnutgavene har ikke motor. Er motor ettermontert, les av motorskiltet.",
+        "da": "Grundudgaverne har ikke motor. Er motoren eftermonteret, så aflæs motorskiltet.",
+        "sv": "Grundutförandena har ingen motor. Är en motor eftermonterad, läs av motorskylten.",
+        "en": "The basic versions have no motor. If one has been added, read the motor plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-15-88-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Rettsømsmaskin med løst spolehus og flat side av nålen mot venstre.",
+    "da": "Ligesømsmaskine med løs spolekapsel og nålens flade side mod venstre.",
+    "sv": "Raksömsmaskin med lös spolkapsel och nålens platta sida åt vänster.",
+    "en": "Straight-stitch machine with a removable bobbin case and the flat side of the needle to the left."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Singers klasse 15 kom i 1895. 15-88 ble laget fra 1933 til 1941.",
+          "da": "Singers klasse 15 kom i 1895. 15-88 blev lavet fra 1933 til 1941.",
+          "sv": "Singers klass 15 kom 1895. 15-88 tillverkades från 1933 till 1941.",
+          "en": "Singer's class 15 came in 1895. The 15-88 was made from 1933 to 1941."
+        },
+        "kilder": [
+          "ssi-15",
+          "ismacs-15"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "De to modellene skilles på hvordan de drives. 15-88 står på tråkkebord. 15-89 har håndsveiv, tresokkel og lokk, så den kan bæres med.",
+          "da": "De to modeller adskiller sig ved, hvordan de drives. 15-88 står på trædebord. 15-89 har håndsving, træsokkel og låg, så den kan bæres med.",
+          "sv": "De två modellerna skiljs åt av hur de drivs. 15-88 står på trampbord. 15-89 har handvev, träsockel och lock, så att den kan bäras med.",
+          "en": "The two models differ in how they are driven. The 15-88 sits on a treadle table. The 15-89 has a hand crank, wooden base and cover, so it can be carried."
+        },
+        "kilder": [
+          "singer-15-88-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den syr like godt bakover som framover.",
+          "da": "Den syr lige så godt baglæns som forlæns.",
+          "sv": "Den syr lika bra bakåt som framåt.",
+          "en": "It sews backward as readily as forward."
+        },
+        "kilder": [
+          "singer-15-88-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Svinghjulet kan kobles fra. Da kan du spole undertråd uten at nålen går.",
+          "da": "Svinghjulet kan kobles fra. Så kan du spole undertråd, uden at nålen går.",
+          "sv": "Svänghjulet kan kopplas ur. Då kan du spola undertråd utan att nålen går.",
+          "en": "The balance wheel can be released, so you can wind a bobbin without the needle moving."
+        },
+        "kilder": [
+          "singer-15-88-manual"
+        ]
+      }
+    ]
+  }
+}

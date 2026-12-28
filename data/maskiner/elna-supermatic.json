@@ -1,0 +1,287 @@
+{
+  "id": "elna-supermatic",
+  "merke": "Elna",
+  "modell": "Supermatic",
+  "klasse": "Supermatic",
+  "undermerker": [],
+  "aar_fra": 1952,
+  "aar_til": 1964,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Genève",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "knespak",
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ovenfra",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [
+    "metall"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1952–1964 med rund kropp. Serien fortsatte til 1977.",
+        "da": "1952–1964 med rund krop. Serien fortsatte til 1977.",
+        "sv": "1952–1964 med rund kropp. Serien fortsatte till 1977.",
+        "en": "1952–1964 with a round casing. The series continued until 1977."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-supermatic"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Tavaro S.A., Genève, Sveits",
+        "da": "Tavaro S.A., Genève, Schweiz",
+        "sv": "Tavaro S.A., Genève, Schweiz",
+        "en": "Tavaro S.A., Geneva, Switzerland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-elna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og mønstersøm med Elna-skiver",
+        "da": "Ligesøm, zigzagsøm og mønstersøm med Elna-skiver",
+        "sv": "Raksöm, sicksacksöm och mönstersöm med Elna-skivor",
+        "en": "Straight, zigzag and pattern stitches with Elna discs"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-supermatic-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor",
+        "da": "Indbygget motor",
+        "sv": "Inbyggd motor",
+        "en": "Built-in motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-supermatic-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Knespak eller fotpedal",
+        "da": "Knæarm eller fodpedal",
+        "sv": "Knäspak eller fotpedal",
+        "en": "Knee lever or foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-supermatic-manual",
+        "ismacs-supermatic"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-supermatic-manual"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Lettmetall",
+        "da": "Letmetal",
+        "sv": "Lättmetall",
+        "en": "Light metal"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-supermatic-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-supermatic-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen legges ned ovenfra. Spoletypen er ikke bekreftet.",
+        "da": "Spolen lægges ned ovenfra. Spoletypen er ikke bekræftet.",
+        "sv": "Spolen läggs ner uppifrån. Spoltypen är inte bekräftad.",
+        "en": "Drop-in bobbin. The bobbin type is not confirmed."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-elna"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-supermatic-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side vender bakover",
+        "da": "Flad side vender bagud",
+        "sv": "Platt sida vetter bakåt",
+        "en": "Flat side faces the back"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-supermatic-manual"
+      ],
+      "merknad": {
+        "no": "Den eldre Elna 1 bruker flat side til venstre.",
+        "da": "Den ældre Elna 1 bruger flad side mod venstre.",
+        "sv": "Den äldre Elna 1 har platt sida åt vänster.",
+        "en": "The older Elna 1 has the flat side to the left."
+      }
+    },
+    "tilbehor": {
+      "tekst": {
+        "no": "Elna-skiver for mønstersøm. Kofferten blir arbeidsbord.",
+        "da": "Elna-skiver til mønstersøm. Kufferten bliver til arbejdsbord.",
+        "sv": "Elna-skivor för mönstersöm. Väskan blir arbetsbord.",
+        "en": "Elna discs for pattern stitches. The case becomes a work table."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-supermatic-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Les av merkeplaten på din maskin.",
+        "da": "Varierer. Aflæs mærkepladen på din maskine.",
+        "sv": "Varierar. Läs av märkplåten på din maskin.",
+        "en": "Varies. Read the rating plate on your machine."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-supermatic-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Rund friarmsmaskin i lettmetall. Løse mønsterskiver styrer pyntestingene.",
+    "da": "Rund friarmsmaskine i letmetal. Løse mønsterskiver styrer pyntestingene.",
+    "sv": "Rund friarmsmaskin i lättmetall. Lösa mönsterskivor styr dekorstygnen.",
+    "en": "Rounded light-alloy free-arm machine. Loose pattern discs control the decorative stitches."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Supermatic ble lansert på den sveitsiske industrimessen i Basel 19. april 1952. Den fulgte etter Elna 1, og ble laget i denne formen til 1964.",
+          "da": "Supermatic blev lanceret på den schweiziske industrimesse i Basel 19. april 1952. Den efterfulgte Elna 1 og blev lavet i denne form til 1964.",
+          "sv": "Supermatic lanserades på den schweiziska industrimässan i Basel den 19 april 1952. Den efterträdde Elna 1 och tillverkades i den här formen till 1964.",
+          "en": "The Supermatic was launched at the Swiss Industries Fair in Basel on 19 April 1952. It followed the Elna 1 and was made in this form until 1964."
+        },
+        "kilder": [
+          "needlebar-elna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Fargen gir et hint om alderen. De eldste er grønne. Fra 1956 kom to grønntoner, fra 1958 beige og brunt, og fra 1963 to gråtoner.",
+          "da": "Farven giver et fingerpeg om alderen. De ældste er grønne. Fra 1956 kom to grønne nuancer, fra 1958 beige og brun, og fra 1963 to grå nuancer.",
+          "sv": "Färgen ger en ledtråd om åldern. De äldsta är gröna. Från 1956 kom två gröna nyanser, från 1958 beige och brunt, och från 1963 två grå nyanser.",
+          "en": "The colour hints at the age. The oldest are green. Two shades of green came in 1956, beige and brown in 1958, and two shades of grey in 1963."
+        },
+        "kilder": [
+          "needlebar-elna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Løse skiver styrer mønstrene. Enkle skiver styrer bare bredden på stingene, mens doble skiver også styrer matingen av stoffet.",
+          "da": "Løse skiver styrer mønstrene. Enkle skiver styrer kun bredden på stingene, mens dobbelte skiver også styrer fremføringen af stoffet.",
+          "sv": "Lösa skivor styr mönstren. Enkla skivor styr bara stygnens bredd, medan dubbla skivor också styr matningen av tyget.",
+          "en": "Removable discs control the patterns. Single discs only control the stitch width, while double discs also control how the fabric is fed."
+        },
+        "kilder": [
+          "elna-supermatic-manual",
+          "needlebar-elna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Navnet er en forkortelse av «super-automatic». Det var betegnelsen på sting der maskinen selv mater stoffet fram og tilbake. Supermatic regnes som den første som kunne sy dem.",
+          "da": "Navnet er en forkortelse af «super-automatic». Det var betegnelsen for sting, hvor maskinen selv fører stoffet frem og tilbage. Supermatic regnes for den første, der kunne sy dem.",
+          "sv": "Namnet är en förkortning av ”super-automatic”. Det var beteckningen på stygn där maskinen själv matar tyget fram och tillbaka. Supermatic räknas som den första som kunde sy dem.",
+          "en": "The name is short for “super-automatic”. That was the term for stitches where the machine itself feeds the fabric back and forth. The Supermatic is regarded as the first that could sew them."
+        },
+        "kilder": [
+          "needlebar-elna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den syr pyntesting med én eller to nåler, og kofferten blir arbeidsbord.",
+          "da": "Den syr pyntesting med én eller to nåle, og kufferten bliver til arbejdsbord.",
+          "sv": "Den syr dekorstygn med en eller två nålar, och väskan blir arbetsbord.",
+          "en": "It sews decorative stitches with one or two needles, and the case becomes a work table."
+        },
+        "kilder": [
+          "elna-supermatic-manual"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "id": "husqvarna-51a",
+  "merke": "Husqvarna",
+  "modell": "51 A Automatic",
+  "klasse": "51",
+  "undermerker": [
+    "51",
+    "51 A"
+  ],
+  "aar_fra": 1960,
+  "aar_til": 1962,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Huskvarna",
+      "region": "",
+      "land": "Sverige",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "husqvarna-automatic-21"
+  ],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1960–1962. Klasse 51 samlet kom i 1957.",
+        "da": "1960–1962. Klasse 51 samlet kom i 1957.",
+        "sv": "1960–1962. Klass 51 som helhet kom 1957.",
+        "en": "1960–1962. Class 51 as a whole began in 1957."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Huskvarna, Sverige",
+        "da": "Huskvarna, Sverige",
+        "sv": "Huskvarna, Sverige",
+        "en": "Huskvarna, Sweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-husqvarna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og mønstersøm",
+        "da": "Ligesøm, zigzagsøm og mønstersøm",
+        "sv": "Raksöm, sicksacksöm och mönstersöm",
+        "en": "Straight, zigzag and pattern stitches"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-51a-manual-de"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor",
+        "da": "Indbygget motor",
+        "sv": "Inbyggd motor",
+        "en": "Built-in motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-51a-manual-de"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-51a-manual-de"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-51a-manual-de"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Den flate siden er omtalt, men retningen er ikke bekreftet",
+        "da": "Den flade side er omtalt, men retningen er ikke bekræftet",
+        "sv": "Den platta sidan nämns, men riktningen är inte bekräftad",
+        "en": "The flat side is mentioned, but the direction is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Sammenlign voltallet på maskinens merkeplate med strømnettet",
+        "da": "Sammenlign spændingen på maskinens mærkeplade med elnettet",
+        "sv": "Jämför spänningen på maskinens märkplåt med elnätet",
+        "en": "Compare the voltage on the machine's plate with the mains"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Automatic med flat plate og løse mønsterhjul.",
+    "da": "Automatic med flad plade og løse mønsterhjul.",
+    "sv": "Automatic med plan bädd och lösa mönsterhjul.",
+    "en": "Automatic with a flat bed and loose pattern wheels."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "51 A ble laget fra 1960 til 1962. Den er i slekt med 21 A, men har flat plate i stedet for friarm.",
+          "da": "51 A blev lavet fra 1960 til 1962. Den er i slægt med 21 A, men har flad plade i stedet for friarm.",
+          "sv": "51 A tillverkades från 1960 till 1962. Den är släkt med 21 A men har plan bädd i stället för friarm.",
+          "en": "The 51 A was made from 1960 to 1962. It is related to the 21 A, but has a flat bed instead of a free arm."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Pyntesømmene lages av mønstersatser som du bytter selv. Pedalen gir myk start, og griperen er laget for ikke å sette seg fast.",
+          "da": "Pyntesømmene laves med mønstersæt, som du selv skifter. Pedalen giver blød start, og griberen er lavet, så den ikke sætter sig fast.",
+          "sv": "Dekorsömmarna görs med mönstersatser som du själv byter. Pedalen ger mjuk start, och griparen är gjord för att inte fastna.",
+          "en": "The decorative stitches come from pattern sets that you change yourself. The pedal gives a soft start, and the hook is designed not to jam."
+        },
+        "kilder": [
+          "husqvarna-51a-manual-de"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+---
+id: "husqvarna-10-vs"
+merke: "Husqvarna"
+modell: "10 VS"
+klasse: "10"
+aar_fra: 1914
+aar_til: 1960
+dato_presisjon: "intervall"
+stingtype: ["rettsom"]
+drivverk: ["treadle"]
+betjening: []
+gripertype: "svingskyttel"
+spolesystem: ""
+naalesystem: "15x1"
+belegg:
+  aar: "kildebelagt_utkast"
+  sted: "kildebelagt_utkast"
+  sting: "kildebelagt_utkast"
+  drivverk: "kildebelagt_utkast"
+  arm: "trenger_kilde"
+  griper: "kildebelagt_utkast"
+  spole: "kildebelagt_utkast"
+  naal: "kildebelagt_utkast"
+  naalretning: "kildebelagt_utkast"
+  spenning: "kildebelagt_utkast"
+sources:
+  - nr: 141
+    id: "husqvarna-vs-manual-en"
+    tittel: "Husqvarna VS, bruksanvisning"
+    url: "https://archive.org/details/husqvarna-vs-user-manual-en"
+    ressurstype: "user_manual"
+    status: "unchecked"
+    lenkestatus: "virker"
+    kontrollert_dato: ""
+    sosial_kilde: false
+    rettigheter: "ukjent"
+    hva_kilden_skrev: "Trykt i Jönköping i 1946. Tråkke, lang spole i skyttel som svinger, og nål Husqvarna type 705."
+  - nr: 503
+    id: "heltborg-husqvarna"
+    tittel: "Husqvarna-modeller"
+    url: "http://www.heltborgfoto.dk/husqvarna_modeller.htm"
+    ressurstype: "nettside"
+    status: "approved"
+    lenkestatus: "virker"
+    kontrollert_dato: "2026-12-28"
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Oppgir klasse 21-1 og 21-2 til 1955–1961 og 21 A og 21 E til 1961–1966. A og E har løse mønsterhjul."
+  - nr: 511
+    id: "fiddlebase-husqvarna"
+    tittel: "Husqvarna"
+    url: "https://www.fiddlebase.com/swedish-machines/sewing-machines/miscellaneous/husqvarna/"
+    ressurstype: "nettside"
+    status: "approved"
+    lenkestatus: "virker"
+    kontrollert_dato: "2026-12-28"
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk maskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 maskiner i året fra 1951. Kjøpt av Electrolux i 1977."
+---
+
+# Husqvarna 10 VS
+
+Svart rettsømsmaskin med svingende skyttel og lang spole.
+
+## Stoppregel for strøm
+
+1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
+2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
+4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
+5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Klasse 10, også kalt VS, ble laget helt fra 1914 til 1960. (503)
+
+
+## Opplysninger
+
+- **Produsert:** 1914–1960 (503)
+- **Laget i:** Huskvarna, Sverige (511)
+- **Sting:** Rettsøm (141)
+- **Drivverk:** Tråkke (141)
+- **Arm:** Formen på armen er ikke bekreftet (mangler kilde)
+- **Griper:** Skyttel som svinger (141, 503)
+- **Spole:** Lang spole i skyttel (141, 503)
+- **Nål:** Husqvarna type 705 (141). Sammenlign lengden med den gamle nålen før du kjøper nye.
+- **Slik vender nålen:** Flat side mot sporet i nålestangen. Tråden går inn fra venstre. (141)
+- **Spenning:** Ingen strøm på tråkkeutgaven. Er det motor på, gjelder motorens merkeplate. (141)
+
+## Ansvar
+
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

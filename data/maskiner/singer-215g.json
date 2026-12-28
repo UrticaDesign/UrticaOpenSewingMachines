@@ -1,0 +1,238 @@
+{
+  "id": "singer-215g",
+  "merke": "Singer",
+  "modell": "215G",
+  "klasse": "215G",
+  "undermerker": [
+    "215 G4",
+    "215 G5",
+    "215 G6"
+  ],
+  "aar_fra": 1954,
+  "aar_til": 1982,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Regnet ut fra når Singer hadde fabrikken i Karlsruhe.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Karlsruhe",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "oscillerende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "hoyre",
+  "materiale": [
+    "stopejern"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Mellom 1954 og 1982",
+        "da": "Mellem 1954 og 1982",
+        "sv": "Mellan 1954 och 1982",
+        "en": "Between 1954 and 1982"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-karlsruhe"
+      ],
+      "kildemerknad": {
+        "no": "Årene gjelder Singers fabrikk i Karlsruhe, ikke modellen. Modellen er trolig fra den første delen.",
+        "da": "Årene gælder Singers fabrik i Karlsruhe, ikke modellen. Modellen er formentlig fra den første del.",
+        "sv": "Åren gäller Singers fabrik i Karlsruhe, inte modellen. Modellen är troligen från den första delen.",
+        "en": "The years cover Singer's Karlsruhe factory, not the model. The model is probably from the early part."
+      }
+    },
+    "sted": {
+      "tekst": {
+        "no": "Karlsruhe, Tyskland",
+        "da": "Karlsruhe, Tyskland",
+        "sv": "Karlsruhe, Tyskland",
+        "en": "Karlsruhe, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-215g"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, forover og bakover",
+        "da": "Ligesøm, frem og tilbage",
+        "sv": "Raksöm, framåt och bakåt",
+        "en": "Straight stitch, forward and reverse"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-215g-manual-de",
+        "ssi-215g"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke. Motor var tilbehør.",
+        "da": "Trædeværk. Motor var tilbehør.",
+        "sv": "Trampa. Motor var tillbehör.",
+        "en": "Treadle. A motor was an accessory."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-215g-manual-de"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Formen på armen er ikke bekreftet",
+        "da": "Armens form er ikke bekræftet",
+        "sv": "Armens form är inte bekräftad",
+        "en": "Arm type not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Støpejern",
+        "da": "Støbejern",
+        "sv": "Gjutjärn",
+        "en": "Cast iron"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-215g"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende griper",
+        "da": "Oscillerende griber",
+        "sv": "Oscillerande gripare",
+        "en": "Oscillating shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-215g"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Sentralspole",
+        "da": "Centralspole",
+        "sv": "Centralspole",
+        "en": "Central bobbin"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-215g-manual-de"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-215g-manual-de"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side til høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-215g-manual-de"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm på tråkkeutgaven. Er det motor på, gjelder motorens merkeplate.",
+        "da": "Ingen strøm på trædeudgaven. Er der motor på, gælder motorens mærkeplade.",
+        "sv": "Ingen ström på trampmodellen. Sitter det en motor på gäller motorns märkplåt.",
+        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-215g-manual-de"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Tysk Singer i støpejern. Serienummeret begynner med PA.",
+    "da": "Tysk Singer i støbejern. Serienummeret begynder med PA.",
+    "sv": "Tysk Singer i gjutjärn. Serienumret börjar med PA.",
+    "en": "German Singer in cast iron. The serial number starts with PA."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Firmaet Singer overtok symaskinfabrikken Haid und Neu i Karlsruhe i 1954 og drev den til 1982.",
+          "da": "Firmaet Singer overtog symaskinefabrikken Haid und Neu i Karlsruhe i 1954 og drev den til 1982.",
+          "sv": "Företaget Singer tog över symaskinsfabriken Haid und Neu i Karlsruhe 1954 och drev den till 1982.",
+          "en": "The company Singer took over the Haid und Neu sewing machine factory in Karlsruhe in 1954 and ran it until 1982."
+        },
+        "kilder": [
+          "ssi-karlsruhe"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "215G ble produsert på denne fabrikken i Karlsruhe.",
+          "da": "215G blev produceret på denne fabrik i Karlsruhe.",
+          "sv": "215G tillverkades på denna fabrik i Karlsruhe.",
+          "en": "The 215G was produced at this factory in Karlsruhe."
+        },
+        "kilder": [
+          "ssi-215g"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Transportøren kan senkes, så du kan stoppe og brodere fritt.",
+          "da": "Transportøren kan sænkes, så du kan stoppe og brodere frit.",
+          "sv": "Mataren kan sänkas, så att du kan stoppa och brodera fritt.",
+          "en": "The feed can be lowered, so you can darn and embroider freely."
+        },
+        "kilder": [
+          "singer-215g-manual-de"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "id": "husqvarna-combina-ii",
+  "merke": "Husqvarna",
+  "modell": "Combina II (3220–3260)",
+  "klasse": "3000",
+  "undermerker": [
+    "3220",
+    "3230",
+    "3240",
+    "3260"
+  ],
+  "aar_fra": 1969,
+  "aar_til": 1979,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Huskvarna",
+      "region": "",
+      "land": "Sverige",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1969–1979",
+        "da": "1969–1979",
+        "sv": "1969–1979",
+        "en": "1969–1979"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Huskvarna, Sverige",
+        "da": "Huskvarna, Sverige",
+        "sv": "Huskvarna, Sverige",
+        "en": "Huskvarna, Sweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-3230-manual-de"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og nyttesting. Antallet varierer.",
+        "da": "Ligesøm, zigzagsøm og nyttesting. Antallet varierer.",
+        "sv": "Raksöm, sicksacksöm och nyttostygn. Antalet varierar.",
+        "en": "Straight, zigzag and utility stitches. The number varies."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-3230-manual-de",
+        "husqvarna-3260-manual-en",
+        "husqvarna-3220-manual-en"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor med gir",
+        "da": "Elektrisk motor med gear",
+        "sv": "Elektrisk motor med växel",
+        "en": "Electric motor with reduction gear"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-3260-manual-en",
+        "husqvarna-3220-manual-en"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-3230-manual-de",
+        "husqvarna-3260-manual-en",
+        "husqvarna-3220-manual-en"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-3230-manual-de",
+        "husqvarna-3260-manual-en",
+        "heltborg-husqvarna"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-3230-manual-de",
+        "husqvarna-3260-manual-en",
+        "husqvarna-3220-manual-en"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 H (130/705 H)",
+        "da": "705 H (130/705 H)",
+        "sv": "705 H (130/705 H)",
+        "en": "705 H (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-3230-manual-de",
+        "husqvarna-3260-manual-en",
+        "husqvarna-3220-manual-en"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side vender bort fra deg",
+        "da": "Flad side vender væk fra dig",
+        "sv": "Platt sida vetter bort från dig",
+        "en": "Flat side faces away from you"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-3260-manual-en"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på et skilt bak på maskinen. Sammenlign med strømnettet.",
+        "da": "Spændingen står på et skilt bag på maskinen. Sammenlign med elnettet.",
+        "sv": "Spänningen står på en skylt på maskinens baksida. Jämför med elnätet.",
+        "en": "The voltage is on a plate at the back of the machine. Compare it with the mains."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-3230-manual-de",
+        "husqvarna-3260-manual-en"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Hvit friarmsmaskin med løst sybord, solgt som 3220, 3230, 3240 og 3260.",
+    "da": "Hvid friarmsmaskine med løst sybord, solgt som 3220, 3230, 3240 og 3260.",
+    "sv": "Vit friarmsmaskin med löst sybord, såld som 3220, 3230, 3240 och 3260.",
+    "en": "White free-arm machine with a separate table, sold as 3220, 3230, 3240 and 3260."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Combina II ble laget fra 1969 til 1979, i flere utgaver med numre fra 3220 til 3260.",
+          "da": "Combina II blev lavet fra 1969 til 1979 i flere udgaver med numre fra 3220 til 3260.",
+          "sv": "Combina II tillverkades från 1969 till 1979, i flera utföranden med nummer från 3220 till 3260.",
+          "en": "The Combina II was made from 1969 to 1979, in several versions numbered 3220 to 3260."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Kraftgiret gjør at du kan sy sakte med full kraft. Det er nyttig i tykt stoff og når du trenger god kontroll.",
+          "da": "Kraftgearet gør, at du kan sy langsomt med fuld kraft. Det er nyttigt i tykt stof, og når du har brug for god kontrol.",
+          "sv": "Kraftväxeln gör att du kan sy långsamt med full kraft. Det är användbart i tjockt tyg och när du behöver god kontroll.",
+          "en": "The power gear lets you sew slowly with full power. That helps in thick fabric and when you need good control."
+        },
+        "kilder": [
+          "husqvarna-3260-manual-en"
+        ]
+      }
+    ]
+  }
+}

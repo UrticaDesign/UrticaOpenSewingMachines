@@ -1,0 +1,263 @@
+{
+  "id": "pfaff-360",
+  "merke": "Pfaff",
+  "modell": "360",
+  "klasse": "360",
+  "undermerker": [
+    "360-261",
+    "Automatic"
+  ],
+  "aar_fra": 1955,
+  "aar_til": 1965,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Karlsruhe-Durlach",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "pfaff-260",
+    "pfaff-362"
+  ],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "spolehus",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "130 R",
+  "naal_flat_side": "bak",
+  "materiale": [
+    "metall"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Omtrent 1955–1965",
+        "da": "Cirka 1955–1965",
+        "sv": "Ungefär 1955–1965",
+        "en": "About 1955–1965"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kutak-230"
+      ],
+      "kildemerknad": {
+        "no": "Gjelder hele modellgruppen og bygger på én blogg.",
+        "da": "Gælder hele modelgruppen og bygger på én blog.",
+        "sv": "Gäller hela modellgruppen och bygger på en enda blogg.",
+        "en": "Covers the whole model group and relies on one blog."
+      }
+    },
+    "sted": {
+      "tekst": {
+        "no": "Karlsruhe-Durlach, Tyskland",
+        "da": "Karlsruhe-Durlach, Tyskland",
+        "sv": "Karlsruhe-Durlach, Tyskland",
+        "en": "Karlsruhe-Durlach, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-360-manual-sv"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm. Automatic-utgaven 261 syr også mønster.",
+        "da": "Ligesøm og zigzagsøm. Automatic-udgaven 261 syr også mønstre.",
+        "sv": "Raksöm och sicksacksöm. Automatic-utförandet 261 syr också mönster.",
+        "en": "Straight and zigzag. The 261 Automatic version also sews patterns."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-360-manual-sv",
+        "pfaff-260-360-service"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor bygd inn nede til høyre",
+        "da": "Motor indbygget nederst til højre",
+        "sv": "Motor inbyggd längst ner till höger",
+        "en": "Motor built in at the lower right"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kutak-230",
+        "pfaff-260-360-service"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-360-manual-en",
+        "pfaff-360-manual-sv"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-360-manual-en",
+        "pfaff-260-360-service"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Helt i metall",
+        "da": "Helt i metal",
+        "sv": "Helt i metall",
+        "en": "All metal"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kutak-230"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper, drevet av en Synchroflex-reim",
+        "da": "Roterende griber, drevet af en Synchroflex-rem",
+        "sv": "Roterande gripare, driven av en Synchroflex-rem",
+        "en": "Rotary hook, driven by a Synchroflex belt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-260-360-service",
+        "kutak-230"
+      ],
+      "merknad": {
+        "no": "Den indre reimen er dyr og vanskelig å bytte. Se på den før du kjøper.",
+        "da": "Den indvendige rem er dyr og svær at skifte. Se på den, før du køber.",
+        "sv": "Den inre remmen är dyr och svår att byta. Titta på den innan du köper.",
+        "en": "The inner belt is expensive and hard to replace. Look at it before you buy."
+      }
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-360-manual-en"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130 R med flat kolbe",
+        "da": "130 R med flad kolbe",
+        "sv": "130 R med platt kolv",
+        "en": "130 R with flat shank"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-360-manual-en"
+      ],
+      "merknad": {
+        "no": "Riktig system er preget på stingplaten.",
+        "da": "Det rigtige system er præget på stingpladen.",
+        "sv": "Rätt system är präglat på stygnplåten.",
+        "en": "The right system is stamped on the needle plate."
+      }
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side vender bort fra deg, lang rille mot deg",
+        "da": "Flad side vender væk fra dig, lang rille mod dig",
+        "sv": "Platt sida vetter bort från dig, lång ränna mot dig",
+        "en": "Flat side faces away from you, long groove towards you"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-360-manual-sv",
+        "pfaff-360-manual-en"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Les av motorens merkeplate.",
+        "da": "Varierer. Aflæs motorens mærkeplade.",
+        "sv": "Varierar. Läs av motorns märkplåt.",
+        "en": "Varies. Read the motor plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-260-360-service"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Friarmsutgaven av Pfaff 260, med bord som kan felles ut.",
+    "da": "Friarmsudgaven af Pfaff 260 med bord, der kan klappes ud.",
+    "sv": "Friarmsutförandet av Pfaff 260, med bord som kan fällas ut.",
+    "en": "The free-arm version of the Pfaff 260, with a fold-out table."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Pfaff 230, 260 og 360 er søsken fra omtrent 1955–1965. De bygger på samme eller lignende konstruksjon, og er laget helt i metall.",
+          "da": "Pfaff 230, 260 og 360 er søskende fra cirka 1955–1965. De bygger på samme eller lignende konstruktion og er lavet helt i metal.",
+          "sv": "Pfaff 230, 260 och 360 är syskon från ungefär 1955–1965. De bygger på samma eller liknande konstruktion och är gjorda helt i metall.",
+          "en": "The Pfaff 230, 260 and 360 are siblings from about 1955–1965. They share the same or a similar construction and are made entirely of metal."
+        },
+        "kilder": [
+          "kutak-230"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "I denne familien er 360 den bærbare med friarm. Motoren er flyttet ned til høyre for å gi plass til armen, og et løst bord i to deler gjør arbeidsflaten større.",
+          "da": "I denne familie er 360 den bærbare med friarm. Motoren er flyttet ned til højre for at give plads til armen, og et løst bord i to dele gør arbejdsfladen større.",
+          "sv": "I den här familjen är 360 den bärbara med friarm. Motorn har flyttats ner till höger för att ge plats åt armen, och ett löst bord i två delar gör arbetsytan större.",
+          "en": "In this family, the 360 is the portable one with a free arm. The motor sits low on the right to make room for the arm, and a separate two-part table gives a larger work surface."
+        },
+        "kilder": [
+          "kutak-230"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "id": "elna-star",
+  "merke": "Elna",
+  "modell": "Star",
+  "klasse": "Star",
+  "undermerker": [
+    "Star 41",
+    "Star 43",
+    "Super 62",
+    "Super 64"
+  ],
+  "aar_fra": 1964,
+  "aar_til": 1971,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Genève",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ovenfra",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1964–1971",
+        "da": "1964–1971",
+        "sv": "1964–1971",
+        "en": "1964–1971"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-elna",
+        "elna-star-manual-en"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Genève, Sveits",
+        "da": "Genève, Schweiz",
+        "sv": "Genève, Schweiz",
+        "en": "Genève, Switzerland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-elna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Innebygde sting. Super kan også bruke mønsterskiver.",
+        "da": "Indbyggede sting. Super kan også bruge mønsterskiver.",
+        "sv": "Inbyggda stygn. Super kan också använda mönsterskivor.",
+        "en": "Built-in stitches. The Super can also use pattern discs."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-elna",
+        "elna-star-manual-en"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-star-manual-en"
+      ],
+      "merknad": {
+        "no": "Hvor motoren sitter, er ikke bekreftet.",
+        "da": "Hvor motoren sidder, er ikke bekræftet.",
+        "sv": "Var motorn sitter är inte bekräftat.",
+        "en": "Where the motor sits is not confirmed."
+      }
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-star-manual-en",
+        "needlebar-elna"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm. Det finnes også en flat utgave, Plana.",
+        "da": "Friarm. Der findes også en flad udgave, Plana.",
+        "sv": "Friarm. Det finns också ett plant utförande, Plana.",
+        "en": "Free arm. There is also a flat version, Plana."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-star-manual-en"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-star-manual-en"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen legges ned ovenfra",
+        "da": "Spolen lægges ned ovenfra",
+        "sv": "Spolen läggs ner uppifrån",
+        "en": "Drop-in bobbin"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-star-manual-en"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-star-manual-en"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei den flate siden vender, er ikke bekreftet",
+        "da": "Hvilken vej den flade side vender, er ikke bekræftet",
+        "sv": "Åt vilket håll den platta sidan vetter är inte bekräftat",
+        "en": "Which way the flat side faces is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på bryterplaten. Sammenlign med strømnettet.",
+        "da": "Spændingen står på kontaktpladen. Sammenlign med elnettet.",
+        "sv": "Spänningen står på brytarplåten. Jämför med elnätet.",
+        "en": "The voltage is on the switch plate. Compare it with the mains."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-star-manual-en"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Kantet kropp i elfenbenshvitt, med farget topp.",
+    "da": "Kantet krop i elfenbenshvid med farvet top.",
+    "sv": "Kantig kropp i elfenbensvitt med färgad topp.",
+    "en": "Ivory casing with a coloured top."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Star-serien ble laget fra 1964 til 1971. Kroppen er elfenbenshvit, og fargen på toppen skiller modellene fra hverandre.",
+          "da": "Star-serien blev lavet fra 1964 til 1971. Kroppen er elfenbenshvid, og farven på toppen adskiller modellerne fra hinanden.",
+          "sv": "Star-serien tillverkades från 1964 till 1971. Kroppen är elfenbensvit, och färgen på toppen skiljer modellerna åt.",
+          "en": "The Star series was made from 1964 to 1971. The body is ivory, and the colour of the top tells the models apart."
+        },
+        "kilder": [
+          "needlebar-elna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Seks sting er bygd inn, sammen med knapphull. I 1968 kom fotpedal med elektronisk styring.",
+          "da": "Seks sting er indbygget sammen med knaphul. I 1968 kom en fodpedal med elektronisk styring.",
+          "sv": "Sex stygn är inbyggda, tillsammans med knapphål. 1968 kom en fotpedal med elektronisk styrning.",
+          "en": "Six stitches are built in, along with a buttonhole. An electronic foot control came in 1968."
+        },
+        "kilder": [
+          "needlebar-elna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den finnes både med friarm og i en flat utgave.",
+          "da": "Den findes både med friarm og i en flad udgave.",
+          "sv": "Den finns både med friarm och i ett plant utförande.",
+          "en": "It exists both with a free arm and in a flat version."
+        },
+        "kilder": [
+          "elna-star-manual-en"
+        ]
+      }
+    ]
+  }
+}

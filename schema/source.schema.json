@@ -1,0 +1,278 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kildepost i UrticaOpenSewingMachines",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "nr",
+    "tittel",
+    "utgiver",
+    "url",
+    "ressurstype",
+    "sosial_kilde",
+    "originalsprak",
+    "utgitt",
+    "status",
+    "kontrollert_av",
+    "kontrollert_dato",
+    "registrert_av",
+    "registrert_dato",
+    "avvist_grunn",
+    "rettigheter",
+    "lenkestatus",
+    "lenke_testet",
+    "hva_kilden_skrev"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "nr": {
+      "type": "integer",
+      "minimum": 100
+    },
+    "tittel": {
+      "type": "string"
+    },
+    "utgiver": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^$|^https?://"
+    },
+    "oppforing": {
+      "type": "string",
+      "description": "Siden filen hører til, når url går rett til en fil.",
+      "pattern": "^https?://"
+    },
+    "arkivreferanse": {
+      "type": "string"
+    },
+    "lokaliteter": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "rolle",
+          "land"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "rolle": {
+            "type": "string",
+            "enum": [
+              "fabrikk",
+              "produksjonsland",
+              "salgssted",
+              "museum",
+              "arkiv"
+            ]
+          },
+          "by": {
+            "type": "string"
+          },
+          "region": {
+            "type": "string"
+          },
+          "land": {
+            "type": "string"
+          },
+          "lat": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "lon": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "koordinat_presisjon": {
+            "type": "string",
+            "enum": [
+              "eksakt",
+              "by",
+              "region",
+              "land",
+              "ukjent"
+            ]
+          }
+        }
+      }
+    },
+    "ressurstype": {
+      "type": "string",
+      "enum": [
+        "service_manual",
+        "parts_list",
+        "user_manual",
+        "catalog",
+        "patent",
+        "museum",
+        "database",
+        "nettside",
+        "blogg",
+        "forum_post",
+        "video",
+        "offentlig_veiledning",
+        "forskning"
+      ]
+    },
+    "sosial_kilde": {
+      "type": "boolean"
+    },
+    "originalsprak": {
+      "type": "string",
+      "pattern": "^(no|da|sv|en|de|nl|it|es|sh|fr|ru|ja)(, (no|da|sv|en|de|nl|it|es|sh|fr|ru|ja))*$"
+    },
+    "utgitt": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "approved",
+        "unchecked",
+        "rejected"
+      ]
+    },
+    "kontrollert_av": {
+      "type": "string"
+    },
+    "kontrollert_dato": {
+      "type": "string",
+      "pattern": "^$|^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "registrert_av": {
+      "type": "string"
+    },
+    "registrert_dato": {
+      "type": "string",
+      "pattern": "^$|^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "avvist_grunn": {
+      "type": "string"
+    },
+    "rettigheter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "lisens",
+        "rettighetshaver",
+        "land",
+        "begrunnelse",
+        "vurdert_dato"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "fri",
+            "aapen_lisens",
+            "vernet",
+            "ukjent"
+          ]
+        },
+        "lisens": {
+          "type": "string"
+        },
+        "rettighetshaver": {
+          "type": "string"
+        },
+        "land": {
+          "type": "string"
+        },
+        "begrunnelse": {
+          "type": "object",
+          "required": [
+            "no",
+            "da",
+            "sv",
+            "en"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "no": {
+              "type": "string"
+            },
+            "da": {
+              "type": "string"
+            },
+            "sv": {
+              "type": "string"
+            },
+            "en": {
+              "type": "string"
+            }
+          }
+        },
+        "vurdert_dato": {
+          "type": "string",
+          "pattern": "^$|^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        }
+      }
+    },
+    "lenkestatus": {
+      "type": "string",
+      "enum": [
+        "virker",
+        "flyttet",
+        "dod",
+        "ikke_testet",
+        "offline"
+      ]
+    },
+    "lenke_testet": {
+      "type": "string",
+      "pattern": "^$|^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "hva_kilden_skrev": {
+      "type": "object",
+      "required": [
+        "no",
+        "da",
+        "sv",
+        "en"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "no": {
+          "type": "string"
+        },
+        "da": {
+          "type": "string"
+        },
+        "sv": {
+          "type": "string"
+        },
+        "en": {
+          "type": "string"
+        }
+      }
+    },
+    "translations": {
+      "type": "object"
+    },
+    "translation_note": {
+      "type": "string"
+    },
+    "tilgang": {
+      "type": "string",
+      "enum": [
+        "hele",
+        "deler",
+        "sammendrag"
+      ],
+      "description": "Hvor mye av en forskningstekst som er lest."
+    },
+    "betalingsmur": {
+      "type": "boolean"
+    }
+  }
+}

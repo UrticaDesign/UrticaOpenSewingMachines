@@ -1,0 +1,212 @@
+{
+  "id": "husqvarna-10-vs",
+  "merke": "Husqvarna",
+  "modell": "10 VS",
+  "klasse": "10",
+  "undermerker": [
+    "VS",
+    "klasse 10"
+  ],
+  "aar_fra": 1914,
+  "aar_til": 1960,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Huskvarna",
+      "region": "",
+      "land": "Sverige",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "svingskyttel",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1914–1960",
+        "da": "1914–1960",
+        "sv": "1914–1960",
+        "en": "1914–1960"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Huskvarna, Sverige",
+        "da": "Huskvarna, Sverige",
+        "sv": "Huskvarna, Sverige",
+        "en": "Huskvarna, Sweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-husqvarna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-vs-manual-en"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke",
+        "da": "Trædeværk",
+        "sv": "Trampa",
+        "en": "Treadle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-vs-manual-en"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Formen på armen er ikke bekreftet",
+        "da": "Armens form er ikke bekræftet",
+        "sv": "Armens form är inte bekräftad",
+        "en": "Arm type not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "griper": {
+      "tekst": {
+        "no": "Skyttel som svinger",
+        "da": "Skyttel, som svinger",
+        "sv": "Skyttel som svänger",
+        "en": "Vibrating shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna",
+        "husqvarna-vs-manual-en"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Lang spole i skyttel",
+        "da": "Lang spole i skyttel",
+        "sv": "Lång spole i skyttel",
+        "en": "Long bobbin in a shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna",
+        "husqvarna-vs-manual-en"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "Husqvarna type 705",
+        "da": "Husqvarna type 705",
+        "sv": "Husqvarna typ 705",
+        "en": "Husqvarna type 705"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-vs-manual-en"
+      ],
+      "merknad": {
+        "no": "Sammenlign lengden med den gamle nålen før du kjøper nye.",
+        "da": "Sammenlign længden med den gamle nål, før du køber nye.",
+        "sv": "Jämför längden med den gamla nålen innan du köper nya.",
+        "en": "Compare the length with the old needle before buying new ones."
+      }
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot sporet i nålestangen. Tråden går inn fra venstre.",
+        "da": "Flad side mod sporet i nålestangen. Tråden går ind fra venstre.",
+        "sv": "Platt sida mot spåret i nålstången. Tråden går in från vänster.",
+        "en": "Flat side against the slot in the needle bar. The thread goes in from the left."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-vs-manual-en"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm på tråkkeutgaven. Er det motor på, gjelder motorens merkeplate.",
+        "da": "Ingen strøm på trædeudgaven. Er der motor på, gælder motorens mærkeplade.",
+        "sv": "Ingen ström på trampmodellen. Sitter det en motor på gäller motorns märkplåt.",
+        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-vs-manual-en"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Svart rettsømsmaskin med svingende skyttel og lang spole.",
+    "da": "Sort ligesømsmaskine med svingende skyttel og lang spole.",
+    "sv": "Svart raksömsmaskin med svängande skyttel och lång spole.",
+    "en": "Black straight-stitch machine with vibrating shuttle and long bobbin."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Klasse 10, også kalt VS, ble laget helt fra 1914 til 1960.",
+          "da": "Klasse 10, også kaldt VS, blev lavet helt fra 1914 til 1960.",
+          "sv": "Klass 10, även kallad VS, tillverkades ända från 1914 till 1960.",
+          "en": "Class 10, also called VS, was made all the way from 1914 to 1960."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Skyttelen svinger fram og tilbake med en lang spole inni. Tråden må ligge riktig i skyttelen for at maskinen skal sy.",
+          "da": "Skyttelen svinger frem og tilbage med en lang spole indeni. Tråden skal ligge rigtigt i skyttelen, for at maskinen kan sy.",
+          "sv": "Skytteln svänger fram och tillbaka med en lång spole inuti. Tråden måste ligga rätt i skytteln för att maskinen ska sy.",
+          "en": "The shuttle swings back and forth with a long bobbin inside. The thread must sit correctly in the shuttle for the machine to sew."
+        },
+        "kilder": [
+          "husqvarna-vs-manual-en"
+        ]
+      }
+    ]
+  }
+}

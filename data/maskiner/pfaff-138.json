@@ -1,0 +1,212 @@
+{
+  "id": "pfaff-138",
+  "merke": "Pfaff",
+  "modell": "138",
+  "klasse": "138",
+  "undermerker": [
+    "138-6 U"
+  ],
+  "aar_fra": 1950,
+  "aar_til": 1950,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "Gjelder én kjent maskin.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Kaiserslautern",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "En kjent maskin er fra 1950. Hele perioden er ikke kjent.",
+        "da": "En kendt maskine er fra 1950. Hele perioden kendes ikke.",
+        "sv": "En känd maskin är från 1950. Hela perioden är inte känd.",
+        "en": "One known machine is from 1950. The full period is not known."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-pfaff-138"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Kaiserslautern, Tyskland",
+        "da": "Kaiserslautern, Tyskland",
+        "sv": "Kaiserslautern, Tyskland",
+        "en": "Kaiserslautern, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-pfaff-138"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight and zigzag"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-pfaff-138"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke eller motor",
+        "da": "Trædeværk eller motor",
+        "sv": "Trampa eller motor",
+        "en": "Treadle or motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-pfaff-138",
+        "pfaff-138-manual-de"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "Avhenger av underklassen: 438 KK, 1308 eller 134 EK",
+        "da": "Afhænger af underklassen: 438 KK, 1308 eller 134 EK",
+        "sv": "Beror på underklassen: 438 KK, 1308 eller 134 EK",
+        "en": "Depends on the subclass: 438 KK, 1308 or 134 EK"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-138-manual-de"
+      ],
+      "merknad": {
+        "no": "Vanlige husholdningsnåler er ikke oppgitt for denne. Finn underklassen på maskinen før du kjøper nåler.",
+        "da": "Almindelige husholdningsnåle er ikke angivet for denne. Find underklassen på maskinen, før du køber nåle.",
+        "sv": "Vanliga hushållsnålar är inte angivna för den här. Hitta underklassen på maskinen innan du köper nålar.",
+        "en": "Ordinary household needles are not listed for this one. Find the subclass on the machine before buying needles."
+      }
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Lang rille framover",
+        "da": "Lang rille fremad",
+        "sv": "Lång ränna framåt",
+        "en": "Long groove forward"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-138-manual-de"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm på tråkkeutgaven. Er det motor på, gjelder motorens merkeplate.",
+        "da": "Ingen strøm på trædeudgaven. Er der motor på, gælder motorens mærkeplade.",
+        "sv": "Ingen ström på trampmodellen. Sitter det en motor på gäller motorns märkplåt.",
+        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-138-manual-de"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spoletypen er ikke bekreftet",
+        "da": "Spoletypen er ikke bekræftet",
+        "sv": "Spoltypen är inte bekräftad",
+        "en": "The bobbin type is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Rask profesjonell zigzagmaskin i svart lakk.",
+    "da": "Hurtig professionel zigzagmaskine i sort lak.",
+    "sv": "Snabb professionell sicksackmaskin i svart lack.",
+    "en": "Fast professional zigzag machine in black lacquer."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Pfaff 138 ble brukt av skreddere, klesfabrikker og vaskerier. En bevart 138-6 U er fra 1950.",
+          "da": "Pfaff 138 blev brugt af skræddere, tøjfabrikker og vaskerier. En bevaret 138-6 U er fra 1950.",
+          "sv": "Pfaff 138 användes av skräddare, klädfabriker och tvätterier. En bevarad 138-6 U är från 1950.",
+          "en": "The Pfaff 138 was used by tailors, clothing factories and laundries. One surviving 138-6 U is from 1950."
+        },
+        "kilder": [
+          "museum-pfaff-138"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den er laget for rask zigzagsøm i arbeidslivet, ikke for hjemmebruk. Likevel ble den også levert med tråkke.",
+          "da": "Den er lavet til hurtig zigzagsøm i arbejdslivet, ikke til hjemmebrug. Alligevel blev den også leveret med trædeværk.",
+          "sv": "Den är gjord för snabb sicksacksöm i arbetslivet, inte för hemmabruk. Ändå levererades den också med trampa.",
+          "en": "It was built for fast zigzag work in the trade, not for the home. Even so, it was also supplied with a treadle."
+        },
+        "kilder": [
+          "museum-pfaff-138"
+        ]
+      }
+    ]
+  }
+}

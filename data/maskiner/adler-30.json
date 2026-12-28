@@ -1,0 +1,224 @@
+{
+  "id": "adler-30",
+  "merke": "Adler",
+  "modell": "30",
+  "klasse": "30",
+  "undermerker": [
+    "30-1",
+    "30-10",
+    "30-50",
+    "30-70"
+  ],
+  "aar_fra": 1905,
+  "aar_til": 1935,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "1935 er året for en kjent bruksanvisning, ikke sluttåret.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Bielefeld",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra omkring 1905. En kjent bruksanvisning er fra 1935.",
+        "da": "Fra omkring 1905. En kendt brugsanvisning er fra 1935.",
+        "sv": "Från omkring 1905. En känd bruksanvisning är från 1935.",
+        "en": "From around 1905. One known manual is from 1935."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-adler",
+        "museum-adler-30"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Bielefeld, Tyskland",
+        "da": "Bielefeld, Tyskland",
+        "sv": "Bielefeld, Tyskland",
+        "en": "Bielefeld, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-adler-30"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Fotdrift eller motor",
+        "da": "Foddrift eller motor",
+        "sv": "Fotdrift eller motor",
+        "en": "Foot drive or motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "adler-30-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Har underarm. Et løst bord gir flat arbeidsflate.",
+        "da": "Har underarm. Et løst bord giver en flad arbejdsflade.",
+        "sv": "Har underarm. Ett löst bord ger en plan arbetsyta.",
+        "en": "Has a lower arm. A separate table gives a flat surface."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "adler-30-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Skyttel",
+        "da": "Skyttel",
+        "sv": "Skyttel",
+        "en": "Shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "adler-30-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "332 L på 30-10, 332 LLG på 30-50 og 30-70",
+        "da": "332 L på 30-10, 332 LLG på 30-50 og 30-70",
+        "sv": "332 L på 30-10, 332 LLG på 30-50 och 30-70",
+        "en": "332 L on the 30-10, 332 LLG on the 30-50 and 30-70"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "adler-30-manual",
+        "nmv-adler"
+      ],
+      "merknad": {
+        "no": "Vanlige husholdningsnåler er feil her.",
+        "da": "Almindelige husholdningsnåle er forkerte her.",
+        "sv": "Vanliga hushållsnålar är fel här.",
+        "en": "Ordinary household needles are wrong here."
+      }
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Lang rille til venstre",
+        "da": "Lang rille mod venstre",
+        "sv": "Lång ränna åt vänster",
+        "en": "Long groove to the left"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "adler-30-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm på tråkkeutgaven. Er det motor på, gjelder motorens merkeplate.",
+        "da": "Ingen strøm på trædeudgaven. Er der motor på, gælder motorens mærkeplade.",
+        "sv": "Ingen ström på trampmodellen. Sitter det en motor på gäller motorns märkplåt.",
+        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "adler-30-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spoletypen er ikke bekreftet",
+        "da": "Spoletypen er ikke bekræftet",
+        "sv": "Spoltypen är inte bekräftad",
+        "en": "The bobbin type is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Skomakermaskin med trykkfot som kan dreies.",
+    "da": "Skomagermaskine med trykfod, der kan drejes.",
+    "sv": "Skomakarmaskin med pressarfot som kan vridas.",
+    "en": "Shoemaker's machine with a foot that can be turned."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Adler 30 kom omkring 1905.",
+          "da": "Adler 30 kom omkring 1905.",
+          "sv": "Adler 30 kom omkring 1905.",
+          "en": "The Adler 30 came around 1905."
+        },
+        "kilder": [
+          "nmv-adler"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den ble produsert på fabrikken til firmaet Kochs Adler i Bielefeld, for skomakere og lærarbeid.",
+          "da": "Den blev produceret på fabrikken hos firmaet Kochs Adler i Bielefeld til skomagere og læderarbejde.",
+          "sv": "Den tillverkades på fabriken hos företaget Kochs Adler i Bielefeld, för skomakare och läderarbete.",
+          "en": "It was produced at the factory of the company Kochs Adler in Bielefeld, for shoemakers and leather work."
+        },
+        "kilder": [
+          "museum-adler-30"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Trykkfoten flytter stoffet og kan dreies. Slik syr maskinen i alle retninger uten at du snur arbeidet.",
+          "da": "Trykfoden flytter stoffet og kan drejes. Sådan syr maskinen i alle retninger, uden at du vender arbejdet.",
+          "sv": "Pressarfoten flyttar tyget och kan vridas. Så syr maskinen åt alla håll utan att du vänder på arbetet.",
+          "en": "The foot moves the material and can be turned. The machine can therefore sew in every direction without you turning the work."
+        },
+        "kilder": [
+          "adler-30-manual"
+        ]
+      }
+    ]
+  }
+}

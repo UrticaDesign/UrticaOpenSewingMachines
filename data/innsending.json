@@ -1,0 +1,546 @@
+{
+  "_forklaring": "Skjema for innsending. Siden Bidra og det eksterne skjemaet lages av denne filen. E-postadressen til mottakeren skal aldri stå her eller andre steder i prosjektet. Tom adresse betyr at skjemaet ikke er åpnet. Før det åpnes, skal leverandor si hvem som lagrer innsendingene, og i hvilket land.",
+  "versjon": "1",
+  "skjema": {
+    "no": "",
+    "da": "",
+    "sv": "",
+    "en": ""
+  },
+  "leverandor": {
+    "no": "",
+    "da": "",
+    "sv": "",
+    "en": ""
+  },
+  "typer": {
+    "bilder": {
+      "no": "Bilder av min egen symaskin",
+      "da": "Billeder af min egen symaskine",
+      "sv": "Bilder på min egen symaskin",
+      "en": "Photos of my own sewing machine"
+    },
+    "kilde": {
+      "no": "En kilde, for eksempel bruksanvisning, annonse eller nettside",
+      "da": "En kilde, for eksempel brugsanvisning, annonce eller hjemmeside",
+      "sv": "En källa, till exempel bruksanvisning, annons eller webbplats",
+      "en": "A source, such as a manual, an advert or a website"
+    },
+    "retting": {
+      "no": "Rette eller fjerne noe",
+      "da": "Rette eller fjerne noget",
+      "sv": "Rätta eller ta bort något",
+      "en": "Correct or remove something"
+    }
+  },
+  "felt": [
+    {
+      "id": "epost",
+      "type": "epost",
+      "naar": [
+        "bilder",
+        "kilde",
+        "retting"
+      ],
+      "maa": true,
+      "tekst": {
+        "no": "E-postadressen din",
+        "da": "Din e-mailadresse",
+        "sv": "Din e-postadress",
+        "en": "Your email address"
+      },
+      "hjelp": {
+        "no": "Brukes bare til å svare deg. Den publiseres aldri.",
+        "da": "Bruges kun til at svare dig. Den offentliggøres aldrig.",
+        "sv": "Används bara för att svara dig. Den publiceras aldrig.",
+        "en": "Used only to reply to you. It is never published."
+      }
+    },
+    {
+      "id": "merke",
+      "type": "tekst",
+      "naar": [
+        "bilder",
+        "kilde"
+      ],
+      "maa": true,
+      "tekst": {
+        "no": "Merke",
+        "da": "Mærke",
+        "sv": "Märke",
+        "en": "Brand"
+      },
+      "hjelp": {
+        "no": "Skriv «vet ikke» hvis navnet mangler.",
+        "da": "Skriv «ved ikke», hvis navnet mangler.",
+        "sv": "Skriv ”vet inte” om namnet saknas.",
+        "en": "Write “don’t know” if there is no name."
+      }
+    },
+    {
+      "id": "modell",
+      "type": "tekst",
+      "naar": [
+        "bilder",
+        "kilde"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Modell",
+        "da": "Model",
+        "sv": "Modell",
+        "en": "Model"
+      },
+      "hjelp": {
+        "no": "Slik den står på maskinen eller i heftet.",
+        "da": "Som den står på maskinen eller i hæftet.",
+        "sv": "Som den står på maskinen eller i häftet.",
+        "en": "As shown on the machine or in the booklet."
+      }
+    },
+    {
+      "id": "serienummer",
+      "type": "tekst",
+      "naar": [
+        "bilder"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Serienummer",
+        "da": "Serienummer",
+        "sv": "Serienummer",
+        "en": "Serial number"
+      },
+      "hjelp": {
+        "no": "Hjelper oss å tidfeste maskinen. Hele nummeret publiseres aldri.",
+        "da": "Hjælper os med at tidsfæste maskinen. Hele nummeret offentliggøres aldrig.",
+        "sv": "Hjälper oss att tidsbestämma maskinen. Hela numret publiceras aldrig.",
+        "en": "Helps us date the machine. The full number is never published."
+      }
+    },
+    {
+      "id": "aar",
+      "type": "tekst",
+      "naar": [
+        "bilder",
+        "kilde"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Omtrent hvor gammel er den, og hvordan vet du det?",
+        "da": "Cirka hvor gammel er den, og hvordan ved du det?",
+        "sv": "Ungefär hur gammal är den, och hur vet du det?",
+        "en": "Roughly how old is it, and how do you know?"
+      },
+      "hjelp": {
+        "no": "For eksempel kvittering, garantibevis eller årstall i heftet.",
+        "da": "For eksempel kvittering, garantibevis eller årstal i hæftet.",
+        "sv": "Till exempel kvitto, garantibevis eller årtal i häftet.",
+        "en": "For example a receipt, a warranty card or a year in the booklet."
+      }
+    },
+    {
+      "id": "land",
+      "type": "tekst",
+      "naar": [
+        "bilder"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Hvilket land ble den kjøpt i?",
+        "da": "Hvilket land blev den købt i?",
+        "sv": "I vilket land köptes den?",
+        "en": "In which country was it bought?"
+      },
+      "hjelp": {
+        "no": "Skriv bare landet, ikke stedet.",
+        "da": "Skriv kun landet, ikke stedet.",
+        "sv": "Skriv bara landet, inte orten.",
+        "en": "Only the country, not the town."
+      }
+    },
+    {
+      "id": "drivverk",
+      "type": "flervalg",
+      "naar": [
+        "bilder"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Hvordan drives den?",
+        "da": "Hvordan drives den?",
+        "sv": "Hur drivs den?",
+        "en": "How is it powered?"
+      },
+      "valg": [
+        {
+          "no": "Sveiv",
+          "da": "Håndsving",
+          "sv": "Handvev",
+          "en": "Hand crank"
+        },
+        {
+          "no": "Tråkk",
+          "da": "Trædeværk",
+          "sv": "Trampa",
+          "en": "Treadle"
+        },
+        {
+          "no": "Elektrisk motor",
+          "da": "Elektrisk motor",
+          "sv": "Elektrisk motor",
+          "en": "Electric motor"
+        },
+        {
+          "no": "Vet ikke",
+          "da": "Ved ikke",
+          "sv": "Vet inte",
+          "en": "Don’t know"
+        }
+      ]
+    },
+    {
+      "id": "sting",
+      "type": "flervalg",
+      "naar": [
+        "bilder"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Hva kan den sy?",
+        "da": "Hvad kan den sy?",
+        "sv": "Vad kan den sy?",
+        "en": "What can it sew?"
+      },
+      "valg": [
+        {
+          "no": "Bare rettsøm",
+          "da": "Kun ligesøm",
+          "sv": "Bara raksöm",
+          "en": "Straight stitch only"
+        },
+        {
+          "no": "Zigzagsøm",
+          "da": "Zigzagsøm",
+          "sv": "Sicksacksöm",
+          "en": "Zigzag"
+        },
+        {
+          "no": "Pyntesømmer",
+          "da": "Pyntesømme",
+          "sv": "Dekorsömmar",
+          "en": "Decorative stitches"
+        },
+        {
+          "no": "Vet ikke",
+          "da": "Ved ikke",
+          "sv": "Vet inte",
+          "en": "Don’t know"
+        }
+      ]
+    },
+    {
+      "id": "naal_spole",
+      "type": "tekst",
+      "naar": [
+        "bilder"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Nål og spole",
+        "da": "Nål og spole",
+        "sv": "Nål och spole",
+        "en": "Needle and bobbin"
+      },
+      "hjelp": {
+        "no": "Type eller nummer, hvis du vet det.",
+        "da": "Type eller nummer, hvis du ved det.",
+        "sv": "Typ eller nummer, om du vet det.",
+        "en": "Type or number, if you know it."
+      }
+    },
+    {
+      "id": "merkeplate",
+      "type": "tekst",
+      "naar": [
+        "bilder"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Hva står det på merkeplaten?",
+        "da": "Hvad står der på mærkepladen?",
+        "sv": "Vad står det på märkplåten?",
+        "en": "What does the rating plate say?"
+      },
+      "hjelp": {
+        "no": "For eksempel volt og watt. Les bare det som er synlig utenpå.",
+        "da": "For eksempel volt og watt. Aflæs kun det, der er synligt udefra.",
+        "sv": "Till exempel volt och watt. Läs bara av det som syns utifrån.",
+        "en": "For example volts and watts. Read only what is visible from the outside."
+      }
+    },
+    {
+      "id": "tilbehor",
+      "type": "langtekst",
+      "naar": [
+        "bilder"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Tilbehør, koffert eller bord",
+        "da": "Tilbehør, kuffert eller bord",
+        "sv": "Tillbehör, väska eller bord",
+        "en": "Accessories, case or table"
+      }
+    },
+    {
+      "id": "tilstand",
+      "type": "langtekst",
+      "naar": [
+        "bilder"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Tilstand, og hva som er byttet eller reparert",
+        "da": "Stand, og hvad der er skiftet eller repareret",
+        "sv": "Skick, och vad som är bytt eller reparerat",
+        "en": "Condition, and what has been replaced or repaired"
+      }
+    },
+    {
+      "id": "historie",
+      "type": "langtekst",
+      "naar": [
+        "bilder"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Noe spesielt ved maskinen",
+        "da": "Noget særligt ved maskinen",
+        "sv": "Något speciellt med maskinen",
+        "en": "Anything special about the machine"
+      },
+      "hjelp": {
+        "no": "Ikke skriv navn, adresser eller annet som kan vise hvem noen er.",
+        "da": "Skriv ikke navne, adresser eller andet, der kan vise, hvem nogen er.",
+        "sv": "Skriv inte namn, adresser eller annat som kan visa vem någon är.",
+        "en": "Do not include names, addresses or anything else that could identify someone."
+      }
+    },
+    {
+      "id": "kilde_om",
+      "type": "langtekst",
+      "naar": [
+        "kilde"
+      ],
+      "maa": true,
+      "tekst": {
+        "no": "Hva er kilden, og hva viser den?",
+        "da": "Hvad er kilden, og hvad viser den?",
+        "sv": "Vad är källan, och vad visar den?",
+        "en": "What is the source, and what does it show?"
+      },
+      "hjelp": {
+        "no": "Tittel, utgiver og årstall hvis du vet det.",
+        "da": "Titel, udgiver og årstal, hvis du ved det.",
+        "sv": "Titel, utgivare och årtal om du vet det.",
+        "en": "Title, publisher and year if you know them."
+      }
+    },
+    {
+      "id": "kilde_lenke",
+      "type": "lenke",
+      "naar": [
+        "kilde"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Lenke til kilden",
+        "da": "Link til kilden",
+        "sv": "Länk till källan",
+        "en": "Link to the source"
+      }
+    },
+    {
+      "id": "kilde_rett",
+      "type": "ettvalg",
+      "naar": [
+        "kilde"
+      ],
+      "maa": true,
+      "tekst": {
+        "no": "Hvilken rett har du til kilden?",
+        "da": "Hvilken ret har du til kilden?",
+        "sv": "Vilken rätt har du till källan?",
+        "en": "What rights do you have to the source?"
+      },
+      "valg": [
+        {
+          "no": "Jeg har laget den selv",
+          "da": "Jeg har selv lavet den",
+          "sv": "Jag har gjort den själv",
+          "en": "I made it myself"
+        },
+        {
+          "no": "Jeg har skriftlig tillatelse",
+          "da": "Jeg har skriftlig tilladelse",
+          "sv": "Jag har skriftligt tillstånd",
+          "en": "I have written permission"
+        },
+        {
+          "no": "Jeg tror den er fri",
+          "da": "Jeg tror, den er fri",
+          "sv": "Jag tror att den är fri",
+          "en": "I think it is free to use"
+        },
+        {
+          "no": "Vet ikke",
+          "da": "Ved ikke",
+          "sv": "Vet inte",
+          "en": "Don’t know"
+        }
+      ]
+    },
+    {
+      "id": "retting_hva",
+      "type": "langtekst",
+      "naar": [
+        "retting"
+      ],
+      "maa": true,
+      "tekst": {
+        "no": "Hva skal rettes eller fjernes, og hvorfor?",
+        "da": "Hvad skal rettes eller fjernes, og hvorfor?",
+        "sv": "Vad ska rättas eller tas bort, och varför?",
+        "en": "What should be corrected or removed, and why?"
+      },
+      "hjelp": {
+        "no": "Lim gjerne inn navnet på maskinen eller siden.",
+        "da": "Indsæt gerne navnet på maskinen eller siden.",
+        "sv": "Klistra gärna in namnet på maskinen eller sidan.",
+        "en": "Please include the name of the machine or page."
+      }
+    },
+    {
+      "id": "bilder",
+      "type": "fil",
+      "naar": [
+        "bilder"
+      ],
+      "maa": true,
+      "tekst": {
+        "no": "Last opp bilder av maskinen",
+        "da": "Upload billeder af maskinen",
+        "sv": "Ladda upp bilder på maskinen",
+        "en": "Upload photos of the machine"
+      },
+      "filer": {
+        "typer": [
+          "jpg",
+          "jpeg",
+          "png",
+          "heic"
+        ],
+        "antall": 8,
+        "mb": 10
+      }
+    },
+    {
+      "id": "dokument",
+      "type": "fil",
+      "naar": [
+        "kilde"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Last opp kilden",
+        "da": "Upload kilden",
+        "sv": "Ladda upp källan",
+        "en": "Upload the source"
+      },
+      "hjelp": {
+        "no": "Bare hvis du har laget den selv eller har tillatelse. Send ellers en lenke.",
+        "da": "Kun hvis du selv har lavet den eller har tilladelse. Send ellers et link.",
+        "sv": "Bara om du har gjort den själv eller har tillstånd. Skicka annars en länk.",
+        "en": "Only if you made it yourself or have permission. Otherwise send a link."
+      },
+      "filer": {
+        "typer": [
+          "pdf",
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "antall": 3,
+        "mb": 10
+      }
+    }
+  ],
+  "samtykke": [
+    {
+      "id": "lisens",
+      "naar": [
+        "bilder"
+      ],
+      "tekst": {
+        "no": "Jeg har tatt bildene selv. De kan publiseres med den åpne lisensen CC BY 4.0, så alle kan bruke, endre og dele dem, også kommersielt. Jeg vil bli kreditert som «Bidragsyter til UrticaOpenSewingMachines», uten navn. Jeg vet at lisensen ikke kan trekkes tilbake for kopier andre alt har tatt.",
+        "da": "Jeg har selv taget billederne. De må offentliggøres med den åbne licens CC BY 4.0, så alle kan bruge, ændre og dele dem, også kommercielt. Jeg vil krediteres som «Bidragyder til UrticaOpenSewingMachines», uden navn. Jeg ved, at licensen ikke kan trækkes tilbage for kopier, som andre allerede har taget.",
+        "sv": "Jag har tagit bilderna själv. De får publiceras med den öppna licensen CC BY 4.0, så att alla kan använda, ändra och dela dem, även kommersiellt. Jag vill krediteras som ”Bidragsgivare till UrticaOpenSewingMachines”, utan namn. Jag vet att licensen inte kan dras tillbaka för kopior som andra redan har tagit.",
+        "en": "I took the photos myself. They may be published under the open licence CC BY 4.0, so anyone may use, change and share them, also commercially. I want to be credited as “Contributor to UrticaOpenSewingMachines”, without my name. I know the licence cannot be withdrawn for copies others have already taken."
+      }
+    },
+    {
+      "id": "tekstlisens",
+      "naar": [
+        "bilder",
+        "kilde"
+      ],
+      "tekst": {
+        "no": "Det jeg skriver om maskinen eller kilden, kan brukes og publiseres på samme måte: tekst med CC BY 4.0 og enkle fakta med CC0.",
+        "da": "Det, jeg skriver om maskinen eller kilden, må bruges og offentliggøres på samme måde: tekst med CC BY 4.0 og enkle fakta med CC0.",
+        "sv": "Det jag skriver om maskinen eller källan får användas och publiceras på samma sätt: text med CC BY 4.0 och enkla fakta med CC0.",
+        "en": "What I write about the machine or source may be used and published the same way: text under CC BY 4.0 and plain facts under CC0."
+      }
+    },
+    {
+      "id": "uten_person",
+      "naar": [
+        "bilder",
+        "kilde"
+      ],
+      "tekst": {
+        "no": "Bildene, filene og teksten viser ikke personer, navn, adresser eller andre private opplysninger.",
+        "da": "Billederne, filerne og teksten viser ikke personer, navne, adresser eller andre private oplysninger.",
+        "sv": "Bilderna, filerna och texten visar inte personer, namn, adresser eller andra privata uppgifter.",
+        "en": "The photos, files and text do not show people, names, addresses or other private details."
+      }
+    },
+    {
+      "id": "alder",
+      "naar": [
+        "bilder",
+        "kilde"
+      ],
+      "tekst": {
+        "no": "Jeg er over 18 år, eller en foresatt har sagt ja til at jeg sender inn.",
+        "da": "Jeg er over 18 år, eller en forælder eller værge har sagt ja til, at jeg sender ind.",
+        "sv": "Jag är över 18 år, eller så har en vårdnadshavare sagt ja till att jag skickar in.",
+        "en": "I am over 18, or a parent or guardian has agreed to my submission."
+      }
+    },
+    {
+      "id": "personvern",
+      "naar": [
+        "bilder",
+        "kilde",
+        "retting"
+      ],
+      "tekst": {
+        "no": "Jeg har lest hvordan opplysningene mine brukes, og sier ja til det.",
+        "da": "Jeg har læst, hvordan mine oplysninger bruges, og siger ja til det.",
+        "sv": "Jag har läst hur mina uppgifter används och säger ja till det.",
+        "en": "I have read how my information is used, and I agree to it."
+      }
+    }
+  ]
+}
