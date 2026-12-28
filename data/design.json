@@ -61,11 +61,11 @@
             "de": "Gold und Abziehbilder"
           },
           "tekst": {
-            "no": "Pynten kunne lages for hånd med tynt bladgull på et klebrig underlag. Så ble maskinen lakkert og bakt igjen. Overføringsbilder var billigere enn håndarbeidet.",
-            "da": "Pynten kunne laves i hånden med tyndt bladguld på et klæbrigt underlag. Så blev maskinen lakeret og bagt igen. Overføringsbilleder var billigere end håndarbejdet.",
-            "sv": "Dekoren kunde göras för hand med tunt bladguld på ett klibbigt underlag. Sedan lackades maskinen och brändes igen. Överföringsbilder var billigare än handarbetet.",
-            "en": "The decoration could be made by hand with thin gold leaf on a sticky base. Then the machine was varnished and baked again. Transfers were cheaper than the handwork.",
-            "de": "Die Verzierung konnte von Hand mit dünnem Blattgold auf klebrigem Grund entstehen. Danach wurde die Maschine lackiert und wieder eingebrannt. Abziehbilder waren billiger als die Handarbeit."
+            "no": "Pynten kunne lages for hånd med tynt bladgull på et klebrig underlag. Så ble maskinen lakkert og bakt igjen. Overføringsbilder, også kalt dekaler, var billigere enn håndarbeidet.",
+            "da": "Pynten kunne laves i hånden med tyndt bladguld på et klæbrigt underlag. Så blev maskinen lakeret og bagt igen. Overføringsbilleder, også kaldt decals, var billigere end håndarbejdet.",
+            "sv": "Dekoren kunde göras för hand med tunt bladguld på ett klibbigt underlag. Sedan lackades maskinen och brändes igen. Överföringsbilder, även kallade dekaler, var billigare än handarbetet.",
+            "en": "The decoration could be made by hand with thin gold leaf on a sticky base. Then the machine was varnished and baked again. Transfers, also called decals, were cheaper than the handwork.",
+            "de": "Die Verzierung konnte von Hand mit dünnem Blattgold auf klebrigem Grund entstehen. Danach wurde die Maschine lackiert und wieder eingebrannt. Abziehbilder, auch Decals genannt, waren billiger als die Handarbeit."
           },
           "kilder": [
             "ismacs-japanning"
@@ -109,6 +109,200 @@
           },
           "kilder": [
             "vam-ward-1875"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dekaler",
+      "tittel": {
+        "no": "Slik ble dekalene laget og satt på",
+        "da": "Sådan blev overføringsbillederne lavet og sat på",
+        "sv": "Så gjordes dekalerna och sattes på",
+        "en": "How decals were made and applied",
+        "de": "So wurden Abziehbilder gemacht und aufgebracht"
+      },
+      "avsnitt": [
+        {
+          "id": "dekal-start",
+          "tittel": {
+            "no": "Et bilde som flytter seg",
+            "da": "Et billede, der flytter sig",
+            "sv": "En bild som flyttar sig",
+            "en": "A picture that moves",
+            "de": "Ein Bild, das wandert"
+          },
+          "tekst": {
+            "no": "En dekal er et trykt bilde som flyttes fra papir til en annen flate. Trykte dekaler på symaskiner er kjent fra omkring 1850, trolig først i Tyskland. De skulle ligne ekte bladgull.",
+            "da": "Et overføringsbillede er et trykt billede, der flyttes fra papir til en anden flade. Trykte overføringsbilleder på symaskiner kendes fra omkring 1850, formentlig først i Tyskland. De skulle ligne ægte bladguld.",
+            "sv": "En dekal är en tryckt bild som flyttas från papper till en annan yta. Tryckta dekaler på symaskiner är kända från omkring 1850, troligen först i Tyskland. De skulle likna äkta bladguld.",
+            "en": "A decal is a printed picture that is moved from paper to another surface. Printed decals on sewing machines are known from around 1850, probably first in Germany. They were meant to look like real gold leaf.",
+            "de": "Ein Abziehbild ist ein gedrucktes Bild, das vom Papier auf eine andere Fläche wandert. Gedruckte Abziehbilder auf Nähmaschinen sind seit etwa 1850 bekannt, wohl zuerst in Deutschland. Sie sollten wie echtes Blattgold aussehen."
+          },
+          "kilder": [
+            "adamek-transfers-2002",
+            "baker-decals-2015"
+          ]
+        },
+        {
+          "id": "dekal-papir",
+          "tittel": {
+            "no": "1. Papiret",
+            "da": "1. Papiret",
+            "sv": "1. Papperet",
+            "en": "1. The paper",
+            "de": "1. Das Papier"
+          },
+          "tekst": {
+            "no": "Først ble papiret strøket med lag av stivelse, glyserin og gummi fra akasietrær. Lagene løste seg opp i vann. Slik kunne bildet slippe papiret senere.",
+            "da": "Først blev papiret bestrøget med lag af stivelse, glycerin og gummi fra akacietræer. Lagene blev opløst i vand. Sådan kunne billedet slippe papiret senere.",
+            "sv": "Först ströks papperet med lager av stärkelse, glycerin och gummi från akaciaträd. Lagren löstes upp i vatten. Så kunde bilden släppa från papperet senare.",
+            "en": "First the paper was coated with layers of starch, glycerine and gum from acacia trees. The layers dissolved in water. That let the picture come off the paper later.",
+            "de": "Zuerst wurde das Papier mit Schichten aus Stärke, Glyzerin und Gummi von Akazien bestrichen. Die Schichten lösten sich in Wasser. So konnte sich das Bild später vom Papier lösen."
+          },
+          "kilder": [
+            "adamek-transfers-2002",
+            "baker-decals-2015"
+          ]
+        },
+        {
+          "id": "dekal-trykk",
+          "tittel": {
+            "no": "2. Trykket",
+            "da": "2. Trykket",
+            "sv": "2. Trycket",
+            "en": "2. The printing",
+            "de": "2. Der Druck"
+          },
+          "tekst": {
+            "no": "Hver farge ble tegnet på sin egen stein og trykt for seg. Bildet ble trykt speilvendt, så det ble riktig vei på maskinen. Der det skulle være gull, sto det tomt til slutt. Så ble metallet lagt på.",
+            "da": "Hver farve blev tegnet på sin egen sten og trykt for sig. Billedet blev trykt spejlvendt, så det vendte rigtigt på maskinen. Hvor der skulle være guld, stod der tomt til sidst. Så blev metallet lagt på.",
+            "sv": "Varje färg ritades på sin egen sten och trycktes för sig. Bilden trycktes spegelvänd så att den blev rättvänd på maskinen. Där det skulle vara guld lämnades det tomt till sist. Sedan lades metallen på.",
+            "en": "Each colour was drawn on its own stone and printed separately. The picture was printed in reverse so that it came out the right way round on the machine. Places meant for gold were left empty until last. Then the metal was added.",
+            "de": "Jede Farbe wurde auf einen eigenen Stein gezeichnet und einzeln gedruckt. Das Bild wurde spiegelverkehrt gedruckt, damit es auf der Maschine richtig herum erschien. Stellen für Gold blieben bis zuletzt frei. Dann kam das Metall darauf."
+          },
+          "kilder": [
+            "adamek-transfers-2002"
+          ]
+        },
+        {
+          "id": "dekal-paa",
+          "tittel": {
+            "no": "3. Satt på med lakk",
+            "da": "3. Sat på med lak",
+            "sv": "3. Satt på med lack",
+            "en": "3. Fixed with varnish",
+            "de": "3. Mit Lack aufgebracht"
+          },
+          "tekst": {
+            "no": "Den eldste måten var å stryke lakk eller lim på bildet, presse det på maskinen og rulle det flatt. Så ble papiret fuktet og tatt av. Et tynt silkepapir gjorde det lettere å følge runde former. Dette er den vanlige måten i faget. Vi har ikke funnet hvert håndgrep beskrevet fra en symaskinfabrikk.",
+            "da": "Den ældste måde var at stryge lak eller lim på billedet, presse det på maskinen og rulle det fladt. Så blev papiret fugtet og taget af. Et tyndt silkepapir gjorde det lettere at følge runde former. Det er den almindelige måde i faget. Vi har ikke fundet hvert håndgreb beskrevet fra en symaskinefabrik.",
+            "sv": "Det äldsta sättet var att stryka lack eller lim på bilden, pressa den mot maskinen och rulla den slät. Sedan fuktades papperet och togs bort. Ett tunt silkespapper gjorde det lättare att följa runda former. Så gjorde man vanligen i yrket. Vi har inte hittat varje handgrepp beskrivet från en symaskinsfabrik.",
+            "en": "The oldest way was to brush varnish or cement on the picture, press it onto the machine and roll it flat. Then the paper was wetted and removed. A thin tissue made it easier to follow curved shapes. This was the usual way in the trade. We have not found every step described from a sewing machine factory.",
+            "de": "Die älteste Art war, Lack oder Kleber auf das Bild zu streichen, es auf die Maschine zu drücken und glatt zu rollen. Dann wurde das Papier befeuchtet und abgenommen. Ein dünnes Seidenpapier passte sich runden Formen besser an. So war es im Gewerbe üblich. Eine Beschreibung jedes Handgriffs aus einer Nähmaschinenfabrik haben wir nicht gefunden."
+          },
+          "kilder": [
+            "baker-decals-2015"
+          ]
+        },
+        {
+          "id": "dekal-lakk",
+          "tittel": {
+            "no": "4. Lakk til slutt",
+            "da": "4. Lak til sidst",
+            "sv": "4. Lack till sist",
+            "en": "4. Varnish to finish",
+            "de": "4. Zum Schluss Lack"
+          },
+          "tekst": {
+            "no": "Til slutt fikk dekalen klar lakk over seg, så den skulle tåle slitasje.",
+            "da": "Til sidst fik billedet klar lak over sig, så det kunne tåle slid.",
+            "sv": "Till sist fick dekalen klarlack över sig så att den skulle tåla slitage.",
+            "en": "Finally the decal was given a coat of clear varnish so that it would stand up to wear.",
+            "de": "Zum Schluss kam Klarlack über das Abziehbild, damit es der Abnutzung standhielt."
+          },
+          "kilder": [
+            "adamek-transfers-2002"
+          ]
+        },
+        {
+          "id": "dekal-vann",
+          "tittel": {
+            "no": "Dekaler som glir av i vann",
+            "da": "Billeder, der glider af i vand",
+            "sv": "Dekaler som glider av i vatten",
+            "en": "Decals that slide off in water",
+            "de": "Abziehbilder, die im Wasser abgleiten"
+          },
+          "tekst": {
+            "no": "Fra omkring 1890 ble en enklere type vanlig. Den ble lagt i vann til bildet løsnet, og så skjøvet rett over på flaten.",
+            "da": "Fra omkring 1890 blev en enklere type almindelig. Den blev lagt i vand, til billedet løsnede, og så skubbet direkte over på fladen.",
+            "sv": "Från omkring 1890 blev en enklare typ vanlig. Den lades i vatten tills bilden lossnade och sköts sedan rakt över på ytan.",
+            "en": "From around 1890 a simpler type became common. It was soaked until the picture came loose, then slid straight onto the surface.",
+            "de": "Ab etwa 1890 wurde eine einfachere Art üblich. Sie lag im Wasser, bis sich das Bild löste, und wurde dann direkt auf die Fläche geschoben."
+          },
+          "kilder": [
+            "baker-decals-2015"
+          ]
+        },
+        {
+          "id": "dekal-singer",
+          "tittel": {
+            "no": "Singer trykte dekalene selv",
+            "da": "Singer trykte selv billederne",
+            "sv": "Singer tryckte dekalerna själv",
+            "en": "Singer printed its own",
+            "de": "Singer druckte selbst"
+          },
+          "tekst": {
+            "no": "En film fra omkring 1934 viser Singer-fabrikken i Clydebank i Skottland. Der hadde fabrikken sitt eget trykkeri, som laget dekalene. Arbeiderne satte pynt og firmanavn på armene.",
+            "da": "En film fra omkring 1934 viser Singer-fabrikken i Clydebank i Skotland. Fabrikken havde sit eget trykkeri, som lavede overføringsbillederne. Arbejderne satte pynt og firmanavn på armene.",
+            "sv": "En film från omkring 1934 visar Singerfabriken i Clydebank i Skottland. Fabriken hade ett eget tryckeri som gjorde dekalerna. Arbetarna satte dekor och företagsnamn på armarna.",
+            "en": "A film from around 1934 shows the Singer factory at Clydebank in Scotland. The factory had its own printing department, which made the decals. Workers put the decoration and the company name on the arms.",
+            "de": "Ein Film von etwa 1934 zeigt das Singer-Werk in Clydebank in Schottland. Das Werk hatte eine eigene Druckerei, die die Abziehbilder herstellte. Arbeiter und Arbeiterinnen brachten Verzierung und Firmennamen auf den Armen an."
+          },
+          "kilder": [
+            "nls-birth-sewing-machine"
+          ]
+        },
+        {
+          "id": "dekal-nummer",
+          "tittel": {
+            "no": "Hver dekal hadde et nummer",
+            "da": "Hvert billede havde et nummer",
+            "sv": "Varje dekal hade ett nummer",
+            "en": "Every decal had a number",
+            "de": "Jedes Abziehbild hatte eine Nummer"
+          },
+          "tekst": {
+            "no": "Et museum i Washington har prøver av dekalene til Singer. De er ordnet etter nummer, og mange kort forteller hvilken maskin de var laget for. Noen er dekor, andre er firmanavn, patentmerker og merker for oljenivå.",
+            "da": "Et museum i Washington har prøver af Singers overføringsbilleder. De er ordnet efter nummer, og mange kort fortæller, hvilken maskine de var lavet til. Nogle er dekoration, andre er firmanavn, patentmærker og mærker for oliestand.",
+            "sv": "Ett museum i Washington har prover på Singers dekaler. De är ordnade efter nummer, och många kort berättar vilken maskin de gjordes för. Några är dekor, andra är företagsnamn, patentmärken och märken för oljenivå.",
+            "en": "A museum in Washington has samples of Singer's decals. They are arranged by number, and many cards say which machine they were made for. Some are decoration, others are company names, patent marks and oil level marks.",
+            "de": "Ein Museum in Washington besitzt Muster der Abziehbilder von Singer. Sie sind nach Nummern geordnet, und viele Karten nennen die Maschine, für die sie gemacht wurden. Manche sind Dekor, andere Firmennamen, Patentangaben und Ölstandsmarken."
+          },
+          "kilder": [
+            "smithsonian-singer-dekaler"
+          ]
+        },
+        {
+          "id": "dekal-stempel",
+          "tittel": {
+            "no": "Stempel av lim og melasse",
+            "da": "Stempel af lim og melasse",
+            "sv": "Stämpel av lim och melass",
+            "en": "A stamp of glue and molasses",
+            "de": "Ein Stempel aus Leim und Melasse"
+          },
+          "tekst": {
+            "no": "Dekaler var ikke den eneste snarveien. I 1880 ble det også beskrevet et mykt stempel, støpt av lim og melasse. Det trykte mønsteret rett på maskinen.",
+            "da": "Overføringsbilleder var ikke den eneste genvej. I 1880 blev der også beskrevet et blødt stempel, støbt af lim og melasse. Det trykte mønsteret direkte på maskinen.",
+            "sv": "Dekaler var inte den enda genvägen. 1880 beskrevs också en mjuk stämpel, gjuten av lim och melass. Den tryckte mönstret direkt på maskinen.",
+            "en": "Decals were not the only shortcut. In 1880 a soft stamp cast from glue and molasses was also described. It printed the pattern straight onto the machine.",
+            "de": "Abziehbilder waren nicht die einzige Abkürzung. 1880 wurde auch ein weicher Stempel aus Leim und Melasse beschrieben. Er druckte das Muster direkt auf die Maschine."
+          },
+          "kilder": [
+            "ismacs-japanning"
           ]
         }
       ]
