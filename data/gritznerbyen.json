@@ -1,0 +1,864 @@
+{
+ "tittel": {
+  "no": "Gritzner og Durlach",
+  "da": "Gritzner og Durlach",
+  "sv": "Gritzner och Durlach",
+  "en": "Gritzner and Durlach",
+  "de": "Gritzner und Durlach"
+ },
+ "ingress": {
+  "no": "I Durlach, som nå er en del av Karlsruhe, ble det laget symaskiner fra 1872 til slutten av 1900-tallet. Her er historien om fabrikken, menneskene som arbeidet der, og byen rundt.",
+  "da": "I Durlach, som nu er en del af Karlsruhe, blev der lavet symaskiner fra 1872 til slutningen af 1900-tallet. Her er historien om fabrikken, menneskene, der arbejdede der, og byen omkring.",
+  "sv": "I Durlach, som nu är en del av Karlsruhe, tillverkades symaskiner från 1872 till slutet av 1900-talet. Här är historien om fabriken, människorna som arbetade där och staden runt omkring.",
+  "en": "In Durlach, now part of Karlsruhe, sewing machines were made from 1872 until the end of the 20th century. This is the story of the factory, the people who worked there and the town around it.",
+  "de": "In Durlach, heute ein Teil von Karlsruhe, wurden von 1872 bis Ende des 20. Jahrhunderts Nähmaschinen gebaut. Dies ist die Geschichte der Fabrik, der Menschen, die dort arbeiteten, und der Stadt ringsum."
+ },
+ "forbehold": {
+  "no": "Vi vet mest om fabrikken og byen, og mindre om hverdagen. Vi har ikke funnet arbeidernes egne ord, og lite om hvordan de bodde.",
+  "da": "Vi ved mest om fabrikken og byen og mindre om hverdagen. Vi har ikke fundet arbejdernes egne ord og kun lidt om, hvordan de boede.",
+  "sv": "Vi vet mest om fabriken och staden och mindre om vardagen. Vi har inte hittat arbetarnas egna ord, och bara lite om hur de bodde.",
+  "en": "We know most about the factory and the town, and less about daily life. We have not found the workers' own words, and only a little about how they lived.",
+  "de": "Am meisten wissen wir über Fabrik und Stadt, weniger über den Alltag. Eigene Worte der Arbeiter haben wir nicht gefunden, und nur wenig darüber, wie sie wohnten."
+ },
+ "deler": [
+  {
+   "id": "for",
+   "tittel": {
+    "no": "Byen før fabrikken",
+    "da": "Byen før fabrikken",
+    "sv": "Staden före fabriken",
+    "en": "The town before the factory",
+    "de": "Die Stadt vor der Fabrik"
+   },
+   "avsnitt": [
+    {
+     "id": "residens",
+     "tittel": {
+      "no": "Fra fyrsteby til bondeby",
+      "da": "Fra fyrsteby til bondeby",
+      "sv": "Från furstestad till bondestad",
+      "en": "From princely seat to farming town",
+      "de": "Von der Residenz zur Ackerbürgerstadt"
+     },
+     "tekst": {
+      "no": "Durlach er en gammel by. Den var fyrstens residens fra 1565, men ble brent ned av franske tropper i 1689. I 1715 ble Karlsruhe grunnlagt, og styret flyttet dit. Durlach ble en by av bønder og håndverkere som solgte korn og frukt til den nye residensen.",
+      "da": "Durlach er en gammel by. Den var fyrstens residens fra 1565, men blev brændt ned af franske tropper i 1689. I 1715 blev Karlsruhe grundlagt, og styret flyttede dertil. Durlach blev en by af bønder og håndværkere, der solgte korn og frugt til den nye residens.",
+      "sv": "Durlach är en gammal stad. Den var furstens residens från 1565 men brändes ner av franska trupper 1689. År 1715 grundades Karlsruhe, och styret flyttade dit. Durlach blev en stad av bönder och hantverkare som sålde spannmål och frukt till det nya residenset.",
+      "en": "Durlach is an old town. It was the prince's seat from 1565, but French troops burned it down in 1689. Karlsruhe was founded in 1715 and the government moved there. Durlach became a town of farmers and craftspeople who sold grain and fruit to the new capital.",
+      "de": "Durlach ist eine alte Stadt. Ab 1565 war sie Residenz, doch 1689 brannten französische Truppen sie nieder. 1715 wurde Karlsruhe gegründet, und die Regierung zog dorthin. Durlach wurde zur Stadt der Bauern und Handwerker, die die neue Residenz mit Getreide und Obst versorgte."
+     },
+     "kilder": [
+      "karlsruhe-kronikk-durlach"
+     ]
+    },
+    {
+     "id": "jernbanen",
+     "tittel": {
+      "no": "Jernbanen og den første maskinfabrikken",
+      "da": "Jernbanen og den første maskinfabrik",
+      "sv": "Järnvägen och den första maskinfabriken",
+      "en": "The railway and the first engineering works",
+      "de": "Die Eisenbahn und die erste Maschinenfabrik"
+     },
+     "tekst": {
+      "no": "Jernbanen mellom Heidelberg og Karlsruhe nådde Durlach i 1843. I 1855 startet maskinfabrikken Sebold, som senere het Badische Maschinenfabrik. Da symaskinfabrikken kom i 1872, fantes det altså alt både jernbane og metallindustri i byen.",
+      "da": "Jernbanen mellem Heidelberg og Karlsruhe nåede Durlach i 1843. I 1855 startede maskinfabrikken Sebold, som senere hed Badische Maschinenfabrik. Da symaskinefabrikken kom i 1872, var der altså allerede både jernbane og metalindustri i byen.",
+      "sv": "Järnvägen mellan Heidelberg och Karlsruhe nådde Durlach 1843. År 1855 startade maskinfabriken Sebold, som senare hette Badische Maschinenfabrik. När symaskinsfabriken kom 1872 fanns det alltså redan både järnväg och metallindustri i staden.",
+      "en": "The railway between Heidelberg and Karlsruhe reached Durlach in 1843. The Sebold engineering works, later called Badische Maschinenfabrik, opened in 1855. So when the sewing machine factory came in 1872, the town already had both a railway and a metal industry.",
+      "de": "Die Bahnstrecke Heidelberg–Karlsruhe erreichte Durlach 1843. 1855 begann die Maschinenfabrik Sebold, die spätere Badische Maschinenfabrik. Als 1872 die Nähmaschinenfabrik kam, gab es in der Stadt also schon Eisenbahn und Metallindustrie."
+     },
+     "kilder": [
+      "karlsruhe-kronikk-durlach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vekst",
+   "tittel": {
+    "no": "Fabrikken vokser",
+    "da": "Fabrikken vokser",
+    "sv": "Fabriken växer",
+    "en": "The factory grows",
+    "de": "Die Fabrik wächst"
+   },
+   "avsnitt": [
+    {
+     "id": "grunderen",
+     "tittel": {
+      "no": "Gründeren",
+      "da": "Grundlæggeren",
+      "sv": "Grundaren",
+      "en": "The founder",
+      "de": "Der Gründer"
+     },
+     "tekst": {
+      "no": "Maximilian Carl Gritzner (1825–1892) kom fra Wien og studerte ved den tekniske skolen i Karlsruhe. I 1850 utvandret han til USA. Der lærte han trolig om symaskinene til Singer. Han kom tilbake og grunnla firmaet i Durlach 21. juli 1872.",
+      "da": "Maximilian Carl Gritzner (1825–1892) kom fra Wien og studerede ved den tekniske skole i Karlsruhe. I 1850 udvandrede han til USA. Der lærte han sandsynligvis om Singers symaskiner. Han kom tilbage og grundlagde firmaet i Durlach den 21. juli 1872.",
+      "sv": "Maximilian Carl Gritzner (1825–1892) kom från Wien och studerade vid den tekniska skolan i Karlsruhe. År 1850 utvandrade han till USA. Där lärde han troligen känna Singers symaskiner. Han kom tillbaka och grundade företaget i Durlach den 21 juli 1872.",
+      "en": "Maximilian Carl Gritzner (1825–1892) came from Vienna and studied at the technical college in Karlsruhe. In 1850 he emigrated to the United States, where he probably got to know Singer's sewing machines. He came back and founded the company in Durlach on 21 July 1872.",
+      "de": "Maximilian Carl Gritzner (1825–1892) stammte aus Wien und studierte am Polytechnikum in Karlsruhe. 1850 wanderte er in die USA aus. Dort lernte er vermutlich die Nähmaschinen von Singer kennen. Er kehrte zurück und gründete die Firma in Durlach am 21. Juli 1872."
+     },
+     "kilder": [
+      "karlsruhe-togo-gritzner"
+     ]
+    },
+    {
+     "id": "millioner",
+     "tittel": {
+      "no": "Fra 20 000 til to millioner maskiner",
+      "da": "Fra 20.000 til to millioner maskiner",
+      "sv": "Från 20 000 till två miljoner maskiner",
+      "en": "From 20,000 to two million machines",
+      "de": "Von 20 000 zu zwei Millionen Maschinen"
+     },
+     "tekst": {
+      "no": "Et kobberstikk fra 1868 viser en Gritzner-maskin i Paris, så noen maskiner ble trolig laget før fabrikken åpnet. I 1879 fikk Gritzner patent på en ny griper. Da hadde arbeiderne i Durlach bygd omtrent 20 000 maskiner. Nummer én million var ferdig i 1902 og nummer to millioner i 1910.",
+      "da": "Et kobberstik fra 1868 viser en Gritzner-maskine i Paris, så nogle maskiner blev sandsynligvis lavet, før fabrikken åbnede. I 1879 fik Gritzner patent på en ny griber. Da havde arbejderne i Durlach bygget omkring 20.000 maskiner. Nummer en million var færdig i 1902 og nummer to millioner i 1910.",
+      "sv": "Ett kopparstick från 1868 visar en Gritzner-maskin i Paris, så några maskiner tillverkades troligen innan fabriken öppnade. År 1879 fick Gritzner patent på en ny gripare. Då hade arbetarna i Durlach byggt omkring 20 000 maskiner. Nummer en miljon var klar 1902 och nummer två miljoner 1910.",
+      "en": "An engraving from 1868 shows a Gritzner machine in Paris, so some machines were probably made before the factory opened. In 1879 Gritzner patented a new hook. By then the workers in Durlach had built about 20,000 machines. Number one million was finished in 1902 and number two million in 1910.",
+      "de": "Ein Kupferstich von 1868 zeigt eine Gritzner-Maschine in Paris. Einige Maschinen entstanden also wohl schon vor der Fabrik. 1879 erhielt Gritzner ein Patent auf einen neuen Greifer. Bis dahin hatten die Arbeiter in Durlach etwa 20 000 Maschinen gebaut. Die millionste war 1902 fertig, die zweimillionste 1910."
+     },
+     "kilder": [
+      "blb-gritzner-firmahistorie"
+     ]
+    },
+    {
+     "id": "omraadet",
+     "tittel": {
+      "no": "En fabrikk så stor som en bydel",
+      "da": "En fabrik så stor som en bydel",
+      "sv": "En fabrik stor som en stadsdel",
+      "en": "A factory the size of a neighbourhood",
+      "de": "Eine Fabrik, groß wie ein Stadtteil"
+     },
+     "tekst": {
+      "no": "Tomtene var billige, og jernbanen lå like ved. Fabrikkområdet vokste fra omtrent 9000 kvadratmeter i 1886 til 112 000 i 1914, og det fikk egne spor inn til fabrikken.",
+      "da": "Grundene var billige, og jernbanen lå lige ved siden af. Fabriksområdet voksede fra omkring 9000 kvadratmeter i 1886 til 112.000 i 1914 og fik egne spor ind til fabrikken.",
+      "sv": "Tomterna var billiga och järnvägen låg alldeles intill. Fabriksområdet växte från omkring 9 000 kvadratmeter 1886 till 112 000 år 1914 och fick egna spår in till fabriken.",
+      "en": "Land was cheap and the railway was close by. The site grew from about 9,000 square metres in 1886 to 112,000 in 1914, and got its own tracks into the factory.",
+      "de": "Die Grundstücke waren günstig, und die Bahn lag gleich daneben. Das Gelände wuchs von etwa 9000 Quadratmetern 1886 auf 112 000 im Jahr 1914 und bekam eigene Gleise in die Fabrik."
+     },
+     "kilder": [
+      "kirchgaessner-raumfabrik"
+     ]
+    },
+    {
+     "id": "eksport",
+     "tittel": {
+      "no": "Ut i verden med toget",
+      "da": "Ud i verden med toget",
+      "sv": "Ut i världen med tåget",
+      "en": "Out into the world by train",
+      "de": "Mit der Bahn in die Welt"
+     },
+     "tekst": {
+      "no": "Den gamle stasjonen lå rett ved fabrikken. Det betydde mye, for en stor del av maskinene ble solgt i utlandet. Alt rundt 1900 ble de sendt til over 80 land. I 1911 ble stasjonen for liten og måtte flytte, men fabrikken beholdt det gamle sporet til gods.",
+      "da": "Den gamle station lå lige ved fabrikken. Det betød meget, for en stor del af maskinerne blev solgt i udlandet. Allerede omkring 1900 blev de sendt til over 80 lande. I 1911 blev stationen for lille og måtte flytte, men fabrikken beholdt det gamle spor til gods.",
+      "sv": "Den gamla stationen låg precis vid fabriken. Det betydde mycket, för en stor del av maskinerna såldes utomlands. Redan omkring 1900 skickades de till över 80 länder. År 1911 blev stationen för liten och fick flytta, men fabriken behöll det gamla spåret för gods.",
+      "en": "The old station stood right beside the factory. That mattered, because a large share of the machines were sold abroad. By about 1900 they were being sent to more than 80 countries. In 1911 the station had become too small and had to move, but the factory kept the old track for goods.",
+      "de": "Der alte Bahnhof lag direkt bei der Fabrik. Das war wichtig, denn ein Großteil der Maschinen ging ins Ausland. Schon um 1900 wurden sie in über 80 Länder verschickt. 1911 war der Bahnhof zu klein und musste umziehen, doch die alte Trasse blieb als Gütergleis."
+     },
+     "kilder": [
+      "karlsruhe-togo-gritzner"
+     ]
+    },
+    {
+     "id": "arstider",
+     "tittel": {
+      "no": "Symaskiner om vinteren, sykler om sommeren",
+      "da": "Symaskiner om vinteren, cykler om sommeren",
+      "sv": "Symaskiner på vintern, cyklar på sommaren",
+      "en": "Sewing machines in winter, bicycles in summer",
+      "de": "Nähmaschinen im Winter, Fahrräder im Sommer"
+     },
+     "tekst": {
+      "no": "Folk kjøpte helst symaskiner om høsten og vinteren. Fra 1897 laget fabrikken derfor også sykler, som solgte best om våren og sommeren. Fra 1881 hadde den eget snekkerverksted, der det ble laget skap som symaskinen kunne senkes ned i.",
+      "da": "Folk købte helst symaskiner om efteråret og vinteren. Fra 1897 lavede fabrikken derfor også cykler, som solgte bedst om foråret og sommeren. Fra 1881 havde den sit eget snedkerværksted, hvor der blev lavet skabe, som symaskinen kunne sænkes ned i.",
+      "sv": "Folk köpte helst symaskiner på hösten och vintern. Från 1897 tillverkade fabriken därför också cyklar, som sålde bäst på våren och sommaren. Från 1881 hade den ett eget snickeri, där man gjorde skåp som symaskinen kunde sänkas ner i.",
+      "en": "People mostly bought sewing machines in autumn and winter. So from 1897 the factory also made bicycles, which sold best in spring and summer. From 1881 it had its own joinery, making cabinets the sewing machine could be lowered into.",
+      "de": "Nähmaschinen verkauften sich am besten im Herbst und Winter. Deshalb baute die Fabrik ab 1897 auch Fahrräder, die im Frühling und Sommer gefragt waren. Seit 1881 hatte sie eine eigene Schreinerei für Schränkchen, in denen die Maschine versenkt werden konnte."
+     },
+     "kilder": [
+      "karlsruhe-togo-gritzner"
+     ]
+    },
+    {
+     "id": "trefabrikker",
+     "tittel": {
+      "no": "Tre symaskinfabrikker side om side",
+      "da": "Tre symaskinefabrikker side om side",
+      "sv": "Tre symaskinsfabriker sida vid sida",
+      "en": "Three sewing machine factories side by side",
+      "de": "Drei Nähmaschinenfabriken nebeneinander"
+     },
+     "tekst": {
+      "no": "Gritzner var ikke alene. I Karlsruhe lå også Haid & Neu og Junker & Ruh. I 1911 hadde de tre til sammen omtrent 5000 arbeidere. De laget rundt 270 000 symaskiner i året, og omtrent 200 000 av dem ble sendt til utlandet.",
+      "da": "Gritzner var ikke alene. I Karlsruhe lå også Haid & Neu og Junker & Ruh. I 1911 havde de tre tilsammen omkring 5000 arbejdere. De lavede cirka 270.000 symaskiner om året, og omkring 200.000 af dem blev sendt til udlandet.",
+      "sv": "Gritzner var inte ensamt. I Karlsruhe låg också Haid & Neu och Junker & Ruh. År 1911 hade de tre tillsammans omkring 5 000 arbetare. De tillverkade cirka 270 000 symaskiner om året, och omkring 200 000 av dem skickades utomlands.",
+      "en": "Gritzner was not alone. Haid & Neu and Junker & Ruh were in Karlsruhe too. In 1911 the three together had about 5,000 workers. They made about 270,000 sewing machines a year, and around 200,000 of them went abroad.",
+      "de": "Gritzner war nicht allein. In Karlsruhe gab es auch Haid & Neu und Junker & Ruh. 1911 hatten die drei zusammen etwa 5000 Arbeiter. Sie bauten rund 270 000 Nähmaschinen im Jahr, und etwa 200 000 davon gingen ins Ausland."
+     },
+     "kilder": [
+      "karlsruhe-1911-industri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arbeiderne",
+   "tittel": {
+    "no": "Menneskene på fabrikken",
+    "da": "Menneskene på fabrikken",
+    "sv": "Människorna i fabriken",
+    "en": "The people in the factory",
+    "de": "Die Menschen in der Fabrik"
+   },
+   "avsnitt": [
+    {
+     "id": "hvem",
+     "tittel": {
+      "no": "Unge folk, og mange kvinner",
+      "da": "Unge folk og mange kvinder",
+      "sv": "Unga människor och många kvinnor",
+      "en": "Young people, and many women",
+      "de": "Junge Leute und viele Frauen"
+     },
+     "tekst": {
+      "no": "De fleste på fabrikken var unge. I 1903 var de 2700, og på det meste opptil 3500. Badische Maschinenfabrik i samme by ansatte ikke mange kvinner, men det gjorde Gritzner. Unge kvinner polerte treverket i snekkerverkstedet. De fikk omtrent halvparten av lønnen til mennene.",
+      "da": "De fleste på fabrikken var unge. I 1903 var de 2700 og på det højeste op til 3500. Badische Maschinenfabrik i samme by ansatte ikke mange kvinder, men det gjorde Gritzner. Unge kvinder polerede træværket i snedkerværkstedet. De fik omkring halvdelen af mændenes løn.",
+      "sv": "De flesta i fabriken var unga. År 1903 var de 2 700, och som mest upp till 3 500. Badische Maschinenfabrik i samma stad anställde inte många kvinnor, men det gjorde Gritzner. Unga kvinnor polerade träet i snickeriet. De fick ungefär hälften av männens lön.",
+      "en": "Most people in the factory were young. There were 2,700 of them in 1903 and up to 3,500 at the peak. Badische Maschinenfabrik in the same town did not hire many women, but Gritzner did. Young women polished the woodwork in the joinery. They earned about half of what the men did.",
+      "de": "Die meisten in der Fabrik waren jung. 1903 waren es 2700, auf dem Höhepunkt bis zu 3500. Anders als die Badische Maschinenfabrik am selben Ort stellte Gritzner viele Frauen ein. Junge Frauen polierten in der Schreinerei das Holz. Sie bekamen etwa die Hälfte des Lohns der Männer."
+     },
+     "kilder": [
+      "stadtlexikon-gritzner"
+     ]
+    },
+    {
+     "id": "arbeidsplass1911",
+     "tittel": {
+      "no": "En stor arbeidsplass",
+      "da": "En stor arbejdsplads",
+      "sv": "En stor arbetsplats",
+      "en": "A big workplace",
+      "de": "Ein großer Arbeitsplatz"
+     },
+     "tekst": {
+      "no": "I 1911 ble det oppgitt at 3700 mennesker arbeidet på fabrikken, med omtrent 2600 arbeidsmaskiner. Andre oppgir litt lavere tall. En bok fra den tiden kalte den den største symaskinfabrikken på kontinentet.",
+      "da": "I 1911 blev det oplyst, at 3700 mennesker arbejdede på fabrikken med omkring 2600 arbejdsmaskiner. Andre oplyser lidt lavere tal. En bog fra den tid kaldte den den største symaskinefabrik på kontinentet.",
+      "sv": "År 1911 uppgavs att 3 700 människor arbetade i fabriken, med omkring 2 600 arbetsmaskiner. Andra uppger något lägre siffror. En samtida skrift kallade den den största symaskinsfabriken på kontinenten.",
+      "en": "In 1911 the factory was said to have 3,700 workers and about 2,600 machine tools. Others give slightly lower figures. A book of the time called it the largest sewing machine factory on the Continent.",
+      "de": "1911 wurden 3700 Arbeiter und etwa 2600 Arbeitsmaschinen angegeben. Andere nennen etwas niedrigere Zahlen. Ein Buch jener Zeit nannte sie die größte Nähmaschinenfabrik des Kontinents."
+     },
+     "kilder": [
+      "sander-karlsruhe-1911"
+     ]
+    },
+    {
+     "id": "tilreisende",
+     "tittel": {
+      "no": "Folk utenfra",
+      "da": "Folk udefra",
+      "sv": "Folk utifrån",
+      "en": "People from elsewhere",
+      "de": "Leute von auswärts"
+     },
+     "tekst": {
+      "no": "Durlach hadde ikke nok arbeidere selv. Mange kom fra landsbyene rundt, og noen helt fra Nord-Tyskland.",
+      "da": "Durlach havde ikke selv arbejdere nok. Mange kom fra landsbyerne omkring og nogle helt fra Nordtyskland.",
+      "sv": "Durlach hade inte tillräckligt med arbetare själv. Många kom från byarna runt omkring, och några ända från Nordtyskland.",
+      "en": "Durlach did not have enough workers of its own. Many came from the villages around, and some all the way from northern Germany.",
+      "de": "Durlach hatte selbst nicht genug Arbeitskräfte. Viele kamen aus den Dörfern ringsum, manche sogar aus Norddeutschland."
+     },
+     "kilder": [
+      "stadtlexikon-gritzner"
+     ]
+    },
+    {
+     "id": "pendlere",
+     "tittel": {
+      "no": "Fabrikk om dagen, åker om kvelden",
+      "da": "Fabrik om dagen, mark om aftenen",
+      "sv": "Fabrik på dagen, åker på kvällen",
+      "en": "Factory by day, field by evening",
+      "de": "Tagsüber Fabrik, abends Acker"
+     },
+     "tekst": {
+      "no": "Over en tredel av arbeiderne i Karlsruhe reiste inn fra landsbyene hver morgen. Mange hadde et lite jordstykke hjemme og skyndte seg tilbake etter arbeidet. Fagforeningen klaget over at de var vanskelige å få med.",
+      "da": "Over en tredjedel af arbejderne i Karlsruhe rejste ind fra landsbyerne hver morgen. Mange havde et lille stykke jord derhjemme og skyndte sig tilbage efter arbejdet. Fagforeningen klagede over, at de var svære at få med.",
+      "sv": "Över en tredjedel av arbetarna i Karlsruhe reste in från byarna varje morgon. Många hade en liten jordlapp hemma och skyndade sig tillbaka efter arbetet. Facket klagade över att de var svåra att få med.",
+      "en": "More than a third of the workers in Karlsruhe came in from the villages every morning. Many had a small plot of land at home and hurried back after work. The union complained that they were hard to recruit.",
+      "de": "Gut ein Drittel der Arbeiter in Karlsruhe kam jeden Morgen aus den Dörfern. Viele hatten daheim einen kleinen Acker und eilten nach der Arbeit zurück. Die Gewerkschaft klagte, sie seien schwer zu gewinnen."
+     },
+     "kilder": [
+      "blick-metallarbeidere-karlsruhe"
+     ]
+    },
+    {
+     "id": "klokken",
+     "tittel": {
+      "no": "Fabrikkens klokke",
+      "da": "Fabrikkens ur",
+      "sv": "Fabrikens klocka",
+      "en": "The factory clock",
+      "de": "Die Uhr der Fabrik"
+     },
+     "tekst": {
+      "no": "Tidlig på 1900-tallet bygde Gritzner på begge sider av gaten, med to gangbroer over. Midt på den ene hang en stor klokke som kunne sees på lang avstand. Arbeiderne fikk betalt for timene de arbeidet, og det var arbeidsgiverens klokke som gjaldt.",
+      "da": "Tidligt i 1900-tallet byggede Gritzner på begge sider af gaden med to gangbroer over. Midt på den ene hang et stort ur, der kunne ses på lang afstand. Arbejderne fik betaling for de timer, de arbejdede, og det var arbejdsgiverens ur, der gjaldt.",
+      "sv": "I början av 1900-talet byggde Gritzner på båda sidor om gatan, med två gångbroar över. Mitt på den ena hängde en stor klocka som syntes på långt håll. Arbetarna fick betalt för de timmar de arbetade, och det var arbetsgivarens klocka som gällde.",
+      "en": "In the early 20th century Gritzner built on both sides of the street, with two footbridges across. In the middle of one hung a large clock that could be seen from far away. Workers were paid for the hours they worked, and it was the employer's clock that counted.",
+      "de": "Anfang des 20. Jahrhunderts baute Gritzner auf beiden Straßenseiten, verbunden durch zwei Übergänge. In der Mitte des einen hing eine weithin sichtbare Uhr. Die Arbeiter wurden nach Stunden bezahlt, und es galt die Uhr des Arbeitgebers."
+     },
+     "kilder": [
+      "karlsruhe-togo-gritzner"
+     ]
+    },
+    {
+     "id": "streiken",
+     "tittel": {
+      "no": "Streiken i 1904",
+      "da": "Strejken i 1904",
+      "sv": "Strejken 1904",
+      "en": "The strike of 1904",
+      "de": "Der Streik von 1904"
+     },
+     "tekst": {
+      "no": "Høsten 1904 krevde sliperne ved Gritzner, Haid & Neu og Junker & Ruh ni timers arbeidsdag, faste tillegg for overtid og sikker minstelønn. Eierne sa nei, og sliperne streiket i over to måneder. Eierne hentet inn streikebrytere. Ingen av dem som streiket, fikk jobben tilbake.",
+      "da": "I efteråret 1904 krævede sliberne hos Gritzner, Haid & Neu og Junker & Ruh ni timers arbejdsdag, faste tillæg for overarbejde og sikker mindsteløn. Ejerne sagde nej, og sliberne strejkede i over to måneder. Ejerne hentede strejkebrydere ind. Ingen af de strejkende fik deres job tilbage.",
+      "sv": "Hösten 1904 krävde sliparna vid Gritzner, Haid & Neu och Junker & Ruh nio timmars arbetsdag, fasta tillägg för övertid och säker minimilön. Ägarna sa nej, och sliparna strejkade i över två månader. Ägarna tog in strejkbrytare. Ingen av de strejkande fick tillbaka sitt jobb.",
+      "en": "In the autumn of 1904 the grinders at Gritzner, Haid & Neu and Junker & Ruh demanded a nine-hour day, fixed extra pay for overtime and a guaranteed minimum wage. The owners refused, and the grinders went on strike for more than two months. The owners brought in strike-breakers. None of the strikers got their jobs back.",
+      "de": "Im Herbst 1904 forderten die Schleifer bei Gritzner, Haid & Neu und Junker & Ruh den Neunstundentag, feste Überstundenzuschläge und gesicherte Mindestlöhne. Die Unternehmer lehnten ab, und die Schleifer streikten über zwei Monate. Die Unternehmer setzten Streikbrecher ein. Keiner der Streikenden bekam seinen Arbeitsplatz zurück."
+     },
+     "kilder": [
+      "blick-metallarbeidere-karlsruhe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "byen",
+   "tittel": {
+    "no": "Byen forandrer seg",
+    "da": "Byen forandrer sig",
+    "sv": "Staden förändras",
+    "en": "The town changes",
+    "de": "Die Stadt verändert sich"
+   },
+   "avsnitt": [
+    {
+     "id": "industriby",
+     "tittel": {
+      "no": "Halve byen var arbeidere",
+      "da": "Halvdelen af byen var arbejdere",
+      "sv": "Halva staden var arbetare",
+      "en": "Half the town were workers",
+      "de": "Die halbe Stadt waren Arbeiter"
+     },
+     "tekst": {
+      "no": "I 1885 bodde det nesten 7700 mennesker i Durlach. I 1910 var det nesten 14 000, og over halvparten hørte til arbeiderfamilier. Byen hadde vært protestantisk siden 1556. Nå kom det flere katolikker, og i 1898 begynte de å bygge sin egen kirke.",
+      "da": "I 1885 boede der næsten 7700 mennesker i Durlach. I 1910 var der næsten 14.000, og over halvdelen hørte til arbejderfamilier. Byen havde været protestantisk siden 1556. Nu kom der flere katolikker, og i 1898 begyndte de at bygge deres egen kirke.",
+      "sv": "År 1885 bodde nästan 7 700 människor i Durlach. År 1910 var de nästan 14 000, och över hälften hörde till arbetarfamiljer. Staden hade varit protestantisk sedan 1556. Nu kom fler katoliker, och 1898 började de bygga en egen kyrka.",
+      "en": "In 1885 nearly 7,700 people lived in Durlach. In 1910 there were nearly 14,000, and more than half belonged to working-class families. The town had been Protestant since 1556. Now more Catholics came, and in 1898 they began building a church of their own.",
+      "de": "1885 lebten fast 7700 Menschen in Durlach, 1910 fast 14 000, und über die Hälfte gehörte zur Arbeiterschaft. Seit 1556 war die Stadt protestantisch. Nun kamen mehr Katholiken, und 1898 begannen sie mit dem Bau einer eigenen Kirche."
+     },
+     "kilder": [
+      "karlsruhe-kronikk-durlach"
+     ]
+    },
+    {
+     "id": "vannogtrikk",
+     "tittel": {
+      "no": "Vann i springen og trikk til Karlsruhe",
+      "da": "Vand i hanen og sporvogn til Karlsruhe",
+      "sv": "Vatten i kranen och spårvagn till Karlsruhe",
+      "en": "Running water and a tram to Karlsruhe",
+      "de": "Fließendes Wasser und Straßenbahn nach Karlsruhe"
+     },
+     "tekst": {
+      "no": "Da byen vokste, trengtes det mer enn brønner. I 1896 og 1897 fikk husene vann fra springen. Fra 1900 gikk det elektrisk trikk til Karlsruhe, i 1907 åpnet et offentlig bad, og i 1915 kom elektrisk lys i gatene.",
+      "da": "Da byen voksede, var brønde ikke længere nok. I 1896 og 1897 fik husene vand fra hanen. Fra 1900 kørte der elektrisk sporvogn til Karlsruhe, i 1907 åbnede et offentligt bad, og i 1915 kom der elektrisk lys i gaderne.",
+      "sv": "När staden växte räckte brunnarna inte längre. 1896 och 1897 fick husen vatten ur kran. Från 1900 gick det elektrisk spårvagn till Karlsruhe, 1907 öppnade ett offentligt bad, och 1915 kom elektriskt ljus på gatorna.",
+      "en": "As the town grew, wells were no longer enough. In 1896 and 1897 homes got running water. An electric tram ran to Karlsruhe from 1900, public baths opened in 1907, and electric street lighting came in 1915.",
+      "de": "Als die Stadt wuchs, reichten Brunnen nicht mehr. 1896 und 1897 kam das Wasser aus dem Hahn. Ab 1900 fuhr eine elektrische Straßenbahn nach Karlsruhe, 1907 öffnete ein öffentliches Bad, und 1915 kam die elektrische Straßenbeleuchtung."
+     },
+     "kilder": [
+      "karlsruhe-kronikk-durlach"
+     ]
+    },
+    {
+     "id": "villaen",
+     "tittel": {
+      "no": "Villaen på høyden",
+      "da": "Villaen på højden",
+      "sv": "Villan på höjden",
+      "en": "The villa on the hill",
+      "de": "Die Villa in bester Lage"
+     },
+     "tekst": {
+      "no": "I 1874 kjøpte Gritzner et gammelt lystslott i et av byens fineste strøk og bygde en stor villa der. Før hadde fabrikkeiere i Durlach bodd ved fabrikken sin. Nå flyttet eieren vekk fra den. Villaen ble revet i 1957.",
+      "da": "I 1874 købte Gritzner et gammelt lystslot i et af byens fineste kvarterer og byggede en stor villa der. Før havde fabriksejere i Durlach boet ved deres fabrik. Nu flyttede ejeren væk fra den. Villaen blev revet ned i 1957.",
+      "sv": "År 1874 köpte Gritzner ett gammalt lustslott i ett av stadens finaste områden och byggde en stor villa där. Tidigare hade fabriksägare i Durlach bott vid sin fabrik. Nu flyttade ägaren bort från den. Villan revs 1957.",
+      "en": "In 1874 Gritzner bought an old garden palace in one of the best parts of town and built a large villa there. Factory owners in Durlach had lived beside their factories until then. Now the owner moved away from his. The villa was pulled down in 1957.",
+      "de": "1874 kaufte Gritzner ein altes Gartenschlösschen in bevorzugter Wohngegend und baute dort eine große Villa. Bis dahin wohnten Firmeninhaber in Durlach bei ihrer Fabrik. Nun zog der Inhaber von ihr weg. Die Villa wurde 1957 abgerissen."
+     },
+     "kilder": [
+      "karlsruhe-togo-gritzner"
+     ]
+    },
+    {
+     "id": "boligene",
+     "tittel": {
+      "no": "Seks bolighus",
+      "da": "Seks beboelseshuse",
+      "sv": "Sex bostadshus",
+      "en": "Six houses",
+      "de": "Sechs Wohnhäuser"
+     },
+     "tekst": {
+      "no": "I 1933 eide firmaet seks bolighus i Durlach, ved siden av 29 fabrikkbygninger. Det kan bare ha rommet noen få av de ansatte. Hvem som bodde der, vet vi ikke.",
+      "da": "I 1933 ejede firmaet seks beboelseshuse i Durlach ud over 29 fabriksbygninger. De kan kun have rummet nogle få af de ansatte. Hvem der boede der, ved vi ikke.",
+      "sv": "År 1933 ägde företaget sex bostadshus i Durlach, utöver 29 fabriksbyggnader. De kan bara ha rymt några få av de anställda. Vilka som bodde där vet vi inte.",
+      "en": "In 1933 the company owned six houses in Durlach alongside 29 factory buildings. They can only have held a few of the employees. We do not know who lived there.",
+      "de": "1933 besaß die Firma in Durlach sechs Wohnhäuser neben 29 Fabrikgebäuden. Dort kann nur ein kleiner Teil der Beschäftigten gewohnt haben. Wer es war, wissen wir nicht."
+     },
+     "kilder": [
+      "handbuch-ag-gritzner-kayser-1933"
+     ]
+    },
+    {
+     "id": "gritznerstrasse",
+     "tittel": {
+      "no": "Gaten til fabrikken",
+      "da": "Gaden til fabrikken",
+      "sv": "Gatan till fabriken",
+      "en": "The street to the factory",
+      "de": "Die Straße zur Fabrik"
+     },
+     "tekst": {
+      "no": "Gritznerstraße går fra hovedgaten bort til fabrikken. En adressebok fra tiden etter at Pfaff overtok, viser at det bodde arbeidere, montører, låsesmeder og snekkere der, blant leger og butikker.",
+      "da": "Gritznerstraße går fra hovedgaden hen til fabrikken. En adressebog fra tiden efter, at Pfaff overtog, viser, at der boede arbejdere, montører, låsesmede og snedkere blandt læger og butikker.",
+      "sv": "Gritznerstraße går från huvudgatan bort till fabriken. En adressbok från tiden efter att Pfaff tagit över visar att där bodde arbetare, montörer, låssmeder och snickare, bland läkare och butiker.",
+      "en": "Gritznerstraße runs from the main street to the factory. A directory from after Pfaff took over shows workers, fitters, locksmiths and joiners living there, among doctors and shops.",
+      "de": "Die Gritznerstraße führt von der Hauptstraße zur Fabrik. Ein Adressbuch aus der Zeit nach der Übernahme durch Pfaff zeigt, dass dort Arbeiter, Monteure, Schlosser und Schreiner wohnten, zwischen Ärzten und Geschäften."
+     },
+     "kilder": [
+      "adressebok-gritznerstrasse"
+     ]
+    },
+    {
+     "id": "badet",
+     "tittel": {
+      "no": "Badet midt i fabrikken",
+      "da": "Badet midt i fabrikken",
+      "sv": "Badet mitt i fabriken",
+      "en": "The baths in the middle of the factory",
+      "de": "Das Bad mitten in der Fabrik"
+     },
+     "tekst": {
+      "no": "Siden 1814 hadde Durlach en badeanstalt, Amalienbad, med en populær ølhage. Fabrikken vokste rundt den på alle kanter. Etter en brann i 1925 ble badet revet, og tomten ble en del av fabrikken.",
+      "da": "Siden 1814 havde Durlach en badeanstalt, Amalienbad, med en populær ølhave. Fabrikken voksede op rundt om den på alle sider. Efter en brand i 1925 blev badet revet ned, og grunden blev en del af fabrikken.",
+      "sv": "Sedan 1814 hade Durlach en badanstalt, Amalienbad, med en populär ölträdgård. Fabriken växte upp runt den på alla sidor. Efter en brand 1925 revs badet, och tomten blev en del av fabriken.",
+      "en": "Since 1814 Durlach had had public baths, the Amalienbad, with a popular beer garden. The factory grew up all around it. After a fire in 1925 the baths were pulled down and the land became part of the factory.",
+      "de": "Seit 1814 gab es in Durlach eine Badeanstalt, das Amalienbad, mit beliebtem Biergarten. Die Fabrik wuchs ringsherum. Nach einem Brand 1925 wurde das Bad abgerissen, und das Gelände kam zur Fabrik."
+     },
+     "kilder": [
+      "karlsruhe-togo-gritzner"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "foreninger",
+   "tittel": {
+    "no": "Foreninger og politikk",
+    "da": "Foreninger og politik",
+    "sv": "Föreningar och politik",
+    "en": "Clubs and politics",
+    "de": "Vereine und Politik"
+   },
+   "avsnitt": [
+    {
+     "id": "foreningsliv",
+     "tittel": {
+      "no": "Sang, turn og brannvern",
+      "da": "Sang, gymnastik og brandværn",
+      "sv": "Sång, gymnastik och brandkår",
+      "en": "Singing, gymnastics and the fire brigade",
+      "de": "Gesang, Turnen und Feuerwehr"
+     },
+     "tekst": {
+      "no": "Durlach hadde sangforening fra 1844, turnforening og frivillig brannvern fra 1846. Etter revolusjonen i 1849 ble flere foreninger forbudt, men fra 1860-årene kom de tilbake. I tiårene før 1914 var foreningslivet på det rikeste.",
+      "da": "Durlach havde sangforening fra 1844 og gymnastikforening og frivilligt brandværn fra 1846. Efter revolutionen i 1849 blev flere foreninger forbudt, men fra 1860'erne kom de tilbage. I årtierne før 1914 var foreningslivet på sit højeste.",
+      "sv": "Durlach hade sångförening från 1844 och gymnastikförening och frivillig brandkår från 1846. Efter revolutionen 1849 förbjöds flera föreningar, men från 1860-talet kom de tillbaka. Årtiondena före 1914 var föreningslivet som rikast.",
+      "en": "Durlach had a singing club from 1844, and a gymnastics club and volunteer fire brigade from 1846. After the revolution of 1849 several clubs were banned, but they came back from the 1860s. Club life was at its richest in the decades before 1914.",
+      "de": "Durlach hatte seit 1844 einen Gesangverein, seit 1846 einen Turnverein und eine freiwillige Feuerwehr. Nach der Revolution von 1849 wurden Vereine verboten, doch ab den 1860er Jahren lebten sie wieder auf. In den Jahrzehnten vor 1914 blühte das Vereinsleben."
+     },
+     "kilder": [
+      "karlsruhe-kronikk-durlach"
+     ]
+    },
+    {
+     "id": "luxemburg",
+     "tittel": {
+      "no": "Rosa Luxemburg taler i Durlach",
+      "da": "Rosa Luxemburg taler i Durlach",
+      "sv": "Rosa Luxemburg talar i Durlach",
+      "en": "Rosa Luxemburg speaks in Durlach",
+      "de": "Rosa Luxemburg spricht in Durlach"
+     },
+     "tekst": {
+      "no": "I 1889 startet sosialdemokratene i Durlach under et dekknavn, for partiet var forbudt. 23. august 1910 kom Rosa Luxemburg til byen og talte i to og en halv time. Lokallaget hadde da nesten 300 medlemmer og sto til venstre i partiet.",
+      "da": "I 1889 startede socialdemokraterne i Durlach under et dæknavn, for partiet var forbudt. Den 23. august 1910 kom Rosa Luxemburg til byen og talte i to en halv time. Lokalforeningen havde da næsten 300 medlemmer og stod til venstre i partiet.",
+      "sv": "År 1889 startade socialdemokraterna i Durlach under täcknamn, för partiet var förbjudet. Den 23 augusti 1910 kom Rosa Luxemburg till staden och talade i två och en halv timme. Lokalföreningen hade då nästan 300 medlemmar och stod till vänster i partiet.",
+      "en": "In 1889 the Social Democrats in Durlach organised under a cover name, because the party was banned. On 23 August 1910 Rosa Luxemburg came to town and spoke for two and a half hours. The local branch then had almost 300 members and stood on the left of the party.",
+      "de": "1889 begannen die Sozialdemokraten in Durlach unter einem Tarnnamen, denn die Partei war verboten. Am 23. August 1910 kam Rosa Luxemburg in die Stadt und sprach zweieinhalb Stunden. Der Ortsverein hatte damals fast 300 Mitglieder und stand links in der Partei."
+     },
+     "kilder": [
+      "blick-luxemburg-durlach",
+      "karlsruhe-kronikk-durlach"
+     ]
+    },
+    {
+     "id": "detrode",
+     "tittel": {
+      "no": "«Det røde Durlach»",
+      "da": "»Det røde Durlach«",
+      "sv": "”Det röda Durlach”",
+      "en": "“Red Durlach”",
+      "de": "„Das rote Durlach“"
+     },
+     "tekst": {
+      "no": "Byen ble kalt «det røde Durlach». Alt under revolusjonen i 1849 hadde borgervernet rødt flagg. I 1922 ble utenriksminister Walther Rathenau myrdet. Demonstranter stormet rådhuset og kastet fyrsteportrettene ut på torget.",
+      "da": "Byen blev kaldt »det røde Durlach«. Allerede under revolutionen i 1849 havde borgerværnet rødt flag. I 1922 blev udenrigsminister Walther Rathenau myrdet. Demonstranter stormede rådhuset og smed fyrsteportrætterne ud på torvet.",
+      "sv": "Staden kallades ”det röda Durlach”. Redan under revolutionen 1849 hade borgargardet röd fana. År 1922 mördades utrikesminister Walther Rathenau. Demonstranter stormade rådhuset och kastade ut furstarnas porträtt på torget.",
+      "en": "The town was known as “Red Durlach”. Its citizens' militia had carried a red flag as early as the revolution of 1849. In 1922 the foreign minister, Walther Rathenau, was murdered. Demonstrators stormed the town hall and threw the portraits of the princes into the square.",
+      "de": "Die Stadt hieß „das rote Durlach“. Schon in der Revolution von 1849 trug die Bürgerwehr eine rote Fahne. 1922 wurde Außenminister Walther Rathenau ermordet. Demonstranten stürmten das Rathaus und warfen die Fürstenbildnisse auf den Marktplatz."
+     },
+     "kilder": [
+      "karlsruhe-kronikk-durlach"
+     ]
+    },
+    {
+     "id": "arbeideridrett",
+     "tittel": {
+      "no": "Arbeidernes idrettslag",
+      "da": "Arbejdernes idrætsforening",
+      "sv": "Arbetarnas idrottsförening",
+      "en": "The workers' sports club",
+      "de": "Der Arbeitersport"
+     },
+     "tekst": {
+      "no": "Turnlaget Turngemeinde Durlach gikk i 1920 inn i arbeidernes idrettsforbund. I 1933 ble det forbudt og oppløst. Etter krigen, 8. september 1945, startet idrettsfolk i byen en ny, felles forening.",
+      "da": "Gymnastikforeningen Turngemeinde Durlach gik i 1920 ind i arbejdernes idrætsforbund. I 1933 blev den forbudt og opløst. Efter krigen, den 8. september 1945, startede idrætsfolk i byen en ny, fælles forening.",
+      "sv": "Gymnastikföreningen Turngemeinde Durlach gick 1920 med i arbetarnas idrottsförbund. År 1933 förbjöds och upplöstes den. Efter kriget, den 8 september 1945, startade idrottsfolk i staden en ny gemensam förening.",
+      "en": "The gymnastics club Turngemeinde Durlach joined the workers' sports federation in 1920. In 1933 it was banned and dissolved. After the war, on 8 September 1945, sportspeople in the town started a new joint club.",
+      "de": "Die Turngemeinde Durlach trat 1920 dem Arbeiter-Turn- und Sportbund bei. 1933 wurde sie verboten und aufgelöst. Nach dem Krieg, am 8. September 1945, gründeten Sportler der Stadt einen neuen, gemeinsamen Verein."
+     },
+     "kilder": [
+      "sportarchiv-turnerschaft-durlach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "krise",
+   "tittel": {
+    "no": "Første verdenskrig og krisetid",
+    "da": "Første verdenskrig og krisetid",
+    "sv": "Första världskriget och kristid",
+    "en": "The First World War and hard times",
+    "de": "Erster Weltkrieg und Krisenzeit"
+   },
+   "avsnitt": [
+    {
+     "id": "august1914",
+     "tittel": {
+      "no": "August 1914",
+      "da": "August 1914",
+      "sv": "Augusti 1914",
+      "en": "August 1914",
+      "de": "August 1914"
+     },
+     "tekst": {
+      "no": "Gritzner hadde 3200 ansatte da første verdenskrig brøt ut. I august 1914 ble 900 menn innkalt til hæren, og 1300 mennesker ble sagt opp. Først i oktober kom det bestillinger fra hæren, og fabrikkene i denne industrien fikk mer å gjøre igjen.",
+      "da": "Gritzner havde 3200 ansatte, da første verdenskrig brød ud. I august 1914 blev 900 mænd indkaldt til hæren, og 1300 mennesker blev fyret. Først i oktober kom der bestillinger fra hæren, og fabrikkerne i denne industri fik mere at lave igen.",
+      "sv": "Gritzner hade 3 200 anställda när första världskriget bröt ut. I augusti 1914 kallades 900 män in till armén, och 1 300 människor sades upp. Först i oktober kom beställningar från armén, och fabrikerna i den här industrin fick mer att göra igen.",
+      "en": "Gritzner had 3,200 employees when the First World War broke out. In August 1914, 900 men were called up and 1,300 people were laid off. Only in October did orders come from the army, and factories in this industry had more work again.",
+      "de": "Gritzner hatte 3200 Beschäftigte, als der Erste Weltkrieg ausbrach. Im August 1914 wurden 900 Männer eingezogen und 1300 Menschen entlassen. Erst im Oktober kamen Heeresaufträge, und in dieser Industrie gab es wieder mehr zu tun."
+     },
+     "kilder": [
+      "karlsruher-frauen-1715-1945"
+     ]
+    },
+    {
+     "id": "oppsigelser1924",
+     "tittel": {
+      "no": "Færre folk, flere maskiner",
+      "da": "Færre folk, flere maskiner",
+      "sv": "Färre människor, fler maskiner",
+      "en": "Fewer people, more machines",
+      "de": "Weniger Menschen, mehr Maschinen"
+     },
+     "tekst": {
+      "no": "I mars 1924 arbeidet 5116 mennesker hos Gritzner, Haid & Neu og Junker & Ruh til sammen. Ved slutten av året var det 3376 igjen. Arbeidet ble lagt om for å gå raskere. I 1926 laget hver arbeider i snitt nesten dobbelt så mange symaskiner om dagen som i 1921.",
+      "da": "I marts 1924 arbejdede 5116 mennesker hos Gritzner, Haid & Neu og Junker & Ruh tilsammen. Ved årets slutning var der 3376 tilbage. Arbejdet blev lagt om for at gå hurtigere. I 1926 lavede hver arbejder i snit næsten dobbelt så mange symaskiner om dagen som i 1921.",
+      "sv": "I mars 1924 arbetade 5 116 människor hos Gritzner, Haid & Neu och Junker & Ruh tillsammans. Vid årets slut var 3 376 kvar. Arbetet lades om för att gå fortare. År 1926 tillverkade varje arbetare i snitt nästan dubbelt så många symaskiner om dagen som 1921.",
+      "en": "In March 1924, 5,116 people worked at Gritzner, Haid & Neu and Junker & Ruh together. By the end of the year 3,376 were left. The work was reorganised to go faster. In 1926 each worker made on average almost twice as many sewing machines a day as in 1921.",
+      "de": "Im März 1924 arbeiteten bei Gritzner, Haid & Neu und Junker & Ruh zusammen 5116 Menschen. Ende des Jahres waren es noch 3376. Die Arbeit wurde rationalisiert. 1926 baute jeder Arbeiter im Schnitt fast doppelt so viele Nähmaschinen am Tag wie 1921."
+     },
+     "kilder": [
+      "blick-metallarbeidere-karlsruhe"
+     ]
+    },
+    {
+     "id": "ledighet",
+     "tittel": {
+      "no": "Byen med flest uten arbeid",
+      "da": "Byen med flest uden arbejde",
+      "sv": "Staden med flest utan arbete",
+      "en": "The town with the most people out of work",
+      "de": "Die Stadt mit den meisten Erwerbslosen"
+     },
+     "tekst": {
+      "no": "Fra 1925 hadde Durlach flere arbeidsløse enn de andre mellomstore byene i Baden. I 1931 var 1800 av 18 000 innbyggere uten arbeid, og 500 levde av hjelp fra kommunen.",
+      "da": "Fra 1925 havde Durlach flere arbejdsløse end de andre mellemstore byer i Baden. I 1931 var 1800 af 18.000 indbyggere uden arbejde, og 500 levede af hjælp fra kommunen.",
+      "sv": "Från 1925 hade Durlach fler arbetslösa än de andra medelstora städerna i Baden. År 1931 var 1 800 av 18 000 invånare utan arbete, och 500 levde på hjälp från kommunen.",
+      "en": "From 1925 Durlach had more unemployed people than the other medium-sized towns in Baden. In 1931, 1,800 of its 18,000 inhabitants were out of work, and 500 lived on relief from the municipality.",
+      "de": "Ab 1925 hatte Durlach die meisten Erwerbslosen aller mittleren badischen Städte. 1931 waren von 18 000 Einwohnern 1800 arbeitslos, und 500 lebten von der Wohlfahrt."
+     },
+     "kilder": [
+      "karlsruhe-kronikk-durlach"
+     ]
+    },
+    {
+     "id": "sammenslaing",
+     "tittel": {
+      "no": "Produksjonen samles i Durlach",
+      "da": "Produktionen samles i Durlach",
+      "sv": "Tillverkningen samlas i Durlach",
+      "en": "Production is brought together in Durlach",
+      "de": "Die Fertigung kommt nach Durlach"
+     },
+     "tekst": {
+      "no": "Gritzner prøvde å klare krisen ved å gå sammen med andre symaskinfirmaer. Fra 1927 samarbeidet firmaet med Josef Wertheim i Frankfurt, og produksjonen derfra ble flyttet til Durlach. I 1931 ble Gritzner og Kayser i Kaiserslautern ett firma.",
+      "da": "Gritzner forsøgte at klare krisen ved at gå sammen med andre symaskinefirmaer. Fra 1927 samarbejdede firmaet med Josef Wertheim i Frankfurt, og produktionen derfra blev flyttet til Durlach. I 1931 blev Gritzner og Kayser i Kaiserslautern ét firma.",
+      "sv": "Gritzner försökte klara krisen genom att gå samman med andra symaskinsföretag. Från 1927 samarbetade företaget med Josef Wertheim i Frankfurt, och tillverkningen därifrån flyttades till Durlach. År 1931 blev Gritzner och Kayser i Kaiserslautern ett företag.",
+      "en": "Gritzner tried to get through the crisis by joining up with other sewing machine firms. From 1927 it worked with Josef Wertheim in Frankfurt, and production there was moved to Durlach. In 1931 Gritzner and Kayser in Kaiserslautern became one company.",
+      "de": "Gritzner versuchte, die Krise durch Zusammenschlüsse mit anderen Nähmaschinenfirmen zu überstehen. Ab 1927 arbeitete die Firma mit Josef Wertheim in Frankfurt zusammen, und die dortige Fertigung kam nach Durlach. 1931 wurden Gritzner und Kayser in Kaiserslautern eine Firma."
+     },
+     "kilder": [
+      "handbuch-ag-gritzner-kayser-1933",
+      "karlsruhe-togo-gritzner"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "krigen",
+   "tittel": {
+    "no": "Diktatur og krig",
+    "da": "Diktatur og krig",
+    "sv": "Diktatur och krig",
+    "en": "Dictatorship and war",
+    "de": "Diktatur und Krieg"
+   },
+   "avsnitt": [
+    {
+     "id": "innlemmet",
+     "tittel": {
+      "no": "Durlach mister selvstyret",
+      "da": "Durlach mister selvstyret",
+      "sv": "Durlach förlorar självstyret",
+      "en": "Durlach loses its independence",
+      "de": "Durlach verliert die Selbstständigkeit"
+     },
+     "tekst": {
+      "no": "I 1933 tok nazistene makten. Folk i Durlach ble arrestert, også en tidligere borgermester, og arbeidernes idretts- og sanglag ble forbudt. 1. april 1938 ble byen gjort til en del av Karlsruhe, mot innbyggernes vilje. Da bodde det 19 014 mennesker der.",
+      "da": "I 1933 tog nazisterne magten. Folk i Durlach blev arresteret, også en tidligere borgmester, og arbejdernes idræts- og sangforeninger blev forbudt. Den 1. april 1938 blev byen gjort til en del af Karlsruhe mod indbyggernes vilje. Da boede der 19.014 mennesker.",
+      "sv": "År 1933 tog nazisterna makten. Människor i Durlach greps, också en tidigare borgmästare, och arbetarnas idrotts- och sångföreningar förbjöds. Den 1 april 1938 gjordes staden till en del av Karlsruhe, mot invånarnas vilja. Då bodde 19 014 människor där.",
+      "en": "In 1933 the Nazis took power. People in Durlach were arrested, among them a former mayor, and the workers' sports and singing clubs were banned. On 1 April 1938 the town was made part of Karlsruhe against the will of its people. It then had 19,014 inhabitants.",
+      "de": "1933 übernahmen die Nationalsozialisten die Macht. Menschen in Durlach wurden verhaftet, auch ein früherer Bürgermeister, und die Arbeitersport- und Gesangvereine wurden verboten. Am 1. April 1938 wurde die Stadt gegen den Willen der Einwohner nach Karlsruhe eingemeindet. Sie zählte damals 19 014 Einwohner."
+     },
+     "kilder": [
+      "karlsruhe-kronikk-durlach"
+     ]
+    },
+    {
+     "id": "kvinnene",
+     "tittel": {
+      "no": "Flere kvinner enn menn",
+      "da": "Flere kvinder end mænd",
+      "sv": "Fler kvinnor än män",
+      "en": "More women than men",
+      "de": "Mehr Frauen als Männer"
+     },
+     "tekst": {
+      "no": "Under andre verdenskrig laget fabrikken tennrør og ammunisjon. I oktober 1943 arbeidet det 3155 mennesker der, og 1670 av dem var kvinner. Omtrent en av fire var utenlandsk arbeider eller krigsfange.",
+      "da": "Under anden verdenskrig lavede fabrikken tændrør og ammunition. I oktober 1943 arbejdede der 3155 mennesker, og 1670 af dem var kvinder. Omkring en ud af fire var udenlandsk arbejder eller krigsfange.",
+      "sv": "Under andra världskriget tillverkade fabriken tändrör och ammunition. I oktober 1943 arbetade 3 155 människor där, och 1 670 av dem var kvinnor. Ungefär var fjärde var utländsk arbetare eller krigsfånge.",
+      "en": "During the Second World War the factory made fuses and ammunition. In October 1943, 3,155 people worked there, and 1,670 of them were women. About one in four was a foreign worker or a prisoner of war.",
+      "de": "Im Zweiten Weltkrieg stellte die Fabrik Zünder und Munition her. Im Oktober 1943 arbeiteten dort 3155 Menschen, 1670 davon Frauen. Etwa jeder Vierte war ausländischer Arbeiter oder Kriegsgefangener."
+     },
+     "kilder": [
+      "bok-schuhladen-kraemer-1997"
+     ]
+    },
+    {
+     "id": "tvangsarbeid",
+     "tittel": {
+      "no": "Tvangsarbeiderne",
+      "da": "Tvangsarbejderne",
+      "sv": "Tvångsarbetarna",
+      "en": "The forced labourers",
+      "de": "Die Zwangsarbeiter"
+     },
+     "tekst": {
+      "no": "I løpet av krigen måtte 1321 mennesker arbeide hos Gritzner-Kayser under tvang. I april 1942 bodde 46 menn fra Polen på et vertshus i nabolandsbyen Aue. I oktober samme år bodde 70 kvinner fra Sovjetunionen inne på fabrikkområdet.",
+      "da": "I løbet af krigen måtte 1321 mennesker arbejde hos Gritzner-Kayser under tvang. I april 1942 boede 46 mænd fra Polen på en kro i nabolandsbyen Aue. I oktober samme år boede 70 kvinder fra Sovjetunionen inde på fabriksområdet.",
+      "sv": "Under kriget tvingades 1 321 människor att arbeta hos Gritzner-Kayser. I april 1942 bodde 46 män från Polen på ett värdshus i grannbyn Aue. I oktober samma år bodde 70 kvinnor från Sovjetunionen inne på fabriksområdet.",
+      "en": "During the war 1,321 people were made to work at Gritzner-Kayser. In April 1942, 46 men from Poland lived at an inn in the neighbouring village of Aue. In October that year, 70 women from the Soviet Union lived on the factory site itself.",
+      "de": "Im Lauf des Krieges mussten 1321 Menschen bei Gritzner-Kayser Zwangsarbeit leisten. Im April 1942 wohnten 46 Männer aus Polen in einem Gasthaus im Nachbarort Aue. Im Oktober desselben Jahres wohnten 70 Frauen aus der Sowjetunion auf dem Werksgelände."
+     },
+     "kilder": [
+      "bok-schuhladen-kraemer-1997"
+     ]
+    },
+    {
+     "id": "italienere",
+     "tittel": {
+      "no": "Soldatene fra Italia",
+      "da": "Soldaterne fra Italien",
+      "sv": "Soldaterna från Italien",
+      "en": "The soldiers from Italy",
+      "de": "Die Soldaten aus Italien"
+     },
+     "tekst": {
+      "no": "I september 1943 sluttet Italia å kjempe sammen med Tyskland. Italienske soldater ble da tatt til fange av tyskerne. Hundrevis av dem ble satt til arbeid på fabrikken i Durlach. Franske soldater kom til Karlsruhe 3. og 4. april 1945, og da ble de som var tvunget til arbeid i byen, fri.",
+      "da": "I september 1943 holdt Italien op med at kæmpe sammen med Tyskland. Italienske soldater blev da taget til fange af tyskerne. Hundredvis af dem blev sat til arbejde på fabrikken i Durlach. Franske soldater kom til Karlsruhe den 3. og 4. april 1945, og da blev de, der var tvunget til arbejde i byen, frie.",
+      "sv": "I september 1943 slutade Italien strida på Tysklands sida. Italienska soldater togs då till fånga av tyskarna. Hundratals av dem sattes i arbete i fabriken i Durlach. Franska soldater kom till Karlsruhe den 3 och 4 april 1945, och då blev de som tvingats arbeta i staden fria.",
+      "en": "In September 1943 Italy stopped fighting alongside Germany. Italian soldiers were then taken prisoner by the Germans. Hundreds of them were put to work at the factory in Durlach. French troops reached Karlsruhe on 3 and 4 April 1945, and those who had been forced to work in the city were free.",
+      "de": "Im September 1943 schied Italien als Verbündeter Deutschlands aus. Italienische Soldaten wurden daraufhin von den Deutschen gefangen genommen. Hunderte von ihnen mussten in der Fabrik in Durlach arbeiten. Am 3. und 4. April 1945 marschierten französische Truppen in Karlsruhe ein und befreiten die Zwangsarbeiter in der Stadt."
+     },
+     "kilder": [
+      "blick-reichseinsatz-karlsruhe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etterkrigen",
+   "tittel": {
+    "no": "Fra oppgang til nedleggelse",
+    "da": "Fra opgang til lukning",
+    "sv": "Från uppgång till nedläggning",
+    "en": "From boom to closure",
+    "de": "Vom Aufschwung zur Schließung"
+   },
+   "avsnitt": [
+    {
+     "id": "mobler",
+     "tittel": {
+      "no": "Symaskiner, radioer og jukebokser",
+      "da": "Symaskiner, radioer og jukebokse",
+      "sv": "Symaskiner, radioapparater och jukeboxar",
+      "en": "Sewing machines, radios and jukeboxes",
+      "de": "Nähmaschinen, Radios und Musikboxen"
+     },
+     "tekst": {
+      "no": "Etter krigen gikk det godt igjen, særlig med symaskiner i skap. Snekkerne laget også kabinetter til radioer, fjernsyn og jukebokser. Det tok slutt i 1959, og snekkerverkstedet stengte i 1962.",
+      "da": "Efter krigen gik det godt igen, især med symaskiner i skab. Snedkerne lavede også kabinetter til radioer, fjernsyn og jukebokse. Det sluttede i 1959, og snedkerværkstedet lukkede i 1962.",
+      "sv": "Efter kriget gick det bra igen, särskilt med symaskiner i skåp. Snickarna gjorde också höljen till radioapparater, tv-apparater och jukeboxar. Det tog slut 1959, och snickeriet stängde 1962.",
+      "en": "After the war business was good again, above all for sewing machines in cabinets. The joiners also made cases for radios, televisions and jukeboxes. That ended in 1959, and the joinery closed in 1962.",
+      "de": "Nach dem Krieg ging es wieder aufwärts, vor allem mit Nähmaschinenmöbeln. Die Schreiner bauten auch Gehäuse für Radios, Fernseher und Musikboxen. Das endete 1959, und 1962 schloss die Schreinerei."
+     },
+     "kilder": [
+      "stadtlexikon-gritzner"
+     ]
+    },
+    {
+     "id": "brannen",
+     "tittel": {
+      "no": "Brannen og den nye skorsteinen",
+      "da": "Branden og den nye skorsten",
+      "sv": "Branden och den nya skorstenen",
+      "en": "The fire and the new chimney",
+      "de": "Der Brand und der neue Schornstein"
+     },
+     "tekst": {
+      "no": "I mars 1955 ødela en brann store deler av fabrikken. Den ble bygd opp igjen, med et nytt kjelehus og en 55 meter høy skorstein i murstein. Skorsteinen ble et landemerke i Durlach.",
+      "da": "I marts 1955 ødelagde en brand store dele af fabrikken. Den blev bygget op igen med et nyt kedelhus og en 55 meter høj skorsten i mursten. Skorstenen blev et vartegn i Durlach.",
+      "sv": "I mars 1955 förstörde en brand stora delar av fabriken. Den byggdes upp igen, med ett nytt pannhus och en 55 meter hög skorsten i tegel. Skorstenen blev ett landmärke i Durlach.",
+      "en": "In March 1955 a fire destroyed large parts of the factory. It was rebuilt, with a new boiler house and a brick chimney 55 metres high. The chimney became a landmark in Durlach.",
+      "de": "Im März 1955 zerstörte ein Brand große Teile der Fabrik. Sie wurde wieder aufgebaut, mit einem neuen Kesselhaus und einem 55 Meter hohen Schornstein aus Backstein. Er wurde zum Wahrzeichen in Durlach."
+     },
+     "kilder": [
+      "kirchgaessner-raumfabrik"
+     ]
+    },
+    {
+     "id": "pfaff",
+     "tittel": {
+      "no": "Gritzner blir Pfaff",
+      "da": "Gritzner bliver Pfaff",
+      "sv": "Gritzner blir Pfaff",
+      "en": "Gritzner becomes Pfaff",
+      "de": "Aus Gritzner wird Pfaff"
+     },
+     "tekst": {
+      "no": "I 1957 fikk Pfaff i Kaiserslautern flertallet av aksjene. Fra omtrent 1960 sto navnet Pfaff på det som ble laget. I Durlach arbeidet de videre med symaskiner til hjemmet, mens maskinene til industrien ble laget i Kaiserslautern.",
+      "da": "I 1957 fik Pfaff i Kaiserslautern flertallet af aktierne. Fra omkring 1960 stod navnet Pfaff på det, der blev lavet. I Durlach arbejdede de videre med symaskiner til hjemmet, mens maskinerne til industrien blev lavet i Kaiserslautern.",
+      "sv": "År 1957 fick Pfaff i Kaiserslautern majoriteten av aktierna. Från omkring 1960 stod namnet Pfaff på det som tillverkades. I Durlach fortsatte man med symaskiner för hemmet, medan industrimaskinerna tillverkades i Kaiserslautern.",
+      "en": "In 1957 Pfaff in Kaiserslautern took a majority of the shares. From about 1960 the products carried the name Pfaff. Durlach went on making sewing machines for the home, while industrial machines were made in Kaiserslautern.",
+      "de": "1957 übernahm Pfaff in Kaiserslautern die Aktienmehrheit. Ab etwa 1960 trugen die Produkte den Namen Pfaff. In Durlach entstanden weiter Haushaltsnähmaschinen, die Industriemaschinen kamen aus Kaiserslautern."
+     },
+     "kilder": [
+      "stadtlexikon-gritzner"
+     ]
+    },
+    {
+     "id": "protest",
+     "tittel": {
+      "no": "Byen protesterer",
+      "da": "Byen protesterer",
+      "sv": "Staden protesterar",
+      "en": "The town protests",
+      "de": "Die Stadt protestiert"
+     },
+     "tekst": {
+      "no": "I 1990-årene ville Pfaff samle arbeidet i Kaiserslautern, og mange i Durlach mistet jobben. Folk i byen holdt vakt og demonstrerte. I 1999 gikk Pfaff konkurs. I 2000 kjøpte svenske Husqvarna Viking avdelingen for hjemmemaskiner, og produksjonen i Durlach tok slutt. Noen oppgir at fabrikken stengte alt i 1996.",
+      "da": "I 1990'erne ville Pfaff samle arbejdet i Kaiserslautern, og mange i Durlach mistede jobbet. Folk i byen holdt vagt og demonstrerede. I 1999 gik Pfaff konkurs. I 2000 købte svenske Husqvarna Viking afdelingen for hjemmemaskiner, og produktionen i Durlach sluttede. Nogle oplyser, at fabrikken lukkede allerede i 1996.",
+      "sv": "På 1990-talet ville Pfaff samla arbetet i Kaiserslautern, och många i Durlach förlorade jobbet. Folk i staden höll vakt och demonstrerade. År 1999 gick Pfaff i konkurs. År 2000 köpte svenska Husqvarna Viking avdelningen för hemmamaskiner, och tillverkningen i Durlach upphörde. Några uppger att fabriken stängde redan 1996.",
+      "en": "In the 1990s Pfaff wanted to bring the work together in Kaiserslautern, and many people in Durlach lost their jobs. Townspeople held vigils and demonstrated. In 1999 Pfaff went bankrupt. In 2000 the Swedish company Husqvarna Viking bought the household machine division, and production in Durlach ended. Some say the factory closed as early as 1996.",
+      "de": "In den 1990er Jahren wollte Pfaff die Arbeit in Kaiserslautern zusammenlegen, und viele in Durlach verloren ihre Stelle. Bürger hielten Mahnwachen und demonstrierten. 1999 ging Pfaff in Konkurs. 2000 kaufte die schwedische Husqvarna Viking die Haushaltssparte, und die Produktion in Durlach endete. Manche nennen schon 1996 als Jahr der Schließung."
+     },
+     "kilder": [
+      "stadtlexikon-gritzner",
+      "kirchgaessner-raumfabrik"
+     ]
+    },
+    {
+     "id": "idag",
+     "tittel": {
+      "no": "Området i dag",
+      "da": "Området i dag",
+      "sv": "Området i dag",
+      "en": "The site today",
+      "de": "Das Gelände heute"
+     },
+     "tekst": {
+      "no": "Fra 2001 ble fabrikken gjort om til kontorer, verksteder og boliger. Den heter nå RaumFabrik og har omtrent 90 firmaer. På den gamle skorsteinen kan du fortsatt lese navnet Pfaff. I Pfinzgaumuseum i slottet Karlsburg står mange av symaskinene som ble laget i byen.",
+      "da": "Fra 2001 blev fabrikken lavet om til kontorer, værksteder og boliger. Den hedder nu RaumFabrik og har omkring 90 firmaer. På den gamle skorsten kan man stadig læse navnet Pfaff. I Pfinzgaumuseum på slottet Karlsburg står mange af de symaskiner, der blev lavet i byen.",
+      "sv": "Från 2001 gjordes fabriken om till kontor, verkstäder och bostäder. Den heter nu RaumFabrik och har omkring 90 företag. På den gamla skorstenen går det fortfarande att läsa namnet Pfaff. I Pfinzgaumuseum i slottet Karlsburg står många av symaskinerna som tillverkades i staden.",
+      "en": "From 2001 the factory was turned into offices, workshops and homes. It is now called RaumFabrik and houses about 90 firms. The name Pfaff can still be read on the old chimney. Many of the sewing machines made in the town stand in the Pfinzgaumuseum in the Karlsburg palace.",
+      "de": "Ab 2001 entstanden aus der Fabrik Büros, Gewerberäume und Wohnungen. Das Gelände heißt heute RaumFabrik und beherbergt rund 90 Firmen. Auf dem alten Schornstein ist noch der Name Pfaff zu lesen. Im Pfinzgaumuseum in der Karlsburg stehen viele der Nähmaschinen, die in der Stadt gebaut wurden."
+     },
+     "kilder": [
+      "karlsruhe-togo-gritzner"
+     ]
+    }
+   ]
+  }
+ ]
+}

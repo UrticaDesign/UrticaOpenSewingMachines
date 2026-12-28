@@ -30,7 +30,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "rettssaker", "patentkrigen", "zigzag", "casas", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "rettssaker", "patentkrigen", "ligner", "utvikling", "zigzag", "casas", "tavaro", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
 
 
 class Feil(Exception):
@@ -231,6 +231,8 @@ def kontroller(d):
                 feil.append(f"{side} {y['id']}: bygger på en papirbok som ikke er lest")
             if not set(y.get("maskiner", {}).get("ider", [])) <= {m["id"] for m in d["maskiner"]}:
                 feil.append(f"{side} {y['id']}: ukjent maskin")
+            if "spor" in y:
+                feil += kontroller_fargerad(f"{side} {y['id']}", y, next(x for x in d[side]["deler"] if y in x["avsnitt"]))
             for r in y.get("maal", {}).get("rader", []):
                 if r["antall"] != int(r["pris"] / r["lonn"] + 0.5):
                     feil.append(f"{side} {y['id']}: antallet stemmer ikke med pris delt på lønn")
@@ -260,7 +262,23 @@ def merke_id(merke):
 def tidslinjemaal(d):
     """Stedene i verktøyet en hendelse kan lenke til."""
     return ({"maskin-" + str(m.get("id")) for m in d["maskiner"]} | {merke_id(str(m.get("merke"))) for m in d["maskiner"]}
-            | {"historie-" + x["id"] for x in d["historie"]["deler"]} | {"zigzag", "patentkrigen"})
+            | {"historie-" + x["id"] for x in d["historie"]["deler"]} | {s for s in TEMASIDER if s in d})
+
+
+def kontroller_fargerad(n, y, del_):
+    """En rad på fargetidslinjen må høre til et kjent spor, ha farger som passer til mønsteret, og år i rekkefølge innenfor aksen."""
+    feil, a = [], del_["akse"]
+    if y["spor"] not in {s["id"] for s in del_["spor"]}:
+        feil.append(f"{n}: ukjent spor «{y['spor']}»")
+    antall = {"hel": (1,), "todelt": (2,), "enten": (2, 3)}.get(y["monster"], ())
+    if len(y["farger"]) not in antall or not all(re.fullmatch(r"#[0-9a-f]{6}", f) for f in y["farger"]):
+        feil.append(f"{n}: fargene passer ikke til mønsteret")
+    aar = [v for p in y["perioder"] for v in (p["fra"], p["til"])]
+    if not aar or aar != sorted(aar) or aar[0] < a["fra"] or aar[-1] > a["til"]:
+        feil.append(f"{n}: årene er ikke i rekkefølge eller utenfor aksen")
+    if not all(y["tekst"].get(s) for s in SPRAAK):
+        feil.append(f"{n}: fargen mangler navn på et språk")
+    return feil
 
 
 def kontroller_tidslinje(d):

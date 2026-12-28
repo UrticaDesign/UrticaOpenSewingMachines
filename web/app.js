@@ -419,11 +419,14 @@
     var venter = x.ms.length ? [] : histVenter((merkedata(x).kort || []).concat(merkedata(x).om || []));
     return klare.length || venter.length ? h("div", { class: "omtale ommerket" }, klare.map(function (y) { return h("p", {}, o(y.tekst), numre(y)); }), venter.length ? h("p", { class: "nivaa" }, t(klare.length ? "o_mer" : "o_klar"), venter.map(function (k) { return [" ", nrLenke(k)]; })) : null) : null;
   }
+  // Merker med en egen side om fabrikken og byen.
+  var BYSIDER = { Elna: "tavaro", Gritzner: "gritznerbyen", Pfaff: "pfaffbyen" };
   function fabrikken(x) {
     var alle = merkedata(x).fabrikk || [], klare = klareAvsnitt(x, "fabrikk");
     var usjekket = S.teknisk ? D.kilder.filter(function (k) { return tydelig(k) === "unchecked" && alle.some(function (y) { return y.kilder.indexOf(k.id) >= 0; }); }) : [];
     if (!klare.length && !usjekket.length) return null;
     return h("div", { class: "omtale fabrikk" }, h("h3", {}, t("fabrikken")), klare.map(function (y) { return h("p", {}, o(y.tekst), numre(y)); }),
+      SIDER[BYSIDER[x.merke]] ? h("p", {}, inn(BYSIDER[x.merke], t(BYSIDER[x.merke]))) : null,
       usjekket.length ? h("p", { class: "nivaa" }, t(klare.length ? "o_mer" : "o_klar"), usjekket.map(function (k) { return [" ", nrLenke(k)]; })) : null);
   }
   // Modeller vi vet om, men ikke har gode nok opplysninger om til å lage en egen side.
@@ -464,7 +467,7 @@
   var TEMA = ["modell", "fabrikk", "arbeid", "teknikk", "strom", "krig", "japan"], tl = { tema: "", merke: "" };
   function tlLenke(r) {
     var m = r.indexOf("maskin-") === 0 && maskin[r.slice(7)], x = merkene().filter(function (y) { return y.id === r; })[0], d = D.historie.deler.filter(function (y) { return "historie-" + y.id === r; })[0];
-    return m ? inn(r, navn(m)) : x ? inn(r, x.navn) : d ? inn(r, t("historie") + ": " + o(d.tittel)) : r === "zigzag" || r === "patentkrigen" ? inn(r, t(r)) : null;
+    return m ? inn(r, navn(m)) : x ? inn(r, x.navn) : d ? inn(r, t("historie") + ": " + o(d.tittel)) : SYSIDER.indexOf(r) >= 0 ? inn(r, t(r)) : null;
   }
   // Året vises som tall når det er kjent, med «ca.» når kilden er usikker, og ellers bare i teksten ved siden av.
   function tlAar(m) {
@@ -720,7 +723,7 @@
     }, []);
     var raad = alleRaad().some(function (x) { return x.kilder.indexOf(k.id) >= 0; });
     D.historie.deler.reduce(function (l1, d) { return l1.concat(d.avsnitt); }, D.historie.tidslinje).forEach(function (y) { if (y.kilder.indexOf(k.id) >= 0 && histKlar(y)) omt.push(h("li", {}, inn("historie", t("historie")), ": " + (y.aar ? y.aar + ". " : "") + o(y.tekst))); });
-    SYSIDER.forEach(function (s1) { sydeler(s1).forEach(function (d) { d.l.forEach(function (y) { if (y.kilder.indexOf(k.id) >= 0 && histKlar(y)) omt.push(h("li", {}, inn(s1 + "-" + y.id, t(s1)), ": " + o(y.navn || y.tittel || d.tittel))); }); }); });
+    SYSIDER.forEach(function (s1) { sydeler(s1).forEach(function (d) { d.l.forEach(function (y) { if (y.kilder.indexOf(k.id) >= 0 && histKlar(y) && !(y.spor && d.l.some(function (z) { return z.spor && z.kilder.indexOf(k.id) >= 0 && histKlar(z) && d.l.indexOf(z) < d.l.indexOf(y); }))) omt.push(h("li", {}, inn(s1 + "-" + y.id, t(s1)), ": " + o(y.navn || y.tittel || d.tittel))); }); }); });
     syListe().forEach(function (y) { if (y.kilder.indexOf(k.id) >= 0 && histKlar(y)) omt.push(h("li", {}, inn("sytips", t("sytips")), ": " + o(y.tittel))); });
     if (virkerListe().some(function (y) { return y.kilder.indexOf(k.id) >= 0 && histKlar(y); })) omt.push(h("li", {}, inn("virker", t("virker"))));
     sfListe().forEach(function (p) { p.avsnitt.forEach(function (y) { if (y.kilder.indexOf(k.id) >= 0 && histKlar(y)) omt.push(h("li", {}, inn("singerfabrikker", t("singerfabrikker")), ": " + o(p.navn))); }); });
@@ -1263,8 +1266,8 @@
     }), venteliste(bv, boker.length)) : null;
   }
   // Tilbehør, teknikker og sømmer. Hvert avsnitt har sin egen adresse, som #sommer-zigzag.
-  var SYSIDER = ["tilbehor", "sommer", "alder", "reparere", "avbetaling", "arbeidstid", "rettssaker", "patentkrigen", "zigzag", "casas", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom"].filter(function (s1) { return D[s1]; });
-  function sydeler(side1) { return side1 !== "sommer" ? D[side1].deler.map(function (d) { return { id: d.id, tittel: d.tittel, forbehold: d.forbehold, l: d.avsnitt }; }) : D.sommer.grupper.map(function (g) { return { id: g.id, tittel: g.tittel, forklaring: g.forklaring, l: g.sommer }; }); }
+  var SYSIDER = ["tilbehor", "sommer", "alder", "reparere", "avbetaling", "arbeidstid", "rettssaker", "patentkrigen", "ligner", "utvikling", "zigzag", "casas", "tavaro", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom"].filter(function (s1) { return D[s1]; });
+  function sydeler(side1) { return side1 !== "sommer" ? D[side1].deler.map(function (d) { return { id: d.id, tittel: d.tittel, forbehold: d.forbehold, spor: d.spor, akse: d.akse, l: d.avsnitt }; }) : D.sommer.grupper.map(function (g) { return { id: g.id, tittel: g.tittel, forklaring: g.forklaring, l: g.sommer }; }); }
   function sypunkt(r) {
     var m = new RegExp("^(" + SYSIDER.join("|") + ")-(.+)$").exec(r);
     return m ? sydeler(m[1]).reduce(function (a, d) { return a.concat(d.l); }, []).filter(function (x) { return x.id === m[2] && histKlar(x); })[0] || null : null;
@@ -1299,12 +1302,62 @@
       x.trenger ? h("p", {}, h("strong", {}, t("sy_trenger")), o(x.trenger)) : null, x.steg ? h("ol", {}, x.steg.map(function (s) { return h("li", {}, o(s)); })) : null, le.length ? h("p", {}, t("sy_se"), ramset2(le)) : null, ms.length ? h("p", {}, t("sy_feks"), ramset2(ms)) : null, side1 === "alder" ? alderoppslag(x) : null,
       n ? h("button", { type: "button", onclick: function () { sok = tomtSok(); sok.stingtype = m.stingtype; sok.vis = true; location.hash = "sok"; } }, t("sy_maskiner", { n: n })) : null);
   }
+  // Fargetidslinjen: ett spor per merke og én rad per farge, med samme årsakse for alle. Et avsnitt med «spor» er en rad.
+  function fargestrek(farger, monster) {
+    var e = h("span", { class: "flstrek" }), n = farger.length;
+    e.style.background = n === 1 ? farger[0] : monster === "enten" ? "repeating-linear-gradient(135deg," + farger.map(function (f, i) { return f + " " + i * 8 + "px " + (i + 1) * 8 + "px"; }).join(",") + ")" : "linear-gradient(" + farger[0] + " 50%," + farger[1] + " 50%)";
+    return e;
+  }
+  function fargeaar(p) {
+    var ca = t("fl_ca") + " ";
+    return (p.ca_fra || p.fra === p.til && p.ca_til ? ca : "") + p.fra + (p.fra === p.til ? "" : p.ca_til ? " – " + ca + p.til : "–" + p.til);
+  }
+  function fargelinje(side1, d, klare) {
+    var A = d.akse, bredde = A.til - A.fra, aar = [], i;
+    for (i = A.fra; i <= A.til; i += 10) aar.push(i);
+    function plass(y) { return 100 * (y - A.fra) / bredde + "%"; }
+    function akse() { return h("div", { class: "flakse", "aria-hidden": "true" }, aar.map(function (y, n) { var e = h("span", { class: n % 2 ? "flhalv" : null }, y); e.style.left = plass(y); return e; })); }
+    function bane(perioder, x) {
+      return h("div", { class: "flbane" + (perioder ? "" : " fltom"), "aria-hidden": "true" }, (perioder || []).map(function (p) {
+        var e = fargestrek(x.farger, x.monster); e.style.left = plass(p.fra); e.style.width = 100 * (p.til - p.fra) / bredde + "%";
+        if (p.hylle !== undefined) e.style.top = 11 + 13 * p.hylle + "px";
+        if (p.ca_fra) e.classList.add("flcafra"); if (p.ca_til) e.classList.add("flcatil");
+        return e;
+      }));
+    }
+    function forklar(e, n) { return h("li", {}, h("span", { class: "flprove", "aria-hidden": "true" }, e), h("span", {}, t(n))); }
+    // Oversikten: hver strek legges på den første hyllen der det er plass, slik at farger fra samme tid ligger under hverandre.
+    function samlet(l) {
+      var ende = [], b = bane(null); b.classList.remove("fltom");
+      if (!l.length) return bane();
+      l.reduce(function (a, x) { return a.concat(x.perioder.map(function (p) { return { x: x, p: p }; })); }, []).sort(function (a, c) { return a.p.fra - c.p.fra; }).forEach(function (y) {
+        var n = 0, p = y.p; while (ende[n] !== undefined && ende[n] > p.fra - 1) n++;
+        ende[n] = Math.max(p.til, p.fra + 3);
+        b.appendChild(bane([{ fra: p.fra, til: p.til, ca_fra: p.ca_fra, ca_til: p.ca_til, hylle: n }], y.x).firstChild);
+      });
+      b.style.height = 22 + 13 * (ende.length - 1) + "px";
+      return b;
+    }
+    var ca = fargestrek(["#5f8f6d"]); ca.classList.add("flcatil");
+    return h("div", { class: "fargelinje" },
+      h("ul", { class: "flforklaring" }, forklar(fargestrek(["#5f8f6d"]), "fl_hel"), forklar(fargestrek(["#d9c7a3", "#7a5639"], "todelt"), "fl_todelt"), forklar(fargestrek(["#23262b", "#d9c7a3"], "enten"), "fl_enten"), forklar(ca, "fl_omtrent"), forklar(h("span", { class: "fltom" }), "fl_tomt")),
+      h("div", { class: "flsamlet", "aria-hidden": "true" }, h("div", { class: "flhode" }, h("h3", {}, t("fl_samlet")), akse()), d.spor.map(function (s1) { return h("div", { class: "flrad" }, h("b", {}, s1.navn), samlet(klare.filter(function (x) { return x.spor === s1.id; }))); })),
+      h("p", {}, t("fl_under")),
+      d.spor.map(function (s1) {
+        var l = klare.filter(function (x) { return x.spor === s1.id; });
+        return h("div", { class: "flmerke" }, h("div", { class: "flhode" }, h("h3", {}, s1.navn), akse()), l.length ? h("ul", {}, l.map(function (x) {
+          var m = ((x.maskiner || {}).ider || []).filter(function (y) { return maskin[y]; });
+          return h("li", { id: "sp-" + side1 + "-" + x.id, tabindex: "-1" }, h("div", { class: "fltekst" }, h("b", {}, o(x.tekst)), " ", x.perioder.map(function (p, n) { return [n ? ", " : "", h("span", { class: "flaar" }, fargeaar(p))]; }), (x.modellaar ? " (" + t("fl_modellaar") + ")" : ""),
+            h("span", { class: "nivaa" }, m.length === 1 ? inn("maskin-" + m[0], x.modeller) : x.modeller, numre(x))), bane(x.perioder, x));
+        })) : h("div", { class: "flrad" }, h("p", { class: "fltekst nivaa" }, t("fl_ingen")), bane()));
+      }));
+  }
   function syside(side1, foran, etter) {
     var Y = D[side1], deler = sydeler(side1).map(function (d) { return { d: d, klare: d.l.filter(histKlar), v: histVenter(d.l) }; }).filter(function (x) { return x.klare.length || x.v.length; }), bok = Y.litteratur ? bokliste(Y.litteratur) : null;
     function hopp(id, tittel) { return h("button", { type: "button", onclick: function () { var e = document.getElementById("sd-" + id); e.focus({ preventScroll: true }); e.scrollIntoView(); } }, o(tittel)); }
     return side(h("h1", {}, o(Y.tittel)), h("p", {}, o(Y.ingress)), Y.trygghet ? h("p", {}, h("strong", {}, o(Y.trygghet))) : null, foran || null,
       h("div", { class: "rad" }, deler.map(function (x) { return hopp(x.d.id, x.d.tittel); }), bok ? hopp("bok", Y.litteratur.tittel) : null),
-      deler.map(function (x) { return h("section", { class: "sytips" }, h("h2", { id: "sd-" + x.d.id, tabindex: "-1" }, o(x.d.tittel)), x.d.forklaring ? h("p", { class: "nivaa" }, o(x.d.forklaring)) : null, x.klare.length && x.d.forbehold ? h("p", {}, o(x.d.forbehold)) : null, h("div", x.d.l[0].navn || x.d.l[0].tittel ? { class: "syrutenett" } : {}, x.klare.map(function (y) { return syavsnitt(side1, y); })), venteliste(x.v, x.klare.length)); }),
+      deler.map(function (x) { return h("section", { class: "sytips" }, h("h2", { id: "sd-" + x.d.id, tabindex: "-1" }, o(x.d.tittel)), x.d.forklaring ? h("p", { class: "nivaa" }, o(x.d.forklaring)) : null, x.klare.length && x.d.forbehold ? h("p", {}, o(x.d.forbehold)) : null, x.d.spor ? fargelinje(side1, x.d, x.klare) : null, h("div", x.d.spor || x.d.l[0].navn || x.d.l[0].tittel ? { class: "syrutenett" } : {}, x.klare.filter(function (y) { return !y.spor; }).map(function (y) { return syavsnitt(side1, y); })), venteliste(x.v, x.klare.length)); }),
       bok ? h("section", { class: "sytips" }, h("h2", { id: "sd-bok", tabindex: "-1" }, o(Y.litteratur.tittel)), bok) : null, etter || null);
   }
   function tilbehorside() { return syside("tilbehor"); }
@@ -1322,10 +1375,21 @@
   function sommerside() { return syside("sommer"); }
   function lenkelinje(l) { return h("p", {}, t("sy_se"), ramset2(l.map(function (r) { return inn(r, t(r)); }))); }
   // Temasidene: forbeholdet først, og lenker videre nederst.
-  var TEMALENKER = { patentkrigen: ["historie", "tidslinje", "virker", "rettssaker", "avbetaling"], casas: ["historie", "krig", "zigzag", "design"], arbeidstid: ["avbetaling", "historie", "reparere"], zigzag: ["sommer", "virker", "tidslinje", "historie", "rettssaker"], reklame: ["design", "historie", "museer"], design: ["reklame", "alder", "historie"], minner: [], skolen: ["sytips", "historie"], krig: ["mellomkrig"], mellomkrig: ["historie", "tidslinje", "avbetaling", "sytips", "zigzag", "krig", "skolen", "reklame"], monstre: ["sytips", "sommer", "tilbehor", "aviser"], verden: ["historie", "avbetaling", "singerfabrikker", "kart"], andrebehov: ["merker", "museer"], syom: ["sytips", "sommer", "tilbehor", "reparere"], tryggbruk: ["trygg", "reparere"] };
+  var TEMALENKER = { utvikling: ["virker", "patentkrigen", "zigzag", "tilbehor", "historie"], patentkrigen: ["historie", "tidslinje", "virker", "rettssaker", "avbetaling"], casas: ["tavaro", "historie", "krig", "zigzag", "design"], tavaro: ["casas", "historie", "krig", "reklame"], pfaffbyen: ["gritznerbyen", "historie", "tidslinje", "krig", "mellomkrig", "arbeidstid"], gritznerbyen: ["pfaffbyen", "historie", "krig", "mellomkrig", "kart"], ligner: ["patentkrigen", "zigzag", "rettssaker", "historie", "merker"], arbeidstid: ["avbetaling", "historie", "reparere"], zigzag: ["sommer", "virker", "tidslinje", "historie", "rettssaker"], reklame: ["design", "historie", "museer"], design: ["reklame", "alder", "historie"], minner: [], skolen: ["sytips", "historie"], krig: ["mellomkrig"], mellomkrig: ["historie", "tidslinje", "avbetaling", "sytips", "zigzag", "krig", "skolen", "reklame"], monstre: ["sytips", "sommer", "tilbehor", "aviser"], verden: ["historie", "avbetaling", "singerfabrikker", "kart"], andrebehov: ["merker", "museer"], syom: ["sytips", "sommer", "tilbehor", "reparere"], tryggbruk: ["trygg", "reparere"] };
+  // Oversikten på «Delene gjennom tiden»: ett spor per del og en prikk per hendelse som vises.
+  function sporoversikt(Y) {
+    var fra = 1800, til = 1980, spor = Y.deler.map(function (d) { return { d: d, l: d.avsnitt.filter(function (x) { return x.aar && histKlar(x); }) }; }).filter(function (x) { return x.l.length; });
+    function plass(n, aar) { n.style.left = 100 * (aar - fra) / (til - fra) + "%"; return n; }
+    return spor.length ? h("section", {}, h("h2", {}, o(Y.spor_tittel)), h("p", { class: "nivaa" }, o(Y.spor_forklaring)), h("div", { class: "spor" },
+      h("div", { class: "sporakse", "aria-hidden": "true" }, [1850, 1900, 1950].map(function (a) { return plass(h("span", {}, String(a)), a); })),
+      spor.map(function (x) {
+        return h("button", { type: "button", class: "sporrad", "aria-label": o(x.d.tittel) + ": " + x.l.map(function (y) { return y.ar; }).join(", "), onclick: function () { var e = document.getElementById("sd-" + x.d.id); e.focus({ preventScroll: true }); e.scrollIntoView(); } },
+          h("span", { class: "spornavn" }, o(x.d.tittel)), h("span", { class: "sporbane" }, x.l.map(function (y) { return plass(h("i", {}), y.aar); })));
+      }))) : null;
+  }
   function temaside(side1) {
     var Y = D[side1], l = TEMALENKER[side1].concat(Y.videre_lenker || []).filter(function (r) { return SIDER[r]; });
-    return syside(side1, Y.forbehold ? h("p", side1 === "tryggbruk" ? { class: "varsel", role: "note", id: "tb-utkast" } : { class: "nivaa" }, o(Y.forbehold)) : null, [Y.videre ? [h("h2", {}, o(Y.videre)), h("p", {}, o(Y.videre_tekst))] : null, lenkelinje(l)]);
+    return syside(side1, [Y.forbehold ? h("p", side1 === "tryggbruk" ? { class: "varsel", role: "note", id: "tb-utkast" } : { class: "nivaa" }, o(Y.forbehold)) : null, Y.spor_tittel ? sporoversikt(Y) : null], [Y.videre ? [h("h2", {}, o(Y.videre)), h("p", {}, o(Y.videre_tekst))] : null, lenkelinje(l)]);
   }
   function reparereside() { return syside("reparere", null, lenkelinje(["raad", "sytips", "alder", "salg"])); }
   function avbetalingsside() { return syside("avbetaling", null, lenkelinje(["arbeidstid", "historie", "tidslinje", "rettssaker"])); }
@@ -1566,7 +1630,7 @@
   // Disse sidene handler om kilder og finnes bare i avansert visning.
   var KILDESIDER = ["kilder", "papirboker", "venter", "godkjent", "avvist", "mangler", "stikkord"].filter(function (k) { return SIDER[k]; });
   // Menyen er delt i fire grupper. På små skjermer ligger den bak en knapp.
-  var MENY = [["merker", "finn", "alder", "sok", "andrebehov", "deler", "salg"], ["virker", "trygg", "tryggbruk", "raad", "reparere", "sytips", "tilbehor", "sommer", "syom", "monstre", "ordliste"], ["historie", "tidslinje", "patentkrigen", "casas", "zigzag", "design", "reklame", "avbetaling", "arbeidstid", "rettssaker", "skolen", "minner", "mellomkrig", "krig", "verden"], ["kart", "singerfabrikker", "museer", "aviser", "grupper"], ["kilder", "bidra", "om"]], menyAapen = false;
+  var MENY = [["merker", "finn", "alder", "sok", "andrebehov", "deler", "salg"], ["virker", "trygg", "tryggbruk", "raad", "reparere", "sytips", "tilbehor", "sommer", "syom", "monstre", "ordliste"], ["historie", "tidslinje", "patentkrigen", "ligner", "utvikling", "casas", "tavaro", "pfaffbyen", "gritznerbyen", "zigzag", "design", "reklame", "avbetaling", "arbeidstid", "rettssaker", "skolen", "minner", "mellomkrig", "krig", "verden"], ["kart", "singerfabrikker", "museer", "aviser", "grupper"], ["kilder", "bidra", "om"]], menyAapen = false;
   function rute() { var r = location.hash.slice(1); return { bekreftelser: "kilder", sjekket: "godkjent" }[r] || r; }
   function erMerke(r) { return merkene().some(function (x) { return x.id === r; }); }
   function erSalg(r) { return r.indexOf("salg-") === 0 && (Object.prototype.hasOwnProperty.call(maskin, r.slice(5)) || erMerke(r.slice(5))); }
@@ -1581,7 +1645,7 @@
         h("div", { id: "menyliste", class: menyAapen ? "aapen" : "" }, MENY.map(function (g, n) { return h("div", {}, h("b", {}, t("mg_" + (n + 1))), g.filter(function (k) { return SIDER[k] && KILDESIDER.indexOf(k) < (S.teknisk ? 1 : 0); }).map(function (k) { return inn(k, t(k === "finn" || k === "trygg" || k === "sok" ? "m_" + k : k), r === k || k === "merker" && erMerke(r) || k === "historie" && erHistorie(r) || k === "salg" && erSalg(r) || k === "ordliste" && erOrd(r) || SYSIDER.indexOf(k) >= 0 && r.indexOf(k + "-") === 0 && sypunkt(r) || k === "museer" && erMuseum(r) || k === "aviser" && erAvis(r) || k === "kilder" && (KILDESIDER.indexOf(r) >= 0 || erStikkord(r) || /^kilde-\d+$/.test(r) && kildeNr[r.slice(6)]) ? { "aria-current": "page" } : {}); })); })),
         h("button", { type: "button", id: "visning", onclick: function () { S.teknisk = !S.teknisk; lagre(); tegn("visning"); } }, t(S.teknisk ? "til_enkel" : "til_avansert")),
         h("select", { id: "spraak", "aria-label": t("spraak_velg"), onchange: function (e) { S.spraak = e.target.value; lagre(); tegn("spraak"); } }, SPRAAK.map(function (k) { return h("option", { value: k, lang: k, selected: S.spraak === k }, SPRAAKNAVN[k]); })))))]);
-    legg(bunn, [h("div", { class: "bredde" }, visningsvalg("bunnvis"), h("label", { class: "kryss", for: "husk" }, h("input", { type: "checkbox", id: "husk", checked: S.husk, onchange: function (e) {
+    legg(bunn, [h("div", { class: "bredde" }, h("label", { class: "kryss", for: "husk" }, h("input", { type: "checkbox", id: "husk", checked: S.husk, onchange: function (e) {
       S.husk = e.target.checked; if (!lagre()) { S.husk = false; e.target.checked = false; si(t("husk_nei")); }
     } }), t(lager === "av" ? "husk" : "husk_valg")), h("p", {}, t("om_uavh")), h("p", {}, t("bygd", { v: D.versjon, d: D.bygd })))]);
   }

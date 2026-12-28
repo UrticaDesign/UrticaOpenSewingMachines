@@ -1,0 +1,1352 @@
+{
+ "tittel": {
+  "no": "Delene gjennom tiden",
+  "da": "Delene gennem tiden",
+  "sv": "Delarna genom tiden",
+  "en": "The parts through time",
+  "de": "Die Teile im Lauf der Zeit"
+ },
+ "ingress": {
+  "no": "En symaskin er satt sammen av mange deler, og hver del har sin egen historie. Noen fant formen sin tidlig. Andre ble forandret i over hundre år. Her følger du dem én for én, fra trykkfoten til lyset.",
+  "da": "En symaskine er sat sammen af mange dele, og hver del har sin egen historie. Nogle fandt deres form tidligt. Andre blev ændret i over hundrede år. Her følger du dem én for én, fra trykfoden til lyset.",
+  "sv": "En symaskin är sammansatt av många delar, och varje del har sin egen historia. En del fann sin form tidigt. Andra förändrades i över hundra år. Här följer du dem en i taget, från pressarfoten till ljuset.",
+  "en": "A sewing machine is put together from many parts, and each part has its own history. Some found their form early. Others kept changing for more than a hundred years. Here you can follow them one by one, from the presser foot to the light.",
+  "de": "Eine Nähmaschine besteht aus vielen Teilen, und jedes Teil hat seine eigene Geschichte. Manche fanden früh ihre Form. Andere veränderten sich über hundert Jahre lang. Hier kannst du sie einzeln verfolgen, vom Nähfuß bis zum Licht."
+ },
+ "forbehold": {
+  "no": "Årstallet for et patent viser når ideen ble registrert. Det betyr ikke at delen var den første av sitt slag, eller at den ble vanlig. Tegningene er forenklet.",
+  "da": "Årstallet for et patent viser, hvornår ideen blev registreret. Det betyder ikke, at delen var den første af sin slags, eller at den blev almindelig. Tegningerne er forenklede.",
+  "sv": "Årtalet för ett patent visar när idén registrerades. Det betyder inte att delen var den första i sitt slag eller att den blev vanlig. Teckningarna är förenklade.",
+  "en": "The year of a patent shows when the idea was registered. It does not mean that the part was the first of its kind, or that it became common. The drawings are simplified.",
+  "de": "Das Jahr eines Patents zeigt, wann die Idee eingetragen wurde. Es bedeutet nicht, dass das Teil das erste seiner Art war oder üblich wurde. Die Zeichnungen sind vereinfacht."
+ },
+ "spor_tittel": {
+  "no": "Oversikt",
+  "da": "Overblik",
+  "sv": "Översikt",
+  "en": "Overview",
+  "de": "Überblick"
+ },
+ "spor_forklaring": {
+  "no": "Hver prikk er en hendelse på denne siden. Trykk på en del for å lese om den.",
+  "da": "Hver prik er en begivenhed på denne side. Tryk på en del for at læse om den.",
+  "sv": "Varje prick är en händelse på den här sidan. Tryck på en del för att läsa om den.",
+  "en": "Each dot is an event on this page. Tap a part to read about it.",
+  "de": "Jeder Punkt ist ein Ereignis auf dieser Seite. Tippe auf ein Teil, um mehr zu lesen."
+ },
+ "deler": [
+  {
+   "id": "trykkfot",
+   "tittel": {
+    "no": "Trykkfoten",
+    "da": "Trykfoden",
+    "sv": "Pressarfoten",
+    "en": "The presser foot",
+    "de": "Der Nähfuß"
+   },
+   "avsnitt": [
+    {
+     "id": "fot-thimonnier",
+     "aar": 1830,
+     "ar": "1830",
+     "tittel": {
+      "no": "Et rør som holdt stoffet",
+      "da": "Et rør, der holdt stoffet",
+      "sv": "Ett rör som höll tyget",
+      "en": "A sleeve that held the cloth",
+      "de": "Eine Hülse, die den Stoff hielt"
+     },
+     "tekst": {
+      "no": "Barthélemy Thimonnier i Frankrike fikk patent på en maskin med kroket nål i 1830. En slags fingerbøl eller fot kunne trekkes opp og ned og holdt stoffet på plass. Den som sydde, flyttet stoffet for hånd.",
+      "da": "Barthélemy Thimonnier i Frankrig fik patent på en maskine med krognål i 1830. En slags fingerbøl eller fod kunne trækkes op og ned og holdt stoffet på plads. Den, der syede, flyttede stoffet med hånden.",
+      "sv": "Barthélemy Thimonnier i Frankrike fick patent på en maskin med kroknål 1830. En sorts fingerborg eller fot kunde dras upp och ner och höll tyget på plats. Den som sydde flyttade tyget för hand.",
+      "en": "Barthélemy Thimonnier in France patented a machine with a hooked needle in 1830. A kind of retractable thimble or foot held the cloth in place. The person sewing moved the cloth by hand.",
+      "de": "Barthélemy Thimonnier in Frankreich erhielt 1830 ein Patent auf eine Maschine mit Hakennadel. Eine Art einziehbarer Fingerhut oder Fuß hielt den Stoff fest. Weiterbewegt wurde der Stoff von Hand."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "fot-fjaer",
+     "aar": 1849,
+     "ar": "1849–1850",
+     "tittel": {
+      "no": "Foten gir etter",
+      "da": "Foden giver efter",
+      "sv": "Foten ger efter",
+      "en": "The foot learns to yield",
+      "de": "Der Fuß gibt nach"
+     },
+     "tekst": {
+      "no": "En stiv fot klemmer likt på alt. John Bachelder tok patent på en som ga etter for stoffet, i 1849. Året etter fikk Singers første maskin en loddrett fot som ga etter. Den holdt stoffet nede når nålen gikk opp igjen.",
+      "da": "En stiv fod klemmer ens på alt. John Bachelder tog patent på en, der gav efter for stoffet, i 1849. Året efter fik Singers første maskine en lodret fod, der gav efter. Den holdt stoffet nede, når nålen gik op igen.",
+      "sv": "En stel fot klämmer lika hårt på allt. John Bachelder tog patent på en som gav efter för tyget 1849. Året därpå fick Singers första maskin en lodrät fot som gav efter. Den höll ner tyget när nålen gick upp igen.",
+      "en": "A rigid foot presses equally on everything. John Bachelder patented one that yielded to the cloth in 1849. The next year Singer’s first machine had a yielding vertical foot. It held the cloth down as the needle was drawn up again.",
+      "de": "Ein starrer Fuß drückt auf alles gleich. John Bachelder ließ 1849 einen nachgiebigen patentieren. Im Jahr darauf bekam Singers erste Maschine einen senkrechten, nachgiebigen Fuß. Er hielt den Stoff unten, wenn die Nadel wieder nach oben ging."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": [
+      {
+       "side": "patentkrigen",
+       "id": "singer"
+      }
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 110\" fill=\"none\" stroke=\"#10263b\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"110\" fill=\"#d6e8f7\" stroke=\"none\"/><path d=\"M15 96H235\" stroke=\"#1f609c\" stroke-width=\"6\"/><rect x=\"112\" y=\"6\" width=\"14\" height=\"70\" fill=\"#c9d6e1\"/><path d=\"M112 76H126L176 84Q186 82 190 76L186 90H78V84Z\" fill=\"#c9d6e1\"/></svg>"
+    },
+    {
+     "id": "fot-tilbehor",
+     "aar": 1853,
+     "ar": "1853–1880-årene",
+     "tittel": {
+      "no": "Føtter til hver sin jobb",
+      "da": "Fødder til hver sin opgave",
+      "sv": "Fötter för olika uppgifter",
+      "en": "A foot for every job",
+      "de": "Ein Fuß für jede Aufgabe"
+     },
+     "tekst": {
+      "no": "Harry Sweet fikk det første patentet på et tilbehør i 1853. Det sydde bånd rundt en stoffkant. Så kom apparater for fall, snor, legg og rynker. Tusenvis ble laget, og mange var unødvendige. De fleste av de vanlige var ferdig utviklet i 1880-årene og er nesten uendret siden.",
+      "da": "Harry Sweet fik det første patent på et tilbehør i 1853. Det syede bånd om en stofkant. Så kom apparater til søm, snor, læg og rynker. Tusindvis blev lavet, og mange var unødvendige. De fleste af de almindelige var færdigudviklet i 1880'erne og er næsten uændrede siden.",
+      "sv": "Harry Sweet fick det första patentet på ett tillbehör 1853. Det sydde band runt en tygkant. Sedan kom apparater för fåll, snodd, stråveck och rynkor. Tusentals tillverkades och många var onödiga. De flesta av de vanliga var färdigutvecklade på 1880-talet och är nästan oförändrade sedan dess.",
+      "en": "Harry Sweet received the first patent for an attachment in 1853. It stitched a binding around the edge of the cloth. Then came devices for hems, braid, tucks and ruffles. Thousands were made, and many were unnecessary. Most of the basic ones were developed by the 1880s and have hardly changed since.",
+      "de": "Harry Sweet erhielt 1853 das erste Patent auf ein Zubehörteil. Es nähte ein Band um die Stoffkante. Dann kamen Apparate für Säume, Litzen, Biesen und Rüschen. Tausende entstanden, viele davon waren überflüssig. Die meisten gängigen waren in den 1880er Jahren ausgereift und sind seither fast unverändert."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "fallefot"
+      },
+      {
+       "side": "tilbehor",
+       "id": "rynkeapparat"
+      },
+      {
+       "side": "tilbehor",
+       "id": "kantebandapparat"
+      }
+     ]
+    },
+    {
+     "id": "fot-hengsel",
+     "aar": 1858,
+     "ar": "1858",
+     "tittel": {
+      "no": "Foten får et hengsel",
+      "da": "Foden får et hængsel",
+      "sv": "Foten får ett gångjärn",
+      "en": "The foot gets a hinge",
+      "de": "Der Fuß bekommt ein Gelenk"
+     },
+     "tekst": {
+      "no": "Charles Raymond i USA fikk patent på en liten håndsveivet maskin i 1858. Trykkfoten hadde hengsel, og den flyttet stoffet ovenfra.",
+      "da": "Charles Raymond i USA fik patent på en lille maskine med håndsving i 1858. Trykfoden havde hængsel, og den flyttede stoffet ovenfra.",
+      "sv": "Charles Raymond i USA fick patent på en liten handvevad maskin 1858. Pressarfoten hade gångjärn, och den flyttade tyget uppifrån.",
+      "en": "Charles Raymond in the United States patented a small hand-cranked machine in 1858. Its presser foot was hinged, and it moved the cloth from above.",
+      "de": "Charles Raymond in den USA erhielt 1858 ein Patent auf eine kleine Maschine mit Handkurbel. Ihr Nähfuß hatte ein Gelenk und bewegte den Stoff von oben."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "fot-glass",
+     "aar": 1861,
+     "ar": "1861",
+     "tittel": {
+      "no": "En fot av glass",
+      "da": "En fod af glas",
+      "sv": "En fot av glas",
+      "en": "A foot of glass",
+      "de": "Ein Fuß aus Glas"
+     },
+     "tekst": {
+      "no": "Wheeler & Wilson solgte en metallfot med en liten glassplate, etter et patent fra J. L. Hyde. Gjennom glasset så du stingene, og du kunne sy helt inntil kanten. Mange kvinner foretrakk den i årevis.",
+      "da": "Wheeler & Wilson solgte en metalfod med en lille glasplade efter et patent fra J. L. Hyde. Gennem glasset så du stingene, og du kunne sy helt ind til kanten. Mange kvinder foretrak den i årevis.",
+      "sv": "Wheeler & Wilson sålde en metallfot med en liten glasskiva, efter ett patent från J. L. Hyde. Genom glaset såg du stygnen, och du kunde sy ända intill kanten. Många kvinnor föredrog den i åratal.",
+      "en": "Wheeler & Wilson sold a metal foot with a small glass plate, patented by J. L. Hyde. You could see the stitches through the glass and sew very close to the edge. Many women favoured it for years.",
+      "de": "Wheeler & Wilson verkaufte einen Metallfuß mit einer kleinen Glasplatte nach einem Patent von J. L. Hyde. Durch das Glas sah man die Stiche und konnte ganz knapp an der Kante nähen. Viele Frauen bevorzugten ihn jahrelang."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "fot-uten-verktoy",
+     "aar": 1872,
+     "ar": "1872",
+     "tittel": {
+      "no": "Bytte fot uten skrutrekker",
+      "da": "Skift fod uden skruetrækker",
+      "sv": "Byta fot utan skruvmejsel",
+      "en": "Changing the foot without a screwdriver",
+      "de": "Fußwechsel ohne Schraubendreher"
+     },
+     "tekst": {
+      "no": "Cyprien Chabot og Luther Cheney i Philadelphia tok patent på en ru mutter som du skrudde med fingrene. Et smalt spor gjorde at nålen kunne sitte i mens du byttet.",
+      "da": "Cyprien Chabot og Luther Cheney i Philadelphia tog patent på en ru møtrik, som du skruede med fingrene. En smal rille gjorde, at nålen kunne blive siddende, mens du skiftede.",
+      "sv": "Cyprien Chabot och Luther Cheney i Philadelphia tog patent på en räfflad mutter som du skruvade med fingrarna. Ett smalt spår gjorde att nålen kunde sitta kvar medan du bytte.",
+      "en": "Cyprien Chabot and Luther Cheney of Philadelphia patented a roughened nut that you turned with your fingers. A narrow slot meant the needle could stay in while you changed the foot.",
+      "de": "Cyprien Chabot und Luther Cheney aus Philadelphia ließen eine geriffelte Mutter patentieren, die man mit den Fingern drehte. Dank eines schmalen Schlitzes konnte die Nadel beim Wechsel eingesetzt bleiben."
+     },
+     "kilder": [
+      "patent-us133201"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "fot-merrow",
+     "aar": 1908,
+     "ar": "1908",
+     "tittel": {
+      "no": "Over tykke sømmer",
+      "da": "Over tykke sømme",
+      "sv": "Över tjocka sömmar",
+      "en": "Over thick seams",
+      "de": "Über dicke Nähte"
+     },
+     "tekst": {
+      "no": "Joseph Merrow i Hartford tok patent på en fot som vippet på en hengselpinne. En fjær holdt tåen nede. Møtte foten en tykk søm, løftet tåen seg, mens resten av sålen fortsatt lå mot stoffet. En skrue kunne låse foten stiv.",
+      "da": "Joseph Merrow i Hartford tog patent på en fod, der vippede på en hængselstift. En fjeder holdt tåen nede. Mødte foden en tyk søm, løftede tåen sig, mens resten af sålen stadig lå mod stoffet. En skrue kunne låse foden stiv.",
+      "sv": "Joseph Merrow i Hartford tog patent på en fot som vippade på en gångjärnstapp. En fjäder höll tån nere. När foten mötte en tjock söm lyftes tån medan resten av sulan fortfarande låg mot tyget. En skruv kunde låsa foten stel.",
+      "en": "Joseph Merrow of Hartford patented a foot that rocked on a hinge pin. A spring held the toe down. When the foot met a thick seam, the toe rose while the rest of the sole stayed against the cloth. A screw could lock the foot rigid.",
+      "de": "Joseph Merrow aus Hartford ließ einen Fuß patentieren, der auf einem Gelenkstift wippte. Eine Feder hielt die Spitze unten. An einer dicken Naht hob sich die Spitze, während der Rest der Sohle am Stoff blieb. Mit einer Schraube ließ sich der Fuß feststellen."
+     },
+     "kilder": [
+      "patent-us881816"
+     ],
+     "lenker": [],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 110\" fill=\"none\" stroke=\"#10263b\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"110\" fill=\"#d6e8f7\" stroke=\"none\"/><path d=\"M15 96H130L150 86H235\" stroke=\"#1f609c\" stroke-width=\"6\"/><rect x=\"112\" y=\"6\" width=\"14\" height=\"56\" fill=\"#c9d6e1\"/><path d=\"M78 88L186 70L194 60L190 76L80 94Z\" fill=\"#c9d6e1\"/><circle cx=\"119\" cy=\"72\" r=\"9\" fill=\"#fff\"/><circle cx=\"119\" cy=\"72\" r=\"2\" fill=\"#10263b\"/></svg>"
+    },
+    {
+     "id": "fot-klips",
+     "aar": 1954,
+     "ar": "1954",
+     "tittel": {
+      "no": "Klikk på plass",
+      "da": "Klik på plads",
+      "sv": "Klicka på plats",
+      "en": "Click into place",
+      "de": "Einfach anklicken"
+     },
+     "tekst": {
+      "no": "I 1954 kom Bernina med en maskin der trykkfoten ble klikket på. Firmaet hadde patent på løsningen.",
+      "da": "I 1954 kom Bernina med en maskine, hvor trykfoden blev klikket på. Firmaet havde patent på løsningen.",
+      "sv": "1954 kom Bernina med en maskin där pressarfoten klickades fast. Företaget hade patent på lösningen.",
+      "en": "In 1954 Bernina brought out a machine with a clip-on presser foot. The company held a patent on it.",
+      "de": "1954 brachte Bernina eine Maschine mit anklickbarem Nähfuß heraus. Die Firma hatte ein Patent darauf."
+     },
+     "kilder": [
+      "bernina-historie"
+     ],
+     "lenker": [],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 110\" fill=\"none\" stroke=\"#10263b\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"110\" fill=\"#d6e8f7\" stroke=\"none\"/><path d=\"M15 96H235\" stroke=\"#1f609c\" stroke-width=\"6\"/><rect x=\"112\" y=\"6\" width=\"14\" height=\"36\" fill=\"#c9d6e1\"/><path d=\"M104 42H134V56H126V50H112V56H104Z\" fill=\"#c9d6e1\"/><path d=\"M78 84H112V74H126V84H176Q186 82 190 76L186 90H78Z\" fill=\"#c9d6e1\"/><circle cx=\"119\" cy=\"74\" r=\"4\" fill=\"#fff\"/><path d=\"M150 70V46M143 53L150 46L157 53\" stroke=\"#b3201b\"/></svg>"
+    },
+    {
+     "id": "fot-kne",
+     "aar": 1963,
+     "ar": "1963",
+     "tittel": {
+      "no": "Løft foten med kneet",
+      "da": "Løft foden med knæet",
+      "sv": "Lyft foten med knät",
+      "en": "Lift the foot with your knee",
+      "de": "Den Fuß mit dem Knie heben"
+     },
+     "tekst": {
+      "no": "Bernina fikk i 1963 en spak for kneet. Den løftet trykkfoten og senket transportøren, så du kunne bruke begge hendene på stoffet.",
+      "da": "Bernina fik i 1963 en stang til knæet. Den løftede trykfoden og sænkede transportøren, så du kunne bruge begge hænder på stoffet.",
+      "sv": "Bernina fick 1963 en spak för knät. Den lyfte pressarfoten och sänkte mataren, så att du kunde ha båda händerna på tyget.",
+      "en": "In 1963 Bernina introduced a lever worked with the knee. It raised the presser foot and lowered the feed dog, leaving both hands free for the cloth.",
+      "de": "1963 bekam die Bernina einen Hebel für das Knie. Er hob den Nähfuß und senkte den Transporteur, sodass beide Hände für den Stoff frei blieben."
+     },
+     "kilder": [
+      "bernina-historie"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "fot-singer-klips",
+     "aar": 1970,
+     "ar": "1970",
+     "tittel": {
+      "no": "Færre løse deler",
+      "da": "Færre løse dele",
+      "sv": "Färre lösa delar",
+      "en": "Fewer small parts",
+      "de": "Weniger Kleinteile"
+     },
+     "tekst": {
+      "no": "John Seck hos Singer fikk patent på et skaft med én åpning. Sålen hadde en tynn pinne som smatt inn i den. Tidligere hurtigfester hadde fjærer og sperrer. De var dyre å lage, tok plass ved nålen og kunne hekte seg i tråden.",
+      "da": "John Seck hos Singer fik patent på et skaft med én åbning. Sålen havde en tynd stift, der smuttede ind i den. Tidligere hurtigbeslag havde fjedre og låse. De var dyre at lave, tog plads ved nålen og kunne gribe fat i tråden.",
+      "sv": "John Seck på Singer fick patent på ett skaft med en enda öppning. Sulan hade en tunn pinne som snäppte in i den. Tidigare snabbfästen hade fjädrar och spärrar. De var dyra att tillverka, tog plats vid nålen och kunde haka i tråden.",
+      "en": "John Seck at Singer patented a shank with a single socket. The sole had a thin pin that snapped into it. Earlier quick-change designs used springs and latches. They were costly to make, took up space near the needle and could catch the thread.",
+      "de": "John Seck bei Singer erhielt ein Patent auf einen Schaft mit nur einer Aufnahme. Die Sohle hatte einen dünnen Stift, der darin einrastete. Frühere Schnellbefestigungen hatten Federn und Riegel. Sie waren teuer, brauchten Platz an der Nadel und konnten sich im Faden verfangen."
+     },
+     "kilder": [
+      "patent-us3489114"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "fot-skaft",
+     "aar": null,
+     "ar": "",
+     "tittel": {
+      "no": "Hvorfor passer ikke alle føtter?",
+      "da": "Hvorfor passer alle fødder ikke?",
+      "sv": "Varför passar inte alla fötter?",
+      "en": "Why don’t all feet fit?",
+      "de": "Warum passt nicht jeder Fuß?"
+     },
+     "tekst": {
+      "no": "Føttene festes i ulik høyde. På lavt skaft er det omtrent 13 mm fra sålen til midten av skruen. På høyt skaft er det omtrent 25 mm. Singers maskiner med skrå nål har et eget, skrått skaft. Mål før du kjøper en brukt fot.",
+      "da": "Fødderne sættes fast i forskellig højde. På lavt skaft er der cirka 13 mm fra sålen til midten af skruen. På højt skaft er der cirka 25 mm. Singers maskiner med skrå nål har deres eget skrå skaft. Mål, før du køber en brugt fod.",
+      "sv": "Fötterna fästs på olika höjd. På lågt skaft är det ungefär 13 mm från sulan till skruvens mitt. På högt skaft är det ungefär 25 mm. Singers maskiner med sned nål har ett eget, snett skaft. Mät innan du köper en begagnad fot.",
+      "en": "Feet are attached at different heights. On a low shank it is about 13 mm from the sole to the centre of the screw. On a high shank it is about 25 mm. Singer’s slant-needle machines have a slanted shank of their own. Measure before you buy a used foot.",
+      "de": "Nähfüße werden in unterschiedlicher Höhe befestigt. Beim niedrigen Schaft sind es etwa 13 mm von der Sohle bis zur Schraubenmitte, beim hohen etwa 25 mm. Singers Maschinen mit schräger Nadel haben einen eigenen, schrägen Schaft. Miss nach, bevor du einen gebrauchten Fuß kaufst."
+     },
+     "kilder": [
+      "wikipedia-presser-foot"
+     ],
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "passer-foten"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naal",
+   "tittel": {
+    "no": "Nålen",
+    "da": "Nålen",
+    "sv": "Nålen",
+    "en": "The needle",
+    "de": "Die Nadel"
+   },
+   "avsnitt": [
+    {
+     "id": "naal-oye",
+     "aar": 1807,
+     "ar": "1807",
+     "tittel": {
+      "no": "Øyet flytter til spissen",
+      "da": "Øjet flytter til spidsen",
+      "sv": "Ögat flyttar till spetsen",
+      "en": "The eye moves to the point",
+      "de": "Das Öhr wandert zur Spitze"
+     },
+     "tekst": {
+      "no": "I 1807 fikk Edward og William Chapman i England patent på en maskin som sydde sammen tau. Nålen hadde øyet ved spissen, slik symaskinnåler har i dag.",
+      "da": "I 1807 fik Edward og William Chapman i England patent på en maskine, der syede reb sammen. Nålen havde øjet ved spidsen, som symaskinenåle har i dag.",
+      "sv": "1807 fick Edward och William Chapman i England patent på en maskin som sydde ihop rep. Nålen hade ögat vid spetsen, som symaskinsnålar har i dag.",
+      "en": "In 1807 Edward and William Chapman in England patented a machine that stitched ropes together. The needle had its eye at the point, as sewing machine needles do today.",
+      "de": "1807 erhielten Edward und William Chapman in England ein Patent auf eine Maschine, die Seile zusammennähte. Die Nadel hatte das Öhr an der Spitze, wie Nähmaschinennadeln heute."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": [
+      {
+       "side": "patentkrigen",
+       "id": "naal"
+      }
+     ]
+    },
+    {
+     "id": "naal-fabrikk",
+     "aar": 1852,
+     "ar": "1852",
+     "tittel": {
+      "no": "Nåler blir en egen industri",
+      "da": "Nåle bliver en industri",
+      "sv": "Nålar blir en egen industri",
+      "en": "Needles become an industry",
+      "de": "Nadeln werden eine Industrie"
+     },
+     "tekst": {
+      "no": "Fra 1852 ble det laget maskinnåler i USA. I 1870-årene kom likevel mange av dem fortsatt fra utlandet. Etter hvert som maskinene ble laget for flere slags arbeid, trengtes det stadig flere typer nåler.",
+      "da": "Fra 1852 blev der lavet maskinnåle i USA. I 1870'erne kom mange af dem dog stadig fra udlandet. Efterhånden som maskinerne blev lavet til flere slags arbejde, var der brug for stadig flere typer nåle.",
+      "sv": "Från 1852 tillverkades maskinnålar i USA. På 1870-talet kom ändå många av dem fortfarande från utlandet. När maskinerna byggdes för fler slags arbete behövdes allt fler typer av nålar.",
+      "en": "Machine needles were made in the United States from 1852. In the 1870s many still came from abroad. As machines were built for more kinds of work, more and more types of needle were needed.",
+      "de": "Ab 1852 wurden in den USA Maschinennadeln hergestellt. In den 1870er Jahren kamen viele aber noch aus dem Ausland. Je mehr Spezialmaschinen es gab, desto mehr Nadelarten wurden gebraucht."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "naal-treder",
+     "aar": 1862,
+     "ar": "1862",
+     "tittel": {
+      "no": "Hjelp til å tre nålen",
+      "da": "Hjælp til at tråde nålen",
+      "sv": "Hjälp att trä nålen",
+      "en": "Help with threading",
+      "de": "Hilfe beim Einfädeln"
+     },
+     "tekst": {
+      "no": "Å få tråden gjennom øyet er vanskelig for mange. Hannah Conrad fikk patent på en nåletreder i USA alt i 1862.",
+      "da": "At få tråden gennem øjet er svært for mange. Hannah Conrad fik patent på en nåletråder i USA allerede i 1862.",
+      "sv": "Att få tråden genom ögat är svårt för många. Hannah Conrad fick patent på en nålpåträdare i USA redan 1862.",
+      "en": "Getting the thread through the eye is hard for many people. Hannah Conrad patented a needle threader in the United States as early as 1862.",
+      "de": "Den Faden durchs Öhr zu bekommen, fällt vielen schwer. Hannah Conrad erhielt in den USA schon 1862 ein Patent auf einen Einfädler."
+     },
+     "kilder": [
+      "fiddlebase-tilbehor"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "naal-15x1",
+     "aar": 1895,
+     "ar": "1895",
+     "tittel": {
+      "no": "Nålen mange maskiner deler",
+      "da": "Nålen, mange maskiner deler",
+      "sv": "Nålen som många maskiner delar",
+      "en": "The needle many machines share",
+      "de": "Die Nadel, die viele Maschinen teilen"
+     },
+     "tekst": {
+      "no": "Singer klasse 15 kom i 1895. Nålen heter 15x1 etter maskinen. Den samme nålen kalles også 130/705 H og brukes i mange maskiner fra andre merker.",
+      "da": "Singer klasse 15 kom i 1895. Nålen hedder 15x1 efter maskinen. Den samme nål kaldes også 130/705 H og bruges i mange maskiner fra andre mærker.",
+      "sv": "Singer klass 15 kom 1895. Nålen heter 15x1 efter maskinen. Samma nål kallas också 130/705 H och används i många maskiner av andra märken.",
+      "en": "The Singer class 15 came in 1895. The needle is called 15x1 after the machine. The same needle is also known as 130/705 H and is used in many machines of other makes.",
+      "de": "Die Singer Klasse 15 kam 1895. Die Nadel heißt nach der Maschine 15x1. Dieselbe Nadel wird auch 130/705 H genannt und passt in viele Maschinen anderer Marken."
+     },
+     "kilder": [
+      "ssi-15"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "naal-206",
+     "aar": 1936,
+     "ar": "1936",
+     "tittel": {
+      "no": "En egen nål til zigzag",
+      "da": "En egen nål til zigzag",
+      "sv": "En egen nål för zigzag",
+      "en": "A needle of its own for zigzag",
+      "de": "Eine eigene Nadel für Zickzack"
+     },
+     "tekst": {
+      "no": "Singer 206 sydde zigzag og fikk sin egen nål, 206x13. Spissen er kortere enn på 15x1. Singer 306 bruker den samme nålen. Feil nål kan gjøre alvorlig skade på maskinen.",
+      "da": "Singer 206 syede zigzag og fik sin egen nål, 206x13. Spidsen er kortere end på 15x1. Singer 306 bruger den samme nål. En forkert nål kan gøre alvorlig skade på maskinen.",
+      "sv": "Singer 206 sydde zigzag och fick en egen nål, 206x13. Spetsen är kortare än på 15x1. Singer 306 använder samma nål. Fel nål kan ge allvarliga skador på maskinen.",
+      "en": "The Singer 206 sewed zigzag and was given its own needle, 206x13. Its point is shorter than on the 15x1. The Singer 306 uses the same needle. The wrong needle can seriously damage the machine.",
+      "de": "Die Singer 206 nähte Zickzack und bekam eine eigene Nadel, 206x13. Ihre Spitze ist kürzer als bei der 15x1. Die Singer 306 verwendet dieselbe Nadel. Eine falsche Nadel kann die Maschine schwer beschädigen."
+     },
+     "kilder": [
+      "ssi-206",
+      "ssi-306"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "naal-kolbe",
+     "aar": 1950,
+     "ar": "1950-årene",
+     "tittel": {
+      "no": "Hvert merke sin nål",
+      "da": "Hvert mærke sin nål",
+      "sv": "Varje märke sin nål",
+      "en": "To each make its own needle",
+      "de": "Jeder Marke ihre Nadel"
+     },
+     "tekst": {
+      "no": "Lenge brukte fabrikkene ulike nåler. Hos Anker i Bielefeld kan du se skiftet i én og samme modell: Den vanlige RZ bruker nål 287, mens RZ Automatic bruker den utbredte 705.",
+      "da": "Længe brugte fabrikkerne forskellige nåle. Hos Anker i Bielefeld kan du se skiftet i én og samme model: Den almindelige RZ bruger nål 287, mens RZ Automatic bruger den udbredte 705.",
+      "sv": "Länge använde fabrikerna olika nålar. Hos Anker i Bielefeld syns skiftet i en och samma modell: den vanliga RZ använder nål 287, medan RZ Automatic använder den utbredda 705.",
+      "en": "For a long time factories used different needles. At Anker in Bielefeld you can see the change within one model: the ordinary RZ takes needle 287, while the RZ Automatic takes the widespread 705.",
+      "de": "Lange verwendeten die Fabriken verschiedene Nadeln. Bei Anker in Bielefeld zeigt sich der Wechsel an einem einzigen Modell: Die normale RZ braucht Nadel 287, die RZ Automatic die verbreitete 705."
+     },
+     "kilder": [
+      "nmv-anker"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "naal-skraa",
+     "aar": 1951,
+     "ar": "1951",
+     "tittel": {
+      "no": "Nålen står på skrå",
+      "da": "Nålen står på skrå",
+      "sv": "Nålen står snett",
+      "en": "The needle slants",
+      "de": "Die Nadel steht schräg"
+     },
+     "tekst": {
+      "no": "Singer 301 var den første Singer-maskinen med skrå nål. Den ble laget i Anderson i USA fra 1951.",
+      "da": "Singer 301 var den første Singer-maskine med skrå nål. Den blev lavet i Anderson i USA fra 1951.",
+      "sv": "Singer 301 var den första Singermaskinen med sned nål. Den tillverkades i Anderson i USA från 1951.",
+      "en": "The Singer 301 was the first Singer machine with a slanted needle. It was made in Anderson in the United States from 1951.",
+      "de": "Die Singer 301 war die erste Singer-Maschine mit schräger Nadel. Sie wurde ab 1951 in Anderson in den USA hergestellt."
+     },
+     "kilder": [
+      "ssi-301"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "naal-treder-innebygd",
+     "aar": 1960,
+     "ar": "ca. 1955–1965",
+     "tittel": {
+      "no": "Nåletrederen bygges inn",
+      "da": "Nåletråderen bygges ind",
+      "sv": "Nålpåträdaren byggs in",
+      "en": "The threader is built in",
+      "de": "Der Einfädler wird eingebaut"
+     },
+     "tekst": {
+      "no": "Pfaff 362 Automatic hadde nåletreder i selve maskinen. Den kunne også stoppe med nålen oppe, så det ble lettere å ta ut stoffet.",
+      "da": "Pfaff 362 Automatic havde nåletråder i selve maskinen. Den kunne også stoppe med nålen oppe, så det blev lettere at tage stoffet ud.",
+      "sv": "Pfaff 362 Automatic hade nålpåträdare i själva maskinen. Den kunde också stanna med nålen uppe, så att det blev lättare att ta ut tyget.",
+      "en": "The Pfaff 362 Automatic had a needle threader in the machine itself. It could also stop with the needle up, which made it easier to take the cloth out.",
+      "de": "Die Pfaff 362 Automatic hatte einen Einfädler in der Maschine. Sie konnte auch mit der Nadel oben anhalten, sodass sich der Stoff leichter herausnehmen ließ."
+     },
+     "kilder": [
+      "pfaff-362-manual-de",
+      "kutak-230"
+     ],
+     "lenker": []
+    }
+   ]
+  },
+  {
+   "id": "griper",
+   "tittel": {
+    "no": "Skyttel, griper og spole",
+    "da": "Skytte, griber og spole",
+    "sv": "Skyttel, gripare och spole",
+    "en": "Shuttle, hook and bobbin",
+    "de": "Schiffchen, Greifer und Spule"
+   },
+   "avsnitt": [
+    {
+     "id": "griper-skyttel",
+     "aar": 1846,
+     "ar": "1846",
+     "tittel": {
+      "no": "Skyttelen går fram og tilbake",
+      "da": "Skytten går frem og tilbage",
+      "sv": "Skytteln går fram och tillbaka",
+      "en": "The shuttle goes back and forth",
+      "de": "Das Schiffchen läuft hin und her"
+     },
+     "tekst": {
+      "no": "I maskinen til Elias Howe fra 1846 førte en skyttel undertråden gjennom løkken fra nålen. Skyttelen måtte stanse og snu for hvert sting. Det kostet kraft og bråkte.",
+      "da": "I Elias Howes maskine fra 1846 førte en skytte undertråden gennem løkken fra nålen. Skytten måtte standse og vende for hvert sting. Det kostede kraft og larmede.",
+      "sv": "I Elias Howes maskin från 1846 förde en skyttel undertråden genom öglan från nålen. Skytteln måste stanna och vända för varje stygn. Det kostade kraft och bullrade.",
+      "en": "In Elias Howe’s machine of 1846 a shuttle carried the lower thread through the loop from the needle. The shuttle had to stop and turn back for every stitch. That cost power and made noise.",
+      "de": "In Elias Howes Maschine von 1846 führte ein Schiffchen den Unterfaden durch die Schlinge der Nadel. Bei jedem Stich musste es anhalten und umkehren. Das kostete Kraft und machte Lärm."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": [
+      {
+       "side": "virker",
+       "id": ""
+      },
+      {
+       "side": "patentkrigen",
+       "id": "howe"
+      }
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 110\" fill=\"none\" stroke=\"#10263b\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"110\" fill=\"#d6e8f7\" stroke=\"none\"/><path d=\"M45 55Q65 30 125 30H175Q205 32 205 55Q205 78 175 80H125Q65 80 45 55Z\" fill=\"#c9d6e1\"/><rect x=\"100\" y=\"45\" width=\"85\" height=\"20\" fill=\"#fff\"/><path d=\"M112 45V65M124 45V65M136 45V65M148 45V65M160 45V65M172 45V65\" stroke=\"#b3201b\"/><path d=\"M60 98H190M68 91L60 98L68 105M182 91L190 98L182 105\"/></svg>"
+    },
+    {
+     "id": "griper-roterende",
+     "aar": 1851,
+     "ar": "1851–1852",
+     "tittel": {
+      "no": "Griperen går rundt",
+      "da": "Griberen går rundt",
+      "sv": "Griparen går runt",
+      "en": "The hook goes round",
+      "de": "Der Greifer dreht sich"
+     },
+     "tekst": {
+      "no": "Allen B. Wilson lot en rund griper føre overtråden rundt en flat spole som lå stille. Da var det ingen skyttel som slo fram og tilbake. Maskinen gikk lettere og stillere.",
+      "da": "Allen B. Wilson lod en rund griber føre overtråden rundt om en flad spole, der lå stille. Så var der ingen skytte, der slog frem og tilbage. Maskinen gik lettere og mere stille.",
+      "sv": "Allen B. Wilson lät en rund gripare föra övertråden runt en platt spole som låg stilla. Då fanns ingen skyttel som slog fram och tillbaka. Maskinen gick lättare och tystare.",
+      "en": "Allen B. Wilson let a round hook carry the upper thread around a flat bobbin that stayed still. There was no longer a shuttle knocking back and forth. The machine ran more easily and quietly.",
+      "de": "Allen B. Wilson ließ einen runden Greifer den Oberfaden um eine flache, ruhende Spule führen. So schlug kein Schiffchen mehr hin und her. Die Maschine lief leichter und leiser."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": [
+      {
+       "side": "patentkrigen",
+       "id": "wilson"
+      }
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 110\" fill=\"none\" stroke=\"#10263b\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"110\" fill=\"#d6e8f7\" stroke=\"none\"/><circle cx=\"125\" cy=\"55\" r=\"38\" fill=\"#c9d6e1\"/><path d=\"M125 17Q150 6 166 22L150 27\" fill=\"#c9d6e1\"/><circle cx=\"125\" cy=\"55\" r=\"22\" fill=\"#fff\"/><circle cx=\"125\" cy=\"55\" r=\"16\" stroke=\"#b3201b\"/><circle cx=\"125\" cy=\"55\" r=\"10\" stroke=\"#b3201b\"/><circle cx=\"125\" cy=\"55\" r=\"3\" fill=\"#10263b\"/><path d=\"M182 38Q190 76 158 94M170 95L158 94L163 83\"/></svg>"
+    },
+    {
+     "id": "griper-svingende",
+     "aar": 1878,
+     "ar": "1878",
+     "tittel": {
+      "no": "Fram og tilbake i en bue",
+      "da": "Frem og tilbage i en bue",
+      "sv": "Fram och tillbaka i en båge",
+      "en": "Back and forth in an arc",
+      "de": "Hin und her im Bogen"
+     },
+     "tekst": {
+      "no": "Singer fikk patent på en skyttel som svinger fram og tilbake i en rund bane. Den går ikke hele veien rundt, slik Wilsons griper gjorde.",
+      "da": "Singer fik patent på en skytte, der svinger frem og tilbage i en rund bane. Den går ikke hele vejen rundt, som Wilsons griber gjorde.",
+      "sv": "Singer fick patent på en skyttel som svänger fram och tillbaka i en rund bana. Den går inte hela varvet runt, som Wilsons gripare gjorde.",
+      "en": "Singer received a patent for a shuttle that swings back and forth in a circular path. It does not go all the way round, as Wilson’s hook did.",
+      "de": "Singer erhielt ein Patent auf ein Schiffchen, das in einer runden Bahn hin und her schwingt. Es läuft nicht ganz herum wie Wilsons Greifer."
+     },
+     "kilder": [
+      "us-208838"
+     ],
+     "lenker": [],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 110\" fill=\"none\" stroke=\"#10263b\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"110\" fill=\"#d6e8f7\" stroke=\"none\"/><circle cx=\"125\" cy=\"55\" r=\"38\" fill=\"#c9d6e1\"/><path d=\"M125 17Q150 6 166 22L150 27\" fill=\"#c9d6e1\"/><circle cx=\"125\" cy=\"55\" r=\"22\" fill=\"#fff\"/><circle cx=\"125\" cy=\"55\" r=\"16\" stroke=\"#b3201b\"/><circle cx=\"125\" cy=\"55\" r=\"10\" stroke=\"#b3201b\"/><circle cx=\"125\" cy=\"55\" r=\"3\" fill=\"#10263b\"/><path d=\"M182 38Q190 76 158 94M170 95L158 94L163 83M174 46L182 38L188 47\"/></svg>"
+    },
+    {
+     "id": "griper-66",
+     "aar": 1908,
+     "ar": "1908",
+     "tittel": {
+      "no": "Vist fram i et museum",
+      "da": "Vist frem på et museum",
+      "sv": "Visad på museum",
+      "en": "On show in a museum",
+      "de": "Im Museum zu sehen"
+     },
+     "tekst": {
+      "no": "Singer 66 har en griper som svinger. Science Museum i London har en fra 1908–1909 som er skåret opp. Den står over et speil, så du kan se hvordan delene under stoffet arbeider.",
+      "da": "Singer 66 har en griber, der svinger. Science Museum i London har en fra 1908–1909, som er skåret op. Den står over et spejl, så du kan se, hvordan delene under stoffet arbejder.",
+      "sv": "Singer 66 har en gripare som svänger. Science Museum i London har en från 1908–1909 som är uppskuren. Den står över en spegel så att du kan se hur delarna under tyget arbetar.",
+      "en": "The Singer 66 has a hook that swings. The Science Museum in London has one from 1908–1909 that has been cut open. It stands above a mirror, so you can see how the parts under the cloth work.",
+      "de": "Die Singer 66 hat einen schwingenden Greifer. Das Science Museum in London besitzt ein aufgeschnittenes Exemplar von 1908–1909. Es steht über einem Spiegel, sodass man die Teile unter dem Stoff sehen kann."
+     },
+     "kilder": [
+      "sciencemuseum-66"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "griper-201",
+     "aar": 1936,
+     "ar": "1936",
+     "tittel": {
+      "no": "Drevet av tannhjul",
+      "da": "Drevet af tandhjul",
+      "sv": "Driven av kugghjul",
+      "en": "Driven by gears",
+      "de": "Von Zahnrädern getrieben"
+     },
+     "tekst": {
+      "no": "Singer 201K fra 1936 har en griper som går helt rundt, drevet av tannhjul.",
+      "da": "Singer 201K fra 1936 har en griber, der går helt rundt, drevet af tandhjul.",
+      "sv": "Singer 201K från 1936 har en gripare som går hela varvet runt, driven av kugghjul.",
+      "en": "The Singer 201K from 1936 has a hook that goes all the way round, driven by gears.",
+      "de": "Die Singer 201K von 1936 hat einen umlaufenden Greifer, der von Zahnrädern angetrieben wird."
+     },
+     "kilder": [
+      "sciencemuseum-201k"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "griper-lang-spole",
+     "aar": 1946,
+     "ar": "1946",
+     "tittel": {
+      "no": "Den lange spolen lever videre",
+      "da": "Den lange spole lever videre",
+      "sv": "Den långa spolen lever vidare",
+      "en": "The long bobbin lives on",
+      "de": "Die lange Spule lebt weiter"
+     },
+     "tekst": {
+      "no": "Nye løsninger fjernet ikke de gamle med en gang. Husqvarna trykte i 1946 en bruksanvisning for VS, som fortsatt hadde lang spole og en skyttel som svinger.",
+      "da": "Nye løsninger fjernede ikke de gamle med det samme. Husqvarna trykte i 1946 en brugsanvisning til VS, som stadig havde lang spole og en skytte, der svinger.",
+      "sv": "Nya lösningar tog inte bort de gamla på en gång. Husqvarna tryckte 1946 en bruksanvisning för VS, som fortfarande hade lång spole och en skyttel som svänger.",
+      "en": "New solutions did not remove the old ones at once. In 1946 Husqvarna printed a manual for the VS, which still had a long bobbin and a swinging shuttle.",
+      "de": "Neue Lösungen verdrängten die alten nicht sofort. Husqvarna druckte 1946 eine Anleitung für die VS, die noch eine lange Spule und ein schwingendes Schiffchen hatte."
+     },
+     "kilder": [
+      "husqvarna-vs-manual-en"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "griper-laaser-ikke",
+     "aar": 1953,
+     "ar": "1953",
+     "tittel": {
+      "no": "Tråden setter seg ikke fast",
+      "da": "Tråden sætter sig ikke fast",
+      "sv": "Tråden fastnar inte",
+      "en": "The thread does not jam",
+      "de": "Der Faden klemmt nicht"
+     },
+     "tekst": {
+      "no": "Husqvarna klasse 20 kom i 1953. Firmaet sier at griperen var laget slik at den ikke satte seg fast.",
+      "da": "Husqvarna klasse 20 kom i 1953. Firmaet siger, at griberen var lavet, så den ikke satte sig fast.",
+      "sv": "Husqvarna klass 20 kom 1953. Företaget säger att griparen var gjord så att den inte fastnade.",
+      "en": "The Husqvarna class 20 came in 1953. The company says its hook was designed not to jam.",
+      "de": "Die Husqvarna Klasse 20 kam 1953. Laut Firma war der Greifer so gebaut, dass er sich nicht festsetzte."
+     },
+     "kilder": [
+      "singer-husqvarna-historie"
+     ],
+     "lenker": []
+    }
+   ]
+  },
+  {
+   "id": "mating",
+   "tittel": {
+    "no": "Transportøren",
+    "da": "Transportøren",
+    "sv": "Mataren",
+    "en": "The feed",
+    "de": "Der Transporteur"
+   },
+   "avsnitt": [
+    {
+     "id": "mating-bachelder",
+     "aar": 1849,
+     "ar": "1849",
+     "tittel": {
+      "no": "Et belte med pigger",
+      "da": "Et bælte med pigge",
+      "sv": "Ett bälte med piggar",
+      "en": "A belt with points",
+      "de": "Ein Band mit Stacheln"
+     },
+     "tekst": {
+      "no": "John Bachelder fikk patent på et belte med pigger som førte stoffet fram. Da kunne sømmen fortsette uten stans.",
+      "da": "John Bachelder fik patent på et bælte med pigge, der førte stoffet frem. Så kunne sømmen fortsætte uden stop.",
+      "sv": "John Bachelder fick patent på ett bälte med piggar som förde fram tyget. Då kunde sömmen fortsätta utan avbrott.",
+      "en": "John Bachelder patented a belt with points that carried the cloth forward. The seam could then go on without a stop.",
+      "de": "John Bachelder erhielt ein Patent auf ein Stachelband, das den Stoff vorwärtsführte. So konnte die Naht ohne Halt weiterlaufen."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": [
+      {
+       "side": "patentkrigen",
+       "id": "bachelder"
+      }
+     ]
+    },
+    {
+     "id": "mating-wilson",
+     "aar": 1854,
+     "ar": "1854",
+     "tittel": {
+      "no": "Fire bevegelser",
+      "da": "Fire bevægelser",
+      "sv": "Fyra rörelser",
+      "en": "Four movements",
+      "de": "Vier Bewegungen"
+     },
+     "tekst": {
+      "no": "Allen B. Wilson fikk patent på en flat, tannet del som går fram, ned, bakover og opp igjen. Nesten alle symaskiner flytter stoffet på denne måten.",
+      "da": "Allen B. Wilson fik patent på en flad, tandet del, der går frem, ned, tilbage og op igen. Næsten alle symaskiner flytter stoffet på denne måde.",
+      "sv": "Allen B. Wilson fick patent på en platt, tandad del som går fram, ner, bakåt och upp igen. Nästan alla symaskiner flyttar tyget på det sättet.",
+      "en": "Allen B. Wilson patented a flat, toothed part that moves forward, down, back and up again. Almost every sewing machine moves the cloth this way.",
+      "de": "Allen B. Wilson erhielt ein Patent auf ein flaches, gezahntes Teil, das vor, nach unten, zurück und wieder nach oben geht. Fast alle Nähmaschinen bewegen den Stoff auf diese Weise."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": [
+      {
+       "side": "virker",
+       "id": ""
+      }
+     ]
+    },
+    {
+     "id": "mating-bakover",
+     "aar": 1887,
+     "ar": "1887",
+     "tittel": {
+      "no": "Maskinen syr bakover",
+      "da": "Maskinen syr baglæns",
+      "sv": "Maskinen syr bakåt",
+      "en": "The machine sews backwards",
+      "de": "Die Maschine näht rückwärts"
+     },
+     "tekst": {
+      "no": "William Neely hos Wheeler & Wilson fikk patent på en pedal som snudde retningen mens maskinen gikk. Da festet du sømmen ved å sy tilbake over den, og slapp å knyte trådene.",
+      "da": "William Neely hos Wheeler & Wilson fik patent på en pedal, der vendte retningen, mens maskinen kørte. Så hæftede du sømmen ved at sy tilbage over den og slap for at binde trådene.",
+      "sv": "William Neely på Wheeler & Wilson fick patent på en pedal som vände riktningen medan maskinen gick. Då fäste du sömmen genom att sy tillbaka över den och slapp knyta trådarna.",
+      "en": "William Neely at Wheeler & Wilson patented a treadle that reversed the direction while the machine was running. You could then fasten the seam by sewing back over it, with no need to tie the threads.",
+      "de": "William Neely bei Wheeler & Wilson erhielt ein Patent auf ein Pedal, das die Richtung bei laufender Maschine umkehrte. So sicherte man die Naht durch Zurücknähen und musste die Fäden nicht verknoten."
+     },
+     "kilder": [
+      "patent-us374551"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "mating-15-88",
+     "aar": 1933,
+     "ar": "1933",
+     "tittel": {
+      "no": "Bakover og helt ut av veien",
+      "da": "Baglæns og helt af vejen",
+      "sv": "Bakåt och helt ur vägen",
+      "en": "Backwards, and out of the way",
+      "de": "Rückwärts und ganz aus dem Weg"
+     },
+     "tekst": {
+      "no": "Singer 15-88 fra 1933 kunne sy bakover. Transportøren kunne også senkes, så du kunne flytte stoffet fritt for hånd.",
+      "da": "Singer 15-88 fra 1933 kunne sy baglæns. Transportøren kunne også sænkes, så du kunne flytte stoffet frit med hånden.",
+      "sv": "Singer 15-88 från 1933 kunde sy bakåt. Mataren kunde också sänkas så att du kunde flytta tyget fritt för hand.",
+      "en": "The Singer 15-88 from 1933 could sew backwards. The feed could also be lowered, so you could move the cloth freely by hand.",
+      "de": "Die Singer 15-88 von 1933 konnte rückwärts nähen. Der Transporteur ließ sich auch versenken, sodass man den Stoff frei mit der Hand bewegen konnte."
+     },
+     "kilder": [
+      "ismacs-15"
+     ],
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "frihand"
+      }
+     ]
+    },
+    {
+     "id": "mating-ombygging",
+     "aar": 1947,
+     "ar": "1947",
+     "tittel": {
+      "no": "Bakoversøm på en gammel maskin",
+      "da": "Baglæns syning på en gammel maskine",
+      "sv": "Backsöm på en gammal maskin",
+      "en": "Reverse for an old machine",
+      "de": "Rückwärtsgang für alte Maschinen"
+     },
+     "tekst": {
+      "no": "Mange hadde en maskin som bare sydde forover. Max Ingwer i New York fikk patent på et sett som byttet ut noen få deler, så den også kunne sy bakover.",
+      "da": "Mange havde en maskine, der kun syede forlæns. Max Ingwer i New York fik patent på et sæt, der udskiftede nogle få dele, så den også kunne sy baglæns.",
+      "sv": "Många hade en maskin som bara sydde framåt. Max Ingwer i New York fick patent på en sats som bytte ut några få delar så att den också kunde sy bakåt.",
+      "en": "Many people had a machine that only sewed forwards. Max Ingwer of New York patented a kit that replaced a few parts, so that it could sew backwards too.",
+      "de": "Viele besaßen eine Maschine, die nur vorwärts nähte. Max Ingwer aus New York erhielt ein Patent auf einen Umbausatz: Mit wenigen neuen Teilen konnte sie auch rückwärts nähen."
+     },
+     "kilder": [
+      "patent-us2426506"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "mating-elna",
+     "aar": 1952,
+     "ar": "1952",
+     "tittel": {
+      "no": "Fram og tilbake i samme søm",
+      "da": "Frem og tilbage i samme søm",
+      "sv": "Fram och tillbaka i samma söm",
+      "en": "Forwards and back in one stitch",
+      "de": "Vor und zurück in einer Naht"
+     },
+     "tekst": {
+      "no": "Elna Supermatic ble vist i Basel i 1952. Den omtales som den første der maskinen selv matet stoffet både fram og tilbake mens den laget en søm.",
+      "da": "Elna Supermatic blev vist i Basel i 1952. Den omtales som den første, hvor maskinen selv førte stoffet både frem og tilbage, mens den lavede en søm.",
+      "sv": "Elna Supermatic visades i Basel 1952. Den beskrivs som den första där maskinen själv matade tyget både fram och tillbaka medan den gjorde en söm.",
+      "en": "The Elna Supermatic was shown in Basel in 1952. It is described as the first machine that itself fed the cloth both forwards and back while making a stitch pattern.",
+      "de": "Die Elna Supermatic wurde 1952 in Basel gezeigt. Sie gilt als die erste, die den Stoff innerhalb einer Naht selbst vor und zurück bewegte."
+     },
+     "kilder": [
+      "needlebar-elna"
+     ],
+     "lenker": [
+      {
+       "side": "zigzag",
+       "id": "elna-supermatic"
+      }
+     ]
+    },
+    {
+     "id": "mating-ovenfra",
+     "aar": 1968,
+     "ar": "1968",
+     "tittel": {
+      "no": "Drar stoffet ovenfra og nedenfra",
+      "da": "Trækker stoffet ovenfra og nedefra",
+      "sv": "Drar tyget uppifrån och underifrån",
+      "en": "Pulling from above and below",
+      "de": "Transport von oben und unten"
+     },
+     "tekst": {
+      "no": "Pfaff 1222 fikk i 1968 en ekstra transportør som tok tak i stoffet ovenfra. Firmaet kjente løsningen fra maskiner for industrien.",
+      "da": "Pfaff 1222 fik i 1968 en ekstra transportør, der tog fat i stoffet ovenfra. Firmaet kendte løsningen fra maskiner til industrien.",
+      "sv": "Pfaff 1222 fick 1968 en extra matare som tog tag i tyget uppifrån. Företaget kände till lösningen från maskiner för industrin.",
+      "en": "In 1968 the Pfaff 1222 was given a second feed that gripped the cloth from above. The company knew the idea from machines for industry.",
+      "de": "Die Pfaff 1222 bekam 1968 einen zusätzlichen Transporteur, der den Stoff von oben fasste. Die Firma kannte die Lösung von Industriemaschinen."
+     },
+     "kilder": [
+      "pfaff-performance-historie"
+     ],
+     "lenker": []
+    }
+   ]
+  },
+  {
+   "id": "spenning",
+   "tittel": {
+    "no": "Trådspenningen",
+    "da": "Trådspændingen",
+    "sv": "Trådspänningen",
+    "en": "The thread tension",
+    "de": "Die Fadenspannung"
+   },
+   "avsnitt": [
+    {
+     "id": "spenning-singer",
+     "aar": 1850,
+     "ar": "1850",
+     "tittel": {
+      "no": "Glemt ved midnatt",
+      "da": "Glemt ved midnat",
+      "sv": "Glömd vid midnatt",
+      "en": "Forgotten at midnight",
+      "de": "Um Mitternacht vergessen"
+     },
+     "tekst": {
+      "no": "Isaac Singer fortalte at den første maskinen ikke ville sy. Sent på kvelden nevnte George Zieber at trådløkkene lå løst på oversiden. Da kom Singer på at de hadde glemt å stille spenningen på overtråden. Etterpå sydde maskinen fem riktige sting.",
+      "da": "Isaac Singer fortalte, at den første maskine ikke ville sy. Sent om aftenen nævnte George Zieber, at trådløkkerne lå løst på oversiden. Så kom Singer i tanke om, at de havde glemt at indstille spændingen på overtråden. Bagefter syede maskinen fem rigtige sting.",
+      "sv": "Isaac Singer berättade att den första maskinen inte ville sy. Sent på kvällen nämnde George Zieber att trådöglorna låg löst på ovansidan. Då kom Singer på att de hade glömt att ställa in övertrådens spänning. Efteråt sydde maskinen fem riktiga stygn.",
+      "en": "Isaac Singer said that his first machine would not sew. Late in the evening George Zieber mentioned that the loops of thread lay loose on the upper side. Singer then realised they had forgotten to adjust the tension on the needle thread. After that the machine sewed five perfect stitches.",
+      "de": "Isaac Singer erzählte, dass seine erste Maschine nicht nähen wollte. Spätabends erwähnte George Zieber, dass die Fadenschlingen lose auf der Oberseite lagen. Da fiel Singer ein, dass sie die Spannung des Oberfadens nicht eingestellt hatten. Danach nähte die Maschine fünf einwandfreie Stiche."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "spenning-willcox",
+     "aar": 1875,
+     "ar": "1875",
+     "tittel": {
+      "no": "Spenning som stiller seg selv",
+      "da": "Spænding, der indstiller sig selv",
+      "sv": "Spänning som ställer in sig själv",
+      "en": "Tension that sets itself",
+      "de": "Spannung, die sich selbst regelt"
+     },
+     "tekst": {
+      "no": "Willcox & Gibbs solgte fra 1875 en maskin med automatisk trådspenning. Den sydde kjedesting med bare én tråd.",
+      "da": "Willcox & Gibbs solgte fra 1875 en maskine med automatisk trådspænding. Den syede kædesting med kun én tråd.",
+      "sv": "Willcox & Gibbs sålde från 1875 en maskin med automatisk trådspänning. Den sydde kedjestygn med bara en tråd.",
+      "en": "From 1875 Willcox & Gibbs sold a machine with automatic thread tension. It sewed a chain stitch with a single thread.",
+      "de": "Willcox & Gibbs verkaufte ab 1875 eine Maschine mit automatischer Fadenspannung. Sie nähte Kettenstich mit nur einem Faden."
+     },
+     "kilder": [
+      "ssi-willcox"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "spenning-mitchell",
+     "aar": 1882,
+     "ar": "1882",
+     "tittel": {
+      "no": "Merker for trådtykkelsen",
+      "da": "Mærker for trådtykkelsen",
+      "sv": "Märken för trådtjockleken",
+      "en": "Marks for the thread size",
+      "de": "Marken für die Fadenstärke"
+     },
+     "tekst": {
+      "no": "Robert Mitchell i New York fikk patent på en skive med ett merke for hver trådtykkelse. Du vred mutteren til riktig merke og slapp å prøve deg fram.",
+      "da": "Robert Mitchell i New York fik patent på en skive med ét mærke for hver trådtykkelse. Du drejede møtrikken til det rigtige mærke og slap for at prøve dig frem.",
+      "sv": "Robert Mitchell i New York fick patent på en skiva med ett märke för varje trådtjocklek. Du vred muttern till rätt märke och slapp prova dig fram.",
+      "en": "Robert Mitchell of New York patented a dial with one mark for each size of thread. You turned the nut to the right mark instead of working by trial and error.",
+      "de": "Robert Mitchell aus New York erhielt ein Patent auf eine Scheibe mit je einer Marke pro Fadenstärke. Man drehte die Mutter auf die richtige Marke, statt zu probieren."
+     },
+     "kilder": [
+      "patent-us267563"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "spenning-tall",
+     "aar": 1931,
+     "ar": "1931",
+     "tittel": {
+      "no": "Tall på hjulet",
+      "da": "Tal på hjulet",
+      "sv": "Siffror på ratten",
+      "en": "Numbers on the dial",
+      "de": "Zahlen auf dem Rad"
+     },
+     "tekst": {
+      "no": "Daniel Chason fikk patent for Singer på et spenningshjul med tall. Én omdreining gikk fra løsest til strammest. Husket du tallet, fant du fort tilbake til innstillingen.",
+      "da": "Daniel Chason fik patent for Singer på et spændingshjul med tal. Én omdrejning gik fra løsest til strammest. Huskede du tallet, fandt du hurtigt tilbage til indstillingen.",
+      "sv": "Daniel Chason fick patent för Singer på en spänningsratt med siffror. Ett varv gick från lösast till hårdast. Kom du ihåg siffran hittade du snabbt tillbaka till inställningen.",
+      "en": "Daniel Chason patented a numbered tension dial for Singer. One turn went from loosest to tightest. If you remembered the number, you could quickly return to the same setting.",
+      "de": "Daniel Chason erhielt für Singer ein Patent auf ein Spannungsrad mit Zahlen. Eine Umdrehung reichte von ganz locker bis ganz fest. Wer sich die Zahl merkte, fand die Einstellung schnell wieder."
+     },
+     "kilder": [
+      "patent-us1820119"
+     ],
+     "lenker": []
+    }
+   ]
+  },
+  {
+   "id": "somvelger",
+   "tittel": {
+    "no": "Sømvelgeren",
+    "da": "Sømvælgeren",
+    "sv": "Sömväljaren",
+    "en": "The stitch selector",
+    "de": "Die Stichwahl"
+   },
+   "avsnitt": [
+    {
+     "id": "velger-husqvarna",
+     "aar": 1955,
+     "ar": "1955–1961",
+     "tittel": {
+      "no": "Innebygd eller løs",
+      "da": "Indbygget eller løs",
+      "sv": "Inbyggd eller lös",
+      "en": "Built in or loose",
+      "de": "Eingebaut oder lose"
+     },
+     "tekst": {
+      "no": "Husqvarna Automatic 21 hadde mønstrene bygd inn fra 1955. Utgavene fra 1961 hadde løse mønsterhjul. Utviklingen gikk altså ikke bare én vei.",
+      "da": "Husqvarna Automatic 21 havde mønstrene bygget ind fra 1955. Udgaverne fra 1961 havde løse mønsterhjul. Udviklingen gik altså ikke kun én vej.",
+      "sv": "Husqvarna Automatic 21 hade mönstren inbyggda från 1955. Utgåvorna från 1961 hade lösa mönsterhjul. Utvecklingen gick alltså inte bara åt ett håll.",
+      "en": "The Husqvarna Automatic 21 had its patterns built in from 1955. The versions from 1961 had loose pattern wheels. So development did not run in only one direction.",
+      "de": "Bei der Husqvarna Automatic 21 waren die Muster ab 1955 eingebaut. Die Ausführungen ab 1961 hatten lose Musterräder. Die Entwicklung verlief also nicht nur in eine Richtung."
+     },
+     "kilder": [
+      "heltborg-husqvarna"
+     ],
+     "lenker": [
+      {
+       "side": "zigzag",
+       "id": "kam-hva"
+      },
+      {
+       "side": "zigzag",
+       "id": "innebygd"
+      }
+     ]
+    },
+    {
+     "id": "velger-319",
+     "aar": 1956,
+     "ar": "1956",
+     "tittel": {
+      "no": "Velg med taster",
+      "da": "Vælg med taster",
+      "sv": "Välj med tangenter",
+      "en": "Choose with keys",
+      "de": "Auswahl per Taste"
+     },
+     "tekst": {
+      "no": "På Singer 319 fra 1956 valgte du mønster med taster. Det fulgte også med løse skiver.",
+      "da": "På Singer 319 fra 1956 valgte du mønster med taster. Der fulgte også løse skiver med.",
+      "sv": "På Singer 319 från 1956 valde du mönster med tangenter. Det följde också med lösa skivor.",
+      "en": "On the Singer 319 from 1956 you chose the pattern with keys. Loose discs were also supplied.",
+      "de": "Bei der Singer 319 von 1956 wählte man das Muster mit Tasten. Lose Scheiben gehörten auch dazu."
+     },
+     "kilder": [
+      "ssi-319"
+     ],
+     "lenker": [
+      {
+       "side": "zigzag",
+       "id": "singer-319"
+      }
+     ]
+    },
+    {
+     "id": "velger-futura",
+     "aar": 1976,
+     "ar": "1976",
+     "tittel": {
+      "no": "Fra metall til minne",
+      "da": "Fra metal til hukommelse",
+      "sv": "Från metall till minne",
+      "en": "From metal to memory",
+      "de": "Vom Metall zum Speicher"
+     },
+     "tekst": {
+      "no": "Singer Futura fra 1976 hadde en mikroprosessor. 25 mønstre lå i et elektronisk minne.",
+      "da": "Singer Futura fra 1976 havde en mikroprocessor. 25 mønstre lå i en elektronisk hukommelse.",
+      "sv": "Singer Futura från 1976 hade en mikroprocessor. 25 mönster låg i ett elektroniskt minne.",
+      "en": "The Singer Futura from 1976 had a microprocessor. An electronic memory held 25 patterns.",
+      "de": "Die Singer Futura von 1976 hatte einen Mikroprozessor. 25 Muster lagen in einem elektronischen Speicher."
+     },
+     "kilder": [
+      "sciencemuseum-futura"
+     ],
+     "lenker": [
+      {
+       "side": "zigzag",
+       "id": "kam-elektronikk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drift",
+   "tittel": {
+    "no": "Pedal og motor",
+    "da": "Pedal og motor",
+    "sv": "Pedal och motor",
+    "en": "Treadle and motor",
+    "de": "Pedal und Motor"
+   },
+   "avsnitt": [
+    {
+     "id": "drift-traa",
+     "aar": 1850,
+     "ar": "1850-årene",
+     "tittel": {
+      "no": "Begge hendene fri",
+      "da": "Begge hænder fri",
+      "sv": "Båda händerna fria",
+      "en": "Both hands free",
+      "de": "Beide Hände frei"
+     },
+     "tekst": {
+      "no": "Singer lot foten drive maskinen med et tråbrett. Da kunne du styre stoffet med begge hender. Senere kom et stativ av jern med plass til begge føttene.",
+      "da": "Singer lod foden drive maskinen med et trædebræt. Så kunne du styre stoffet med begge hænder. Senere kom et stativ af jern med plads til begge fødder.",
+      "sv": "Singer lät foten driva maskinen med en trampa. Då kunde du styra tyget med båda händerna. Senare kom ett stativ av järn med plats för båda fötterna.",
+      "en": "Singer let the foot drive the machine with a treadle. You could then guide the cloth with both hands. Later came an iron stand with room for both feet.",
+      "de": "Singer ließ den Fuß die Maschine über ein Trittbrett antreiben. So konnte man den Stoff mit beiden Händen führen. Später kam ein Eisengestell mit Platz für beide Füße."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "drift-jones",
+     "aar": 1871,
+     "ar": "1871",
+     "tittel": {
+      "no": "En motor på prøve",
+      "da": "En motor på prøve",
+      "sv": "En motor på prov",
+      "en": "A motor on trial",
+      "de": "Ein Motor zur Probe"
+     },
+     "tekst": {
+      "no": "Solomon Jones fikk patent i USA på en elektrisk motor festet til en symaskin fra 1865. Elektriske symaskiner ble likevel ikke vanlige før på 1900-tallet.",
+      "da": "Solomon Jones fik patent i USA på en elektrisk motor sat på en symaskine fra 1865. Elektriske symaskiner blev dog først almindelige i 1900-tallet.",
+      "sv": "Solomon Jones fick patent i USA på en elektrisk motor fäst vid en symaskin från 1865. Elektriska symaskiner blev ändå inte vanliga förrän på 1900-talet.",
+      "en": "Solomon Jones received a US patent for an electric motor attached to a sewing machine from 1865. Even so, electric sewing machines did not become common until the 20th century.",
+      "de": "Solomon Jones erhielt in den USA ein Patent auf einen Elektromotor an einer Nähmaschine von 1865. Üblich wurden elektrische Nähmaschinen dennoch erst im 20. Jahrhundert."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "drift-diehl",
+     "aar": 1884,
+     "ar": "1884–1889",
+     "tittel": {
+      "no": "Når kom den første brukbare?",
+      "da": "Hvornår kom den første brugbare?",
+      "sv": "När kom den första användbara?",
+      "en": "When did the first practical one appear?",
+      "de": "Wann kam der erste brauchbare?"
+     },
+     "tekst": {
+      "no": "Det er ikke enighet om året. Philip Diehl hos Singer viste i 1884 symaskiner med elektrisk motor på en utstilling, og motoren hans er blitt kalt den første brukbare. Et kanadisk museum oppgir 1889 for den første brukbare elektriske symaskinen.",
+      "da": "Der er ikke enighed om året. Philip Diehl hos Singer viste i 1884 symaskiner med elektrisk motor på en udstilling, og hans motor er blevet kaldt den første brugbare. Et canadisk museum angiver 1889 for den første brugbare elektriske symaskine.",
+      "sv": "Man är inte överens om året. Philip Diehl på Singer visade 1884 symaskiner med elektrisk motor på en utställning, och hans motor har kallats den första användbara. Ett kanadensiskt museum anger 1889 för den första användbara elektriska symaskinen.",
+      "en": "There is no agreement on the year. Philip Diehl at Singer showed sewing machines with electric motors at an exhibition in 1884, and his motor has been called the first practical one. A Canadian museum gives 1889 for the first practical electric sewing machine.",
+      "de": "Über das Jahr herrscht keine Einigkeit. Philip Diehl bei Singer zeigte 1884 auf einer Ausstellung Nähmaschinen mit Elektromotor, und sein Motor wurde als der erste brauchbare bezeichnet. Ein kanadisches Museum nennt 1889 für die erste brauchbare elektrische Nähmaschine."
+     },
+     "kilder": [
+      "ismacs-diehl",
+      "ingenium-singer-221"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "drift-elna",
+     "aar": 1940,
+     "ar": "1940",
+     "tittel": {
+      "no": "Motoren gjemmes i maskinen",
+      "da": "Motoren gemmes i maskinen",
+      "sv": "Motorn göms i maskinen",
+      "en": "The motor moves inside",
+      "de": "Der Motor verschwindet im Gehäuse"
+     },
+     "tekst": {
+      "no": "Den første Elna-modellen kom i 1940. Motoren satt helt inne i maskinen, ikke skrudd på utenpå.",
+      "da": "Den første Elna-model kom i 1940. Motoren sad helt inde i maskinen og var ikke skruet på udenpå.",
+      "sv": "Den första Elnamodellen kom 1940. Motorn satt helt inne i maskinen och var inte fastskruvad utanpå.",
+      "en": "The first Elna model came in 1940. The motor sat entirely inside the machine, not bolted to the outside.",
+      "de": "Das erste Elna-Modell kam 1940. Der Motor saß ganz in der Maschine und war nicht außen angeschraubt."
+     },
+     "kilder": [
+      "elna-supermatic-manual"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "drift-etter-krigen",
+     "aar": 1946,
+     "ar": "etter 1945",
+     "tittel": {
+      "no": "Motoren vinner",
+      "da": "Motoren vinder",
+      "sv": "Motorn vinner",
+      "en": "The motor wins",
+      "de": "Der Motor setzt sich durch"
+     },
+     "tekst": {
+      "no": "Først etter andre verdenskrig ble det solgt flere elektriske symaskiner enn maskiner som ble drevet med hånd eller fot.",
+      "da": "Først efter anden verdenskrig blev der solgt flere elektriske symaskiner end maskiner, der blev drevet med hånd eller fod.",
+      "sv": "Först efter andra världskriget såldes fler elektriska symaskiner än maskiner som drevs med hand eller fot.",
+      "en": "Only after the Second World War did electric sewing machines outsell those driven by hand or foot.",
+      "de": "Erst nach dem Zweiten Weltkrieg wurden mehr elektrische Nähmaschinen verkauft als solche mit Hand- oder Fußantrieb."
+     },
+     "kilder": [
+      "ismacs-drivkraft"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "drift-elektronisk",
+     "aar": 1968,
+     "ar": "1968",
+     "tittel": {
+      "no": "Elektronikk i pedalen",
+      "da": "Elektronik i pedalen",
+      "sv": "Elektronik i pedalen",
+      "en": "Electronics in the pedal",
+      "de": "Elektronik im Pedal"
+     },
+     "tekst": {
+      "no": "Elna Special fikk elektronisk fotpedal i 1968.",
+      "da": "Elna Special fik elektronisk fodpedal i 1968.",
+      "sv": "Elna Special fick elektronisk fotpedal 1968.",
+      "en": "The Elna Special was given an electronic foot pedal in 1968.",
+      "de": "Die Elna Special bekam 1968 ein elektronisches Fußpedal."
+     },
+     "kilder": [
+      "ismacs-elna-special"
+     ],
+     "lenker": []
+    }
+   ]
+  },
+  {
+   "id": "lys",
+   "tittel": {
+    "no": "Lyset",
+    "da": "Lyset",
+    "sv": "Ljuset",
+    "en": "The light",
+    "de": "Das Licht"
+   },
+   "avsnitt": [
+    {
+     "id": "lys-mcclay",
+     "aar": 1917,
+     "ar": "1917",
+     "tittel": {
+      "no": "En lampe til å feste på",
+      "da": "En lampe til at sætte på",
+      "sv": "En lampa att fästa på",
+      "en": "A lamp to clip on",
+      "de": "Eine Lampe zum Anbringen"
+     },
+     "tekst": {
+      "no": "William og Clarence McClay i Chicago fikk patent på en holder for en elektrisk lampe på symaskinen. Den kunne stilles, så lyset falt der du sydde.",
+      "da": "William og Clarence McClay i Chicago fik patent på en holder til en elektrisk lampe på symaskinen. Den kunne indstilles, så lyset faldt der, hvor du syede.",
+      "sv": "William och Clarence McClay i Chicago fick patent på en hållare för en elektrisk lampa på symaskinen. Den kunde ställas in så att ljuset föll där du sydde.",
+      "en": "William and Clarence McClay of Chicago patented a holder for an electric lamp on the sewing machine. It could be adjusted so that the light fell where you were sewing.",
+      "de": "William und Clarence McClay aus Chicago erhielten ein Patent auf eine Halterung für eine elektrische Lampe an der Nähmaschine. Sie war verstellbar, sodass das Licht auf die Naht fiel."
+     },
+     "kilder": [
+      "patent-us1243316"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "lys-singer",
+     "aar": 1924,
+     "ar": "1924",
+     "tittel": {
+      "no": "«Spar øynene»",
+      "da": "«Skån øjnene»",
+      "sv": "”Skona ögonen”",
+      "en": "“Spare your eyes”",
+      "de": "„Schone die Augen!“"
+     },
+     "tekst": {
+      "no": "Singer solgte elektrisk sylys som tilbehør. Et tysk reklameblad ba leseren om å spare øynene.",
+      "da": "Singer solgte elektrisk sylys som tilbehør. Et tysk reklameblad bad læseren om at skåne øjnene.",
+      "sv": "Singer sålde elektrisk sybelysning som tillbehör. Ett tyskt reklamblad uppmanade läsaren att skona ögonen.",
+      "en": "Singer sold an electric sewing light as an accessory. A German advertising leaflet asked readers to spare their eyes.",
+      "de": "Singer verkaufte elektrisches Nählicht als Zubehör. Ein deutsches Werbeblatt forderte dazu auf, die Augen zu schonen."
+     },
+     "kilder": [
+      "mek-singer-sylys-1924"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "lys-elna",
+     "aar": 1940,
+     "ar": "1940",
+     "tittel": {
+      "no": "Lyset bygges inn",
+      "da": "Lyset bygges ind",
+      "sv": "Ljuset byggs in",
+      "en": "The light is built in",
+      "de": "Das Licht wird eingebaut"
+     },
+     "tekst": {
+      "no": "På den første Elna-modellen fra 1940 var lyset en del av maskinen, slik motoren var.",
+      "da": "På den første Elna-model fra 1940 var lyset en del af maskinen, ligesom motoren.",
+      "sv": "På den första Elnamodellen från 1940 var ljuset en del av maskinen, liksom motorn.",
+      "en": "On the first Elna model from 1940 the light was part of the machine, as was the motor.",
+      "de": "Beim ersten Elna-Modell von 1940 war das Licht Teil der Maschine, ebenso wie der Motor."
+     },
+     "kilder": [
+      "elna-supermatic-manual"
+     ],
+     "lenker": []
+    }
+   ]
+  }
+ ]
+}

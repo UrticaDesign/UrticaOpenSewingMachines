@@ -660,6 +660,2133 @@
       ]
     },
     {
+      "id": "fargelinje",
+      "tittel": {
+        "no": "Farger år for år, merke for merke",
+        "da": "Farver år for år, mærke for mærke",
+        "sv": "Färger år för år, märke för märke",
+        "en": "Colours year by year, brand by brand",
+        "de": "Farben Jahr für Jahr, Marke für Marke"
+      },
+      "forbehold": {
+        "no": "Hvert merke har sitt eget spor, og alle sporene følger de samme årene. Streken ligner fargen på maskinen, og navnet på fargen står ved siden av. Tidslinjen viser bare modellene vi har funnet farge og årstall for. Det kan ha vært flere.",
+        "da": "Hvert mærke har sit eget spor, og alle spor følger de samme år. Stregen ligner farven på maskinen, og farvens navn står ved siden af. Tidslinjen viser kun de modeller, vi har fundet farve og årstal for. Der kan have været flere.",
+        "sv": "Varje märke har sitt eget spår, och alla spår följer samma år. Strecket liknar maskinens färg, och färgens namn står bredvid. Tidslinjen visar bara de modeller som vi har hittat färg och årtal för. Det kan ha funnits fler.",
+        "en": "Each brand has its own track, and all the tracks follow the same years. The bar resembles the colour of the machine, and the name of the colour is written beside it. The timeline only shows models we have found both a colour and years for. There may have been more.",
+        "de": "Jede Marke hat ihre eigene Spur, und alle Spuren folgen denselben Jahren. Der Balken ähnelt der Farbe der Maschine, und der Name der Farbe steht daneben. Die Zeitleiste zeigt nur Modelle, für die wir Farbe und Jahre gefunden haben. Es kann mehr gegeben haben."
+      },
+      "akse": {
+        "fra": 1910,
+        "til": 1990
+      },
+      "spor": [
+        {
+          "id": "singer",
+          "navn": "Singer"
+        },
+        {
+          "id": "husqvarna",
+          "navn": "Husqvarna"
+        },
+        {
+          "id": "elna",
+          "navn": "Elna"
+        },
+        {
+          "id": "pfaff",
+          "navn": "Pfaff"
+        },
+        {
+          "id": "necchi",
+          "navn": "Necchi"
+        },
+        {
+          "id": "bernina",
+          "navn": "Bernina"
+        },
+        {
+          "id": "morse",
+          "navn": "Morse (Toyota)"
+        },
+        {
+          "id": "brother",
+          "navn": "Brother"
+        },
+        {
+          "id": "janome",
+          "navn": "Janome"
+        },
+        {
+          "id": "riccar",
+          "navn": "Riccar"
+        }
+      ],
+      "avsnitt": [
+        {
+          "id": "linje-singer-1",
+          "spor": "singer",
+          "tekst": {
+            "no": "Svart",
+            "da": "Sort",
+            "sv": "Svart",
+            "en": "Black",
+            "de": "Schwarz"
+          },
+          "farger": [
+            "#23262b"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1911,
+              "til": 1969,
+              "ca_til": true
+            }
+          ],
+          "modeller": "99K, 221K",
+          "maskiner": {
+            "ider": [
+              "singer-99k",
+              "singer-221-222"
+            ]
+          },
+          "kilder": [
+            "ssi-99",
+            "ssi-221"
+          ]
+        },
+        {
+          "id": "linje-singer-2",
+          "spor": "singer",
+          "tekst": {
+            "no": "Svart eller beige",
+            "da": "Sort eller beige",
+            "sv": "Svart eller beige",
+            "en": "Black or beige",
+            "de": "Schwarz oder beige"
+          },
+          "farger": [
+            "#23262b",
+            "#d9c7a3"
+          ],
+          "monster": "enten",
+          "perioder": [
+            {
+              "fra": 1951,
+              "til": 1957
+            }
+          ],
+          "modeller": "301",
+          "maskiner": {
+            "ider": [
+              "singer-301"
+            ]
+          },
+          "kilder": [
+            "ssi-301"
+          ]
+        },
+        {
+          "id": "linje-singer-3",
+          "spor": "singer",
+          "tekst": {
+            "no": "Svart, brun eller beige",
+            "da": "Sort, brun eller beige",
+            "sv": "Svart, brun eller beige",
+            "en": "Black, brown or beige",
+            "de": "Schwarz, braun oder beige"
+          },
+          "farger": [
+            "#23262b",
+            "#7a5639",
+            "#d9c7a3"
+          ],
+          "monster": "enten",
+          "perioder": [
+            {
+              "fra": 1954,
+              "til": 1962
+            }
+          ],
+          "modeller": "201K21, 201K23, 201K24",
+          "maskiner": {
+            "ider": [
+              "singer-201k"
+            ]
+          },
+          "kilder": [
+            "ssi-201"
+          ]
+        },
+        {
+          "id": "linje-singer-4",
+          "spor": "singer",
+          "tekst": {
+            "no": "Svart eller lysebrun",
+            "da": "Sort eller lysebrun",
+            "sv": "Svart eller ljusbrun",
+            "en": "Black or tan",
+            "de": "Schwarz oder hellbraun"
+          },
+          "farger": [
+            "#23262b",
+            "#b8946a"
+          ],
+          "monster": "enten",
+          "perioder": [
+            {
+              "fra": 1954,
+              "til": 1961
+            }
+          ],
+          "modeller": "306K",
+          "maskiner": {
+            "ider": [
+              "singer-206-306"
+            ]
+          },
+          "kilder": [
+            "ssi-306"
+          ]
+        },
+        {
+          "id": "linje-singer-5",
+          "spor": "singer",
+          "tekst": {
+            "no": "Lysebrun og brun",
+            "da": "Lysebrun og brun",
+            "sv": "Ljusbrun och brun",
+            "en": "Tan and brown",
+            "de": "Hellbraun und braun"
+          },
+          "farger": [
+            "#b8946a",
+            "#7a5639"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1958,
+              "til": 1963
+            }
+          ],
+          "modeller": "185K",
+          "maskiner": {
+            "ider": [
+              "singer-185k"
+            ]
+          },
+          "kilder": [
+            "ssi-185"
+          ]
+        },
+        {
+          "id": "linje-singer-6",
+          "spor": "singer",
+          "tekst": {
+            "no": "Lysebrun og kremhvit",
+            "da": "Lysebrun og cremehvid",
+            "sv": "Ljusbrun och gräddvit",
+            "en": "Tan and cream",
+            "de": "Hellbraun und cremeweiß"
+          },
+          "farger": [
+            "#b8946a",
+            "#f3e9d0"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1958,
+              "til": 1963
+            }
+          ],
+          "modeller": "401, 404",
+          "maskiner": {
+            "ider": [
+              "singer-401",
+              "singer-404"
+            ]
+          },
+          "kilder": [
+            "ismacs-singer-400"
+          ]
+        },
+        {
+          "id": "linje-singer-7",
+          "spor": "singer",
+          "tekst": {
+            "no": "Beige",
+            "da": "Beige",
+            "sv": "Beige",
+            "en": "Beige",
+            "de": "Beige"
+          },
+          "farger": [
+            "#d9c7a3"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1959,
+              "til": 1965
+            },
+            {
+              "fra": 1969,
+              "til": 1972
+            }
+          ],
+          "modeller": "401G, 404G, 411G, 431, 437K, 457K",
+          "maskiner": {
+            "ider": [
+              "singer-411-431"
+            ]
+          },
+          "kilder": [
+            "ismacs-singer-400"
+          ]
+        },
+        {
+          "id": "linje-singer-8",
+          "spor": "singer",
+          "tekst": {
+            "no": "Hvit",
+            "da": "Hvid",
+            "sv": "Vit",
+            "en": "White",
+            "de": "Weiß"
+          },
+          "farger": [
+            "#fafafa"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1965,
+              "til": 1969,
+              "ca_fra": true,
+              "ca_til": true
+            }
+          ],
+          "modeller": "221K7",
+          "maskiner": {
+            "ider": [
+              "singer-221-222"
+            ]
+          },
+          "kilder": [
+            "ssi-221"
+          ]
+        },
+        {
+          "id": "linje-singer-9",
+          "spor": "singer",
+          "tekst": {
+            "no": "Lysebrun",
+            "da": "Lysebrun",
+            "sv": "Ljusbrun",
+            "en": "Tan",
+            "de": "Hellbraun"
+          },
+          "farger": [
+            "#b8946a"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1968,
+              "til": 1979
+            }
+          ],
+          "modeller": "414, 457",
+          "kilder": [
+            "ismacs-singer-400"
+          ]
+        },
+        {
+          "id": "linje-singer-10",
+          "spor": "singer",
+          "tekst": {
+            "no": "Beige eller grønn",
+            "da": "Beige eller grøn",
+            "sv": "Beige eller grön",
+            "en": "Beige or green",
+            "de": "Beige oder grün"
+          },
+          "farger": [
+            "#d9c7a3",
+            "#5f8f6d"
+          ],
+          "monster": "enten",
+          "perioder": [
+            {
+              "fra": 1969,
+              "til": 1973
+            }
+          ],
+          "modeller": "427K, 449K",
+          "kilder": [
+            "ismacs-singer-400"
+          ]
+        },
+        {
+          "id": "linje-singer-11",
+          "spor": "singer",
+          "tekst": {
+            "no": "Hvit",
+            "da": "Hvid",
+            "sv": "Vit",
+            "en": "White",
+            "de": "Weiß"
+          },
+          "farger": [
+            "#fafafa"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1969,
+              "til": 1978
+            }
+          ],
+          "modeller": "416, 417, 418, 466, 476, 477, 478",
+          "kilder": [
+            "ismacs-singer-400"
+          ]
+        },
+        {
+          "id": "linje-singer-12",
+          "spor": "singer",
+          "tekst": {
+            "no": "Grønn",
+            "da": "Grøn",
+            "sv": "Grön",
+            "en": "Green",
+            "de": "Grün"
+          },
+          "farger": [
+            "#5f8f6d"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1972,
+              "til": 1978
+            }
+          ],
+          "modeller": "413",
+          "kilder": [
+            "ismacs-singer-400"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-1",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Svart",
+            "da": "Sort",
+            "sv": "Svart",
+            "en": "Black",
+            "de": "Schwarz"
+          },
+          "farger": [
+            "#23262b"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1914,
+              "til": 1960
+            }
+          ],
+          "modeller": "10 VS",
+          "maskiner": {
+            "ider": [
+              "husqvarna-10-vs"
+            ]
+          },
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-2",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Svart, mørkegrønn eller blank grønn",
+            "da": "Sort, mørkegrøn eller blank grøn",
+            "sv": "Svart, mörkgrön eller blank grön",
+            "en": "Black, dark green or glossy green",
+            "de": "Schwarz, dunkelgrün oder glänzend grün"
+          },
+          "farger": [
+            "#23262b",
+            "#2f5a44",
+            "#4f8f63"
+          ],
+          "monster": "enten",
+          "perioder": [
+            {
+              "fra": 1934,
+              "til": 1955
+            }
+          ],
+          "modeller": "12 CB-N",
+          "maskiner": {
+            "ider": [
+              "husqvarna-12-cbn"
+            ]
+          },
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-3",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Mørkegrønn",
+            "da": "Mørkegrøn",
+            "sv": "Mörkgrön",
+            "en": "Dark green",
+            "de": "Dunkelgrün"
+          },
+          "farger": [
+            "#2f5a44"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1947,
+              "til": 1954
+            }
+          ],
+          "modeller": "14",
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-4",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Grønn",
+            "da": "Grøn",
+            "sv": "Grön",
+            "en": "Green",
+            "de": "Grün"
+          },
+          "farger": [
+            "#5f8f6d"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1955,
+              "til": 1967
+            }
+          ],
+          "modeller": "18, 19, 19E, 21, 21A, 49E, 51, 51E, 2000",
+          "maskiner": {
+            "ider": [
+              "husqvarna-19e",
+              "husqvarna-automatic-21",
+              "husqvarna-2000"
+            ]
+          },
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-5",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Grå og svart",
+            "da": "Grå og sort",
+            "sv": "Grå och svart",
+            "en": "Grey and black",
+            "de": "Grau und schwarz"
+          },
+          "farger": [
+            "#9aa0a4",
+            "#23262b"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1960,
+              "til": 1962
+            }
+          ],
+          "modeller": "51A",
+          "maskiner": {
+            "ider": [
+              "husqvarna-51a"
+            ]
+          },
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-6",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Sølvgrå og grønn",
+            "da": "Sølvgrå og grøn",
+            "sv": "Silvergrå och grön",
+            "en": "Silver-grey and green",
+            "de": "Silbergrau und grün"
+          },
+          "farger": [
+            "#b9bfc2",
+            "#5f8f6d"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1961,
+              "til": 1966
+            }
+          ],
+          "modeller": "21E",
+          "maskiner": {
+            "ider": [
+              "husqvarna-automatic-21"
+            ]
+          },
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-7",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Gullfarget",
+            "da": "Guldfarvet",
+            "sv": "Guldfärgad",
+            "en": "Gold-coloured",
+            "de": "Goldfarben"
+          },
+          "farger": [
+            "#c4a04c"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1961,
+              "til": 1966
+            }
+          ],
+          "modeller": "2000 Colormatic",
+          "maskiner": {
+            "ider": [
+              "husqvarna-2000"
+            ]
+          },
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-8",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Kremhvit og brun",
+            "da": "Cremehvid og brun",
+            "sv": "Gräddvit och brun",
+            "en": "Cream and brown",
+            "de": "Cremeweiß und braun"
+          },
+          "farger": [
+            "#f3e9d0",
+            "#7a5639"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1965,
+              "til": 1965
+            }
+          ],
+          "modeller": "4531",
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-9",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Lysebrun",
+            "da": "Lysebrun",
+            "sv": "Ljusbrun",
+            "en": "Tan",
+            "de": "Hellbraun"
+          },
+          "farger": [
+            "#b8946a"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1966,
+              "til": 1973
+            }
+          ],
+          "modeller": "38",
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-10",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Hvit",
+            "da": "Hvid",
+            "sv": "Vit",
+            "en": "White",
+            "de": "Weiß"
+          },
+          "farger": [
+            "#fafafa"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1966,
+              "til": 1982
+            }
+          ],
+          "modeller": "1010–1060, 2000 (6010–6030), Combina, Practica II, 6170",
+          "maskiner": {
+            "ider": [
+              "husqvarna-1020",
+              "husqvarna-6030",
+              "husqvarna-combina-ii"
+            ]
+          },
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-11",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Gulbrun",
+            "da": "Gulbrun",
+            "sv": "Gulbrun",
+            "en": "Yellow-brown",
+            "de": "Gelbbraun"
+          },
+          "farger": [
+            "#b98f45"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1970,
+              "til": 1970
+            }
+          ],
+          "modeller": "Matic 250",
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-12",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Oransje",
+            "da": "Orange",
+            "sv": "Orange",
+            "en": "Orange",
+            "de": "Orange"
+          },
+          "farger": [
+            "#dd7a2f"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1972,
+              "til": 1982
+            }
+          ],
+          "modeller": "Vanessa 3310–3610",
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-13",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Hvit og brun",
+            "da": "Hvid og brun",
+            "sv": "Vit och brun",
+            "en": "White and brown",
+            "de": "Weiß und braun"
+          },
+          "farger": [
+            "#fafafa",
+            "#7a5639"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1973,
+              "til": 1983
+            }
+          ],
+          "modeller": "5430, 6430, Linnea",
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-husqvarna-14",
+          "spor": "husqvarna",
+          "tekst": {
+            "no": "Hvit og oransje",
+            "da": "Hvid og orange",
+            "sv": "Vit och orange",
+            "en": "White and orange",
+            "de": "Weiß und orange"
+          },
+          "farger": [
+            "#fafafa",
+            "#dd7a2f"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1973,
+              "til": 1982
+            }
+          ],
+          "modeller": "Compact",
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linje-elna-1",
+          "spor": "elna",
+          "tekst": {
+            "no": "Grønn",
+            "da": "Grøn",
+            "sv": "Grön",
+            "en": "Green",
+            "de": "Grün"
+          },
+          "farger": [
+            "#5f8f6d"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1940,
+              "til": 1952
+            }
+          ],
+          "modeller": "Elna 1",
+          "maskiner": {
+            "ider": [
+              "elna-1-grasshopper"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-1",
+            "needlebar-elna"
+          ]
+        },
+        {
+          "id": "linje-elna-2",
+          "spor": "elna",
+          "tekst": {
+            "no": "Mørkegrønn",
+            "da": "Mørkegrøn",
+            "sv": "Mörkgrön",
+            "en": "Dark green",
+            "de": "Dunkelgrün"
+          },
+          "farger": [
+            "#2f5a44"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1952,
+              "til": 1956
+            }
+          ],
+          "modeller": "Supermatic",
+          "maskiner": {
+            "ider": [
+              "elna-supermatic"
+            ]
+          },
+          "kilder": [
+            "ismacs-supermatic"
+          ]
+        },
+        {
+          "id": "linje-elna-3",
+          "spor": "elna",
+          "tekst": {
+            "no": "Lysegrønn",
+            "da": "Lysegrøn",
+            "sv": "Ljusgrön",
+            "en": "Light green",
+            "de": "Hellgrün"
+          },
+          "farger": [
+            "#a9c9ac"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1952,
+              "til": 1958
+            }
+          ],
+          "modeller": "Transforma, Zig-Zag, Supermatic",
+          "maskiner": {
+            "ider": [
+              "elna-transforma",
+              "elna-zig-zag",
+              "elna-supermatic"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-ss",
+            "ismacs-elna-zz",
+            "ismacs-supermatic"
+          ]
+        },
+        {
+          "id": "linje-elna-4",
+          "spor": "elna",
+          "tekst": {
+            "no": "Beige og brun",
+            "da": "Beige og brun",
+            "sv": "Beige och brun",
+            "en": "Beige and brown",
+            "de": "Beige und braun"
+          },
+          "farger": [
+            "#d9c7a3",
+            "#7a5639"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1958,
+              "til": 1963
+            }
+          ],
+          "modeller": "Transforma, Zig-Zag, Supermatic",
+          "maskiner": {
+            "ider": [
+              "elna-transforma",
+              "elna-zig-zag",
+              "elna-supermatic"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-ss",
+            "ismacs-elna-zz",
+            "ismacs-supermatic"
+          ]
+        },
+        {
+          "id": "linje-elna-5",
+          "spor": "elna",
+          "tekst": {
+            "no": "Lysegrå og mørkegrå",
+            "da": "Lysegrå og mørkegrå",
+            "sv": "Ljusgrå och mörkgrå",
+            "en": "Light grey and dark grey",
+            "de": "Hellgrau und dunkelgrau"
+          },
+          "farger": [
+            "#ccd0d2",
+            "#5f666b"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1963,
+              "til": 1964
+            }
+          ],
+          "modeller": "Zig-Zag, Supermatic",
+          "maskiner": {
+            "ider": [
+              "elna-zig-zag",
+              "elna-supermatic"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-zz",
+            "ismacs-supermatic"
+          ]
+        },
+        {
+          "id": "linje-elna-6",
+          "spor": "elna",
+          "tekst": {
+            "no": "Elfenbenshvit med lyseblå topp",
+            "da": "Elfenbenshvid med lyseblå top",
+            "sv": "Elfenbensvit med ljusblå topp",
+            "en": "Ivory with a light blue top",
+            "de": "Elfenbeinweiß mit hellblauem Oberteil"
+          },
+          "farger": [
+            "#a5c8e0",
+            "#f6f0df"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1964,
+              "til": 1977
+            }
+          ],
+          "modeller": "Star Supermatic, SU",
+          "maskiner": {
+            "ider": [
+              "elna-star"
+            ]
+          },
+          "kilder": [
+            "ismacs-supermatic"
+          ]
+        },
+        {
+          "id": "linje-elna-7",
+          "spor": "elna",
+          "tekst": {
+            "no": "Elfenbenshvit med grå topp",
+            "da": "Elfenbenshvid med grå top",
+            "sv": "Elfenbensvit med grå topp",
+            "en": "Ivory with a grey top",
+            "de": "Elfenbeinweiß mit grauem Oberteil"
+          },
+          "farger": [
+            "#9aa0a4",
+            "#f6f0df"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1964,
+              "til": 1977
+            }
+          ],
+          "modeller": "Star Zig-Zag, ZZ",
+          "maskiner": {
+            "ider": [
+              "elna-star"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-zz"
+          ]
+        },
+        {
+          "id": "linje-elna-8",
+          "spor": "elna",
+          "tekst": {
+            "no": "Elfenbenshvit med lysegrønn topp",
+            "da": "Elfenbenshvid med lysegrøn top",
+            "sv": "Elfenbensvit med ljusgrön topp",
+            "en": "Ivory with a light green top",
+            "de": "Elfenbeinweiß mit hellgrünem Oberteil"
+          },
+          "farger": [
+            "#a9c9ac",
+            "#f6f0df"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1964,
+              "til": 1978
+            }
+          ],
+          "modeller": "Star Automatic, ST",
+          "maskiner": {
+            "ider": [
+              "elna-automatic"
+            ]
+          },
+          "kilder": [
+            "needlebar-elna"
+          ]
+        },
+        {
+          "id": "linje-elna-9",
+          "spor": "elna",
+          "tekst": {
+            "no": "Elfenbenshvit med rosa topp",
+            "da": "Elfenbenshvid med lyserød top",
+            "sv": "Elfenbensvit med rosa topp",
+            "en": "Ivory with a pink top",
+            "de": "Elfenbeinweiß mit rosafarbenem Oberteil"
+          },
+          "farger": [
+            "#e2a5b0",
+            "#f6f0df"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1970,
+              "til": 1977
+            }
+          ],
+          "modeller": "Special, SP",
+          "maskiner": {
+            "ider": [
+              "elna-special"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-special"
+          ]
+        },
+        {
+          "id": "linje-elna-10",
+          "spor": "elna",
+          "tekst": {
+            "no": "Elfenbenshvit med okergul topp",
+            "da": "Elfenbenshvid med okkergul top",
+            "sv": "Elfenbensvit med ockragul topp",
+            "en": "Ivory with a ochre top",
+            "de": "Elfenbeinweiß mit ockergelbem Oberteil"
+          },
+          "farger": [
+            "#c99a3a",
+            "#f6f0df"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1971,
+              "til": 1978
+            }
+          ],
+          "modeller": "TSP",
+          "kilder": [
+            "needlebar-elna"
+          ]
+        },
+        {
+          "id": "linje-pfaff-1",
+          "spor": "pfaff",
+          "tekst": {
+            "no": "Svart",
+            "da": "Sort",
+            "sv": "Svart",
+            "en": "Black",
+            "de": "Schwarz"
+          },
+          "farger": [
+            "#23262b"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1936,
+              "til": 1956
+            }
+          ],
+          "modeller": "30, 31, M18",
+          "maskiner": {
+            "ider": [
+              "pfaff-30",
+              "pfaff-31"
+            ]
+          },
+          "kilder": [
+            "heltborg-pfaff"
+          ]
+        },
+        {
+          "id": "linje-pfaff-2",
+          "spor": "pfaff",
+          "tekst": {
+            "no": "Svart",
+            "da": "Sort",
+            "sv": "Svart",
+            "en": "Black",
+            "de": "Schwarz"
+          },
+          "farger": [
+            "#23262b"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1948,
+              "til": 1948
+            },
+            {
+              "fra": 1950,
+              "til": 1950
+            }
+          ],
+          "modeller": "30, 138",
+          "maskiner": {
+            "ider": [
+              "pfaff-30",
+              "pfaff-138"
+            ]
+          },
+          "kilder": [
+            "museum-pfaff-30-1948",
+            "museum-pfaff-138"
+          ]
+        },
+        {
+          "id": "linje-pfaff-3",
+          "spor": "pfaff",
+          "tekst": {
+            "no": "Gråbrun",
+            "da": "Gråbrun",
+            "sv": "Gråbrun",
+            "en": "Grey-brown",
+            "de": "Graubraun"
+          },
+          "farger": [
+            "#8a7d6c"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1948,
+              "til": 1958
+            }
+          ],
+          "modeller": "15, 31",
+          "maskiner": {
+            "ider": [
+              "pfaff-31"
+            ]
+          },
+          "kilder": [
+            "heltborg-pfaff"
+          ]
+        },
+        {
+          "id": "linje-pfaff-4",
+          "spor": "pfaff",
+          "tekst": {
+            "no": "Beige",
+            "da": "Beige",
+            "sv": "Beige",
+            "en": "Beige",
+            "de": "Beige"
+          },
+          "farger": [
+            "#d9c7a3"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1958,
+              "til": 1958,
+              "ca_fra": true,
+              "ca_til": true
+            }
+          ],
+          "modeller": "332",
+          "maskiner": {
+            "ider": [
+              "pfaff-332"
+            ]
+          },
+          "kilder": [
+            "museum-pfaff-332"
+          ]
+        },
+        {
+          "id": "linje-pfaff-5",
+          "spor": "pfaff",
+          "tekst": {
+            "no": "Lysegrå og svart",
+            "da": "Lysegrå og sort",
+            "sv": "Ljusgrå och svart",
+            "en": "Light grey and black",
+            "de": "Hellgrau und schwarz"
+          },
+          "farger": [
+            "#ccd0d2",
+            "#23262b"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1961,
+              "til": 1961,
+              "ca_fra": true,
+              "ca_til": true
+            }
+          ],
+          "modeller": "6",
+          "kilder": [
+            "heltborg-pfaff"
+          ]
+        },
+        {
+          "id": "linje-pfaff-6",
+          "spor": "pfaff",
+          "tekst": {
+            "no": "Grå",
+            "da": "Grå",
+            "sv": "Grå",
+            "en": "Grey",
+            "de": "Grau"
+          },
+          "farger": [
+            "#9aa0a4"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1961,
+              "til": 1962,
+              "ca_fra": true,
+              "ca_til": true
+            },
+            {
+              "fra": 1975,
+              "til": 1975,
+              "ca_fra": true,
+              "ca_til": true
+            },
+            {
+              "fra": 1985,
+              "til": 1985,
+              "ca_fra": true,
+              "ca_til": true
+            }
+          ],
+          "modeller": "360, 362, 284, 285, 1212, 1222 E",
+          "maskiner": {
+            "ider": [
+              "pfaff-360",
+              "pfaff-362",
+              "pfaff-285-297",
+              "pfaff-1212",
+              "pfaff-1222"
+            ]
+          },
+          "kilder": [
+            "heltborg-pfaff"
+          ]
+        },
+        {
+          "id": "linje-pfaff-7",
+          "spor": "pfaff",
+          "tekst": {
+            "no": "Beige",
+            "da": "Beige",
+            "sv": "Beige",
+            "en": "Beige",
+            "de": "Beige"
+          },
+          "farger": [
+            "#d9c7a3"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1965,
+              "til": 1965,
+              "ca_fra": true,
+              "ca_til": true
+            },
+            {
+              "fra": 1970,
+              "til": 1970,
+              "ca_fra": true,
+              "ca_til": true
+            }
+          ],
+          "modeller": "Hobbymatic 917, 807",
+          "kilder": [
+            "heltborg-pfaff"
+          ]
+        },
+        {
+          "id": "linje-pfaff-8",
+          "spor": "pfaff",
+          "tekst": {
+            "no": "Hvit",
+            "da": "Hvid",
+            "sv": "Vit",
+            "en": "White",
+            "de": "Weiß"
+          },
+          "farger": [
+            "#fafafa"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1970,
+              "til": 1970,
+              "ca_fra": true,
+              "ca_til": true
+            },
+            {
+              "fra": 1980,
+              "til": 1980,
+              "ca_fra": true,
+              "ca_til": true
+            }
+          ],
+          "modeller": "807, 1197",
+          "kilder": [
+            "heltborg-pfaff"
+          ]
+        },
+        {
+          "id": "linje-pfaff-9",
+          "spor": "pfaff",
+          "tekst": {
+            "no": "Brun",
+            "da": "Brun",
+            "sv": "Brun",
+            "en": "Brown",
+            "de": "Braun"
+          },
+          "farger": [
+            "#7a5639"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1980,
+              "til": 1980,
+              "ca_fra": true,
+              "ca_til": true
+            },
+            {
+              "fra": 1985,
+              "til": 1985,
+              "ca_fra": true,
+              "ca_til": true
+            }
+          ],
+          "modeller": "Tiptronic 1029, Creative 1471",
+          "kilder": [
+            "heltborg-pfaff"
+          ]
+        },
+        {
+          "id": "linje-necchi-1",
+          "spor": "necchi",
+          "tekst": {
+            "no": "Svart eller grønn",
+            "da": "Sort eller grøn",
+            "sv": "Svart eller grön",
+            "en": "Black or green",
+            "de": "Schwarz oder grün"
+          },
+          "farger": [
+            "#23262b",
+            "#5f8f6d"
+          ],
+          "monster": "enten",
+          "perioder": [
+            {
+              "fra": 1948,
+              "til": 1953
+            }
+          ],
+          "modeller": "BU, BU Nova",
+          "maskiner": {
+            "ider": [
+              "necchi-bu"
+            ]
+          },
+          "kilder": [
+            "masinskikutak-necchi-datering"
+          ]
+        },
+        {
+          "id": "linje-necchi-2",
+          "spor": "necchi",
+          "tekst": {
+            "no": "Olivengrønn",
+            "da": "Olivengrøn",
+            "sv": "Olivgrön",
+            "en": "Olive green",
+            "de": "Olivgrün"
+          },
+          "farger": [
+            "#7d8450"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1952,
+              "til": 1956
+            }
+          ],
+          "modeller": "BU Mira",
+          "kilder": [
+            "masinskikutak-necchi-datering"
+          ]
+        },
+        {
+          "id": "linje-necchi-3",
+          "spor": "necchi",
+          "tekst": {
+            "no": "Rosa og kremhvit",
+            "da": "Lyserød og cremehvid",
+            "sv": "Rosa och gräddvit",
+            "en": "Pink and cream",
+            "de": "Rosa und cremeweiß"
+          },
+          "farger": [
+            "#e2a5b0",
+            "#f3e9d0"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1954,
+              "til": 1971
+            }
+          ],
+          "modeller": "515 Lelia, 532",
+          "kilder": [
+            "masinskikutak-necchi-datering"
+          ]
+        },
+        {
+          "id": "linje-necchi-4",
+          "spor": "necchi",
+          "tekst": {
+            "no": "Grå",
+            "da": "Grå",
+            "sv": "Grå",
+            "en": "Grey",
+            "de": "Grau"
+          },
+          "farger": [
+            "#9aa0a4"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1955,
+              "til": 1962
+            }
+          ],
+          "modeller": "BF Supernova, BU Supernova",
+          "maskiner": {
+            "ider": [
+              "necchi-supernova"
+            ]
+          },
+          "kilder": [
+            "masinskikutak-necchi-datering"
+          ]
+        },
+        {
+          "id": "linje-necchi-5",
+          "spor": "necchi",
+          "tekst": {
+            "no": "Grå eller rosa",
+            "da": "Grå eller lyserød",
+            "sv": "Grå eller rosa",
+            "en": "Grey or pink",
+            "de": "Grau oder rosa"
+          },
+          "farger": [
+            "#9aa0a4",
+            "#e2a5b0"
+          ],
+          "monster": "enten",
+          "perioder": [
+            {
+              "fra": 1957,
+              "til": 1961
+            }
+          ],
+          "modeller": "514 Nora",
+          "kilder": [
+            "masinskikutak-necchi-datering"
+          ]
+        },
+        {
+          "id": "linje-necchi-6",
+          "spor": "necchi",
+          "tekst": {
+            "no": "Lavendelfarget",
+            "da": "Lavendelfarvet",
+            "sv": "Lavendelfärgad",
+            "en": "Lavender",
+            "de": "Lavendelfarben"
+          },
+          "farger": [
+            "#b4a7cf"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1961,
+              "til": 1971
+            }
+          ],
+          "modeller": "534 Supernova Julia",
+          "kilder": [
+            "masinskikutak-necchi-datering"
+          ]
+        },
+        {
+          "id": "linje-necchi-7",
+          "spor": "necchi",
+          "tekst": {
+            "no": "Hvit",
+            "da": "Hvid",
+            "sv": "Vit",
+            "en": "White",
+            "de": "Weiß"
+          },
+          "farger": [
+            "#fafafa"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1962,
+              "til": 1971
+            }
+          ],
+          "modeller": "544 Lydia",
+          "maskiner": {
+            "ider": [
+              "necchi-lydia-544"
+            ]
+          },
+          "kilder": [
+            "masinskikutak-necchi-datering"
+          ]
+        },
+        {
+          "id": "linje-necchi-8",
+          "spor": "necchi",
+          "tekst": {
+            "no": "Kremhvit og grønn",
+            "da": "Cremehvid og grøn",
+            "sv": "Gräddvit och grön",
+            "en": "Cream and green",
+            "de": "Cremeweiß und grün"
+          },
+          "farger": [
+            "#f3e9d0",
+            "#5f8f6d"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1963,
+              "til": 1971
+            }
+          ],
+          "modeller": "512",
+          "kilder": [
+            "masinskikutak-necchi-datering"
+          ]
+        },
+        {
+          "id": "linje-necchi-9",
+          "spor": "necchi",
+          "tekst": {
+            "no": "Kremhvit og beige",
+            "da": "Cremehvid og beige",
+            "sv": "Gräddvit och beige",
+            "en": "Cream and beige",
+            "de": "Cremeweiß und beige"
+          },
+          "farger": [
+            "#f3e9d0",
+            "#d9c7a3"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1963,
+              "til": 1971
+            }
+          ],
+          "modeller": "554",
+          "kilder": [
+            "masinskikutak-necchi-datering"
+          ]
+        },
+        {
+          "id": "linje-necchi-10",
+          "spor": "necchi",
+          "tekst": {
+            "no": "Rosa",
+            "da": "Lyserød",
+            "sv": "Rosa",
+            "en": "Pink",
+            "de": "Rosa"
+          },
+          "farger": [
+            "#e2a5b0"
+          ],
+          "monster": "hel",
+          "perioder": [
+            {
+              "fra": 1963,
+              "til": 1971
+            }
+          ],
+          "modeller": "523, 530 Mirella",
+          "kilder": [
+            "masinskikutak-necchi-datering"
+          ]
+        },
+        {
+          "id": "linje-bernina-1",
+          "spor": "bernina",
+          "tekst": {
+            "no": "Hvit og lysegrønn",
+            "da": "Hvid og lysegrøn",
+            "sv": "Vit och ljusgrön",
+            "en": "White and light green",
+            "de": "Weiß und hellgrün"
+          },
+          "farger": [
+            "#fafafa",
+            "#a9c9ac"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1954,
+              "til": 1963
+            }
+          ],
+          "modeller": "530 Record",
+          "modellaar": true,
+          "maskiner": {
+            "ider": [
+              "bernina-530"
+            ]
+          },
+          "kilder": [
+            "tightacres-bernina-530",
+            "fiddlebase-bernina"
+          ]
+        },
+        {
+          "id": "linje-morse-1",
+          "spor": "morse",
+          "tekst": {
+            "no": "Blå og kremhvit",
+            "da": "Blå og cremehvid",
+            "sv": "Blå och gräddvit",
+            "en": "Blue and cream",
+            "de": "Blau und cremeweiß"
+          },
+          "farger": [
+            "#5b8fb5",
+            "#f3e9d0"
+          ],
+          "monster": "todelt",
+          "perioder": [
+            {
+              "fra": 1960,
+              "til": 1964,
+              "ca_fra": true,
+              "ca_til": true
+            }
+          ],
+          "modeller": "Fotomatic 4300, 4400",
+          "maskiner": {
+            "ider": [
+              "morse-4300",
+              "morse-4400"
+            ]
+          },
+          "kilder": [
+            "tightacres-morse"
+          ]
+        },
+        {
+          "id": "linjen-svart",
+          "tittel": {
+            "no": "Svart varte lenge",
+            "da": "Sort holdt længe",
+            "sv": "Svart höll länge",
+            "en": "Black lasted a long time",
+            "de": "Schwarz hielt sich lange"
+          },
+          "tekst": {
+            "no": "Elna var grønn allerede i 1940. Singer laget likevel den svarte 221K til sent på 1960-tallet. Svart betyr altså ikke alltid at maskinen er svært gammel.",
+            "da": "Elna var grøn allerede i 1940. Singer lavede alligevel den sorte 221K til sidst i 1960'erne. Sort betyder altså ikke altid, at maskinen er meget gammel.",
+            "sv": "Elna var grön redan 1940. Singer tillverkade ändå den svarta 221K till slutet av 1960-talet. Svart betyder alltså inte alltid att maskinen är mycket gammal.",
+            "en": "The Elna was green as early as 1940. Singer still made the black 221K until the late 1960s. So black does not always mean that a machine is very old.",
+            "de": "Die Elna war schon 1940 grün. Singer baute die schwarze 221K trotzdem bis Ende der 1960er Jahre. Schwarz heißt also nicht immer, dass eine Maschine sehr alt ist."
+          },
+          "maskiner": {
+            "ider": [
+              "elna-1-grasshopper",
+              "singer-221-222"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-1",
+            "ssi-221"
+          ]
+        },
+        {
+          "id": "linjen-gronn",
+          "tittel": {
+            "no": "Grønt kom og gikk til ulik tid",
+            "da": "Grønt kom og gik på forskellige tidspunkter",
+            "sv": "Grönt kom och gick vid olika tid",
+            "en": "Green came and went at different times",
+            "de": "Grün kam und ging zu verschiedenen Zeiten"
+          },
+          "tekst": {
+            "no": "Elna gikk bort fra grønt i 1958. Husqvarna laget grønne maskiner til 1967.",
+            "da": "Elna gik væk fra grønt i 1958. Husqvarna lavede grønne maskiner til 1967.",
+            "sv": "Elna lämnade det gröna 1958. Husqvarna tillverkade gröna maskiner till 1967.",
+            "en": "Elna moved away from green in 1958. Husqvarna made green machines until 1967.",
+            "de": "Elna gab das Grün 1958 auf. Husqvarna baute bis 1967 grüne Maschinen."
+          },
+          "maskiner": {
+            "ider": [
+              "elna-transforma",
+              "husqvarna-automatic-21"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-ss",
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "linjen-1958",
+          "tittel": {
+            "no": "1958: beige og brunt",
+            "da": "1958: beige og brunt",
+            "sv": "1958: beige och brunt",
+            "en": "1958: beige and brown",
+            "de": "1958: Beige und Braun"
+          },
+          "tekst": {
+            "no": "Beige og brune toner kom hos både Elna og Singer i 1958. Vi har ikke funnet at det ene firmaet fulgte det andre.",
+            "da": "Beige og brune toner kom hos både Elna og Singer i 1958. Vi har ikke fundet, at det ene firma fulgte det andet.",
+            "sv": "Beige och bruna toner kom hos både Elna och Singer 1958. Vi har inte hittat något som visar att det ena företaget följde det andra.",
+            "en": "Beige and brown shades arrived at both Elna and Singer in 1958. We have found nothing showing that one company followed the other.",
+            "de": "Beige und braune Töne kamen 1958 sowohl bei Elna als auch bei Singer. Wir haben nichts gefunden, das zeigt, dass die eine Firma der anderen folgte."
+          },
+          "maskiner": {
+            "ider": [
+              "elna-transforma",
+              "singer-185k",
+              "singer-401"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-ss",
+            "ssi-185",
+            "ismacs-singer-400"
+          ]
+        },
+        {
+          "id": "linjen-hvit",
+          "tittel": {
+            "no": "Hvitt på 1960-tallet",
+            "da": "Hvidt i 1960'erne",
+            "sv": "Vitt på 1960-talet",
+            "en": "White in the 1960s",
+            "de": "Weiß in den 1960er Jahren"
+          },
+          "tekst": {
+            "no": "Hvite maskiner kom hos Elna i 1964, hos Husqvarna i 1966 og i Singers 400-serie i 1969. Hvitt kom altså hos alle tre på fem år.",
+            "da": "Hvide maskiner kom hos Elna i 1964, hos Husqvarna i 1966 og i Singers 400-serie i 1969. Hvidt kom altså hos alle tre på fem år.",
+            "sv": "Vita maskiner kom hos Elna 1964, hos Husqvarna 1966 och i Singers 400-serie 1969. Vitt kom alltså hos alla tre inom fem år.",
+            "en": "White machines arrived at Elna in 1964, at Husqvarna in 1966 and in Singer's 400 series in 1969. So white reached all three within five years.",
+            "de": "Weiße Maschinen kamen bei Elna 1964, bei Husqvarna 1966 und in Singers 400er-Serie 1969. Weiß kam also bei allen dreien innerhalb von fünf Jahren."
+          },
+          "maskiner": {
+            "ider": [
+              "elna-star",
+              "husqvarna-6030"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-zz",
+            "heltborg-husqvarna",
+            "ismacs-singer-400"
+          ]
+        },
+        {
+          "id": "linjen-70",
+          "tittel": {
+            "no": "Sterkere farger omkring 1970",
+            "da": "Stærkere farver omkring 1970",
+            "sv": "Starkare färger omkring 1970",
+            "en": "Stronger colours around 1970",
+            "de": "Kräftigere Farben um 1970"
+          },
+          "tekst": {
+            "no": "Elna Special fikk rosa topp i 1970, og Husqvarna Vanessa kom i oransje i 1972. Samtidig laget begge firmaene fortsatt hvite maskiner.",
+            "da": "Elna Special fik lyserød top i 1970, og Husqvarna Vanessa kom i orange i 1972. Samtidig lavede begge firmaer stadig hvide maskiner.",
+            "sv": "Elna Special fick rosa topp 1970, och Husqvarna Vanessa kom i orange 1972. Samtidigt tillverkade båda företagen fortfarande vita maskiner.",
+            "en": "The Elna Special got a pink top in 1970, and the Husqvarna Vanessa came in orange in 1972. Both companies still made white machines at the same time.",
+            "de": "Die Elna Special bekam 1970 ein rosafarbenes Oberteil, und die Husqvarna Vanessa kam 1972 in Orange. Gleichzeitig bauten beide Firmen weiterhin weiße Maschinen."
+          },
+          "maskiner": {
+            "ider": [
+              "elna-special"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-special",
+            "ismacs-elna-zz",
+            "heltborg-husqvarna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fargeskifte",
+      "tittel": {
+        "no": "Hvorfor skiftet maskinene farge?",
+        "da": "Hvorfor skiftede maskinerne farve?",
+        "sv": "Varför bytte maskinerna färg?",
+        "en": "Why did the machines change colour?",
+        "de": "Warum wechselten die Maschinen die Farbe?"
+      },
+      "avsnitt": [
+        {
+          "id": "farge-elna",
+          "tittel": {
+            "no": "Elna gikk fra grønt til beige",
+            "da": "Elna gik fra grøn til beige",
+            "sv": "Elna gick från grönt till beige",
+            "en": "Elna went from green to beige",
+            "de": "Elna wechselte von Grün zu Beige"
+          },
+          "tekst": {
+            "no": "Fargene skiftet ikke i samme rekkefølge hos alle. Elna Transforma var lysegrønn til 1958 og beige etterpå. Vi har ikke funnet at noe symaskinfirma selv forklarer hvorfor det valgte grønt eller brunt.",
+            "da": "Farverne skiftede ikke i samme rækkefølge hos alle. Elna Transforma var lysegrøn til 1958 og beige bagefter. Vi har ikke fundet, at noget symaskinefirma selv forklarer, hvorfor det valgte grønt eller brunt.",
+            "sv": "Färgerna bytte inte i samma ordning hos alla. Elna Transforma var ljusgrön till 1958 och beige därefter. Vi har inte hittat något symaskinsföretag som självt förklarar varför det valde grönt eller brunt.",
+            "en": "The colours did not change in the same order everywhere. The Elna Transforma was light green until 1958 and beige afterwards. We have not found any sewing machine company explaining for itself why it chose green or brown.",
+            "de": "Die Farben wechselten nicht überall in derselben Reihenfolge. Die Elna Transforma war bis 1958 hellgrün und danach beige. Wir haben keine Nähmaschinenfirma gefunden, die selbst erklärt, warum sie Grün oder Braun wählte."
+          },
+          "maskiner": {
+            "ider": [
+              "elna-transforma"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-ss"
+          ]
+        },
+        {
+          "id": "farge-husqvarna",
+          "tittel": {
+            "no": "Svart og grønn Husqvarna",
+            "da": "Sort og grøn Husqvarna",
+            "sv": "Svart och grön Husqvarna",
+            "en": "Black and green Husqvarna",
+            "de": "Schwarze und grüne Husqvarna"
+          },
+          "tekst": {
+            "no": "Husqvarna 12 CB-N finnes i svart, i mørkegrønn hammerlakk og i blank grønn.",
+            "da": "Husqvarna 12 CB-N findes i sort, i mørkegrøn hammerlak og i blank grøn.",
+            "sv": "Husqvarna 12 CB-N finns i svart, i mörkgrön hammarlack och i blank grön.",
+            "en": "The Husqvarna 12 CB-N exists in black, in dark green hammered finish and in glossy green.",
+            "de": "Die Husqvarna 12 CB-N gibt es in Schwarz, in dunkelgrünem Hammerschlaglack und in glänzendem Grün."
+          },
+          "maskiner": {
+            "ider": [
+              "husqvarna-12-cbn"
+            ]
+          },
+          "kilder": [
+            "heltborg-husqvarna"
+          ]
+        },
+        {
+          "id": "farge-brun",
+          "tittel": {
+            "no": "Fra brunt til grønt?",
+            "da": "Fra brunt til grønt?",
+            "sv": "Från brunt till grönt?",
+            "en": "From brown to green?",
+            "de": "Von Braun zu Grün?"
+          },
+          "tekst": {
+            "no": "En svensk blogg skriver at Husqvarna hadde maskiner i svart eller brun lakk fra 1920 til 1940, og i metallisk grønt på 1950-tallet. Bloggen forklarer ikke hvorfor.",
+            "da": "En svensk blog skriver, at Husqvarna havde maskiner i sort eller brun lak fra 1920 til 1940 og i metallisk grønt i 1950'erne. Bloggen forklarer ikke hvorfor.",
+            "sv": "En svensk blogg skriver att Husqvarna hade maskiner i svart eller brun lack från 1920 till 1940, och i metallisk grönt på 1950-talet. Bloggen förklarar inte varför.",
+            "en": "A Swedish blog says Husqvarna had machines in black or brown lacquer from 1920 to 1940, and in metallic green in the 1950s. It does not explain why.",
+            "de": "Ein schwedischer Blog schreibt, dass Husqvarna von 1920 bis 1940 Maschinen in schwarzem oder braunem Lack hatte und in den 1950er Jahren in Metallicgrün. Warum, erklärt er nicht."
+          },
+          "kilder": [
+            "synvinkeln-husqvarna"
+          ]
+        },
+        {
+          "id": "farge-185",
+          "tittel": {
+            "no": "Samme modell, to farger",
+            "da": "Samme model, to farver",
+            "sv": "Samma modell, två färger",
+            "en": "Same model, two colours",
+            "de": "Ein Modell, zwei Farben"
+          },
+          "tekst": {
+            "no": "Singer 185 var grønn når den kom fra USA eller Canada, og lysebrun og brun når den kom fra Skottland. Her viser fargen hvor maskinen ble laget, ikke hvor gammel den er.",
+            "da": "Singer 185 var grøn, når den kom fra USA eller Canada, og lysebrun og brun, når den kom fra Skotland. Her viser farven, hvor maskinen blev lavet, ikke hvor gammel den er.",
+            "sv": "Singer 185 var grön när den kom från USA eller Kanada, och ljusbrun och brun när den kom från Skottland. Här visar färgen var maskinen gjordes, inte hur gammal den är.",
+            "en": "The Singer 185 was green when it came from the USA or Canada, and tan and brown when it came from Scotland. Here the colour shows where the machine was made, not how old it is.",
+            "de": "Die Singer 185 war grün, wenn sie aus den USA oder Kanada kam, und hellbraun und braun, wenn sie aus Schottland kam. Hier zeigt die Farbe, wo die Maschine gebaut wurde, nicht wie alt sie ist."
+          },
+          "maskiner": {
+            "ider": [
+              "singer-185k"
+            ]
+          },
+          "kilder": [
+            "ssi-185"
+          ]
+        },
+        {
+          "id": "farge-moderne",
+          "tittel": {
+            "no": "Farger som virket moderne",
+            "da": "Farver, der virkede moderne",
+            "sv": "Färger som kändes moderna",
+            "en": "Colours that felt modern",
+            "de": "Farben, die modern wirkten"
+          },
+          "tekst": {
+            "no": "Da Singer 301 ble annonsert i USA i 1952, viste annonsene en beige maskin uten pynt. Ifølge en side laget av samlere skulle det lede kjøperne bort fra de gammeldagse svarte maskinene.",
+            "da": "Da Singer 301 blev annonceret i USA i 1952, viste annoncerne en beige maskine uden pynt. Ifølge en side lavet af samlere skulle det lede køberne væk fra de gammeldags sorte maskiner.",
+            "sv": "När Singer 301 annonserades i USA 1952 visade annonserna en beige maskin utan dekor. Enligt en sida gjord av samlare skulle det locka köparna bort från de gammaldags svarta maskinerna.",
+            "en": "When the Singer 301 was advertised in the USA in 1952, the advertisements showed a beige machine without decoration. According to a collectors' site this was meant to draw buyers away from the old-fashioned black machines.",
+            "de": "Als die Singer 301 1952 in den USA beworben wurde, zeigten die Anzeigen eine beige Maschine ohne Verzierung. Laut einer Seite von Sammlern sollte das die Käufer von den altmodischen schwarzen Maschinen weglocken."
+          },
+          "maskiner": {
+            "ider": [
+              "singer-301"
+            ]
+          },
+          "kilder": [
+            "singer301-om"
+          ]
+        },
+        {
+          "id": "farge-oyne",
+          "tittel": {
+            "no": "Mindre gjenskinn",
+            "da": "Mindre genskin",
+            "sv": "Mindre reflexer",
+            "en": "Less glare",
+            "de": "Weniger Spiegelung"
+          },
+          "tekst": {
+            "no": "Blank, svart lakk kan gi gjenskinn. Sent på 1920-tallet kom det amerikanske firmaet White med en matt, rynket lakk. Den skulle være mildere for øynene til den som sydde. Det gjaldt overflaten, ikke fargen grønn.",
+            "da": "Blank, sort lak kan give genskin. Sidst i 1920'erne kom det amerikanske firma White med en mat, rynket lak. Den skulle være mildere for øjnene hos den, der syede. Det gjaldt overfladen, ikke farven grøn.",
+            "sv": "Blank svart lack kan ge reflexer. I slutet av 1920-talet kom det amerikanska företaget White med en matt, skrynklig lack. Den skulle vara skonsammare för ögonen på den som sydde. Det gällde ytan, inte färgen grön.",
+            "en": "Shiny black lacquer can cause glare. In the late 1920s the American company White brought out a matt, wrinkled finish. It was meant to be easier on the eyes of the person sewing. That was about the surface, not the colour green.",
+            "de": "Glänzend schwarzer Lack kann spiegeln. Ende der 1920er Jahre brachte die amerikanische Firma White einen matten Kräusellack heraus. Er sollte die Augen der nähenden Person schonen. Dabei ging es um die Oberfläche, nicht um die Farbe Grün."
+          },
+          "kilder": [
+            "ismacs-white-historie"
+          ]
+        },
+        {
+          "id": "farge-verksted",
+          "tittel": {
+            "no": "Grønt i verkstedene",
+            "da": "Grønt på værkstederne",
+            "sv": "Grönt i verkstäderna",
+            "en": "Green in the workshops",
+            "de": "Grün in den Werkstätten"
+          },
+          "tekst": {
+            "no": "Mange dreiebenker og fresemaskiner fra 1950- til 1970-tallet var grønne. Det forklares ofte med at grønt er rolig for øynene og skjuler smuss. Kanskje påvirket det symaskinene også, men det har vi ikke funnet dokumentert.",
+            "da": "Mange drejebænke og fræsemaskiner fra 1950'erne til 1970'erne var grønne. Det forklares ofte med, at grønt er roligt for øjnene og skjuler snavs. Måske påvirkede det også symaskinerne, men det har vi ikke fundet dokumenteret.",
+            "sv": "Många svarvar och fräsmaskiner från 1950- till 1970-talet var gröna. Det förklaras ofta med att grönt är vilsamt för ögonen och döljer smuts. Kanske påverkade det symaskinerna också, men det har vi inte hittat belagt.",
+            "en": "Many lathes and milling machines from the 1950s to the 1970s were green. The usual explanation is that green is restful for the eyes and hides dirt. It may have influenced sewing machines too, but we have not found that documented.",
+            "de": "Viele Dreh- und Fräsmaschinen der 1950er bis 1970er Jahre waren grün. Oft heißt es, Grün sei angenehm für die Augen und verberge Schmutz. Vielleicht beeinflusste das auch die Nähmaschinen, belegt gefunden haben wir das nicht."
+          },
+          "kilder": [
+            "surplex-gronne-maskiner"
+          ]
+        },
+        {
+          "id": "farge-gjetning",
+          "tittel": {
+            "no": "Hvorfor var den første Elna grønn?",
+            "da": "Hvorfor var den første Elna grøn?",
+            "sv": "Varför var den första Elna grön?",
+            "en": "Why was the first Elna green?",
+            "de": "Warum war die erste Elna grün?"
+          },
+          "tekst": {
+            "no": "En eier gjetter på tre grunner: Grønt hviler øynene, grønn maling var billig, eller folk var lei av svarte maskiner. Eieren skriver selv at den virkelige grunnen er ukjent.",
+            "da": "En ejer gætter på tre grunde: Grønt hviler øjnene, grøn maling var billig, eller folk var trætte af sorte maskiner. Ejeren skriver selv, at den virkelige grund er ukendt.",
+            "sv": "En ägare gissar på tre skäl: Grönt vilar ögonen, grön färg var billig, eller folk var trötta på svarta maskiner. Ägaren skriver själv att det verkliga skälet är okänt.",
+            "en": "One owner guesses at three reasons: green rests the eyes, green paint was cheap, or people were tired of black machines. The owner says the real reason is unknown.",
+            "de": "Jemand mit einer solchen Elna vermutet drei Gründe: Grün schont die Augen, grüne Farbe war billig, oder die Leute hatten genug von schwarzen Maschinen. Der wahre Grund sei unbekannt, heißt es dort selbst."
+          },
+          "maskiner": {
+            "ider": [
+              "elna-1-grasshopper"
+            ]
+          },
+          "kilder": [
+            "elnagrasshopper-intro"
+          ]
+        },
+        {
+          "id": "farge-70",
+          "tittel": {
+            "no": "Brunt og oransje på 1970-tallet",
+            "da": "Brunt og orange i 1970'erne",
+            "sv": "Brunt och orange på 1970-talet",
+            "en": "Brown and orange in the 1970s",
+            "de": "Braun und Orange in den 1970ern"
+          },
+          "tekst": {
+            "no": "Brunt kom sterkt på 1970-tallet, sammen med hvitt og oransje. En svensk blogger beskriver en oransje Husqvarna med brune knapper som typisk for tiden.",
+            "da": "Brunt kom stærkt i 1970'erne sammen med hvidt og orange. En svensk blogger beskriver en orange Husqvarna med brune knapper som typisk for tiden.",
+            "sv": "Brunt kom starkt på 1970-talet, tillsammans med vitt och orange. En svensk bloggare beskriver en orange Husqvarna med bruna rattar som typisk för tiden.",
+            "en": "Brown came in strongly in the 1970s, together with white and orange. A Swedish blogger describes an orange Husqvarna with brown knobs as typical of the time.",
+            "de": "Braun kam in den 1970er Jahren stark auf, zusammen mit Weiß und Orange. In einem schwedischen Blog wird eine orange Husqvarna mit braunen Knöpfen als typisch für die Zeit beschrieben."
+          },
+          "kilder": [
+            "furst-symaskinens-verdener"
+          ]
+        }
+      ]
+    },
+    {
       "id": "formgivere",
       "tittel": {
         "no": "Formgiverne",
