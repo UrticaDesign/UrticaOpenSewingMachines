@@ -3,6 +3,7 @@
 
   python3 tools/usm.py kontroller            kontrollerer data mot skjema og prosjektregler
   python3 tools/usm.py redaktor              bygger dist/redaktor.html (privat, med redaktørkø)
+  python3 tools/usm.py utkast                bygger docs/index.html (åpent utkast uten avviste kilder og strømråd)
   python3 tools/usm.py offentlig             bygger dist/urtica-opensewingmachines.html (bare godkjent)
   python3 tools/usm.py avgjorelser FIL.json  fører avgjørelser fra redaktørkøen inn i data/kilder.json
   python3 tools/usm.py notater               skriver ett Markdown-notat per maskin til 40-modeller/
@@ -308,9 +309,24 @@ def bare_godkjent(d):
     return d
 
 
+def uten_stromraad(d):
+    """Returnerer en kopi uten rådene om strøm, til en fagperson har godkjent dem. Bare en henvisning til fagperson står igjen."""
+    d, u = copy.deepcopy(d), les("web/utkast.json")
+    d["sikkerhet"] = {"stoppregel": u["stoppregel"], "ansvar": u["ansvar"], "asbest": d["sikkerhet"]["asbest"]}
+    d["sjekkliste"] = {"sporsmal": [], "grader": []}
+    for m in d["maskiner"]:
+        m["belegg"].pop("spenning", None)
+        m.update(copy.deepcopy(FELT["spenning"]))
+    return d
+
+
 def html(d, utgave, csp=True):
     mal, css, js = (ROT / "web/mal.html").read_text("utf-8"), (ROT / "web/stil.css").read_text("utf-8"), (ROT / "web/app.js").read_text("utf-8")
-    d = dict(d, ui=les("web/ui.json"), ord=les("web/ord.json"), salg=les("data/salg.json"), innsending=les("data/innsending.json"), utgave=utgave, bygd=datetime.date.today().isoformat(), versjon=(ROT / "VERSION").read_text().strip(),
+    ui = les("web/ui.json")
+    if utgave == "utkast":
+        ui.update(les("web/utkast.json")["ui"])
+        ui = {k: v for k, v in ui.items() if not re.match(r"(stopp_|trygg|r_|har_motor|salg_trygg|m_trygg)", k)}
+    d = dict(d, ui=ui, ord=les("web/ord.json"), salg=les("data/salg.json"), innsending=les("data/innsending.json"), utgave=utgave, bygd=datetime.date.today().isoformat(), versjon=(ROT / "VERSION").read_text().strip(),
              kontakt=les("data/publisering.json")["kontaktadresse"])
     # «<» kodes, så tekst i dataene aldri kan avslutte script-elementet.
     data = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
@@ -326,6 +342,17 @@ def redaktor():
     krev_gyldig(d)
     skriv("dist/redaktor.html", html(d, "redaktor"))
     print("Bygde dist/redaktor.html. Filen inneholder kilder som ikke er kontrollert. Ikke publiser den.")
+
+
+def utkast():
+    """Utkast som er åpent for alle. Har med kilder som ikke er sjekket, men aldri avviste, og ingen råd om strøm."""
+    d = last()
+    krev_gyldig(d)
+    if any(k["status"] == "rejected" for k in d["kilder"]):
+        raise Feil("Utkastet ble ikke bygd: data/kilder.json har avviste kilder. De skal bare ligge i den private listen.")
+    skriv("docs/index.html", html(uten_stromraad(d), "utkast"))
+    skriv("docs/.nojekyll", "")
+    print(f"Bygde docs/index.html med {len(d['maskiner'])} maskiner.")
 
 
 def offentlig():
@@ -451,7 +478,7 @@ def lenker():
 
 
 def main(arg):
-    kommandoer = {"kontroller": lambda: (krev_gyldig(last()), print("Alt er gyldig.")), "redaktor": redaktor, "offentlig": offentlig, "notater": notater, "nummer": nummer, "lenker": lenker}
+    kommandoer = {"kontroller": lambda: (krev_gyldig(last()), print("Alt er gyldig.")), "redaktor": redaktor, "utkast": utkast, "offentlig": offentlig, "notater": notater, "nummer": nummer, "lenker": lenker}
     try:
         if len(arg) == 2 and arg[0] == "avgjorelser":
             avgjorelser(arg[1])

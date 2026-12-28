@@ -1,0 +1,29 @@
+{
+  "ui": {
+    "varsel": ["Utkast. Rådene om strøm mangler, fordi ingen fagperson har godkjent dem ennå. Ikke alle kilder er kontrollert.", "Draft. The advice on electricity is left out, because no qualified person has approved it yet. Not all sources have been checked.", "Udkast. Rådene om strøm mangler, fordi ingen fagperson har godkendt dem endnu. Ikke alle kilder er kontrolleret.", "Utkast. Råden om el saknas, eftersom ingen fackman har godkänt dem ännu. Alla källor är inte kontrollerade."],
+    "tittel": ["Hvilken gammel symaskin har du?", "Which old sewing machine do you have?", "Hvilken gammel symaskine har du?", "Vilken gammal symaskin har du?"],
+    "b_bilder_u": ["Ikke skru opp maskinen. Pass på at personer, brev og adresser ikke er med på bildet.", "Do not open the machine up. Make sure no people, letters or addresses are in the picture.", "Skru ikke maskinen op. Pas på, at personer, breve og adresser ikke er med på billedet.", "Skruva inte isär maskinen. Se till att personer, brev och adresser inte är med på bilden."],
+    "ingress": ["Finn ut hvilken maskin du har, og hvilken nål og spole den trenger.", "Find out which machine you have, and which needle and bobbin it needs.", "Find ud af, hvilken maskine du har, og hvilken nål og spole den skal bruge.", "Ta reda på vilken maskin du har och vilken nål och spole den behöver."],
+    "stopp": ["Har maskinen motor, lys eller ledning?", "Does the machine have a motor, light or cord?", "Har maskinen motor, lys eller ledning?", "Har maskinen motor, lampa eller sladd?"],
+    "bekreft_i": ["Kilder merket ✓ Kontrollert er kontrollert av et menneske. De andre venter på kontroll, og opplysninger fra dem kan være feil.", "Sources marked ✓ Checked have been checked by a person. The others are waiting to be checked, and facts from them may be wrong.", "Kilder mærket ✓ Kontrolleret er kontrolleret af et menneske. De andre venter på kontrol, og oplysninger fra dem kan være forkerte.", "Källor märkta ✓ Kontrollerad har kontrollerats av en människa. De andra väntar på kontroll, och uppgifter från dem kan vara fel."],
+    "os_vurdert": ["{a} godkjent og {u} ikke sjekket av {n} kilder.", "{a} approved and {u} not checked, of {n} sources.", "{a} godkendt og {u} ikke tjekket af {n} kilder.", "{a} godkända och {u} ej kontrollerade av {n} källor."],
+    "om_ki_off": ["Tekster, oversettelser og kode er laget med støtte fra KI. Et menneske har kontrollert noen av kildene, men ikke alle. Oversettelsene er ikke kontrollert.", "Texts, translations and code were made with support from AI. A person has checked some of the sources, but not all. The translations have not been checked.", "Tekster, oversættelser og kode er lavet med støtte fra AI. Et menneske har kontrolleret nogle af kilderne, men ikke alle. Oversættelserne er ikke kontrolleret.", "Texter, översättningar och kod är gjorda med stöd av AI. En människa har kontrollerat några av källorna, men inte alla. Översättningarna har inte kontrollerats."],
+    "om_ingen_kontakt": ["Prosjektet har ingen kontaktadresse ennå.", "The project has no contact address yet.", "Projektet har ingen kontaktadresse endnu.", "Projektet har ingen kontaktadress ännu."],
+    "pedaler": ["Pedaler", "Pedals", "Pedaler", "Pedaler"],
+    "salg_raad": ["Be om bilde av merkeplaten og nålen.|Spør om maskinen går rundt når du dreier håndhjulet.|Spør om spole, spolehus og pedal følger med.", "Ask for a photo of the rating plate and the needle.|Ask whether the machine turns when you turn the handwheel.|Ask whether the bobbin, bobbin case and pedal are included.", "Bed om et billede af mærkepladen og nålen.|Spørg, om maskinen går rundt, når du drejer håndhjulet.|Spørg, om spole, spolekapsel og pedal følger med.", "Be om en bild på märkplåten och nålen.|Fråga om maskinen går runt när du vrider på handhjulet.|Fråga om spole, spolkapsel och pedal följer med."]
+  },
+  "stoppregel": [
+    {
+      "no": "Ikke koble den til strøm før en fagperson har kontrollert den.",
+      "da": "Tilslut den ikke til strøm, før en fagperson har kontrolleret den.",
+      "sv": "Anslut den inte till el förrän en fackman har kontrollerat den.",
+      "en": "Do not connect it to power until a qualified person has checked it."
+    }
+  ],
+  "ansvar": {
+    "no": "Alt arbeid på motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar.",
+    "da": "Alt arbejde på motor, pedal og elektrisk tilslutning er for en fagperson. Andet arbejde på maskinen sker på eget ansvar.",
+    "sv": "Allt arbete på motor, pedal och elektrisk koppling är för en fackman. Annat arbete på maskinen sker på eget ansvar.",
+    "en": "All work on the motor, pedal and electrical connection is for a qualified person. Other work on the machine is at your own risk."
+  }
+}
