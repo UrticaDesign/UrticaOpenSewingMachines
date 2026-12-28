@@ -1,0 +1,184 @@
+{
+  "id": "frister-rossmann-vs",
+  "merke": "Frister & Rossmann",
+  "modell": "med svingskyttel (VS)",
+  "klasse": "VS",
+  "undermerker": [
+    "Model E"
+  ],
+  "aar_fra": 1900,
+  "aar_til": 1925,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Årene er omtrentlige.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Berlin",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "svingskyttel",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1900–1925",
+        "da": "1900–1925",
+        "sv": "1900–1925",
+        "en": "1900–1925"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-frister-vs"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Berlin, Tyskland",
+        "da": "Berlin, Tyskland",
+        "sv": "Berlin, Tyskland",
+        "en": "Berlin, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "archivspiegel-frister"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drivværket er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "griper": {
+      "tekst": {
+        "no": "Svingskyttel",
+        "da": "Svingskyttel",
+        "sv": "Svängskyttel",
+        "en": "Vibrating shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-frister-vs"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Lang, smal spole i en skyttel",
+        "da": "Lang, smal spole i en skyttel",
+        "sv": "Lång, smal spole i en skyttel",
+        "en": "Long, narrow bobbin in a shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-frister-vs"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm med tråkke eller håndsveiv. Er det satt på motor eller lampe, gjelder merkeplaten på den.",
+        "da": "Ingen strøm med trædeværk eller håndsving. Er der sat motor eller lampe på, gælder mærkepladen på den.",
+        "sv": "Ingen ström med trampa eller handvev. Har motor eller lampa satts på gäller märkplåten på den.",
+        "en": "No electricity with treadle or hand crank. If a motor or lamp has been added, go by its rating plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-frister-vs"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Tysk symaskin med svingskyttel og blomsterdekor.",
+    "da": "Tysk symaskine med svingskyttel og blomsterdekoration.",
+    "sv": "Tysk symaskin med svängskyttel och blomsterdekor.",
+    "en": "German sewing machine with a vibrating shuttle and floral decoration."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Maskinene ble laget på firmaets fabrikk i Berlin fra 1900 til 1925. Deretter overtok firmaet Gritzner.",
+          "da": "Maskinerne blev lavet på firmaets fabrik i Berlin fra 1900 til 1925. Derefter overtog firmaet Gritzner.",
+          "sv": "Maskinerna tillverkades på företagets fabrik i Berlin från 1900 till 1925. Därefter tog företaget Gritzner över.",
+          "en": "The machines were made at the company's factory in Berlin from 1900 to 1925. The company Gritzner then took over."
+        },
+        "kilder": [
+          "fiddlebase-frister-vs",
+          "archivspiegel-frister"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Dekoren skiller utgavene fra hverandre. Samlere kaller dem blant annet «Daisies», «Carnations», «Egyptian» og «Lilies».",
+          "da": "Dekorationen skiller udgaverne fra hinanden. Samlere kalder dem blandt andet «Daisies», «Carnations», «Egyptian» og «Lilies».",
+          "sv": "Dekoren skiljer utförandena åt. Samlare kallar dem bland annat ”Daisies”, ”Carnations”, ”Egyptian” och ”Lilies”.",
+          "en": "The decoration tells the versions apart. Collectors call them “Daisies”, “Carnations”, “Egyptian” and “Lilies”, among others."
+        },
+        "kilder": [
+          "fiddlebase-frister-vs"
+        ]
+      }
+    ]
+  }
+}

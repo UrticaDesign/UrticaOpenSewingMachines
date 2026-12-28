@@ -445,5 +445,55 @@
         ]
       }
     ]
+  },
+  "Jones": {
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "William Jones startet firmaet, og fabrikken i Guide Bridge åpnet i 1869. Der arbeidet det en gang tusenvis av mennesker. Under andre verdenskrig ble det også laget uniformer og fallskjermer.",
+          "da": "William Jones startede firmaet, og fabrikken i Guide Bridge åbnede i 1869. Der arbejdede på et tidspunkt tusindvis af mennesker. Under anden verdenskrig blev der også lavet uniformer og faldskærme.",
+          "sv": "William Jones startade företaget, och fabriken i Guide Bridge öppnade 1869. Där arbetade en gång tusentals människor. Under andra världskriget tillverkades även uniformer och fallskärmar.",
+          "en": "William Jones started the company, and the Guide Bridge factory opened in 1869. Thousands of people once worked there. In the Second World War it also made uniforms and parachutes."
+        },
+        "kilder": [
+          "gracesguide-jones",
+          "collectionswa-jones"
+        ]
+      }
+    ]
+  },
+  "Frister & Rossmann": {
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "Robert Frister og Gustav Roßmann startet firmaet i Berlin i 1864. I 1886 arbeidet omtrent 1000 mennesker der.",
+          "da": "Robert Frister og Gustav Roßmann startede firmaet i Berlin i 1864. I 1886 arbejdede omkring 1000 mennesker der.",
+          "sv": "Robert Frister och Gustav Roßmann startade företaget i Berlin 1864. År 1886 arbetade omkring 1000 människor där.",
+          "en": "Robert Frister and Gustav Roßmann started the company in Berlin in 1864. In 1886 about 1,000 people worked there."
+        },
+        "kilder": [
+          "archivspiegel-frister"
+        ]
+      }
+    ]
+  },
+  "Willcox & Gibbs": {
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "Firmaet solgte maskinene, men de ble laget av arbeiderne hos Brown & Sharpe i Providence.",
+          "da": "Firmaet solgte maskinerne, men de blev lavet af arbejderne hos Brown & Sharpe i Providence.",
+          "sv": "Företaget sålde maskinerna, men de tillverkades av arbetarna hos Brown & Sharpe i Providence.",
+          "en": "The company sold the machines, but they were made by the workers at Brown & Sharpe in Providence."
+        },
+        "kilder": [
+          "ssi-willcox",
+          "sciencemuseum-willcox"
+        ]
+      }
+    ]
   }
 }

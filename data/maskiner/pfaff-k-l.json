@@ -1,0 +1,206 @@
+{
+  "id": "pfaff-k-l",
+  "merke": "Pfaff",
+  "modell": "K og L",
+  "klasse": "K og L",
+  "undermerker": [],
+  "aar_fra": 1901,
+  "aar_til": 1908,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Årene er fra en bildetekst og en bruksanvisning. Start og slutt er ikke kjent.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Kaiserslautern",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle",
+    "haandsveiv"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "svingskyttel",
+  "spolesystem": "",
+  "naalesystem": "705",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Kjent fra omtrent 1901–1908",
+        "da": "Kendt fra omkring 1901–1908",
+        "sv": "Känd från omkring 1901–1908",
+        "en": "Known from about 1901–1908"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff",
+        "pfaff-k-l-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Kaiserslautern, Tyskland",
+        "da": "Kaiserslautern, Tyskland",
+        "sv": "Kaiserslautern, Tyskland",
+        "en": "Kaiserslautern, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-k-l-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke, håndsveiv eller begge",
+        "da": "Trædeværk, håndsving eller begge dele",
+        "sv": "Trampa, handvev eller båda",
+        "en": "Treadle, hand crank or both"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-k-l-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Svingskyttel",
+        "da": "Svingskyttel",
+        "sv": "Svängskyttel",
+        "en": "Vibrating shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-k-l-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Lang, smal spole i en skyttel",
+        "da": "Lang, smal spole i en skyttel",
+        "sv": "Lång, smal spole i en skyttel",
+        "en": "Long, narrow bobbin in a shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-k-l-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "System 705",
+        "da": "System 705",
+        "sv": "System 705",
+        "en": "System 705"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-k-l-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-k-l-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm med tråkke eller håndsveiv. Er det satt på motor eller lampe, gjelder merkeplaten på den.",
+        "da": "Ingen strøm med trædeværk eller håndsving. Er der sat motor eller lampe på, gælder mærkepladen på den.",
+        "sv": "Ingen ström med trampa eller handvev. Har motor eller lampa satts på gäller märkplåten på den.",
+        "en": "No electricity with treadle or hand crank. If a motor or lamp has been added, go by its rating plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-k-l-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Pfaff med svingskyttel, for tråkke, hånd eller begge deler.",
+    "da": "Pfaff med svingskyttel til fod, hånd eller begge dele.",
+    "sv": "Pfaff med svängskyttel, för fot, hand eller båda.",
+    "en": "Pfaff with a vibrating shuttle, for foot, hand or both."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Pfaff K er kjent fra omtrent 1901, og en bruksanvisning for K og L er fra omtrent 1908. Maskinene ble produsert på Pfaffs fabrikk i Kaiserslautern.",
+          "da": "Pfaff K er kendt fra omkring 1901, og en brugsanvisning til K og L er fra omkring 1908. Maskinerne blev produceret på Pfaffs fabrik i Kaiserslautern.",
+          "sv": "Pfaff K är känd från omkring 1901, och en bruksanvisning för K och L är från omkring 1908. Maskinerna tillverkades på Pfaffs fabrik i Kaiserslautern.",
+          "en": "The Pfaff K is known from about 1901, and a manual for the K and L is from about 1908. The machines were produced at Pfaff's factory in Kaiserslautern."
+        },
+        "kilder": [
+          "nmv-pfaff",
+          "pfaff-k-l-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Samme maskin kan drives med både fot og hånd. Du tar av remmen og kobler inn håndsveiven, og da kan maskinen løftes av bordet.",
+          "da": "Samme maskine kan drives med både fod og hånd. Du tager remmen af og kobler håndsvinget til, og så kan maskinen løftes af bordet.",
+          "sv": "Samma maskin kan drivas med både fot och hand. Du tar av remmen och kopplar in handveven, och då kan maskinen lyftas av bordet.",
+          "en": "The same machine can be driven by foot or hand. Take off the belt and engage the hand crank, and the machine can be lifted off the table."
+        },
+        "kilder": [
+          "pfaff-k-l-manual"
+        ]
+      }
+    ]
+  }
+}

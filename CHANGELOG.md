@@ -1,5 +1,11 @@
 # Endringslogg
 
+## 0.6.0 – 2026-12-28
+
+- 11 tråkkemaskiner og hånddrevne maskiner fra Singer, Pfaff, Jones, Frister & Rossmann, Naumann og Willcox & Gibbs.
+- Snarveier på forsiden til tråkke, håndsveiv og motor.
+- Flere råd om rem, stativ og håndsveiv.
+
 ## 0.5.1 – 2026-12-28
 
 - Ny side «Symaskiner til salgs» med søkelenker i 17 land, og «Finn til salgs» på modellsidene. Ingen annonser hentes.
@@ -63,7 +69,7 @@
 
 ## 0.2.4 – 2026-12-28
 
-- Tre nye museumskilder for Elna 1 og Pfaff 130. De er ikke sjekket ennå.
+- Tre nye museumskilder for Elna 1 og Pfaff 130, De er ikke sjekket ennå.
 
 ## 0.2.3 – 2026-12-28
 

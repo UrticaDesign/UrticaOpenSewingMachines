@@ -294,9 +294,10 @@
     m._ix = d.map(indeks).join(" ");
     m._navn = indeks(navn(m));
   });
+  function harDriv(m, d) { return d === "motor" ? m.drivverk.some(function (x) { return /motor/.test(x); }) : m.drivverk.indexOf(d) >= 0; }
   function utvalg() {
     return D.maskiner.filter(function (m) {
-      return finnes(m._ix, sok.q) && (!sok.merke || m.merke === sok.merke) && (!sok.drivverk || m.drivverk.indexOf(sok.drivverk) >= 0) &&
+      return finnes(m._ix, sok.q) && (!sok.merke || m.merke === sok.merke) && (!sok.drivverk || harDriv(m, sok.drivverk)) &&
         (!sok.spolesystem || m.spolesystem === sok.spolesystem) && (!sok.stingtype || m.stingtype.indexOf(sok.stingtype) >= 0) &&
         (!sok.fra || ((m.aar_til || m.aar_fra) !== null && (m.aar_til || m.aar_fra) >= +sok.fra)) && (!sok.til || (m.aar_fra !== null && m.aar_fra <= +sok.til));
     }).sort(function (a, c) { return sok.q ? finnes(c._navn, sok.q) - finnes(a._navn, sok.q) : 0; }); // treff i navnet først
@@ -367,7 +368,9 @@
       h("div", { class: "tekst" }, h("h1", {}, t("tittel")), h("p", {}, t("ingress")),
         h("div", { class: "valg" }, ["finn", "trygg", "sok"].map(function (k) { return inn(k, [h("b", {}, t(k)), t(k + "_u")]); }))),
       tegning("friarm", ["ekstern_motor"], true))),
-    side(h("h2", {}, t("maskinene")), h("p", { id: "os-maskiner" }, t("os_maskiner", { n: D.maskiner.length }) + ramse(tell(D.maskiner, function (m) { return m.id === "japansk-ha-1" ? "–" : m.merke; }), function (x) { return x === "–" ? t("os_kopier") : x; }) + "."), maskinliste(D.maskiner), h("p", { class: "nivaa" }, t("tegning")))];
+    side(h("h2", {}, t("driv_velg")), h("div", { class: "rad", id: "drivvalg" }, ["treadle", "haandsveiv", "motor"].map(function (k) {
+      return h("button", { type: "button", onclick: function () { sok = tomtSok(); sok.drivverk = k; sok.vis = true; location.hash = "sok"; } }, t("driv_" + k + "_k") + " (" + D.maskiner.filter(function (m) { return harDriv(m, k); }).length + ")");
+    })), h("h2", {}, t("maskinene")), h("p", { id: "os-maskiner" }, t("os_maskiner", { n: D.maskiner.length }) + ramse(tell(D.maskiner, function (m) { return m.id === "japansk-ha-1" ? "–" : m.merke; }), function (x) { return x === "–" ? t("os_kopier") : x; }) + "."), maskinliste(D.maskiner), h("p", { class: "nivaa" }, t("tegning")))];
   }
 
   // Merkemenyen lages av maskindataene, så nye merker og modeller kommer med av seg selv.
@@ -423,7 +426,7 @@
       h("button", { type: "button", id: "tilfeldig", onclick: function () { var ms = utvalg(); if (ms.length) location.hash = "maskin-" + ms[Math.floor(Math.random() * ms.length)].id; } }, t("tilfeldig"))),
     sok.vis ? h("div", { class: "filtre" },
       velger("f-merke", t("merke"), sok.merke, alle.concat(unike("merke").map(function (x) { return [x, x]; })), sett("merke")),
-      velger("f-driv", t("f_drivverk"), sok.drivverk, alle.concat(unike("drivverk").map(function (x) { return [x, t("d_" + x)]; })), sett("drivverk")),
+      velger("f-driv", t("f_drivverk"), sok.drivverk, alle.concat(["treadle", "haandsveiv", "motor", "ekstern_motor", "integrert_motor"].map(function (x) { return [x, t("d_" + x)]; })), sett("drivverk")),
       velger("f-spole", t("spolesystem"), sok.spolesystem, alle.concat(unike("spolesystem").map(function (x) { return [x, x === "elna" ? "Elna" : t("klasse_n", { n: x })]; })), sett("spolesystem")),
       velger("f-sting", t("f_sting"), sok.stingtype, alle.concat(unike("stingtype").map(function (x) { return [x, t("st_" + x)]; })), sett("stingtype")),
       aar("fra", "aar_fra"), aar("til", "aar_til"),

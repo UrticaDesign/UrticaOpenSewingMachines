@@ -284,6 +284,44 @@
           "pfaff-130-manual"
         ],
         "nivaa": "kildebelagt_utkast"
+      },
+      {
+        "tekst": {
+          "no": "Remmen skal være så stram at den ikke glir, men ikke strammere. Er den for stram, går maskinen tungt.",
+          "da": "Remmen skal være så stram, at den ikke glider, men ikke strammere. Er den for stram, går maskinen tungt.",
+          "sv": "Remmen ska vara så spänd att den inte slirar, men inte hårdare. Är den för hårt spänd går maskinen tungt.",
+          "en": "The belt should be tight enough not to slip, but no tighter. If it is too tight, the machine runs heavily."
+        },
+        "kilder": [
+          "singer-27-4-manual",
+          "singer-127-128-manual"
+        ],
+        "nivaa": "kildebelagt_utkast"
+      },
+      {
+        "tekst": {
+          "no": "Er remmen for lang, tar du den av i skjøten, korter den i enden og fester den igjen.",
+          "da": "Er remmen for lang, åbner du den i samlingen, korter den i enden og samler den igen.",
+          "sv": "Är remmen för lång öppnar du den i skarven, kortar den i änden och fäster ihop den igen.",
+          "en": "If the belt is too long, undo it at the join, shorten it at the end and join it again."
+        },
+        "kilder": [
+          "singer-27-4-manual",
+          "singer-127-128-manual"
+        ],
+        "nivaa": "kildebelagt_utkast"
+      },
+      {
+        "tekst": {
+          "no": "Ta av remmen før du vipper maskinen bakover. Gi også stativet en dråpe olje der pedalen, stangen og hjulet beveger seg.",
+          "da": "Tag remmen af, før du vipper maskinen bagover. Giv også stativet en dråbe olie der, hvor pedalen, stangen og hjulet bevæger sig.",
+          "sv": "Ta av remmen innan du fäller maskinen bakåt. Ge även stativet en droppe olja där pedalen, stången och hjulet rör sig.",
+          "en": "Take the belt off before you tip the machine back. Also give the stand a drop of oil where the treadle, rod and wheel move."
+        },
+        "kilder": [
+          "singer-127-128-manual"
+        ],
+        "nivaa": "kildebelagt_utkast"
       }
     ],
     "haandsveiv": [
@@ -306,6 +344,30 @@
         },
         "kilder": [
           "singer-99-manual"
+        ],
+        "nivaa": "kildebelagt_utkast"
+      },
+      {
+        "tekst": {
+          "no": "Hold sveiven og tannhjulene godt smurt med symaskinolje.",
+          "da": "Hold håndsvinget og tandhjulene godt smurt med symaskineolie.",
+          "sv": "Håll veven och kugghjulen väl smorda med symaskinsolja.",
+          "en": "Keep the crank and its gears well oiled with sewing machine oil."
+        },
+        "kilder": [
+          "pfaff-k-l-manual"
+        ],
+        "nivaa": "kildebelagt_utkast"
+      },
+      {
+        "tekst": {
+          "no": "Har maskinen både sveiv og tråkke, må sveiven kobles helt fra hjulet før du tråkker. Ellers kan sveiven brekke.",
+          "da": "Har maskinen både håndsving og trædeværk, skal håndsvinget kobles helt fra hjulet, før du træder. Ellers kan håndsvinget knække.",
+          "sv": "Har maskinen både vev och trampa måste veven kopplas loss helt från hjulet innan du trampar. Annars kan veven gå sönder.",
+          "en": "If the machine has both a crank and a treadle, disengage the crank from the wheel completely before you treadle. Otherwise the crank can break."
+        },
+        "kilder": [
+          "pfaff-k-l-manual"
         ],
         "nivaa": "kildebelagt_utkast"
       }
