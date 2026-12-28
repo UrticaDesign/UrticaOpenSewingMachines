@@ -1,5 +1,9 @@
 # Endringslogg
 
+## 0.18.2 – 2026-12-28
+
+- Ny del på siden «Design og dekor»: slik ble dekalene laget og satt på.
+
 ## 0.18.1 – 2026-12-28
 
 - 28 nye kilder om de tyske symaskinfabrikkene under andre verdenskrig, og to nye avsnitt på historiesiden.
