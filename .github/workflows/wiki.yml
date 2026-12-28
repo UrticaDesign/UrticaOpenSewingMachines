@@ -25,6 +25,11 @@ jobs:
             echo "::error::Wikien er endret for hånd. Flytt endringen til docs/wiki først."
             exit 1
           fi
+          # Ingen personlige ting i wikien: stopp ved e-postadresser og telefonnumre.
+          if grep -nEi '[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}|(\+47|tlf\.?|telefon:?|mobil:?) ?[0-9]' ../repo/docs/wiki/*.md; then
+            echo "::error::Sidene ser ut til å ha en e-postadresse eller et telefonnummer."
+            exit 1
+          fi
           find . -maxdepth 1 -name '*.md' -delete
           cp ../repo/docs/wiki/*.md .
           git config user.name "github-actions[bot]"
