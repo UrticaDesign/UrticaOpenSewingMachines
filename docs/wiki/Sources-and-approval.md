@@ -1,6 +1,6 @@
 # Sources and approval
 
-[Norsk](Kilder-og-godkjenning)
+[Norsk](Kilder-og-godkjenning) · **English** · [Dansk](Kilder-og-godkendelse) · [Svenska](Källor-och-godkännande) · [Deutsch](Quellen-und-Freigabe)
 
 Every fact about a machine points to its sources. AI has registered the sources, and a human approves or rejects them. AI never approves a source.
 

@@ -1,6 +1,6 @@
 # Ethics
 
-[Norsk](Etikk)
+[Norsk](Etikk) · **English** · [Dansk](Etik-Dansk) · [Svenska](Etik-Svenska) · [Deutsch](Ethik)
 
 - **The people behind the machines.** A sewing machine was made by many people in a factory. The texts distinguish between founder, designer, company and factory. Forced labour is mentioned where we have found sources for it, so far at Pfaff and Gritzner. The overview is not complete.
 - **Copyright.** We link to the sources and describe their content in our own words. Photos and manuals are not copied. The drawings of the machines are our own.

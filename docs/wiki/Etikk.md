@@ -1,6 +1,6 @@
 # Etikk
 
-[English](Ethics)
+**Norsk** · [English](Ethics) · [Dansk](Etik-Dansk) · [Svenska](Etik-Svenska) · [Deutsch](Ethik)
 
 - **Menneskene bak maskinene.** En symaskin ble laget av mange mennesker på en fabrikk. Tekstene skiller mellom gründer, konstruktør, firma og fabrikk. Tvangsarbeid nevnes der vi har funnet kilder til det, foreløpig hos Pfaff og Gritzner. Oversikten er ikke fullstendig.
 - **Opphavsrett.** Vi lenker til kildene og gjengir innholdet med egne ord. Bilder og bruksanvisninger kopieres ikke. Tegningene av maskinene er våre egne.

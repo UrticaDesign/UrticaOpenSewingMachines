@@ -1,6 +1,6 @@
 # Kilder og godkjenning
 
-[English](Sources-and-approval)
+**Norsk** · [English](Sources-and-approval) · [Dansk](Kilder-og-godkendelse) · [Svenska](Källor-och-godkännande) · [Deutsch](Quellen-und-Freigabe)
 
 Hver opplysning om en maskin peker til kildene sine. KI har registrert kildene, og et menneske godkjenner eller avviser dem. KI godkjenner aldri en kilde.
 

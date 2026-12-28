@@ -1,6 +1,6 @@
 # UrticaOpenSewingMachines
 
-[Norsk](Home)
+[Norsk](Home) · **English** · [Dansk](Home-Dansk) · [Svenska](Home-Svenska) · [Deutsch](Home-Deutsch)
 
 > [!WARNING]
 > **This is a draft.** The advice on electricity is left out of the generator, because no qualified person has approved it yet. Not all sources and translations have been checked. If the machine has a motor, light or cord, do not connect it to power until a qualified person has checked it.
