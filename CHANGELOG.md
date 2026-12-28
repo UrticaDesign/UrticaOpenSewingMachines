@@ -1,5 +1,11 @@
 # Endringslogg
 
+## 0.26.0 – 2026-12-28
+
+- Ny side: Bernina og Steckborn.
+- Sammenhengende fortellinger øverst på sidene om Casas og Elna, Tavaro og Bernina.
+- 15 nye kilder om symaskiner på avdrag i amerikanske aviser og domstoler.
+
 ## 0.25.0 – 2026-12-28
 
 - Ny side: Nettverket mellom produsentene, med avtaler og eierskifter år for år og alle produsentene side om side.

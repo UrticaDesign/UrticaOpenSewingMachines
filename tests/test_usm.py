@@ -81,8 +81,30 @@ class Data(unittest.TestCase):
         ukontrollert(self.d["kilder"])
         for side in [s for s in usm.TEMASIDER if s in self.d]:
             self.assertEqual(usm.bare_godkjent(self.d).get(side, {"deler": []})["deler"], [])
-            self.d[side]["deler"][0]["avsnitt"][0]["kilder"] = ["finnes-ikke"]
+            # Siden om Bernina har foreløpig bare en fortelling.
+            forste = self.d[side]["deler"][0]["avsnitt"][0] if self.d[side]["deler"] else self.d[side]["fortelling"]["avsnitt"][0]
+            forste["kilder"] = ["finnes-ikke"]
             self.assertTrue(any(side in x for x in usm.kontroller(self.d)))
+
+    def test_fortellinger_er_hele_eller_borte(self):
+        sider = [s for s in usm.TEMASIDER if "fortelling" in self.d.get(s, {})]
+        self.assertLessEqual({"casas", "tavaro", "bernina"}, set(sider))
+        for k in self.d["kilder"]:
+            k["status"] = "approved"
+        self.assertTrue(all("fortelling" in usm.bare_godkjent(self.d)[s] for s in sider))
+        ett = self.d["tavaro"]["fortelling"]["avsnitt"][1]["kilder"][0]
+        next(k for k in self.d["kilder"] if k["id"] == ett)["status"] = "unchecked"
+        ut = usm.bare_godkjent(self.d)
+        self.assertNotIn("fortelling", ut["tavaro"])
+        self.assertIn("fortelling", ut["bernina"])
+
+    def test_fortellinger_har_gyldige_lenker(self):
+        kilder = {k["id"]: k for k in self.d["kilder"]}
+        self.assertEqual(usm.kontroller_fortellinger(self.d, kilder), [])
+        self.d["bernina"]["fortelling"]["veier"][0]["til"] = "finnes-ikke"
+        x = self.d["tavaro"]["fortelling"]["avsnitt"][1]["tekst"]
+        x["de"] = x["de"].replace("[[avbetaling|", "[[casas|")
+        self.assertEqual(len(usm.kontroller_fortellinger(self.d, kilder)), 2)
 
     def test_sammenligningen_har_kjente_merker_og_kolonner(self):
         s = self.d["sammenlign"]
