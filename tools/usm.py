@@ -30,7 +30,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "rettssaker", "zigzag", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "rettssaker", "patentkrigen", "zigzag", "casas", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
 
 
 class Feil(Exception):
@@ -260,7 +260,7 @@ def merke_id(merke):
 def tidslinjemaal(d):
     """Stedene i verktøyet en hendelse kan lenke til."""
     return ({"maskin-" + str(m.get("id")) for m in d["maskiner"]} | {merke_id(str(m.get("merke"))) for m in d["maskiner"]}
-            | {"historie-" + x["id"] for x in d["historie"]["deler"]} | {"zigzag"})
+            | {"historie-" + x["id"] for x in d["historie"]["deler"]} | {"zigzag", "patentkrigen"})
 
 
 def kontroller_tidslinje(d):
@@ -412,7 +412,7 @@ def kontroller_museer(m):
     for x in m["sok"]:
         if not re.fullmatch(r"https://[a-z0-9.-]+/[^\s{}]*\{q\}[^\s{}]*", x["url"]) or x["mellomrom"] not in ("+", "%20") or x["status"] not in ("provd", "ikke_provd"):
             feil.append(f"museer: søket hos {x['navn']} er ugyldig")
-    feil += [f"museer: lenken til {x['navn']} er ugyldig" for x in m["besok"] if not re.match(r"https://[^\s/]+/", x["url"])]
+    feil += [f"museer: lenken til {x['navn']} er ugyldig" for x in m["besok"] + m["samling"] + m["teknikk"] + m["arbeid"] if not re.match(r"https?://[^\s/]+/", x["url"])]
     return feil
 
 

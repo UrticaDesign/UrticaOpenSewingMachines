@@ -1,0 +1,550 @@
+{
+ "tittel": {
+  "no": "Ramon Casas og Elna",
+  "da": "Ramon Casas og Elna",
+  "sv": "Ramon Casas och Elna",
+  "en": "Ramon Casas and the Elna",
+  "de": "Ramon Casas und die Elna"
+ },
+ "ingress": {
+  "no": "Ramon Casas Robert fra Barcelona konstruerte symaskinen som ble Elna. Han forlot Spania under borgerkrigen og ble boende i Genève. Der ble maskinen satt i produksjon av firmaet Tavaro og menneskene på fabrikken.",
+  "da": "Ramon Casas Robert fra Barcelona konstruerede symaskinen, der blev til Elna. Han forlod Spanien under borgerkrigen og blev boende i Genève. Dér blev maskinen sat i produktion af firmaet Tavaro og menneskene på fabrikken.",
+  "sv": "Ramon Casas Robert från Barcelona konstruerade symaskinen som blev Elna. Han lämnade Spanien under inbördeskriget och bodde sedan kvar i Genève. Där sattes maskinen i produktion av företaget Tavaro och människorna i fabriken.",
+  "en": "Ramon Casas Robert from Barcelona designed the sewing machine that became the Elna. He left Spain during the Civil War and stayed in Geneva. There the machine was put into production by the company Tavaro and the people in its factory.",
+  "de": "Ramon Casas Robert aus Barcelona konstruierte die Nähmaschine, aus der die Elna wurde. Er verließ Spanien während des Bürgerkriegs und blieb in Genf. Dort brachten die Firma Tavaro und die Menschen in ihrer Fabrik die Maschine in Produktion."
+ },
+ "forbehold": {
+  "no": "Vi vet lite om hva Casas selv opplevde under borgerkrigen og på flukten. Vi har heller ikke funnet noe om et eget oppfinnerfirma i Sveits etter at Tavaro overtok.",
+  "da": "Vi ved kun lidt om, hvad Casas selv oplevede under borgerkrigen og på flugten. Vi har heller ikke fundet noget om et eget opfinderfirma i Schweiz, efter at Tavaro overtog.",
+  "sv": "Vi vet lite om vad Casas själv upplevde under inbördeskriget och på flykten. Vi har inte heller hittat något om ett eget uppfinnarföretag i Schweiz efter att Tavaro tog över.",
+  "en": "We know little about what Casas himself went through in the Civil War and on his way out. Nor have we found anything about an invention company of his own in Switzerland after Tavaro took over.",
+  "de": "Wir wissen wenig darüber, was Casas selbst im Bürgerkrieg und auf der Flucht erlebte. Auch über eine eigene Erfinderfirma in der Schweiz nach der Übernahme durch Tavaro haben wir nichts gefunden."
+ },
+ "deler": [
+  {
+   "id": "bakgrunn",
+   "tittel": {
+    "no": "Oppveksten i Barcelona",
+    "da": "Opvæksten i Barcelona",
+    "sv": "Uppväxten i Barcelona",
+    "en": "Growing up in Barcelona",
+    "de": "Jugend in Barcelona"
+   },
+   "avsnitt": [
+    {
+     "id": "familien",
+     "tittel": {
+      "no": "Familien",
+      "da": "Familien",
+      "sv": "Familjen",
+      "en": "The family",
+      "de": "Die Familie"
+     },
+     "tekst": {
+      "no": "Ramon Casas Robert ble født i Barcelona 18. februar 1905, i en velstående familie. Morfaren var legen Bartomeu Robert, som var borgermester i byen en kort tid i 1899. Casas er ikke den samme som maleren Ramon Casas.",
+      "da": "Ramon Casas Robert blev født i Barcelona den 18. februar 1905 i en velstående familie. Morfaren var lægen Bartomeu Robert, som var borgmester i byen i en kort periode i 1899. Casas er ikke den samme som maleren Ramon Casas.",
+      "sv": "Ramon Casas Robert föddes i Barcelona den 18 februari 1905 i en förmögen familj. Morfadern var läkaren Bartomeu Robert, som var borgmästare i staden en kort tid 1899. Casas är inte samma person som målaren Ramon Casas.",
+      "en": "Ramon Casas Robert was born in Barcelona on 18 February 1905 into a wealthy family. His mother's father was the physician Bartomeu Robert, who was briefly mayor of the city in 1899. Casas is not the same person as the painter Ramon Casas.",
+      "de": "Ramon Casas Robert wurde am 18. Februar 1905 in Barcelona in eine wohlhabende Familie geboren. Sein Großvater mütterlicherseits war der Arzt Bartomeu Robert, der 1899 kurze Zeit Bürgermeister der Stadt war. Casas ist nicht mit dem Maler Ramon Casas zu verwechseln."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "utdanning",
+     "tittel": {
+      "no": "Utdanning og de første patentene",
+      "da": "Uddannelse og de første patenter",
+      "sv": "Utbildning och de första patenten",
+      "en": "Training and first patents",
+      "de": "Ausbildung und erste Patente"
+     },
+     "tekst": {
+      "no": "Han fikk en praktisk teknisk utdanning i elektrisitet og mekanikk. Tidlig i 1930-årene hadde han ingen fast jobb, men han tok patent på mindre ting. Et av dem gjaldt et automatisk gir til sykler, et annet en dørstopper som ga fra seg parfyme.",
+      "da": "Han fik en praktisk teknisk uddannelse i elektricitet og mekanik. Tidligt i 1930'erne havde han intet fast arbejde, men han tog patent på mindre ting. Et af dem gjaldt et automatisk gear til cykler, et andet en dørstopper, der afgav parfume.",
+      "sv": "Han fick en praktisk teknisk utbildning i elektricitet och mekanik. I början av 1930-talet hade han inget fast arbete, men han tog patent på mindre saker. Ett gällde en automatisk växel för cyklar, ett annat ett dörrstopp som avgav parfym.",
+      "en": "He had a practical technical training in electricity and mechanics. In the early 1930s he had no steady job, but he patented smaller things. One was an automatic gear for bicycles, another a door stop that gave off perfume.",
+      "de": "Er erhielt eine praktische technische Ausbildung in Elektrizität und Mechanik. Anfang der 1930er-Jahre hatte er keine feste Arbeit, ließ sich aber kleinere Dinge patentieren. Dazu gehörten eine automatische Fahrradschaltung und ein Türstopper, der Parfüm abgab."
+     },
+     "kilder": [
+      "fulls-casas-2024",
+      "goodip-casas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ideen",
+   "tittel": {
+    "no": "Ideen til en ny symaskin",
+    "da": "Idéen til en ny symaskine",
+    "sv": "Idén till en ny symaskin",
+    "en": "The idea for a new sewing machine",
+    "de": "Die Idee zu einer neuen Nähmaschine"
+   },
+   "avsnitt": [
+    {
+     "id": "start-1933",
+     "tittel": {
+      "no": "1933: hvor ideen kom fra",
+      "da": "1933: hvor idéen kom fra",
+      "sv": "1933: varifrån idén kom",
+      "en": "1933: where the idea came from",
+      "de": "1933: woher die Idee kam"
+     },
+     "tekst": {
+      "no": "Det fortelles på flere måter. Én fortelling er at en grandtante foreslo at han skulle lage en symaskin. En annen er at han skulle reparere en gammel symaskin hjemme, og så store maskiner med smal arm i en korsettfabrikk. Den armen ville han ha på en liten maskin til hjemmet.",
+      "da": "Det fortælles på flere måder. Én fortælling er, at en grandtante foreslog, at han skulle lave en symaskine. En anden er, at han skulle reparere en gammel symaskine derhjemme og så store maskiner med smal arm på en korsetfabrik. Den arm ville han have på en lille maskine til hjemmet.",
+      "sv": "Det berättas på flera sätt. Enligt en berättelse föreslog en släkting, hans mor- eller farförälders syster, att han skulle göra en symaskin. Enligt en annan skulle han laga en gammal symaskin hemma och såg stora maskiner med smal arm i en korsettfabrik. Den armen ville han ha på en liten maskin för hemmet.",
+      "en": "The story is told in several ways. In one, a great-aunt suggested that he make a sewing machine. In another, he was asked to repair an old sewing machine at home, and saw large machines with a narrow arm in a corset factory. He wanted that arm on a small machine for the home.",
+      "de": "Die Geschichte wird unterschiedlich erzählt. Nach der einen Fassung schlug ihm eine Großtante vor, eine Nähmaschine zu bauen. Nach der anderen sollte er zu Hause eine alte Nähmaschine reparieren und sah in einer Korsettfabrik große Maschinen mit schmalem Arm. Diesen Arm wollte er an einer kleinen Maschine für zu Hause."
+     },
+     "kilder": [
+      "fulls-casas-2024",
+      "needlebar-elna"
+     ]
+    },
+    {
+     "id": "hovedpatent",
+     "tittel": {
+      "no": "1935: patentet på en reisemaskin",
+      "da": "1935: patentet på en rejsemaskine",
+      "sv": "1935: patentet på en resemaskin",
+      "en": "1935: the patent for a travel machine",
+      "de": "1935: das Patent für eine Reisemaschine"
+     },
+     "tekst": {
+      "no": "I oktober 1935 søkte han om det spanske patentet 140.190, på en symaskin som var bærbar eller til reise. Han hadde alt søkt om patent på flere av delene. Det finnes spanske patenter på skyttelen, spolingen, nålens bevegelse og matingen av stoffet.",
+      "da": "I oktober 1935 søgte han om det spanske patent 140.190 på en symaskine, der var bærbar eller til rejsebrug. Han havde allerede søgt om patent på flere af delene. Der findes spanske patenter på skytten, spolingen, nålens bevægelse og fremføringen af stoffet.",
+      "sv": "I oktober 1935 sökte han det spanska patentet 140.190 på en symaskin som var bärbar eller för resor. Han hade redan sökt patent på flera av delarna. Det finns spanska patent på skytteln, spolningen, nålens rörelse och matningen av tyget.",
+      "en": "In October 1935 he applied for Spanish patent 140,190, for a sewing machine that was portable or for travel. He had already applied for patents on several of its parts. There are Spanish patents on the shuttle, the bobbin winding, the movement of the needle and the feeding of the fabric.",
+      "de": "Im Oktober 1935 meldete er das spanische Patent 140.190 für eine tragbare Nähmaschine oder Reisenähmaschine an. Für mehrere Teile hatte er schon vorher Patente beantragt. Es gibt spanische Patente zum Schiffchen, zum Spulen, zur Nadelbewegung und zum Stofftransport."
+     },
+     "kilder": [
+      "fulls-casas-2024",
+      "goodip-casas"
+     ]
+    },
+    {
+     "id": "stotte",
+     "tittel": {
+      "no": "De som betalte",
+      "da": "De, der betalte",
+      "sv": "De som betalade",
+      "en": "The people who paid",
+      "de": "Die Geldgeber"
+     },
+     "tekst": {
+      "no": "Casas trengte penger og hjelp. Joan Giró og sønnene hans, fra familien bak firmaet OSSA, betalte for prototyper og patenter mot halvparten av et framtidig overskudd. Også Marc Birkigt, som var med på å starte bilfirmaet Hispano-Suiza, var interessert.",
+      "da": "Casas havde brug for penge og hjælp. Joan Giró og hans sønner, fra familien bag firmaet OSSA, betalte for prototyper og patenter mod halvdelen af et fremtidigt overskud. Også Marc Birkigt, der var med til at starte bilfirmaet Hispano-Suiza, var interesseret.",
+      "sv": "Casas behövde pengar och hjälp. Joan Giró och hans söner, från familjen bakom företaget OSSA, betalade för prototyper och patent mot hälften av en framtida vinst. Även Marc Birkigt, som var med och startade bilföretaget Hispano-Suiza, var intresserad.",
+      "en": "Casas needed money and help. Joan Giró and his sons, of the family behind the company OSSA, paid for prototypes and patents in return for half of any future profit. Marc Birkigt, co-founder of the car company Hispano-Suiza, was interested too.",
+      "de": "Casas brauchte Geld und Hilfe. Joan Giró und seine Söhne aus der Familie hinter der Firma OSSA bezahlten Prototypen und Patente und sollten dafür die Hälfte eines künftigen Gewinns bekommen. Auch Marc Birkigt, Mitgründer der Autofirma Hispano-Suiza, war interessiert."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "krigen",
+   "tittel": {
+    "no": "Borgerkrigen og flukten",
+    "da": "Borgerkrigen og flugten",
+    "sv": "Inbördeskriget och flykten",
+    "en": "The Civil War and leaving Spain",
+    "de": "Bürgerkrieg und Flucht"
+   },
+   "avsnitt": [
+    {
+     "id": "krigen-1936",
+     "tittel": {
+      "no": "1936: krigen stanser planene",
+      "da": "1936: krigen standser planerne",
+      "sv": "1936: kriget stoppar planerna",
+      "en": "1936: war stops the plans",
+      "de": "1936: Der Krieg stoppt die Pläne"
+     },
+     "tekst": {
+      "no": "Krigen brøt ut i juli 1936. Casas og partnerne hans dro i eksil, de fleste til Sveits. En fransk fortelling sier at han måtte velge side og slåss, eller dra. Han dro, og ville arbeide videre med maskinen.",
+      "da": "Krigen brød ud i juli 1936. Casas og hans partnere gik i eksil, de fleste til Schweiz. En fransk fortælling siger, at han måtte vælge side og kæmpe eller rejse. Han rejste og ville arbejde videre på maskinen.",
+      "sv": "Kriget bröt ut i juli 1936. Casas och hans partner gick i exil, de flesta till Schweiz. En fransk berättelse säger att han måste välja sida och strida, eller ge sig av. Han gav sig av och ville arbeta vidare med maskinen.",
+      "en": "War broke out in July 1936. Casas and his partners went into exile, most of them to Switzerland. A French account says he had to choose a side and fight, or leave. He left, and wanted to go on working on the machine.",
+      "de": "Im Juli 1936 brach der Krieg aus. Casas und seine Partner gingen ins Exil, die meisten in die Schweiz. Ein französischer Text schreibt, er habe sich für eine Seite entscheiden und kämpfen oder gehen müssen. Er ging und wollte weiter an der Maschine arbeiten."
+     },
+     "kilder": [
+      "fulls-casas-2024",
+      "needlebar-elna",
+      "unitedpatterns-elna"
+     ]
+    },
+    {
+     "id": "barcelona-1936",
+     "tittel": {
+      "no": "Fabrikkene i Barcelona",
+      "da": "Fabrikkerne i Barcelona",
+      "sv": "Fabrikerna i Barcelona",
+      "en": "The factories in Barcelona",
+      "de": "Die Fabriken in Barcelona"
+     },
+     "tekst": {
+      "no": "I Catalonia tok arbeiderne over mange bedrifter. 24. oktober 1936 ble det bestemt at bedrifter med mer enn 100 ansatte skulle eies i fellesskap. Hispano-Suiza var blant de store firmaene som ble overtatt tidlig. Mange eiere gjemte seg eller flyktet, og noen ble drept. Vi vet ikke hvordan dette rammet Casas selv.",
+      "da": "I Catalonien overtog arbejderne mange virksomheder. Den 24. oktober 1936 blev det besluttet, at virksomheder med mere end 100 ansatte skulle ejes i fællesskab. Hispano-Suiza var blandt de store firmaer, der blev overtaget tidligt. Mange ejere gemte sig eller flygtede, og nogle blev dræbt. Vi ved ikke, hvordan det ramte Casas selv.",
+      "sv": "I Katalonien tog arbetarna över många företag. Den 24 oktober 1936 beslutades att företag med mer än 100 anställda skulle ägas gemensamt. Hispano-Suiza var ett av de stora företag som togs över tidigt. Många ägare gömde sig eller flydde, och några dödades. Vi vet inte hur detta drabbade Casas själv.",
+      "en": "In Catalonia, workers took over many companies. On 24 October 1936 it was decreed that companies with more than 100 employees should be collectively owned. Hispano-Suiza was among the large firms taken over early. Many owners hid or fled, and some were killed. We do not know how this affected Casas himself.",
+      "de": "In Katalonien übernahmen die Arbeiter viele Betriebe. Am 24. Oktober 1936 wurde verfügt, dass Betriebe mit mehr als 100 Beschäftigten in Gemeinschaftseigentum übergehen. Hispano-Suiza gehörte zu den großen Firmen, die früh übernommen wurden. Viele Besitzer versteckten sich oder flohen, einige wurden getötet. Wie das Casas selbst traf, wissen wir nicht."
+     },
+     "kilder": [
+      "upf-collectivitzacions"
+     ]
+    },
+    {
+     "id": "barcelona-patent",
+     "tittel": {
+      "no": "Fortsatt Barcelona på papiret",
+      "da": "Stadig Barcelona på papiret",
+      "sv": "Fortfarande Barcelona på papperet",
+      "en": "Still Barcelona on paper",
+      "de": "Auf dem Papier noch Barcelona"
+     },
+     "tekst": {
+      "no": "9. desember 1936 ble det søkt om amerikansk patent på en kobling til symaskinmotoren. Der står det fortsatt at Casas bodde i Barcelona. Patentet bygger på en fransk søknad fra 9. juli 1936, noen dager før krigen. Adressen viser derfor ikke sikkert hvor han var i desember.",
+      "da": "Den 9. december 1936 blev der søgt om amerikansk patent på en kobling til symaskinens motor. Dér står der stadig, at Casas boede i Barcelona. Patentet bygger på en fransk ansøgning fra 9. juli 1936, få dage før krigen. Adressen viser derfor ikke med sikkerhed, hvor han var i december.",
+      "sv": "Den 9 december 1936 söktes amerikanskt patent på en koppling till symaskinsmotorn. Där står fortfarande att Casas bodde i Barcelona. Patentet bygger på en fransk ansökan från den 9 juli 1936, några dagar före kriget. Adressen visar därför inte säkert var han befann sig i december.",
+      "en": "On 9 December 1936 a US patent was applied for, on a coupling for the sewing machine motor. It still gives Casas's home as Barcelona. The patent builds on a French application of 9 July 1936, a few days before the war. So the address does not prove where he was in December.",
+      "de": "Am 9. Dezember 1936 wurde ein US-Patent für eine Kupplung am Nähmaschinenmotor angemeldet. Als Wohnort von Casas steht dort noch Barcelona. Das Patent geht auf eine französische Anmeldung vom 9. Juli 1936 zurück, wenige Tage vor dem Krieg. Die Adresse belegt also nicht sicher, wo er im Dezember war."
+     },
+     "kilder": [
+      "patent-us2173286"
+     ]
+    },
+    {
+     "id": "electrina",
+     "tittel": {
+      "no": "Electrina og navnet Elna",
+      "da": "Electrina og navnet Elna",
+      "sv": "Electrina och namnet Elna",
+      "en": "Electrina and the name Elna",
+      "de": "Electrina und der Name Elna"
+     },
+     "tekst": {
+      "no": "På slutten av 1936 startet gruppen to selskaper. Electrina i Monaco eide patentene og pengene. Elna S.A. i Genève skulle lage og selge maskinen. Navnet Elna blir ofte forklart med Electrina. En annen forklaring er det tyske Elektrische Nähmaschine.",
+      "da": "I slutningen af 1936 startede gruppen to selskaber. Electrina i Monaco ejede patenterne og pengene. Elna S.A. i Genève skulle lave og sælge maskinen. Navnet Elna forklares ofte med Electrina. En anden forklaring er det tyske Elektrische Nähmaschine.",
+      "sv": "I slutet av 1936 startade gruppen två bolag. Electrina i Monaco ägde patenten och pengarna. Elna S.A. i Genève skulle tillverka och sälja maskinen. Namnet Elna förklaras ofta med Electrina. En annan förklaring är tyskans Elektrische Nähmaschine.",
+      "en": "At the end of 1936 the group started two companies. Electrina in Monaco held the patents and the money. Elna S.A. in Geneva was to make and sell the machine. The name Elna is often explained by Electrina. Another explanation is the German Elektrische Nähmaschine.",
+      "de": "Ende 1936 gründete die Gruppe zwei Gesellschaften. Electrina in Monaco hielt die Patente und das Geld. Die Elna S.A. in Genf sollte die Maschine bauen und verkaufen. Der Name Elna wird oft von Electrina abgeleitet. Eine andere Erklärung ist Elektrische Nähmaschine."
+     },
+     "kilder": [
+      "fulls-casas-2024",
+      "needlebar-elna",
+      "frommel-tavaro-2020"
+     ]
+    },
+    {
+     "id": "etter-krigen",
+     "tittel": {
+      "no": "1939: alene igjen i Sveits",
+      "da": "1939: alene tilbage i Schweiz",
+      "sv": "1939: ensam kvar i Schweiz",
+      "en": "1939: the one who stayed",
+      "de": "1939: allein in der Schweiz geblieben"
+     },
+     "tekst": {
+      "no": "De første maskinene kom i salg våren 1939, men det ble få. Da borgerkrigen var slutt, reiste partnerne hjem til Catalonia. Casas ble igjen, og arbeidet stanset nesten opp. Han skal ha bodd på et hotellrom i Genève, uten penger til å starte produksjon.",
+      "da": "De første maskiner kom til salg i foråret 1939, men det blev kun til få. Da borgerkrigen var slut, rejste partnerne hjem til Catalonien. Casas blev tilbage, og arbejdet gik næsten i stå. Han skal have boet på et hotelværelse i Genève uden penge til at starte produktion.",
+      "sv": "De första maskinerna började säljas våren 1939, men de blev få. När inbördeskriget var slut reste partnerna hem till Katalonien. Casas stannade kvar och arbetet avstannade nästan. Han ska ha bott på ett hotellrum i Genève, utan pengar att starta produktion.",
+      "en": "The first machines went on sale in spring 1939, but there were only a few. When the Civil War ended, the partners went home to Catalonia. Casas stayed, and the work almost came to a halt. He is said to have lived in a hotel room in Geneva, without the money to start production.",
+      "de": "Die ersten Maschinen kamen im Frühjahr 1939 in den Verkauf, es blieben aber wenige. Als der Bürgerkrieg vorbei war, kehrten die Partner nach Katalonien zurück. Casas blieb, und die Arbeit kam fast zum Stillstand. Er soll in Genf in einem Hotelzimmer gewohnt haben, ohne Geld für eine Produktion."
+     },
+     "kilder": [
+      "fulls-casas-2024",
+      "stabbymachine-elna",
+      "wikipedia-elna-en"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tavaro",
+   "tittel": {
+    "no": "Samarbeidet med Tavaro",
+    "da": "Samarbejdet med Tavaro",
+    "sv": "Samarbetet med Tavaro",
+    "en": "Working with Tavaro",
+    "de": "Die Zusammenarbeit mit Tavaro"
+   },
+   "avsnitt": [
+    {
+     "id": "avtalen",
+     "tittel": {
+      "no": "1940: avtalen",
+      "da": "1940: aftalen",
+      "sv": "1940: avtalet",
+      "en": "1940: the agreement",
+      "de": "1940: die Vereinbarung"
+     },
+     "tekst": {
+      "no": "Sommeren 1940 kjøpte Mefina S.A. Elna og alle patentene. Mefina hadde et datterselskap i Genève, Tavaro. Casas ble ansatt som teknisk rådgiver. Han fikk fast lønn og en avgift for hver maskin som ble laget etter patentene hans. Hvor mye han fikk, vet vi ikke.",
+      "da": "I sommeren 1940 købte Mefina S.A. Elna og alle patenterne. Mefina havde et datterselskab i Genève, Tavaro. Casas blev ansat som teknisk rådgiver. Han fik fast løn og en afgift for hver maskine, der blev lavet efter hans patenter. Hvor meget han fik, ved vi ikke.",
+      "sv": "Sommaren 1940 köpte Mefina S.A. Elna och alla patenten. Mefina hade ett dotterbolag i Genève, Tavaro. Casas anställdes som teknisk rådgivare. Han fick fast lön och en avgift för varje maskin som gjordes enligt hans patent. Hur mycket han fick vet vi inte.",
+      "en": "In summer 1940 Mefina S.A. bought Elna and all the patents. Mefina had a subsidiary in Geneva, Tavaro. Casas was hired as technical adviser. He got a fixed salary and a royalty on every machine made under his patents. We do not know how much he was paid.",
+      "de": "Im Sommer 1940 kaufte die Mefina S.A. Elna und alle Patente. Mefina hatte in Genf eine Tochterfirma, Tavaro. Casas wurde als technischer Berater angestellt. Er erhielt ein festes Gehalt und eine Lizenzgebühr für jede Maschine nach seinen Patenten. Wie viel er bekam, wissen wir nicht."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "uenighet",
+     "tittel": {
+      "no": "Andre fortellinger om avtalen",
+      "da": "Andre fortællinger om aftalen",
+      "sv": "Andra berättelser om avtalet",
+      "en": "Other accounts of the agreement",
+      "de": "Andere Darstellungen"
+     },
+     "tekst": {
+      "no": "Elnas egen historie sier at Casas selv kom til Tavaro med tegningene sent i 1930-årene. Andre skriver at han forhandlet med Tavaro. Det er heller ikke klart hvordan Mefina og Tavaro hang sammen. Mange av patentene hans ble overført til Mefina.",
+      "da": "Elnas egen historie siger, at Casas selv kom til Tavaro med tegningerne sidst i 1930'erne. Andre skriver, at han forhandlede med Tavaro. Det er heller ikke klart, hvordan Mefina og Tavaro hang sammen. Mange af hans patenter blev overført til Mefina.",
+      "sv": "Elnas egen historia säger att Casas själv kom till Tavaro med ritningarna i slutet av 1930-talet. Andra skriver att han förhandlade med Tavaro. Det är inte heller klart hur Mefina och Tavaro hängde ihop. Många av hans patent överfördes till Mefina.",
+      "en": "Elna's own history says that Casas himself brought the designs to Tavaro in the late 1930s. Others write that he negotiated with Tavaro. Nor is it clear how Mefina and Tavaro were connected. Many of his patents were transferred to Mefina.",
+      "de": "Laut Elnas eigener Firmengeschichte kam Casas Ende der 1930er-Jahre selbst mit den Plänen zu Tavaro. Andere schreiben, er habe mit Tavaro verhandelt. Unklar ist auch, wie Mefina und Tavaro zusammenhingen. Viele seiner Patente gingen an Mefina über."
+     },
+     "kilder": [
+      "ismacs-elna-historie",
+      "needlebar-elna"
+     ]
+    },
+    {
+     "id": "krigsfabrikk",
+     "tittel": {
+      "no": "Tavaro og krigen",
+      "da": "Tavaro og krigen",
+      "sv": "Tavaro och kriget",
+      "en": "Tavaro and the war",
+      "de": "Tavaro und der Krieg"
+     },
+     "tekst": {
+      "no": "Tavaro ble startet i 1934 for å lage tennrør til granater. Fra 1940 til 1943 leverte firmaet omkring 1,7 millioner tennrør til Tyskland, samtidig som symaskinen ble satt i produksjon. Vi har ikke funnet noe som tyder på at Casas arbeidet med tennrørene.",
+      "da": "Tavaro blev startet i 1934 for at lave brandrør til granater. Fra 1940 til 1943 leverede firmaet omkring 1,7 millioner brandrør til Tyskland, samtidig med at symaskinen blev sat i produktion. Vi har ikke fundet noget, der tyder på, at Casas arbejdede med brandrørene.",
+      "sv": "Tavaro startades 1934 för att tillverka tändrör till granater. Från 1940 till 1943 levererade företaget omkring 1,7 miljoner tändrör till Tyskland, samtidigt som symaskinen sattes i produktion. Vi har inte hittat något som tyder på att Casas arbetade med tändrören.",
+      "en": "Tavaro was started in 1934 to make fuzes for shells. From 1940 to 1943 it delivered about 1.7 million fuzes to Germany, while the sewing machine was being put into production. We have found nothing to suggest that Casas worked on the fuzes.",
+      "de": "Tavaro wurde 1934 gegründet, um Granatzünder herzustellen. Von 1940 bis 1943 lieferte die Firma rund 1,7 Millionen Zünder an Deutschland, während die Nähmaschine in Produktion ging. Wir haben keinen Hinweis darauf gefunden, dass Casas an den Zündern arbeitete."
+     },
+     "kilder": [
+      "hls-tavaro",
+      "stabbymachine-elna"
+     ]
+    },
+    {
+     "id": "elna-1",
+     "tittel": {
+      "no": "Elna 1 blir en suksess",
+      "da": "Elna 1 bliver en succes",
+      "sv": "Elna 1 blir en framgång",
+      "en": "The Elna 1 succeeds",
+      "de": "Die Elna 1 wird ein Erfolg"
+     },
+     "tekst": {
+      "no": "Maskinen ble først solgt i Sveits. Fra 1945 ble den eksportert, og etter få år var den til salgs i nesten hundre land. Det ble laget omkring 487 000 av den første modellen. Det var arbeiderne på fabrikken i Genève som bygde dem.",
+      "da": "Maskinen blev først solgt i Schweiz. Fra 1945 blev den eksporteret, og efter få år var den til salg i næsten hundrede lande. Der blev lavet omkring 487.000 af den første model. Det var arbejderne på fabrikken i Genève, der byggede dem.",
+      "sv": "Maskinen såldes först i Schweiz. Från 1945 exporterades den, och efter några år fanns den till salu i nästan hundra länder. Omkring 487 000 av den första modellen tillverkades. Det var arbetarna i fabriken i Genève som byggde dem.",
+      "en": "The machine was first sold in Switzerland. It was exported from 1945, and within a few years it was on sale in nearly a hundred countries. About 487,000 of the first model were made. It was the workers in the Geneva factory who built them.",
+      "de": "Die Maschine wurde zuerst in der Schweiz verkauft. Ab 1945 wurde sie exportiert, und nach wenigen Jahren gab es sie in fast hundert Ländern. Vom ersten Modell entstanden rund 487.000 Stück. Gebaut haben sie die Arbeiterinnen und Arbeiter der Fabrik in Genf."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oppfinnelser",
+   "tittel": {
+    "no": "Oppfinnelser og patenter",
+    "da": "Opfindelser og patenter",
+    "sv": "Uppfinningar och patent",
+    "en": "Inventions and patents",
+    "de": "Erfindungen und Patente"
+   },
+   "avsnitt": [
+    {
+     "id": "oversikt",
+     "tittel": {
+      "no": "Hvor mange patenter?",
+      "da": "Hvor mange patenter?",
+      "sv": "Hur många patent?",
+      "en": "How many patents?",
+      "de": "Wie viele Patente?"
+     },
+     "tekst": {
+      "no": "Et patentregister på nettet viser 34 patentdokumenter på navnet hans, det første fra 1932. De er fra Spania, Sveits, Storbritannia, USA, Tyskland og Frankrike. Den samme oppfinnelsen kan ha patent i flere land, så antallet oppfinnelser er lavere. Patenter som sto på Mefina, kan mangle.",
+      "da": "Et patentregister på nettet viser 34 patentdokumenter i hans navn, det første fra 1932. De er fra Spanien, Schweiz, Storbritannien, USA, Tyskland og Frankrig. Den samme opfindelse kan have patent i flere lande, så antallet af opfindelser er lavere. Patenter, der stod i Mefinas navn, kan mangle.",
+      "sv": "Ett patentregister på nätet visar 34 patentdokument i hans namn, det första från 1932. De är från Spanien, Schweiz, Storbritannien, USA, Tyskland och Frankrike. Samma uppfinning kan ha patent i flera länder, så antalet uppfinningar är lägre. Patent som stod på Mefina kan saknas.",
+      "en": "An online patent register lists 34 patent documents in his name, the first from 1932. They are from Spain, Switzerland, the United Kingdom, the USA, Germany and France. One invention can have patents in several countries, so the number of inventions is lower. Patents held by Mefina may be missing.",
+      "de": "Ein Patentverzeichnis im Netz führt 34 Patentdokumente auf seinen Namen, das erste von 1932. Sie stammen aus Spanien, der Schweiz, Großbritannien, den USA, Deutschland und Frankreich. Eine Erfindung kann in mehreren Ländern patentiert sein, die Zahl der Erfindungen ist also kleiner. Patente auf den Namen Mefina können fehlen."
+     },
+     "kilder": [
+      "goodip-casas"
+     ]
+    },
+    {
+     "id": "kofferten",
+     "tittel": {
+      "no": "Kofferten som blir sybord",
+      "da": "Kufferten, der bliver til sybord",
+      "sv": "Väskan som blir sybord",
+      "en": "The case that becomes a table",
+      "de": "Der Koffer, der zum Nähtisch wird"
+     },
+     "tekst": {
+      "no": "I desember 1936 søkte Casas om amerikansk patent på en bærekoffert som kan brettes ut til et bord rundt maskinen. Han fikk patentet, nummer 2,148,645, i februar 1939. En slik koffert fulgte senere med Elna 1.",
+      "da": "I december 1936 søgte Casas om amerikansk patent på en bærekuffert, der kan foldes ud til et bord omkring maskinen. Han fik patentet, nummer 2,148,645, i februar 1939. Sådan en kuffert fulgte senere med Elna 1.",
+      "sv": "I december 1936 sökte Casas amerikanskt patent på en bärväska som kan vikas ut till ett bord runt maskinen. Han fick patentet, nummer 2,148,645, i februari 1939. En sådan väska följde senare med Elna 1.",
+      "en": "In December 1936 Casas applied for a US patent on a carrying case that unfolds into a table around the machine. The patent, number 2,148,645, was granted in February 1939. A case like this later came with the Elna 1.",
+      "de": "Im Dezember 1936 meldete Casas in den USA einen Tragekoffer zum Patent an, der sich zu einem Tisch um die Maschine aufklappen lässt. Das Patent mit der Nummer 2,148,645 wurde im Februar 1939 erteilt. Ein solcher Koffer gehörte später zur Elna 1."
+     },
+     "kilder": [
+      "stabbymachine-elna"
+     ]
+    },
+    {
+     "id": "deler-1936",
+     "tittel": {
+      "no": "Små deler som gjør sying lettere",
+      "da": "Små dele, der gør syning lettere",
+      "sv": "Små delar som gör det lättare att sy",
+      "en": "Small parts that make sewing easier",
+      "de": "Kleine Teile, die das Nähen erleichtern"
+     },
+     "tekst": {
+      "no": "Andre patenter gjelder trådspenning, sylys, griper og mating av stoffet. Koblingen fra 1936 gjør at motoren kan spole tråd uten at resten av maskinen går. Den stopper også spolingen når spolen er full.",
+      "da": "Andre patenter gælder trådspænding, sylys, griber og fremføring af stoffet. Koblingen fra 1936 gør, at motoren kan spole tråd, uden at resten af maskinen kører. Den stopper også spolingen, når spolen er fuld.",
+      "sv": "Andra patent gäller trådspänning, sybelysning, gripare och matning av tyget. Kopplingen från 1936 gör att motorn kan spola tråd utan att resten av maskinen går. Den stoppar också spolningen när spolen är full.",
+      "en": "Other patents cover thread tension, the sewing light, the hook and the feeding of the fabric. The coupling from 1936 lets the motor wind a bobbin while the rest of the machine stands still. It also stops winding when the bobbin is full.",
+      "de": "Andere Patente betreffen Fadenspannung, Nählicht, Greifer und Stofftransport. Mit der Kupplung von 1936 kann der Motor Garn aufspulen, ohne dass der Rest der Maschine läuft. Sie beendet das Spulen auch, wenn die Spule voll ist."
+     },
+     "kilder": [
+      "patent-us2173286",
+      "goodip-casas"
+     ]
+    },
+    {
+     "id": "supermatic",
+     "tittel": {
+      "no": "Elnagraph og Supermatic",
+      "da": "Elnagraph og Supermatic",
+      "sv": "Elnagraph och Supermatic",
+      "en": "The Elnagraph and the Supermatic",
+      "de": "Elnagraph und Supermatic"
+     },
+     "tekst": {
+      "no": "Fra slutten av 1948 til desember 1949 søkte Casas om omkring seksten patenter til neste maskin. Viktigst var Elnagraph, der skiver som kan byttes, styrer pyntesømmene. Elna Supermatic ble vist fram i 1952. Til 1978 ble det laget nesten 2,5 millioner av den og variantene.",
+      "da": "Fra slutningen af 1948 til december 1949 søgte Casas om omkring seksten patenter til den næste maskine. Vigtigst var Elnagraph, hvor skiver, der kan skiftes, styrer pyntesømmene. Elna Supermatic blev vist frem i 1952. Indtil 1978 blev der lavet næsten 2,5 millioner af den og varianterne.",
+      "sv": "Från slutet av 1948 till december 1949 sökte Casas omkring sexton patent för nästa maskin. Viktigast var Elnagraph, där utbytbara skivor styr dekorsömmarna. Elna Supermatic visades 1952. Till 1978 tillverkades nästan 2,5 miljoner av den och varianterna.",
+      "en": "From late 1948 to December 1949 Casas applied for about sixteen patents for the next machine. The most important was the Elnagraph, in which interchangeable discs control the decorative stitches. The Elna Supermatic was shown in 1952. By 1978 almost 2.5 million of it and its variants had been made.",
+      "de": "Von Ende 1948 bis Dezember 1949 meldete Casas rund sechzehn Patente für die nächste Maschine an. Am wichtigsten war der Elnagraph, bei dem auswechselbare Scheiben die Zierstiche steuern. Die Elna Supermatic wurde 1952 vorgestellt. Bis 1978 entstanden von ihr und ihren Varianten fast 2,5 Millionen."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "junior",
+     "tittel": {
+      "no": "En symaskin til datteren",
+      "da": "En symaskine til datteren",
+      "sv": "En symaskin till dottern",
+      "en": "A sewing machine for his daughter",
+      "de": "Eine Nähmaschine für die Tochter"
+     },
+     "tekst": {
+      "no": "Casas laget også en liten symaskin til datteren sin. Tavaro satte den i produksjon og solgte den som Elna Junior.",
+      "da": "Casas lavede også en lille symaskine til sin datter. Tavaro satte den i produktion og solgte den som Elna Junior.",
+      "sv": "Casas gjorde också en liten symaskin till sin dotter. Tavaro satte den i produktion och sålde den som Elna Junior.",
+      "en": "Casas also designed a small sewing machine for his daughter. Tavaro put it into production and sold it as the Elna Junior.",
+      "de": "Casas entwarf auch eine kleine Nähmaschine für seine Tochter. Tavaro nahm sie in die Produktion auf und verkaufte sie als Elna Junior."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "senere",
+   "tittel": {
+    "no": "De senere årene",
+    "da": "De senere år",
+    "sv": "De senare åren",
+    "en": "The later years",
+    "de": "Die späteren Jahre"
+   },
+   "avsnitt": [
+    {
+     "id": "raadgiver",
+     "tittel": {
+      "no": "Teknisk rådgiver",
+      "da": "Teknisk rådgiver",
+      "sv": "Teknisk rådgivare",
+      "en": "Technical adviser",
+      "de": "Technischer Berater"
+     },
+     "tekst": {
+      "no": "Casas var teknisk rådgiver gjennom hele tiden hos Tavaro og søkte aldri en lederstilling. Fra tidlig i 1960-årene arbeidet han mest med mindre deler. Det siste symaskinpatentet, på en justerbar trykkfot, kom i mai 1971, kort før han ble pensjonist.",
+      "da": "Casas var teknisk rådgiver i hele tiden hos Tavaro og søgte aldrig en lederstilling. Fra begyndelsen af 1960'erne arbejdede han mest med mindre dele. Det sidste symaskinepatent, på en justerbar trykfod, kom i maj 1971, kort før han gik på pension.",
+      "sv": "Casas var teknisk rådgivare under hela tiden hos Tavaro och sökte aldrig en chefstjänst. Från början av 1960-talet arbetade han mest med mindre delar. Det sista symaskinspatentet, på en justerbar pressarfot, kom i maj 1971, strax före pensionen.",
+      "en": "Casas was a technical adviser throughout his time at Tavaro and never sought a management post. From the early 1960s he worked mostly on smaller parts. His last sewing machine patent, on an adjustable presser foot, came in May 1971, shortly before he retired.",
+      "de": "Casas blieb während seiner ganzen Zeit bei Tavaro technischer Berater und strebte nie eine Leitungsposition an. Ab den frühen 1960er-Jahren arbeitete er vor allem an kleineren Teilen. Sein letztes Nähmaschinenpatent, für einen verstellbaren Nähfuß, folgte im Mai 1971, kurz vor dem Ruhestand."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "luftfilter",
+     "tittel": {
+      "no": "Et luftfilter etter symaskinene",
+      "da": "Et luftfilter efter symaskinerne",
+      "sv": "Ett luftfilter efter symaskinerna",
+      "en": "An air filter after the sewing machines",
+      "de": "Ein Luftfilter nach den Nähmaschinen"
+     },
+     "tekst": {
+      "no": "I mai 1979 ble det søkt om sveitsisk patent på et luftfilter til motorer, som også gjør luften fuktig. Det sto på navnet Ramon Casas Robert og ble tatt ut i flere land. Trolig er det samme mann, da 74 år gammel.",
+      "da": "I maj 1979 blev der søgt om schweizisk patent på et luftfilter til motorer, som også gør luften fugtig. Det stod i navnet Ramon Casas Robert og blev taget i flere lande. Det er sandsynligvis den samme mand, dengang 74 år gammel.",
+      "sv": "I maj 1979 söktes schweiziskt patent på ett luftfilter för motorer som också fuktar luften. Det stod på namnet Ramon Casas Robert och togs ut i flera länder. Troligen är det samma man, då 74 år gammal.",
+      "en": "In May 1979 a Swiss patent was applied for, on an air filter for engines that also moistens the air. It was in the name of Ramon Casas Robert and was taken out in several countries. It is probably the same man, then aged 74.",
+      "de": "Im Mai 1979 wurde in der Schweiz ein Luftfilter für Motoren zum Patent angemeldet, der die Luft auch befeuchtet. Es lief auf den Namen Ramon Casas Robert und wurde in mehreren Ländern angemeldet. Wahrscheinlich ist es derselbe Mann, damals 74 Jahre alt."
+     },
+     "kilder": [
+      "patent-us4289508",
+      "goodip-casas"
+     ]
+    },
+    {
+     "id": "dod",
+     "tittel": {
+      "no": "Den ukjente oppfinneren",
+      "da": "Den ukendte opfinder",
+      "sv": "Den okände uppfinnaren",
+      "en": "The unknown inventor",
+      "de": "Der unbekannte Erfinder"
+     },
+     "tekst": {
+      "no": "Ramon Casas døde i Genève 25. mai 1993, 88 år gammel. I en artikkel i et katalansk ingeniørblad fra 2024 blir han kalt «den ukjente oppfinneren». Den bygger blant annet på bilder og skisser fra familien.",
+      "da": "Ramon Casas døde i Genève den 25. maj 1993, 88 år gammel. I en artikel i et catalansk ingeniørblad fra 2024 kaldes han »den ukendte opfinder«. Den bygger blandt andet på billeder og skitser fra familien.",
+      "sv": "Ramon Casas dog i Genève den 25 maj 1993, 88 år gammal. I en artikel i en katalansk ingenjörstidning från 2024 kallas han ”den okände uppfinnaren”. Den bygger bland annat på bilder och skisser från familjen.",
+      "en": "Ramon Casas died in Geneva on 25 May 1993, aged 88. A 2024 article in a Catalan engineering magazine calls him “the unknown inventor”. It draws on photographs and sketches from the family, among other things.",
+      "de": "Ramon Casas starb am 25. Mai 1993 mit 88 Jahren in Genf. Ein Artikel in einer katalanischen Ingenieurzeitschrift von 2024 nennt ihn „den unbekannten Erfinder“. Er stützt sich unter anderem auf Fotos und Skizzen der Familie."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    }
+   ]
+  }
+ ]
+}
