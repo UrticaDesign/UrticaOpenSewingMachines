@@ -464,7 +464,7 @@
   var TEMA = ["modell", "fabrikk", "arbeid", "teknikk", "strom", "krig", "japan"], tl = { tema: "", merke: "" };
   function tlLenke(r) {
     var m = r.indexOf("maskin-") === 0 && maskin[r.slice(7)], x = merkene().filter(function (y) { return y.id === r; })[0], d = D.historie.deler.filter(function (y) { return "historie-" + y.id === r; })[0];
-    return m ? inn(r, navn(m)) : x ? inn(r, x.navn) : d ? inn(r, t("historie") + ": " + o(d.tittel)) : r === "zigzag" ? inn(r, t(r)) : null;
+    return m ? inn(r, navn(m)) : x ? inn(r, x.navn) : d ? inn(r, t("historie") + ": " + o(d.tittel)) : r === "zigzag" || r === "patentkrigen" ? inn(r, t(r)) : null;
   }
   // Året vises som tall når det er kjent, med «ca.» når kilden er usikker, og ellers bare i teksten ved siden av.
   function tlAar(m) {
@@ -994,6 +994,12 @@
         h("span", { class: "nivaa" }, t("museer_" + x.status))));
     }));
   }
+  function museumsliste(liste) {
+    return h("ul", { class: "grupper" }, liste.slice().sort(function (a, c) { return o(a.land).localeCompare(o(c.land), S.spraak) || a.sted.localeCompare(c.sted, S.spraak); }).map(function (x) {
+      return h("li", {}, h("a", { href: x.url, target: "_blank", rel: "noopener noreferrer", "data-link-type": "external", "aria-label": x.navn + ", " + x.sted + ". " + t("salg_ny") }, x.navn + " ↗"),
+        h("span", { class: "nivaa" }, x.sted + ", " + o(x.land)), h("span", {}, o(x.om)));
+    }));
+  }
   function museumside(id) {
     var ms = D.maskiner.slice().sort(function (a, c) { return navn(a).localeCompare(navn(c), S.spraak, { numeric: true }); }), merke = merkene().filter(function (x) { return x.ms.length && x.id !== "merke-flere-merker"; });
     var m = maskin[id], b = merke.filter(function (x) { return x.id === id; })[0];
@@ -1006,10 +1012,9 @@
       museumslenker(m ? museumsord(m) : b ? b.navn : ""),
       h("div", { class: "resultat" }, h("h2", {}, t("museer_raad_t")), h("ul", {}, t("museer_raad").split("|").map(function (x) { return h("li", {}, x); }))),
       h("h2", {}, t("museer_besok")), h("p", {}, t("museer_ring", { d: D.museer.kontrollert })),
-      h("ul", { class: "grupper" }, D.museer.besok.map(function (x) {
-        return h("li", {}, h("a", { href: x.url, target: "_blank", rel: "noopener noreferrer", "data-link-type": "external", "aria-label": x.navn + ", " + x.sted + ". " + t("salg_ny") }, x.navn + " ↗"),
-          h("span", { class: "nivaa" }, x.sted + ", " + o(x.land)), h("span", {}, o(x.om)));
-      })),
+      museumsliste(D.museer.besok),
+      h("h2", {}, t("museer_samling")), h("p", {}, t("museer_samling_i")), museumsliste(D.museer.samling),
+      h("h2", {}, t("museer_teknikk")), museumsliste(D.museer.teknikk), h("h2", {}, t("museer_arbeid")), museumsliste(D.museer.arbeid),
       h("p", { class: "nivaa" }, t("museer_om")));
   }
 
@@ -1258,7 +1263,7 @@
     }), venteliste(bv, boker.length)) : null;
   }
   // Tilbehør, teknikker og sømmer. Hvert avsnitt har sin egen adresse, som #sommer-zigzag.
-  var SYSIDER = ["tilbehor", "sommer", "alder", "reparere", "avbetaling", "arbeidstid", "rettssaker", "zigzag", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom"].filter(function (s1) { return D[s1]; });
+  var SYSIDER = ["tilbehor", "sommer", "alder", "reparere", "avbetaling", "arbeidstid", "rettssaker", "patentkrigen", "zigzag", "casas", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom"].filter(function (s1) { return D[s1]; });
   function sydeler(side1) { return side1 !== "sommer" ? D[side1].deler.map(function (d) { return { id: d.id, tittel: d.tittel, forbehold: d.forbehold, l: d.avsnitt }; }) : D.sommer.grupper.map(function (g) { return { id: g.id, tittel: g.tittel, forklaring: g.forklaring, l: g.sommer }; }); }
   function sypunkt(r) {
     var m = new RegExp("^(" + SYSIDER.join("|") + ")-(.+)$").exec(r);
@@ -1317,7 +1322,7 @@
   function sommerside() { return syside("sommer"); }
   function lenkelinje(l) { return h("p", {}, t("sy_se"), ramset2(l.map(function (r) { return inn(r, t(r)); }))); }
   // Temasidene: forbeholdet først, og lenker videre nederst.
-  var TEMALENKER = { arbeidstid: ["avbetaling", "historie", "reparere"], zigzag: ["sommer", "virker", "tidslinje", "historie", "rettssaker"], reklame: ["design", "historie", "museer"], design: ["reklame", "alder", "historie"], minner: [], skolen: ["sytips", "historie"], krig: ["mellomkrig"], mellomkrig: ["historie", "tidslinje", "avbetaling", "sytips", "zigzag", "krig", "skolen", "reklame"], monstre: ["sytips", "sommer", "tilbehor", "aviser"], verden: ["historie", "avbetaling", "singerfabrikker", "kart"], andrebehov: ["merker", "museer"], syom: ["sytips", "sommer", "tilbehor", "reparere"], tryggbruk: ["trygg", "reparere"] };
+  var TEMALENKER = { patentkrigen: ["historie", "tidslinje", "virker", "rettssaker", "avbetaling"], casas: ["historie", "krig", "zigzag", "design"], arbeidstid: ["avbetaling", "historie", "reparere"], zigzag: ["sommer", "virker", "tidslinje", "historie", "rettssaker"], reklame: ["design", "historie", "museer"], design: ["reklame", "alder", "historie"], minner: [], skolen: ["sytips", "historie"], krig: ["mellomkrig"], mellomkrig: ["historie", "tidslinje", "avbetaling", "sytips", "zigzag", "krig", "skolen", "reklame"], monstre: ["sytips", "sommer", "tilbehor", "aviser"], verden: ["historie", "avbetaling", "singerfabrikker", "kart"], andrebehov: ["merker", "museer"], syom: ["sytips", "sommer", "tilbehor", "reparere"], tryggbruk: ["trygg", "reparere"] };
   function temaside(side1) {
     var Y = D[side1], l = TEMALENKER[side1].concat(Y.videre_lenker || []).filter(function (r) { return SIDER[r]; });
     return syside(side1, Y.forbehold ? h("p", side1 === "tryggbruk" ? { class: "varsel", role: "note", id: "tb-utkast" } : { class: "nivaa" }, o(Y.forbehold)) : null, [Y.videre ? [h("h2", {}, o(Y.videre)), h("p", {}, o(Y.videre_tekst))] : null, lenkelinje(l)]);
@@ -1561,7 +1566,7 @@
   // Disse sidene handler om kilder og finnes bare i avansert visning.
   var KILDESIDER = ["kilder", "papirboker", "venter", "godkjent", "avvist", "mangler", "stikkord"].filter(function (k) { return SIDER[k]; });
   // Menyen er delt i fire grupper. På små skjermer ligger den bak en knapp.
-  var MENY = [["merker", "finn", "alder", "sok", "andrebehov", "deler", "salg"], ["virker", "trygg", "tryggbruk", "raad", "reparere", "sytips", "tilbehor", "sommer", "syom", "monstre", "ordliste"], ["historie", "tidslinje", "zigzag", "design", "reklame", "avbetaling", "arbeidstid", "rettssaker", "skolen", "minner", "mellomkrig", "krig", "verden"], ["kart", "singerfabrikker", "museer", "aviser", "grupper"], ["kilder", "bidra", "om"]], menyAapen = false;
+  var MENY = [["merker", "finn", "alder", "sok", "andrebehov", "deler", "salg"], ["virker", "trygg", "tryggbruk", "raad", "reparere", "sytips", "tilbehor", "sommer", "syom", "monstre", "ordliste"], ["historie", "tidslinje", "patentkrigen", "casas", "zigzag", "design", "reklame", "avbetaling", "arbeidstid", "rettssaker", "skolen", "minner", "mellomkrig", "krig", "verden"], ["kart", "singerfabrikker", "museer", "aviser", "grupper"], ["kilder", "bidra", "om"]], menyAapen = false;
   function rute() { var r = location.hash.slice(1); return { bekreftelser: "kilder", sjekket: "godkjent" }[r] || r; }
   function erMerke(r) { return merkene().some(function (x) { return x.id === r; }); }
   function erSalg(r) { return r.indexOf("salg-") === 0 && (Object.prototype.hasOwnProperty.call(maskin, r.slice(5)) || erMerke(r.slice(5))); }
