@@ -1,0 +1,206 @@
+{
+  "id": "husqvarna-12-cbn",
+  "merke": "Husqvarna",
+  "modell": "12 CB-N",
+  "klasse": "12",
+  "undermerker": [
+    "CB-N",
+    "CB-n",
+    "klasse 12"
+  ],
+  "aar_fra": 1934,
+  "aar_til": 1955,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Huskvarna",
+      "region": "",
+      "land": "Sverige",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "sentralspole",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1934–1955",
+        "da": "1934–1955",
+        "sv": "1934–1955",
+        "en": "1934–1955"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna",
+        "gamlesymaskiner-cbn",
+        "appelklyftig-cbn",
+        "nmv-husqvarna"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Huskvarna, Sverige",
+        "da": "Huskvarna, Sverige",
+        "sv": "Huskvarna, Sverige",
+        "en": "Huskvarna, Sweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-husqvarna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-husqvarna"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke eller motor",
+        "da": "Trædeværk eller motor",
+        "sv": "Trampa eller motor",
+        "en": "Treadle or motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna",
+        "appelklyftig-cbn"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Formen på armen er ikke bekreftet",
+        "da": "Armens form er ikke bekræftet",
+        "sv": "Armens form är inte bekräftad",
+        "en": "Arm type not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "griper": {
+      "tekst": {
+        "no": "Sentralspolegriper",
+        "da": "Centralspolegriber",
+        "sv": "Centralspolgripare",
+        "en": "Central bobbin hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-husqvarna"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund sentralspole. Spoletypen er ikke bekreftet.",
+        "da": "Rund centralspole. Spoletypen er ikke bekræftet.",
+        "sv": "Rund centralspole. Spoltypen är inte bekräftad.",
+        "en": "Round central bobbin. The bobbin type is not confirmed."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-husqvarna"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm på tråkkeutgaven. Motoren kan være av et annet merke. Se på motorens merkeplate.",
+        "da": "Ingen strøm på trædeudgaven. Motoren kan være af et andet mærke. Se på motorens mærkeplade.",
+        "sv": "Ingen ström på trampmodellen. Motorn kan vara av ett annat märke. Titta på motorns märkplåt.",
+        "en": "No electricity on the treadle version. The motor may be of another make. Check the motor plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "appelklyftig-cbn"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Svart eller grønn rettsømsmaskin, en av de mest utbredte fra Husqvarna.",
+    "da": "Sort eller grøn ligesømsmaskine, en af de mest udbredte fra Husqvarna.",
+    "sv": "Svart eller grön raksömsmaskin, en av de vanligaste från Husqvarna.",
+    "en": "Black or green straight-stitch machine, one of the most common from Husqvarna."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Klasse 12 CB-N ble laget fra 1934 til 1955, i over en million eksemplarer. Den var også den første fra Husqvarna med elektrisk motor.",
+          "da": "Klasse 12 CB-N blev lavet fra 1934 til 1955 i over en million eksemplarer. Den var også den første fra Husqvarna med elektrisk motor.",
+          "sv": "Klass 12 CB-N tillverkades från 1934 till 1955, i över en miljon exemplar. Den var också den första från Husqvarna med elektrisk motor.",
+          "en": "Class 12 CB-N was made from 1934 to 1955, in more than a million copies. It was also Husqvarna's first with an electric motor."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den finnes i svart, i mørkegrønn hammerlakk og i blank grønn. Fargen kan hjelpe deg å anslå alderen.",
+          "da": "Den findes i sort, i mørkegrøn hammerlak og i blank grøn. Farven kan hjælpe dig med at anslå alderen.",
+          "sv": "Den finns i svart, i mörkgrön hammarlack och i blankt grönt. Färgen kan hjälpa dig att uppskatta åldern.",
+          "en": "It comes in black, dark green hammertone and gloss green. The colour can help you estimate its age."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ]
+  }
+}

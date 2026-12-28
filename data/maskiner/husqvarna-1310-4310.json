@@ -1,0 +1,197 @@
+{
+  "id": "husqvarna-1310-4310",
+  "merke": "Husqvarna",
+  "modell": "1310, 3310 og 4310",
+  "klasse": "3000",
+  "undermerker": [
+    "Combina",
+    "Practica",
+    "1310",
+    "3310",
+    "4310"
+  ],
+  "aar_fra": 1967,
+  "aar_til": 1972,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Huskvarna",
+      "region": "",
+      "land": "Sverige",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1967–1972",
+        "da": "1967–1972",
+        "sv": "1967–1972",
+        "en": "1967–1972"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Huskvarna, Sverige",
+        "da": "Huskvarna, Sverige",
+        "sv": "Huskvarna, Sverige",
+        "en": "Huskvarna, Sweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-1310-manual-en"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm. Noen utgaver har mønstersøm.",
+        "da": "Ligesøm og zigzagsøm. Nogle udgaver har mønstersøm.",
+        "sv": "Raksöm och sicksacksöm. Vissa utföranden har mönstersöm.",
+        "en": "Straight and zigzag. Some versions have pattern stitches."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-1310-manual-en"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor bak, med gir",
+        "da": "Elektrisk motor bagpå, med gear",
+        "sv": "Elektrisk motor baktill, med växel",
+        "en": "Electric motor at the back, with reduction gear"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-1310-manual-en"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-1310-manual-en"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 (130/705 H)",
+        "da": "705 (130/705 H)",
+        "sv": "705 (130/705 H)",
+        "en": "705 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-1310-manual-en"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side vender bort fra deg",
+        "da": "Flad side vender væk fra dig",
+        "sv": "Platt sida vetter bort från dig",
+        "en": "Flat side faces away from you"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-1310-manual-en"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på et skilt bak på motoren. Sammenlign med strømnettet.",
+        "da": "Spændingen står på et skilt bag på motoren. Sammenlign med elnettet.",
+        "sv": "Spänningen står på en skylt på motorns baksida. Jämför med elnätet.",
+        "en": "The voltage is on a plate behind the motor. Compare it with the mains."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-1310-manual-en"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Tre søstermodeller med flat plate: 1310, 3310 Combina og 4310 Practica.",
+    "da": "Tre søstermodeller med flad plade: 1310, 3310 Combina og 4310 Practica.",
+    "sv": "Tre systermodeller med plan bädd: 1310, 3310 Combina och 4310 Practica.",
+    "en": "Three sister models with a flat bed: 1310, 3310 Combina and 4310 Practica."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "De tre modellene ble laget fra 1967 til 1972. 3310 het Combina, og 4310 het Practica. Numrene ble brukt om igjen på senere maskiner.",
+          "da": "De tre modeller blev lavet fra 1967 til 1972. 3310 hed Combina, og 4310 hed Practica. Numrene blev genbrugt på senere maskiner.",
+          "sv": "De tre modellerna tillverkades från 1967 till 1972. 3310 hette Combina och 4310 hette Practica. Numren återanvändes på senare maskiner.",
+          "en": "The three models were made from 1967 to 1972. The 3310 was called Combina and the 4310 Practica. The numbers were reused on later machines."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Giret lar deg sy sakte, for eksempel gjennom tykt stoff og når du lager knapphull.",
+          "da": "Gearet lader dig sy langsomt, for eksempel gennem tykt stof, og når du laver knaphuller.",
+          "sv": "Växeln låter dig sy långsamt, till exempel genom tjockt tyg och när du gör knapphål.",
+          "en": "The reduction gear lets you sew slowly, for example through thick fabric and for buttonholes."
+        },
+        "kilder": [
+          "husqvarna-1310-manual-en"
+        ]
+      }
+    ]
+  }
+}

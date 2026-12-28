@@ -1,0 +1,216 @@
+{
+  "id": "tsjajka-115",
+  "merke": "Tsjajka",
+  "modell": "115-1",
+  "klasse": "115-1",
+  "undermerker": [
+    "Chayka",
+    "Чайка"
+  ],
+  "aar_fra": 1972,
+  "aar_til": 1972,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "Året for en kjent bruksanvisning.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Podolsk",
+      "region": "",
+      "land": "Sovjetunionen (Russland)",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "oscillerende",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Bruksanvisningen er fra 1972. Hele perioden er ikke kjent.",
+        "da": "Brugsanvisningen er fra 1972. Hele perioden kendes ikke.",
+        "sv": "Bruksanvisningen är från 1972. Hela perioden är inte känd.",
+        "en": "The manual is from 1972. The full period is not known."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "chayka-115-manual-ru"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Podolsk, Sovjetunionen (Russland)",
+        "da": "Podolsk, Sovjetunionen (Rusland)",
+        "sv": "Podolsk, Sovjetunionen (Ryssland)",
+        "en": "Podolsk, Soviet Union (Russia)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "chayka-115-manual-ru",
+        "wikipedia-podolsk",
+        "ssi-podolsk"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm opptil 5,5 mm",
+        "da": "Ligesøm og zigzagsøm op til 5,5 mm",
+        "sv": "Raksöm och sicksacksöm upp till 5,5 mm",
+        "en": "Straight and zigzag up to 5.5 mm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "chayka-115-manual-ru"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke i skap på hjul",
+        "da": "Trædeværk i skab på hjul",
+        "sv": "Trampa i skåp på hjul",
+        "en": "Treadle in a cabinet on casters"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "chayka-115-manual-ru"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Formen på armen er ikke bekreftet",
+        "da": "Armens form er ikke bekræftet",
+        "sv": "Armens form är inte bekräftad",
+        "en": "Arm type not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende griper",
+        "da": "Oscillerende griber",
+        "sv": "Oscillerande gripare",
+        "en": "Oscillating shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "chayka-115-manual-ru"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "chayka-115-manual-ru"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bakover, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "chayka-115-manual-ru"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Maskinen drives med føttene. Lampen er for 220 V.",
+        "da": "Maskinen drives med fødderne. Lampen er til 220 V.",
+        "sv": "Maskinen drivs med fötterna. Lampan är för 220 V.",
+        "en": "The machine is foot-driven. The lamp is for 220 V."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "chayka-115-manual-ru"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Sovjetisk zigzagmaskin i skap på hjul, også skrevet Chayka og Чайка («måke»).",
+    "da": "Sovjetisk zigzagmaskine i skab på hjul, også skrevet Chayka og Чайка («måge»).",
+    "sv": "Sovjetisk sicksackmaskin i skåp på hjul, även skrivet Chayka och Чайка (”mås”).",
+    "en": "Soviet zigzag machine in a cabinet on casters, also written Chayka and Чайка (“seagull”)."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Fabrikken i Podolsk ble bygd opp av firmaet Singer rundt 1900. Senere tok staten over, og fra slutten av 1945 ble det laget symaskiner der igjen.",
+          "da": "Fabrikken i Podolsk blev bygget op af firmaet Singer omkring 1900. Senere overtog staten den, og fra slutningen af 1945 blev der lavet symaskiner der igen.",
+          "sv": "Fabriken i Podolsk byggdes upp av företaget Singer omkring 1900. Senare tog staten över, och från slutet av 1945 tillverkades symaskiner där igen.",
+          "en": "The Podolsk factory was set up by the company Singer around 1900. The state later took over, and sewing machines were made there again from late 1945."
+        },
+        "kilder": [
+          "wikipedia-podolsk"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Etter krigen fikk fabrikken utstyr fra Singers tidligere fabrikk i Wittenberge.",
+          "da": "Efter krigen fik fabrikken udstyr fra Singers tidligere fabrik i Wittenberge.",
+          "sv": "Efter kriget fick fabriken utrustning från Singers tidigare fabrik i Wittenberge.",
+          "en": "After the war the factory was given equipment from Singer's former works in Wittenberge."
+        },
+        "kilder": [
+          "ssi-podolsk"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Rettsømmen kan flyttes til høyre eller venstre. Transportøren kan kobles ut når du stopper eller broderer.",
+          "da": "Ligesømmen kan flyttes til højre eller venstre. Transportøren kan kobles ud, når du stopper eller broderer.",
+          "sv": "Raksömmen kan flyttas åt höger eller vänster. Mataren kan kopplas ur när du stoppar eller broderar.",
+          "en": "The straight stitch can be moved right or left. The feed can be disengaged for darning and embroidery."
+        },
+        "kilder": [
+          "chayka-115-manual-ru"
+        ]
+      }
+    ]
+  }
+}

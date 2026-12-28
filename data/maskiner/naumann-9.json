@@ -1,0 +1,199 @@
+{
+  "id": "naumann-9",
+  "merke": "Naumann",
+  "modell": "klasse 9",
+  "klasse": "9",
+  "undermerker": [],
+  "aar_fra": 1930,
+  "aar_til": null,
+  "datering_type": "introduksjon",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "Sluttåret er ikke kjent.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Dresden",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "oscillerende",
+  "spolesystem": "",
+  "naalesystem": "705",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1930",
+        "da": "Fra 1930",
+        "sv": "Från 1930",
+        "en": "From 1930"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-naumann"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Dresden i Tyskland. Det er ikke bekreftet for denne modellen.",
+        "da": "Dresden i Tyskland. Det er ikke bekræftet for denne model.",
+        "sv": "Dresden i Tyskland. Det är inte bekräftat för den här modellen.",
+        "en": "Dresden, Germany. This is not confirmed for this model."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-naumann"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke. Den har ikke feste for motor.",
+        "da": "Trædeværk. Den har ikke beslag til motor.",
+        "sv": "Trampa. Den saknar fäste för motor.",
+        "en": "Treadle. It has no motor mount."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-naumann"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-naumann"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Skyttel som svinger",
+        "da": "Svingende skyttel",
+        "sv": "Svängande skyttel",
+        "en": "Oscillating shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-naumann"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Skyttelspole. Den er vanskelig å få tak i.",
+        "da": "Skyttelspole. Den er svær at få fat i.",
+        "sv": "Skyttelspole. Den är svår att få tag i.",
+        "en": "Shuttle bobbin. It is hard to find."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-naumann"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "System 705",
+        "da": "System 705",
+        "sv": "System 705",
+        "en": "System 705"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-naumann"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm med tråkke eller håndsveiv. Er det satt på motor eller lampe, gjelder merkeplaten på den.",
+        "da": "Ingen strøm med trædeværk eller håndsving. Er der sat motor eller lampe på, gælder mærkepladen på den.",
+        "sv": "Ingen ström med trampa eller handvev. Har motor eller lampa satts på gäller märkplåten på den.",
+        "en": "No electricity with treadle or hand crank. If a motor or lamp has been added, go by its rating plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-naumann"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Tysk tråkkemaskin som bare syr rettsøm.",
+    "da": "Tysk trædemaskine, der kun syr ligesøm.",
+    "sv": "Tysk trampmaskin som bara syr raksöm.",
+    "en": "German treadle machine that sews straight stitch only."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Klasse 9 ble laget fra 1930 av firmaet Seidel & Naumann.",
+          "da": "Klasse 9 blev lavet fra 1930 af firmaet Seidel & Naumann.",
+          "sv": "Klass 9 tillverkades från 1930 av företaget Seidel & Naumann.",
+          "en": "Class 9 was made from 1930 by the company Seidel & Naumann."
+        },
+        "kilder": [
+          "nmv-naumann"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Trykket på trykkfoten kan justeres, og tråden føres jevnt når du spoler.",
+          "da": "Trykket på trykfoden kan justeres, og tråden føres jævnt, når du spoler.",
+          "sv": "Trycket på pressarfoten kan justeras, och tråden förs jämnt när du spolar.",
+          "en": "The presser foot pressure can be adjusted, and the thread is guided evenly when you wind a bobbin."
+        },
+        "kilder": [
+          "nmv-naumann"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "id": "pfaff-90",
+  "merke": "Pfaff",
+  "modell": "90",
+  "klasse": "90",
+  "undermerker": [],
+  "aar_fra": 1960,
+  "aar_til": 1969,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "1960-årene.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Kaiserslautern",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "ekstern_motor",
+    "treadle"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1960-årene",
+        "da": "1960'erne",
+        "sv": "1960-talet",
+        "en": "1960s"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wikipedia-pfaff"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Kaiserslautern, Tyskland",
+        "da": "Kaiserslautern, Tyskland",
+        "sv": "Kaiserslautern, Tyskland",
+        "en": "Kaiserslautern, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-90-manual-de"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight and zigzag"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-90-manual-de",
+        "wikipedia-pfaff"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor eller tråkke",
+        "da": "Motor eller trædeværk",
+        "sv": "Motor eller trampa",
+        "en": "Motor or treadle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-90-manual-de"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-90-manual-de"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Formen på armen er ikke bekreftet",
+        "da": "Armens form er ikke bekræftet",
+        "sv": "Armens form är inte bekräftad",
+        "en": "Arm type not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-90-manual-de"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-90-manual-de"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130 R (130/705 H)",
+        "da": "130 R (130/705 H)",
+        "sv": "130 R (130/705 H)",
+        "en": "130 R (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-90-manual-de"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bakover, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-90-manual-de"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm på tråkkeutgaven. Er det motor på, gjelder motorens merkeplate.",
+        "da": "Ingen strøm på trædeudgaven. Er der motor på, gælder motorens mærkeplade.",
+        "sv": "Ingen ström på trampmodellen. Sitter det en motor på gäller motorns märkplåt.",
+        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-90-manual-de"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Husholdningsmaskin med zigzagsøm og spak for nålestilling.",
+    "da": "Husholdningsmaskine med zigzagsøm og greb til nålestilling.",
+    "sv": "Hushållsmaskin med sicksacksöm och spak för nålläge.",
+    "en": "Household zigzag machine with a needle-position lever."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Pfaff 90 er en husholdningsmaskin med zigzagsøm fra 1960-årene.",
+          "da": "Pfaff 90 er en husholdningsmaskine med zigzagsøm fra 1960'erne.",
+          "sv": "Pfaff 90 är en hushållsmaskin med sicksacksöm från 1960-talet.",
+          "en": "The Pfaff 90 is a household zigzag machine from the 1960s."
+        },
+        "kilder": [
+          "wikipedia-pfaff"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Stingplaten kan snus. Den bærbare utgaven har et bord som gjør arbeidsflaten større.",
+          "da": "Stingpladen kan vendes. Den bærbare udgave har et bord, der gør arbejdsfladen større.",
+          "sv": "Stygnplåten kan vändas. Det bärbara utförandet har ett bord som gör arbetsytan större.",
+          "en": "The needle plate can be turned over. The portable version has an extension table."
+        },
+        "kilder": [
+          "pfaff-90-manual-de"
+        ]
+      }
+    ]
+  }
+}

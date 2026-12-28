@@ -1,0 +1,231 @@
+{
+  "id": "anker-phoenix-gloria",
+  "merke": "Anker-Phoenix",
+  "modell": "Gloria",
+  "klasse": "Gloria",
+  "undermerker": [
+    "Phoenix Gloria",
+    "Gloria Automatic",
+    "Gloria ZZ"
+  ],
+  "aar_fra": 1958,
+  "aar_til": 1969,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Regnet ut fra når firmaet fantes.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Bielefeld",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor",
+    "treadle"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "ukjent",
+  "materiale": [
+    "aluminium"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Tidligst 1958 og senest 1969",
+        "da": "Tidligst 1958 og senest 1969",
+        "sv": "Tidigast 1958 och senast 1969",
+        "en": "1958 at the earliest and 1969 at the latest"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-anker"
+      ],
+      "kildemerknad": {
+        "no": "Regnet ut fra sammenslåingen 1958–59 og slutten på symaskinene i 1969. Ingen kilde daterer selve modellen.",
+        "da": "Regnet ud fra sammenlægningen 1958–59 og symaskinernes ophør i 1969. Ingen kilde daterer selve modellen.",
+        "sv": "Uträknat från sammanslagningen 1958–59 och slutet för symaskinerna 1969. Ingen källa daterar själva modellen.",
+        "en": "Worked out from the merger in 1958–59 and the end of sewing machines in 1969. No source dates the model itself."
+      }
+    },
+    "sted": {
+      "tekst": {
+        "no": "Bielefeld, Tyskland",
+        "da": "Bielefeld, Tyskland",
+        "sv": "Bielefeld, Tyskland",
+        "en": "Bielefeld, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "phoenix-gloria-manual-de"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm. Automatic har også mønstersøm.",
+        "da": "Ligesøm og zigzagsøm. Automatic har også mønstersøm.",
+        "sv": "Raksöm och sicksacksöm. Automatic har också mönstersöm.",
+        "en": "Straight and zigzag. The Automatic also has pattern stitches."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "phoenix-gloria-manual-de"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor i sokkelen, eller tråkke",
+        "da": "Motor i soklen, eller trædeværk",
+        "sv": "Motor i sockeln, eller trampa",
+        "en": "Motor in the base, or treadle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "phoenix-gloria-manual-de"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "phoenix-gloria-manual-de"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Finnes både med flat plate og med friarm",
+        "da": "Findes både med flad plade og med friarm",
+        "sv": "Finns både med plan bädd och med friarm",
+        "en": "Exists both with a flat bed and with a free arm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "phoenix-gloria-manual-de",
+        "nmv-phoenix"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Kropp i aluminium",
+        "da": "Krop i aluminium",
+        "sv": "Kropp i aluminium",
+        "en": "Aluminium casing"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-phoenix"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "phoenix-gloria-manual-de"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 (130/705 H)",
+        "da": "705 (130/705 H)",
+        "sv": "705 (130/705 H)",
+        "en": "705 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "phoenix-gloria-manual-de"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei den flate siden vender, er ikke bekreftet",
+        "da": "Hvilken vej den flade side vender, er ikke bekræftet",
+        "sv": "Åt vilket håll den platta sidan vetter är inte bekräftat",
+        "en": "Which way the flat side faces is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Laget for 110 eller 220 V. Se merkeplaten før du kobler til.",
+        "da": "Lavet til 110 eller 220 V. Se mærkepladen, før du tilslutter.",
+        "sv": "Gjord för 110 eller 220 V. Se märkplåten innan du ansluter.",
+        "en": "Made for 110 or 220 V. Check the plate before connecting."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "phoenix-gloria-manual-de"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Lett maskin i aluminium, i utgavene Automatic og ZZ.",
+    "da": "Let maskine i aluminium, i udgaverne Automatic og ZZ.",
+    "sv": "Lätt maskin i aluminium, i utförandena Automatic och ZZ.",
+    "en": "Light aluminium machine, as Automatic and ZZ."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Anker og Phoenix i Bielefeld slo seg sammen i 1958–59. Symaskinene tok slutt i 1969.",
+          "da": "Anker og Phoenix i Bielefeld blev lagt sammen i 1958–59. Symaskinerne ophørte i 1969.",
+          "sv": "Anker och Phoenix i Bielefeld slogs samman 1958–59. Symaskinerna upphörde 1969.",
+          "en": "Anker and Phoenix in Bielefeld merged in 1958–59. Sewing machine production ended in 1969."
+        },
+        "kilder": [
+          "fiddlebase-anker"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Automatic med friarm har ti skiver til mønstersøm.",
+          "da": "Automatic med friarm har ti skiver til mønstersøm.",
+          "sv": "Automatic med friarm har tio skivor för mönstersöm.",
+          "en": "The free-arm Automatic has ten discs for pattern stitches."
+        },
+        "kilder": [
+          "nmv-phoenix"
+        ]
+      }
+    ]
+  }
+}

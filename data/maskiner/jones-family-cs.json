@@ -1,0 +1,188 @@
+{
+  "id": "jones-family-cs",
+  "merke": "Jones",
+  "modell": "Family CS",
+  "klasse": "Family CS",
+  "undermerker": [],
+  "aar_fra": 1893,
+  "aar_til": 1941,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Årene er omtrentlige.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Guide Bridge, Manchester",
+      "region": "",
+      "land": "England",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "haandsveiv"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "svingskyttel",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1893 til omtrent 1941",
+        "da": "1893 til omkring 1941",
+        "sv": "1893 till omkring 1941",
+        "en": "1893 to about 1941"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-jones-cs"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Guide Bridge, Manchester, England",
+        "da": "Guide Bridge, Manchester, England",
+        "sv": "Guide Bridge, Manchester, England",
+        "en": "Guide Bridge, Manchester, England"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "collectionswa-jones"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Håndsveiv. Andre utgaver er ikke bekreftet.",
+        "da": "Håndsving. Andre udgaver er ikke bekræftet.",
+        "sv": "Handvev. Andra utföranden är inte bekräftade.",
+        "en": "Hand crank. Other versions are not confirmed."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-jones-cs"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Svingskyttel",
+        "da": "Svingskyttel",
+        "sv": "Svängskyttel",
+        "en": "Vibrating shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-jones-cs"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Lang, smal spole i en skyttel",
+        "da": "Lang, smal spole i en skyttel",
+        "sv": "Lång, smal spole i en skyttel",
+        "en": "Long, narrow bobbin in a shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-jones-cs"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "Egen nål med rund kolbe. Vanlige nåler med flat side passer ikke uten videre.",
+        "da": "Egen nål med rund kolbe. Almindelige nåle med flad side passer ikke uden videre.",
+        "sv": "Egen nål med rund kolv. Vanliga nålar med platt sida passar inte utan vidare.",
+        "en": "Its own needle with a round shank. Ordinary needles with a flat side do not simply fit."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "lizzielenard-jones-naal"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm med tråkke eller håndsveiv. Er det satt på motor eller lampe, gjelder merkeplaten på den.",
+        "da": "Ingen strøm med trædeværk eller håndsving. Er der sat motor eller lampe på, gælder mærkepladen på den.",
+        "sv": "Ingen ström med trampa eller handvev. Har motor eller lampa satts på gäller märkplåten på den.",
+        "en": "No electricity with treadle or hand crank. If a motor or lamp has been added, go by its rating plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "fiddlebase-jones-cs"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Engelsk symaskin med svingskyttel, ofte med håndsveiv.",
+    "da": "Engelsk symaskine med svingskyttel, ofte med håndsving.",
+    "sv": "Engelsk symaskin med svängskyttel, ofta med handvev.",
+    "en": "English sewing machine with a vibrating shuttle, often with a hand crank."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Family CS var den første maskinen med svingskyttel fra firmaet Jones. Den kom i 1893 og ble laget på fabrikken i Guide Bridge ved Manchester.",
+          "da": "Family CS var den første maskine med svingskyttel fra firmaet Jones. Den kom i 1893 og blev lavet på fabrikken i Guide Bridge ved Manchester.",
+          "sv": "Family CS var den första maskinen med svängskyttel från företaget Jones. Den kom 1893 och tillverkades på fabriken i Guide Bridge vid Manchester.",
+          "en": "The Family CS was the first vibrating shuttle machine from the company Jones. It arrived in 1893 and was made at the factory in Guide Bridge near Manchester."
+        },
+        "kilder": [
+          "fiddlebase-jones-cs",
+          "collectionswa-jones"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Fra 1901 til 1925 het en utgave «Queen Alexandra», etter den britiske dronningen.",
+          "da": "Fra 1901 til 1925 hed en udgave «Queen Alexandra» efter den britiske dronning.",
+          "sv": "Från 1901 till 1925 hette ett utförande ”Queen Alexandra”, efter den brittiska drottningen.",
+          "en": "From 1901 to 1925 one version was called “Queen Alexandra”, after the British queen."
+        },
+        "kilder": [
+          "fiddlebase-jones-cs"
+        ]
+      }
+    ]
+  }
+}

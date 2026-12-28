@@ -1,0 +1,245 @@
+{
+  "id": "husqvarna-19e",
+  "merke": "Husqvarna",
+  "modell": "19E Zigzag",
+  "klasse": "19",
+  "undermerker": [
+    "19",
+    "Viking"
+  ],
+  "aar_fra": 1962,
+  "aar_til": 1966,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Huskvarna",
+      "region": "",
+      "land": "Sverige",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1962–1966",
+        "da": "1962–1966",
+        "sv": "1962–1966",
+        "en": "1962–1966"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ],
+      "kildemerknad": {
+        "no": "Klasse 19 samlet er oppgitt til 1959–1966.",
+        "da": "Klasse 19 samlet er oplyst til 1959–1966.",
+        "sv": "Klass 19 som helhet uppges till 1959–1966.",
+        "en": "Class 19 as a whole is given as 1959–1966."
+      }
+    },
+    "sted": {
+      "tekst": {
+        "no": "Husqvarna Vapenfabriks AB, Huskvarna, Sverige",
+        "da": "Husqvarna Vapenfabriks AB, Huskvarna, Sverige",
+        "sv": "Husqvarna Vapenfabriks AB, Huskvarna, Sverige",
+        "en": "Husqvarna Vapenfabriks AB, Huskvarna, Sweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-19e-manual",
+        "ismacs-husqvarna",
+        "fiddlebase-husqvarna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight and zigzag"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-19e-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor",
+        "da": "Indbygget motor",
+        "sv": "Inbyggd motor",
+        "en": "Built-in motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-19e-manual",
+        "nmv-husqvarna"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-19e-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-19e-manual",
+        "nmv-husqvarna"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-19e-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-19e-manual"
+      ],
+      "merknad": {
+        "no": "Nålesystemet står også på et skilt bak på maskinen.",
+        "da": "Nålesystemet står også på et skilt bag på maskinen.",
+        "sv": "Nålsystemet står också på en skylt på maskinens baksida.",
+        "en": "The needle system is also shown on a plate at the back of the machine."
+      }
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side vender bort fra deg, lang rille mot deg",
+        "da": "Flad side vender væk fra dig, lang rille mod dig",
+        "sv": "Platt sida vetter bort från dig, lång ränna mot dig",
+        "en": "Flat side faces away from you, long groove towards you"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-19e-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Les av merkeplaten på din maskin.",
+        "da": "Varierer. Aflæs mærkepladen på din maskine.",
+        "sv": "Varierar. Läs av märkplåten på din maskin.",
+        "en": "Varies. Read the rating plate on your machine."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Grønn friarmsmaskin med zigzagsøm, uten automatiske mønstre.",
+    "da": "Grøn friarmsmaskine med zigzagsøm, uden automatiske mønstre.",
+    "sv": "Grön friarmsmaskin med sicksacksöm, utan automatiska mönster.",
+    "en": "Green free-arm machine with zigzag, without automatic patterns."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "19E ble laget fra 1962 til 1966, samtidig med de mer avanserte 21A og 21E. Den syr zigzagsøm, men har ikke mønsterhjul.",
+          "da": "19E blev lavet fra 1962 til 1966, samtidig med de mere avancerede 21A og 21E. Den syr zigzagsøm, men har ikke mønsterhjul.",
+          "sv": "19E tillverkades från 1962 till 1966, samtidigt med de mer avancerade 21A och 21E. Den syr sicksacksöm men har inga mönsterhjul.",
+          "en": "The 19E was made from 1962 to 1966, alongside the more advanced 21A and 21E. It sews zigzag but has no pattern wheels."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den har et eget gir for sakte sying. Det er nyttig når du broderer eller må være ekstra nøye.",
+          "da": "Den har et særligt gear til langsom syning. Det er nyttigt, når du broderer eller skal være ekstra omhyggelig.",
+          "sv": "Den har en egen växel för långsam sömnad. Det är användbart när du broderar eller måste vara extra noggrann.",
+          "en": "It has a separate gear for slow sewing. That is useful for embroidery or careful work."
+        },
+        "kilder": [
+          "husqvarna-19e-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Friarmen er praktisk til stopping. Du trekker strømpen over armen, så hullet ligger under foten.",
+          "da": "Friarmen er praktisk til stopning. Du trækker strømpen over armen, så hullet ligger under foden.",
+          "sv": "Friarmen är praktisk för stoppning. Du drar strumpan över armen så att hålet ligger under foten.",
+          "en": "The free arm is handy for darning. You pull the stocking over the arm so the hole lies under the foot."
+        },
+        "kilder": [
+          "husqvarna-19e-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Navnetrekk og monogrammer kan sys med zigzagsøm.",
+          "da": "Navnetræk og monogrammer kan sys med zigzagsøm.",
+          "sv": "Namn och monogram kan sys med sicksacksöm.",
+          "en": "Monograms can be sewn with the zigzag stitch."
+        },
+        "kilder": [
+          "husqvarna-19e-manual"
+        ]
+      }
+    ]
+  }
+}

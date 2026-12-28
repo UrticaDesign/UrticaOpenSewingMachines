@@ -1,0 +1,268 @@
+{
+  "id": "singer-99k",
+  "merke": "Singer",
+  "modell": "99 / 99K",
+  "klasse": "99",
+  "undermerker": [],
+  "aar_fra": 1911,
+  "aar_til": 1958,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Sluttåret er omtrentlig.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Clydebank (Kilbowie)",
+      "region": "",
+      "land": "Skottland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "singer-66"
+  ],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "haandsveiv",
+    "ekstern_motor"
+  ],
+  "betjening": [
+    "fotpedal",
+    "knespak"
+  ],
+  "arm": "ukjent",
+  "spoleplassering": "ovenfra",
+  "gripertype": "oscillerende",
+  "spolesystem": "66",
+  "naalesystem": "15x1",
+  "naal_flat_side": "hoyre",
+  "materiale": [
+    "stopejern"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1911 til omtrent 1958",
+        "da": "1911 til cirka 1958",
+        "sv": "1911 till ungefär 1958",
+        "en": "1911 to about 1958"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-99"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Kilbowie, Skottland",
+        "da": "Kilbowie, Skotland",
+        "sv": "Kilbowie, Skottland",
+        "en": "Kilbowie, Scotland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-99"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-99-manual"
+      ],
+      "merknad": {
+        "no": "99K-24 og 99K-31 syr også bakover.",
+        "da": "99K-24 og 99K-31 syr også baglæns.",
+        "sv": "99K-24 och 99K-31 syr också bakåt.",
+        "en": "99K-24 and 99K-31 also sew in reverse."
+      }
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Håndsveiv eller påbygd motor",
+        "da": "Håndsving eller påbygget motor",
+        "sv": "Handvev eller påbyggd motor",
+        "en": "Hand crank or attached motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-99-manual",
+        "ssi-99"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Pedal eller knekontroll på elektriske utgaver",
+        "da": "Pedal eller knækontrol på elektriske udgaver",
+        "sv": "Pedal eller knäkontroll på elektriska utföranden",
+        "en": "Foot or knee control on electric versions"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-99"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Jern, omtrent 10 kg",
+        "da": "Jern, cirka 10 kg",
+        "sv": "Järn, ungefär 10 kg",
+        "en": "Iron, about 10 kg"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-99"
+      ],
+      "merknad": {
+        "no": "99K-10 oppgis å ha hode av aluminium.",
+        "da": "99K-10 angives at have hoved af aluminium.",
+        "sv": "99K-10 uppges ha huvud av aluminium.",
+        "en": "The 99K-10 is said to have an aluminium head."
+      }
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende griper",
+        "da": "Oscillerende griber",
+        "sv": "Oscillerande gripare",
+        "en": "Oscillating hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-99-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Klasse 66, legges ned ovenfra",
+        "da": "Klasse 66, lægges ned ovenfra",
+        "sv": "Klass 66, läggs ner uppifrån",
+        "en": "Class 66, dropped in from above"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-99"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-99-manual",
+        "ssi-99"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-99-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Les av merkeplaten på din maskin.",
+        "da": "Varierer. Aflæs mærkepladen på din maskine.",
+        "sv": "Varierar. Läs av märkplåten på din maskin.",
+        "en": "Varies. Read the rating plate on your machine."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Mindre utgave i samme familie som 66, ofte bærbar med trekasse.",
+    "da": "Mindre udgave i samme familie som 66, ofte bærbar med trækasse.",
+    "sv": "Mindre utförande i samma familj som 66, ofta bärbar med trälåda.",
+    "en": "Smaller machine in the same family as the 66, often portable with a wooden case."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Klasse 99 kom i 1911. Den skulle være lettere å flytte, og trengte ikke et eget bord. Størrelsen er omtrent tre firedeler av klasse 66, med samme mekanisme.",
+          "da": "Klasse 99 kom i 1911. Den skulle være lettere at flytte og krævede ikke sit eget bord. Størrelsen er cirka tre fjerdedele af klasse 66, med samme mekanisme.",
+          "sv": "Klass 99 kom 1911. Den skulle vara lättare att flytta och behövde inte ett eget bord. Storleken är ungefär tre fjärdedelar av klass 66, med samma mekanism.",
+          "en": "Class 99 arrived in 1911. It was meant to be easier to move and did not need its own table. It is about three quarters the size of class 66, with the same mechanism."
+        },
+        "kilder": [
+          "ssi-99"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "De tidlige maskinene hadde håndsveiv. Fra 1921 kunne den fås med elektrisk motor. 99K ble laget i Kilbowie i Skottland til omtrent 1958.",
+          "da": "De tidlige maskiner havde håndsving. Fra 1921 kunne den fås med elektrisk motor. 99K blev lavet i Kilbowie i Skotland til cirka 1958.",
+          "sv": "De tidiga maskinerna hade handvev. Från 1921 kunde den fås med elektrisk motor. 99K tillverkades i Kilbowie i Skottland till ungefär 1958.",
+          "en": "Early machines had a hand crank. From 1921 it was available with an electric motor. The 99K was made at Kilbowie, Scotland, until about 1958."
+        },
+        "kilder": [
+          "ssi-99"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den må alltid stå i en sokkel, fordi mekanismen stikker ut under platen.",
+          "da": "Den skal altid stå i en sokkel, fordi mekanismen stikker ud under pladen.",
+          "sv": "Den måste alltid stå i en sockel, eftersom mekanismen sticker ut under bädden.",
+          "en": "It must always sit in a base, because the mechanism extends below the bed."
+        },
+        "kilder": [
+          "ssi-99"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Kassen forteller noe om alderen. De tidlige har lokk av bøyd og polert finér. Senere kom en koffert som etterligner krokodilleskinn.",
+          "da": "Kassen fortæller noget om alderen. De tidlige har låg af bøjet og poleret finer. Senere kom en kuffert, der efterligner krokodilleskind.",
+          "sv": "Lådan berättar något om åldern. De tidiga har lock av böjd och polerad faner. Senare kom en väska som efterliknar krokodilskinn.",
+          "en": "The case says something about its age. Early ones have a lid of bent, polished plywood. Later came a suitcase in imitation crocodile."
+        },
+        "kilder": [
+          "ssi-99"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Mange deler er de samme som på klasse 66.",
+          "da": "Mange dele er de samme som på klasse 66.",
+          "sv": "Många delar är desamma som på klass 66.",
+          "en": "Many parts are the same as on class 66."
+        },
+        "kilder": [
+          "ssi-99"
+        ]
+      }
+    ]
+  }
+}

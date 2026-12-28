@@ -1,0 +1,209 @@
+{
+  "id": "singer-29k",
+  "merke": "Singer",
+  "modell": "29 / 29K",
+  "klasse": "29",
+  "undermerker": [
+    "29-4",
+    "29K1",
+    "29K51"
+  ],
+  "aar_fra": 1887,
+  "aar_til": null,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Klassen ble laget i mange utgaver. Sluttåret er ikke bekreftet.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Clydebank (Kilbowie)",
+      "region": "",
+      "land": "Skottland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle",
+    "haandsveiv"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "oscillerende",
+  "spolesystem": "",
+  "naalesystem": "29x3 / 29x4",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra omtrent 1887. 29-4 omtrent 1896–1927, 29K51 fra 1922",
+        "da": "Fra omkring 1887. 29-4 omkring 1896–1927, 29K51 fra 1922",
+        "sv": "Från omkring 1887. 29-4 omkring 1896–1927, 29K51 från 1922",
+        "en": "From about 1887. 29-4 about 1896–1927, 29K51 from 1922"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-singer-29"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "29K ble laget i Skottland. Det er ikke bekreftet.",
+        "da": "29K blev lavet i Skotland. Det er ikke bekræftet.",
+        "sv": "29K tillverkades i Skottland. Det är inte bekräftat.",
+        "en": "The 29K was made in Scotland. This is not confirmed."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-29-4-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke eller håndsveiv",
+        "da": "Trædeværk eller håndsving",
+        "sv": "Trampa eller handvev",
+        "en": "Treadle or hand crank"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-singer-29",
+        "singer-29-4-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Smal sylinderarm",
+        "da": "Smal cylinderarm",
+        "sv": "Smal cylinderarm",
+        "en": "Narrow cylinder arm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-29-4-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Skyttel som svinger",
+        "da": "Svingende skyttel",
+        "sv": "Svängande skyttel",
+        "en": "Oscillating shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-29-4-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i skyttel. Størrelsen varierer mellom utgavene.",
+        "da": "Spole i skyttel. Størrelsen varierer mellem udgaverne.",
+        "sv": "Spole i skyttel. Storleken varierar mellan utförandena.",
+        "en": "Bobbin in a shuttle. The size varies between versions."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-singer-29"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "29x3 til tøy og 29x4 til lær",
+        "da": "29x3 til stof og 29x4 til læder",
+        "sv": "29x3 för tyg och 29x4 för läder",
+        "en": "29x3 for cloth and 29x4 for leather"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-29-4-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Lang rille mot venstre",
+        "da": "Lang rille mod venstre",
+        "sv": "Lång ränna åt vänster",
+        "en": "Long groove to the left"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-29-4-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm med tråkke eller håndsveiv. Er det satt på motor eller lampe, gjelder merkeplaten på den.",
+        "da": "Ingen strøm med trædeværk eller håndsving. Er der sat motor eller lampe på, gælder mærkepladen på den.",
+        "sv": "Ingen ström med trampa eller handvev. Har motor eller lampa satts på gäller märkplåten på den.",
+        "en": "No electricity with treadle or hand crank. If a motor or lamp has been added, go by its rating plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-29-4-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Skomakermaskin med lang, smal arm og fot som kan snus.",
+    "da": "Skomagermaskine med lang, smal arm og fod, der kan drejes.",
+    "sv": "Skomakarmaskin med lång, smal arm och vridbar fot.",
+    "en": "Shoemaker's machine with a long, narrow arm and a foot that turns."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Klasse 29 ble laget for reparasjon og sying av sko og lær. Den fikk stadig nye utgaver.",
+          "da": "Klasse 29 blev lavet til reparation og syning af sko og læder. Den fik hele tiden nye udgaver.",
+          "sv": "Klass 29 gjordes för lagning och sömnad av skor och läder. Den fick hela tiden nya utföranden.",
+          "en": "Class 29 was made for repairing and sewing shoes and leather. New versions kept appearing."
+        },
+        "kilder": [
+          "ismacs-singer-29",
+          "singer-29-4-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Foten flytter arbeidet og kan snus hele veien rundt, så du kan sy i alle retninger.",
+          "da": "Foden flytter arbejdet og kan drejes hele vejen rundt, så du kan sy i alle retninger.",
+          "sv": "Foten flyttar arbetet och kan vridas runt helt, så att du kan sy åt alla håll.",
+          "en": "The foot moves the work and turns all the way round, so you can sew in any direction."
+        },
+        "kilder": [
+          "ismacs-singer-29",
+          "singer-29-4-manual"
+        ]
+      }
+    ]
+  }
+}

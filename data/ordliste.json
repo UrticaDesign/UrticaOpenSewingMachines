@@ -1,0 +1,274 @@
+[
+  {
+    "id": "griper",
+    "no": "griper",
+    "da": "griber",
+    "sv": "gripare",
+    "en": "hook",
+    "de": "Greifer",
+    "forklaring": {
+      "no": "Delen under stingplaten som fanger overtråden og lager stinget.",
+      "da": "Delen under stingpladen, som fanger overtråden og danner stinget.",
+      "sv": "Delen under stygnplåten som fångar övertråden och bildar stygnet.",
+      "en": "The part under the throat plate that catches the upper thread and forms the stitch."
+    },
+    "synonymer": [
+      "skyttel",
+      "shuttle"
+    ]
+  },
+  {
+    "id": "transportor",
+    "no": "transportør",
+    "da": "transportør",
+    "sv": "matare",
+    "en": "feed dog",
+    "de": "Transporteur",
+    "forklaring": {
+      "no": "Tennene som skyver stoffet framover.",
+      "da": "Tænderne, som skubber stoffet fremad.",
+      "sv": "Tänderna som skjuter tyget framåt.",
+      "en": "The teeth that move the fabric along."
+    },
+    "synonymer": [
+      "mater"
+    ]
+  },
+  {
+    "id": "stingplate",
+    "no": "stingplate",
+    "da": "stingplade",
+    "sv": "stygnplåt",
+    "en": "throat plate",
+    "de": "Stichplatte",
+    "forklaring": {
+      "no": "Metallplaten under nålen.",
+      "da": "Metalpladen under nålen.",
+      "sv": "Metallplattan under nålen.",
+      "en": "The metal plate beneath the needle."
+    },
+    "synonymer": [
+      "needle plate"
+    ]
+  },
+  {
+    "id": "spole",
+    "no": "spole",
+    "da": "spole",
+    "sv": "spole",
+    "en": "bobbin",
+    "de": "Spule",
+    "forklaring": {
+      "no": "Den lille snellen med undertråd.",
+      "da": "Den lille spole med undertråd.",
+      "sv": "Den lilla rullen med undertråd.",
+      "en": "The small reel that holds the lower thread."
+    },
+    "synonymer": [
+      "undertråd"
+    ]
+  },
+  {
+    "id": "spolehus",
+    "no": "spolehus",
+    "da": "spolekapsel",
+    "sv": "spolkapsel",
+    "en": "bobbin case",
+    "de": "Spulenkapsel",
+    "forklaring": {
+      "no": "Holder spolen og gir undertråden motstand.",
+      "da": "Holder spolen og giver undertråden modstand.",
+      "sv": "Håller spolen och ger undertråden motstånd.",
+      "en": "Holds the bobbin and gives the lower thread its tension."
+    },
+    "synonymer": [
+      "spolehus",
+      "spolhus"
+    ]
+  },
+  {
+    "id": "trykkfot",
+    "no": "trykkfot",
+    "da": "trykfod",
+    "sv": "pressarfot",
+    "en": "presser foot",
+    "de": "Nähfuß",
+    "forklaring": {
+      "no": "Foten som holder stoffet nede.",
+      "da": "Foden, som holder stoffet nede.",
+      "sv": "Foten som håller ner tyget.",
+      "en": "The foot that holds the fabric down."
+    },
+    "synonymer": [
+      "syfot"
+    ]
+  },
+  {
+    "id": "friarm",
+    "no": "friarm",
+    "da": "friarm",
+    "sv": "friarm",
+    "en": "free arm",
+    "de": "Freiarm",
+    "forklaring": {
+      "no": "Smal arm som lar deg træ ermer og bukseben rundt maskinen.",
+      "da": "Smal arm, så du kan trække ærmer og bukseben rundt om maskinen.",
+      "sv": "Smal arm som låter dig trä ärmar och byxben runt maskinen.",
+      "en": "A narrow arm that lets you slide sleeves and trouser legs around it."
+    },
+    "synonymer": [
+      "fri arm"
+    ]
+  },
+  {
+    "id": "zigzag",
+    "no": "zigzagsøm",
+    "da": "zigzagsøm",
+    "sv": "sicksacksöm",
+    "en": "zigzag",
+    "de": "Zickzack",
+    "forklaring": {
+      "no": "Nålen svinger fra side til side, så sømmen blir takkete og tøyelig.",
+      "da": "Nålen svinger fra side til side, så sømmen bliver takket og elastisk.",
+      "sv": "Nålen svänger från sida till sida, så att sömmen blir taggig och töjbar.",
+      "en": "The needle swings from side to side, making a jagged, stretchy seam."
+    },
+    "synonymer": [
+      "sikksakk",
+      "sikk-sakk",
+      "sikksakksøm",
+      "zig zag",
+      "zig-zag",
+      "zigzag",
+      "sicksack"
+    ]
+  },
+  {
+    "id": "rettsom",
+    "no": "rettsøm",
+    "da": "ligesøm",
+    "sv": "raksöm",
+    "en": "straight stitch",
+    "de": "Geradstich",
+    "forklaring": {
+      "no": "Sting i en rett linje.",
+      "da": "Sting i en lige linje.",
+      "sv": "Stygn i en rak linje.",
+      "en": "Stitches in a straight line."
+    },
+    "synonymer": []
+  },
+  {
+    "id": "treadle",
+    "no": "tråkkemaskin",
+    "da": "trædemaskine",
+    "sv": "trampmaskin",
+    "en": "treadle machine",
+    "de": "Tretnähmaschine",
+    "forklaring": {
+      "no": "Maskin du driver med føttene på en stor pedal.",
+      "da": "Maskine, som du driver med fødderne på en stor pedal.",
+      "sv": "Maskin som du driver med fötterna på en stor trampa.",
+      "en": "A machine you drive with your feet on a large pedal."
+    },
+    "synonymer": [
+      "trømaskin",
+      "trømaskine",
+      "treadle",
+      "tråkke",
+      "trædeværk",
+      "trampa"
+    ]
+  },
+  {
+    "id": "haandsveiv",
+    "no": "håndsveiv",
+    "da": "håndsving",
+    "sv": "handvev",
+    "en": "hand crank",
+    "de": "Handkurbel",
+    "forklaring": {
+      "no": "Maskin du driver ved å sveive med høyre hånd.",
+      "da": "Maskine, som du driver ved at dreje et sving med højre hånd.",
+      "sv": "Maskin som du driver genom att veva med höger hand.",
+      "en": "A machine you drive by cranking with the right hand."
+    },
+    "synonymer": [
+      "sveivemaskin",
+      "hånddrevet"
+    ]
+  },
+  {
+    "id": "haandhjul",
+    "no": "håndhjul",
+    "da": "håndhjul",
+    "sv": "handhjul",
+    "en": "handwheel",
+    "de": "Handrad",
+    "forklaring": {
+      "no": "Hjulet på høyre side som flytter nålen for hånd.",
+      "da": "Hjulet på højre side, som flytter nålen med håndkraft.",
+      "sv": "Hjulet på höger sida som flyttar nålen för hand.",
+      "en": "The wheel on the right that moves the needle by hand."
+    },
+    "synonymer": [
+      "svinghjul",
+      "balance wheel"
+    ]
+  },
+  {
+    "id": "traadspenning",
+    "no": "trådspenning",
+    "da": "trådspænding",
+    "sv": "trådspänning",
+    "en": "thread tension",
+    "de": "Fadenspannung",
+    "forklaring": {
+      "no": "Hvor stramt tråden holdes. Avgjør om stinget blir jevnt.",
+      "da": "Hvor stramt tråden holdes. Afgør, om stinget bliver jævnt.",
+      "sv": "Hur hårt tråden hålls. Avgör om stygnet blir jämnt.",
+      "en": "How tightly the thread is held. Decides whether the stitch is even."
+    },
+    "synonymer": []
+  },
+  {
+    "id": "knespak",
+    "no": "knespak",
+    "da": "knæarm",
+    "sv": "knäspak",
+    "en": "knee lever",
+    "de": "Kniehebel",
+    "forklaring": {
+      "no": "Spak du styrer med kneet. På noen maskiner gir den fart.",
+      "da": "Arm, som du styrer med knæet. På nogle maskiner regulerer den farten.",
+      "sv": "Spak som du styr med knät. På vissa maskiner reglerar den farten.",
+      "en": "A lever worked with your knee. On some machines it controls the speed."
+    },
+    "synonymer": [
+      "kneløfter",
+      "knæløfter"
+    ]
+  },
+  {
+    "id": "naal15x1",
+    "no": "15x1",
+    "da": "15x1",
+    "sv": "15x1",
+    "en": "15x1",
+    "de": "130/705 H",
+    "forklaring": {
+      "no": "Vanlig husholdningsnål. Selges i dag som 130/705 H.",
+      "da": "Almindelig husholdningsnål. Sælges i dag som 130/705 H.",
+      "sv": "Vanlig hushållsnål. Säljs i dag som 130/705 H.",
+      "en": "The ordinary household needle. Sold today as 130/705 H."
+    },
+    "synonymer": [
+      "130/705",
+      "130/705 H",
+      "705",
+      "2020",
+      "HAx1",
+      "705 H"
+    ]
+  }
+]

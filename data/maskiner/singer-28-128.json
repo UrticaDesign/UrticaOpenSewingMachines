@@ -1,0 +1,222 @@
+{
+  "id": "singer-28-128",
+  "merke": "Singer",
+  "modell": "28 / 128",
+  "klasse": "28 og 128",
+  "undermerker": [
+    "28K",
+    "128K"
+  ],
+  "aar_fra": 1890,
+  "aar_til": 1962,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Årene er beregnet ut fra serienumre.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Clydebank (Kilbowie)",
+      "region": "",
+      "land": "Skottland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "singer-27-127"
+  ],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "haandsveiv",
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "svingskyttel",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "28 omtrent 1890–1918, 128 omtrent 1910–1962",
+        "da": "28 omkring 1890–1918, 128 omkring 1910–1962",
+        "sv": "28 omkring 1890–1918, 128 omkring 1910–1962",
+        "en": "28 about 1890–1918, 128 about 1910–1962"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wikipedia-singer-27"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Clydebank (Kilbowie), Skottland",
+        "da": "Clydebank (Kilbowie), Skotland",
+        "sv": "Clydebank (Kilbowie), Skottland",
+        "en": "Clydebank (Kilbowie), Scotland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wikipedia-singer-27"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wikipedia-singer-27"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Håndsveiv, tråkke eller påbygd motor",
+        "da": "Håndsving, trædeværk eller påbygget motor",
+        "sv": "Handvev, trampa eller påbyggd motor",
+        "en": "Hand crank, treadle or attached motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wikipedia-singer-27",
+        "digitaltmuseum-128k"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wikipedia-singer-27"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Svingskyttel",
+        "da": "Svingskyttel",
+        "sv": "Svängskyttel",
+        "en": "Vibrating shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-127-128-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Lang, smal spole i en skyttel",
+        "da": "Lang, smal spole i en skyttel",
+        "sv": "Lång, smal spole i en skyttel",
+        "en": "Long, narrow bobbin in a shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-127-128-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-127-128-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-127-128-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm med tråkke eller håndsveiv. Er det satt på motor eller lampe, gjelder merkeplaten på den.",
+        "da": "Ingen strøm med trædeværk eller håndsving. Er der sat motor eller lampe på, gælder mærkepladen på den.",
+        "sv": "Ingen ström med trampa eller handvev. Har motor eller lampa satts på gäller märkplåten på den.",
+        "en": "No electricity with treadle or hand crank. If a motor or lamp has been added, go by its rating plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wikipedia-singer-27"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Liten utgave av 27 og 127, ofte med håndsveiv og trelokk.",
+    "da": "Lille udgave af 27 og 127, ofte med håndsving og trælåg.",
+    "sv": "Litet utförande av 27 och 127, ofta med handvev och trälock.",
+    "en": "Smaller version of the 27 and 127, often with a hand crank and wooden lid."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "28 og 128 er trekvart så store som 27 og 127. De ble laget på Singers fabrikker i Skottland og USA, og 128 var i produksjon helt til omtrent 1962.",
+          "da": "28 og 128 er trekvart så store som 27 og 127. De blev lavet på Singers fabrikker i Skotland og USA, og 128 var i produktion helt til omkring 1962.",
+          "sv": "28 och 128 är tre fjärdedelar så stora som 27 och 127. De tillverkades på Singers fabriker i Skottland och USA, och 128 var i produktion ända till omkring 1962.",
+          "en": "The 28 and 128 are three-quarters the size of the 27 and 127. They were made at Singer's factories in Scotland and the USA, and the 128 stayed in production until about 1962."
+        },
+        "kilder": [
+          "wikipedia-singer-27"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Én runde med håndsveiven gir tre sting. Det gjør det lett å sy sakte og nøyaktig.",
+          "da": "Én omgang med håndsvinget giver tre sting. Det gør det let at sy langsomt og præcist.",
+          "sv": "Ett varv med handveven ger tre stygn. Det gör det lätt att sy långsamt och noggrant.",
+          "en": "One turn of the hand crank makes three stitches, so it is easy to sew slowly and accurately."
+        },
+        "kilder": [
+          "wikipedia-singer-27"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Et norsk museum har en 128K som var i bruk fra 1913.",
+          "da": "Et norsk museum har en 128K, som var i brug fra 1913.",
+          "sv": "Ett norskt museum har en 128K som var i bruk från 1913.",
+          "en": "A Norwegian museum has a 128K that was in use from 1913."
+        },
+        "kilder": [
+          "digitaltmuseum-128k"
+        ]
+      }
+    ]
+  }
+}

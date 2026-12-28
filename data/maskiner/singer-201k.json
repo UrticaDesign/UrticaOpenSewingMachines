@@ -1,0 +1,296 @@
+{
+  "id": "singer-201k",
+  "merke": "Singer",
+  "modell": "201K",
+  "klasse": "201",
+  "undermerker": [],
+  "aar_fra": 1935,
+  "aar_til": 1962,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Samme kilde nevner også 1934 og 1961.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Clydebank (Kilbowie)",
+      "region": "",
+      "land": "Skottland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "haandsveiv",
+    "treadle",
+    "ekstern_motor",
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal",
+    "knespak"
+  ],
+  "arm": "ukjent",
+  "spoleplassering": "ovenfra",
+  "gripertype": "roterende, horisontal",
+  "spolesystem": "66",
+  "naalesystem": "15x1",
+  "naal_flat_side": "venstre",
+  "materiale": [
+    "stopejern",
+    "aluminium"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1935–1962",
+        "da": "1935–1962",
+        "sv": "1935–1962",
+        "en": "1935–1962"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-201",
+        "sciencemuseum-201k"
+      ],
+      "kildemerknad": {
+        "no": "Samme side nevner også 1934 og 1961.",
+        "da": "Samme side nævner også 1934 og 1961.",
+        "sv": "Samma sida nämner också 1934 och 1961.",
+        "en": "The same page also mentions 1934 and 1961."
+      }
+    },
+    "sted": {
+      "tekst": {
+        "no": "Kilbowie, Skottland",
+        "da": "Kilbowie, Skotland",
+        "sv": "Kilbowie, Skottland",
+        "en": "Kilbowie, Scotland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-201",
+        "sciencemuseum-201k"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, forover og bakover",
+        "da": "Ligesøm, frem og tilbage",
+        "sv": "Raksöm, framåt och bakåt",
+        "en": "Straight stitch, forward and reverse"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-201k-manual-no",
+        "ssi-201",
+        "sciencemuseum-201k"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke, håndsveiv, reimdrevet motor eller innebygd motor",
+        "da": "Trædeværk, håndsving, remdrevet motor eller indbygget motor",
+        "sv": "Trampa, handvev, remdriven motor eller inbyggd motor",
+        "en": "Treadle, hand crank, belt-driven motor or built-in motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-201"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal eller knekontroll på elektriske utgaver",
+        "da": "Fodpedal eller knækontrol på elektriske udgaver",
+        "sv": "Fotpedal eller knäkontroll på elektriska utföranden",
+        "en": "Foot or knee control on electric versions"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-201k-manual-en"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Støpejern, senere også aluminium",
+        "da": "Støbejern, senere også aluminium",
+        "sv": "Gjutjärn, senare också aluminium",
+        "en": "Cast iron, later also aluminium"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-201",
+        "sciencemuseum-201k"
+      ],
+      "merknad": {
+        "no": "Omtrent 13,6 kg i støpejern og 10,9 kg i aluminium, regnet om fra pund.",
+        "da": "Cirka 13,6 kg i støbejern og 10,9 kg i aluminium, omregnet fra pund.",
+        "sv": "Ungefär 13,6 kg i gjutjärn och 10,9 kg i aluminium, omräknat från pund.",
+        "en": "About 13.6 kg in cast iron and 10.9 kg in aluminium, converted from pounds."
+      }
+    },
+    "griper": {
+      "tekst": {
+        "no": "Horisontal roterende griper",
+        "da": "Vandret roterende griber",
+        "sv": "Horisontell roterande gripare",
+        "en": "Horizontal rotary hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-201-2-manual",
+        "singer-201k-manual-no",
+        "sciencemuseum-201k"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Klasse 66, legges ned ovenfra",
+        "da": "Klasse 66, lægges ned ovenfra",
+        "sv": "Klass 66, läggs ner uppifrån",
+        "en": "Class 66, dropped in from above"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-201"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-201k-manual-en",
+        "singer-201k-manual-no"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot venstre",
+        "da": "Flad side mod venstre",
+        "sv": "Platt sida åt vänster",
+        "en": "Flat side to the left"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-201k-manual-en",
+        "singer-201k-manual-no"
+      ],
+      "merknad": {
+        "no": "Motsatt av Singer 66 og 99.",
+        "da": "Modsat Singer 66 og 99.",
+        "sv": "Tvärtemot Singer 66 och 99.",
+        "en": "The opposite of the Singer 66 and 99."
+      }
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Les av motorskiltet.",
+        "da": "Varierer. Aflæs motorskiltet.",
+        "sv": "Varierar. Läs av motorskylten.",
+        "en": "Varies. Read the motor plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-201k-manual-en",
+        "singer-201-adjusters"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Stor rettsømsmaskin med spole ovenfra og flat side av nålen mot venstre.",
+    "da": "Stor ligesømsmaskine med spole ovenfra og nålens flade side mod venstre.",
+    "sv": "Stor raksömsmaskin med spole uppifrån och nålens platta sida åt vänster.",
+    "en": "Large straight-stitch machine with a drop-in bobbin and the flat side of the needle to the left."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "201K ble laget i Kilbowie i Skottland fra 1935 til 1962. Den var Singers dyreste husholdningsmaskin og toppen av utvalget.",
+          "da": "201K blev lavet i Kilbowie i Skotland fra 1935 til 1962. Den var Singers dyreste husholdningsmaskine og toppen af udvalget.",
+          "sv": "201K tillverkades i Kilbowie i Skottland från 1935 till 1962. Den var Singers dyraste hushållsmaskin och toppen av sortimentet.",
+          "en": "The 201K was made at Kilbowie in Scotland from 1935 to 1962. It was Singer's most expensive household machine and the top of the range."
+        },
+        "kilder": [
+          "ssi-201"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "De tidlige maskinene har kropp av støpejern. I 1950-årene kom en ny utgave i aluminium, som er omtrent tre kilo lettere.",
+          "da": "De tidlige maskiner har krop af støbejern. I 1950'erne kom en ny udgave i aluminium, som er cirka tre kilo lettere.",
+          "sv": "De tidiga maskinerna har kropp av gjutjärn. På 1950-talet kom ett nytt utförande i aluminium, som är ungefär tre kilo lättare.",
+          "en": "The early machines have a cast-iron body. A new aluminium version came in the 1950s and is about three kilos lighter."
+        },
+        "kilder": [
+          "ssi-201"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den har roterende griper og syr både framover og bakover.",
+          "da": "Den har roterende griber og syr både frem og tilbage.",
+          "sv": "Den har roterande gripare och syr både framåt och bakåt.",
+          "en": "It has a rotary hook and sews both forward and backward."
+        },
+        "kilder": [
+          "singer-201k-manual-no"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den norske bruksanvisningen viser både tråkke og håndsveiv. Den forteller også at motor kunne settes på med én skrue.",
+          "da": "Den norske brugsanvisning viser både trædeværk og håndsving. Den fortæller også, at motoren kunne sættes på med én skrue.",
+          "sv": "Den norska bruksanvisningen visar både trampa och handvev. Den berättar också att motorn kunde sättas på med en enda skruv.",
+          "en": "The Norwegian manual shows both treadle and hand crank. It also says a motor could be attached with a single screw."
+        },
+        "kilder": [
+          "singer-201k-manual-no"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Elektriske utgaver kan styres med foten eller kneet.",
+          "da": "Elektriske udgaver kan styres med foden eller knæet.",
+          "sv": "Elektriska utföranden kan styras med foten eller knät.",
+          "en": "Electric versions can be controlled by foot or knee."
+        },
+        "kilder": [
+          "singer-201k-manual-en"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Tallet etter navnet viser drivverket: 201K1 har tråkke, 201K2 har innebygd motor med tannhjul, 201K3 har motor med reim og 201K4 har håndsveiv.",
+          "da": "Tallet efter navnet viser drivværket: 201K1 har trædeværk, 201K2 har indbygget motor med tandhjul, 201K3 har motor med rem, og 201K4 har håndsving.",
+          "sv": "Siffran efter namnet visar drivningen: 201K1 har trampa, 201K2 har inbyggd motor med kugghjul, 201K3 har motor med rem och 201K4 har handvev.",
+          "en": "The number after the name shows the drive: 201K1 has a treadle, 201K2 a built-in geared motor, 201K3 a belt-driven motor and 201K4 a hand crank."
+        },
+        "kilder": [
+          "ssi-201"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "id": "husqvarna-2000",
+  "merke": "Husqvarna",
+  "modell": "2000 Colormatic",
+  "klasse": "2000",
+  "undermerker": [
+    "Colormatic",
+    "Viking"
+  ],
+  "aar_fra": 1961,
+  "aar_til": 1966,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "produksjonsland",
+      "by": "",
+      "region": "",
+      "land": "Sverige",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "land"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1961–1966",
+        "da": "1961–1966",
+        "sv": "1961–1966",
+        "en": "1961–1966"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna",
+        "singer-husqvarna-historie"
+      ],
+      "kildemerknad": {
+        "no": "Produsentens egen historie oppgir 1960 som første år. Den danske modellisten oppgir 1961.",
+        "da": "Producentens egen historie angiver 1960 som første år. Den danske modelliste angiver 1961.",
+        "sv": "Tillverkarens egen historik uppger 1960 som första år. Den danska modellistan uppger 1961.",
+        "en": "The maker's own history gives 1960 as the first year. The Danish model list gives 1961."
+      }
+    },
+    "sted": {
+      "tekst": {
+        "no": "Sverige",
+        "da": "Sverige",
+        "sv": "Sverige",
+        "en": "Sweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-2000-manual-nl",
+        "ismacs-husqvarna",
+        "fiddlebase-husqvarna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight, zigzag and decorative stitches"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-2000-manual-nl",
+        "singer-husqvarna-historie"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-2000-manual-nl"
+      ],
+      "merknad": {
+        "no": "Hvor motoren sitter, er ikke bekreftet.",
+        "da": "Hvor motoren sidder, er ikke bekræftet.",
+        "sv": "Var motorn sitter är inte bekräftat.",
+        "en": "Where the motor sits is not confirmed."
+      }
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-2000-manual-nl"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-2000-manual-nl",
+        "heltborg-husqvarna"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-2000-manual-nl"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-2000-manual-nl"
+      ],
+      "merknad": {
+        "no": "Nålesystemet står på et skilt bak på maskinen.",
+        "da": "Nålesystemet står på et skilt bag på maskinen.",
+        "sv": "Nålsystemet står på en skylt på maskinens baksida.",
+        "en": "The needle system is shown on a plate at the back of the machine."
+      }
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side vender bort fra deg, lang rille mot deg",
+        "da": "Flad side vender væk fra dig, lang rille mod dig",
+        "sv": "Platt sida vetter bort från dig, lång ränna mot dig",
+        "en": "Flat side faces away from you, long groove towards you"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-2000-manual-nl"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Spenningen står på et skilt bak på maskinen.",
+        "da": "Varierer. Spændingen står på et skilt bag på maskinen.",
+        "sv": "Varierar. Spänningen står på en skylt på maskinens baksida.",
+        "en": "Varies. The voltage is on a plate at the back of the machine."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-2000-manual-nl"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Friarmsmaskin med automatiske pyntesting, laget i grønt og gull.",
+    "da": "Friarmsmaskine med automatiske pyntesting, lavet i grøn og guld.",
+    "sv": "Friarmsmaskin med automatiska dekorstygn, tillverkad i grönt och guld.",
+    "en": "Free-arm machine with automatic decorative stitches, made in green and gold."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Modell 2000 ble laget fra 1961 til 1966. Den vanlige utgaven var grønn, mens utgaven Colormatic var gullfarget. Navnet 2000 ble brukt igjen på hvite maskiner fra 1966, og de er andre modeller.",
+          "da": "Model 2000 blev lavet fra 1961 til 1966. Den almindelige udgave var grøn, mens udgaven Colormatic var guldfarvet. Navnet 2000 blev brugt igen på hvide maskiner fra 1966, og de er andre modeller.",
+          "sv": "Modell 2000 tillverkades från 1961 till 1966. Det vanliga utförandet var grönt, medan Colormatic var guldfärgad. Namnet 2000 användes igen på vita maskiner från 1966, och de är andra modeller.",
+          "en": "The model 2000 was made from 1961 to 1966. The ordinary version was green, while the Colormatic version was gold. The name 2000 was used again on white machines from 1966, and those are different models."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Innstillingene er fargekodet. Du finner fargen til stinget du vil ha, og stiller inn tre hjul på samme farge.",
+          "da": "Indstillingerne er farvekodede. Du finder farven til det sting, du vil have, og indstiller tre hjul på samme farve.",
+          "sv": "Inställningarna är färgkodade. Du hittar färgen för stygnet du vill ha och ställer in tre hjul på samma färg.",
+          "en": "The settings are colour-coded. You find the colour of the stitch you want and set three dials to the same colour."
+        },
+        "kilder": [
+          "husqvarna-2000-manual-nl"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Mønstrene ligger i løse pakker som settes inn bak på maskinen. Med den rette pakken syr den også en nesten usynlig fald.",
+          "da": "Mønstrene ligger i løse pakker, som sættes ind bag på maskinen. Med den rette pakke syr den også en næsten usynlig søm.",
+          "sv": "Mönstren ligger i lösa paket som sätts in på maskinens baksida. Med rätt paket syr den också en nästan osynlig fåll.",
+          "en": "The patterns come in removable packs inserted at the back of the machine. With the right pack it also sews a nearly invisible hem."
+        },
+        "kilder": [
+          "husqvarna-2000-manual-nl"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Friarmen er praktisk til stopping. Du trekker sokken over armen, så hullet ligger under foten.",
+          "da": "Friarmen er praktisk til stopning. Du trækker sokken over armen, så hullet ligger under foden.",
+          "sv": "Friarmen är praktisk för stoppning. Du drar sockan över armen så att hålet ligger under foten.",
+          "en": "The free arm is handy for darning. You pull the sock over the arm so the hole lies under the foot."
+        },
+        "kilder": [
+          "husqvarna-2000-manual-nl"
+        ]
+      }
+    ]
+  }
+}

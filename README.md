@@ -1,1 +1,77 @@
 # UrticaOpenSewingMachines
+
+Oppslagsverk for gamle symaskiner som kjører i nettleseren uten nett. Det hjelper deg å finne ut hvilken maskin du har, om den er trygg å koble til, og hvilken nål og spole den trenger.
+
+> [!WARNING]
+> **Dette er et utkast.** Sikkerhetstekstene er ikke godkjent av en fagperson. Ikke alle kilder og oversettelser er kontrollert. Er du i tvil om en maskin er trygg, la være å koble den til, og spør en fagperson.
+
+> [!WARNING]
+> **This is a draft.** The safety texts have not been approved by a qualified person. Not all sources and translations have been checked. If you doubt that a machine is safe, do not plug it in, and ask a qualified person.
+
+<p align="center"><a href="docs/generator.md"><img src="docs/knapp.svg" alt="Til generatoren / To the generator" width="640"></a></p>
+
+*A reference work for old sewing machines that runs in the browser, offline. It helps you find out which machine you have, whether it is safe to plug in, and which needle and bobbin it needs. More in [English](docs/wiki/Home-English.md).*
+
+## Etikk
+
+- **Menneskene bak maskinene.** En symaskin ble laget av mange mennesker på en fabrikk. Tekstene skiller mellom gründer, konstruktør, firma og fabrikk. Tvangsarbeid nevnes der vi har funnet kilder til det, foreløpig hos Pfaff og Gritzner. Oversikten er ikke fullstendig.
+- **Opphavsrett.** Vi lenker til kildene og gjengir innholdet med egne ord. Bilder og bruksanvisninger kopieres ikke. Tegningene av maskinene er våre egne.
+- **Personvern.** Generatoren sporer ingen og fører ingen statistikk. Skjemaet for bidrag er ikke åpnet. Når det åpner, skal bidragsyternes personopplysninger ikke publiseres.
+- **Åpenhet om KI.** Tekst, data, tegninger og kode er laget med støtte fra KI. Oversettelsene er laget med KI og er ikke kontrollert av et menneske.
+- **Mennesker avgjør.** Et menneske godkjenner eller avviser kildene. KI godkjenner aldri en kilde. Mange kilder venter fortsatt på kontroll.
+- **Ingen markedsplass.** Prosjektet selger ingenting og henter ikke inn annonser. Det er ikke tilknyttet produsentene.
+- **Dette mangler.** En fagperson må godkjenne sikkerhetstekstene, og prosjektet må få en kontaktadresse for retting og fjerning.
+
+[Ethics in English](docs/wiki/Ethics.md)
+
+## Åpne verktøyet
+
+Se [Generatoren](docs/generator.md). Wikisidene ligger i [docs/wiki](docs/wiki/Home.md).
+
+`data/` og `40-modeller/` viser også kilder som ikke er kontrollert. Feltet `status` på hver kilde sier om den er godkjent (`approved`) eller ikke sjekket (`unchecked`). Avviste kilder ligger i en privat liste, ikke her.
+
+## Fra utkast til offentlig utgave
+
+1. Åpne `dist/redaktor.html` og velg avansert visning og Kilder. Les hver kilde, og godkjenn eller avvis den. KI kan ikke gjøre dette.
+2. På nettsiden lagres avgjørelsene automatisk i samlingen `avgjorelser` i sidens database. Hent dem derfra før hver ny bygging. I den frittstående filen lastes de ned. Før dem inn: `python3 tools/usm.py avgjorelser avgjorelser.json`
+3. Fyll ut `data/publisering.json`: elektrofaglig godkjenning, avklaring med DSB, kontroll av engelsk, dansk og svensk tekst og kontaktadresse.
+4. Bygg: `python3 tools/usm.py offentlig`. Byggingen stopper og forteller hva som mangler. Alt uten godkjent kilde utelates fra filen.
+
+## Endre innhold
+
+Dataene ligger i `data/`. Hver maskin har én fil i `data/maskiner/`, og hver opplysning under `belegg` peker til sine kilder. Skjemaene ligger i `schema/`.
+
+### Kildenumre
+
+Hver kilde har et fast nummer i feltet `nr`. Hundretallet viser typen:
+
+| Nummer | Type |
+|---|---|
+| 101–199 | Bruksanvisninger |
+| 201–299 | Service og deler |
+| 301–399 | Patenter, kataloger og annonser |
+| 401–499 | Museer og oppslagsverk |
+| 501–599 | Nettsider, blogger, forum og video |
+| 601–699 | Offentlig veiledning |
+| 701–799 | Forskning, avhandlinger og studentoppgaver (krever feltet `tilgang`: hele, deler eller sammendrag) |
+
+Legg inn en ny kilde uten `nr`, og kjør `python3 tools/usm.py nummer`. Når 199 er brukt, fortsetter bruksanvisningene på 1100. Slett aldri en kilde som har fått nummer. Avvis den i stedet, så nummeret ikke brukes om igjen.
+
+`merknad` vises alltid. Det som handler om kildene, skrives i `kildemerknad` og vises bare i avansert visning. Krever en lisens at opphavspersonen navngis der innholdet står, må navnet også vises i enkel visning.
+
+```
+python3 tools/usm.py kontroller     kontrollerer data
+python3 tools/usm.py redaktor       bygger redaktørutgaven
+python3 tools/usm.py notater        lager Obsidian-notater i 40-modeller/
+python3 tools/usm.py nummer         gir nye kilder nummer
+python3 tools/usm.py lenker         tester lenkene, krever nett
+python3 -m unittest discover -s tests
+```
+
+Verktøyet trenger bare Python 3.9 eller nyere.
+
+## Lisens
+
+Kode: BSD 3-Clause. Egne tekster: CC BY 4.0. Egne strukturerte fakta: CC0. Se `LICENSE`, `LICENSE-CONTENT` og `THIRD_PARTY.md`.
+
+Tekst, data og kode er laget med støtte fra KI.

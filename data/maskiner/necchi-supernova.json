@@ -1,0 +1,224 @@
+{
+  "id": "necchi-supernova",
+  "merke": "Necchi",
+  "modell": "Supernova",
+  "klasse": "Supernova",
+  "undermerker": [
+    "BU Supernova"
+  ],
+  "aar_fra": 1953,
+  "aar_til": 1958,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "1958 er året for en kjent annonse, ikke sluttåret.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Pavia",
+      "region": "",
+      "land": "Italia",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "oscillerende",
+  "spolesystem": "15",
+  "naalesystem": "15x1",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1953. Fortsatt annonsert i 1958.",
+        "da": "Fra 1953. Stadig annonceret i 1958.",
+        "sv": "Från 1953. Annonserades fortfarande 1958.",
+        "en": "From 1953. Still advertised in 1958."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wikipedia-necchi",
+        "adi-supernova",
+        "tumorfarmer-supernova"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Pavia, Italia",
+        "da": "Pavia, Italien",
+        "sv": "Pavia, Italien",
+        "en": "Pavia, Italy"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "necchi-service"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og mønstersøm",
+        "da": "Ligesøm, zigzagsøm og mønstersøm",
+        "sv": "Raksöm, sicksacksöm och mönstersöm",
+        "en": "Straight, zigzag and pattern stitches"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "necchi-supernova-service",
+        "tumorfarmer-supernova"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor i armen, med to hastigheter",
+        "da": "Indbygget motor i armen, med to hastigheder",
+        "sv": "Inbyggd motor i armen, med två hastigheter",
+        "en": "Motor built into the arm, with two speeds"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "necchi-supernova-service"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate. Det finnes sjeldne utgaver med friarm.",
+        "da": "Flad plade. Der findes sjældne udgaver med friarm.",
+        "sv": "Plan bädd. Det finns sällsynta utföranden med friarm.",
+        "en": "Flat bed. Rare free-arm versions exist."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "tailororfailure-supernova"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende griper",
+        "da": "Oscillerende griber",
+        "sv": "Oscillerande gripare",
+        "en": "Oscillating shuttle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "necchi-supernova-service"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Klasse 15 i løst spolehus",
+        "da": "Klasse 15 i løs spolekapsel",
+        "sv": "Klass 15 i lös spolkapsel",
+        "en": "Class 15 in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "tumorfarmer-supernova",
+        "necchi-supernova-service"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "tumorfarmer-supernova"
+      ],
+      "kildemerknad": {
+        "no": "Bygger på én blogg.",
+        "da": "Bygger på én blog.",
+        "sv": "Bygger på en enda blogg.",
+        "en": "Relies on one blog."
+      }
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei den flate siden vender, er ikke bekreftet",
+        "da": "Hvilken vej den flade side vender, er ikke bekræftet",
+        "sv": "Åt vilket håll den platta sidan vetter är inte bekräftat",
+        "en": "Which way the flat side faces is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Sammenlign voltallet på maskinens merkeplate med strømnettet",
+        "da": "Sammenlign spændingen på maskinens mærkeplade med elnettet",
+        "sv": "Jämför spänningen på maskinens märkplåt med elnätet",
+        "en": "Compare the voltage on the machine's plate with the mains"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Italiensk designmaskin med mønsterautomat i armen.",
+    "da": "Italiensk designmaskine med mønsterautomat i armen.",
+    "sv": "Italiensk designmaskin med mönsterautomat i armen.",
+    "en": "Italian design machine with the pattern unit in the arm."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Supernova kom i 1953.",
+          "da": "Supernova kom i 1953.",
+          "sv": "Supernova kom 1953.",
+          "en": "The Supernova came in 1953."
+        },
+        "kilder": [
+          "wikipedia-necchi"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Marcello Nizzoli tegnet formen. Selve maskinene ble produsert av firmaet Necchi. Supernova fikk designprisen Compasso d'Oro i 1954.",
+          "da": "Marcello Nizzoli tegnede formen. Selve maskinerne blev produceret af firmaet Necchi. Supernova fik designprisen Compasso d'Oro i 1954.",
+          "sv": "Marcello Nizzoli ritade formen. Själva maskinerna tillverkades av företaget Necchi. Supernova fick designpriset Compasso d'Oro 1954.",
+          "en": "Marcello Nizzoli drew the shape. The machines themselves were produced by the company Necchi. The Supernova won the Compasso d'Oro design award in 1954."
+        },
+        "kilder": [
+          "adi-supernova"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Skiver øverst i armen lager mønstrene. Motoren sitter inne i armen og har to hastigheter.",
+          "da": "Skiver øverst i armen laver mønstrene. Motoren sidder inde i armen og har to hastigheder.",
+          "sv": "Skivor överst i armen gör mönstren. Motorn sitter inne i armen och har två hastigheter.",
+          "en": "Cams in the upper arm make the patterns. The motor sits inside the arm and has two speeds."
+        },
+        "kilder": [
+          "necchi-supernova-service"
+        ]
+      }
+    ]
+  }
+}

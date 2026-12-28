@@ -1,0 +1,180 @@
+{
+  "id": "willcox-gibbs",
+  "merke": "Willcox & Gibbs",
+  "modell": "kjedesømsmaskin",
+  "klasse": "W&G",
+  "undermerker": [],
+  "aar_fra": 1857,
+  "aar_til": 1948,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Automatisk trådspenning kom i 1875.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Providence, Rhode Island",
+      "region": "",
+      "land": "USA",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "kjedesom"
+  ],
+  "drivverk": [
+    "haandsveiv",
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "kjedesom",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Omtrent 1858–1948",
+        "da": "Omkring 1858–1948",
+        "sv": "Omkring 1858–1948",
+        "en": "About 1858–1948"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-willcox"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Providence, Rhode Island, USA",
+        "da": "Providence, Rhode Island, USA",
+        "sv": "Providence, Rhode Island, USA",
+        "en": "Providence, Rhode Island, USA"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-willcox"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Kjedesøm med én tråd",
+        "da": "Kædesting med én tråd",
+        "sv": "Kedjestygn med en tråd",
+        "en": "Chain stitch with one thread"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "sciencemuseum-willcox",
+        "ssi-willcox"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Håndsveiv eller tråkke, senere også motor",
+        "da": "Håndsving eller trædeværk, senere også motor",
+        "sv": "Handvev eller trampa, senare även motor",
+        "en": "Hand crank or treadle, later also a motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-willcox"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Ingen spole. Maskinen bruker bare overtråd.",
+        "da": "Ingen spole. Maskinen bruger kun overtråd.",
+        "sv": "Ingen spole. Maskinen använder bara övertråd.",
+        "en": "No bobbin. The machine uses only the top thread."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-willcox"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "Egen, kort nål. Schmetz WY 502 er anbefalt.",
+        "da": "Egen, kort nål. Schmetz WY 502 anbefales.",
+        "sv": "Egen, kort nål. Schmetz WY 502 rekommenderas.",
+        "en": "Its own short needle. Schmetz WY 502 is recommended."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "chainstitch-naal"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm med tråkke eller håndsveiv. Er det satt på motor eller lampe, gjelder merkeplaten på den.",
+        "da": "Ingen strøm med trædeværk eller håndsving. Er der sat motor eller lampe på, gælder mærkepladen på den.",
+        "sv": "Ingen ström med trampa eller handvev. Har motor eller lampa satts på gäller märkplåten på den.",
+        "en": "No electricity with treadle or hand crank. If a motor or lamp has been added, go by its rating plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-willcox"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Liten maskin med håndsveiv som syr med bare én tråd.",
+    "da": "Lille maskine med håndsving, der syr med kun én tråd.",
+    "sv": "Liten maskin med handvev som syr med bara en tråd.",
+    "en": "Small hand-crank machine that sews with a single thread."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "James E. A. Gibbs patenterte mekanismen og startet firmaet sammen med James Willcox i 1857. Selve maskinene ble laget på verkstedet til Brown & Sharpe i Providence, helt til 1948.",
+          "da": "James E. A. Gibbs patenterede mekanismen og startede firmaet sammen med James Willcox i 1857. Selve maskinerne blev lavet på værkstedet hos Brown & Sharpe i Providence helt til 1948.",
+          "sv": "James E. A. Gibbs patenterade mekanismen och startade företaget tillsammans med James Willcox 1857. Själva maskinerna tillverkades i verkstaden hos Brown & Sharpe i Providence, ända till 1948.",
+          "en": "James E. A. Gibbs patented the mechanism and started the company with James Willcox in 1857. The machines themselves were made in the Brown & Sharpe works in Providence, right up to 1948."
+        },
+        "kilder": [
+          "ssi-willcox"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Delene ble målt så nøyaktig at de kunne byttes mellom maskiner av samme type.",
+          "da": "Delene blev målt så nøjagtigt, at de kunne byttes mellem maskiner af samme type.",
+          "sv": "Delarna mättes så noggrant att de kunde bytas mellan maskiner av samma typ.",
+          "en": "Parts were gauged so accurately that they could be swapped between machines of the same type."
+        },
+        "kilder": [
+          "sciencemuseum-willcox"
+        ]
+      }
+    ]
+  }
+}

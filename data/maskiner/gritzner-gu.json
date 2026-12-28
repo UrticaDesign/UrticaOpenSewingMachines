@@ -1,0 +1,260 @@
+{
+  "id": "gritzner-gu",
+  "merke": "Gritzner",
+  "modell": "GU Zauber-Automatic",
+  "klasse": "GU",
+  "undermerker": [],
+  "aar_fra": 1958,
+  "aar_til": null,
+  "datering_type": "introduksjon",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Karlsruhe-Durlach",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "ekstern_motor",
+    "treadle"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "sentralspole",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1958. Sluttåret er ikke kjent.",
+        "da": "Fra 1958. Slutåret kendes ikke.",
+        "sv": "Från 1958. Slutåret är inte känt.",
+        "en": "From 1958. The end year is not known."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-gritzner"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Gritzner-Kayser AG, Karlsruhe-Durlach, Tyskland",
+        "da": "Gritzner-Kayser AG, Karlsruhe-Durlach, Tyskland",
+        "sv": "Gritzner-Kayser AG, Karlsruhe-Durlach, Tyskland",
+        "en": "Gritzner-Kayser AG, Karlsruhe-Durlach, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "gritzner-gu-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight, zigzag and decorative stitches"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "gritzner-gu-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor med reim, eller tråkke",
+        "da": "Motor med rem, eller trædeværk",
+        "sv": "Motor med rem, eller trampa",
+        "en": "Belt-driven motor, or treadle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "gritzner-gu-manual",
+        "nmv-gritzner"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "gritzner-gu-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-gritzner"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Sentralspolegriper",
+        "da": "Centralspolegriber",
+        "sv": "Centralspolgripare",
+        "en": "Central bobbin hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-gritzner"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "gritzner-gu-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "gritzner-gu-manual"
+      ],
+      "merknad": {
+        "no": "Nummeret 705 står på dekselet over sengeplaten.",
+        "da": "Nummeret 705 står på dækslet over sypladen.",
+        "sv": "Numret 705 står på locket över sybädden.",
+        "en": "The number 705 is shown on the bed plate cover."
+      }
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side vender bakover",
+        "da": "Flad side vender bagud",
+        "sv": "Platt sida vetter bakåt",
+        "en": "Flat side faces the back"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "gritzner-gu-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Voltallet på maskinen må stemme med nettet.",
+        "da": "Varierer. Spændingen på maskinen skal passe til elnettet.",
+        "sv": "Varierar. Spänningen på maskinen måste stämma med elnätet.",
+        "en": "Varies. The voltage on the machine must match the mains."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "gritzner-gu-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Pyntestingene velges med en viser på en skala, som på en gammel radio.",
+    "da": "Pyntestingene vælges med en viser på en skala, som på en gammel radio.",
+    "sv": "Dekorstygnen väljs med en visare på en skala, som på en gammal radio.",
+    "en": "The decorative stitches are chosen with a pointer on a dial, like an old radio."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "GU Zauber-Automatic kom i 1958, som et svar på sveitsiske Bernina Favorit. Den samme maskinen ble også solgt som Kayser KU Automatic.",
+          "da": "GU Zauber-Automatic kom i 1958 som et svar på den schweiziske Bernina Favorit. Den samme maskine blev også solgt som Kayser KU Automatic.",
+          "sv": "GU Zauber-Automatic kom 1958, som ett svar på schweiziska Bernina Favorit. Samma maskin såldes också som Kayser KU Automatic.",
+          "en": "The GU Zauber-Automatic arrived in 1958 as an answer to the Swiss Bernina Favorit. The same machine was also sold as the Kayser KU Automatic."
+        },
+        "kilder": [
+          "nmv-gritzner"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Fabrikken i Durlach brant midt på 1950-tallet, og firmaet Pfaff overtok etterpå.",
+          "da": "Fabrikken i Durlach brændte midt i 1950'erne, og firmaet Pfaff overtog den bagefter.",
+          "sv": "Fabriken i Durlach brann i mitten av 1950-talet, och företaget Pfaff tog över efteråt.",
+          "en": "The Durlach factory burned in the mid-1950s, and the company Pfaff took over afterwards."
+        },
+        "kilder": [
+          "nmv-gritzner"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Du velger blant 19 pyntesting ved å vri på en knapp. En viser flytter seg over en skala, som når du stiller inn en gammel radio.",
+          "da": "Du vælger mellem 19 pyntesting ved at dreje på en knap. En viser flytter sig over en skala, som når du indstiller en gammel radio.",
+          "sv": "Du väljer bland 19 dekorstygn genom att vrida på en knapp. En visare flyttar sig över en skala, som när du ställer in en gammal radio.",
+          "en": "You choose from 19 decorative stitches by turning a knob. A pointer moves across a scale, like tuning an old radio."
+        },
+        "kilder": [
+          "nmv-gritzner"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Kraften går gjennom stenger i metall i stedet for en indre reim.",
+          "da": "Kraften går gennem metalstænger i stedet for en indvendig rem.",
+          "sv": "Kraften går genom stänger av metall i stället för en inre rem.",
+          "en": "Power is carried by metal rods instead of an internal belt."
+        },
+        "kilder": [
+          "nmv-gritzner"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den er bygd av jern og veier nesten 20 kg med sokkel og motor. Be om hjelp når den skal løftes.",
+          "da": "Den er bygget af jern og vejer næsten 20 kg med sokkel og motor. Bed om hjælp, når den skal løftes.",
+          "sv": "Den är byggd av järn och väger nästan 20 kg med sockel och motor. Be om hjälp när den ska lyftas.",
+          "en": "It is built of iron and weighs almost 20 kg with base and motor. Get help when lifting it."
+        },
+        "kilder": [
+          "nmv-gritzner"
+        ]
+      }
+    ]
+  }
+}

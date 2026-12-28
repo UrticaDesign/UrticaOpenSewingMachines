@@ -1,0 +1,205 @@
+{
+  "id": "husqvarna-33",
+  "merke": "Husqvarna",
+  "modell": "33",
+  "klasse": "33",
+  "undermerker": [
+    "33-10"
+  ],
+  "aar_fra": 1939,
+  "aar_til": 1965,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Huskvarna",
+      "region": "",
+      "land": "Sverige",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1939–1965",
+        "da": "1939–1965",
+        "sv": "1939–1965",
+        "en": "1939–1965"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna",
+        "hobbyschneiderin-husqvarna"
+      ],
+      "kildemerknad": {
+        "no": "Kildene er uenige. Den danske oversikten oppgir 1939, og det tyske leksikonet oppgir 1947.",
+        "da": "Kilderne er uenige. Den danske oversigt angiver 1939, og det tyske leksikon angiver 1947.",
+        "sv": "Källorna är oense. Den danska översikten uppger 1939, och det tyska lexikonet uppger 1947.",
+        "en": "The sources disagree. The Danish overview gives 1939, and the German lexicon gives 1947."
+      }
+    },
+    "sted": {
+      "tekst": {
+        "no": "Huskvarna, Sverige",
+        "da": "Huskvarna, Sverige",
+        "sv": "Huskvarna, Sverige",
+        "en": "Huskvarna, Sweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-33-manual-en"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm opptil 4,5 mm",
+        "da": "Ligesøm og zigzagsøm op til 4,5 mm",
+        "sv": "Raksöm och sicksacksöm upp till 4,5 mm",
+        "en": "Straight and zigzag up to 4.5 mm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-33-manual-en"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke",
+        "da": "Trædeværk",
+        "sv": "Trampa",
+        "en": "Treadle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-33-manual-en"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Formen på armen er ikke bekreftet",
+        "da": "Armens form er ikke bekræftet",
+        "sv": "Armens form är inte bekräftad",
+        "en": "Arm type not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-33-manual-en"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "16x231 (1738) med rund kolbe",
+        "da": "16x231 (1738) med rund kolbe",
+        "sv": "16x231 (1738) med rund kolv",
+        "en": "16x231 (1738) with a round shank"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-33-manual-en"
+      ],
+      "merknad": {
+        "no": "Vanlige husholdningsnåler med flat kolbe er ikke det samme.",
+        "da": "Almindelige husholdningsnåle med flad kolbe er ikke det samme.",
+        "sv": "Vanliga hushållsnålar med platt kolv är inte samma sak.",
+        "en": "Ordinary household needles with a flat shank are not the same."
+      }
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Lang rille framover. Nålen har rund kolbe.",
+        "da": "Lang rille fremad. Nålen har rund kolbe.",
+        "sv": "Lång ränna framåt. Nålen har rund kolv.",
+        "en": "Long groove forward. The needle has a round shank."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-33-manual-en"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm på tråkkeutgaven. Er det motor på, gjelder motorens merkeplate.",
+        "da": "Ingen strøm på trædeudgaven. Er der motor på, gælder motorens mærkeplade.",
+        "sv": "Ingen ström på trampmodellen. Sitter det en motor på gäller motorns märkplåt.",
+        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-33-manual-en"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Zigzagmaskin for klesfabrikker.",
+    "da": "Zigzagmaskine til tøjfabrikker.",
+    "sv": "Sicksackmaskin för klädfabriker.",
+    "en": "Zigzag machine for clothing factories."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Husqvarna 33 regnes som den første zigzagmaskinen fra Husqvarna. Den ble laget for industrien fra 1939 til 1965.",
+          "da": "Husqvarna 33 regnes for den første zigzagmaskine fra Husqvarna. Den blev lavet til industrien fra 1939 til 1965.",
+          "sv": "Husqvarna 33 räknas som den första sicksackmaskinen från Husqvarna. Den tillverkades för industrin från 1939 till 1965.",
+          "en": "The Husqvarna 33 is regarded as Husqvarna's first zigzag machine. It was made for industry from 1939 to 1965."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den er laget for klesfabrikker, og kan bygges om til å sy med to nåler.",
+          "da": "Den er lavet til tøjfabrikker og kan bygges om til at sy med to nåle.",
+          "sv": "Den är gjord för klädfabriker och kan byggas om för att sy med två nålar.",
+          "en": "It is made for clothing factories, and can be fitted to sew with two needles."
+        },
+        "kilder": [
+          "husqvarna-33-manual-en"
+        ]
+      }
+    ]
+  }
+}

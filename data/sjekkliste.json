@@ -1,0 +1,183 @@
+{
+  "sporsmal": [
+    {
+      "id": "ledning",
+      "sporsmal": {
+        "no": "Er ledningen hel og myk, uten sprekker og teip?",
+        "da": "Er ledningen hel og blød, uden revner og tape?",
+        "sv": "Är sladden hel och mjuk, utan sprickor och tejp?",
+        "en": "Is the cord whole and flexible, without cracks or tape?"
+      },
+      "farlig_svar": "nei",
+      "rad": {
+        "no": "Ikke sett i støpselet. La en fagperson bytte ledningen.",
+        "da": "Sæt ikke stikket i. Lad en fagperson skifte ledningen.",
+        "sv": "Sätt inte i kontakten. Låt en fackman byta sladden.",
+        "en": "Do not plug in. Have a qualified person replace the cord."
+      },
+      "strom": true
+    },
+    {
+      "id": "stopsel",
+      "sporsmal": {
+        "no": "Er støpselet helt og uten misfarging?",
+        "da": "Er stikket helt og uden misfarvning?",
+        "sv": "Är stickproppen hel och utan missfärgning?",
+        "en": "Is the plug intact and free of discolouration?"
+      },
+      "farlig_svar": "nei",
+      "rad": {
+        "no": "Ikke sett i støpselet. Misfarging kan bety varmgang.",
+        "da": "Sæt ikke stikket i. Misfarvning kan betyde overophedning.",
+        "sv": "Sätt inte i kontakten. Missfärgning kan betyda överhettning.",
+        "en": "Do not plug in. Discolouration can mean overheating."
+      },
+      "strom": true
+    },
+    {
+      "id": "spenning",
+      "sporsmal": {
+        "no": "Viser merkeplaten 220–240 V?",
+        "da": "Viser mærkepladen 220–240 V?",
+        "sv": "Visar märkplåten 220–240 V?",
+        "en": "Does the rating plate show 220–240 V?"
+      },
+      "farlig_svar": "nei",
+      "rad": {
+        "no": "Ikke koble den i en vanlig norsk stikkontakt. Spør en fagperson.",
+        "da": "Tilslut den ikke til en almindelig stikkontakt med 230 V. Spørg en fagperson.",
+        "sv": "Anslut den inte till ett vanligt vägguttag med 230 V. Fråga en fackman.",
+        "en": "Do not connect it to an ordinary 230 V socket. Ask a qualified person."
+      },
+      "strom": true
+    },
+    {
+      "id": "maalt",
+      "sporsmal": {
+        "no": "Har en fagperson målt isolasjonen?",
+        "da": "Har en fagperson målt isolationen?",
+        "sv": "Har en fackman mätt isolationen?",
+        "en": "Has a qualified person measured the insulation?"
+      },
+      "farlig_svar": "nei",
+      "rad": {
+        "no": "Få det gjort før du bruker maskinen med strøm.",
+        "da": "Få det gjort, før du bruger maskinen med strøm.",
+        "sv": "Få det gjort innan du använder maskinen med ström.",
+        "en": "Have it done before using the machine with power."
+      },
+      "strom": true
+    },
+    {
+      "id": "pedal",
+      "sporsmal": {
+        "no": "Er pedalen hel, og uten tegn til varme eller smuldring?",
+        "da": "Er pedalen hel og uden tegn på varme eller smuldren?",
+        "sv": "Är pedalen hel och utan tecken på värme eller smulning?",
+        "en": "Is the pedal intact, with no sign of heat or crumbling?"
+      },
+      "farlig_svar": "nei",
+      "rad": {
+        "no": "Ikke bruk eller åpne pedalen. Den kan inneholde asbest.",
+        "da": "Brug eller åbn ikke pedalen. Den kan indeholde asbest.",
+        "sv": "Använd eller öppna inte pedalen. Den kan innehålla asbest.",
+        "en": "Do not use or open the pedal. It may contain asbestos."
+      },
+      "strom": true
+    },
+    {
+      "id": "haandhjul",
+      "sporsmal": {
+        "no": "Går håndhjulet rundt når du dreier det mot deg?",
+        "da": "Drejer håndhjulet rundt, når du drejer det mod dig?",
+        "sv": "Går handhjulet runt när du vrider det mot dig?",
+        "en": "Does the handwheel turn when you rotate it towards you?"
+      },
+      "farlig_svar": "nei",
+      "rad": {
+        "no": "Ikke bruk kraft. Maskinen kan sitte fast av størknet olje.",
+        "da": "Brug ikke kræfter. Maskinen kan sidde fast på grund af størknet olie.",
+        "sv": "Använd inte våld. Maskinen kan ha fastnat av stelnad olja.",
+        "en": "Do not force it. The machine may be stuck with dried oil."
+      },
+      "strom": false
+    },
+    {
+      "id": "spolehus",
+      "sporsmal": {
+        "no": "Er spolehus og spole med?",
+        "da": "Er spolekapsel og spole med?",
+        "sv": "Finns spolkapsel och spole med?",
+        "en": "Are the bobbin case and bobbin included?"
+      },
+      "farlig_svar": "nei",
+      "rad": {
+        "no": "Sjekk at delene kan kjøpes før du betaler. Noen er sjeldne.",
+        "da": "Tjek, at delene kan købes, før du betaler. Nogle er sjældne.",
+        "sv": "Kontrollera att delarna går att köpa innan du betalar. Vissa är sällsynta.",
+        "en": "Check that the parts can be bought before you pay. Some are rare."
+      },
+      "strom": false
+    },
+    {
+      "id": "naalestang",
+      "sporsmal": {
+        "no": "Er nålestangen rett, og går den jevnt?",
+        "da": "Er nålestangen lige, og går den jævnt?",
+        "sv": "Är nålstången rak, och går den jämnt?",
+        "en": "Is the needle bar straight, and does it move smoothly?"
+      },
+      "farlig_svar": "nei",
+      "rad": {
+        "no": "La noen som kan symaskiner se på den.",
+        "da": "Lad en, der har forstand på symaskiner, se på den.",
+        "sv": "Låt någon som kan symaskiner titta på den.",
+        "en": "Have someone who knows sewing machines look at it."
+      },
+      "strom": false
+    },
+    {
+      "id": "lakk",
+      "sporsmal": {
+        "no": "Er lakk og dekaler hele?",
+        "da": "Er lak og mærkater hele?",
+        "sv": "Är lack och dekaler hela?",
+        "en": "Are the paint and decals intact?"
+      },
+      "farlig_svar": "nei",
+      "rad": {
+        "no": "Det gjelder mest utseende og pris. Bruk aldri løsemidler på lakken.",
+        "da": "Det gælder mest udseende og pris. Brug aldrig opløsningsmidler på lakken.",
+        "sv": "Det gäller mest utseende och pris. Använd aldrig lösningsmedel på lacken.",
+        "en": "This mostly affects looks and price. Never use solvents on the paint."
+      },
+      "strom": false
+    }
+  ],
+  "grader": [
+    {
+      "no": "Urørt funn eller delemaskin",
+      "da": "Urørt fund eller reservedelsmaskine",
+      "sv": "Orört fynd eller reservdelsmaskin",
+      "en": "Untouched find or parts machine"
+    },
+    {
+      "no": "Pen utenpå, men sitter fast mekanisk",
+      "da": "Pæn udenpå, men sidder mekanisk fast",
+      "sv": "Fin utanpå, men sitter fast mekaniskt",
+      "en": "Good looking, but mechanically stuck"
+    },
+    {
+      "no": "Rengjort, oljet og funksjonstestet",
+      "da": "Rengjort, smurt og funktionstestet",
+      "sv": "Rengjord, oljad och funktionstestad",
+      "en": "Cleaned, oiled and function tested"
+    },
+    {
+      "no": "Overhalt på verksted, med nye slitedeler og elsikkerhetssjekk",
+      "da": "Efterset på værksted, med nye sliddele og elsikkerhedstjek",
+      "sv": "Renoverad på verkstad, med nya slitdelar och elsäkerhetskontroll",
+      "en": "Workshop serviced, with new wear parts and an electrical safety check"
+    }
+  ]
+}

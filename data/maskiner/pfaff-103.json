@@ -1,0 +1,204 @@
+{
+  "id": "pfaff-103",
+  "merke": "Pfaff",
+  "modell": "103",
+  "klasse": "103",
+  "undermerker": [],
+  "aar_fra": 1929,
+  "aar_til": null,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "Gjelder et datert eksemplar.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Kaiserslautern",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "pfaff-30"
+  ],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "103",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Et eksemplar er fra 1929",
+        "da": "Et eksemplar er fra 1929",
+        "sv": "Ett exemplar är från 1929",
+        "en": "One example is from 1929"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Kaiserslautern, Tyskland",
+        "da": "Kaiserslautern, Tyskland",
+        "sv": "Kaiserslautern, Tyskland",
+        "en": "Kaiserslautern, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke eller påbygd motor",
+        "da": "Trædeværk eller påbygget motor",
+        "sv": "Trampa eller påbyggd motor",
+        "en": "Treadle or attached motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Griper som går to ganger rundt for hvert sting",
+        "da": "Griber, der går to gange rundt for hvert sting",
+        "sv": "Gripare som går två varv för varje stygn",
+        "en": "Hook that turns twice for every stitch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole, 22 mm",
+        "da": "Rund spole, 22 mm",
+        "sv": "Rund spole, 22 mm",
+        "en": "Round bobbin, 22 mm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "System 103, kortere enn vanlige nåler (130/705 H)",
+        "da": "System 103, kortere end almindelige nåle (130/705 H)",
+        "sv": "System 103, kortare än vanliga nålar (130/705 H)",
+        "en": "System 103, shorter than ordinary needles (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm med tråkke eller håndsveiv. Er det satt på motor eller lampe, gjelder merkeplaten på den.",
+        "da": "Ingen strøm med trædeværk eller håndsving. Er der sat motor eller lampe på, gælder mærkepladen på den.",
+        "sv": "Ingen ström med trampa eller handvev. Har motor eller lampa satts på gäller märkplåten på den.",
+        "en": "No electricity with treadle or hand crank. If a motor or lamp has been added, go by its rating plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Tråkkemaskin med rund spole, forløperen til Pfaff 30.",
+    "da": "Trædemaskine med rund spole, forløberen for Pfaff 30.",
+    "sv": "Trampmaskin med rund spole, föregångaren till Pfaff 30.",
+    "en": "Treadle machine with a round bobbin, the forerunner of the Pfaff 30."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Pfaff 103 kom før Pfaff 30 og bygger på en griper av typen Wheeler & Wilson.",
+          "da": "Pfaff 103 kom før Pfaff 30 og bygger på en griber af typen Wheeler & Wilson.",
+          "sv": "Pfaff 103 kom före Pfaff 30 och bygger på en gripare av typen Wheeler & Wilson.",
+          "en": "The Pfaff 103 came before the Pfaff 30 and builds on a hook of the Wheeler & Wilson type."
+        },
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den trenger egne nåler som er kortere enn de vanlige.",
+          "da": "Den kræver egne nåle, der er kortere end de almindelige.",
+          "sv": "Den kräver egna nålar som är kortare än de vanliga.",
+          "en": "It needs its own needles, which are shorter than ordinary ones."
+        },
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      }
+    ]
+  }
+}

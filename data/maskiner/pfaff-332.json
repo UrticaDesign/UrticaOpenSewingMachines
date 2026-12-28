@@ -1,0 +1,218 @@
+{
+  "id": "pfaff-332",
+  "merke": "Pfaff",
+  "modell": "332",
+  "klasse": "332",
+  "undermerker": [
+    "332-6",
+    "332-260"
+  ],
+  "aar_fra": 1955,
+  "aar_til": 1965,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Gjelder modellgruppen.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Kaiserslautern",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "pfaff-230"
+  ],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [
+    "aluminium"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Omtrent 1955–1965. En kjent maskin er fra omtrent 1958.",
+        "da": "Cirka 1955–1965. En kendt maskine er fra cirka 1958.",
+        "sv": "Ungefär 1955–1965. En känd maskin är från ungefär 1958.",
+        "en": "About 1955–1965. One known machine is from about 1958."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kutak-230",
+        "museum-pfaff-332"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Kaiserslautern, Tyskland",
+        "da": "Kaiserslautern, Tyskland",
+        "sv": "Kaiserslautern, Tyskland",
+        "en": "Kaiserslautern, Germany"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-pfaff-332"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm. 332-260 har også mønstersøm.",
+        "da": "Ligesøm og zigzagsøm. 332-260 har også mønstersøm.",
+        "sv": "Raksöm och sicksacksöm. 332-260 har också mönstersöm.",
+        "en": "Straight and zigzag. The 332-260 also has pattern stitches."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-332-manual-de"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor med reim",
+        "da": "Indbygget motor med rem",
+        "sv": "Inbyggd motor med rem",
+        "en": "Built-in motor with belt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-pfaff-332"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "wikipedia-pfaff",
+        "museum-pfaff-332"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Kropp i aluminium",
+        "da": "Krop i aluminium",
+        "sv": "Kropp i aluminium",
+        "en": "Aluminium casing"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-pfaff-332"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Sammenlign voltallet på maskinens merkeplate med strømnettet",
+        "da": "Sammenlign spændingen på maskinens mærkeplade med elnettet",
+        "sv": "Jämför spänningen på maskinens märkplåt med elnätet",
+        "en": "Compare the voltage on the machine's plate with the mains"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spoletypen er ikke bekreftet",
+        "da": "Spoletypen er ikke bekræftet",
+        "sv": "Spoltypen är inte bekräftad",
+        "en": "The bobbin type is not confirmed"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Bærbar friarmsmaskin i beige aluminium med et bord som kan felles ned.",
+    "da": "Bærbar friarmsmaskine i beige aluminium med et bord, der kan klappes ned.",
+    "sv": "Bärbar friarmsmaskin i beige aluminium med ett bord som kan fällas ner.",
+    "en": "Portable free-arm machine in beige aluminium with a fold-down table."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Pfaff 332 er friarmsutgaven av Pfaff 230. Den ble laget både med og uten automatisk mønstersøm.",
+          "da": "Pfaff 332 er friarmsudgaven af Pfaff 230. Den blev lavet både med og uden automatisk mønstersøm.",
+          "sv": "Pfaff 332 är friarmsutförandet av Pfaff 230. Den tillverkades både med och utan automatisk mönstersöm.",
+          "en": "The Pfaff 332 is the free-arm version of the Pfaff 230. It was made both with and without automatic patterns."
+        },
+        "kilder": [
+          "wikipedia-pfaff"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "En bevart maskin er laget i Kaiserslautern omkring 1958.",
+          "da": "En bevaret maskine er lavet i Kaiserslautern omkring 1958.",
+          "sv": "En bevarad maskin är tillverkad i Kaiserslautern omkring 1958.",
+          "en": "One surviving machine was made in Kaiserslautern around 1958."
+        },
+        "kilder": [
+          "museum-pfaff-332"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "332-260 har mønsterautomaten bygd inn i overarmen. Du velger mønster med en skive merket A til D og syv lengder.",
+          "da": "332-260 har mønsterautomaten indbygget i overarmen. Du vælger mønster med en skive mærket A til D og syv længder.",
+          "sv": "332-260 har mönsterautomaten inbyggd i överarmen. Du väljer mönster med en skiva märkt A till D och sju längder.",
+          "en": "The 332-260 has the pattern unit built into the upper arm. You choose a pattern with a dial marked A to D and seven lengths."
+        },
+        "kilder": [
+          "pfaff-332-manual-de"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Et bord på siden felles ned og gjør arbeidsflaten større når du ikke trenger friarmen.",
+          "da": "Et bord på siden klappes ned og gør arbejdsfladen større, når du ikke har brug for friarmen.",
+          "sv": "Ett bord på sidan fälls ner och gör arbetsytan större när du inte behöver friarmen.",
+          "en": "A table at the side folds down and gives a larger work surface when you do not need the free arm."
+        },
+        "kilder": [
+          "museum-pfaff-332"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "forst": {
+    "no": [
+      "no",
+      "se",
+      "dk"
+    ],
+    "da": [
+      "dk",
+      "no",
+      "se"
+    ],
+    "sv": [
+      "se",
+      "fi",
+      "no",
+      "dk"
+    ],
+    "en": [
+      "gb",
+      "ie",
+      "us"
+    ]
+  },
+  "sok": {
+    "elna-1-grasshopper": "Elna Grasshopper",
+    "husqvarna-1310-4310": "Husqvarna 1310",
+    "singer-15-88-89": "Singer 15",
+    "tsjajka-115": "Chaika",
+    "japansk-ha-1": "",
+    "singer-27-127": "Singer 127",
+    "singer-28-128": "Singer 128",
+    "singer-29k": "Singer 29K",
+    "pfaff-k-l": "Pfaff K",
+    "frister-rossmann-vs": "Frister Rossmann",
+    "naumann-9": "Naumann",
+    "willcox-gibbs": "Willcox Gibbs",
+    "jones-family-cs": "Jones",
+    "husqvarna-10-vs": "Husqvarna VS",
+    "husqvarna-12-cbn": "Husqvarna CB-N",
+    "husqvarna-19e": "Husqvarna 19",
+    "husqvarna-20": "Husqvarna 20",
+    "husqvarna-51a": "Husqvarna 51",
+    "husqvarna-2000": "Husqvarna 2000",
+    "gritzner-gu": "Gritzner GU",
+    "kayser-ka-s": "Kayser KA-S"
+  },
+  "land": [
+    {
+      "id": "no",
+      "navn": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway"
+      },
+      "ord": "symaskin",
+      "steder": [
+        {
+          "navn": "FINN",
+          "url": "https://www.finn.no/recommerce/forsale/search?q={q}",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "dk",
+      "navn": {
+        "no": "Danmark",
+        "da": "Danmark",
+        "sv": "Danmark",
+        "en": "Denmark"
+      },
+      "ord": "symaskine",
+      "steder": [
+        {
+          "navn": "DBA",
+          "url": "https://www.dba.dk/recommerce/forsale/search?q={q}",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "se",
+      "navn": {
+        "no": "Sverige",
+        "da": "Sverige",
+        "sv": "Sverige",
+        "en": "Sweden"
+      },
+      "ord": "symaskin",
+      "steder": [
+        {
+          "navn": "Tradera",
+          "url": "https://www.tradera.com/search?q={q}",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "fi",
+      "navn": {
+        "no": "Finland",
+        "da": "Finland",
+        "sv": "Finland",
+        "en": "Finland"
+      },
+      "ord": "ompelukone",
+      "steder": [
+        {
+          "navn": "Tori",
+          "url": "https://www.tori.fi/recommerce/forsale/search?q={q}",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "de",
+      "navn": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany"
+      },
+      "ord": "Nähmaschine",
+      "steder": [
+        {
+          "navn": "Kleinanzeigen",
+          "url": "https://www.kleinanzeigen.de/s-{q}/k0",
+          "mellomrom": "-"
+        },
+        {
+          "navn": "eBay",
+          "url": "https://www.ebay.de/sch/i.html?_nkw={q}",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "at",
+      "navn": {
+        "no": "Østerrike",
+        "da": "Østrig",
+        "sv": "Österrike",
+        "en": "Austria"
+      },
+      "ord": "Nähmaschine",
+      "steder": [
+        {
+          "navn": "willhaben",
+          "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/marktplatz?keyword={q}",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "ch",
+      "navn": {
+        "no": "Sveits",
+        "da": "Schweiz",
+        "sv": "Schweiz",
+        "en": "Switzerland"
+      },
+      "ord": "Nähmaschine",
+      "steder": [
+        {
+          "navn": "Ricardo",
+          "url": "https://www.ricardo.ch/de/s/{q}",
+          "mellomrom": "%20"
+        }
+      ]
+    },
+    {
+      "id": "nl",
+      "navn": {
+        "no": "Nederland",
+        "da": "Nederlandene",
+        "sv": "Nederländerna",
+        "en": "Netherlands"
+      },
+      "ord": "naaimachine",
+      "steder": [
+        {
+          "navn": "Marktplaats",
+          "url": "https://www.marktplaats.nl/q/{q}/",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "be",
+      "navn": {
+        "no": "Belgia",
+        "da": "Belgien",
+        "sv": "Belgien",
+        "en": "Belgium"
+      },
+      "ord": "naaimachine",
+      "steder": [
+        {
+          "navn": "2dehands",
+          "url": "https://www.2dehands.be/q/{q}/",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "fr",
+      "navn": {
+        "no": "Frankrike",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "en": "France"
+      },
+      "ord": "machine à coudre",
+      "steder": [
+        {
+          "navn": "leboncoin",
+          "url": "https://www.leboncoin.fr/recherche?text={q}",
+          "mellomrom": "+"
+        },
+        {
+          "navn": "eBay",
+          "url": "https://www.ebay.fr/sch/i.html?_nkw={q}",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "it",
+      "navn": {
+        "no": "Italia",
+        "da": "Italien",
+        "sv": "Italien",
+        "en": "Italy"
+      },
+      "ord": "macchina da cucire",
+      "steder": [
+        {
+          "navn": "Subito",
+          "url": "https://www.subito.it/annunci-italia/vendita/usato/?q={q}",
+          "mellomrom": "+"
+        },
+        {
+          "navn": "eBay",
+          "url": "https://www.ebay.it/sch/i.html?_nkw={q}",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "es",
+      "navn": {
+        "no": "Spania",
+        "da": "Spanien",
+        "sv": "Spanien",
+        "en": "Spain"
+      },
+      "ord": "máquina de coser",
+      "steder": [
+        {
+          "navn": "Wallapop",
+          "url": "https://es.wallapop.com/app/search?keywords={q}",
+          "mellomrom": "+"
+        },
+        {
+          "navn": "eBay",
+          "url": "https://www.ebay.es/sch/i.html?_nkw={q}",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "pl",
+      "navn": {
+        "no": "Polen",
+        "da": "Polen",
+        "sv": "Polen",
+        "en": "Poland"
+      },
+      "ord": "maszyna do szycia",
+      "steder": [
+        {
+          "navn": "OLX",
+          "url": "https://www.olx.pl/oferty/q-{q}/",
+          "mellomrom": "-"
+        }
+      ]
+    },
+    {
+      "id": "ro",
+      "navn": {
+        "no": "Romania",
+        "da": "Rumænien",
+        "sv": "Rumänien",
+        "en": "Romania"
+      },
+      "ord": "masina de cusut",
+      "steder": [
+        {
+          "navn": "OLX",
+          "url": "https://www.olx.ro/oferte/q-{q}/",
+          "mellomrom": "-"
+        }
+      ]
+    },
+    {
+      "id": "gb",
+      "navn": {
+        "no": "Storbritannia",
+        "da": "Storbritannien",
+        "sv": "Storbritannien",
+        "en": "United Kingdom"
+      },
+      "ord": "sewing machine",
+      "steder": [
+        {
+          "navn": "eBay",
+          "url": "https://www.ebay.co.uk/sch/i.html?_nkw={q}",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "ie",
+      "navn": {
+        "no": "Irland",
+        "da": "Irland",
+        "sv": "Irland",
+        "en": "Ireland"
+      },
+      "ord": "sewing machine",
+      "steder": [
+        {
+          "navn": "Adverts",
+          "url": "https://www.adverts.ie/results/{q}",
+          "mellomrom": "+"
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "navn": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "United States"
+      },
+      "ord": "sewing machine",
+      "steder": [
+        {
+          "navn": "eBay",
+          "url": "https://www.ebay.com/sch/i.html?_nkw={q}",
+          "mellomrom": "+"
+        }
+      ]
+    }
+  ]
+}

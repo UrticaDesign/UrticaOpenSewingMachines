@@ -1,0 +1,215 @@
+{
+  "id": "pfaff-38",
+  "merke": "Pfaff",
+  "modell": "38",
+  "klasse": "38",
+  "undermerker": [
+    "38-6",
+    "38-14",
+    "38-115",
+    "38-166"
+  ],
+  "aar_fra": 1936,
+  "aar_til": 1940,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "Sluttåret er ikke kjent. 1940 er satt i filteret.",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Kaiserslautern",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "klon_av": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "sentralspole",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Omkring 1936–1940. Sluttåret er ikke kjent.",
+        "da": "Omkring 1936–1940. Slutåret kendes ikke.",
+        "sv": "Omkring 1936–1940. Slutåret är inte känt.",
+        "en": "Around 1936–1940. The end year is not known."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Kaiserslautern, Tyskland",
+        "da": "Kaiserslautern, Tyskland",
+        "sv": "Kaiserslautern, Tyskland",
+        "en": "Kaiserslautern, Germany"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm, forover og bakover",
+        "da": "Ligesøm og zigzagsøm, frem og tilbage",
+        "sv": "Raksöm och sicksacksöm, framåt och bakåt",
+        "en": "Straight and zigzag, forward and reverse"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-38-manual-de",
+        "wikipedia-pfaff"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke eller motorbord",
+        "da": "Trædeværk eller motorbord",
+        "sv": "Trampa eller motorbord",
+        "en": "Treadle or motor table"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-38-manual-de"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende sentralspolegriper",
+        "da": "Oscillerende centralspolegriber",
+        "sv": "Oscillerande centralspolgripare",
+        "en": "Oscillating central bobbin hook"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-38-manual-de",
+        "nmv-pfaff"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løs spolekapsel",
+        "sv": "Spole i lös spolkapsel",
+        "en": "Bobbin in a removable case"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-38-manual-de"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "System 130 med flat kolbe på 38-6",
+        "da": "System 130 med flad kolbe på 38-6",
+        "sv": "System 130 med platt kolv på 38-6",
+        "en": "System 130 with a flat shank on the 38-6"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-38-manual-de"
+      ],
+      "merknad": {
+        "no": "Andre underklasser kan bruke en annen nål. Se på skyveplaten.",
+        "da": "Andre underklasser kan bruge en anden nål. Se på skydepladen.",
+        "sv": "Andra underklasser kan använda en annan nål. Titta på skjutplåten.",
+        "en": "Other subclasses may use a different needle. Look at the slide plate."
+      }
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm på tråkkeutgaven. Er det motor på, gjelder motorens merkeplate.",
+        "da": "Ingen strøm på trædeudgaven. Er der motor på, gælder motorens mærkeplade.",
+        "sv": "Ingen ström på trampmodellen. Sitter det en motor på gäller motorns märkplåt.",
+        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-38-manual-de"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Kraftig skreddermaskin med stor plass under armen, 295 × 130 mm.",
+    "da": "Kraftig skræddermaskine med stor plads under armen, 295 × 130 mm.",
+    "sv": "Kraftig skräddarmaskin med stor plats under armen, 295 × 130 mm.",
+    "en": "Sturdy tailoring machine with a large space under the arm, 295 × 130 mm."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Pfaff 38 var en maskin for skreddere.",
+          "da": "Pfaff 38 var en maskine til skræddere.",
+          "sv": "Pfaff 38 var en maskin för skräddare.",
+          "en": "The Pfaff 38 was a machine for tailors."
+        },
+        "kilder": [
+          "wikipedia-pfaff"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den er kjent fra omkring 1936.",
+          "da": "Den er kendt fra omkring 1936.",
+          "sv": "Den är känd från omkring 1936.",
+          "en": "It is known from around 1936."
+        },
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Maskinen fantes i flere spesialutgaver. 38-14 lager hull i blonder, 38-115 syr biser med to nåler, og 38-166 er for luer.",
+          "da": "Maskinen fandtes i flere specialudgaver. 38-14 laver huller i blonder, 38-115 syr paspoler med to nåle, og 38-166 er til huer.",
+          "sv": "Maskinen fanns i flera specialutföranden. 38-14 gör hål i spets, 38-115 syr bieser med två nålar och 38-166 är för mössor.",
+          "en": "The machine came in several special versions. The 38-14 makes holes in lace, the 38-115 sews tucks with two needles, and the 38-166 is for caps."
+        },
+        "kilder": [
+          "pfaff-38-manual-de"
+        ]
+      }
+    ]
+  }
+}

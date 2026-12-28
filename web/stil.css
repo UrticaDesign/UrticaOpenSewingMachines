@@ -1,0 +1,96 @@
+:root{color-scheme:light;--bg:#fbfdff;--flate:#e4f0fa;--topp:#cfe4f6;--ink:#10263b;--svak:#46596c;--linje:#b4cadd;--felt:#1f609c;--paafelt:#fff;--lenke:#15538d;--stopp:#b3201b;--stopptekst:#9d1712;--metall:#c9d6e1}
+/* Alltid lys, også når enheten står i mørk modus. */
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.12;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px);font-weight:750;letter-spacing:-.02em}
+h2{font-size:26px}h3{font-size:19px}
+p{margin:0 0 1em;max-width:66ch}
+a{color:var(--lenke);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--lenke);outline-offset:3px;border-radius:3px}
+#innhold:focus{outline:0}
+button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
+button,.knapp{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 18px;border:1.5px solid var(--linje);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none}
+button:hover,.knapp:hover{border-color:var(--lenke)}
+button.hoved,.knapp.hoved{background:var(--felt);border-color:var(--felt);color:var(--paafelt);font-weight:650}
+button[aria-pressed=true]{background:var(--felt);border-color:var(--felt);color:var(--paafelt)}
+button:disabled{opacity:.5;cursor:default}
+input[type=text],input[type=search],input[type=number],select,textarea{width:100%;min-height:44px;padding:9px 12px;border:1.5px solid var(--svak);border-radius:6px;background:var(--bg)}
+input[type=file]{max-width:100%}
+details p,summary{overflow-wrap:anywhere}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--felt);flex:none;margin:1px 0 0}
+label.kryss{display:flex;gap:10px;align-items:flex-start;min-height:32px;padding:4px 0}
+.felt{display:block}.felt>span{display:block;margin-bottom:4px;font-weight:600}
+.bredde{max-width:1160px;margin:auto;padding:0 20px}
+.hopp{position:absolute;left:-9999px}.hopp:focus{left:12px;top:12px;z-index:5;background:var(--bg);padding:12px}
+.varsel{background:#fdf0b5;color:#2a2200;padding:9px 0;font-size:15px}
+.toppfelt{background:var(--topp);color:var(--ink)}
+.toppfelt a{color:inherit}
+nav{display:flex;flex-wrap:wrap;gap:0 14px;align-items:center;padding:10px 0;font-size:16px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover,nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px}
+nav .navn{font-weight:750;margin-right:auto}
+.faner{gap:8px;margin:0 0 24px;padding:0}.faner a{padding:6px 14px;border:1.5px solid var(--linje);border-radius:6px;color:var(--ink)}.faner a[aria-current=page]{border-color:var(--lenke);font-weight:700}
+nav select{width:auto;background:var(--bg);color:var(--ink);border:1.5px solid var(--felt);border-radius:6px;min-height:44px;padding:6px 12px}
+.ordliste{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 32px}.ord{border-top:1px solid var(--linje);padding:8px 0 16px}.ord h2{margin:8px 0 4px;overflow-wrap:anywhere}.ord p{margin:0 0 6px}.ord ul{margin:0;padding:0;list-style:none}
+nav button{background:var(--bg);color:var(--ink);border-color:var(--felt);padding:6px 12px}
+.forside{padding:30px 0 0}
+.forside .bredde{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px;align-items:end}
+.forside .tekst{padding-bottom:48px}
+.forside svg{width:100%;height:auto;display:block}
+.valg{display:grid;gap:10px;margin-top:24px}
+.valg a{display:block;padding:14px 18px;border-radius:7px;background:var(--bg);border:1.5px solid var(--linje);text-decoration:none}
+.valg a:hover{border-color:var(--felt)}.valg b{display:block;font-size:20px;color:var(--lenke)}
+section.side{padding:36px 0 56px}
+.liste{list-style:none;margin:0;padding:0}
+.maskiner{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:0 32px}
+.maskiner li{border-top:1.5px solid var(--linje);padding:16px 0;display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px}
+.maskiner svg{width:150px;height:auto}
+.maskiner a{font-weight:700;font-size:19px}
+.maskiner p{margin:2px 0 0;font-size:15px;color:var(--svak)}
+.sokerad{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;margin-bottom:14px;align-items:end}
+.filtre{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;padding:18px;background:var(--flate);border-radius:8px;margin-bottom:18px}
+.filtre button{align-self:end}
+.stopp{background:#fff5f4;border:2px solid var(--stopp);border-radius:6px;padding:10px 14px;margin:0 0 22px;font-size:15px;line-height:1.4}
+.stopp h2{font-size:17px;margin:0 0 2px;color:var(--stopptekst)}
+.stopp ol{margin:0;padding-left:1.3em;columns:2 320px;column-gap:32px}.stopp li{margin:0 0 3px;break-inside:avoid}.stopp p{margin:0 0 5px;color:var(--svak)}
+.hode{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px;align-items:end;margin-bottom:22px}
+.hode svg{width:100%;height:auto}
+.hode figure{margin:0}figcaption{font-size:14px;color:var(--svak)}
+.rad{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
+dl.fakta{margin:0 0 30px;border-bottom:1px solid var(--linje)}
+dl.fakta>div{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,190px);gap:4px 20px;padding:11px 0;border-top:1px solid var(--linje)}
+dt{font-weight:650}dd{margin:0}dd .merk{display:block;font-size:15px;color:var(--svak);max-width:66ch}
+.nivaa{font-size:15px;color:var(--svak)}.nivaa.mangler{color:var(--stopptekst);font-weight:600}
+.kolonner{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:10px 44px}
+.kolonner ul,.kolonner ol{padding-left:1.2em;margin:0 0 20px}.kolonner li{margin:7px 0}
+.rull{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--linje)}th{white-space:nowrap}
+.spm{border:0;margin:0;padding:16px 0;border-top:1px solid var(--linje);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 20px;align-items:center}
+.spm legend{float:left;padding:0;font-weight:650}
+.spm .rad{margin:0}
+.resultat{background:var(--flate);padding:20px 22px;border-radius:8px;margin:22px 0}
+.resultat h2{margin-bottom:.35em}#oppsummering ul{margin:0;padding-left:1.2em}.resultat.fare h2{color:var(--stopptekst)}
+.treff{border-top:1px solid var(--linje);padding:12px 0}.treff p{margin:2px 0;font-size:16px}
+.serie{font-size:.62em;font-weight:400;white-space:nowrap;color:var(--svak)}.spr{display:inline-block;max-width:100%;font-weight:400}.nr{white-space:nowrap;font-size:.88em;font-variant-numeric:tabular-nums}.liste>li>.nr{display:inline-block;padding:6px 0}
+#bunn .visning{margin-bottom:12px}
+.feilmelding{color:var(--stopptekst);font-weight:650;margin:8px 0 0}.feilmelding+.rad{margin-top:12px}.avvis{border:1px solid var(--linje);border-radius:6px;margin:0;padding:12px 14px}.avvis .felt{margin-bottom:10px}
+.kvittering{border-top:1px solid var(--linje);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}.kvittering p{margin:0;font-weight:650}
+details{border-top:1px solid var(--linje);padding:6px 0}summary{cursor:pointer;min-height:44px;padding:9px 0;font-weight:650}
+details .inni{padding:4px 0 18px}
+#bunn{border-top:1px solid var(--linje);padding:22px 0 40px;font-size:15px;color:var(--svak)}
+#melding{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:7px;max-width:calc(100vw - 32px)}#melding:empty{display:none}
+svg .ln{stroke:currentColor;stroke-width:1.5;fill:none}svg:not(.modell) text:not(.kort){font:600 15px system-ui,sans-serif;fill:currentColor}
+.kropp{fill:#6aa3d2}.skygge{fill:#4680b2}.lys{fill:#a5cdec}.staal{fill:var(--metall)}.moerk{fill:#17324a}.tre{fill:#a8743f}.tremoerk{fill:#7c5229}
+dl.salg{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px 24px;margin:0 0 24px}dl.salg dt{font-weight:650;margin-bottom:4px}dl.salg dd{margin:0;display:flex;flex-wrap:wrap;gap:8px}.salgsvalg{max-width:26em;margin-bottom:20px}
+.stopp .kort,.stopp .flere{display:none}.stopp .flere{min-height:44px;padding:4px 0;border:0;background:none;color:var(--stopptekst);font-weight:650;text-decoration:underline;font-size:15px}
+.kompakt:not(.apen) ol,.kompakt:not(.apen) .hvem{display:none}.kompakt .flere{display:block}.kompakt:not(.apen) .kort{display:block;margin:0;color:var(--ink)}
+@media screen and (max-width:620px){.stopp{padding:8px 12px;margin-bottom:16px}.stopp:not(.apen) ol,.stopp:not(.apen) .hvem{display:none}.stopp .flere{display:block}.stopp:not(.apen) .kort{display:block;margin:0;color:var(--ink)}.stopp:not(.apen){padding-bottom:0}}
+@media(max-width:820px){.forside .bredde,.hode{grid-template-columns:minmax(0,1fr)}.forside .tekst{padding-bottom:0}.hode figure{max-width:260px}}
+@media(max-width:620px){body{font-size:16px}.sokerad{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sokerad .felt{grid-column:1/-1}dl.fakta>div,.spm{grid-template-columns:minmax(0,1fr)}nav .navn{width:100%}table.stabel thead{display:none}table.stabel tr{display:block;padding:12px 0;border-bottom:1px solid var(--linje)}table.stabel td,table.stabel th{display:block;border:0;padding:3px 0}table.stabel td::before{content:attr(data-l) ": ";font-weight:650}}
+@media(prefers-reduced-motion:no-preference){button,.valg a{transition:background .15s,border-color .15s}}
+@page{size:A4;margin:10mm}
+@media print{.stopp ol,.stopp .hvem{display:block!important}.stopp .kort,.stopp .flere{display:none!important}header,footer,.faner,.rad,.skjul,#melding,.varsel nav{display:none!important}body{font-size:11pt}.stopp{background:#fff;color:#000;border:2pt solid #000}.stopp,dl.fakta>div,.treff{break-inside:avoid}section.side{padding:0}a[data-link-type=external]::after{content:" (" attr(href) ")";font-size:9pt;overflow-wrap:anywhere}}
+.omtale{max-width:46em;margin-bottom:28px}.omtale h2:first-child{margin-top:0}.omtale li{margin-bottom:6px}
+text.kort{font-family:system-ui,-apple-system,sans-serif;font-weight:700;fill:#17324a}
+@media(max-width:420px){.maskiner li{grid-template-columns:128px minmax(0,1fr)}.maskiner svg{width:128px}}
