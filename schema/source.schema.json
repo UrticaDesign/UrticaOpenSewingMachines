@@ -418,6 +418,52 @@
         },
         "merknad": {
           "type": "string"
+        },
+        "digital": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "tilgang",
+            "utgave",
+            "utgave_aar",
+            "aapnet"
+          ],
+          "properties": {
+            "url": {
+              "type": "string",
+              "pattern": "^https://"
+            },
+            "tilgang": {
+              "type": "string",
+              "enum": [
+                "apen",
+                "utlan",
+                "apen_i_norge",
+                "bare_japan",
+                "bare_nasjonalbiblioteket",
+                "bare_synshemmede",
+                "bare_sok"
+              ]
+            },
+            "utgave": {
+              "type": "string",
+              "enum": [
+                "samme",
+                "trolig",
+                "annen",
+                "original",
+                "ukjent"
+              ]
+            },
+            "utgave_aar": {
+              "type": "string"
+            },
+            "aapnet": {
+              "type": "boolean"
+            }
+          },
+          "description": "Digital utgave av boken. At den finnes, betyr ikke at den er lest."
         }
       },
       "description": "Opplysninger om en trykt bok."

@@ -46,6 +46,17 @@ sources:
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "96 har flat plate og 97 har friarm. Bare nål 130 R. Motoren kan kobles fra når maskinen står på tråkkestativ."
+  - nr: 3411
+    id: "forbrukerrapporten-1971-8"
+    tittel: "Forbrukerrapporten 1971, nr. 8"
+    url: "https://www.nb.no/items/c2e57b5a0f5d28e5ebb88746d9279da2"
+    ressurstype: "database"
+    status: "approved"
+    lenkestatus: "ikke_testet"
+    kontrollert_dato: "2026-12-28"
+    sosial_kilde: false
+    rettigheter: "fri"
+    hva_kilden_skrev: "Norsk forbrukerblad med test av åtte nye nyttesømmaskiner fra 1971, blant dem Bernina 707, Pfaff 97, Husqvarna 5220, Elna 31 og Singer 726. Testen står på side 33 til 41 og er del av en nordisk undersøkelse. Bladet forklarer også hva de ulike nyttesømmene brukes til."
 ---
 
 # Pfaff 96 og 97
@@ -69,6 +80,12 @@ Samme maskin med flat plate eller friarm.
 
 Står den på et tråkkestativ, kan du koble fra motoren og bruke føttene. (168)
 
+Forbrukerrådet testet to nye Pfaff 97 i 1971, sammen med sju andre modeller som ble solgt i Norge. Prisen var 1980 kroner. Modell 96 var ikke med. (3411)
+
+97 har fire nyttesømmer: blindsting, 3-stings siksak, husholdningsoverlock og elastisk bindsøm. (3411)
+
+Den fikk nest beste karakter for jevne sting, knapphull og søm i ulike stoffer. I langtidsprøven på 100 timer fikk den middels karakter. Dette er en test fra 1971 av nye maskiner, to av hver modell. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3411)
+
 
 ## Opplysninger
 
@@ -80,7 +97,7 @@ Står den på et tråkkestativ, kan du koble fra motoren og bruke føttene. (168
 - **Spole:** Rund spole i spolekapsel (167)
 - **Nål:** 130 R (130/705 H) (167)
 - **Slik vender nålen:** Flat side bak, lang rille mot deg (167)
-- **Arm:** 96 har flat plate, 97 har friarm (168)
+- **Arm:** 96 har flat plate, 97 har friarm (168, 3411)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
 
 ## Beslektede maskiner
