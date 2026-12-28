@@ -1,0 +1,4214 @@
+{
+ "tittel": {
+  "no": "Nettverket mellom produsentene",
+  "da": "Netværket mellem producenterne",
+  "sv": "Nätverket mellan tillverkarna",
+  "en": "The network of makers",
+  "de": "Das Netz der Hersteller"
+ },
+ "ingress": {
+  "no": "Symaskinfirmaene delte patenter, kjøpte hverandre og bygde maskiner for hverandre. Mennesker gikk fra ett firma og startet et nytt. Dra i årstallet og se nettverket vokse fra 1850 til i dag. Under står alle produsentene side om side.",
+  "da": "Symaskinefirmaerne delte patenter, købte hinanden og byggede maskiner for hinanden. Mennesker gik fra ét firma og startede et nyt. Træk i årstallet og se netværket vokse fra 1850 til i dag. Nedenunder står alle producenterne side om side.",
+  "sv": "Symaskinsföretagen delade patent, köpte varandra och byggde maskiner åt varandra. Människor lämnade ett företag och startade ett nytt. Dra i årtalet och se nätverket växa från 1850 till i dag. Under står alla tillverkare sida vid sida.",
+  "en": "The sewing machine firms shared patents, bought each other and built machines for each other. People left one firm and started another. Drag the year and watch the network grow from 1850 to today. Below, all the makers are shown side by side.",
+  "de": "Die Nähmaschinenfirmen teilten Patente, kauften einander auf und bauten Maschinen füreinander. Menschen verließen eine Firma und gründeten eine neue. Verschiebe das Jahr und sieh, wie das Netz von 1850 bis heute wächst. Darunter stehen alle Hersteller nebeneinander."
+ },
+ "forbehold": {
+  "no": "Nettverket viser bare forbindelser vi har funnet dokumentert. At det ikke går noen linje mellom to firmaer, betyr ikke at de ikke hadde noe med hverandre å gjøre.",
+  "da": "Netværket viser kun forbindelser, vi har fundet dokumenteret. At der ikke går en linje mellem to firmaer, betyder ikke, at de ikke havde noget med hinanden at gøre.",
+  "sv": "Nätverket visar bara förbindelser som vi har funnit dokumenterade. Att det inte går någon linje mellan två företag betyder inte att de inte hade med varandra att göra.",
+  "en": "The network shows only links we have found documented. No line between two firms does not mean that they had nothing to do with each other.",
+  "de": "Das Netz zeigt nur Verbindungen, die wir belegt gefunden haben. Fehlt eine Linie zwischen zwei Firmen, heißt das nicht, dass sie nichts miteinander zu tun hatten."
+ },
+ "videre": {
+  "no": "Dette vet vi ikke",
+  "da": "Dette ved vi ikke",
+  "sv": "Detta vet vi inte",
+  "en": "What we do not know",
+  "de": "Was wir nicht wissen"
+ },
+ "videre_tekst": {
+  "no": "Vi har ikke funnet når alle avtalene begynte og sluttet, hvem som leverte deler til hvem, eller hva de som arbeidet på fabrikkene, merket når firmaet fikk ny eier. Vi har heller ikke funnet sluttåret for alle produsentene. Vet du mer, vil vi gjerne høre fra deg.",
+  "da": "Vi har ikke fundet ud af, hvornår alle aftalerne begyndte og sluttede, hvem der leverede dele til hvem, eller hvad de, der arbejdede på fabrikkerne, mærkede, når firmaet fik ny ejer. Vi har heller ikke fundet slutåret for alle producenterne. Ved du mere, vil vi gerne høre fra dig.",
+  "sv": "Vi har inte hittat när alla avtal började och slutade, vem som levererade delar till vem, eller vad de som arbetade på fabrikerna märkte när företaget fick ny ägare. Vi har inte heller hittat slutåret för alla tillverkare. Vet du mer hör vi gärna av dig.",
+  "en": "We have not found out when every agreement began and ended, who supplied parts to whom, or what the people working in the factories noticed when the firm changed owner. Nor have we found the final year for every maker. If you know more, we would like to hear from you.",
+  "de": "Wir wissen nicht, wann alle Abkommen begannen und endeten, wer wem Teile lieferte oder was die Menschen in den Fabriken merkten, wenn die Firma den Eigentümer wechselte. Auch das Endjahr fehlt uns bei manchen Herstellern. Weißt du mehr, freuen wir uns über Hinweise."
+ },
+ "firmaer": [
+  {
+   "id": "howe",
+   "navn": "Howe",
+   "land": "US",
+   "bred": [
+    5,
+    6
+   ],
+   "smal": [
+    11.7,
+    30.6
+   ]
+  },
+  {
+   "id": "ww",
+   "navn": "Wheeler & Wilson",
+   "land": "US",
+   "bred": [
+    28,
+    5
+   ],
+   "smal": [
+    11.7,
+    23.5
+   ]
+  },
+  {
+   "id": "gb",
+   "navn": "Grover & Baker",
+   "land": "US",
+   "bred": [
+    5,
+    24
+   ],
+   "smal": [
+    11.7,
+    37.6
+   ]
+  },
+  {
+   "id": "singer",
+   "navn": "Singer",
+   "land": "US",
+   "bred": [
+    28,
+    27
+   ],
+   "smal": [
+    37.2,
+    26.3
+   ]
+  },
+  {
+   "id": "standard",
+   "navn": "Standard",
+   "land": "US",
+   "bred": [
+    17,
+    37
+   ],
+   "smal": [
+    62.8,
+    16.5
+   ]
+  },
+  {
+   "id": "domestic",
+   "navn": "Domestic",
+   "land": "US",
+   "bred": [
+    5,
+    42
+   ],
+   "smal": [
+    11.7,
+    44.6
+   ]
+  },
+  {
+   "id": "white",
+   "navn": "White",
+   "land": "US",
+   "bred": [
+    5,
+    59
+   ],
+   "smal": [
+    37.2,
+    47.4
+   ]
+  },
+  {
+   "id": "raymond",
+   "navn": "Raymond",
+   "land": "CA",
+   "bred": [
+    5,
+    76
+   ],
+   "smal": [
+    11.7,
+    51.7
+   ]
+  },
+  {
+   "id": "national",
+   "navn": "National",
+   "land": "US",
+   "bred": [
+    5,
+    93
+   ],
+   "smal": [
+    37.2,
+    75.6
+   ]
+  },
+  {
+   "id": "free",
+   "navn": "Free",
+   "land": "US",
+   "bred": [
+    16,
+    93
+   ],
+   "smal": [
+    37.2,
+    68.5
+   ]
+  },
+  {
+   "id": "newhome",
+   "navn": "New Home",
+   "land": "US",
+   "bred": [
+    27,
+    93
+   ],
+   "smal": [
+    11.7,
+    72.8
+   ]
+  },
+  {
+   "id": "pine",
+   "navn": "Pine, Utsunomiya",
+   "land": "JP",
+   "bred": [
+    16,
+    49
+   ],
+   "smal": [
+    11.7,
+    9.4
+   ]
+  },
+  {
+   "id": "juki",
+   "navn": "Juki",
+   "land": "JP",
+   "bred": [
+    16,
+    76
+   ],
+   "smal": [
+    37.2,
+    54.4
+   ]
+  },
+  {
+   "id": "janome",
+   "navn": "Janome",
+   "land": "JP",
+   "bred": [
+    38,
+    93
+   ],
+   "smal": [
+    11.7,
+    65.7
+   ]
+  },
+  {
+   "id": "brother",
+   "navn": "Brother",
+   "land": "JP",
+   "bred": [
+    82,
+    93
+   ],
+   "smal": [
+    62.8,
+    86.9
+   ]
+  },
+  {
+   "id": "naumann",
+   "navn": "Seidel & Naumann",
+   "land": "DE",
+   "bred": [
+    43,
+    5
+   ],
+   "smal": [
+    11.7,
+    16.5
+   ]
+  },
+  {
+   "id": "clemens",
+   "navn": "Clemens Müller",
+   "land": "DE",
+   "bred": [
+    56,
+    5
+   ],
+   "smal": [
+    37.2,
+    5.2
+   ]
+  },
+  {
+   "id": "veritas",
+   "navn": "Veritas, Wittenberge",
+   "land": "DE",
+   "bred": [
+    56,
+    20
+   ],
+   "smal": [
+    62.8,
+    9.4
+   ]
+  },
+  {
+   "id": "podolsk",
+   "navn": "Podolsk",
+   "land": "RU",
+   "bred": [
+    42,
+    18
+   ],
+   "smal": [
+    62.8,
+    23.5
+   ]
+  },
+  {
+   "id": "haidneu",
+   "navn": "Haid & Neu",
+   "land": "DE",
+   "bred": [
+    44,
+    32
+   ],
+   "smal": [
+    37.2,
+    19.3
+   ]
+  },
+  {
+   "id": "rapida",
+   "navn": "Rápida",
+   "land": "ES",
+   "bred": [
+    41,
+    39
+   ],
+   "smal": [
+    11.7,
+    2.4
+   ]
+  },
+  {
+   "id": "frister",
+   "navn": "Frister & Rossmann",
+   "land": "DE",
+   "bred": [
+    70,
+    5
+   ],
+   "smal": [
+    87.8,
+    54.4
+   ]
+  },
+  {
+   "id": "wertheim",
+   "navn": "Wertheim",
+   "land": "DE",
+   "bred": [
+    83,
+    13
+   ],
+   "smal": [
+    87.8,
+    47.4
+   ]
+  },
+  {
+   "id": "gritzner",
+   "navn": "Gritzner",
+   "land": "DE",
+   "bred": [
+    69,
+    24
+   ],
+   "smal": [
+    62.8,
+    37.6
+   ]
+  },
+  {
+   "id": "kayser",
+   "navn": "Kayser",
+   "land": "DE",
+   "bred": [
+    82,
+    29
+   ],
+   "smal": [
+    87.8,
+    40.4
+   ]
+  },
+  {
+   "id": "vesta",
+   "navn": "Vesta",
+   "land": "DE",
+   "bred": [
+    95,
+    6
+   ],
+   "smal": [
+    11.7,
+    86.9
+   ]
+  },
+  {
+   "id": "kohler",
+   "navn": "Köhler",
+   "land": "DE",
+   "bred": [
+    95,
+    22
+   ],
+   "smal": [
+    11.7,
+    79.8
+   ]
+  },
+  {
+   "id": "pfaff",
+   "navn": "Pfaff",
+   "land": "DE",
+   "bred": [
+    69,
+    43
+   ],
+   "smal": [
+    87.8,
+    61.5
+   ]
+  },
+  {
+   "id": "svp",
+   "navn": "SVP Worldwide",
+   "land": "",
+   "bred": [
+    54,
+    43
+   ],
+   "smal": [
+    62.8,
+    44.6
+   ],
+   "eier": true
+  },
+  {
+   "id": "shanggong",
+   "navn": "ShangGong",
+   "land": "CN",
+   "bred": [
+    70,
+    62
+   ],
+   "smal": [
+    87.8,
+    75.6
+   ],
+   "eier": true
+  },
+  {
+   "id": "koch",
+   "navn": "Kochs Adler",
+   "land": "DE",
+   "bred": [
+    82,
+    46
+   ],
+   "smal": [
+    37.2,
+    89.6
+   ]
+  },
+  {
+   "id": "phoenix",
+   "navn": "Phoenix",
+   "land": "DE",
+   "bred": [
+    95,
+    46
+   ],
+   "smal": [
+    37.2,
+    82.6
+   ]
+  },
+  {
+   "id": "duerkopp",
+   "navn": "Dürkopp",
+   "land": "DE",
+   "bred": [
+    82,
+    66
+   ],
+   "smal": [
+    62.8,
+    79.8
+   ]
+  },
+  {
+   "id": "anker",
+   "navn": "Anker",
+   "land": "DE",
+   "bred": [
+    95,
+    66
+   ],
+   "smal": [
+    62.8,
+    72.8
+   ]
+  },
+  {
+   "id": "minerva",
+   "navn": "Minerva",
+   "land": "CZ",
+   "bred": [
+    70,
+    80
+   ],
+   "smal": [
+    87.8,
+    82.6
+   ]
+  },
+  {
+   "id": "oliva",
+   "navn": "Oliva",
+   "land": "PT",
+   "bred": [
+    95,
+    84
+   ],
+   "smal": [
+    62.8,
+    65.7
+   ]
+  },
+  {
+   "id": "jones",
+   "navn": "Jones",
+   "land": "GB",
+   "bred": [
+    95,
+    93
+   ],
+   "smal": [
+    87.8,
+    89.6
+   ]
+  },
+  {
+   "id": "electrolux",
+   "navn": "Electrolux",
+   "land": "SE",
+   "bred": [
+    20,
+    63
+   ],
+   "smal": [
+    37.2,
+    40.4
+   ],
+   "eier": true
+  },
+  {
+   "id": "husqvarna",
+   "navn": "Husqvarna",
+   "land": "SE",
+   "bred": [
+    40,
+    55
+   ],
+   "smal": [
+    62.8,
+    51.7
+   ]
+  },
+  {
+   "id": "meister",
+   "navn": "Meister",
+   "land": "DE",
+   "bred": [
+    56,
+    56
+   ],
+   "smal": [
+    62.8,
+    58.7
+   ]
+  },
+  {
+   "id": "bernina",
+   "navn": "Bernina",
+   "land": "CH",
+   "bred": [
+    50,
+    69
+   ],
+   "smal": [
+    37.2,
+    33.3
+   ]
+  },
+  {
+   "id": "vigorelli",
+   "navn": "Vigorelli",
+   "land": "IT",
+   "bred": [
+    28,
+    73
+   ],
+   "smal": [
+    62.8,
+    30.6
+   ]
+  },
+  {
+   "id": "necchi",
+   "navn": "Necchi",
+   "land": "IT",
+   "bred": [
+    41,
+    80
+   ],
+   "smal": [
+    87.8,
+    33.3
+   ]
+  },
+  {
+   "id": "bagat",
+   "navn": "Bagat",
+   "land": "HR",
+   "bred": [
+    55,
+    82
+   ],
+   "smal": [
+    87.8,
+    26.3
+   ]
+  },
+  {
+   "id": "elna",
+   "navn": "Elna",
+   "land": "CH",
+   "bred": [
+    55,
+    95
+   ],
+   "smal": [
+    11.7,
+    58.7
+   ]
+  }
+ ],
+ "kriger": [
+  {
+   "id": "usa",
+   "fra": 1861,
+   "til": 1865,
+   "del": "nordamerika",
+   "navn": {
+    "no": "Den amerikanske borgerkrigen",
+    "da": "Den amerikanske borgerkrig",
+    "sv": "Amerikanska inbördeskriget",
+    "en": "American Civil War",
+    "de": "Amerikanischer Bürgerkrieg"
+   }
+  },
+  {
+   "id": "forste",
+   "fra": 1914,
+   "til": 1918,
+   "navn": {
+    "no": "Første verdenskrig",
+    "da": "Første verdenskrig",
+    "sv": "Första världskriget",
+    "en": "First World War",
+    "de": "Erster Weltkrieg"
+   }
+  },
+  {
+   "id": "spania",
+   "fra": 1936,
+   "til": 1939,
+   "land": "ES",
+   "navn": {
+    "no": "Den spanske borgerkrigen",
+    "da": "Den spanske borgerkrig",
+    "sv": "Spanska inbördeskriget",
+    "en": "Spanish Civil War",
+    "de": "Spanischer Bürgerkrieg"
+   }
+  },
+  {
+   "id": "andre",
+   "fra": 1939,
+   "til": 1945,
+   "navn": {
+    "no": "Andre verdenskrig",
+    "da": "Anden verdenskrig",
+    "sv": "Andra världskriget",
+    "en": "Second World War",
+    "de": "Zweiter Weltkrieg"
+   }
+  }
+ ],
+ "produsenter": [
+  {
+   "id": "singer",
+   "navn": "Singer",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1851,
+    "naa"
+   ],
+   "kilder": [
+    "cooper-invention",
+    "wikipedia-singer",
+    "wikipedia-vsm-group"
+   ],
+   "merknad": {
+    "no": "Navnet lever videre hos en ny eier.",
+    "da": "Navnet lever videre hos en ny ejer.",
+    "sv": "Namnet lever vidare hos en ny ägare.",
+    "en": "The name lives on under a new owner.",
+    "de": "Der Name lebt unter einem neuen Eigentümer weiter."
+   }
+  },
+  {
+   "id": "ww",
+   "navn": "Wheeler & Wilson",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1851,
+    1905
+   ],
+   "kilder": [
+    "cooper-invention"
+   ]
+  },
+  {
+   "id": "gb",
+   "navn": "Grover & Baker",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1851,
+    1875
+   ],
+   "kilder": [
+    "cooper-invention"
+   ]
+  },
+  {
+   "id": "howe",
+   "navn": "Howe",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1853,
+    1886
+   ],
+   "kilder": [
+    "cooper-invention"
+   ]
+  },
+  {
+   "id": "willcox",
+   "navn": "Willcox & Gibbs",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1857,
+    null
+   ],
+   "kilder": [
+    "cooper-invention",
+    "ssi-willcox"
+   ],
+   "sist": 1948,
+   "merknad": {
+    "no": "Brown & Sharpe laget maskinene for firmaet.",
+    "da": "Brown & Sharpe lavede maskinerne for firmaet.",
+    "sv": "Brown & Sharpe tillverkade maskinerna åt företaget.",
+    "en": "Brown & Sharpe made the machines for the firm.",
+    "de": "Brown & Sharpe baute die Maschinen für die Firma."
+   }
+  },
+  {
+   "id": "wanzer",
+   "navn": "Wanzer",
+   "del": "nordamerika",
+   "land": "CA",
+   "sy": [
+    1860,
+    1890
+   ],
+   "kilder": [
+    "dcb-wanzer",
+    "lac-wanzer-hamilton"
+   ],
+   "ca": [
+    "sy_fra",
+    "sy_til"
+   ]
+  },
+  {
+   "id": "newhome",
+   "navn": "New Home",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1860,
+    null
+   ],
+   "kilder": [
+    "janome-historie"
+   ],
+   "sist": 1960,
+   "merknad": {
+    "no": "Navnet lever videre hos en ny eier.",
+    "da": "Navnet lever videre hos en ny ejer.",
+    "sv": "Namnet lever vidare hos en ny ägare.",
+    "en": "The name lives on under a new owner.",
+    "de": "Der Name lebt unter einem neuen Eigentümer weiter."
+   }
+  },
+  {
+   "id": "florence",
+   "navn": "Florence",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1860,
+    null
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "sist": 1878,
+   "ca": [
+    "sy_fra"
+   ]
+  },
+  {
+   "id": "davis",
+   "navn": "Davis",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1860,
+    null
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "sist": 1886,
+   "ca": [
+    "sy_fra"
+   ]
+  },
+  {
+   "id": "raymond",
+   "navn": "Raymond",
+   "del": "nordamerika",
+   "land": "CA",
+   "sy": [
+    1862,
+    1916
+   ],
+   "kilder": [
+    "dcb-raymond",
+    "ingenium-raymond-1881",
+    "guelph-raymond-origins"
+   ],
+   "ca": [
+    "sy_fra",
+    "sy_til"
+   ]
+  },
+  {
+   "id": "domestic",
+   "navn": "Domestic",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1864,
+    null
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "sist": 1924,
+   "merknad": {
+    "no": "Navnet lever videre hos en ny eier.",
+    "da": "Navnet lever videre hos en ny ejer.",
+    "sv": "Namnet lever vidare hos en ny ägare.",
+    "en": "The name lives on under a new owner.",
+    "de": "Der Name lebt unter einem neuen Eigentümer weiter."
+   }
+  },
+  {
+   "id": "weed",
+   "navn": "Weed",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1865,
+    1900
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "ca": [
+    "sy_til"
+   ]
+  },
+  {
+   "id": "remington",
+   "navn": "Remington",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1870,
+    1894
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "ca": [
+    "sy_til"
+   ]
+  },
+  {
+   "id": "white",
+   "navn": "White",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1876,
+    1956
+   ],
+   "kilder": [
+    "cooper-invention",
+    "case-white-cleveland"
+   ],
+   "firma": [
+    1866,
+    "naa"
+   ],
+   "merknad": {
+    "no": "Solgte senere maskiner som andre laget.",
+    "da": "Solgte senere maskiner, som andre lavede.",
+    "sv": "Sålde senare maskiner som andra tillverkade.",
+    "en": "Later sold machines made by others.",
+    "de": "Verkaufte später Maschinen anderer Hersteller."
+   }
+  },
+  {
+   "id": "household",
+   "navn": "Household",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1880,
+    1906
+   ],
+   "kilder": [
+    "cooper-invention"
+   ]
+  },
+  {
+   "id": "standard",
+   "navn": "Standard",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1884,
+    1930
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "ca": [
+    "sy_til"
+   ]
+  },
+  {
+   "id": "national",
+   "navn": "National",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1890,
+    1953
+   ],
+   "kilder": [
+    "cooper-invention"
+   ]
+  },
+  {
+   "id": "free",
+   "navn": "Free",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1898,
+    null
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "sist": 1953
+  },
+  {
+   "id": "waterbury",
+   "navn": "Waterbury",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1853,
+    1860
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "ca": [
+    "sy_til"
+   ]
+  },
+  {
+   "id": "finkle",
+   "navn": "Finkle & Lyon",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1856,
+    1867
+   ],
+   "kilder": [
+    "cooper-invention"
+   ]
+  },
+  {
+   "id": "shaw",
+   "navn": "Shaw & Clark",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1857,
+    1866
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "ca": [
+    "sy_fra"
+   ]
+  },
+  {
+   "id": "ladd",
+   "navn": "Ladd, Webster & Co.",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1858,
+    1866
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "ca": [
+    "sy_til"
+   ]
+  },
+  {
+   "id": "bartram",
+   "navn": "Bartram & Fanton",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1867,
+    1874
+   ],
+   "kilder": [
+    "cooper-invention"
+   ]
+  },
+  {
+   "id": "wilson",
+   "navn": "W.G. Wilson",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1867,
+    null
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "sist": 1885,
+   "ca": [
+    "sy_fra"
+   ]
+  },
+  {
+   "id": "eldredge",
+   "navn": "Eldredge",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1869,
+    1890
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "merknad": {
+    "no": "Eldredge og June gikk sammen til National i 1890.",
+    "da": "Eldredge og June gik sammen til National i 1890.",
+    "sv": "Eldredge och June gick ihop till National 1890.",
+    "en": "Eldredge and June merged into National in 1890.",
+    "de": "Eldredge und June schlossen sich 1890 zu National zusammen."
+   }
+  },
+  {
+   "id": "secor",
+   "navn": "Secor",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1870,
+    1876
+   ],
+   "kilder": [
+    "cooper-invention"
+   ]
+  },
+  {
+   "id": "stjohn",
+   "navn": "St. John",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1870,
+    1898
+   ],
+   "kilder": [
+    "cooper-invention"
+   ]
+  },
+  {
+   "id": "victor",
+   "navn": "Victor",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1872,
+    1890
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "ca": [
+    "sy_fra",
+    "sy_til"
+   ]
+  },
+  {
+   "id": "philadelphia",
+   "navn": "Philadelphia",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1872,
+    1881
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "ca": [
+    "sy_fra",
+    "sy_til"
+   ]
+  },
+  {
+   "id": "whitney",
+   "navn": "Whitney",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1872,
+    1880
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "ca": [
+    "sy_fra",
+    "sy_til"
+   ]
+  },
+  {
+   "id": "whitehill",
+   "navn": "Whitehill",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1875,
+    null
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "sist": 1886,
+   "ca": [
+    "sy_fra"
+   ]
+  },
+  {
+   "id": "wardwell",
+   "navn": "Wardwell",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1876,
+    1890
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "ca": [
+    "sy_fra"
+   ]
+  },
+  {
+   "id": "dauntless",
+   "navn": "Dauntless",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1877,
+    null
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "sist": 1882
+  },
+  {
+   "id": "june",
+   "navn": "June",
+   "del": "nordamerika",
+   "land": "US",
+   "sy": [
+    1881,
+    1890
+   ],
+   "kilder": [
+    "cooper-invention"
+   ],
+   "merknad": {
+    "no": "Eldredge og June gikk sammen til National i 1890.",
+    "da": "Eldredge og June gik sammen til National i 1890.",
+    "sv": "Eldredge och June gick ihop till National 1890.",
+    "en": "Eldredge and June merged into National in 1890.",
+    "de": "Eldredge und June schlossen sich 1890 zu National zusammen."
+   }
+  },
+  {
+   "id": "godeco",
+   "navn": "Godeco",
+   "del": "soramerika",
+   "land": "AR",
+   "sy": [
+    1944,
+    null
+   ],
+   "kilder": [
+    "sanjusto-godeco-2020"
+   ],
+   "sist": 1944
+  },
+  {
+   "id": "macoser",
+   "navn": "Macoser",
+   "del": "soramerika",
+   "land": "AR",
+   "sy": [
+    1984,
+    2018
+   ],
+   "kilder": [
+    "cronista-macoser"
+   ]
+  },
+  {
+   "id": "clemens",
+   "navn": "Clemens Müller",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1855,
+    null
+   ],
+   "kilder": [
+    "wikipedia-clemens-mueller"
+   ],
+   "sist": 1894,
+   "ca": [
+    "sy_til"
+   ],
+   "sen": {
+    "til": 1946,
+    "kilder": [
+     "reckzeh-dresden-2006",
+     "fiddlebase-clemens-mueller"
+    ]
+   }
+  },
+  {
+   "id": "koch",
+   "navn": "Kochs Adler",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1860,
+    1990
+   ],
+   "kilder": [
+    "wikipedia-duerkopp-adler"
+   ],
+   "merknad": {
+    "no": "Navnet lever videre hos en ny eier.",
+    "da": "Navnet lever videre hos en ny ejer.",
+    "sv": "Namnet lever vidare hos en ny ägare.",
+    "en": "The name lives on under a new owner.",
+    "de": "Der Name lebt unter einem neuen Eigentümer weiter."
+   }
+  },
+  {
+   "id": "haidneu",
+   "navn": "Haid & Neu",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1860,
+    1982
+   ],
+   "kilder": [
+    "nmv-haid-neu-historie",
+    "ssi-karlsruhe"
+   ],
+   "ca": [
+    "sy_fra"
+   ],
+   "merknad": {
+    "no": "Hadde ny eier i de siste årene.",
+    "da": "Havde ny ejer i de sidste år.",
+    "sv": "Hade ny ägare under de sista åren.",
+    "en": "Had a new owner in the last years.",
+    "de": "Hatte in den letzten Jahren einen neuen Eigentümer."
+   }
+  },
+  {
+   "id": "pfaff",
+   "navn": "Pfaff",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1862,
+    "naa"
+   ],
+   "kilder": [
+    "kuladig-pfaff",
+    "wikipedia-vsm-group"
+   ],
+   "merknad": {
+    "no": "Navnet lever videre hos en ny eier.",
+    "da": "Navnet lever videre hos en ny ejer.",
+    "sv": "Namnet lever vidare hos en ny ägare.",
+    "en": "The name lives on under a new owner.",
+    "de": "Der Name lebt unter einem neuen Eigentümer weiter."
+   }
+  },
+  {
+   "id": "frister",
+   "navn": "Frister & Rossmann",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1864,
+    1929
+   ],
+   "kilder": [
+    "archivspiegel-frister"
+   ]
+  },
+  {
+   "id": "kayser",
+   "navn": "Kayser",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1864,
+    1931
+   ],
+   "kilder": [
+    "wikipedia-kayser"
+   ]
+  },
+  {
+   "id": "phoenix",
+   "navn": "Phoenix",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1865,
+    1968
+   ],
+   "kilder": [
+    "wikipedia-phoenix"
+   ],
+   "merknad": {
+    "no": "Hadde ny eier i de siste årene.",
+    "da": "Havde ny ejer i de sidste år.",
+    "sv": "Hade ny ägare under de sista åren.",
+    "en": "Had a new owner in the last years.",
+    "de": "Hatte in den letzten Jahren einen neuen Eigentümer."
+   }
+  },
+  {
+   "id": "duerkopp",
+   "navn": "Dürkopp",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1867,
+    1990
+   ],
+   "kilder": [
+    "zbw-durkopp",
+    "wikipedia-duerkopp-adler"
+   ],
+   "merknad": {
+    "no": "Navnet lever videre hos en ny eier.",
+    "da": "Navnet lever videre hos en ny ejer.",
+    "sv": "Namnet lever vidare hos en ny ägare.",
+    "en": "The name lives on under a new owner.",
+    "de": "Der Name lebt unter einem neuen Eigentümer weiter."
+   }
+  },
+  {
+   "id": "naumann",
+   "navn": "Seidel & Naumann",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1869,
+    null
+   ],
+   "kilder": [
+    "wikipedia-seidel-naumann"
+   ],
+   "firma": [
+    1868,
+    null
+   ],
+   "sist": 1889,
+   "sen": {
+    "sist": 1946,
+    "kilder": [
+     "reckzeh-dresden-2006"
+    ]
+   }
+  },
+  {
+   "id": "vesta",
+   "navn": "Vesta",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1871,
+    1948
+   ],
+   "kilder": [
+    "wikipedia-altenburg"
+   ],
+   "ca": [
+    "sy_fra"
+   ],
+   "merknad": {
+    "no": "Slått sammen til ett firma i 1948.",
+    "da": "Lagt sammen til ét firma i 1948.",
+    "sv": "Sammanslagna till ett företag 1948.",
+    "en": "Merged into one firm in 1948.",
+    "de": "1948 zu einer Firma zusammengelegt."
+   }
+  },
+  {
+   "id": "kohler",
+   "navn": "Köhler",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1871,
+    1948
+   ],
+   "kilder": [
+    "wikipedia-altenburg"
+   ],
+   "ca": [
+    "sy_fra"
+   ],
+   "merknad": {
+    "no": "Slått sammen til ett firma i 1948.",
+    "da": "Lagt sammen til ét firma i 1948.",
+    "sv": "Sammanslagna till ett företag 1948.",
+    "en": "Merged into one firm in 1948.",
+    "de": "1948 zu einer Firma zusammengelegt."
+   }
+  },
+  {
+   "id": "gritzner",
+   "navn": "Gritzner",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1872,
+    2000
+   ],
+   "kilder": [
+    "stadtlexikon-gritzner",
+    "kirchgaessner-raumfabrik"
+   ],
+   "ca": [
+    "sy_til"
+   ],
+   "merknad": {
+    "no": "Hadde ny eier i de siste årene.",
+    "da": "Havde ny ejer i de sidste år.",
+    "sv": "Hade ny ägare under de sista åren.",
+    "en": "Had a new owner in the last years.",
+    "de": "Hatte in den letzten Jahren einen neuen Eigentümer."
+   }
+  },
+  {
+   "id": "wertheim",
+   "navn": "Wertheim",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    null,
+    1932
+   ],
+   "kilder": [
+    "adb-wertheim",
+    "fiddlebase-wertheim"
+   ],
+   "ca": [
+    "sy_til"
+   ],
+   "kjent": 1875
+  },
+  {
+   "id": "anker",
+   "navn": "Anker",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1876,
+    1969
+   ],
+   "kilder": [
+    "fiddlebase-anker"
+   ],
+   "firma": [
+    1876,
+    1976
+   ]
+  },
+  {
+   "id": "junker",
+   "navn": "Junker & Ruh",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    null,
+    null
+   ],
+   "kilder": [
+    "blick-metallarbeidere-karlsruhe",
+    "karlsruhe-1911-industri"
+   ],
+   "sist": 1924,
+   "kjent": 1904
+  },
+  {
+   "id": "mundlos",
+   "navn": "Mundlos",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    null,
+    null
+   ],
+   "kilder": [
+    "mbl-mundlos",
+    "fiddlebase-mundlos"
+   ],
+   "sist": 1945,
+   "kjent": 1934
+  },
+  {
+   "id": "veritas",
+   "navn": "Veritas, Wittenberge",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1945,
+    1991
+   ],
+   "kilder": [
+    "ssi-veritas"
+   ],
+   "merknad": {
+    "no": "Fabrikken var Singers fra 1904 til krigen.",
+    "da": "Fabrikken var Singers fra 1904 til krigen.",
+    "sv": "Fabriken var Singers från 1904 till kriget.",
+    "en": "The factory was Singer’s from 1904 until the war.",
+    "de": "Das Werk gehörte von 1904 bis zum Krieg Singer."
+   }
+  },
+  {
+   "id": "meister",
+   "navn": "Meister",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1947,
+    1975
+   ],
+   "kilder": [
+    "nmv-meister"
+   ],
+   "ca": [
+    "sy_fra",
+    "sy_til"
+   ]
+  },
+  {
+   "id": "winselmann",
+   "navn": "Winselmann",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1871,
+    null
+   ],
+   "kilder": [
+    "wikipedia-altenburg"
+   ],
+   "sist": 1871,
+   "ca": [
+    "sy_fra"
+   ],
+   "sen": {
+    "sist": 1945,
+    "kilder": [
+     "koehler-arkiv-294"
+    ]
+   }
+  },
+  {
+   "id": "zuendapp",
+   "navn": "Zündapp",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    null,
+    null
+   ],
+   "kilder": [
+    "nmv-zuendapp",
+    "wikipedia-zuendapp"
+   ],
+   "firma": [
+    1917,
+    null
+   ],
+   "sist": 1953,
+   "kjent": 1953,
+   "merknad": {
+    "no": "Startet med tennrør til granater.",
+    "da": "Begyndte med tændrør til granater.",
+    "sv": "Började med tändrör till granater.",
+    "en": "Began with shell fuses.",
+    "de": "Begann mit Granatzündern."
+   }
+  },
+  {
+   "id": "textima",
+   "navn": "Textima, Altenburg",
+   "del": "europa",
+   "land": "DE",
+   "sy": [
+    1948,
+    null
+   ],
+   "kilder": [
+    "wikipedia-altenburg",
+    "museum-textima-altenburg"
+   ],
+   "sist": 1960
+  },
+  {
+   "id": "jones",
+   "navn": "Jones",
+   "del": "europa",
+   "land": "GB",
+   "sy": [
+    1859,
+    null
+   ],
+   "kilder": [
+    "gracesguide-jones",
+    "wikipedia-jones"
+   ],
+   "sist": 1968,
+   "ca": [
+    "sy_fra"
+   ],
+   "merknad": {
+    "no": "Navnet lever videre hos en ny eier.",
+    "da": "Navnet lever videre hos en ny ejer.",
+    "sv": "Namnet lever vidare hos en ny ägare.",
+    "en": "The name lives on under a new owner.",
+    "de": "Der Name lebt unter einem neuen Eigentümer weiter."
+   }
+  },
+  {
+   "id": "thimonnier",
+   "navn": "Thimonnier",
+   "del": "europa",
+   "land": "FR",
+   "sy": [
+    1845,
+    null
+   ],
+   "kilder": [
+    "sewalot-fransk"
+   ],
+   "sist": 1845,
+   "merknad": {
+    "no": "Hadde et verksted i Paris som ble ødelagt i 1831.",
+    "da": "Havde et værksted i Paris, som blev ødelagt i 1831.",
+    "sv": "Hade en verkstad i Paris som förstördes 1831.",
+    "en": "Had a workshop in Paris that was destroyed in 1831.",
+    "de": "Hatte eine Werkstatt in Paris, die 1831 zerstört wurde."
+   }
+  },
+  {
+   "id": "hurtu",
+   "navn": "Hurtu",
+   "del": "europa",
+   "land": "FR",
+   "sy": [
+    1861,
+    1907
+   ],
+   "kilder": [
+    "ismacs-hurtu"
+   ]
+  },
+  {
+   "id": "peugeot",
+   "navn": "Peugeot",
+   "del": "europa",
+   "land": "FR",
+   "sy": [
+    1867,
+    1939
+   ],
+   "kilder": [
+    "aventure-peugeot-symaskiner"
+   ],
+   "ca": [
+    "sy_til"
+   ]
+  },
+  {
+   "id": "petit",
+   "navn": "Petit",
+   "del": "europa",
+   "land": "BE",
+   "sy": [
+    1865,
+    null
+   ],
+   "kilder": [
+    "fiddlebase-hj-petit"
+   ],
+   "firma": [
+    1862,
+    null
+   ],
+   "sist": 1875,
+   "sen": {
+    "sist": 1891,
+    "kilder": [
+     "callisto-petit-janus-rumpf"
+    ]
+   }
+  },
+  {
+   "id": "helvetia",
+   "navn": "Helvetia",
+   "del": "europa",
+   "land": "CH",
+   "sy": [
+    1897,
+    1961
+   ],
+   "kilder": [
+    "nmv-helvetia",
+    "wikipedia-helvetia"
+   ],
+   "firma": [
+    1897,
+    1966
+   ],
+   "ca": [
+    "sy_fra",
+    "sy_til"
+   ]
+  },
+  {
+   "id": "bernina",
+   "navn": "Bernina",
+   "del": "europa",
+   "land": "CH",
+   "sy": [
+    1893,
+    "naa"
+   ],
+   "kilder": [
+    "wikipedia-bernina-de"
+   ],
+   "firma": [
+    1890,
+    "naa"
+   ]
+  },
+  {
+   "id": "elna",
+   "navn": "Tavaro (Elna)",
+   "del": "europa",
+   "land": "CH",
+   "sy": [
+    1940,
+    1995
+   ],
+   "kilder": [
+    "hls-tavaro",
+    "wikipedia-elna-de"
+   ],
+   "firma": [
+    1934,
+    1995
+   ],
+   "merknad": {
+    "no": "Laget tennrør til granater fra 1934.",
+    "da": "Lavede tændrør til granater fra 1934.",
+    "sv": "Tillverkade tändrör till granater från 1934.",
+    "en": "Made shell fuses from 1934.",
+    "de": "Baute ab 1934 Granatzünder."
+   }
+  },
+  {
+   "id": "rast",
+   "navn": "Rast & Gasser",
+   "del": "europa",
+   "land": "AT",
+   "sy": [
+    1868,
+    1972
+   ],
+   "kilder": [
+    "oebl-rast-august",
+    "technikmuseum-koessen"
+   ]
+  },
+  {
+   "id": "jax",
+   "navn": "Jax",
+   "del": "europa",
+   "land": "AT",
+   "sy": [
+    1886,
+    1954
+   ],
+   "kilder": [
+    "nmv-jax-geschichte",
+    "linz-jax-haus"
+   ],
+   "firma": [
+    1867,
+    1954
+   ],
+   "ca": [
+    "sy_fra"
+   ]
+  },
+  {
+   "id": "minerva",
+   "navn": "Minerva",
+   "del": "europa",
+   "land": "CZ",
+   "sy": [
+    1881,
+    1968
+   ],
+   "kilder": [
+    "minerva-historie"
+   ],
+   "merknad": {
+    "no": "Årene gjelder maskiner til hjemmet. Industrimaskiner ble laget lenger.",
+    "da": "Årene gælder maskiner til hjemmet. Industrimaskiner blev lavet længere.",
+    "sv": "Åren gäller hemmaskiner. Industrimaskiner tillverkades längre.",
+    "en": "The years are for home machines. Industrial machines were made for longer.",
+    "de": "Die Jahre gelten für Haushaltsmaschinen. Industriemaschinen wurden länger gebaut."
+   }
+  },
+  {
+   "id": "lada",
+   "navn": "Lada",
+   "del": "europa",
+   "land": "CZ",
+   "sy": [
+    1919,
+    1972
+   ],
+   "kilder": [
+    "mjh-lada-2019"
+   ]
+  },
+  {
+   "id": "csepel",
+   "navn": "Csepel (Weiss Manfréd)",
+   "del": "europa",
+   "land": "HU",
+   "sy": [
+    1930,
+    1995
+   ],
+   "kilder": [
+    "toth-varrogep-2005"
+   ],
+   "ca": [
+    "sy_til"
+   ]
+  },
+  {
+   "id": "lucznik",
+   "navn": "Łucznik, Radom",
+   "del": "europa",
+   "land": "PL",
+   "sy": [
+    1948,
+    null
+   ],
+   "kilder": [
+    "fabrykabroni-lucznik-1948",
+    "fabrykabroni-lucznik-1957"
+   ],
+   "sist": 1969,
+   "merknad": {
+    "no": "Laget våpen først.",
+    "da": "Lavede våben først.",
+    "sv": "Tillverkade vapen först.",
+    "en": "Made weapons first.",
+    "de": "Baute zuerst Waffen."
+   }
+  },
+  {
+   "id": "cugir",
+   "navn": "Cugir",
+   "del": "europa",
+   "land": "RO",
+   "sy": [
+    1946,
+    1999
+   ],
+   "kilder": [
+    "alba24-casnica"
+   ],
+   "ca": [
+    "sy_til"
+   ]
+  },
+  {
+   "id": "bagat",
+   "navn": "Bagat",
+   "del": "europa",
+   "land": "HR",
+   "sy": [
+    1958,
+    null
+   ],
+   "kilder": [
+    "tportal-bagat-2010"
+   ],
+   "sist": 1969
+  },
+  {
+   "id": "podolsk",
+   "navn": "Podolsk",
+   "del": "europa",
+   "land": "RU",
+   "sy": [
+    1905,
+    null
+   ],
+   "kilder": [
+    "wikipedia-singer-russisk",
+    "wikipedia-podolsk"
+   ],
+   "firma": [
+    1902,
+    null
+   ],
+   "sist": 1945,
+   "sen": {
+    "sist": 1960,
+    "kilder": [
+     "cia-ussr-husholdning-1962"
+    ]
+   },
+   "merknad": {
+    "no": "Var Singers fabrikk til 1918.",
+    "da": "Var Singers fabrik til 1918.",
+    "sv": "Var Singers fabrik till 1918.",
+    "en": "Was a Singer factory until 1918.",
+    "de": "War bis 1918 eine Fabrik von Singer."
+   }
+  },
+  {
+   "id": "tula",
+   "navn": "Tula",
+   "del": "europa",
+   "land": "RU",
+   "sy": [
+    1955,
+    null
+   ],
+   "kilder": [
+    "fiddlebase-tula"
+   ],
+   "sist": 1960
+  },
+  {
+   "id": "salmoiraghi",
+   "navn": "Salmoiraghi",
+   "del": "europa",
+   "land": "IT",
+   "sy": [
+    1877,
+    null
+   ],
+   "kilder": [
+    "ferrari-unive-2018"
+   ],
+   "sist": 1877
+  },
+  {
+   "id": "necchi",
+   "navn": "Necchi",
+   "del": "europa",
+   "land": "IT",
+   "sy": [
+    1924,
+    null
+   ],
+   "kilder": [
+    "treccani-necchi",
+    "fiddlebase-necchi",
+    "wikipedia-necchi"
+   ],
+   "firma": [
+    1919,
+    "naa"
+   ],
+   "sist": 1956,
+   "merknad": {
+    "no": "Navnet lever videre hos en ny eier.",
+    "da": "Navnet lever videre hos en ny ejer.",
+    "sv": "Namnet lever vidare hos en ny ägare.",
+    "en": "The name lives on under a new owner.",
+    "de": "Der Name lebt unter einem neuen Eigentümer weiter."
+   }
+  },
+  {
+   "id": "vigorelli",
+   "navn": "Vigorelli",
+   "del": "europa",
+   "land": "IT",
+   "sy": [
+    1933,
+    null
+   ],
+   "kilder": [
+    "fiddlebase-vigorelli"
+   ],
+   "sist": 1975
+  },
+  {
+   "id": "borletti",
+   "navn": "Borletti",
+   "del": "europa",
+   "land": "IT",
+   "sy": [
+    1936,
+    null
+   ],
+   "kilder": [
+    "fiddlebase-italia",
+    "wikipedia-borletti"
+   ],
+   "firma": [
+    1897,
+    null
+   ],
+   "sist": 1956
+  },
+  {
+   "id": "alfa",
+   "navn": "Alfa",
+   "del": "europa",
+   "land": "ES",
+   "sy": [
+    1925,
+    null
+   ],
+   "kilder": [
+    "museum-alfa-103",
+    "wikipedia-alfa"
+   ],
+   "firma": [
+    1920,
+    null
+   ],
+   "sist": 1950,
+   "merknad": {
+    "no": "Laget våpen først.",
+    "da": "Lavede våben først.",
+    "sv": "Tillverkade vapen först.",
+    "en": "Made weapons first.",
+    "de": "Baute zuerst Waffen."
+   }
+  },
+  {
+   "id": "rapida",
+   "navn": "Rápida",
+   "del": "europa",
+   "land": "ES",
+   "sy": [
+    null,
+    null
+   ],
+   "kilder": [
+    "ismacs-singer-spania"
+   ],
+   "sist": 1949,
+   "kjent": 1936
+  },
+  {
+   "id": "sigma",
+   "navn": "Sigma",
+   "del": "europa",
+   "land": "ES",
+   "sy": [
+    1946,
+    null
+   ],
+   "kilder": [
+    "hispanopedia-sigma"
+   ],
+   "sist": 1946
+  },
+  {
+   "id": "oliva",
+   "navn": "Oliva",
+   "del": "europa",
+   "land": "PT",
+   "sy": [
+    1948,
+    1972
+   ],
+   "kilder": [
+    "tavares-oliva-2011",
+    "turismo-industrial-oliva"
+   ],
+   "firma": [
+    1925,
+    null
+   ]
+  },
+  {
+   "id": "husqvarna",
+   "navn": "Husqvarna",
+   "del": "europa",
+   "land": "SE",
+   "sy": [
+    1872,
+    null
+   ],
+   "kilder": [
+    "husqvarna-museum",
+    "wikipedia-husqvarna-sv"
+   ],
+   "firma": [
+    1689,
+    "naa"
+   ],
+   "sist": 1997,
+   "sen": {
+    "til": 2010,
+    "kilder": [
+     "daedalus-symaskinen"
+    ]
+   },
+   "merknad": {
+    "no": "Laget våpen først.",
+    "da": "Lavede våben først.",
+    "sv": "Tillverkade vapen först.",
+    "en": "Made weapons first.",
+    "de": "Baute zuerst Waffen."
+   }
+  },
+  {
+   "id": "mora",
+   "navn": "Mora",
+   "del": "europa",
+   "land": "SE",
+   "sy": [
+    1865,
+    1877
+   ],
+   "kilder": [
+    "daedalus-symaskinen"
+   ]
+  },
+  {
+   "id": "clausen",
+   "navn": "Clausen, Christiania",
+   "del": "europa",
+   "land": "NO",
+   "sy": [
+    1860,
+    null
+   ],
+   "kilder": [
+    "ntm-clausen-christiania"
+   ],
+   "sist": 1860,
+   "ca": [
+    "sy_fra"
+   ]
+  },
+  {
+   "id": "demant",
+   "navn": "Demant",
+   "del": "europa",
+   "land": "DK",
+   "sy": [
+    1861,
+    null
+   ],
+   "kilder": [
+    "mortenson-museumsnumre-124",
+    "odenseleksikon-demant"
+   ],
+   "sist": 1897
+  },
+  {
+   "id": "knudsen",
+   "navn": "Knudsen",
+   "del": "europa",
+   "land": "DK",
+   "sy": [
+    1876,
+    1960
+   ],
+   "kilder": [
+    "mortenson-museumsnumre-124"
+   ],
+   "ca": [
+    "sy_til"
+   ]
+  },
+  {
+   "id": "bergmann",
+   "navn": "Bergmann & Hüttemeier",
+   "del": "europa",
+   "land": "DK",
+   "sy": [
+    1870,
+    null
+   ],
+   "kilder": [
+    "ismacs-danmark-skagen",
+    "hannover-fabrikker-1901"
+   ],
+   "sist": 1901,
+   "ca": [
+    "sy_fra"
+   ]
+  },
+  {
+   "id": "horsens",
+   "navn": "Horsens Symaskinefabrik",
+   "del": "europa",
+   "land": "DK",
+   "sy": [
+    null,
+    null
+   ],
+   "kilder": [
+    "hannover-fabrikker-1901"
+   ],
+   "sist": 1901,
+   "kjent": 1901
+  },
+  {
+   "id": "nielsen",
+   "navn": "A. Nielsen, Aarhus",
+   "del": "europa",
+   "land": "DK",
+   "sy": [
+    null,
+    null
+   ],
+   "kilder": [
+    "hannover-fabrikker-1901"
+   ],
+   "sist": 1901,
+   "kjent": 1901
+  },
+  {
+   "id": "tikka",
+   "navn": "Tikka",
+   "del": "europa",
+   "land": "FI",
+   "sy": [
+    1946,
+    1967
+   ],
+   "kilder": [
+    "sako-tikkakoski-arstall"
+   ],
+   "firma": [
+    1893,
+    null
+   ],
+   "merknad": {
+    "no": "Laget våpen først.",
+    "da": "Lavede våben først.",
+    "sv": "Tillverkade vapen först.",
+    "en": "Made weapons first.",
+    "de": "Baute zuerst Waffen."
+   }
+  },
+  {
+   "id": "nefertiti",
+   "navn": "Nefertiti",
+   "del": "afrika",
+   "land": "EG",
+   "sy": [
+    1958,
+    1971
+   ],
+   "kilder": [
+    "mplus-nefertiti",
+    "bm-nefertiti"
+   ],
+   "firma": [
+    1954,
+    null
+   ],
+   "ca": [
+    "sy_fra",
+    "sy_til"
+   ]
+  },
+  {
+   "id": "janome",
+   "navn": "Janome",
+   "del": "asia",
+   "land": "JP",
+   "sy": [
+    1921,
+    "naa"
+   ],
+   "kilder": [
+    "wikipedia-janome",
+    "wikipedia-janome-ja"
+   ]
+  },
+  {
+   "id": "brother",
+   "navn": "Brother",
+   "del": "asia",
+   "land": "JP",
+   "sy": [
+    1928,
+    "naa"
+   ],
+   "kilder": [
+    "wikipedia-brother"
+   ],
+   "firma": [
+    1908,
+    "naa"
+   ]
+  },
+  {
+   "id": "usha",
+   "navn": "Usha",
+   "del": "asia",
+   "land": "IN",
+   "sy": [
+    1936,
+    null
+   ],
+   "kilder": [
+    "theprint-usha"
+   ],
+   "firma": [
+    1935,
+    null
+   ],
+   "sist": 1947
+  },
+  {
+   "id": "juki",
+   "navn": "Juki",
+   "del": "asia",
+   "land": "JP",
+   "sy": [
+    1945,
+    "naa"
+   ],
+   "kilder": [
+    "juki-historie",
+    "juki-investorer"
+   ],
+   "firma": [
+    1938,
+    "naa"
+   ]
+  },
+  {
+   "id": "pine",
+   "navn": "Pine, Utsunomiya",
+   "del": "asia",
+   "land": "JP",
+   "sy": [
+    1945,
+    2000
+   ],
+   "kilder": [
+    "wikipedia-singer-nikko-ja"
+   ],
+   "firma": [
+    1943,
+    2000
+   ],
+   "merknad": {
+    "no": "Laget våpen først.",
+    "da": "Lavede våben først.",
+    "sv": "Tillverkade vapen först.",
+    "en": "Made weapons first.",
+    "de": "Baute zuerst Waffen."
+   }
+  },
+  {
+   "id": "rhythm",
+   "navn": "Rhythm, Hamamatsu",
+   "del": "asia",
+   "land": "JP",
+   "sy": [
+    1946,
+    null
+   ],
+   "kilder": [
+    "adeac-hamamatsu-mishin"
+   ],
+   "sist": 1950
+  },
+  {
+   "id": "riccar",
+   "navn": "Riccar",
+   "del": "asia",
+   "land": "JP",
+   "sy": [
+    1948,
+    1984
+   ],
+   "kilder": [
+    "ismacs-riccar",
+    "shashi-riccar"
+   ],
+   "firma": [
+    1939,
+    1984
+   ],
+   "ca": [
+    "sy_til"
+   ]
+  },
+  {
+   "id": "toyota",
+   "navn": "Toyota (Aisin)",
+   "del": "asia",
+   "land": "JP",
+   "sy": [
+    1949,
+    2019
+   ],
+   "kilder": [
+    "wikipedia-aisin-toyota"
+   ],
+   "ca": [
+    "sy_til"
+   ]
+  },
+  {
+   "id": "pinnock",
+   "navn": "Pinnock",
+   "del": "oseania",
+   "land": "AU",
+   "sy": [
+    1949,
+    1967
+   ],
+   "kilder": [
+    "ssi-pinnock",
+    "needlebar-pinnock"
+   ],
+   "firma": [
+    1891,
+    1967
+   ],
+   "ca": [
+    "sy_fra",
+    "sy_til"
+   ],
+   "merknad": {
+    "no": "Solgte importerte maskiner først.",
+    "da": "Solgte importerede maskiner først.",
+    "sv": "Sålde importerade maskiner först.",
+    "en": "Sold imported machines first.",
+    "de": "Verkaufte zuerst eingeführte Maschinen."
+   }
+  }
+ ],
+ "deler": [
+  {
+   "id": "kort",
+   "tittel": {
+    "no": "Kort fortalt",
+    "da": "Kort fortalt",
+    "sv": "Kort sagt",
+    "en": "In short",
+    "de": "Kurz gesagt"
+   },
+   "avsnitt": [
+    {
+     "id": "monster",
+     "tittel": {
+      "no": "Fra mange firmaer til få eiere",
+      "da": "Fra mange firmaer til få ejere",
+      "sv": "Från många företag till få ägare",
+      "en": "From many firms to a few owners",
+      "de": "Von vielen Firmen zu wenigen Eigentümern"
+     },
+     "tekst": {
+      "no": "Først delte konkurrenter patenter. Så ble svake firmaer slått sammen med sterkere da tidene ble dårlige. Til slutt havnet gamle konkurrenter hos samme eier: Husqvarna Viking, Pfaff og Singer har vært samlet siden 2006.",
+      "da": "Først delte konkurrenter patenter. Så blev svage firmaer lagt sammen med stærkere, da tiderne blev dårlige. Til sidst endte gamle konkurrenter hos samme ejer: Husqvarna Viking, Pfaff og Singer har været samlet siden 2006.",
+      "sv": "Först delade konkurrenter patent. Sedan slogs svaga företag ihop med starkare när tiderna blev dåliga. Till slut hamnade gamla konkurrenter hos samma ägare: Husqvarna Viking, Pfaff och Singer har varit samlade sedan 2006.",
+      "en": "First, competitors shared patents. Then weaker firms were merged into stronger ones when times were hard. In the end old competitors came under one owner: Husqvarna Viking, Pfaff and Singer have been together since 2006.",
+      "de": "Zuerst teilten sich Konkurrenten Patente. Dann gingen schwächere Firmen in schlechten Zeiten in stärkeren auf. Am Ende kamen alte Konkurrenten zum selben Eigentümer: Husqvarna Viking, Pfaff und Singer sind seit 2006 vereint."
+     },
+     "kilder": [
+      "cooper-invention",
+      "stadtlexikon-gritzner",
+      "wikipedia-vsm-group"
+     ]
+    },
+    {
+     "id": "to-avtaler",
+     "tittel": {
+      "no": "To avtaler, hundre år fra hverandre",
+      "da": "To aftaler med hundrede års mellemrum",
+      "sv": "Två avtal med hundra års mellanrum",
+      "en": "Two deals, a hundred years apart",
+      "de": "Zwei Abkommen im Abstand von hundert Jahren"
+     },
+     "tekst": {
+      "no": "I 1856 delte fire amerikanske firmaer patentene sine og tok betalt av alle andre. I 1955–1957 gjorde Singer avtaler med Vigorelli og Gegauf om zigzagpatenter. Den første avtalen varte til 1877. Den andre ble dømt ulovlig i 1963, fordi den skulle holde japanske maskiner ute.",
+      "da": "I 1856 delte fire amerikanske firmaer deres patenter og tog betaling af alle andre. I 1955–1957 indgik Singer aftaler med Vigorelli og Gegauf om zigzagpatenter. Den første aftale varede til 1877. Den anden blev dømt ulovlig i 1963, fordi den skulle holde japanske maskiner ude.",
+      "sv": "1856 delade fyra amerikanska företag sina patent och tog betalt av alla andra. 1955–1957 slöt Singer avtal med Vigorelli och Gegauf om sicksackpatent. Det första avtalet varade till 1877. Det andra dömdes som olagligt 1963, eftersom det skulle hålla japanska maskiner ute.",
+      "en": "In 1856 four American firms pooled their patents and charged everyone else. In 1955–1957 Singer made agreements with Vigorelli and Gegauf on zigzag patents. The first deal lasted until 1877. The second was ruled unlawful in 1963, because it was meant to keep Japanese machines out.",
+      "de": "1856 legten vier amerikanische Firmen ihre Patente zusammen und verlangten von allen anderen Geld. 1955–1957 schloss Singer Abkommen mit Vigorelli und Gegauf über Zickzackpatente. Das erste galt bis 1877. Das zweite wurde 1963 für rechtswidrig erklärt, weil es japanische Maschinen fernhalten sollte."
+     },
+     "kilder": [
+      "cooper-invention",
+      "us-v-singer-1963"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "patenter",
+   "tittel": {
+    "no": "1850–1877: Patentene bandt dem sammen",
+    "da": "1850–1877: Patenterne bandt dem sammen",
+    "sv": "1850–1877: Patenten band ihop dem",
+    "en": "1850–1877: Tied together by patents",
+    "de": "1850–1877: Durch Patente verbunden"
+   },
+   "avsnitt": [
+    {
+     "id": "howe-singer",
+     "tittel": {
+      "no": "Howe – Singer",
+      "da": "Howe – Singer",
+      "sv": "Howe – Singer",
+      "en": "Howe – Singer",
+      "de": "Howe – Singer"
+     },
+     "ar": "1854",
+     "aar": 1854,
+     "type": "patent",
+     "par": [
+      [
+       "howe",
+       "singer"
+      ]
+     ],
+     "tekst": {
+      "no": "Elias Howe hadde saksøkt dem som solgte Singers maskiner. 1. juli 1854 ga Singer og Clark opp, betalte 15 000 dollar og tok lisens.",
+      "da": "Elias Howe havde sagsøgt dem, der solgte Singers maskiner. 1. juli 1854 gav Singer og Clark op, betalte 15.000 dollar og tog licens.",
+      "sv": "Elias Howe hade stämt dem som sålde Singers maskiner. Den 1 juli 1854 gav Singer och Clark upp, betalade 15 000 dollar och tog licens.",
+      "en": "Elias Howe had sued those who sold Singer’s machines. On 1 July 1854 Singer and Clark gave in, paid 15,000 dollars and took a licence.",
+      "de": "Elias Howe hatte die Verkäufer von Singers Maschinen verklagt. Am 1. Juli 1854 gaben Singer und Clark auf, zahlten 15.000 Dollar und nahmen eine Lizenz."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "slutt": 1877
+    },
+    {
+     "id": "patentsamarbeidet",
+     "tittel": {
+      "no": "Howe – Wheeler & Wilson – Singer – Grover & Baker",
+      "da": "Howe – Wheeler & Wilson – Singer – Grover & Baker",
+      "sv": "Howe – Wheeler & Wilson – Singer – Grover & Baker",
+      "en": "Howe – Wheeler & Wilson – Singer – Grover & Baker",
+      "de": "Howe – Wheeler & Wilson – Singer – Grover & Baker"
+     },
+     "ar": "1856–1877",
+     "aar": 1856,
+     "type": "patent",
+     "par": [
+      [
+       "howe",
+       "ww"
+      ],
+      [
+       "ww",
+       "singer"
+      ],
+      [
+       "singer",
+       "gb"
+      ],
+      [
+       "gb",
+       "howe"
+      ]
+     ],
+     "tekst": {
+      "no": "Ingen kunne lage en god maskin uten de andres patenter. Derfor la de fire patentene sammen i 1856. Alle andre måtte betale 15 dollar for hver maskin. Ellers konkurrerte de som før, til avtalen tok slutt i 1877.",
+      "da": "Ingen kunne lave en god maskine uden de andres patenter. Derfor lagde de fire patenterne sammen i 1856. Alle andre måtte betale 15 dollar for hver maskine. Ellers konkurrerede de som før, indtil aftalen sluttede i 1877.",
+      "sv": "Ingen kunde göra en bra maskin utan de andras patent. Därför lade de fyra ihop patenten 1856. Alla andra fick betala 15 dollar för varje maskin. I övrigt konkurrerade de som förut, tills avtalet upphörde 1877.",
+      "en": "Nobody could make a good machine without the others’ patents. So the four pooled them in 1856. Everyone else had to pay 15 dollars per machine. Otherwise they competed as before, until the deal ended in 1877.",
+      "de": "Niemand konnte ohne die Patente der anderen eine gute Maschine bauen. Darum legten die vier sie 1856 zusammen. Alle anderen mussten 15 Dollar je Maschine zahlen. Sonst blieben sie Konkurrenten, bis das Abkommen 1877 endete."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "slutt": 1877
+    },
+    {
+     "id": "naumann-ww",
+     "tittel": {
+      "no": "Wheeler & Wilson – Seidel & Naumann",
+      "da": "Wheeler & Wilson – Seidel & Naumann",
+      "sv": "Wheeler & Wilson – Seidel & Naumann",
+      "en": "Wheeler & Wilson – Seidel & Naumann",
+      "de": "Wheeler & Wilson – Seidel & Naumann"
+     },
+     "ar": "1869",
+     "aar": 1869,
+     "type": "patent",
+     "par": [
+      [
+       "ww",
+       "naumann"
+      ]
+     ],
+     "tekst": {
+      "no": "Verkstedet til Bruno Naumann i Dresden begynte å lage symaskiner på lisens fra Wheeler & Wilson. Slik kom amerikansk teknikk til Tyskland.",
+      "da": "Bruno Naumanns værksted i Dresden begyndte at lave symaskiner på licens fra Wheeler & Wilson. Sådan kom amerikansk teknik til Tyskland.",
+      "sv": "Bruno Naumanns verkstad i Dresden började tillverka symaskiner på licens från Wheeler & Wilson. Så kom amerikansk teknik till Tyskland.",
+      "en": "Bruno Naumann’s workshop in Dresden began making sewing machines under licence from Wheeler & Wilson. This is one way American technology came to Germany.",
+      "de": "Die Werkstatt von Bruno Naumann in Dresden begann, Nähmaschinen in Lizenz von Wheeler & Wilson zu bauen. So kam amerikanische Technik nach Deutschland."
+     },
+     "kilder": [
+      "wikipedia-seidel-naumann"
+     ]
+    },
+    {
+     "id": "gb-domestic",
+     "tittel": {
+      "no": "Grover & Baker – Domestic",
+      "da": "Grover & Baker – Domestic",
+      "sv": "Grover & Baker – Domestic",
+      "en": "Grover & Baker – Domestic",
+      "de": "Grover & Baker – Domestic"
+     },
+     "ar": "1875",
+     "aar": 1875,
+     "type": "kjop",
+     "par": [
+      [
+       "gb",
+       "domestic"
+      ]
+     ],
+     "tekst": {
+      "no": "Da patentene var i ferd med å gå ut, solgte Grover & Baker både patentene og firmaet til Domestic.",
+      "da": "Da patenterne var ved at udløbe, solgte Grover & Baker både patenterne og firmaet til Domestic.",
+      "sv": "När patenten var på väg att gå ut sålde Grover & Baker både patenten och företaget till Domestic.",
+      "en": "As the patents were about to run out, Grover & Baker sold both the patents and the business to Domestic.",
+      "de": "Als die Patente ausliefen, verkaufte Grover & Baker die Patente und die Firma an Domestic."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "inn": [
+      "gb"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "folk",
+   "tittel": {
+    "no": "1860–1900: Kolleger ble konkurrenter",
+    "da": "1860–1900: Kolleger blev konkurrenter",
+    "sv": "1860–1900: Kollegor blev konkurrenter",
+    "en": "1860–1900: Colleagues became competitors",
+    "de": "1860–1900: Aus Kollegen wurden Konkurrenten"
+   },
+   "avsnitt": [
+    {
+     "id": "baer-rempel",
+     "tittel": {
+      "no": "Kochs Adler – Phoenix",
+      "da": "Kochs Adler – Phoenix",
+      "sv": "Kochs Adler – Phoenix",
+      "en": "Kochs Adler – Phoenix",
+      "de": "Kochs Adler – Phoenix"
+     },
+     "ar": "1865",
+     "aar": 1865,
+     "type": "folk",
+     "par": [
+      [
+       "koch",
+       "phoenix"
+      ]
+     ],
+     "tekst": {
+      "no": "Carl Baer og Heinrich Koch startet Bielefelds første symaskinfabrikk sammen rundt 1860. I 1865 gikk Baer ut og startet et nytt firma med Rudolf Rempel. Maskinene derfra ble kjent som Phoenix. Kochs firma ble til Kochs Adler.",
+      "da": "Carl Baer og Heinrich Koch startede Bielefelds første symaskinefabrik sammen omkring 1860. I 1865 gik Baer ud og startede et nyt firma med Rudolf Rempel. Maskinerne derfra blev kendt som Phoenix. Kochs firma blev til Kochs Adler.",
+      "sv": "Carl Baer och Heinrich Koch startade Bielefelds första symaskinsfabrik tillsammans omkring 1860. 1865 lämnade Baer och startade ett nytt företag med Rudolf Rempel. Maskinerna därifrån blev kända som Phoenix. Kochs företag blev Kochs Adler.",
+      "en": "Carl Baer and Heinrich Koch started Bielefeld’s first sewing machine factory together around 1860. In 1865 Baer left and started a new firm with Rudolf Rempel. Its machines became known as Phoenix. Koch’s firm became Kochs Adler.",
+      "de": "Carl Baer und Heinrich Koch gründeten um 1860 zusammen die erste Nähmaschinenfabrik in Bielefeld. 1865 stieg Baer aus und gründete mit Rudolf Rempel eine neue Firma. Ihre Maschinen wurden als Phoenix bekannt. Kochs Firma wurde zu Kochs Adler."
+     },
+     "kilder": [
+      "wikipedia-phoenix"
+     ]
+    },
+    {
+     "id": "koch-duerkopp",
+     "tittel": {
+      "no": "Kochs Adler – Dürkopp",
+      "da": "Kochs Adler – Dürkopp",
+      "sv": "Kochs Adler – Dürkopp",
+      "en": "Kochs Adler – Dürkopp",
+      "de": "Kochs Adler – Dürkopp"
+     },
+     "ar": "1867",
+     "aar": 1867,
+     "type": "folk",
+     "par": [
+      [
+       "koch",
+       "duerkopp"
+      ]
+     ],
+     "tekst": {
+      "no": "Nikolaus Dürkopp og Carl Schmidt arbeidet begge hos Koch. I oktober 1867 startet de sitt eget firma i samme by.",
+      "da": "Nikolaus Dürkopp og Carl Schmidt arbejdede begge hos Koch. I oktober 1867 startede de deres eget firma i samme by.",
+      "sv": "Nikolaus Dürkopp och Carl Schmidt arbetade båda hos Koch. I oktober 1867 startade de ett eget företag i samma stad.",
+      "en": "Nikolaus Dürkopp and Carl Schmidt both worked for Koch. In October 1867 they started their own firm in the same town.",
+      "de": "Nikolaus Dürkopp und Carl Schmidt arbeiteten beide bei Koch. Im Oktober 1867 gründeten sie in derselben Stadt eine eigene Firma."
+     },
+     "kilder": [
+      "wikipedia-duerkopp-adler"
+     ]
+    },
+    {
+     "id": "altenburg",
+     "tittel": {
+      "no": "Vesta – Köhler",
+      "da": "Vesta – Köhler",
+      "sv": "Vesta – Köhler",
+      "en": "Vesta – Köhler",
+      "de": "Vesta – Köhler"
+     },
+     "ar": "1871",
+     "aar": 1871,
+     "type": "folk",
+     "par": [
+      [
+       "vesta",
+       "kohler"
+      ]
+     ],
+     "tekst": {
+      "no": "Dietrich, Köhler og Winselmann startet sammen i Altenburg i 1871, men gikk hver til sitt. Dietrichs firma laget Vesta.",
+      "da": "Dietrich, Köhler og Winselmann startede sammen i Altenburg i 1871, men gik hver til sit. Dietrichs firma lavede Vesta.",
+      "sv": "Dietrich, Köhler och Winselmann startade tillsammans i Altenburg 1871 men gick skilda vägar. Dietrichs företag tillverkade Vesta.",
+      "en": "Dietrich, Köhler and Winselmann started together in Altenburg in 1871 but went separate ways. Dietrich’s firm made Vesta.",
+      "de": "Dietrich, Köhler und Winselmann begannen 1871 gemeinsam in Altenburg, gingen dann aber getrennte Wege. Dietrichs Firma baute Vesta."
+     },
+     "kilder": [
+      "wikipedia-altenburg"
+     ]
+    },
+    {
+     "id": "duerkopp-anker",
+     "tittel": {
+      "no": "Dürkopp – Anker",
+      "da": "Dürkopp – Anker",
+      "sv": "Dürkopp – Anker",
+      "en": "Dürkopp – Anker",
+      "de": "Dürkopp – Anker"
+     },
+     "ar": "1876",
+     "aar": 1876,
+     "type": "folk",
+     "par": [
+      [
+       "duerkopp",
+       "anker"
+      ]
+     ],
+     "tekst": {
+      "no": "Carl Schmidt forlot Dürkopp og startet firmaet bak Anker. Dermed hadde Bielefeld fire symaskinfirmaer som alle kan føres tilbake til verkstedet til Baer og Koch.",
+      "da": "Carl Schmidt forlod Dürkopp og startede firmaet bag Anker. Dermed havde Bielefeld fire symaskinefirmaer, som alle kan føres tilbage til Baers og Kochs værksted.",
+      "sv": "Carl Schmidt lämnade Dürkopp och startade företaget bakom Anker. Därmed hade Bielefeld fyra symaskinsföretag som alla kan föras tillbaka till Baers och Kochs verkstad.",
+      "en": "Carl Schmidt left Dürkopp and started the firm behind Anker. Bielefeld now had four sewing machine firms that can all be traced back to Baer and Koch’s workshop.",
+      "de": "Carl Schmidt verließ Dürkopp und gründete die Firma hinter Anker. Damit hatte Bielefeld vier Nähmaschinenfirmen, die alle auf die Werkstatt von Baer und Koch zurückgehen."
+     },
+     "kilder": [
+      "wikipedia-anker"
+     ]
+    },
+    {
+     "id": "husqvarna-lisens",
+     "tittel": {
+      "no": "Singer – Husqvarna",
+      "da": "Singer – Husqvarna",
+      "sv": "Singer – Husqvarna",
+      "en": "Singer – Husqvarna",
+      "de": "Singer – Husqvarna"
+     },
+     "ar": "1877",
+     "aar": 1877,
+     "type": "patent",
+     "par": [
+      [
+       "singer",
+       "husqvarna"
+      ]
+     ],
+     "tekst": {
+      "no": "En dansk samler oppgir at Husqvarna-modellen Singer Salon ble bygd på lisens fra Singer. Vi har ikke funnet selve avtalen.",
+      "da": "En dansk samler oplyser, at Husqvarna-modellen Singer Salon blev bygget på licens fra Singer. Vi har ikke fundet selve aftalen.",
+      "sv": "En dansk samlare uppger att Husqvarnamodellen Singer Salon byggdes på licens från Singer. Vi har inte hittat själva avtalet.",
+      "en": "A Danish collector states that the Husqvarna model Singer Salon was built under licence from Singer. We have not found the agreement itself.",
+      "de": "Ein dänischer Sammler gibt an, dass das Husqvarna-Modell Singer Salon in Lizenz von Singer gebaut wurde. Den Vertrag selbst haben wir nicht gefunden."
+     },
+     "kilder": [
+      "heltborg-husqvarna"
+     ],
+     "usikker": true
+    },
+    {
+     "id": "husqvarna-white",
+     "tittel": {
+      "no": "White – Husqvarna",
+      "da": "White – Husqvarna",
+      "sv": "White – Husqvarna",
+      "en": "White – Husqvarna",
+      "de": "White – Husqvarna"
+     },
+     "ar": "1885",
+     "aar": 1885,
+     "type": "patent",
+     "par": [
+      [
+       "white",
+       "husqvarna"
+      ]
+     ],
+     "tekst": {
+      "no": "Den samme samleren skriver at Husqvarna Triumf ble bygd på lisens fra White. Heller ikke denne avtalen har vi funnet.",
+      "da": "Den samme samler skriver, at Husqvarna Triumf blev bygget på licens fra White. Heller ikke denne aftale har vi fundet.",
+      "sv": "Samma samlare skriver att Husqvarna Triumf byggdes på licens från White. Inte heller det avtalet har vi hittat.",
+      "en": "The same collector writes that the Husqvarna Triumf was built under licence from White. We have not found this agreement either.",
+      "de": "Derselbe Sammler schreibt, dass die Husqvarna Triumf in Lizenz von White gebaut wurde. Auch diesen Vertrag haben wir nicht gefunden."
+     },
+     "kilder": [
+      "heltborg-husqvarna"
+     ],
+     "usikker": true
+    },
+    {
+     "id": "raymond-white",
+     "tittel": {
+      "no": "White – Raymond",
+      "da": "White – Raymond",
+      "sv": "White – Raymond",
+      "en": "White – Raymond",
+      "de": "White – Raymond"
+     },
+     "ar": "1897",
+     "aar": 1897,
+     "type": "kjop",
+     "par": [
+      [
+       "white",
+       "raymond"
+      ]
+     ],
+     "tekst": {
+      "no": "Charles Raymond i Guelph i Canada solgte symaskinfabrikken sin i 1897. Et museum skriver at White kjøpte den. En biografi sier at det var formannen J.G. Sully og Christian Kloepfer.",
+      "da": "Charles Raymond i Guelph i Canada solgte sin symaskinefabrik i 1897. Et museum skriver, at White købte den. En biografi siger, at det var værkføreren J.G. Sully og Christian Kloepfer.",
+      "sv": "Charles Raymond i Guelph i Kanada sålde sin symaskinsfabrik 1897. Ett museum skriver att White köpte den. En biografi säger att det var förmannen J.G. Sully och Christian Kloepfer.",
+      "en": "Charles Raymond in Guelph, Canada, sold his sewing machine factory in 1897. A museum writes that White bought it. A biography says it was the foreman J.G. Sully and Christian Kloepfer.",
+      "de": "Charles Raymond in Guelph in Kanada verkaufte seine Nähmaschinenfabrik 1897. Ein Museum schreibt, White habe sie gekauft. Eine Biografie nennt den Vorarbeiter J.G. Sully und Christian Kloepfer."
+     },
+     "kilder": [
+      "ingenium-raymond-1881",
+      "dcb-raymond"
+     ],
+     "usikker": true,
+     "inn": [
+      "raymond"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "krise",
+   "tittel": {
+    "no": "1905–1939: De store tok over, og krisen presset",
+    "da": "1905–1939: De store tog over, og krisen pressede",
+    "sv": "1905–1939: De stora tog över, och krisen pressade",
+    "en": "1905–1939: The big took over, and the crisis pressed",
+    "de": "1905–1939: Die Großen übernahmen, und die Krise drückte"
+   },
+   "avsnitt": [
+    {
+     "id": "singer-ww",
+     "tittel": {
+      "no": "Singer – Wheeler & Wilson",
+      "da": "Singer – Wheeler & Wilson",
+      "sv": "Singer – Wheeler & Wilson",
+      "en": "Singer – Wheeler & Wilson",
+      "de": "Singer – Wheeler & Wilson"
+     },
+     "ar": "1905",
+     "aar": 1905,
+     "type": "kjop",
+     "par": [
+      [
+       "singer",
+       "ww"
+      ]
+     ],
+     "tekst": {
+      "no": "Singer kjøpte Wheeler & Wilson, som en gang hadde vært størst. De to hadde delt patenter i over tjue år.",
+      "da": "Singer købte Wheeler & Wilson, som engang havde været størst. De to havde delt patenter i over tyve år.",
+      "sv": "Singer köpte Wheeler & Wilson, som en gång hade varit störst. De två hade delat patent i över tjugo år.",
+      "en": "Singer bought Wheeler & Wilson, which had once been the biggest. The two had shared patents for more than twenty years.",
+      "de": "Singer kaufte Wheeler & Wilson, einst die größte Firma. Die beiden hatten über zwanzig Jahre lang Patente geteilt."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "inn": [
+      "ww"
+     ]
+    },
+    {
+     "id": "podolsk",
+     "tittel": {
+      "no": "Singer – Podolsk",
+      "da": "Singer – Podolsk",
+      "sv": "Singer – Podolsk",
+      "en": "Singer – Podolsk",
+      "de": "Singer – Podolsk"
+     },
+     "ar": "1918",
+     "aar": 1918,
+     "type": "kjop",
+     "par": [
+      [
+       "singer",
+       "podolsk"
+      ]
+     ],
+     "tekst": {
+      "no": "Singer hadde åpnet fabrikken i Podolsk i 1902. Etter revolusjonen overtok staten den i 1918, og fra 1923 ble det laget symaskiner der igjen.",
+      "da": "Singer havde åbnet fabrikken i Podolsk i 1902. Efter revolutionen overtog staten den i 1918, og fra 1923 blev der lavet symaskiner der igen.",
+      "sv": "Singer hade öppnat fabriken i Podolsk 1902. Efter revolutionen tog staten över den 1918, och från 1923 tillverkades symaskiner där igen.",
+      "en": "Singer had opened the Podolsk factory in 1902. After the revolution the state took it over in 1918, and sewing machines were made there again from 1923.",
+      "de": "Singer hatte die Fabrik in Podolsk 1902 eröffnet. Nach der Revolution übernahm sie 1918 der Staat, und ab 1923 wurden dort wieder Nähmaschinen gebaut."
+     },
+     "kilder": [
+      "wikipedia-singer-russisk",
+      "sawyer-podolsk"
+     ],
+     "inn": [
+      "podolsk"
+     ]
+    },
+    {
+     "id": "white-domestic",
+     "tittel": {
+      "no": "White – Domestic",
+      "da": "White – Domestic",
+      "sv": "White – Domestic",
+      "en": "White – Domestic",
+      "de": "White – Domestic"
+     },
+     "ar": "1924",
+     "aar": 1924,
+     "type": "kjop",
+     "par": [
+      [
+       "white",
+       "domestic"
+      ]
+     ],
+     "tekst": {
+      "no": "White i Cleveland kjøpte Domestic og drev det videre som et eget datterselskap.",
+      "da": "White i Cleveland købte Domestic og drev det videre som et selvstændigt datterselskab.",
+      "sv": "White i Cleveland köpte Domestic och drev det vidare som ett eget dotterbolag.",
+      "en": "White in Cleveland bought Domestic and kept it running as a subsidiary.",
+      "de": "White in Cleveland kaufte Domestic und führte es als Tochterfirma weiter."
+     },
+     "kilder": [
+      "cooper-invention",
+      "case-white-cleveland"
+     ],
+     "inn": [
+      "domestic"
+     ]
+    },
+    {
+     "id": "gritzner-wertheim",
+     "tittel": {
+      "no": "Gritzner – Wertheim",
+      "da": "Gritzner – Wertheim",
+      "sv": "Gritzner – Wertheim",
+      "en": "Gritzner – Wertheim",
+      "de": "Gritzner – Wertheim"
+     },
+     "ar": "1927",
+     "aar": 1927,
+     "type": "kjop",
+     "par": [
+      [
+       "gritzner",
+       "wertheim"
+      ]
+     ],
+     "tekst": {
+      "no": "Gritzner begynte å samarbeide med Wertheim i Frankfurt, og produksjonen ble flyttet til Durlach.",
+      "da": "Gritzner begyndte at samarbejde med Wertheim i Frankfurt, og produktionen blev flyttet til Durlach.",
+      "sv": "Gritzner började samarbeta med Wertheim i Frankfurt, och tillverkningen flyttades till Durlach.",
+      "en": "Gritzner began to cooperate with Wertheim in Frankfurt, and production was moved to Durlach.",
+      "de": "Gritzner begann mit Wertheim in Frankfurt zusammenzuarbeiten, und die Fertigung wurde nach Durlach verlegt."
+     },
+     "kilder": [
+      "handbuch-ag-gritzner-kayser-1933",
+      "karlsruhe-togo-gritzner"
+     ]
+    },
+    {
+     "id": "free-newhome",
+     "tittel": {
+      "no": "Free – New Home",
+      "da": "Free – New Home",
+      "sv": "Free – New Home",
+      "en": "Free – New Home",
+      "de": "Free – New Home"
+     },
+     "ar": "1928",
+     "aar": 1928,
+     "type": "kjop",
+     "par": [
+      [
+       "free",
+       "newhome"
+      ]
+     ],
+     "tekst": {
+      "no": "New Home gikk inn i et samarbeid med Free Sewing Machine Company i USA.",
+      "da": "New Home gik ind i et samarbejde med Free Sewing Machine Company i USA.",
+      "sv": "New Home gick in i ett samarbete med Free Sewing Machine Company i USA.",
+      "en": "New Home became affiliated with the Free Sewing Machine Company in the USA.",
+      "de": "New Home schloss sich in den USA der Free Sewing Machine Company an."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "slutt": 1960
+    },
+    {
+     "id": "gritzner-frister",
+     "tittel": {
+      "no": "Gritzner – Frister & Rossmann",
+      "da": "Gritzner – Frister & Rossmann",
+      "sv": "Gritzner – Frister & Rossmann",
+      "en": "Gritzner – Frister & Rossmann",
+      "de": "Gritzner – Frister & Rossmann"
+     },
+     "ar": "1925/1929",
+     "aar": 1929,
+     "type": "kjop",
+     "par": [
+      [
+       "gritzner",
+       "frister"
+      ]
+     ],
+     "tekst": {
+      "no": "Frister & Rossmann i Berlin ble lagt ned, og Gritzner fikk rettighetene til symaskinene. Noen oppgir at Gritzner overtok alt i 1925.",
+      "da": "Frister & Rossmann i Berlin blev lukket, og Gritzner fik rettighederne til symaskinerne. Nogle oplyser, at Gritzner overtog allerede i 1925.",
+      "sv": "Frister & Rossmann i Berlin lades ned, och Gritzner fick rättigheterna till symaskinerna. Vissa uppger att Gritzner tog över redan 1925.",
+      "en": "Frister & Rossmann in Berlin was wound up, and Gritzner got the rights to the sewing machines. Some say Gritzner took over as early as 1925.",
+      "de": "Frister & Rossmann in Berlin wurde aufgelöst, und Gritzner erhielt die Rechte an den Nähmaschinen. Manche nennen schon 1925 als Jahr der Übernahme."
+     },
+     "kilder": [
+      "archivspiegel-frister",
+      "fiddlebase-frister-vs"
+     ],
+     "inn": [
+      "frister"
+     ]
+    },
+    {
+     "id": "singer-standard",
+     "tittel": {
+      "no": "Singer – Standard",
+      "da": "Singer – Standard",
+      "sv": "Singer – Standard",
+      "en": "Singer – Standard",
+      "de": "Singer – Standard"
+     },
+     "ar": "1930",
+     "aar": 1930,
+     "type": "kjop",
+     "par": [
+      [
+       "singer",
+       "standard"
+      ]
+     ],
+     "tekst": {
+      "no": "Singer overtok Standard i Cleveland. Merket forsvant omkring 1930. Det nøyaktige året for kjøpet kjenner vi ikke.",
+      "da": "Singer overtog Standard i Cleveland. Mærket forsvandt omkring 1930. Det præcise år for købet kender vi ikke.",
+      "sv": "Singer tog över Standard i Cleveland. Märket försvann omkring 1930. Det exakta köpåret känner vi inte till.",
+      "en": "Singer took over Standard in Cleveland. The brand disappeared around 1930. We do not know the exact year of the purchase.",
+      "de": "Singer übernahm Standard in Cleveland. Die Marke verschwand um 1930. Das genaue Jahr des Kaufs kennen wir nicht."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "usikker": true,
+     "inn": [
+      "standard"
+     ]
+    },
+    {
+     "id": "gritzner-kayser",
+     "tittel": {
+      "no": "Gritzner – Kayser",
+      "da": "Gritzner – Kayser",
+      "sv": "Gritzner – Kayser",
+      "en": "Gritzner – Kayser",
+      "de": "Gritzner – Kayser"
+     },
+     "ar": "1931",
+     "aar": 1931,
+     "type": "kjop",
+     "par": [
+      [
+       "gritzner",
+       "kayser"
+      ]
+     ],
+     "tekst": {
+      "no": "Midt i den økonomiske krisen ble Gritzner i Durlach og Kayser i Kaiserslautern ett firma. Fabrikken i Kaiserslautern ble stengt.",
+      "da": "Midt i den økonomiske krise blev Gritzner i Durlach og Kayser i Kaiserslautern ét firma. Fabrikken i Kaiserslautern blev lukket.",
+      "sv": "Mitt i den ekonomiska krisen blev Gritzner i Durlach och Kayser i Kaiserslautern ett företag. Fabriken i Kaiserslautern stängdes.",
+      "en": "In the middle of the economic crisis Gritzner in Durlach and Kayser in Kaiserslautern became one firm. The Kaiserslautern factory was closed.",
+      "de": "Mitten in der Wirtschaftskrise wurden Gritzner in Durlach und Kayser in Kaiserslautern eine Firma. Das Werk in Kaiserslautern wurde geschlossen."
+     },
+     "kilder": [
+      "stadtlexikon-gritzner",
+      "wikipedia-kayser"
+     ],
+     "inn": [
+      "kayser"
+     ]
+    },
+    {
+     "id": "necchi-vigorelli",
+     "tittel": {
+      "no": "Necchi – Vigorelli",
+      "da": "Necchi – Vigorelli",
+      "sv": "Necchi – Vigorelli",
+      "en": "Necchi – Vigorelli",
+      "de": "Necchi – Vigorelli"
+     },
+     "ar": "1933",
+     "aar": 1933,
+     "type": "folk",
+     "par": [
+      [
+       "necchi",
+       "vigorelli"
+      ]
+     ],
+     "tekst": {
+      "no": "Arnaldo Vigorelli hadde vært ingeniør hos Necchi. I 1933 startet han sitt eget symaskinfirma i samme by, Pavia.",
+      "da": "Arnaldo Vigorelli havde været ingeniør hos Necchi. I 1933 startede han sit eget symaskinefirma i samme by, Pavia.",
+      "sv": "Arnaldo Vigorelli hade varit ingenjör hos Necchi. 1933 startade han ett eget symaskinsföretag i samma stad, Pavia.",
+      "en": "Arnaldo Vigorelli had been an engineer at Necchi. In 1933 he started his own sewing machine firm in the same town, Pavia.",
+      "de": "Arnaldo Vigorelli war Ingenieur bei Necchi gewesen. 1933 gründete er in derselben Stadt, Pavia, seine eigene Nähmaschinenfirma."
+     },
+     "kilder": [
+      "fiddlebase-vigorelli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etterkrig",
+   "tittel": {
+    "no": "1945–1969: Avtaler, tapte fabrikker og nye eiere",
+    "da": "1945–1969: Aftaler, tabte fabrikker og nye ejere",
+    "sv": "1945–1969: Avtal, förlorade fabriker och nya ägare",
+    "en": "1945–1969: Agreements, lost factories and new owners",
+    "de": "1945–1969: Abkommen, verlorene Fabriken und neue Eigentümer"
+   },
+   "avsnitt": [
+    {
+     "id": "veritas",
+     "tittel": {
+      "no": "Singer – Veritas, Wittenberge",
+      "da": "Singer – Veritas, Wittenberge",
+      "sv": "Singer – Veritas, Wittenberge",
+      "en": "Singer – Veritas, Wittenberge",
+      "de": "Singer – Veritas, Wittenberge"
+     },
+     "ar": "1946",
+     "aar": 1946,
+     "type": "kjop",
+     "par": [
+      [
+       "singer",
+       "veritas"
+      ]
+     ],
+     "tekst": {
+      "no": "Maskinene i Singers fabrikk i Wittenberge ble tatt som erstatning etter krigen, og Singer mistet fabrikken. Den ble bygd opp igjen og laget senere Veritas.",
+      "da": "Maskinerne i Singers fabrik i Wittenberge blev taget som erstatning efter krigen, og Singer mistede fabrikken. Den blev bygget op igen og lavede senere Veritas.",
+      "sv": "Maskinerna i Singers fabrik i Wittenberge togs som krigsskadestånd, och Singer förlorade fabriken. Den byggdes upp igen och tillverkade senare Veritas.",
+      "en": "The equipment in Singer’s Wittenberge factory was taken as war reparations, and Singer lost the factory. It was rebuilt and later made Veritas.",
+      "de": "Die Maschinen in Singers Werk in Wittenberge wurden als Reparation abtransportiert, und Singer verlor die Fabrik. Sie wurde wieder aufgebaut und baute später Veritas."
+     },
+     "kilder": [
+      "wikipedia-wittenberge",
+      "ssi-veritas"
+     ],
+     "inn": [
+      "veritas"
+     ]
+    },
+    {
+     "id": "husqvarna-bernina",
+     "tittel": {
+      "no": "Husqvarna – Bernina",
+      "da": "Husqvarna – Bernina",
+      "sv": "Husqvarna – Bernina",
+      "en": "Husqvarna – Bernina",
+      "de": "Husqvarna – Bernina"
+     },
+     "ar": "1947–1954",
+     "aar": 1947,
+     "type": "bygd",
+     "par": [
+      [
+       "husqvarna",
+       "bernina"
+      ]
+     ],
+     "tekst": {
+      "no": "Husqvarna klasse 14 ligner på en Bernina. En samler skriver at den ble bygd hos Bernina i Sveits. Et museum i Stockholm skriver at deres maskin ble laget i Huskvarna. Noen avtale har vi ikke funnet.",
+      "da": "Husqvarna klasse 14 ligner en Bernina. En samler skriver, at den blev bygget hos Bernina i Schweiz. Et museum i Stockholm skriver, at deres maskine blev lavet i Huskvarna. Nogen aftale har vi ikke fundet.",
+      "sv": "Husqvarna klass 14 liknar en Bernina. En samlare skriver att den byggdes hos Bernina i Schweiz. Ett museum i Stockholm skriver att deras maskin tillverkades i Huskvarna. Något avtal har vi inte hittat.",
+      "en": "Husqvarna class 14 looks like a Bernina. A collector writes that it was built by Bernina in Switzerland. A museum in Stockholm writes that its machine was made in Huskvarna. We have found no agreement.",
+      "de": "Die Husqvarna Klasse 14 ähnelt einer Bernina. Ein Sammler schreibt, sie sei bei Bernina in der Schweiz gebaut worden. Ein Museum in Stockholm schreibt, seine Maschine stamme aus Huskvarna. Einen Vertrag haben wir nicht gefunden."
+     },
+     "kilder": [
+      "heltborg-husqvarna",
+      "tekniska-husqvarna-zigzag-1952"
+     ],
+     "slutt": 1954,
+     "usikker": true
+    },
+    {
+     "id": "ha1",
+     "tittel": {
+      "no": "Janome – Juki",
+      "da": "Janome – Juki",
+      "sv": "Janome – Juki",
+      "en": "Janome – Juki",
+      "de": "Janome – Juki"
+     },
+     "ar": "1947",
+     "aar": 1947,
+     "type": "patent",
+     "par": [
+      [
+       "janome",
+       "juki"
+      ]
+     ],
+     "tekst": {
+      "no": "Japanske firmaer fikk felles tegninger for den japanske klasse 15-maskinen, HA-1. Dermed passet delene om hverandre. Juki hadde sin HA-1 ferdig i 1947, og Janome forteller om de samme tegningene. Mange flere firmaer brukte dem.",
+      "da": "Japanske firmaer fik fælles tegninger til den japanske klasse 15-maskine, HA-1. Dermed passede delene til hinanden. Juki havde sin HA-1 færdig i 1947, og Janome fortæller om de samme tegninger. Mange flere firmaer brugte dem.",
+      "sv": "Japanska företag fick gemensamma ritningar för den japanska klass 15-maskinen, HA-1. Därmed passade delarna till varandra. Juki hade sin HA-1 klar 1947, och Janome berättar om samma ritningar. Många fler företag använde dem.",
+      "en": "Japanese firms got shared drawings for the Japanese class 15 machine, HA-1, so that parts were interchangeable. Juki had its HA-1 ready in 1947, and Janome describes the same drawings. Many more firms used them.",
+      "de": "Japanische Firmen erhielten gemeinsame Zeichnungen für die japanische Klasse-15-Maschine HA-1. So passten die Teile zueinander. Juki hatte seine HA-1 1947 fertig, und Janome berichtet von denselben Zeichnungen. Viele weitere Firmen nutzten sie."
+     },
+     "kilder": [
+      "janome-100-years",
+      "juki-historie"
+     ]
+    },
+    {
+     "id": "vesta-kohler",
+     "tittel": {
+      "no": "Vesta – Köhler",
+      "da": "Vesta – Köhler",
+      "sv": "Vesta – Köhler",
+      "en": "Vesta – Köhler",
+      "de": "Vesta – Köhler"
+     },
+     "ar": "1948",
+     "aar": 1948,
+     "type": "kjop",
+     "par": [
+      [
+       "vesta",
+       "kohler"
+      ]
+     ],
+     "tekst": {
+      "no": "Staten overtok Köhler i 1947. Året etter ble Köhler og firmaet bak Vesta slått sammen, 77 år etter at gründerne hadde begynt sammen.",
+      "da": "Staten overtog Köhler i 1947. Året efter blev Köhler og firmaet bag Vesta lagt sammen, 77 år efter at grundlæggerne var begyndt sammen.",
+      "sv": "Staten tog över Köhler 1947. Året därpå slogs Köhler och företaget bakom Vesta ihop, 77 år efter att grundarna hade börjat tillsammans.",
+      "en": "The state took over Köhler in 1947. The next year Köhler and the firm behind Vesta were merged, 77 years after the founders had started out together.",
+      "de": "Der Staat übernahm Köhler 1947. Im Jahr darauf wurden Köhler und die Firma hinter Vesta zusammengelegt, 77 Jahre nach dem gemeinsamen Anfang der Gründer."
+     },
+     "kilder": [
+      "wikipedia-altenburg"
+     ],
+     "inn": [
+      "kohler",
+      "vesta"
+     ]
+    },
+    {
+     "id": "oliva-bernina",
+     "tittel": {
+      "no": "Oliva – Bernina",
+      "da": "Oliva – Bernina",
+      "sv": "Oliva – Bernina",
+      "en": "Oliva – Bernina",
+      "de": "Oliva – Bernina"
+     },
+     "ar": "1948",
+     "aar": 1948,
+     "type": "bygd",
+     "par": [
+      [
+       "oliva",
+       "bernina"
+      ]
+     ],
+     "tekst": {
+      "no": "De første symaskinene fra Oliva i Portugal bygde på Berninas konstruksjon. Om det fantes en lisensavtale, vet vi ikke.",
+      "da": "De første symaskiner fra Oliva i Portugal byggede på Berninas konstruktion. Om der var en licensaftale, ved vi ikke.",
+      "sv": "De första symaskinerna från Oliva i Portugal byggde på Berninas konstruktion. Om det fanns ett licensavtal vet vi inte.",
+      "en": "The first sewing machines from Oliva in Portugal were based on Bernina’s design. We do not know whether there was a licence.",
+      "de": "Die ersten Nähmaschinen von Oliva in Portugal beruhten auf der Konstruktion von Bernina. Ob es einen Lizenzvertrag gab, wissen wir nicht."
+     },
+     "kilder": [
+      "tavares-oliva-2011"
+     ],
+     "usikker": true
+    },
+    {
+     "id": "rapida-singer",
+     "tittel": {
+      "no": "Singer – Rápida",
+      "da": "Singer – Rápida",
+      "sv": "Singer – Rápida",
+      "en": "Singer – Rápida",
+      "de": "Singer – Rápida"
+     },
+     "ar": "1949",
+     "aar": 1949,
+     "type": "bygd",
+     "par": [
+      [
+       "singer",
+       "rapida"
+      ]
+     ],
+     "tekst": {
+      "no": "Rápida i Barcelona laget symaskinen Hexagon for Singer.",
+      "da": "Rápida i Barcelona lavede symaskinen Hexagon for Singer.",
+      "sv": "Rápida i Barcelona tillverkade symaskinen Hexagon åt Singer.",
+      "en": "Rápida in Barcelona made the Hexagon sewing machine for Singer.",
+      "de": "Rápida in Barcelona baute die Nähmaschine Hexagon für Singer."
+     },
+     "kilder": [
+      "ismacs-singer-spania"
+     ]
+    },
+    {
+     "id": "juki-white",
+     "tittel": {
+      "no": "Juki – White",
+      "da": "Juki – White",
+      "sv": "Juki – White",
+      "en": "Juki – White",
+      "de": "Juki – White"
+     },
+     "ar": "1950–1969",
+     "aar": 1950,
+     "type": "bygd",
+     "par": [
+      [
+       "juki",
+       "white"
+      ]
+     ],
+     "tekst": {
+      "no": "White i Cleveland solgte i 1950- og 1960-årene en maskin som Juki i Japan hadde laget, under navnet White Rotary.",
+      "da": "White i Cleveland solgte i 1950'erne og 1960'erne en maskine, som Juki i Japan havde lavet, under navnet White Rotary.",
+      "sv": "White i Cleveland sålde på 1950- och 1960-talen en maskin som Juki i Japan hade tillverkat, under namnet White Rotary.",
+      "en": "In the 1950s and 1960s White in Cleveland sold a machine made by Juki in Japan under the name White Rotary.",
+      "de": "White in Cleveland verkaufte in den 1950er und 1960er Jahren eine von Juki in Japan gebaute Maschine unter dem Namen White Rotary."
+     },
+     "kilder": [
+      "wikipedia-white-en"
+     ],
+     "slutt": 1969
+    },
+    {
+     "id": "free-national",
+     "tittel": {
+      "no": "National – Free",
+      "da": "National – Free",
+      "sv": "National – Free",
+      "en": "National – Free",
+      "de": "National – Free"
+     },
+     "ar": "1953",
+     "aar": 1953,
+     "type": "kjop",
+     "par": [
+      [
+       "national",
+       "free"
+      ]
+     ],
+     "tekst": {
+      "no": "National kjøpte Free og fikk dermed også New Home. Sju år senere gikk New Home til Janome.",
+      "da": "National købte Free og fik dermed også New Home. Syv år senere gik New Home til Janome.",
+      "sv": "National köpte Free och fick därmed också New Home. Sju år senare gick New Home till Janome.",
+      "en": "National bought Free and so also got New Home. Seven years later New Home went to Janome.",
+      "de": "National kaufte Free und bekam damit auch New Home. Sieben Jahre später ging New Home an Janome."
+     },
+     "kilder": [
+      "fiddlebase-new-home"
+     ],
+     "inn": [
+      "free"
+     ]
+    },
+    {
+     "id": "singer-haidneu",
+     "tittel": {
+      "no": "Singer – Haid & Neu",
+      "da": "Singer – Haid & Neu",
+      "sv": "Singer – Haid & Neu",
+      "en": "Singer – Haid & Neu",
+      "de": "Singer – Haid & Neu"
+     },
+     "ar": "1954",
+     "aar": 1954,
+     "type": "kjop",
+     "par": [
+      [
+       "singer",
+       "haidneu"
+      ]
+     ],
+     "tekst": {
+      "no": "Singer hadde mistet Wittenberge og kjøpte i stedet Haid & Neu i Karlsruhe. Der ble det laget Singer-maskiner til 1982.",
+      "da": "Singer havde mistet Wittenberge og købte i stedet Haid & Neu i Karlsruhe. Der blev der lavet Singer-maskiner til 1982.",
+      "sv": "Singer hade förlorat Wittenberge och köpte i stället Haid & Neu i Karlsruhe. Där tillverkades Singermaskiner till 1982.",
+      "en": "Singer had lost Wittenberge and bought Haid & Neu in Karlsruhe instead. Singer machines were made there until 1982.",
+      "de": "Singer hatte Wittenberge verloren und kaufte stattdessen Haid & Neu in Karlsruhe. Dort wurden bis 1982 Singer-Maschinen gebaut."
+     },
+     "kilder": [
+      "ssi-karlsruhe"
+     ],
+     "inn": [
+      "haidneu"
+     ]
+    },
+    {
+     "id": "singer-pine",
+     "tittel": {
+      "no": "Singer – Pine, Utsunomiya",
+      "da": "Singer – Pine, Utsunomiya",
+      "sv": "Singer – Pine, Utsunomiya",
+      "en": "Singer – Pine, Utsunomiya",
+      "de": "Singer – Pine, Utsunomiya"
+     },
+     "ar": "1954",
+     "aar": 1954,
+     "type": "kjop",
+     "par": [
+      [
+       "singer",
+       "pine"
+      ]
+     ],
+     "tekst": {
+      "no": "Singer kjøpte halvparten av firmaet Pine i Utsunomiya i Japan. Det er ikke det samme Pine som ble til Janome. Fabrikken stengte i 2000.",
+      "da": "Singer købte halvdelen af firmaet Pine i Utsunomiya i Japan. Det er ikke det samme Pine, som blev til Janome. Fabrikken lukkede i 2000.",
+      "sv": "Singer köpte hälften av företaget Pine i Utsunomiya i Japan. Det är inte samma Pine som blev Janome. Fabriken stängde 2000.",
+      "en": "Singer bought half of the firm Pine in Utsunomiya, Japan. It is not the same Pine that became Janome. The factory closed in 2000.",
+      "de": "Singer kaufte die Hälfte der Firma Pine in Utsunomiya in Japan. Das ist nicht das Pine, aus dem Janome wurde. Das Werk schloss 2000."
+     },
+     "kilder": [
+      "wikipedia-singer-nikko-ja",
+      "ssi-utsunomiya"
+     ],
+     "slutt": 2000
+    },
+    {
+     "id": "singer-vigorelli",
+     "tittel": {
+      "no": "Singer – Vigorelli – Bernina",
+      "da": "Singer – Vigorelli – Bernina",
+      "sv": "Singer – Vigorelli – Bernina",
+      "en": "Singer – Vigorelli – Bernina",
+      "de": "Singer – Vigorelli – Bernina"
+     },
+     "ar": "1955–1963",
+     "aar": 1955,
+     "type": "patent",
+     "par": [
+      [
+       "singer",
+       "vigorelli"
+      ],
+      [
+       "vigorelli",
+       "bernina"
+      ]
+     ],
+     "tekst": {
+      "no": "I november 1955 lovet Singer og Vigorelli å ikke saksøke hverandre for zigzagpatentene. Så oppdaget Singer at Vigorelli alt hadde en avtale med Gegauf, firmaet bak Bernina.",
+      "da": "I november 1955 lovede Singer og Vigorelli ikke at sagsøge hinanden for zigzagpatenterne. Så opdagede Singer, at Vigorelli allerede havde en aftale med Gegauf, firmaet bag Bernina.",
+      "sv": "I november 1955 lovade Singer och Vigorelli att inte stämma varandra om sicksackpatenten. Sedan upptäckte Singer att Vigorelli redan hade ett avtal med Gegauf, företaget bakom Bernina.",
+      "en": "In November 1955 Singer and Vigorelli promised not to sue each other over the zigzag patents. Then Singer found that Vigorelli already had an agreement with Gegauf, the firm behind Bernina.",
+      "de": "Im November 1955 versprachen Singer und Vigorelli, einander nicht wegen der Zickzackpatente zu verklagen. Dann erfuhr Singer, dass Vigorelli schon ein Abkommen mit Gegauf hatte, der Firma hinter Bernina."
+     },
+     "kilder": [
+      "us-v-singer-1963"
+     ],
+     "slutt": 1963
+    },
+    {
+     "id": "veritas-navn",
+     "tittel": {
+      "no": "Clemens Müller – Veritas, Wittenberge",
+      "da": "Clemens Müller – Veritas, Wittenberge",
+      "sv": "Clemens Müller – Veritas, Wittenberge",
+      "en": "Clemens Müller – Veritas, Wittenberge",
+      "de": "Clemens Müller – Veritas, Wittenberge"
+     },
+     "ar": "1955",
+     "aar": 1955,
+     "type": "kjop",
+     "par": [
+      [
+       "clemens",
+       "veritas"
+      ]
+     ],
+     "tekst": {
+      "no": "Clemens Müller i Dresden hadde brukt navnet Veritas siden 1894. Fra 1955 sto det på symaskinene fra Wittenberge.",
+      "da": "Clemens Müller i Dresden havde brugt navnet Veritas siden 1894. Fra 1955 stod det på symaskinerne fra Wittenberge.",
+      "sv": "Clemens Müller i Dresden hade använt namnet Veritas sedan 1894. Från 1955 stod det på symaskinerna från Wittenberge.",
+      "en": "Clemens Müller in Dresden had used the name Veritas since 1894. From 1955 it was on the sewing machines from Wittenberge.",
+      "de": "Clemens Müller in Dresden hatte den Namen Veritas seit 1894 benutzt. Ab 1955 stand er auf den Nähmaschinen aus Wittenberge."
+     },
+     "kilder": [
+      "wikipedia-clemens-mueller",
+      "ssi-veritas"
+     ]
+    },
+    {
+     "id": "singer-bernina",
+     "tittel": {
+      "no": "Singer – Bernina",
+      "da": "Singer – Bernina",
+      "sv": "Singer – Bernina",
+      "en": "Singer – Bernina",
+      "de": "Singer – Bernina"
+     },
+     "ar": "1956–1963",
+     "aar": 1956,
+     "type": "patent",
+     "par": [
+      [
+       "singer",
+       "bernina"
+      ]
+     ],
+     "tekst": {
+      "no": "Singer gjorde avtale med Gegauf i april 1956 og kjøpte senere rettighetene til det amerikanske zigzagpatentet for 90 000 dollar. Så gikk Singer til sak mot dem som importerte japanske maskiner. I 1963 dømte høyesterett i USA mot Singer.",
+      "da": "Singer indgik en aftale med Gegauf i april 1956 og købte senere rettighederne til det amerikanske zigzagpatent for 90.000 dollar. Så lagde Singer sag an mod dem, der importerede japanske maskiner. I 1963 dømte højesteret i USA mod Singer.",
+      "sv": "Singer slöt avtal med Gegauf i april 1956 och köpte senare rättigheterna till det amerikanska sicksackpatentet för 90 000 dollar. Sedan stämde Singer dem som importerade japanska maskiner. 1963 dömde USA:s högsta domstol mot Singer.",
+      "en": "Singer made an agreement with Gegauf in April 1956 and later bought the rights to the American zigzag patent for 90,000 dollars. Then Singer sued importers of Japanese machines. In 1963 the US Supreme Court ruled against Singer.",
+      "de": "Singer schloss im April 1956 ein Abkommen mit Gegauf und kaufte später die Rechte am amerikanischen Zickzackpatent für 90.000 Dollar. Dann verklagte Singer Importeure japanischer Maschinen. 1963 entschied der Oberste Gerichtshof der USA gegen Singer."
+     },
+     "kilder": [
+      "us-v-singer-1963"
+     ],
+     "slutt": 1963
+    },
+    {
+     "id": "pfaff-gritzner",
+     "tittel": {
+      "no": "Pfaff – Gritzner",
+      "da": "Pfaff – Gritzner",
+      "sv": "Pfaff – Gritzner",
+      "en": "Pfaff – Gritzner",
+      "de": "Pfaff – Gritzner"
+     },
+     "ar": "1957",
+     "aar": 1957,
+     "type": "kjop",
+     "par": [
+      [
+       "pfaff",
+       "gritzner"
+      ]
+     ],
+     "tekst": {
+      "no": "Pfaff kjøpte det meste av Gritzner. Med på kjøpet fulgte Kayser, den gamle konkurrenten fra Pfaffs egen by.",
+      "da": "Pfaff købte det meste af Gritzner. Med i købet fulgte Kayser, den gamle konkurrent fra Pfaffs egen by.",
+      "sv": "Pfaff köpte det mesta av Gritzner. Med på köpet följde Kayser, den gamla konkurrenten från Pfaffs egen stad.",
+      "en": "Pfaff bought most of Gritzner. With it came Kayser, the old competitor from Pfaff’s own town.",
+      "de": "Pfaff kaufte die Mehrheit an Gritzner. Dazu gehörte Kayser, der alte Konkurrent aus Pfaffs eigener Stadt."
+     },
+     "kilder": [
+      "stadtlexikon-gritzner",
+      "wikipedia-pfaff-firma"
+     ],
+     "inn": [
+      "gritzner"
+     ]
+    },
+    {
+     "id": "anker-phoenix",
+     "tittel": {
+      "no": "Anker – Phoenix",
+      "da": "Anker – Phoenix",
+      "sv": "Anker – Phoenix",
+      "en": "Anker – Phoenix",
+      "de": "Anker – Phoenix"
+     },
+     "ar": "1958",
+     "aar": 1958,
+     "type": "kjop",
+     "par": [
+      [
+       "anker",
+       "phoenix"
+      ]
+     ],
+     "tekst": {
+      "no": "Anker kjøpte det meste av Phoenix i desember 1958. Ti år senere ble det slutt på symaskinene fra Phoenix.",
+      "da": "Anker købte det meste af Phoenix i december 1958. Ti år senere var det slut med symaskinerne fra Phoenix.",
+      "sv": "Anker köpte det mesta av Phoenix i december 1958. Tio år senare upphörde symaskinerna från Phoenix.",
+      "en": "Anker bought most of Phoenix in December 1958. Ten years later sewing machine production at Phoenix ended.",
+      "de": "Anker kaufte im Dezember 1958 die Mehrheit an Phoenix. Zehn Jahre später endete der Nähmaschinenbau bei Phoenix."
+     },
+     "kilder": [
+      "wikipedia-phoenix"
+     ],
+     "inn": [
+      "phoenix"
+     ]
+    },
+    {
+     "id": "necchi-bagat",
+     "tittel": {
+      "no": "Necchi – Bagat",
+      "da": "Necchi – Bagat",
+      "sv": "Necchi – Bagat",
+      "en": "Necchi – Bagat",
+      "de": "Necchi – Bagat"
+     },
+     "ar": "1958",
+     "aar": 1958,
+     "type": "patent",
+     "par": [
+      [
+       "necchi",
+       "bagat"
+      ]
+     ],
+     "tekst": {
+      "no": "Bagat i Zadar begynte å lage symaskiner i serie med lisens fra Necchi. I 1969 var over 100 000 laget.",
+      "da": "Bagat i Zadar begyndte at lave symaskiner i serie med licens fra Necchi. I 1969 var over 100.000 lavet.",
+      "sv": "Bagat i Zadar började serietillverka symaskiner med licens från Necchi. 1969 hade över 100 000 tillverkats.",
+      "en": "Bagat in Zadar began making sewing machines in series under licence from Necchi. By 1969 more than 100,000 had been made.",
+      "de": "Bagat in Zadar begann mit der Serienfertigung in Lizenz von Necchi. Bis 1969 waren über 100.000 Maschinen gebaut."
+     },
+     "kilder": [
+      "tportal-bagat-2010"
+     ]
+    },
+    {
+     "id": "janome-newhome",
+     "tittel": {
+      "no": "Janome – New Home",
+      "da": "Janome – New Home",
+      "sv": "Janome – New Home",
+      "en": "Janome – New Home",
+      "de": "Janome – New Home"
+     },
+     "ar": "1960",
+     "aar": 1960,
+     "type": "kjop",
+     "par": [
+      [
+       "janome",
+       "newhome"
+      ]
+     ],
+     "tekst": {
+      "no": "Janome i Tokyo kjøpte New Home, som hadde røtter tilbake til 1860. Et japansk firma eide nå et av de gamle amerikanske merkene.",
+      "da": "Janome i Tokyo købte New Home, som havde rødder tilbage til 1860. Et japansk firma ejede nu et af de gamle amerikanske mærker.",
+      "sv": "Janome i Tokyo köpte New Home, som hade rötter tillbaka till 1860. Ett japanskt företag ägde nu ett av de gamla amerikanska märkena.",
+      "en": "Janome in Tokyo bought New Home, whose roots went back to 1860. A Japanese firm now owned one of the old American brands.",
+      "de": "Janome in Tokio kaufte New Home, dessen Wurzeln bis 1860 zurückreichten. Eine japanische Firma besaß nun eine der alten amerikanischen Marken."
+     },
+     "kilder": [
+      "janome-historie",
+      "wikipedia-janome"
+     ],
+     "inn": [
+      "newhome"
+     ]
+    },
+    {
+     "id": "oliva-anker",
+     "tittel": {
+      "no": "Anker – Oliva",
+      "da": "Anker – Oliva",
+      "sv": "Anker – Oliva",
+      "en": "Anker – Oliva",
+      "de": "Anker – Oliva"
+     },
+     "ar": "1972",
+     "aar": 1972,
+     "type": "bygd",
+     "par": [
+      [
+       "anker",
+       "oliva"
+      ]
+     ],
+     "tekst": {
+      "no": "De siste symaskinmodellene til Oliva i Portugal kom fra Anker i Tyskland. Oliva laget symaskiner til 1972. Når samarbeidet begynte, vet vi ikke.",
+      "da": "De sidste symaskinemodeller hos Oliva i Portugal kom fra Anker i Tyskland. Oliva lavede symaskiner til 1972. Hvornår samarbejdet begyndte, ved vi ikke.",
+      "sv": "De sista symaskinsmodellerna hos Oliva i Portugal kom från Anker i Tyskland. Oliva tillverkade symaskiner till 1972. När samarbetet började vet vi inte.",
+      "en": "The last sewing machine models at Oliva in Portugal came from Anker in Germany. Oliva made sewing machines until 1972. We do not know when the cooperation began.",
+      "de": "Die letzten Nähmaschinenmodelle von Oliva in Portugal kamen von Anker in Deutschland. Oliva baute bis 1972 Nähmaschinen. Wann die Zusammenarbeit begann, wissen wir nicht."
+     },
+     "kilder": [
+      "tavares-oliva-2011"
+     ],
+     "usikker": true
+    },
+    {
+     "id": "brother-jones",
+     "tittel": {
+      "no": "Brother – Jones",
+      "da": "Brother – Jones",
+      "sv": "Brother – Jones",
+      "en": "Brother – Jones",
+      "de": "Brother – Jones"
+     },
+     "ar": "1968",
+     "aar": 1968,
+     "type": "kjop",
+     "par": [
+      [
+       "brother",
+       "jones"
+      ]
+     ],
+     "tekst": {
+      "no": "Brother kjøpte Jones i England, som hadde laget symaskiner siden rundt 1860.",
+      "da": "Brother købte Jones i England, som havde lavet symaskiner siden omkring 1860.",
+      "sv": "Brother köpte Jones i England, som hade tillverkat symaskiner sedan omkring 1860.",
+      "en": "Brother bought Jones in England, which had made sewing machines since around 1860.",
+      "de": "Brother kaufte Jones in England, das seit etwa 1860 Nähmaschinen gebaut hatte."
+     },
+     "kilder": [
+      "wikipedia-jones",
+      "collectionswa-jones"
+     ],
+     "inn": [
+      "jones"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "idag",
+   "tittel": {
+    "no": "1970 til i dag: Konkurrentene får samme eier",
+    "da": "1970 til i dag: Konkurrenterne får samme ejer",
+    "sv": "1970 till i dag: Konkurrenterna får samma ägare",
+    "en": "1970 to today: Competitors under one owner",
+    "de": "1970 bis heute: Konkurrenten unter einem Dach"
+   },
+   "avsnitt": [
+    {
+     "id": "husqvarna-meister",
+     "tittel": {
+      "no": "Husqvarna – Meister",
+      "da": "Husqvarna – Meister",
+      "sv": "Husqvarna – Meister",
+      "en": "Husqvarna – Meister",
+      "de": "Husqvarna – Meister"
+     },
+     "ar": "1970–1979",
+     "aar": 1979,
+     "type": "kjop",
+     "par": [
+      [
+       "husqvarna",
+       "meister"
+      ]
+     ],
+     "tekst": {
+      "no": "Produksjonen hos Meister i Schweinfurt tok slutt i 1970-årene, og Husqvarna overtok. Det nøyaktige året kjenner vi ikke.",
+      "da": "Produktionen hos Meister i Schweinfurt sluttede i 1970'erne, og Husqvarna overtog. Det præcise år kender vi ikke.",
+      "sv": "Tillverkningen hos Meister i Schweinfurt upphörde på 1970-talet, och Husqvarna tog över. Det exakta året känner vi inte till.",
+      "en": "Production at Meister in Schweinfurt ended in the 1970s, and Husqvarna took over. We do not know the exact year.",
+      "de": "Die Fertigung bei Meister in Schweinfurt endete in den 1970er Jahren, und Husqvarna übernahm. Das genaue Jahr kennen wir nicht."
+     },
+     "kilder": [
+      "nmv-meister"
+     ],
+     "usikker": true,
+     "inn": [
+      "meister"
+     ]
+    },
+    {
+     "id": "electrolux-husqvarna",
+     "tittel": {
+      "no": "Electrolux – Husqvarna",
+      "da": "Electrolux – Husqvarna",
+      "sv": "Electrolux – Husqvarna",
+      "en": "Electrolux – Husqvarna",
+      "de": "Electrolux – Husqvarna"
+     },
+     "ar": "1977–1997",
+     "aar": 1977,
+     "type": "kjop",
+     "par": [
+      [
+       "electrolux",
+       "husqvarna"
+      ]
+     ],
+     "tekst": {
+      "no": "Electrolux kjøpte Husqvarna i 1977 eller 1978. Symaskindelen ble solgt igjen i 1997.",
+      "da": "Electrolux købte Husqvarna i 1977 eller 1978. Symaskinedelen blev solgt igen i 1997.",
+      "sv": "Electrolux köpte Husqvarna 1977 eller 1978. Symaskinsdelen såldes vidare 1997.",
+      "en": "Electrolux bought Husqvarna in 1977 or 1978. The sewing machine division was sold again in 1997.",
+      "de": "Electrolux kaufte Husqvarna 1977 oder 1978. Die Nähmaschinensparte wurde 1997 wieder verkauft."
+     },
+     "kilder": [
+      "fiddlebase-husqvarna",
+      "wikipedia-husqvarna-sv"
+     ],
+     "slutt": 1997
+    },
+    {
+     "id": "electrolux-white",
+     "tittel": {
+      "no": "Electrolux – White",
+      "da": "Electrolux – White",
+      "sv": "Electrolux – White",
+      "en": "Electrolux – White",
+      "de": "Electrolux – White"
+     },
+     "ar": "1986–1997",
+     "aar": 1986,
+     "type": "kjop",
+     "par": [
+      [
+       "electrolux",
+       "white"
+      ]
+     ],
+     "tekst": {
+      "no": "White Consolidated i Cleveland gikk inn i Electrolux. Dermed hadde White og Husqvarna samme eier til Electrolux solgte symaskinene i 1997.",
+      "da": "White Consolidated i Cleveland gik ind i Electrolux. Dermed havde White og Husqvarna samme ejer, indtil Electrolux solgte symaskinerne i 1997.",
+      "sv": "White Consolidated i Cleveland gick upp i Electrolux. Därmed hade White och Husqvarna samma ägare tills Electrolux sålde symaskinerna 1997.",
+      "en": "White Consolidated in Cleveland became part of Electrolux. White and Husqvarna then had the same owner until Electrolux sold its sewing business in 1997.",
+      "de": "White Consolidated in Cleveland ging in Electrolux auf. Damit hatten White und Husqvarna denselben Eigentümer, bis Electrolux die Nähmaschinen 1997 verkaufte."
+     },
+     "kilder": [
+      "case-white-cleveland"
+     ],
+     "slutt": 1997,
+     "inn": [
+      "white"
+     ]
+    },
+    {
+     "id": "koch-duerkopp-1990",
+     "tittel": {
+      "no": "Kochs Adler – Dürkopp",
+      "da": "Kochs Adler – Dürkopp",
+      "sv": "Kochs Adler – Dürkopp",
+      "en": "Kochs Adler – Dürkopp",
+      "de": "Kochs Adler – Dürkopp"
+     },
+     "ar": "1990",
+     "aar": 1990,
+     "type": "kjop",
+     "par": [
+      [
+       "koch",
+       "duerkopp"
+      ]
+     ],
+     "tekst": {
+      "no": "Kochs Adler og Dürkopp ble til Dürkopp Adler. De to hadde konkurrert i Bielefeld siden 1867.",
+      "da": "Kochs Adler og Dürkopp blev til Dürkopp Adler. De to havde konkurreret i Bielefeld siden 1867.",
+      "sv": "Kochs Adler och Dürkopp blev Dürkopp Adler. De två hade konkurrerat i Bielefeld sedan 1867.",
+      "en": "Kochs Adler and Dürkopp became Dürkopp Adler. The two had been competitors in Bielefeld since 1867.",
+      "de": "Aus Kochs Adler und Dürkopp wurde Dürkopp Adler. Die beiden waren in Bielefeld seit 1867 Konkurrenten gewesen."
+     },
+     "kilder": [
+      "wikipedia-duerkopp-adler",
+      "duerkopp-adler-historie"
+     ],
+     "inn": [
+      "koch"
+     ]
+    },
+    {
+     "id": "duerkopp-minerva",
+     "tittel": {
+      "no": "Dürkopp – Minerva",
+      "da": "Dürkopp – Minerva",
+      "sv": "Dürkopp – Minerva",
+      "en": "Dürkopp – Minerva",
+      "de": "Dürkopp – Minerva"
+     },
+     "ar": "1997",
+     "aar": 1997,
+     "type": "kjop",
+     "par": [
+      [
+       "duerkopp",
+       "minerva"
+      ]
+     ],
+     "tekst": {
+      "no": "Minerva i Boskovice i Tsjekkia ble en del av Dürkopp Adler. Da laget Minerva bare symaskiner for industrien.",
+      "da": "Minerva i Boskovice i Tjekkiet blev en del af Dürkopp Adler. Da lavede Minerva kun symaskiner til industrien.",
+      "sv": "Minerva i Boskovice i Tjeckien blev en del av Dürkopp Adler. Då tillverkade Minerva bara symaskiner för industrin.",
+      "en": "Minerva in Boskovice in the Czech Republic became part of Dürkopp Adler. By then Minerva made only industrial sewing machines.",
+      "de": "Minerva in Boskovice in Tschechien wurde Teil von Dürkopp Adler. Damals baute Minerva nur noch Industrienähmaschinen."
+     },
+     "kilder": [
+      "duerkopp-adler-historie"
+     ],
+     "inn": [
+      "minerva"
+     ]
+    },
+    {
+     "id": "husqvarna-pfaff",
+     "tittel": {
+      "no": "Husqvarna – Pfaff",
+      "da": "Husqvarna – Pfaff",
+      "sv": "Husqvarna – Pfaff",
+      "en": "Husqvarna – Pfaff",
+      "de": "Husqvarna – Pfaff"
+     },
+     "ar": "2000",
+     "aar": 2000,
+     "type": "kjop",
+     "par": [
+      [
+       "husqvarna",
+       "pfaff"
+      ]
+     ],
+     "tekst": {
+      "no": "Etter at Pfaff gikk konkurs, kjøpte Husqvarna Viking avdelingen for maskiner til hjemmet. Industrimaskinene gikk en annen vei.",
+      "da": "Efter at Pfaff gik konkurs, købte Husqvarna Viking afdelingen for maskiner til hjemmet. Industrimaskinerne gik en anden vej.",
+      "sv": "Efter att Pfaff gick i konkurs köpte Husqvarna Viking avdelningen för hemmaskiner. Industrimaskinerna gick en annan väg.",
+      "en": "After Pfaff went bankrupt, Husqvarna Viking bought its division for home machines. The industrial machines went another way.",
+      "de": "Nach der Insolvenz von Pfaff kaufte Husqvarna Viking die Sparte für Haushaltsmaschinen. Die Industriemaschinen gingen einen anderen Weg."
+     },
+     "kilder": [
+      "stadtlexikon-gritzner",
+      "pfaff-quartier-historie"
+     ],
+     "inn": [
+      "pfaff"
+     ]
+    },
+    {
+     "id": "shanggong-duerkopp",
+     "tittel": {
+      "no": "ShangGong – Dürkopp",
+      "da": "ShangGong – Dürkopp",
+      "sv": "ShangGong – Dürkopp",
+      "en": "ShangGong – Dürkopp",
+      "de": "ShangGong – Dürkopp"
+     },
+     "ar": "2005",
+     "aar": 2005,
+     "type": "kjop",
+     "par": [
+      [
+       "shanggong",
+       "duerkopp"
+      ]
+     ],
+     "tekst": {
+      "no": "Det kinesiske konsernet ShangGong kjøpte det meste av Dürkopp Adler.",
+      "da": "Den kinesiske koncern ShangGong købte det meste af Dürkopp Adler.",
+      "sv": "Den kinesiska koncernen ShangGong köpte det mesta av Dürkopp Adler.",
+      "en": "The Chinese group ShangGong bought most of Dürkopp Adler.",
+      "de": "Der chinesische Konzern ShangGong kaufte die Mehrheit an Dürkopp Adler."
+     },
+     "kilder": [
+      "wikipedia-duerkopp-adler",
+      "duerkopp-adler-historie"
+     ],
+     "inn": [
+      "duerkopp"
+     ]
+    },
+    {
+     "id": "svp",
+     "tittel": {
+      "no": "SVP Worldwide – Singer – Husqvarna – Pfaff",
+      "da": "SVP Worldwide – Singer – Husqvarna – Pfaff",
+      "sv": "SVP Worldwide – Singer – Husqvarna – Pfaff",
+      "en": "SVP Worldwide – Singer – Husqvarna – Pfaff",
+      "de": "SVP Worldwide – Singer – Husqvarna – Pfaff"
+     },
+     "ar": "2006",
+     "aar": 2006,
+     "type": "kjop",
+     "par": [
+      [
+       "svp",
+       "singer"
+      ],
+      [
+       "svp",
+       "husqvarna"
+      ],
+      [
+       "svp",
+       "pfaff"
+      ]
+     ],
+     "tekst": {
+      "no": "Singer, Husqvarna Viking og Pfaff ble samlet i SVP Worldwide. Navnet er forbokstavene til Singer, Viking og Pfaff.",
+      "da": "Singer, Husqvarna Viking og Pfaff blev samlet i SVP Worldwide. Navnet er forbogstaverne til Singer, Viking og Pfaff.",
+      "sv": "Singer, Husqvarna Viking och Pfaff samlades i SVP Worldwide. Namnet är begynnelsebokstäverna i Singer, Viking och Pfaff.",
+      "en": "Singer, Husqvarna Viking and Pfaff were brought together in SVP Worldwide. The name is the initials of Singer, Viking and Pfaff.",
+      "de": "Singer, Husqvarna Viking und Pfaff wurden in SVP Worldwide vereint. Der Name besteht aus den Anfangsbuchstaben von Singer, Viking und Pfaff."
+     },
+     "kilder": [
+      "wikipedia-vsm-group"
+     ],
+     "inn": [
+      "singer",
+      "husqvarna"
+     ]
+    },
+    {
+     "id": "janome-elna",
+     "tittel": {
+      "no": "Janome – Elna",
+      "da": "Janome – Elna",
+      "sv": "Janome – Elna",
+      "en": "Janome – Elna",
+      "de": "Janome – Elna"
+     },
+     "ar": "2006",
+     "aar": 2006,
+     "type": "kjop",
+     "par": [
+      [
+       "janome",
+       "elna"
+      ]
+     ],
+     "tekst": {
+      "no": "Janome kjøpte Elna. Tavaro, som hadde laget Elna i Genève, gikk konkurs i 1995.",
+      "da": "Janome købte Elna. Tavaro, som havde lavet Elna i Genève, gik konkurs i 1995.",
+      "sv": "Janome köpte Elna. Tavaro, som hade tillverkat Elna i Genève, gick i konkurs 1995.",
+      "en": "Janome bought Elna. Tavaro, which had made Elna in Geneva, went bankrupt in 1995.",
+      "de": "Janome kaufte Elna. Tavaro, das Elna in Genf gebaut hatte, ging 1995 in Konkurs."
+     },
+     "kilder": [
+      "wikipedia-janome-ja",
+      "wikipedia-elna-de"
+     ],
+     "inn": [
+      "elna"
+     ]
+    },
+    {
+     "id": "shanggong-pfaff",
+     "tittel": {
+      "no": "ShangGong – Pfaff",
+      "da": "ShangGong – Pfaff",
+      "sv": "ShangGong – Pfaff",
+      "en": "ShangGong – Pfaff",
+      "de": "ShangGong – Pfaff"
+     },
+     "ar": "2015",
+     "aar": 2015,
+     "type": "kjop",
+     "par": [
+      [
+       "shanggong",
+       "pfaff"
+      ]
+     ],
+     "tekst": {
+      "no": "ShangGong samlet Dürkopp Adler og Pfaffs industrimaskiner i én gruppe. Navnet Pfaff har derfor to eiere i dag: én for hjemmet og én for industrien.",
+      "da": "ShangGong samlede Dürkopp Adler og Pfaffs industrimaskiner i én gruppe. Navnet Pfaff har derfor to ejere i dag: én for hjemmet og én for industrien.",
+      "sv": "ShangGong samlade Dürkopp Adler och Pfaffs industrimaskiner i en grupp. Namnet Pfaff har därför två ägare i dag: en för hemmet och en för industrin.",
+      "en": "ShangGong brought Dürkopp Adler and Pfaff’s industrial machines together in one group. The Pfaff name therefore has two owners today: one for the home and one for industry.",
+      "de": "ShangGong fasste Dürkopp Adler und Pfaffs Industriemaschinen in einer Gruppe zusammen. Der Name Pfaff hat daher heute zwei Eigentümer: einen für den Haushalt und einen für die Industrie."
+     },
+     "kilder": [
+      "duerkopp-adler-historie"
+     ]
+    }
+   ]
+  }
+ ]
+}

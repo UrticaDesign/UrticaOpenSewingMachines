@@ -1,5 +1,14 @@
 # Endringslogg
 
+## 0.25.0 – 2026-12-28
+
+- Ny side: Nettverket mellom produsentene, med avtaler og eierskifter år for år og alle produsentene side om side.
+
+## 0.24.0 – 2026-12-28
+
+- Ny side: Symaskinfabrikker gjennom tiden, et kart der du velger år eller spiller av fra 1830 til 2020.
+- Ny side: Etter kjøpet: verksted og service.
+
 ## 0.23.0 – 2026-12-28
 
 - Ny side: De store merkene side om side. Du velger selv hvilke merker du vil sammenligne.

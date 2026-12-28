@@ -94,6 +94,12 @@ class Data(unittest.TestCase):
         ider = [y["id"] for x in s["deler"] for y in x["avsnitt"]]
         self.assertEqual(len(ider), len(set(ider)))
 
+    def test_nettverket_varsler_om_ukjent_firma_og_feil_aar(self):
+        self.assertEqual([], usm.kontroller_nettverk(self.d["nettverk"], {k["id"]: k for k in self.d["kilder"]}))
+        next(y for x in self.d["nettverk"]["deler"] for y in x["avsnitt"] if "par" in y)["par"] = [["singer", "finnes-ikke"]]
+        self.d["nettverk"]["produsenter"][0]["sy"] = [1900, 1800]
+        self.assertEqual(2, len(usm.kontroller_nettverk(self.d["nettverk"], {k["id"]: k for k in self.d["kilder"]})))
+
     def test_arbeidstid_er_pris_delt_paa_lonn(self):
         rad = next(y["maal"]["rader"][0] for x in self.d["arbeidstid"]["deler"] for y in x["avsnitt"] if "maal" in y)
         rad["antall"] += 1
@@ -125,6 +131,15 @@ class Data(unittest.TestCase):
         self.assertEqual([y for x in ut["sommer"]["grupper"] for y in x["sommer"]] + [y for x in ut["tilbehor"]["deler"] for y in x["avsnitt"]], [])
         self.d["sommer"]["grupper"][0]["sommer"][0]["figur"] = '<svg xmlns="http://www.w3.org/2000/svg"><script/></svg>'
         self.assertTrue(any("ikke er tillatt" in x for x in usm.kontroller(self.d)))
+
+    def test_fabrikkene_har_kilde_for_hvert_aar(self):
+        kilder = {k["id"] for k in self.d["kilder"]}
+        self.assertEqual(usm.kontroller_fabrikker(self.d, kilder), [])
+        ukontrollert(self.d["kilder"])
+        self.assertEqual(usm.bare_godkjent(self.d)["fabrikker"], [])
+        self.d["fabrikker"][0]["fra"]["kilder"] = ["finnes-ikke"]
+        self.d["fabrikker"][1]["fra"]["aar"] = "1845"
+        self.assertEqual(len(usm.kontroller_fabrikker(self.d, kilder)), 2)
 
     def test_tidslinjen_lenker_til_steder_som_finnes(self):
         self.assertEqual(usm.kontroller_tidslinje(self.d), [])
