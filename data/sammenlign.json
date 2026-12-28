@@ -1,0 +1,1862 @@
+{
+ "tittel": {
+  "no": "De store merkene side om side",
+  "da": "De store mærker side om side",
+  "sv": "De stora märkena sida vid sida",
+  "en": "The big brands side by side",
+  "de": "Die großen Marken im Vergleich"
+ },
+ "ingress": {
+  "no": "Her kan du sammenligne ni kjente symaskinmerker: hvor de kom fra, hva de kunne, hvor store de var, og hva som skjedde med dem.",
+  "da": "Her kan du sammenligne ni kendte symaskinemærker: hvor de kom fra, hvad de kunne, hvor store de var, og hvad der skete med dem.",
+  "sv": "Här kan du jämföra nio kända symaskinsmärken: var de kom ifrån, vad de kunde, hur stora de var och vad som hände med dem.",
+  "en": "Here you can compare nine well-known sewing machine brands: where they came from, what they could do, how big they were and what became of them.",
+  "de": "Hier kannst du neun bekannte Nähmaschinenmarken vergleichen: woher sie kamen, was sie konnten, wie groß sie waren und was aus ihnen wurde."
+ },
+ "forbehold": {
+  "no": "Merkene står i alfabetisk rekkefølge, ikke etter hvor gode de er. «Mangler» betyr at vi ikke har et kontrollert svar, ikke at svaret er nei.",
+  "da": "Mærkerne står i alfabetisk rækkefølge, ikke efter hvor gode de er. «Mangler» betyder, at vi ikke har et kontrolleret svar, ikke at svaret er nej.",
+  "sv": "Märkena står i alfabetisk ordning, inte efter hur bra de är. ”Saknas” betyder att vi inte har ett kontrollerat svar, inte att svaret är nej.",
+  "en": "The brands are listed alphabetically, not by how good they are. “Missing” means we have no checked answer, not that the answer is no.",
+  "de": "Die Marken stehen alphabetisch, nicht nach Qualität. „Fehlt“ heißt, dass wir keine geprüfte Antwort haben, nicht dass die Antwort Nein ist."
+ },
+ "merker": [
+  "Bernina",
+  "Brother",
+  "Elna",
+  "Husqvarna",
+  "Janome",
+  "Juki",
+  "Necchi",
+  "Pfaff",
+  "Singer"
+ ],
+ "deler": [
+  {
+   "id": "kort",
+   "tittel": {
+    "no": "Kort fortalt",
+    "da": "Kort fortalt",
+    "sv": "Kort sagt",
+    "en": "In short",
+    "de": "Kurz gesagt"
+   },
+   "avsnitt": [
+    {
+     "id": "storst",
+     "tittel": {
+      "no": "Hvem var størst?",
+      "da": "Hvem var størst?",
+      "sv": "Vem var störst?",
+      "en": "Who was biggest?",
+      "de": "Wer war am größten?"
+     },
+     "tekst": {
+      "no": "I 1913 sendte Singers fabrikk i Clydebank alene ut over 1,3 millioner maskiner. Vi har ikke funnet tilsvarende tall for noe annet merke her fra den tiden. I 1957 laget fabrikkene i Japan til sammen flere symaskiner enn Singer.",
+      "da": "I 1913 sendte Singers fabrik i Clydebank alene over 1,3 millioner maskiner ud. Vi har ikke fundet tilsvarende tal for noget andet mærke her fra den tid. I 1957 lavede fabrikkerne i Japan tilsammen flere symaskiner end Singer.",
+      "sv": "År 1913 skickade Singers fabrik i Clydebank ensam ut över 1,3 miljoner maskiner. Vi har inte hittat motsvarande siffror för något annat märke här från den tiden. År 1957 tillverkade fabrikerna i Japan tillsammans fler symaskiner än Singer.",
+      "en": "In 1913 Singer’s Clydebank factory alone sent out over 1.3 million machines. We have found no comparable figure for any other brand here from that time. In 1957 the factories in Japan together made more sewing machines than Singer.",
+      "de": "1913 lieferte allein Singers Fabrik in Clydebank über 1,3 Millionen Maschinen aus. Für keine andere Marke hier haben wir vergleichbare Zahlen aus dieser Zeit gefunden. 1957 stellten die Fabriken in Japan zusammen mehr Nähmaschinen her als Singer."
+     },
+     "kilder": [
+      "wdc-singer-fabrikken",
+      "takeuchi-export"
+     ]
+    },
+    {
+     "id": "usa",
+     "tittel": {
+      "no": "Singer mistet halve markedet i USA",
+      "da": "Singer mistede halvdelen af markedet i USA",
+      "sv": "Singer förlorade halva marknaden i USA",
+      "en": "Singer lost half its US market",
+      "de": "Singer verlor in den USA den halben Markt"
+     },
+     "tekst": {
+      "no": "Rundt 1948 solgte Singer omtrent to av tre symaskiner i USA. I 1958 var det én av tre. Resten var for en stor del laget i andre land.",
+      "da": "Omkring 1948 solgte Singer cirka to ud af tre symaskiner i USA. I 1958 var det én ud af tre. Resten var for en stor del lavet i andre lande.",
+      "sv": "Omkring 1948 sålde Singer ungefär två av tre symaskiner i USA. År 1958 var det en av tre. Resten var till stor del tillverkade i andra länder.",
+      "en": "Around 1948 Singer sold about two out of three sewing machines in the USA. By 1958 it was one in three. Many of the rest were made in other countries.",
+      "de": "Um 1948 verkaufte Singer etwa zwei von drei Nähmaschinen in den USA. 1958 war es eine von drei. Der Rest kam zu einem großen Teil aus anderen Ländern."
+     },
+     "kilder": [
+      "time-sew-and-reap-1958"
+     ]
+    },
+    {
+     "id": "bakgrunn",
+     "tittel": {
+      "no": "Mange begynte med noe annet",
+      "da": "Mange begyndte med noget andet",
+      "sv": "Många började med något annat",
+      "en": "Many began with something else",
+      "de": "Viele begannen mit etwas anderem"
+     },
+     "tekst": {
+      "no": "Husqvarna og Juki kom fra våpenfabrikker, og Tavaro bak Elna ble startet for å lage tennrør til granater. Necchi vokste ut av familiens støperi.",
+      "da": "Husqvarna og Juki kom fra våbenfabrikker, og Tavaro bag Elna blev startet for at lave brandrør til granater. Necchi voksede ud af familiens støberi.",
+      "sv": "Husqvarna och Juki kom från vapenfabriker, och Tavaro bakom Elna startades för att tillverka tändrör till granater. Necchi växte fram ur familjens gjuteri.",
+      "en": "Husqvarna and Juki came out of arms factories, and Tavaro, the firm behind Elna, was started to make fuzes for shells. Necchi grew out of the family foundry.",
+      "de": "Husqvarna und Juki gingen aus Waffenfabriken hervor, und Tavaro, die Firma hinter Elna, entstand zur Herstellung von Zündern für Granaten. Necchi wuchs aus der Gießerei der Familie."
+     },
+     "kilder": [
+      "wikipedia-husqvarna-sv",
+      "wikipedia-juki",
+      "hls-tavaro",
+      "treccani-necchi"
+     ]
+    },
+    {
+     "id": "best",
+     "tittel": {
+      "no": "Hvilket merke var best?",
+      "da": "Hvilket mærke var bedst?",
+      "sv": "Vilket märke var bäst?",
+      "en": "Which brand was best?",
+      "de": "Welche Marke war die beste?"
+     },
+     "tekst": {
+      "no": "Det finnes ikke ett svar. I de norske testene var ulike merker gode til ulike ting. I 1971 klarte Elna 31 og Husqvarna 5220 langtidsprøven best. I 1972 var det Elna Supermatic, mens Pfaff 1222 hadde størst kraft i nålen. Bladet advarte mot å legge sammen karakterene.",
+      "da": "Der findes ikke ét svar. I de norske test var forskellige mærker gode til forskellige ting. I 1971 klarede Elna 31 og Husqvarna 5220 langtidsprøven bedst. I 1972 var det Elna Supermatic, mens Pfaff 1222 havde størst kraft i nålen. Bladet advarede mod at lægge karaktererne sammen.",
+      "sv": "Det finns inget enkelt svar. I de norska testerna var olika märken bra på olika saker. År 1971 klarade Elna 31 och Husqvarna 5220 långtidsprovet bäst. År 1972 var det Elna Supermatic, medan Pfaff 1222 hade störst kraft i nålen. Tidningen varnade för att lägga ihop betygen.",
+      "en": "There is no single answer. In the Norwegian tests, different brands were good at different things. In 1971 the Elna 31 and Husqvarna 5220 did best in the long-term test. In 1972 it was the Elna Supermatic, while the Pfaff 1222 had the strongest needle force. The magazine warned against adding up the grades.",
+      "de": "Eine einzige Antwort gibt es nicht. In den norwegischen Tests waren verschiedene Marken in verschiedenen Dingen gut. 1971 schnitten Elna 31 und Husqvarna 5220 im Dauertest am besten ab. 1972 war es die Elna Supermatic, während die Pfaff 1222 die größte Nadelkraft hatte. Die Zeitschrift warnte davor, die Noten zusammenzuzählen."
+     },
+     "kilder": [
+      "forbrukerrapporten-1971-8",
+      "forbrukerrapporten-1972-7"
+     ]
+    },
+    {
+     "id": "pris-usa",
+     "tittel": {
+      "no": "Necchi kostet mer enn Singer i USA",
+      "da": "Necchi kostede mere end Singer i USA",
+      "sv": "Necchi kostade mer än Singer i USA",
+      "en": "Necchi cost more than Singer in the USA",
+      "de": "Necchi war in den USA teurer als Singer"
+     },
+     "tekst": {
+      "no": "I 1952 kostet en Necchi 25 til 60 dollar mer enn en Singer. Til gjengjeld kunne den lage knapphull uten ekstra utstyr.",
+      "da": "I 1952 kostede en Necchi 25 til 60 dollar mere end en Singer. Til gengæld kunne den lave knaphuller uden ekstra udstyr.",
+      "sv": "År 1952 kostade en Necchi 25 till 60 dollar mer än en Singer. I gengäld kunde den sy knapphål utan extra tillbehör.",
+      "en": "In 1952 a Necchi cost 25 to 60 dollars more than a Singer. In return it could make buttonholes without extra attachments.",
+      "de": "1952 kostete eine Necchi 25 bis 60 Dollar mehr als eine Singer. Dafür konnte sie Knopflöcher ohne Zusatzgerät nähen."
+     },
+     "kilder": [
+      "time-necchi-1952"
+     ]
+    },
+    {
+     "id": "idag",
+     "tittel": {
+      "no": "Tre gamle konkurrenter har samme eier",
+      "da": "Tre gamle konkurrenter har samme ejer",
+      "sv": "Tre gamla konkurrenter har samma ägare",
+      "en": "Three old rivals share one owner",
+      "de": "Drei alte Konkurrenten haben denselben Eigentümer"
+     },
+     "tekst": {
+      "no": "Singer, Husqvarna Viking og Pfaff hører i dag til SVP Worldwide. Investeringsselskapet Platinum Equity kjøpte det i 2021 og sa da at firmaet sto for mer enn én av tre symaskiner til hjemmet i verden. Det er firmaets eget tall.",
+      "da": "Singer, Husqvarna Viking og Pfaff hører i dag til SVP Worldwide. Investeringsselskabet Platinum Equity købte det i 2021 og sagde da, at firmaet stod for mere end én ud af tre symaskiner til hjemmet i verden. Det er firmaets eget tal.",
+      "sv": "Singer, Husqvarna Viking och Pfaff hör i dag till SVP Worldwide. Investeringsbolaget Platinum Equity köpte det 2021 och sade då att företaget stod för mer än en av tre symaskiner för hemmet i världen. Det är företagets egen siffra.",
+      "en": "Singer, Husqvarna Viking and Pfaff now belong to SVP Worldwide. The investment firm Platinum Equity bought it in 2021 and said then that the company accounted for more than one in three home sewing machines sold worldwide. That is the firm’s own figure.",
+      "de": "Singer, Husqvarna Viking und Pfaff gehören heute zu SVP Worldwide. Die Beteiligungsgesellschaft Platinum Equity kaufte das Unternehmen 2021 und erklärte damals, es stehe für mehr als eine von drei weltweit verkauften Haushaltsnähmaschinen. Das ist die eigene Angabe der Firma."
+     },
+     "kilder": [
+      "platinum-svp-2021",
+      "wikipedia-vsm-group"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "firma",
+   "tittel": {
+    "no": "Hvor de kom fra",
+    "da": "Hvor de kom fra",
+    "sv": "Var de kom ifrån",
+    "en": "Where they came from",
+    "de": "Woher sie kamen"
+   },
+   "tabell": [
+    {
+     "id": "sted",
+     "tittel": {
+      "no": "Sted",
+      "da": "Sted",
+      "sv": "Plats",
+      "en": "Place",
+      "de": "Ort"
+     }
+    },
+    {
+     "id": "start",
+     "tittel": {
+      "no": "Begynnelsen",
+      "da": "Begyndelsen",
+      "sv": "Början",
+      "en": "Beginnings",
+      "de": "Anfänge"
+     }
+    },
+    {
+     "id": "folk",
+     "tittel": {
+      "no": "Mennesker",
+      "da": "Mennesker",
+      "sv": "Människor",
+      "en": "People",
+      "de": "Menschen"
+     }
+    }
+   ],
+   "avsnitt": [
+    {
+     "id": "bernina-sted",
+     "merke": "Bernina",
+     "kol": "sted",
+     "tekst": {
+      "no": "Steckborn, Sveits",
+      "da": "Steckborn, Schweiz",
+      "sv": "Steckborn, Schweiz",
+      "en": "Steckborn, Switzerland",
+      "de": "Steckborn, Schweiz"
+     },
+     "kilder": [
+      "hls-bernina"
+     ]
+    },
+    {
+     "id": "bernina-start",
+     "merke": "Bernina",
+     "kol": "start",
+     "tekst": {
+      "no": "1893: maskin for hullsøm. 1932: symaskin til hjemmet.",
+      "da": "1893: maskine til hulsøm. 1932: symaskine til hjemmet.",
+      "sv": "1893: maskin för hålsöm. 1932: symaskin för hemmet.",
+      "en": "1893: hemstitching machine. 1932: home sewing machine.",
+      "de": "1893: Hohlsaummaschine. 1932: Haushaltsnähmaschine."
+     },
+     "kilder": [
+      "wikipedia-bernina-de",
+      "hls-bernina"
+     ]
+    },
+    {
+     "id": "bernina-folk",
+     "merke": "Bernina",
+     "kol": "folk",
+     "tekst": {
+      "no": "Karl Friedrich Gegauf startet verkstedet. Sønnen Fritz Gegauf og Wilhelm Brütsch utviklet maskinen fra 1932.",
+      "da": "Karl Friedrich Gegauf startede værkstedet. Sønnen Fritz Gegauf og Wilhelm Brütsch udviklede maskinen fra 1932.",
+      "sv": "Karl Friedrich Gegauf startade verkstaden. Sonen Fritz Gegauf och Wilhelm Brütsch utvecklade maskinen från 1932.",
+      "en": "Karl Friedrich Gegauf started the workshop. His son Fritz Gegauf and Wilhelm Brütsch developed the 1932 machine.",
+      "de": "Karl Friedrich Gegauf gründete die Werkstatt. Sein Sohn Fritz Gegauf und Wilhelm Brütsch entwickelten die Maschine von 1932."
+     },
+     "kilder": [
+      "hls-bernina",
+      "hls-gegauf",
+      "wikipedia-bernina-de"
+     ]
+    },
+    {
+     "id": "brother-sted",
+     "merke": "Brother",
+     "kol": "sted",
+     "tekst": {
+      "no": "Nagoya, Japan",
+      "da": "Nagoya, Japan",
+      "sv": "Nagoya, Japan",
+      "en": "Nagoya, Japan",
+      "de": "Nagoya, Japan"
+     },
+     "kilder": [
+      "brother-70-millioner"
+     ]
+    },
+    {
+     "id": "brother-start",
+     "merke": "Brother",
+     "kol": "start",
+     "tekst": {
+      "no": "1928: maskin for stråhatter. 1932: symaskin av samme type som Singer 15.",
+      "da": "1928: maskine til stråhatte. 1932: symaskine af samme type som Singer 15.",
+      "sv": "1928: maskin för stråhattar. 1932: symaskin av samma typ som Singer 15.",
+      "en": "1928: machine for straw hats. 1932: sewing machine of the same type as the Singer 15.",
+      "de": "1928: Maschine für Strohhüte. 1932: Nähmaschine vom gleichen Typ wie die Singer 15."
+     },
+     "kilder": [
+      "wikipedia-brother",
+      "iwamoto-kronologi"
+     ]
+    },
+    {
+     "id": "brother-folk",
+     "merke": "Brother",
+     "kol": "folk",
+     "tekst": {
+      "no": "Kanekichi Yasui startet firmaet i 1908.",
+      "da": "Kanekichi Yasui startede firmaet i 1908.",
+      "sv": "Kanekichi Yasui startade företaget 1908.",
+      "en": "Kanekichi Yasui started the firm in 1908.",
+      "de": "Kanekichi Yasui gründete die Firma 1908."
+     },
+     "kilder": [
+      "wikipedia-brother"
+     ]
+    },
+    {
+     "id": "elna-sted",
+     "merke": "Elna",
+     "kol": "sted",
+     "tekst": {
+      "no": "Genève, Sveits",
+      "da": "Genève, Schweiz",
+      "sv": "Genève, Schweiz",
+      "en": "Geneva, Switzerland",
+      "de": "Genf, Schweiz"
+     },
+     "kilder": [
+      "hls-tavaro"
+     ]
+    },
+    {
+     "id": "elna-start",
+     "merke": "Elna",
+     "kol": "start",
+     "tekst": {
+      "no": "1934: firmaet Tavaro, for å lage tennrør. Omkring 1940: Elna.",
+      "da": "1934: firmaet Tavaro, for at lave brandrør. Omkring 1940: Elna.",
+      "sv": "1934: företaget Tavaro, för att tillverka tändrör. Omkring 1940: Elna.",
+      "en": "1934: the firm Tavaro, to make fuzes. About 1940: the Elna.",
+      "de": "1934: die Firma Tavaro, zur Herstellung von Zündern. Um 1940: die Elna."
+     },
+     "kilder": [
+      "hls-tavaro",
+      "needlebar-elna"
+     ]
+    },
+    {
+     "id": "elna-folk",
+     "merke": "Elna",
+     "kol": "folk",
+     "tekst": {
+      "no": "Ramón Casas Robert konstruerte maskinen. Tavaro produserte den.",
+      "da": "Ramón Casas Robert konstruerede maskinen. Tavaro producerede den.",
+      "sv": "Ramón Casas Robert konstruerade maskinen. Tavaro tillverkade den.",
+      "en": "Ramón Casas Robert designed the machine. Tavaro manufactured it.",
+      "de": "Ramón Casas Robert konstruierte die Maschine. Tavaro stellte sie her."
+     },
+     "kilder": [
+      "needlebar-elna"
+     ]
+    },
+    {
+     "id": "husqvarna-sted",
+     "merke": "Husqvarna",
+     "kol": "sted",
+     "tekst": {
+      "no": "Huskvarna, Sverige",
+      "da": "Huskvarna, Sverige",
+      "sv": "Huskvarna, Sverige",
+      "en": "Huskvarna, Sweden",
+      "de": "Huskvarna, Schweden"
+     },
+     "kilder": [
+      "husqvarna-museum"
+     ]
+    },
+    {
+     "id": "husqvarna-start",
+     "merke": "Husqvarna",
+     "kol": "start",
+     "tekst": {
+      "no": "1689: våpenfabrikk. 1872 eller 1873: symaskiner.",
+      "da": "1689: våbenfabrik. 1872 eller 1873: symaskiner.",
+      "sv": "1689: vapenfabrik. 1872 eller 1873: symaskiner.",
+      "en": "1689: arms factory. 1872 or 1873: sewing machines.",
+      "de": "1689: Waffenfabrik. 1872 oder 1873: Nähmaschinen."
+     },
+     "kilder": [
+      "wikipedia-husqvarna-sv",
+      "husqvarna-museum"
+     ]
+    },
+    {
+     "id": "janome-sted",
+     "merke": "Janome",
+     "kol": "sted",
+     "tekst": {
+      "no": "Tokyo, Japan",
+      "da": "Tokyo, Japan",
+      "sv": "Tokyo, Japan",
+      "en": "Tokyo, Japan",
+      "de": "Tokio, Japan"
+     },
+     "kilder": [
+      "wikipedia-janome-ja"
+     ]
+    },
+    {
+     "id": "janome-start",
+     "merke": "Janome",
+     "kol": "start",
+     "tekst": {
+      "no": "1921: firmaet, da kalt Pine. 1929: symaskin av samme type som Singer 15.",
+      "da": "1921: firmaet, dengang kaldt Pine. 1929: symaskine af samme type som Singer 15.",
+      "sv": "1921: företaget, då kallat Pine. 1929: symaskin av samma typ som Singer 15.",
+      "en": "1921: the firm, then called Pine. 1929: sewing machine of the same type as the Singer 15.",
+      "de": "1921: die Firma, damals Pine genannt. 1929: Nähmaschine vom gleichen Typ wie die Singer 15."
+     },
+     "kilder": [
+      "wikipedia-janome-ja",
+      "janome-100-years"
+     ]
+    },
+    {
+     "id": "janome-folk",
+     "merke": "Janome",
+     "kol": "folk",
+     "tekst": {
+      "no": "Yosaku Ose startet firmaet.",
+      "da": "Yosaku Ose startede firmaet.",
+      "sv": "Yosaku Ose startade företaget.",
+      "en": "Yosaku Ose started the firm.",
+      "de": "Yosaku Ose gründete die Firma."
+     },
+     "kilder": [
+      "janome-historie",
+      "wikipedia-janome"
+     ]
+    },
+    {
+     "id": "juki-sted",
+     "merke": "Juki",
+     "kol": "sted",
+     "tekst": {
+      "no": "Tokyo, Japan",
+      "da": "Tokyo, Japan",
+      "sv": "Tokyo, Japan",
+      "en": "Tokyo, Japan",
+      "de": "Tokio, Japan"
+     },
+     "kilder": [
+      "wikipedia-juki"
+     ]
+    },
+    {
+     "id": "juki-start",
+     "merke": "Juki",
+     "kol": "start",
+     "tekst": {
+      "no": "1938: våpenfabrikk. 1947: symaskin til hjemmet.",
+      "da": "1938: våbenfabrik. 1947: symaskine til hjemmet.",
+      "sv": "1938: vapenfabrik. 1947: symaskin för hemmet.",
+      "en": "1938: arms factory. 1947: home sewing machine.",
+      "de": "1938: Waffenfabrik. 1947: Haushaltsnähmaschine."
+     },
+     "kilder": [
+      "wikipedia-juki"
+     ]
+    },
+    {
+     "id": "juki-folk",
+     "merke": "Juki",
+     "kol": "folk",
+     "tekst": {
+      "no": "En gruppe maskinprodusenter i Tokyo startet firmaet.",
+      "da": "En gruppe maskinproducenter i Tokyo startede firmaet.",
+      "sv": "En grupp maskintillverkare i Tokyo startade företaget.",
+      "en": "A group of machinery makers in Tokyo started the firm.",
+      "de": "Eine Gruppe von Maschinenherstellern in Tokio gründete die Firma."
+     },
+     "kilder": [
+      "juki-historie"
+     ]
+    },
+    {
+     "id": "necchi-sted",
+     "merke": "Necchi",
+     "kol": "sted",
+     "tekst": {
+      "no": "Pavia, Italia",
+      "da": "Pavia, Italien",
+      "sv": "Pavia, Italien",
+      "en": "Pavia, Italy",
+      "de": "Pavia, Italien"
+     },
+     "kilder": [
+      "treccani-necchi"
+     ]
+    },
+    {
+     "id": "necchi-start",
+     "merke": "Necchi",
+     "kol": "start",
+     "tekst": {
+      "no": "1919: firmaet. 1924: første symaskin.",
+      "da": "1919: firmaet. 1924: første symaskine.",
+      "sv": "1919: företaget. 1924: första symaskinen.",
+      "en": "1919: the firm. 1924: first sewing machine.",
+      "de": "1919: die Firma. 1924: erste Nähmaschine."
+     },
+     "kilder": [
+      "treccani-necchi",
+      "fiddlebase-necchi"
+     ]
+    },
+    {
+     "id": "necchi-folk",
+     "merke": "Necchi",
+     "kol": "folk",
+     "tekst": {
+      "no": "Vittorio Necchi startet firmaet. Emilio Cerri konstruerte maskinen med zigzagsøm.",
+      "da": "Vittorio Necchi startede firmaet. Emilio Cerri konstruerede maskinen med zigzagsøm.",
+      "sv": "Vittorio Necchi startade företaget. Emilio Cerri konstruerade maskinen med sicksacksöm.",
+      "en": "Vittorio Necchi started the firm. Emilio Cerri designed the zigzag machine.",
+      "de": "Vittorio Necchi gründete die Firma. Emilio Cerri konstruierte die Zickzackmaschine."
+     },
+     "kilder": [
+      "treccani-necchi"
+     ]
+    },
+    {
+     "id": "pfaff-sted",
+     "merke": "Pfaff",
+     "kol": "sted",
+     "tekst": {
+      "no": "Kaiserslautern, Tyskland",
+      "da": "Kaiserslautern, Tyskland",
+      "sv": "Kaiserslautern, Tyskland",
+      "en": "Kaiserslautern, Germany",
+      "de": "Kaiserslautern, Deutschland"
+     },
+     "kilder": [
+      "kuladig-pfaff"
+     ]
+    },
+    {
+     "id": "pfaff-start",
+     "merke": "Pfaff",
+     "kol": "start",
+     "tekst": {
+      "no": "1862: firmaet og den første symaskinen.",
+      "da": "1862: firmaet og den første symaskine.",
+      "sv": "1862: företaget och den första symaskinen.",
+      "en": "1862: the firm and its first sewing machine.",
+      "de": "1862: die Firma und die erste Nähmaschine."
+     },
+     "kilder": [
+      "kuladig-pfaff",
+      "wikipedia-pfaff-firma"
+     ]
+    },
+    {
+     "id": "pfaff-folk",
+     "merke": "Pfaff",
+     "kol": "folk",
+     "tekst": {
+      "no": "Georg Michael Pfaff startet firmaet. Lina Pfaff ledet det fra 1917.",
+      "da": "Georg Michael Pfaff startede firmaet. Lina Pfaff ledede det fra 1917.",
+      "sv": "Georg Michael Pfaff startade företaget. Lina Pfaff ledde det från 1917.",
+      "en": "Georg Michael Pfaff started the firm. Lina Pfaff led it from 1917.",
+      "de": "Georg Michael Pfaff gründete die Firma. Lina Pfaff leitete sie ab 1917."
+     },
+     "kilder": [
+      "kuladig-pfaff",
+      "wikipedia-lina-pfaff"
+     ]
+    },
+    {
+     "id": "singer-sted",
+     "merke": "Singer",
+     "kol": "sted",
+     "tekst": {
+      "no": "USA, med fabrikker blant annet i Skottland og Tyskland",
+      "da": "USA, med fabrikker blandt andet i Skotland og Tyskland",
+      "sv": "USA, med fabriker bland annat i Skottland och Tyskland",
+      "en": "USA, with factories in Scotland and Germany among other places",
+      "de": "USA, mit Fabriken unter anderem in Schottland und Deutschland"
+     },
+     "kilder": [
+      "ssi-karlsruhe",
+      "wdc-singer-fabrikken",
+      "wikipedia-singer"
+     ]
+    },
+    {
+     "id": "singer-start",
+     "merke": "Singer",
+     "kol": "start",
+     "tekst": {
+      "no": "1851: firmaet og patentet på den første maskinen.",
+      "da": "1851: firmaet og patentet på den første maskine.",
+      "sv": "1851: företaget och patentet på den första maskinen.",
+      "en": "1851: the firm and the patent on the first machine.",
+      "de": "1851: die Firma und das Patent auf die erste Maschine."
+     },
+     "kilder": [
+      "wikipedia-singer",
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "singer-folk",
+     "merke": "Singer",
+     "kol": "folk",
+     "tekst": {
+      "no": "Isaac M. Singer og Edward C. Clark startet firmaet.",
+      "da": "Isaac M. Singer og Edward C. Clark startede firmaet.",
+      "sv": "Isaac M. Singer och Edward C. Clark startade företaget.",
+      "en": "Isaac M. Singer and Edward C. Clark started the firm.",
+      "de": "Isaac M. Singer und Edward C. Clark gründeten die Firma."
+     },
+     "kilder": [
+      "wikipedia-singer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teknikk",
+   "tittel": {
+    "no": "Når zigzag og friarm kom",
+    "da": "Hvornår zigzag og friarm kom",
+    "sv": "När sicksack och friarm kom",
+    "en": "When zigzag and free arm arrived",
+    "de": "Wann Zickzack und Freiarm kamen"
+   },
+   "forbehold": {
+    "no": "Tabellen viser den eldste maskinen til hjemmet vi har funnet. Det kan finnes eldre.",
+    "da": "Tabellen viser den ældste maskine til hjemmet, vi har fundet. Der kan findes ældre.",
+    "sv": "Tabellen visar den äldsta maskinen för hemmet som vi har hittat. Det kan finnas äldre.",
+    "en": "The table shows the earliest home machine we have found. There may be earlier ones.",
+    "de": "Die Tabelle zeigt die älteste Haushaltsmaschine, die wir gefunden haben. Es kann ältere geben."
+   },
+   "tabell": [
+    {
+     "id": "zigzag",
+     "tittel": {
+      "no": "Zigzagsøm",
+      "da": "Zigzagsøm",
+      "sv": "Sicksacksöm",
+      "en": "Zigzag stitch",
+      "de": "Zickzackstich"
+     }
+    },
+    {
+     "id": "friarm",
+     "tittel": {
+      "no": "Friarm",
+      "da": "Friarm",
+      "sv": "Friarm",
+      "en": "Free arm",
+      "de": "Freiarm"
+     }
+    }
+   ],
+   "avsnitt": [
+    {
+     "id": "bernina-zigzag",
+     "merke": "Bernina",
+     "kol": "zigzag",
+     "tekst": {
+      "no": "1938 (117)",
+      "da": "1938 (117)",
+      "sv": "1938 (117)",
+      "en": "1938 (117)",
+      "de": "1938 (117)"
+     },
+     "kilder": [
+      "bernina-historie",
+      "fiddlebase-bernina"
+     ]
+    },
+    {
+     "id": "bernina-friarm",
+     "merke": "Bernina",
+     "kol": "friarm",
+     "tekst": {
+      "no": "1943 (121)",
+      "da": "1943 (121)",
+      "sv": "1943 (121)",
+      "en": "1943 (121)",
+      "de": "1943 (121)"
+     },
+     "kilder": [
+      "nmv-bernina"
+     ]
+    },
+    {
+     "id": "brother-zigzag",
+     "merke": "Brother",
+     "kol": "zigzag",
+     "tekst": {
+      "no": "I salg fra 1953",
+      "da": "I handelen fra 1953",
+      "sv": "I handeln från 1953",
+      "en": "On sale from 1953",
+      "de": "Ab 1953 im Verkauf"
+     },
+     "kilder": [
+      "ebata-kahaku-2022"
+     ]
+    },
+    {
+     "id": "elna-zigzag",
+     "merke": "Elna",
+     "kol": "zigzag",
+     "tekst": {
+      "no": "1952 (Supermatic)",
+      "da": "1952 (Supermatic)",
+      "sv": "1952 (Supermatic)",
+      "en": "1952 (Supermatic)",
+      "de": "1952 (Supermatic)"
+     },
+     "kilder": [
+      "ismacs-supermatic",
+      "elna-supermatic-manual"
+     ]
+    },
+    {
+     "id": "elna-friarm",
+     "merke": "Elna",
+     "kol": "friarm",
+     "tekst": {
+      "no": "Omkring 1940 (Elna 1)",
+      "da": "Omkring 1940 (Elna 1)",
+      "sv": "Omkring 1940 (Elna 1)",
+      "en": "About 1940 (Elna 1)",
+      "de": "Um 1940 (Elna 1)"
+     },
+     "kilder": [
+      "needlebar-elna"
+     ]
+    },
+    {
+     "id": "husqvarna-zigzag",
+     "merke": "Husqvarna",
+     "kol": "zigzag",
+     "tekst": {
+      "no": "1947",
+      "da": "1947",
+      "sv": "1947",
+      "en": "1947",
+      "de": "1947"
+     },
+     "kilder": [
+      "ismacs-husqvarna",
+      "singer-husqvarna-historie"
+     ]
+    },
+    {
+     "id": "husqvarna-friarm",
+     "merke": "Husqvarna",
+     "kol": "friarm",
+     "tekst": {
+      "no": "1947, på samme maskin",
+      "da": "1947, på samme maskine",
+      "sv": "1947, på samma maskin",
+      "en": "1947, on the same machine",
+      "de": "1947, an derselben Maschine"
+     },
+     "kilder": [
+      "ismacs-husqvarna",
+      "singer-husqvarna-historie"
+     ]
+    },
+    {
+     "id": "necchi-zigzag",
+     "merke": "Necchi",
+     "kol": "zigzag",
+     "tekst": {
+      "no": "1932 (BU), ifølge firmaet",
+      "da": "1932 (BU), ifølge firmaet",
+      "sv": "1932 (BU), enligt företaget",
+      "en": "1932 (BU), according to the firm",
+      "de": "1932 (BU), laut Firma"
+     },
+     "kilder": [
+      "necchi-historie"
+     ]
+    },
+    {
+     "id": "pfaff-zigzag",
+     "merke": "Pfaff",
+     "kol": "zigzag",
+     "tekst": {
+      "no": "1932 (130), ifølge firmaet. Andre sier omkring 1934.",
+      "da": "1932 (130), ifølge firmaet. Andre siger omkring 1934.",
+      "sv": "1932 (130), enligt företaget. Andra säger omkring 1934.",
+      "en": "1932 (130), according to the firm. Others say about 1934.",
+      "de": "1932 (130), laut Firma. Andere nennen etwa 1934."
+     },
+     "kilder": [
+      "singer-pfaff-historie",
+      "wikipedia-pfaff"
+     ]
+    },
+    {
+     "id": "pfaff-friarm",
+     "merke": "Pfaff",
+     "kol": "friarm",
+     "tekst": {
+      "no": "1951",
+      "da": "1951",
+      "sv": "1951",
+      "en": "1951",
+      "de": "1951"
+     },
+     "kilder": [
+      "singer-pfaff-historie"
+     ]
+    },
+    {
+     "id": "singer-zigzag",
+     "merke": "Singer",
+     "kol": "zigzag",
+     "tekst": {
+      "no": "1936 (206)",
+      "da": "1936 (206)",
+      "sv": "1936 (206)",
+      "en": "1936 (206)",
+      "de": "1936 (206)"
+     },
+     "kilder": [
+      "ssi-206"
+     ]
+    },
+    {
+     "id": "singer-friarm",
+     "merke": "Singer",
+     "kol": "friarm",
+     "tekst": {
+      "no": "1953 (222K)",
+      "da": "1953 (222K)",
+      "sv": "1953 (222K)",
+      "en": "1953 (222K)",
+      "de": "1953 (222K)"
+     },
+     "kilder": [
+      "ssi-222"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "storrelse",
+   "tittel": {
+    "no": "Hvor store de var",
+    "da": "Hvor store de var",
+    "sv": "Hur stora de var",
+    "en": "How big they were",
+    "de": "Wie groß sie waren"
+   },
+   "forbehold": {
+    "no": "Tallene er fra ulike år og er talt på ulike måter. Derfor kan de ikke brukes til å kåre den største.",
+    "da": "Tallene er fra forskellige år og er talt på forskellige måder. Derfor kan de ikke bruges til at kåre den største.",
+    "sv": "Siffrorna är från olika år och räknade på olika sätt. Därför går det inte att utse den största med dem.",
+    "en": "The figures are from different years and counted in different ways, so they cannot be used to name the biggest.",
+    "de": "Die Zahlen stammen aus verschiedenen Jahren und wurden unterschiedlich gezählt. Einen Größten kann man damit nicht bestimmen."
+   },
+   "tabell": [
+    {
+     "id": "ansatte",
+     "tittel": {
+      "no": "Ansatte",
+      "da": "Ansatte",
+      "sv": "Anställda",
+      "en": "Employees",
+      "de": "Beschäftigte"
+     }
+    },
+    {
+     "id": "antall",
+     "tittel": {
+      "no": "Symaskiner",
+      "da": "Symaskiner",
+      "sv": "Symaskiner",
+      "en": "Sewing machines",
+      "de": "Nähmaschinen"
+     }
+    }
+   ],
+   "avsnitt": [
+    {
+     "id": "bernina-ansatte",
+     "merke": "Bernina",
+     "kol": "ansatte",
+     "tekst": {
+      "no": "600 i 1954, 1400 i 1972",
+      "da": "600 i 1954, 1400 i 1972",
+      "sv": "600 år 1954, 1400 år 1972",
+      "en": "600 in 1954, 1,400 in 1972",
+      "de": "600 im Jahr 1954, 1400 im Jahr 1972"
+     },
+     "kilder": [
+      "hls-bernina"
+     ]
+    },
+    {
+     "id": "bernina-antall",
+     "merke": "Bernina",
+     "kol": "antall",
+     "tekst": {
+      "no": "Én million zigzagmaskiner fram til 1963",
+      "da": "Én million zigzagmaskiner frem til 1963",
+      "sv": "En miljon sicksackmaskiner fram till 1963",
+      "en": "One million zigzag machines by 1963",
+      "de": "Eine Million Zickzackmaschinen bis 1963"
+     },
+     "kilder": [
+      "bernina-historie"
+     ]
+    },
+    {
+     "id": "brother-antall",
+     "merke": "Brother",
+     "kol": "antall",
+     "tekst": {
+      "no": "70 millioner symaskiner til hjemmet fra 1932 til 2022, ifølge firmaet",
+      "da": "70 millioner symaskiner til hjemmet fra 1932 til 2022, ifølge firmaet",
+      "sv": "70 miljoner symaskiner för hemmet från 1932 till 2022, enligt företaget",
+      "en": "70 million home sewing machines from 1932 to 2022, according to the firm",
+      "de": "70 Millionen Haushaltsnähmaschinen von 1932 bis 2022, laut Firma"
+     },
+     "kilder": [
+      "brother-70-millioner"
+     ]
+    },
+    {
+     "id": "elna-ansatte",
+     "merke": "Elna",
+     "kol": "ansatte",
+     "tekst": {
+      "no": "Omtrent 2000 hos Tavaro omkring 1960.",
+      "da": "Omkring 2000 hos Tavaro omkring 1960.",
+      "sv": "Omkring 2000 hos Tavaro omkring 1960.",
+      "en": "About 2,000 at Tavaro around 1960.",
+      "de": "Etwa 2000 bei Tavaro um 1960."
+     },
+     "kilder": [
+      "meister-geneve-industri"
+     ]
+    },
+    {
+     "id": "elna-ansatte-1994",
+     "merke": "Elna",
+     "kol": "ansatte",
+     "tekst": {
+      "no": "Omtrent 400 hos Tavaro i Genève i 1994.",
+      "da": "Omkring 400 hos Tavaro i Genève i 1994.",
+      "sv": "Omkring 400 hos Tavaro i Genève 1994.",
+      "en": "About 400 at Tavaro in Geneva in 1994.",
+      "de": "Etwa 400 bei Tavaro in Genf im Jahr 1994."
+     },
+     "kilder": [
+      "geneve-tavaro-1994"
+     ]
+    },
+    {
+     "id": "elna-antall",
+     "merke": "Elna",
+     "kol": "antall",
+     "tekst": {
+      "no": "Nesten 2,5 millioner Supermatic og varianter fram til 1978",
+      "da": "Næsten 2,5 millioner Supermatic og varianter frem til 1978",
+      "sv": "Nästan 2,5 miljoner Supermatic och varianter fram till 1978",
+      "en": "Nearly 2.5 million Supermatics and variants by 1978",
+      "de": "Fast 2,5 Millionen Supermatic und Varianten bis 1978"
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "husqvarna-ansatte",
+     "merke": "Husqvarna",
+     "kol": "ansatte",
+     "tekst": {
+      "no": "Omtrent 4000 på fabrikken i 1946. Den laget også andre varer.",
+      "da": "Omkring 4000 på fabrikken i 1946. Den lavede også andre varer.",
+      "sv": "Omkring 4000 på fabriken 1946. Den tillverkade också andra varor.",
+      "en": "About 4,000 at the factory in 1946. It made other goods too.",
+      "de": "Etwa 4000 in der Fabrik im Jahr 1946. Sie stellte auch andere Waren her."
+     },
+     "kilder": [
+      "husqvarna-museum"
+     ]
+    },
+    {
+     "id": "husqvarna-antall",
+     "merke": "Husqvarna",
+     "kol": "antall",
+     "tekst": {
+      "no": "Over 100 000 i året fra 1951",
+      "da": "Over 100.000 om året fra 1951",
+      "sv": "Över 100 000 om året från 1951",
+      "en": "Over 100,000 a year from 1951",
+      "de": "Über 100 000 im Jahr ab 1951"
+     },
+     "kilder": [
+      "fiddlebase-husqvarna"
+     ]
+    },
+    {
+     "id": "janome-ansatte",
+     "merke": "Janome",
+     "kol": "ansatte",
+     "tekst": {
+      "no": "Omtrent 780 i Thailand og 800 på Taiwan i 2020",
+      "da": "Omkring 780 i Thailand og 800 på Taiwan i 2020",
+      "sv": "Omkring 780 i Thailand och 800 på Taiwan 2020",
+      "en": "About 780 in Thailand and 800 in Taiwan in 2020",
+      "de": "Etwa 780 in Thailand und 800 in Taiwan im Jahr 2020"
+     },
+     "kilder": [
+      "newswitch-janome-2020"
+     ]
+    },
+    {
+     "id": "janome-antall",
+     "merke": "Janome",
+     "kol": "antall",
+     "tekst": {
+      "no": "2,07 millioner solgt i regnskapsåret 2012, det beste året til da",
+      "da": "2,07 millioner solgt i regnskabsåret 2012, det bedste år indtil da",
+      "sv": "2,07 miljoner sålda räkenskapsåret 2012, det bästa året dittills",
+      "en": "2.07 million sold in the 2012 financial year, its best until then",
+      "de": "2,07 Millionen verkauft im Geschäftsjahr 2012, dem bis dahin besten"
+     },
+     "kilder": [
+      "newswitch-janome-2020"
+     ]
+    },
+    {
+     "id": "necchi-ansatte",
+     "merke": "Necchi",
+     "kol": "ansatte",
+     "tekst": {
+      "no": "2034 i 1949, omtrent 4500 midt på 1950-tallet",
+      "da": "2034 i 1949, omkring 4500 midt i 1950'erne",
+      "sv": "2034 år 1949, omkring 4500 i mitten av 1950-talet",
+      "en": "2,034 in 1949, about 4,500 in the mid-1950s",
+      "de": "2034 im Jahr 1949, etwa 4500 Mitte der 1950er Jahre"
+     },
+     "kilder": [
+      "treccani-necchi"
+     ]
+    },
+    {
+     "id": "necchi-antall",
+     "merke": "Necchi",
+     "kol": "antall",
+     "tekst": {
+      "no": "Tusen om dagen i 1946",
+      "da": "Tusind om dagen i 1946",
+      "sv": "Tusen om dagen 1946",
+      "en": "A thousand a day in 1946",
+      "de": "Tausend am Tag im Jahr 1946"
+     },
+     "kilder": [
+      "fiddlebase-necchi"
+     ]
+    },
+    {
+     "id": "pfaff-ansatte",
+     "merke": "Pfaff",
+     "kol": "ansatte",
+     "tekst": {
+      "no": "1650 i 1913, 7200 i 1961",
+      "da": "1650 i 1913, 7200 i 1961",
+      "sv": "1650 år 1913, 7200 år 1961",
+      "en": "1,650 in 1913, 7,200 in 1961",
+      "de": "1650 im Jahr 1913, 7200 im Jahr 1961"
+     },
+     "kilder": [
+      "pfaff-quartier-historie",
+      "kuladig-pfaff"
+     ]
+    },
+    {
+     "id": "pfaff-antall",
+     "merke": "Pfaff",
+     "kol": "antall",
+     "tekst": {
+      "no": "Én million til sammen i 1910. 300 om dagen i 1926.",
+      "da": "Én million i alt i 1910. 300 om dagen i 1926.",
+      "sv": "En miljon totalt 1910. 300 om dagen 1926.",
+      "en": "One million in total by 1910. 300 a day in 1926.",
+      "de": "Insgesamt eine Million bis 1910. 300 am Tag im Jahr 1926."
+     },
+     "kilder": [
+      "singer-pfaff-historie",
+      "wikipedia-pfaff-firma"
+     ]
+    },
+    {
+     "id": "singer-ansatte",
+     "merke": "Singer",
+     "kol": "ansatte",
+     "tekst": {
+      "no": "Omtrent 14 000 bare i Clydebank i 1913",
+      "da": "Omkring 14.000 alene i Clydebank i 1913",
+      "sv": "Omkring 14 000 bara i Clydebank 1913",
+      "en": "About 14,000 in Clydebank alone in 1913",
+      "de": "Etwa 14 000 allein in Clydebank im Jahr 1913"
+     },
+     "kilder": [
+      "wdc-singer-fabrikken"
+     ]
+    },
+    {
+     "id": "singer-antall",
+     "merke": "Singer",
+     "kol": "antall",
+     "tekst": {
+      "no": "Over 1,3 millioner sendt fra Clydebank i 1913",
+      "da": "Over 1,3 millioner sendt fra Clydebank i 1913",
+      "sv": "Över 1,3 miljoner skickade från Clydebank 1913",
+      "en": "Over 1.3 million sent out from Clydebank in 1913",
+      "de": "Über 1,3 Millionen aus Clydebank versandt im Jahr 1913"
+     },
+     "kilder": [
+      "wdc-singer-fabrikken"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "tittel": {
+    "no": "Samme test i 1971",
+    "da": "Samme test i 1971",
+    "sv": "Samma test 1971",
+    "en": "The same test in 1971",
+    "de": "Derselbe Test 1971"
+   },
+   "forbehold": {
+    "no": "Forbrukerrapporten i Norge testet to nye maskiner av hver modell. Resultatet gjelder disse modellene, ikke hele merket. En brukt maskin i dag kan være annerledes. Brother, Janome og Juki var ikke med. Skalaen går fra dårlig til særdeles god.",
+    "da": "Forbrukerrapporten i Norge testede to nye maskiner af hver model. Resultatet gælder disse modeller, ikke hele mærket. En brugt maskine i dag kan være anderledes. Brother, Janome og Juki var ikke med. Skalaen går fra dårlig til særdeles god.",
+    "sv": "Forbrukerrapporten i Norge testade två nya maskiner av varje modell. Resultatet gäller dessa modeller, inte hela märket. En begagnad maskin i dag kan vara annorlunda. Brother, Janome och Juki var inte med. Skalan går från dålig till särskilt bra.",
+    "en": "The Norwegian magazine Forbrukerrapporten tested two new machines of each model. The results apply to these models, not the whole brand. A used machine today may be different. Brother, Janome and Juki were not included. The scale runs from poor to exceptionally good.",
+    "de": "Die norwegische Zeitschrift Forbrukerrapporten prüfte zwei neue Maschinen je Modell. Das Ergebnis gilt für diese Modelle, nicht für die ganze Marke. Eine gebrauchte Maschine kann heute anders sein. Brother, Janome und Juki waren nicht dabei. Die Skala reicht von schlecht bis besonders gut."
+   },
+   "tabell": [
+    {
+     "id": "modell",
+     "tittel": {
+      "no": "Modell",
+      "da": "Model",
+      "sv": "Modell",
+      "en": "Model",
+      "de": "Modell"
+     }
+    },
+    {
+     "id": "pris",
+     "tittel": {
+      "no": "Pris",
+      "da": "Pris",
+      "sv": "Pris",
+      "en": "Price",
+      "de": "Preis"
+     }
+    },
+    {
+     "id": "vekt",
+     "tittel": {
+      "no": "Vekt",
+      "da": "Vægt",
+      "sv": "Vikt",
+      "en": "Weight",
+      "de": "Gewicht"
+     }
+    },
+    {
+     "id": "nytte",
+     "tittel": {
+      "no": "Nyttesømmer",
+      "da": "Nyttesømme",
+      "sv": "Nyttosömmar",
+      "en": "Utility stitches",
+      "de": "Nutzstiche"
+     }
+    },
+    {
+     "id": "stoy",
+     "tittel": {
+      "no": "Støy",
+      "da": "Støj",
+      "sv": "Buller",
+      "en": "Noise",
+      "de": "Geräusch"
+     }
+    },
+    {
+     "id": "knapphull",
+     "tittel": {
+      "no": "Knapphull",
+      "da": "Knaphul",
+      "sv": "Knapphål",
+      "en": "Buttonholes",
+      "de": "Knopflöcher"
+     }
+    },
+    {
+     "id": "langtid",
+     "tittel": {
+      "no": "Langtidsprøve",
+      "da": "Langtidsprøve",
+      "sv": "Långtidsprov",
+      "en": "Long-term test",
+      "de": "Dauertest"
+     }
+    }
+   ],
+   "avsnitt": [
+    {
+     "id": "bernina-test",
+     "merke": "Bernina",
+     "kilder": [
+      "forbrukerrapporten-1971-8"
+     ],
+     "celler": {
+      "modell": {
+       "no": "707",
+       "da": "707",
+       "sv": "707",
+       "en": "707",
+       "de": "707"
+      },
+      "pris": {
+       "no": "2160 kr",
+       "da": "2160 norske kr.",
+       "sv": "2160 norska kr",
+       "en": "NOK 2,160",
+       "de": "2160 norweg. Kronen"
+      },
+      "vekt": {
+       "no": "8,8 kg",
+       "da": "8,8 kg",
+       "sv": "8,8 kg",
+       "en": "8.8 kg",
+       "de": "8,8 kg"
+      },
+      "nytte": {
+       "no": "3",
+       "da": "3",
+       "sv": "3",
+       "en": "3",
+       "de": "3"
+      },
+      "stoy": {
+       "no": "meget god",
+       "da": "meget god",
+       "sv": "mycket bra",
+       "en": "very good",
+       "de": "sehr gut"
+      },
+      "knapphull": {
+       "no": "meget god",
+       "da": "meget god",
+       "sv": "mycket bra",
+       "en": "very good",
+       "de": "sehr gut"
+      },
+      "langtid": {
+       "no": "meget god",
+       "da": "meget god",
+       "sv": "mycket bra",
+       "en": "very good",
+       "de": "sehr gut"
+      }
+     }
+    },
+    {
+     "id": "elna-test",
+     "merke": "Elna",
+     "kilder": [
+      "forbrukerrapporten-1971-8"
+     ],
+     "celler": {
+      "modell": {
+       "no": "31",
+       "da": "31",
+       "sv": "31",
+       "en": "31",
+       "de": "31"
+      },
+      "pris": {
+       "no": "1960 kr",
+       "da": "1960 norske kr.",
+       "sv": "1960 norska kr",
+       "en": "NOK 1,960",
+       "de": "1960 norweg. Kronen"
+      },
+      "vekt": {
+       "no": "8,4 kg",
+       "da": "8,4 kg",
+       "sv": "8,4 kg",
+       "en": "8.4 kg",
+       "de": "8,4 kg"
+      },
+      "nytte": {
+       "no": "2",
+       "da": "2",
+       "sv": "2",
+       "en": "2",
+       "de": "2"
+      },
+      "stoy": {
+       "no": "meget god",
+       "da": "meget god",
+       "sv": "mycket bra",
+       "en": "very good",
+       "de": "sehr gut"
+      },
+      "knapphull": {
+       "no": "meget god",
+       "da": "meget god",
+       "sv": "mycket bra",
+       "en": "very good",
+       "de": "sehr gut"
+      },
+      "langtid": {
+       "no": "særdeles god",
+       "da": "særdeles god",
+       "sv": "särskilt bra",
+       "en": "exceptionally good",
+       "de": "besonders gut"
+      }
+     }
+    },
+    {
+     "id": "husqvarna-test",
+     "merke": "Husqvarna",
+     "kilder": [
+      "forbrukerrapporten-1971-8"
+     ],
+     "celler": {
+      "modell": {
+       "no": "5220",
+       "da": "5220",
+       "sv": "5220",
+       "en": "5220",
+       "de": "5220"
+      },
+      "pris": {
+       "no": "2190 kr",
+       "da": "2190 norske kr.",
+       "sv": "2190 norska kr",
+       "en": "NOK 2,190",
+       "de": "2190 norweg. Kronen"
+      },
+      "vekt": {
+       "no": "11,5 kg",
+       "da": "11,5 kg",
+       "sv": "11,5 kg",
+       "en": "11.5 kg",
+       "de": "11,5 kg"
+      },
+      "nytte": {
+       "no": "4",
+       "da": "4",
+       "sv": "4",
+       "en": "4",
+       "de": "4"
+      },
+      "stoy": {
+       "no": "meget god",
+       "da": "meget god",
+       "sv": "mycket bra",
+       "en": "very good",
+       "de": "sehr gut"
+      },
+      "knapphull": {
+       "no": "god",
+       "da": "god",
+       "sv": "bra",
+       "en": "good",
+       "de": "gut"
+      },
+      "langtid": {
+       "no": "særdeles god",
+       "da": "særdeles god",
+       "sv": "särskilt bra",
+       "en": "exceptionally good",
+       "de": "besonders gut"
+      }
+     }
+    },
+    {
+     "id": "necchi-test",
+     "merke": "Necchi",
+     "kilder": [
+      "forbrukerrapporten-1971-8"
+     ],
+     "celler": {
+      "modell": {
+       "no": "Lydia 544",
+       "da": "Lydia 544",
+       "sv": "Lydia 544",
+       "en": "Lydia 544",
+       "de": "Lydia 544"
+      },
+      "pris": {
+       "no": "1900 kr",
+       "da": "1900 norske kr.",
+       "sv": "1900 norska kr",
+       "en": "NOK 1,900",
+       "de": "1900 norweg. Kronen"
+      },
+      "vekt": {
+       "no": "9,9 kg",
+       "da": "9,9 kg",
+       "sv": "9,9 kg",
+       "en": "9.9 kg",
+       "de": "9,9 kg"
+      },
+      "nytte": {
+       "no": "2",
+       "da": "2",
+       "sv": "2",
+       "en": "2",
+       "de": "2"
+      },
+      "stoy": {
+       "no": "god",
+       "da": "god",
+       "sv": "bra",
+       "en": "good",
+       "de": "gut"
+      },
+      "knapphull": {
+       "no": "god",
+       "da": "god",
+       "sv": "bra",
+       "en": "good",
+       "de": "gut"
+      },
+      "langtid": {
+       "no": "meget god",
+       "da": "meget god",
+       "sv": "mycket bra",
+       "en": "very good",
+       "de": "sehr gut"
+      }
+     }
+    },
+    {
+     "id": "pfaff-test",
+     "merke": "Pfaff",
+     "kilder": [
+      "forbrukerrapporten-1971-8"
+     ],
+     "celler": {
+      "modell": {
+       "no": "97",
+       "da": "97",
+       "sv": "97",
+       "en": "97",
+       "de": "97"
+      },
+      "pris": {
+       "no": "1980 kr",
+       "da": "1980 norske kr.",
+       "sv": "1980 norska kr",
+       "en": "NOK 1,980",
+       "de": "1980 norweg. Kronen"
+      },
+      "vekt": {
+       "no": "9,1 kg",
+       "da": "9,1 kg",
+       "sv": "9,1 kg",
+       "en": "9.1 kg",
+       "de": "9,1 kg"
+      },
+      "nytte": {
+       "no": "4",
+       "da": "4",
+       "sv": "4",
+       "en": "4",
+       "de": "4"
+      },
+      "stoy": {
+       "no": "meget god",
+       "da": "meget god",
+       "sv": "mycket bra",
+       "en": "very good",
+       "de": "sehr gut"
+      },
+      "knapphull": {
+       "no": "meget god",
+       "da": "meget god",
+       "sv": "mycket bra",
+       "en": "very good",
+       "de": "sehr gut"
+      },
+      "langtid": {
+       "no": "god",
+       "da": "god",
+       "sv": "bra",
+       "en": "good",
+       "de": "gut"
+      }
+     }
+    },
+    {
+     "id": "singer-test",
+     "merke": "Singer",
+     "kilder": [
+      "forbrukerrapporten-1971-8"
+     ],
+     "celler": {
+      "modell": {
+       "no": "726",
+       "da": "726",
+       "sv": "726",
+       "en": "726",
+       "de": "726"
+      },
+      "pris": {
+       "no": "2158 kr",
+       "da": "2158 norske kr.",
+       "sv": "2158 norska kr",
+       "en": "NOK 2,158",
+       "de": "2158 norweg. Kronen"
+      },
+      "vekt": {
+       "no": "10,3 kg",
+       "da": "10,3 kg",
+       "sv": "10,3 kg",
+       "en": "10.3 kg",
+       "de": "10,3 kg"
+      },
+      "nytte": {
+       "no": "3",
+       "da": "3",
+       "sv": "3",
+       "en": "3",
+       "de": "3"
+      },
+      "stoy": {
+       "no": "god",
+       "da": "god",
+       "sv": "bra",
+       "en": "good",
+       "de": "gut"
+      },
+      "knapphull": {
+       "no": "god",
+       "da": "god",
+       "sv": "bra",
+       "en": "good",
+       "de": "gut"
+      },
+      "langtid": {
+       "no": "god",
+       "da": "god",
+       "sv": "bra",
+       "en": "good",
+       "de": "gut"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "siden",
+   "tittel": {
+    "no": "Hva skjedde siden?",
+    "da": "Hvad skete der siden?",
+    "sv": "Vad hände sedan?",
+    "en": "What happened next?",
+    "de": "Was geschah danach?"
+   },
+   "tabell": [
+    {
+     "id": "senere",
+     "tittel": {
+      "no": "Fabrikkene",
+      "da": "Fabrikkerne",
+      "sv": "Fabrikerna",
+      "en": "The factories",
+      "de": "Die Fabriken"
+     }
+    },
+    {
+     "id": "eier",
+     "tittel": {
+      "no": "Hvem eier merket",
+      "da": "Hvem ejer mærket",
+      "sv": "Vem äger märket",
+      "en": "Who owns the brand",
+      "de": "Wem gehört die Marke"
+     }
+    }
+   ],
+   "avsnitt": [
+    {
+     "id": "bernina-senere",
+     "merke": "Bernina",
+     "kol": "senere",
+     "tekst": {
+      "no": "Flyttet den siste produksjonen fra Steckborn til egen fabrikk i Thailand i 2026. 27 ansatte ble berørt. Hovedkontor og utvikling er fortsatt i Steckborn.",
+      "da": "Flyttede den sidste produktion fra Steckborn til egen fabrik i Thailand i 2026. 27 ansatte blev berørt. Hovedkontor og udvikling er stadig i Steckborn.",
+      "sv": "Flyttade den sista produktionen från Steckborn till egen fabrik i Thailand 2026. 27 anställda berördes. Huvudkontor och utveckling finns kvar i Steckborn.",
+      "en": "Moved its last production from Steckborn to its own factory in Thailand in 2026. 27 employees were affected. Head office and development remain in Steckborn.",
+      "de": "Verlegte 2026 die letzte Produktion von Steckborn in das eigene Werk in Thailand. 27 Beschäftigte waren betroffen. Hauptsitz und Entwicklung bleiben in Steckborn."
+     },
+     "kilder": [
+      "bernina-thailand-2026"
+     ]
+    },
+    {
+     "id": "bernina-eier",
+     "merke": "Bernina",
+     "kol": "eier",
+     "tekst": {
+      "no": "Familien, gjennom Fritz Gegauf Holding",
+      "da": "Familien, gennem Fritz Gegauf Holding",
+      "sv": "Familjen, genom Fritz Gegauf Holding",
+      "en": "The family, through Fritz Gegauf Holding",
+      "de": "Die Familie, über die Fritz Gegauf Holding"
+     },
+     "kilder": [
+      "bernina-thailand-2026"
+     ]
+    },
+    {
+     "id": "brother-senere",
+     "merke": "Brother",
+     "kol": "senere",
+     "tekst": {
+      "no": "Sluttet å lage symaskiner til hjemmet i Japan i 2005. Har fabrikker på Taiwan fra 1979 og i Vietnam fra 2012.",
+      "da": "Holdt op med at lave symaskiner til hjemmet i Japan i 2005. Har fabrikker på Taiwan fra 1979 og i Vietnam fra 2012.",
+      "sv": "Slutade tillverka symaskiner för hemmet i Japan 2005. Har fabriker på Taiwan från 1979 och i Vietnam från 2012.",
+      "en": "Stopped making home sewing machines in Japan in 2005. Has factories in Taiwan from 1979 and in Vietnam from 2012.",
+      "de": "Beendete 2005 die Herstellung von Haushaltsnähmaschinen in Japan. Fabriken in Taiwan seit 1979 und in Vietnam seit 2012."
+     },
+     "kilder": [
+      "brother-70-millioner"
+     ]
+    },
+    {
+     "id": "elna-senere",
+     "merke": "Elna",
+     "kol": "senere",
+     "tekst": {
+      "no": "Tavaro gikk konkurs i 1995.",
+      "da": "Tavaro gik konkurs i 1995.",
+      "sv": "Tavaro gick i konkurs 1995.",
+      "en": "Tavaro went bankrupt in 1995.",
+      "de": "Tavaro ging 1995 in Konkurs."
+     },
+     "kilder": [
+      "hls-tavaro"
+     ]
+    },
+    {
+     "id": "elna-eier",
+     "merke": "Elna",
+     "kol": "eier",
+     "tekst": {
+      "no": "Janome, fra 2006",
+      "da": "Janome, fra 2006",
+      "sv": "Janome, från 2006",
+      "en": "Janome, from 2006",
+      "de": "Janome, seit 2006"
+     },
+     "kilder": [
+      "wikipedia-elna-de",
+      "wikipedia-janome-ja"
+     ]
+    },
+    {
+     "id": "husqvarna-senere",
+     "merke": "Husqvarna",
+     "kol": "senere",
+     "tekst": {
+      "no": "Kjøpt av Electrolux i 1977 eller 1978. Symaskindelen ble solgt i 1997. Senere ble produksjonen flyttet til Kina.",
+      "da": "Købt af Electrolux i 1977 eller 1978. Symaskinedelen blev solgt i 1997. Senere blev produktionen flyttet til Kina.",
+      "sv": "Köpt av Electrolux 1977 eller 1978. Symaskinsdelen såldes 1997. Senare flyttades produktionen till Kina.",
+      "en": "Bought by Electrolux in 1977 or 1978. The sewing machine part was sold in 1997. Production later moved to China.",
+      "de": "1977 oder 1978 von Electrolux gekauft. Die Nähmaschinensparte wurde 1997 verkauft. Später zog die Produktion nach China."
+     },
+     "kilder": [
+      "wikipedia-husqvarna-sv",
+      "fiddlebase-husqvarna",
+      "wikipedia-vsm-group"
+     ]
+    },
+    {
+     "id": "husqvarna-eier",
+     "merke": "Husqvarna",
+     "kol": "eier",
+     "tekst": {
+      "no": "SVP Worldwide, sammen med Pfaff og Singer, fra 2006",
+      "da": "SVP Worldwide, sammen med Pfaff og Singer, fra 2006",
+      "sv": "SVP Worldwide, tillsammans med Pfaff och Singer, från 2006",
+      "en": "SVP Worldwide, together with Pfaff and Singer, from 2006",
+      "de": "SVP Worldwide, zusammen mit Pfaff und Singer, seit 2006"
+     },
+     "kilder": [
+      "wikipedia-vsm-group"
+     ]
+    },
+    {
+     "id": "janome-senere",
+     "merke": "Janome",
+     "kol": "senere",
+     "tekst": {
+      "no": "Startet på Taiwan i 1969 og i Thailand i 1988. Fabrikken i Koganei ble slått sammen med en annen i 1998.",
+      "da": "Startede på Taiwan i 1969 og i Thailand i 1988. Fabrikken i Koganei blev lagt sammen med en anden i 1998.",
+      "sv": "Startade på Taiwan 1969 och i Thailand 1988. Fabriken i Koganei slogs ihop med en annan 1998.",
+      "en": "Set up in Taiwan in 1969 and in Thailand in 1988. The Koganei factory was merged with another in 1998.",
+      "de": "Gründete 1969 eine Firma in Taiwan und 1988 in Thailand. Das Werk Koganei wurde 1998 mit einem anderen zusammengelegt."
+     },
+     "kilder": [
+      "finboard-janome"
+     ]
+    },
+    {
+     "id": "janome-eier",
+     "merke": "Janome",
+     "kol": "eier",
+     "tekst": {
+      "no": "Eget firma. Kjøpte New Home i 1960 og Elna i 2006.",
+      "da": "Eget firma. Købte New Home i 1960 og Elna i 2006.",
+      "sv": "Eget företag. Köpte New Home 1960 och Elna 2006.",
+      "en": "Its own firm. Bought New Home in 1960 and Elna in 2006.",
+      "de": "Eigene Firma. Kaufte 1960 New Home und 2006 Elna."
+     },
+     "kilder": [
+      "wikipedia-janome-ja"
+     ]
+    },
+    {
+     "id": "juki-senere",
+     "merke": "Juki",
+     "kol": "senere",
+     "tekst": {
+      "no": "Begynte å eksportere industrimaskiner i 1957. Selger fortsatt symaskiner til hjemmet også.",
+      "da": "Begyndte at eksportere industrimaskiner i 1957. Sælger stadig også symaskiner til hjemmet.",
+      "sv": "Började exportera industrimaskiner 1957. Säljer fortfarande även symaskiner för hemmet.",
+      "en": "Began exporting industrial machines in 1957. Still sells home sewing machines too.",
+      "de": "Exportiert seit 1957 Industriemaschinen. Verkauft weiterhin auch Haushaltsnähmaschinen."
+     },
+     "kilder": [
+      "juki-investorer"
+     ]
+    },
+    {
+     "id": "necchi-senere",
+     "merke": "Necchi",
+     "kol": "senere",
+     "tekst": {
+      "no": "Fabrikkene i Pavia ble stengt. I dag er det mest maskiner som er satt sammen i andre land.",
+      "da": "Fabrikkerne i Pavia blev lukket. I dag er det mest maskiner, som er samlet i andre lande.",
+      "sv": "Fabrikerna i Pavia stängdes. I dag är det mest maskiner som satts ihop i andra länder.",
+      "en": "The factories in Pavia were closed. Today it is mostly machines assembled in other countries.",
+      "de": "Die Fabriken in Pavia wurden geschlossen. Heute sind es meist Maschinen, die in anderen Ländern montiert werden."
+     },
+     "kilder": [
+      "wikipedia-necchi"
+     ]
+    },
+    {
+     "id": "necchi-eier",
+     "merke": "Necchi",
+     "kol": "eier",
+     "tekst": {
+      "no": "Alpian Italia kjøpte symaskindelen i 2006. Firmaet tok navnet Necchi i 2011.",
+      "da": "Alpian Italia købte symaskinedelen i 2006. Firmaet tog navnet Necchi i 2011.",
+      "sv": "Alpian Italia köpte symaskinsdelen 2006. Företaget tog namnet Necchi 2011.",
+      "en": "Alpian Italia bought the sewing machine part in 2006. The firm took the name Necchi in 2011.",
+      "de": "Alpian Italia kaufte 2006 die Nähmaschinensparte. Die Firma nahm 2011 den Namen Necchi an."
+     },
+     "kilder": [
+      "wikipedia-necchi"
+     ]
+    },
+    {
+     "id": "pfaff-senere",
+     "merke": "Pfaff",
+     "kol": "senere",
+     "tekst": {
+      "no": "Konkurs i 1999. Produksjonen i Kaiserslautern sluttet i 2004.",
+      "da": "Konkurs i 1999. Produktionen i Kaiserslautern sluttede i 2004.",
+      "sv": "Konkurs 1999. Produktionen i Kaiserslautern upphörde 2004.",
+      "en": "Bankrupt in 1999. Production in Kaiserslautern ended in 2004.",
+      "de": "Konkurs 1999. Die Produktion in Kaiserslautern endete 2004."
+     },
+     "kilder": [
+      "pfaff-quartier-historie"
+     ]
+    },
+    {
+     "id": "pfaff-eier",
+     "merke": "Pfaff",
+     "kol": "eier",
+     "tekst": {
+      "no": "SVP Worldwide, sammen med Husqvarna Viking og Singer, fra 2006",
+      "da": "SVP Worldwide, sammen med Husqvarna Viking og Singer, fra 2006",
+      "sv": "SVP Worldwide, tillsammans med Husqvarna Viking och Singer, från 2006",
+      "en": "SVP Worldwide, together with Husqvarna Viking and Singer, from 2006",
+      "de": "SVP Worldwide, zusammen mit Husqvarna Viking und Singer, seit 2006"
+     },
+     "kilder": [
+      "wikipedia-vsm-group"
+     ]
+    },
+    {
+     "id": "singer-senere",
+     "merke": "Singer",
+     "kol": "senere",
+     "tekst": {
+      "no": "Fabrikken i Clydebank stengte i 1980.",
+      "da": "Fabrikken i Clydebank lukkede i 1980.",
+      "sv": "Fabriken i Clydebank stängde 1980.",
+      "en": "The Clydebank factory closed in 1980.",
+      "de": "Die Fabrik in Clydebank schloss 1980."
+     },
+     "kilder": [
+      "wdc-singer-fabrikken"
+     ]
+    },
+    {
+     "id": "singer-senere-1999",
+     "merke": "Singer",
+     "kol": "senere",
+     "tekst": {
+      "no": "Firmaet søkte konkursbeskyttelse i USA i 1999.",
+      "da": "Firmaet søgte konkursbeskyttelse i USA i 1999.",
+      "sv": "Företaget sökte konkursskydd i USA 1999.",
+      "en": "The firm filed for bankruptcy protection in the USA in 1999.",
+      "de": "Die Firma beantragte 1999 in den USA Gläubigerschutz."
+     },
+     "kilder": [
+      "fundinguniverse-singer"
+     ]
+    },
+    {
+     "id": "singer-eier",
+     "merke": "Singer",
+     "kol": "eier",
+     "tekst": {
+      "no": "SVP Worldwide, sammen med Husqvarna Viking og Pfaff, fra 2006",
+      "da": "SVP Worldwide, sammen med Husqvarna Viking og Pfaff, fra 2006",
+      "sv": "SVP Worldwide, tillsammans med Husqvarna Viking och Pfaff, från 2006",
+      "en": "SVP Worldwide, together with Husqvarna Viking and Pfaff, from 2006",
+      "de": "SVP Worldwide, zusammen mit Husqvarna Viking und Pfaff, seit 2006"
+     },
+     "kilder": [
+      "wikipedia-vsm-group"
+     ]
+    }
+   ]
+  }
+ ]
+}

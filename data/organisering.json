@@ -1,0 +1,652 @@
+{
+ "tittel": {
+  "no": "Slik var fabrikkene organisert",
+  "da": "Sådan var fabrikkerne organiseret",
+  "sv": "Så var fabrikerna organiserade",
+  "en": "How the factories were organised",
+  "de": "So waren die Fabriken organisiert"
+ },
+ "ingress": {
+  "no": "En symaskin gikk gjennom mange hender. Her ser du hvilke avdelinger den var innom, hvem som bestemte, hvem som gjorde hva, og hva fabrikkene kjøpte av andre.",
+  "da": "En symaskine gik gennem mange hænder. Her ser du, hvilke afdelinger den var igennem, hvem der bestemte, hvem der gjorde hvad, og hvad fabrikkerne købte af andre.",
+  "sv": "En symaskin gick genom många händer. Här ser du vilka avdelningar den passerade, vem som bestämde, vem som gjorde vad och vad fabrikerna köpte av andra.",
+  "en": "A sewing machine passed through many hands. Here you can see which departments it went through, who was in charge, who did what, and what the factories bought from others.",
+  "de": "Eine Nähmaschine ging durch viele Hände. Hier sehen Sie, welche Abteilungen sie durchlief, wer das Sagen hatte, wer was tat und was die Fabriken von anderen kauften."
+ },
+ "forbehold": {
+  "no": "Vi har ikke funnet et fullstendig organisasjonskart for noen fabrikk. Vi vet mest om Singer og lite om Husqvarna etter 1900, Bernina og de japanske fabrikkene innenfra. Eksemplene er fra ulike år og kan ikke sammenlignes direkte.",
+  "da": "Vi har ikke fundet et fuldstændigt organisationsdiagram for nogen fabrik. Vi ved mest om Singer og kun lidt om Husqvarna efter 1900, Bernina og de japanske fabrikker indefra. Eksemplerne er fra forskellige år og kan ikke sammenlignes direkte.",
+  "sv": "Vi har inte hittat något fullständigt organisationsschema för någon fabrik. Vi vet mest om Singer och lite om Husqvarna efter 1900, Bernina och de japanska fabrikerna inifrån. Exemplen är från olika år och kan inte jämföras direkt.",
+  "en": "We have not found a complete organisation chart for any factory. We know most about Singer, and little about Husqvarna after 1900, Bernina or the Japanese factories from the inside. The examples are from different years and cannot be compared directly.",
+  "de": "Ein vollständiges Organigramm haben wir für keine Fabrik gefunden. Am meisten wissen wir über Singer, wenig über Husqvarna nach 1900, Bernina und das Innenleben der japanischen Fabriken. Die Beispiele stammen aus verschiedenen Jahren und sind nicht direkt vergleichbar."
+ },
+ "deler": [
+  {
+   "id": "veien",
+   "tittel": {
+    "no": "Veien gjennom fabrikken",
+    "da": "Vejen gennem fabrikken",
+    "sv": "Vägen genom fabriken",
+    "en": "The way through the factory",
+    "de": "Der Weg durch die Fabrik"
+   },
+   "avsnitt": [
+    {
+     "id": "stoperiet",
+     "tittel": {
+      "no": "Støperiet: her begynte maskinen",
+      "da": "Støberiet: her begyndte maskinen",
+      "sv": "Gjuteriet: här började maskinen",
+      "en": "The foundry: where the machine began",
+      "de": "Die Gießerei: Hier begann die Maschine"
+     },
+     "tekst": {
+      "no": "Singers egen bok fra 1880 tar oss med gjennom fabrikken i Elizabethport i USA. Den roser firmaet, men viser rekkefølgen godt. I støperiet arbeidet 400 menn. Om formiddagen laget de former av sand. Om ettermiddagen fylte de dem med smeltet jern til armer, bunnplater, bein og hjul.",
+      "da": "Singers egen bog fra 1880 tager os med gennem fabrikken i Elizabethport i USA. Den roser firmaet, men viser rækkefølgen godt. I støberiet arbejdede 400 mænd. Om formiddagen lavede de forme af sand. Om eftermiddagen fyldte de dem med smeltet jern til arme, bundplader, ben og hjul.",
+      "sv": "Singers egen bok från 1880 tar oss med genom fabriken i Elizabethport i USA. Den berömmer företaget men visar ordningen väl. I gjuteriet arbetade 400 män. På förmiddagen gjorde de formar av sand. På eftermiddagen fyllde de dem med smält järn till armar, bottenplattor, ben och hjul.",
+      "en": "Singer's own book from 1880 takes us through the factory at Elizabethport in the USA. It praises the company, but shows the sequence well. The foundry employed 400 men. In the morning they made moulds from sand. In the afternoon they filled them with molten iron for arms, beds, legs and wheels.",
+      "de": "Singers eigenes Buch von 1880 führt durch die Fabrik in Elizabethport in den USA. Es lobt die Firma, zeigt die Reihenfolge aber gut. In der Gießerei arbeiteten 400 Männer. Vormittags stellten sie Formen aus Sand her. Nachmittags füllten sie diese mit flüssigem Eisen für Arme, Grundplatten, Beine und Räder."
+     },
+     "kilder": [
+      "gutenberg-genius-rewarded-1880"
+     ]
+    },
+    {
+     "id": "maskinering",
+     "tittel": {
+      "no": "Smie og maskinsal",
+      "da": "Smedje og maskinsal",
+      "sv": "Smedja och maskinsal",
+      "en": "Forge and machine shop",
+      "de": "Schmiede und Maschinensaal"
+     },
+     "tekst": {
+      "no": "Ståldelene kom fra smia. Der formet store fallhammere for eksempel en skyttel med ett slag. Andre avdelinger boret, freste og polerte delene. Skruer, fjærer og nåler ble laget hver for seg, og ett verksted laget og reparerte bare verktøy.",
+      "da": "Ståldelene kom fra smedjen. Der formede store faldhamre for eksempel en skyttel med ét slag. Andre afdelinger borede, fræsede og polerede delene. Skruer, fjedre og nåle blev lavet hver for sig, og ét værksted lavede og reparerede kun værktøj.",
+      "sv": "Ståldelarna kom från smedjan. Där formade stora fallhammare till exempel en skyttel med ett slag. Andra avdelningar borrade, fräste och polerade delarna. Skruvar, fjädrar och nålar tillverkades var för sig, och en verkstad gjorde och reparerade bara verktyg.",
+      "en": "The steel parts came from the forge. There, large drop hammers shaped a shuttle, for example, with a single blow. Other departments drilled, milled and polished the parts. Screws, springs and needles were each made separately, and one workshop only made and repaired tools.",
+      "de": "Die Stahlteile kamen aus der Schmiede. Dort formten große Fallhämmer zum Beispiel ein Schiffchen mit einem einzigen Schlag. Andere Abteilungen bohrten, frästen und polierten die Teile. Schrauben, Federn und Nadeln wurden jeweils getrennt gefertigt, und eine Werkstatt baute und reparierte nur Werkzeuge."
+     },
+     "kilder": [
+      "gutenberg-genius-rewarded-1880"
+     ]
+    },
+    {
+     "id": "dekor",
+     "tittel": {
+      "no": "Lakk og gull",
+      "da": "Lak og guld",
+      "sv": "Lack och guld",
+      "en": "Lacquer and gold",
+      "de": "Lack und Gold"
+     },
+     "tekst": {
+      "no": "Armen og bunnplaten ble lakkert og slipt tre ganger. Så malte en mann mønsteret på frihånd med pensel. En annen la på bladgull, og en tredje gned bort det som ikke satt fast. Selv pynten var altså delt mellom flere.",
+      "da": "Armen og bundpladen blev lakeret og slebet tre gange. Så malede en mand mønstret på fri hånd med pensel. En anden lagde bladguld på, og en tredje gned det væk, som ikke sad fast. Selv pynten var altså delt mellem flere.",
+      "sv": "Armen och bottenplattan lackerades och slipades tre gånger. Sedan målade en man mönstret på fri hand med pensel. En annan lade på bladguld, och en tredje gned bort det som inte satt fast. Till och med dekoren var alltså uppdelad på flera.",
+      "en": "The arm and bed were lacquered and rubbed down three times. Then one man painted the pattern freehand with a brush. Another laid on gold leaf, and a third rubbed off what had not stuck. Even the decoration was shared between several people.",
+      "de": "Arm und Grundplatte wurden dreimal lackiert und geschliffen. Dann malte ein Mann das Muster freihand mit dem Pinsel. Ein zweiter legte Blattgold auf, ein dritter rieb ab, was nicht haftete. Selbst die Verzierung war also auf mehrere verteilt."
+     },
+     "kilder": [
+      "gutenberg-genius-rewarded-1880"
+     ]
+    },
+    {
+     "id": "kontroll",
+     "tittel": {
+      "no": "Kontroll, montering og prøvesøm",
+      "da": "Kontrol, montering og prøvesyning",
+      "sv": "Kontroll, montering och provsömnad",
+      "en": "Inspection, assembly and test sewing",
+      "de": "Prüfung, Montage und Probenähen"
+     },
+     "tekst": {
+      "no": "Hver del ble målt før den kom på lager. Derfra gikk delene til montering. Den ferdige maskinen ble kjørt i høy fart med dampkraft, justert og kontrollert igjen. Til slutt prøvesydde over femti unge kvinner. Så ble maskinen satt på bord og pakket.",
+      "da": "Hver del blev målt, før den kom på lager. Derfra gik delene til montering. Den færdige maskine blev kørt ved høj fart med dampkraft, justeret og kontrolleret igen. Til sidst prøvesyede over halvtreds unge kvinder. Så blev maskinen sat på bord og pakket.",
+      "sv": "Varje del mättes innan den kom till lagret. Därifrån gick delarna till montering. Den färdiga maskinen kördes i hög fart med ångkraft, justerades och kontrollerades igen. Till sist provsydde över femtio unga kvinnor. Sedan sattes maskinen på bord och packades.",
+      "en": "Every part was measured before it went into stock. From there the parts went to assembly. The finished machine was run at high speed by steam, adjusted and inspected again. Finally, more than fifty young women test-sewed. Then the machine was fixed to its table and packed.",
+      "de": "Jedes Teil wurde gemessen, bevor es ins Lager kam. Von dort gingen die Teile in die Montage. Die fertige Maschine lief mit Dampfkraft auf hohem Tempo, wurde eingestellt und erneut geprüft. Zuletzt nähten über fünfzig junge Frauen zur Probe. Dann kam die Maschine auf den Tisch und wurde verpackt."
+     },
+     "kilder": [
+      "gutenberg-genius-rewarded-1880"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avdelinger",
+   "tittel": {
+    "no": "Fra fire til 41 avdelinger",
+    "da": "Fra fire til 41 afdelinger",
+    "sv": "Från fyra till 41 avdelningar",
+    "en": "From four to 41 departments",
+    "de": "Von vier bis 41 Abteilungen"
+   },
+   "avsnitt": [
+    {
+     "id": "clydebank",
+     "tittel": {
+      "no": "Clydebank: 41 avdelinger",
+      "da": "Clydebank: 41 afdelinger",
+      "sv": "Clydebank: 41 avdelningar",
+      "en": "Clydebank: 41 departments",
+      "de": "Clydebank: 41 Abteilungen"
+     },
+     "tekst": {
+      "no": "Singers fabrikk i Clydebank i Skottland hadde 41 avdelinger i 1911. Over 12 000 mennesker arbeidet der. Arbeidet var delt opp i stadig mindre oppgaver, og nye automatiske maskiner tok over en del av det.",
+      "da": "Singers fabrik i Clydebank i Skotland havde 41 afdelinger i 1911. Over 12.000 mennesker arbejdede der. Arbejdet var delt op i stadig mindre opgaver, og nye automatiske maskiner overtog en del af det.",
+      "sv": "Singers fabrik i Clydebank i Skottland hade 41 avdelningar 1911. Över 12 000 människor arbetade där. Arbetet var uppdelat i allt mindre uppgifter, och nya automatiska maskiner tog över en del av det.",
+      "en": "Singer's factory at Clydebank in Scotland had 41 departments in 1911. More than 12,000 people worked there. The work was divided into ever smaller tasks, and new automatic machines took over some of it.",
+      "de": "Singers Fabrik im schottischen Clydebank hatte 1911 41 Abteilungen. Über 12.000 Menschen arbeiteten dort. Die Arbeit war in immer kleinere Aufgaben zerlegt, und neue automatische Maschinen übernahmen einen Teil davon."
+     },
+     "kilder": [
+      "maguiness-singer-1911"
+     ]
+    },
+    {
+     "id": "necchi",
+     "tittel": {
+      "no": "Necchi: fire hovedområder",
+      "da": "Necchi: fire hovedområder",
+      "sv": "Necchi: fyra huvudområden",
+      "en": "Necchi: four main sections",
+      "de": "Necchi: vier Hauptbereiche"
+     },
+     "tekst": {
+      "no": "Rundt 1947 var Necchi i Pavia delt i fire: støperi, industrimaskiner, husholdningsmaskiner og snekkerverksted. Snekkerne laget møblene som maskinene sto i. Da arbeidet omtrent 1200 mennesker der.",
+      "da": "Omkring 1947 var Necchi i Pavia delt i fire: støberi, industrimaskiner, husholdningsmaskiner og snedkerværksted. Snedkerne lavede møblerne, som maskinerne stod i. Dengang arbejdede omkring 1200 mennesker der.",
+      "sv": "Omkring 1947 var Necchi i Pavia uppdelat i fyra: gjuteri, industrimaskiner, hushållsmaskiner och snickeri. Snickarna gjorde möblerna som maskinerna stod i. Då arbetade omkring 1 200 människor där.",
+      "en": "Around 1947, Necchi in Pavia was divided into four: foundry, industrial machines, household machines and cabinetmaking. The cabinetmakers built the furniture that held the machines. About 1,200 people worked there at the time.",
+      "de": "Um 1947 war Necchi in Pavia viergeteilt: Gießerei, Industriemaschinen, Haushaltsmaschinen und Tischlerei. Die Tischler bauten die Möbel, in denen die Maschinen standen. Damals arbeiteten dort etwa 1200 Menschen."
+     },
+     "kilder": [
+      "treccani-necchi"
+     ]
+    },
+    {
+     "id": "huskvarna",
+     "tittel": {
+      "no": "Huskvarna: fra benk til benk",
+      "da": "Huskvarna: fra bænk til bænk",
+      "sv": "Huskvarna: från bänk till bänk",
+      "en": "Huskvarna: from bench to bench",
+      "de": "Huskvarna: von Werkbank zu Werkbank"
+     },
+     "tekst": {
+      "no": "Huskvarna laget mye mer enn symaskiner. I 1880 lå symaskinverkstedet i en øvre etasje, mens våpen og støpegods ble laget andre steder på fabrikken. Delene gikk fra benk til benk. Slik kunne maskinen bli billig nok, het det i en reportasje. Lærlinger lærte lakkering og gravering av mestere fra Tyskland og Belgia.",
+      "da": "Huskvarna lavede meget mere end symaskiner. I 1880 lå symaskineværkstedet på en øvre etage, mens våben og støbegods blev lavet andre steder på fabrikken. Delene gik fra bænk til bænk. Sådan kunne maskinen blive billig nok, hed det i en reportage. Lærlinge lærte lakering og gravering af mestre fra Tyskland og Belgien.",
+      "sv": "Huskvarna tillverkade mycket mer än symaskiner. År 1880 låg symaskinsverkstaden på en övre våning, medan vapen och gjutgods gjordes på andra håll i fabriken. Delarna gick från bänk till bänk. Så kunde maskinen bli billig nog, hette det i ett reportage. Lärlingar lärde sig lackering och gravyr av mästare från Tyskland och Belgien.",
+      "en": "Huskvarna made much more than sewing machines. In 1880 the sewing machine workshop was on an upper floor, while guns and castings were made elsewhere in the works. Parts passed from bench to bench. That was how the machine could be made cheaply enough, said a magazine report. Apprentices learned lacquering and engraving from masters from Germany and Belgium.",
+      "de": "In Huskvarna entstand viel mehr als Nähmaschinen. 1880 lag die Nähmaschinenwerkstatt in einem oberen Stockwerk, Waffen und Gusswaren wurden anderswo im Werk gefertigt. Die Teile gingen von Werkbank zu Werkbank. Nur so werde die Maschine billig genug, hieß es in einer Reportage. Lehrlinge lernten Lackieren und Gravieren bei Meistern aus Deutschland und Belgien."
+     },
+     "kilder": [
+      "runeberg-familj-journalen-husqvarna-339"
+     ]
+    },
+    {
+     "id": "pfaff",
+     "tittel": {
+      "no": "Pfaff: nye avdelinger i 1902",
+      "da": "Pfaff: nye afdelinger i 1902",
+      "sv": "Pfaff: nya avdelningar 1902",
+      "en": "Pfaff: new departments in 1902",
+      "de": "Pfaff: neue Abteilungen 1902"
+     },
+     "tekst": {
+      "no": "Da fabrikken i Kaiserslautern vokste, ble arbeidet skilt ut i flere avdelinger. I 1902 fikk sliping, galvanisering, herding og stansing hver sin.",
+      "da": "Da fabrikken i Kaiserslautern voksede, blev arbejdet skilt ud i flere afdelinger. I 1902 fik slibning, galvanisering, hærdning og stansning hver sin.",
+      "sv": "När fabriken i Kaiserslautern växte delades arbetet upp i fler avdelningar. År 1902 fick slipning, galvanisering, härdning och stansning var sin.",
+      "en": "As the factory in Kaiserslautern grew, the work was split into more departments. In 1902, grinding, electroplating, hardening and stamping each got their own.",
+      "de": "Als die Fabrik in Kaiserslautern wuchs, wurde die Arbeit auf mehr Abteilungen verteilt. 1902 bekamen Schleiferei, Galvanik, Härterei und Stanzerei jeweils eine eigene."
+     },
+     "kilder": [
+      "pfaff-quartier-historie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ledelse",
+   "tittel": {
+    "no": "Hvem bestemte?",
+    "da": "Hvem bestemte?",
+    "sv": "Vem bestämde?",
+    "en": "Who was in charge?",
+    "de": "Wer hatte das Sagen?"
+   },
+   "avsnitt": [
+    {
+     "id": "familien",
+     "tittel": {
+      "no": "Familien eide og ledet",
+      "da": "Familien ejede og ledede",
+      "sv": "Familjen ägde och ledde",
+      "en": "The family owned and managed",
+      "de": "Die Familie besaß und leitete"
+     },
+     "tekst": {
+      "no": "Pfaff var lenge en familiebedrift. Lina Pfaff ledet firmaet fra 1917. Det var altså en kvinne som styrte da fabrikken vokste til 2600 ansatte i 1926.",
+      "da": "Pfaff var længe en familievirksomhed. Lina Pfaff ledede firmaet fra 1917. Det var altså en kvinde, der styrede, da fabrikken voksede til 2600 ansatte i 1926.",
+      "sv": "Pfaff var länge ett familjeföretag. Lina Pfaff ledde företaget från 1917. Det var alltså en kvinna som styrde när fabriken växte till 2 600 anställda 1926.",
+      "en": "Pfaff was a family business for a long time. Lina Pfaff led the company from 1917. So a woman was in charge as the factory grew to 2,600 employees in 1926.",
+      "de": "Pfaff war lange ein Familienbetrieb. Lina Pfaff leitete die Firma ab 1917. Es war also eine Frau, die das Unternehmen führte, als die Fabrik bis 1926 auf 2600 Beschäftigte wuchs."
+     },
+     "kilder": [
+      "wikipedia-pfaff-firma"
+     ]
+    },
+    {
+     "id": "alfa",
+     "tittel": {
+      "no": "Arbeiderne eide fabrikken",
+      "da": "Arbejderne ejede fabrikken",
+      "sv": "Arbetarna ägde fabriken",
+      "en": "The workers owned the factory",
+      "de": "Die Arbeiter besaßen die Fabrik"
+     },
+     "tekst": {
+      "no": "Alfa i Eibar i Spania var annerledes. Den ble startet i 1920 som et kooperativ, der arbeiderne også var aksjonærer. Kooperativets eget tekniske kontor konstruerte den første symaskinen i 1925. I 1940 ble Alfa et vanlig aksjeselskap.",
+      "da": "Alfa i Eibar i Spanien var anderledes. Den blev startet i 1920 som et kooperativ, hvor arbejderne også var aktionærer. Kooperativets eget tekniske kontor konstruerede den første symaskine i 1925. I 1940 blev Alfa et almindeligt aktieselskab.",
+      "sv": "Alfa i Eibar i Spanien var annorlunda. Det startade 1920 som ett kooperativ där arbetarna också var aktieägare. Kooperativets eget tekniska kontor konstruerade den första symaskinen 1925. År 1940 blev Alfa ett vanligt aktiebolag.",
+      "en": "Alfa in Eibar, Spain, was different. It started in 1920 as a cooperative in which the workers were also shareholders. The cooperative's own technical office designed its first sewing machine in 1925. In 1940 Alfa became an ordinary limited company.",
+      "de": "Alfa im spanischen Eibar war anders. Das Unternehmen begann 1920 als Genossenschaft, in der die Arbeiter zugleich Anteilseigner waren. Das eigene technische Büro konstruierte 1925 die erste Nähmaschine. 1940 wurde Alfa eine gewöhnliche Aktiengesellschaft."
+     },
+     "kilder": [
+      "euskadi-alfa-modelo-a",
+      "wikipedia-alfa"
+     ]
+    },
+    {
+     "id": "podolsk",
+     "tittel": {
+      "no": "Podolsk: sjefen kom fra USA",
+      "da": "Podolsk: chefen kom fra USA",
+      "sv": "Podolsk: chefen kom från USA",
+      "en": "Podolsk: the manager came from the USA",
+      "de": "Podolsk: Der Direktor kam aus den USA"
+     },
+     "tekst": {
+      "no": "Singers fabrikk i Podolsk i Russland ble ledet av amerikaneren Walter Dixon. Under ham sto avdelingsledere og formenn. Noen arbeidet seg opp: En mekaniker som begynte i 1898, endte som leder for avdelingen for understell og for forsendelsen. I 1905 streiket arbeiderne for kortere dag og mer lønn.",
+      "da": "Singers fabrik i Podolsk i Rusland blev ledet af amerikaneren Walter Dixon. Under ham stod afdelingsledere og værkførere. Nogle arbejdede sig op: En mekaniker, der begyndte i 1898, endte som leder for afdelingen for understel og for forsendelsen. I 1905 strejkede arbejderne for kortere dag og mere i løn.",
+      "sv": "Singers fabrik i Podolsk i Ryssland leddes av amerikanen Walter Dixon. Under honom fanns avdelningschefer och förmän. Några arbetade sig upp: En mekaniker som började 1898 slutade som chef för avdelningen för stativ och för leveranserna. År 1905 strejkade arbetarna för kortare arbetsdag och högre lön.",
+      "en": "Singer's factory at Podolsk in Russia was run by an American, Walter Dixon. Below him were department managers and foremen. Some worked their way up: a mechanic who started in 1898 ended up managing the stand department and shipping. In 1905 the workers went on strike for shorter hours and more pay.",
+      "de": "Singers Fabrik im russischen Podolsk leitete der Amerikaner Walter Dixon. Unter ihm standen Abteilungsleiter und Vorarbeiter. Manche stiegen auf: Ein Mechaniker, der 1898 anfing, leitete am Ende die Abteilung für Gestelle und den Versand. 1905 streikten die Arbeiter für kürzere Arbeitszeit und mehr Lohn."
+     },
+     "kilder": [
+      "himsl-singer-russland"
+     ]
+    },
+    {
+     "id": "formenn",
+     "tittel": {
+      "no": "Formannen og stoppeklokken",
+      "da": "Værkføreren og stopuret",
+      "sv": "Förmannen och stoppuret",
+      "en": "The foreman and the stopwatch",
+      "de": "Der Vorarbeiter und die Stoppuhr"
+     },
+     "tekst": {
+      "no": "I Clydebank var det formennene arbeiderne møtte hver dag. De tok tiden på hver oppgave med stoppeklokke. Tiden ble satt etter den raskeste. Klarte folk å arbeide enda fortere, kunne betalingen per stykke bli satt ned.",
+      "da": "I Clydebank var det værkførerne, arbejderne mødte hver dag. De tog tid på hver opgave med stopur. Tiden blev sat efter den hurtigste. Kunne folk arbejde endnu hurtigere, kunne betalingen pr. stykke blive sat ned.",
+      "sv": "I Clydebank var det förmännen arbetarna mötte varje dag. De tog tid på varje uppgift med stoppur. Tiden sattes efter den snabbaste. Klarade folk att arbeta ännu fortare kunde betalningen per styck sänkas.",
+      "en": "At Clydebank it was the foremen whom workers met every day. They timed each task with a stopwatch. The time was set by the fastest worker. If people managed to go faster still, the pay per piece could be cut.",
+      "de": "In Clydebank hatten die Arbeiter täglich mit den Vorarbeitern zu tun. Diese stoppten bei jeder Aufgabe die Zeit. Maßstab war der Schnellste. Schafften die Leute noch mehr, konnte der Lohn pro Stück gesenkt werden."
+     },
+     "kilder": [
+      "maguiness-singer-1911"
+     ]
+    },
+    {
+     "id": "dagen",
+     "tittel": {
+      "no": "Dagen begynte klokken sju",
+      "da": "Dagen begyndte klokken syv",
+      "sv": "Dagen började klockan sju",
+      "en": "The day began at seven",
+      "de": "Der Tag begann um sieben"
+     },
+     "tekst": {
+      "no": "En mann som begynte på fabrikken i Clydebank i oktober 1911, fortalte om dagen sin mange år senere. Han arbeidet fra klokken sju til omtrent halv seks, og til halv ett på lørdager. Det var ikke lov å drikke te eller spise underveis fra sju til tolv. Den som ble tatt i å røyke på toalettet, kunne miste jobben på stedet.",
+      "da": "En mand, der begyndte på fabrikken i Clydebank i oktober 1911, fortalte om sin dag mange år senere. Han arbejdede fra klokken syv til omkring halv seks og til halv et om lørdagen. Det var ikke tilladt at drikke te eller spise undervejs fra syv til tolv. Den, der blev taget i at ryge på toilettet, kunne miste jobbet på stedet.",
+      "sv": "En man som började på fabriken i Clydebank i oktober 1911 berättade om sin dag många år senare. Han arbetade från klockan sju till omkring halv sex, och till halv ett på lördagar. Det var inte tillåtet att dricka te eller äta under tiden från sju till tolv. Den som ertappades med att röka på toaletten kunde förlora jobbet på stället.",
+      "en": "A man who started at the Clydebank factory in October 1911 described his day many years later. He worked from seven until about half past five, and until half past twelve on Saturdays. Drinking tea or eating was not allowed between seven and twelve. Anyone caught smoking in the toilets could lose their job on the spot.",
+      "de": "Ein Mann, der im Oktober 1911 in der Fabrik in Clydebank anfing, schilderte viele Jahre später seinen Tag. Er arbeitete von sieben bis etwa halb sechs, samstags bis halb eins. Zwischen sieben und zwölf durfte man weder Tee trinken noch essen. Wer beim Rauchen auf der Toilette erwischt wurde, konnte sofort entlassen werden."
+     },
+     "kilder": [
+      "griffin-clydeside"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arbeidsdeling",
+   "tittel": {
+    "no": "Kvinner og menn",
+    "da": "Kvinder og mænd",
+    "sv": "Kvinnor och män",
+    "en": "Women and men",
+    "de": "Frauen und Männer"
+   },
+   "avsnitt": [
+    {
+     "id": "fagarbeid",
+     "tittel": {
+      "no": "Fagene var for menn",
+      "da": "Fagene var for mænd",
+      "sv": "Yrkena var för män",
+      "en": "The trades were for men",
+      "de": "Die Handwerksberufe waren Männersache"
+     },
+     "tekst": {
+      "no": "I Clydebank var omtrent 3000 av de over 12 000 ansatte kvinner i 1911. Fagarbeiderne, som mekanikere, formere og snekkere, var menn. Kvinner polerte blant annet symaskinskap.",
+      "da": "I Clydebank var omkring 3000 af de over 12.000 ansatte kvinder i 1911. Faglærte som mekanikere, formere og snedkere var mænd. Kvinder polerede blandt andet symaskineskabe.",
+      "sv": "I Clydebank var omkring 3 000 av de över 12 000 anställda kvinnor 1911. Yrkesarbetarna, som mekaniker, formare och snickare, var män. Kvinnor polerade bland annat symaskinsskåp.",
+      "en": "At Clydebank, about 3,000 of the more than 12,000 employees were women in 1911. The skilled trades, such as engineers, moulders and joiners, were held by men. Women polished sewing machine cabinets, among other things.",
+      "de": "In Clydebank waren 1911 rund 3000 der über 12.000 Beschäftigten Frauen. Facharbeiter wie Mechaniker, Former und Tischler waren Männer. Frauen polierten unter anderem Nähmaschinenschränke."
+     },
+     "kilder": [
+      "maguiness-singer-1911"
+     ]
+    },
+    {
+     "id": "skapene",
+     "tittel": {
+      "no": "To slags lønn i samme gruppe",
+      "da": "To slags løn i samme gruppe",
+      "sv": "Två slags lön i samma grupp",
+      "en": "Two kinds of pay in one team",
+      "de": "Zwei Lohnarten in einer Gruppe"
+     },
+     "tekst": {
+      "no": "En gruppe som polerte symaskinskap i Clydebank, viser hvordan arbeidet var delt. Tolv kvinner fikk betalt per stykke. Tre fikk timelønn, og de kontrollerte arbeidet. I mars 1911 tok firmaet bort de tre, og de tolv måtte gjøre alt. Det førte til streik. Streikekomiteen hadde folk fra 37 av de 41 avdelingene.",
+      "da": "En gruppe, der polerede symaskineskabe i Clydebank, viser, hvordan arbejdet var delt. Tolv kvinder fik betaling pr. stykke. Tre fik timeløn, og de kontrollerede arbejdet. I marts 1911 fjernede firmaet de tre, og de tolv måtte gøre det hele. Det førte til strejke. Strejkekomiteen havde folk fra 37 af de 41 afdelinger.",
+      "sv": "En grupp som polerade symaskinsskåp i Clydebank visar hur arbetet var uppdelat. Tolv kvinnor fick betalt per styck. Tre fick timlön, och de kontrollerade arbetet. I mars 1911 tog företaget bort de tre, och de tolv fick göra allt. Det ledde till strejk. Strejkkommittén hade folk från 37 av de 41 avdelningarna.",
+      "en": "A team polishing sewing machine cabinets at Clydebank shows how work was divided. Twelve women were paid by the piece. Three were paid by time, and they inspected the work. In March 1911 the company removed the three, and the twelve had to do everything. That led to a strike. The strike committee had people from 37 of the 41 departments.",
+      "de": "Eine Gruppe, die in Clydebank Nähmaschinenschränke polierte, zeigt die Arbeitsteilung. Zwölf Frauen wurden pro Stück bezahlt. Drei bekamen Zeitlohn und prüften die Arbeit. Im März 1911 zog die Firma die drei ab, und die zwölf mussten alles machen. Das führte zum Streik. Im Streikkomitee saßen Leute aus 37 der 41 Abteilungen."
+     },
+     "kilder": [
+      "griffin-clydeside"
+     ]
+    },
+    {
+     "id": "motorene",
+     "tittel": {
+      "no": "Avdeling 47: kvinner bygde motorene",
+      "da": "Afdeling 47: kvinder byggede motorerne",
+      "sv": "Avdelning 47: kvinnor byggde motorerna",
+      "en": "Department 47: women built the motors",
+      "de": "Abteilung 47: Frauen bauten die Motoren"
+     },
+     "tekst": {
+      "no": "Senere fikk fabrikken i Clydebank også en avdeling for elektriske motorer. I avdeling 47 var det bare kvinner som laget dem.",
+      "da": "Senere fik fabrikken i Clydebank også en afdeling for elektriske motorer. I afdeling 47 var det kun kvinder, der lavede dem.",
+      "sv": "Senare fick fabriken i Clydebank också en avdelning för elmotorer. I avdelning 47 var det bara kvinnor som tillverkade dem.",
+      "en": "Later the Clydebank factory also had a department for electric motors. In Department 47, only women made them.",
+      "de": "Später hatte die Fabrik in Clydebank auch eine Abteilung für Elektromotoren. In Abteilung 47 bauten ausschließlich Frauen sie."
+     },
+     "kilder": [
+      "ismacs-kilbowie-kvinner"
+     ]
+    },
+    {
+     "id": "halvlonn",
+     "tittel": {
+      "no": "Halv lønn i Durlach",
+      "da": "Halv løn i Durlach",
+      "sv": "Halv lön i Durlach",
+      "en": "Half pay in Durlach",
+      "de": "Halber Lohn in Durlach"
+     },
+     "tekst": {
+      "no": "Gritzner i Durlach ansatte mange unge kvinner til arbeid som ikke krevde fagutdanning. De som polerte treverket i snekkerverkstedet, fikk omtrent halvparten av lønnen til mennene.",
+      "da": "Gritzner i Durlach ansatte mange unge kvinder til arbejde, der ikke krævede faguddannelse. De, der polerede træværket i snedkerværkstedet, fik omtrent halvdelen af mændenes løn.",
+      "sv": "Gritzner i Durlach anställde många unga kvinnor till arbete som inte krävde yrkesutbildning. De som polerade träet i snickeriet fick ungefär hälften av männens lön.",
+      "en": "Gritzner in Durlach hired many young women for work that needed no trade training. Those who polished the woodwork in the joinery earned about half as much as the men.",
+      "de": "Gritzner in Durlach stellte viele junge Frauen für ungelernte Arbeit ein. Wer in der Schreinerei das Holz polierte, bekam etwa halb so viel Lohn wie die Männer."
+     },
+     "kilder": [
+      "stadtlexikon-gritzner"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rettigheter",
+   "tittel": {
+    "no": "Fagforeninger og velferd",
+    "da": "Fagforeninger og velfærd",
+    "sv": "Fackföreningar och välfärd",
+    "en": "Unions and welfare",
+    "de": "Gewerkschaften und Fürsorge"
+   },
+   "avsnitt": [
+    {
+     "id": "tillitsvalgte",
+     "tittel": {
+      "no": "Clydebank fikk en fabrikkomité",
+      "da": "Clydebank fik et fabriksudvalg",
+      "sv": "Clydebank fick en fabrikskommitté",
+      "en": "Clydebank got a factory committee",
+      "de": "Clydebank bekam ein Fabrikkomitee"
+     },
+     "tekst": {
+      "no": "I 1911 var Singer sterkt imot fagforeninger. Etter andre verdenskrig var det annerledes. Fagforeningene pekte ut tillitsvalgte for hvert sitt område av fabrikken. En fabrikkomité møttes i arbeidstiden og forhandlet med ledelsen.",
+      "da": "I 1911 var Singer stærkt imod fagforeninger. Efter anden verdenskrig var det anderledes. Fagforeningerne udpegede tillidsfolk for hvert sit område af fabrikken. Et fabriksudvalg mødtes i arbejdstiden og forhandlede med ledelsen.",
+      "sv": "År 1911 var Singer starkt emot fackföreningar. Efter andra världskriget var det annorlunda. Fackföreningarna utsåg förtroendevalda för var sitt område av fabriken. En fabrikskommitté möttes på arbetstid och förhandlade med ledningen.",
+      "en": "In 1911 Singer was strongly opposed to trade unions. After the Second World War things were different. The unions appointed shop stewards, each for their own area of the factory. A factory committee met during working hours and negotiated with management.",
+      "de": "1911 war Singer entschieden gegen Gewerkschaften. Nach dem Zweiten Weltkrieg war das anders. Die Gewerkschaften benannten Vertrauensleute für je einen Bereich der Fabrik. Ein Fabrikkomitee tagte während der Arbeitszeit und verhandelte mit der Leitung."
+     },
+     "kilder": [
+      "maguiness-singer-1911",
+      "wdc-arkiv-gdc1"
+     ]
+    },
+    {
+     "id": "tavaro",
+     "tittel": {
+      "no": "Tavaro: ingen fagforening",
+      "da": "Tavaro: ingen fagforening",
+      "sv": "Tavaro: ingen fackförening",
+      "en": "Tavaro: no union",
+      "de": "Tavaro: keine Gewerkschaft"
+     },
+     "tekst": {
+      "no": "En kvinne som arbeidet hos Tavaro i Genève under krigen, har fortalt at det ikke var noen fagforening der. En overordnet tok tiden på henne. Dette er én persons minne, og det gjelder krigsårene, da fabrikken laget ammunisjon.",
+      "da": "En kvinde, der arbejdede hos Tavaro i Genève under krigen, har fortalt, at der ikke var nogen fagforening der. En overordnet tog tid på hende. Det er én persons minde, og det gælder krigsårene, hvor fabrikken lavede ammunition.",
+      "sv": "En kvinna som arbetade hos Tavaro i Genève under kriget har berättat att det inte fanns någon fackförening där. En överordnad tog tid på henne. Detta är en persons minne, och det gäller krigsåren, då fabriken tillverkade ammunition.",
+      "en": "A woman who worked at Tavaro in Geneva during the war said that there was no union there. A superior timed her work. This is one person's memory, from the war years, when the factory made ammunition.",
+      "de": "Eine Frau, die im Krieg bei Tavaro in Genf arbeitete, erzählte, dass es dort keine Gewerkschaft gab. Ein Vorgesetzter stoppte ihre Zeit. Das ist die Erinnerung einer einzelnen Person aus den Kriegsjahren, als die Fabrik Munition herstellte."
+     },
+     "kilder": [
+      "cdt-tavaro-intervju"
+     ]
+    },
+    {
+     "id": "kasser",
+     "tittel": {
+      "no": "Sykekasse og butikk i Huskvarna",
+      "da": "Sygekasse og butik i Huskvarna",
+      "sv": "Sjukkassa och butik i Huskvarna",
+      "en": "Sick fund and shop in Huskvarna",
+      "de": "Krankenkasse und Laden in Huskvarna"
+     },
+     "tekst": {
+      "no": "I 1880 hadde arbeiderne i Huskvarna en syke- og begravelseskasse. De hadde også en egen handelsforening. Bare de som arbeidet på fabrikken, kunne eie andeler i den. Fabrikken hadde egen skole.",
+      "da": "I 1880 havde arbejderne i Huskvarna en syge- og begravelseskasse. De havde også deres egen husholdningsforening med butik. Kun de, der arbejdede på fabrikken, kunne eje andele i den. Fabrikken havde egen skole.",
+      "sv": "År 1880 hade arbetarna i Huskvarna en sjukhjälps- och begravningskassa. De hade också en egen hushållsförening med butik. Bara de som arbetade på fabriken kunde äga andelar i den. Fabriken hade egen skola.",
+      "en": "In 1880 the workers in Huskvarna had a sickness and burial fund. They also had their own shopping association. Only people who worked at the factory could own shares in it. The factory had its own school.",
+      "de": "1880 hatten die Arbeiter in Huskvarna eine Kranken- und Sterbekasse. Sie hatten auch einen eigenen Konsumverein. Nur wer in der Fabrik arbeitete, konnte Anteile daran besitzen. Die Fabrik hatte eine eigene Schule."
+     },
+     "kilder": [
+      "runeberg-familj-journalen-husqvarna-339"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kjopt",
+   "tittel": {
+    "no": "Lage selv eller kjøpe?",
+    "da": "Lave selv eller købe?",
+    "sv": "Göra själv eller köpa?",
+    "en": "Make or buy?",
+    "de": "Selbst machen oder kaufen?"
+   },
+   "avsnitt": [
+    {
+     "id": "altselv",
+     "tittel": {
+      "no": "Singer laget nesten alt selv",
+      "da": "Singer lavede næsten alt selv",
+      "sv": "Singer gjorde nästan allt själv",
+      "en": "Singer made almost everything itself",
+      "de": "Singer machte fast alles selbst"
+     },
+     "tekst": {
+      "no": "Fabrikken i Elizabethport laget alt den trengte til symaskinene. Den laget også deler, og maskiner til å lage deler med, for Singers andre fabrikker.",
+      "da": "Fabrikken i Elizabethport lavede alt, hvad den havde brug for til symaskinerne. Den lavede også dele, og maskiner til at lave dele med, til Singers andre fabrikker.",
+      "sv": "Fabriken i Elizabethport tillverkade allt den behövde till symaskinerna. Den gjorde också delar, och maskiner för att göra delar med, åt Singers andra fabriker.",
+      "en": "The Elizabethport factory made everything it needed for the sewing machines. It also made parts, and machines for making parts, for Singer's other factories.",
+      "de": "Die Fabrik in Elizabethport stellte alles her, was sie für die Nähmaschinen brauchte. Sie lieferte auch Teile, und Maschinen zur Herstellung von Teilen, an Singers andere Fabriken."
+     },
+     "kilder": [
+      "ssi-elizabethport"
+     ]
+    },
+    {
+     "id": "necchistoperi",
+     "tittel": {
+      "no": "Necchi skilte ut støperiet",
+      "da": "Necchi skilte støberiet ud",
+      "sv": "Necchi skilde ut gjuteriet",
+      "en": "Necchi split off the foundry",
+      "de": "Necchi gliederte die Gießerei aus"
+     },
+     "tekst": {
+      "no": "I 1925 delte familien Necchi virksomheten. Vittorio Necchi beholdt symaskinene, mens søstrene og en svoger overtok støperiene og emaljeverket som et eget firma. Rundt 1947 hadde symaskinfirmaet likevel et støperi igjen.",
+      "da": "I 1925 delte familien Necchi virksomheden. Vittorio Necchi beholdt symaskinerne, mens søstrene og en svoger overtog støberierne og emaljeværket som et selvstændigt firma. Omkring 1947 havde symaskinefirmaet dog igen et støberi.",
+      "sv": "År 1925 delade familjen Necchi verksamheten. Vittorio Necchi behöll symaskinerna, medan systrarna och en svåger tog över gjuterierna och emaljverket som ett eget företag. Omkring 1947 hade symaskinsföretaget ändå ett gjuteri igen.",
+      "en": "In 1925 the Necchi family divided the business. Vittorio Necchi kept the sewing machines, while his sisters and a brother-in-law took over the foundries and enamel works as a separate company. Even so, by about 1947 the sewing machine company had a foundry again.",
+      "de": "1925 teilte die Familie Necchi das Unternehmen. Vittorio Necchi behielt die Nähmaschinen, seine Schwestern und ein Schwager übernahmen Gießereien und Emaillierwerk als eigene Firma. Um 1947 hatte die Nähmaschinenfirma dennoch wieder eine Gießerei."
+     },
+     "kilder": [
+      "treccani-necchi"
+     ]
+    },
+    {
+     "id": "elna",
+     "tittel": {
+      "no": "Elna: rundt tjue leverandører",
+      "da": "Elna: omkring tyve leverandører",
+      "sv": "Elna: omkring tjugo leverantörer",
+      "en": "Elna: about twenty suppliers",
+      "de": "Elna: rund zwanzig Zulieferer"
+     },
+     "tekst": {
+      "no": "Da Tavaro begynte med symaskinen Elna i 1940, laget ikke fabrikken alt selv. Omtrent tjue andre firmaer laget deler til den.",
+      "da": "Da Tavaro begyndte med symaskinen Elna i 1940, lavede fabrikken ikke alt selv. Omkring tyve andre firmaer lavede dele til den.",
+      "sv": "När Tavaro började med symaskinen Elna 1940 gjorde fabriken inte allt själv. Omkring tjugo andra företag tillverkade delar till den.",
+      "en": "When Tavaro started on the Elna sewing machine in 1940, the factory did not make everything itself. About twenty other companies made parts for it.",
+      "de": "Als Tavaro 1940 mit der Nähmaschine Elna begann, stellte die Fabrik nicht alles selbst her. Rund zwanzig andere Firmen fertigten Teile dafür."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "osaka",
+     "tittel": {
+      "no": "Japan: to måter side om side",
+      "da": "Japan: to måder side om side",
+      "sv": "Japan: två sätt sida vid sida",
+      "en": "Japan: two ways side by side",
+      "de": "Japan: zwei Wege nebeneinander"
+     },
+     "tekst": {
+      "no": "I 1950 hadde Japan omtrent 140 firmaer som laget deler selv, og omtrent 2000 som satte sammen maskiner av kjøpte deler. I en undersøkelse fra Osaka hadde et firma av den første typen 388 arbeidere, og et av den andre 96. Kvaliteten ble regnet som omtrent like god.",
+      "da": "I 1950 havde Japan omkring 140 firmaer, der selv lavede dele, og omkring 2000, der samlede maskiner af købte dele. I en undersøgelse fra Osaka havde et firma af den første type 388 arbejdere og et af den anden 96. Kvaliteten blev regnet for omtrent lige god.",
+      "sv": "År 1950 hade Japan omkring 140 företag som gjorde delar själva och omkring 2 000 som satte ihop maskiner av köpta delar. I en undersökning från Osaka hade ett företag av den första typen 388 arbetare och ett av den andra 96. Kvaliteten bedömdes som ungefär lika god.",
+      "en": "In 1950 Japan had about 140 companies that made parts themselves, and about 2,000 that assembled machines from bought parts. In a study from Osaka, one company of the first type had 388 workers and one of the second had 96. The quality was judged to be about equally good.",
+      "de": "1950 gab es in Japan etwa 140 Firmen, die Teile selbst fertigten, und etwa 2000, die Maschinen aus gekauften Teilen montierten. In einer Untersuchung aus Osaka hatte eine Firma der ersten Art 388 Arbeiter, eine der zweiten 96. Die Qualität galt als ungefähr gleich gut."
+     },
+     "kilder": [
+      "tanaka-osaka-2017"
+     ]
+    },
+    {
+     "id": "smaverksted",
+     "tittel": {
+      "no": "Et lite verksted i Osaka",
+      "da": "Et lille værksted i Osaka",
+      "sv": "En liten verkstad i Osaka",
+      "en": "A small workshop in Osaka",
+      "de": "Eine kleine Werkstatt in Osaka"
+     },
+     "tekst": {
+      "no": "Et monteringsverksted i Osaka hadde 12 til 15 arbeidere og ingen arbeidsmaskiner. Hver av dem satte sammen to–tre symaskiner om dagen. Lakkering, fornikling og støping ble ofte gjort i andre små verksteder i nærheten.",
+      "da": "Et monteringsværksted i Osaka havde 12 til 15 arbejdere og ingen arbejdsmaskiner. Hver af dem samlede to-tre symaskiner om dagen. Lakering, fornikling og støbning blev ofte udført i andre små værksteder i nærheden.",
+      "sv": "En monteringsverkstad i Osaka hade 12 till 15 arbetare och inga arbetsmaskiner. Var och en satte ihop två till tre symaskiner om dagen. Lackering, förnickling och gjutning gjordes ofta i andra små verkstäder i närheten.",
+      "en": "One assembly workshop in Osaka had 12 to 15 workers and no machine tools. Each of them put together two or three sewing machines a day. Painting, plating and casting were often done in other small workshops nearby.",
+      "de": "Eine Montagewerkstatt in Osaka hatte 12 bis 15 Arbeiter und keine Werkzeugmaschinen. Jeder montierte zwei bis drei Nähmaschinen am Tag. Lackieren, Galvanisieren und Gießen erledigten oft andere kleine Werkstätten in der Nähe."
+     },
+     "kilder": [
+      "tanaka-osaka-2017"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "endring",
+   "tittel": {
+    "no": "Fra håndverk til samlebånd",
+    "da": "Fra håndværk til samlebånd",
+    "sv": "Från hantverk till löpande band",
+    "en": "From handcraft to assembly line",
+    "de": "Vom Handwerk zum Fließband"
+   },
+   "avsnitt": [
+    {
+     "id": "durkopp",
+     "tittel": {
+      "no": "Dürkopp: først for hånd",
+      "da": "Dürkopp: først i hånden",
+      "sv": "Dürkopp: först för hand",
+      "en": "Dürkopp: by hand at first",
+      "de": "Dürkopp: anfangs von Hand"
+     },
+     "tekst": {
+      "no": "Hos Dürkopp i Bielefeld ble nesten hver del først laget for hånd av et helt stykke metall, ifølge firmaets egen historie fra 1927. I 1867 var det fire svenner. I 1892 arbeidet 1665 mennesker der, og senere gikk firmaet over til å lage varene i serier.",
+      "da": "Hos Dürkopp i Bielefeld blev næsten hver del først lavet i hånden af et helt stykke metal, ifølge firmaets egen historie fra 1927. I 1867 var der fire svende. I 1892 arbejdede 1665 mennesker der, og senere gik firmaet over til at lave varerne i serier.",
+      "sv": "Hos Dürkopp i Bielefeld gjordes nästan varje del först för hand ur ett helt stycke metall, enligt företagets egen historia från 1927. År 1867 fanns fyra gesäller. År 1892 arbetade 1 665 människor där, och senare gick företaget över till att tillverka i serier.",
+      "en": "At Dürkopp in Bielefeld, almost every part was at first made by hand from a solid piece of metal, according to the company's own history from 1927. In 1867 there were four journeymen. By 1892, 1,665 people worked there, and later the company went over to making goods in series.",
+      "de": "Bei Dürkopp in Bielefeld wurde anfangs fast jedes Teil von Hand aus dem vollen Stück gearbeitet, so die Firmengeschichte von 1927. 1867 gab es vier Gehilfen. 1892 arbeiteten dort 1665 Menschen, und später ging die Firma zum Serienbau über."
+     },
+     "kilder": [
+      "duerkopp-60-jahre-1927"
+     ]
+    },
+    {
+     "id": "samleband",
+     "tittel": {
+      "no": "Samlebåndet kom til ulik tid",
+      "da": "Samlebåndet kom på forskellige tidspunkter",
+      "sv": "Det löpande bandet kom vid olika tid",
+      "en": "The assembly line came at different times",
+      "de": "Das Fließband kam zu verschiedenen Zeiten"
+     },
+     "tekst": {
+      "no": "Pfaff satte sammen maskiner på samlebånd alt i 1926. Necchi fikk sitt første rundt 1949. Da flyttet produksjonen fra et bygg med flere etasjer til en stor hall, slik at arbeidet kunne gå i én strøm fra råvare til ferdig maskin.",
+      "da": "Pfaff samlede maskiner på samlebånd allerede i 1926. Necchi fik sit første omkring 1949. Da flyttede produktionen fra en bygning med flere etager til en stor hal, så arbejdet kunne gå i én strøm fra råvare til færdig maskine.",
+      "sv": "Pfaff satte ihop maskiner på löpande band redan 1926. Necchi fick sitt första omkring 1949. Då flyttade tillverkningen från en byggnad med flera våningar till en stor hall, så att arbetet kunde gå i ett flöde från råvara till färdig maskin.",
+      "en": "Pfaff was already assembling machines on an assembly line in 1926. Necchi got its first around 1949. Production then moved from a building with several floors to one large hall, so that work could flow in one line from raw material to finished machine.",
+      "de": "Pfaff montierte schon 1926 am Fließband. Necchi bekam sein erstes um 1949. Damals zog die Fertigung aus einem mehrstöckigen Gebäude in eine große Halle, damit die Arbeit in einem Fluss vom Rohstoff bis zur fertigen Maschine laufen konnte."
+     },
+     "kilder": [
+      "wikipedia-pfaff-firma",
+      "treccani-necchi"
+     ]
+    }
+   ]
+  }
+ ]
+}

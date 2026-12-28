@@ -1,0 +1,515 @@
+{
+ "tittel": {
+  "no": "Hvorfor kjøpe en ny symaskin?",
+  "da": "Hvorfor købe en ny symaskine?",
+  "sv": "Varför köpa en ny symaskin?",
+  "en": "Why buy a new sewing machine?",
+  "de": "Warum eine neue Nähmaschine kaufen?"
+ },
+ "ingress": {
+  "no": "En god symaskin kunne vare i flere tiår. Likevel måtte fabrikkene selge nye hvert år. Etter 1945 kom det også mange rimeligere maskiner fra Japan, og senere fra Taiwan. Her står det vi vet om hvordan firmaene solgte, og hva som endret seg.",
+  "da": "En god symaskine kunne holde i flere årtier. Alligevel måtte fabrikkerne sælge nye hvert år. Efter 1945 kom der også mange billigere maskiner fra Japan og senere fra Taiwan. Her står, hvad vi ved om, hvordan firmaerne solgte, og hvad der ændrede sig.",
+  "sv": "En bra symaskin kunde hålla i flera årtionden. Ändå måste fabrikerna sälja nya varje år. Efter 1945 kom också många billigare maskiner från Japan och senare från Taiwan. Här står vad vi vet om hur företagen sålde och vad som förändrades.",
+  "en": "A good sewing machine could last for decades. Yet the factories had to sell new ones every year. After 1945 many less expensive machines also came from Japan, and later from Taiwan. This page tells what we know about how the firms sold, and what changed.",
+  "de": "Eine gute Nähmaschine konnte Jahrzehnte halten. Trotzdem mussten die Fabriken jedes Jahr neue verkaufen. Nach 1945 kamen auch viele preiswertere Maschinen aus Japan und später aus Taiwan. Hier steht, was wir über den Verkauf wissen und was sich veränderte."
+ },
+ "forbehold": {
+  "no": "Det meste her kommer fra USA og handler mye om Singer. Vi har ikke funnet tall som viser hvor mange som byttet ut en maskin som fortsatt virket.",
+  "da": "Det meste her kommer fra USA og handler meget om Singer. Vi har ikke fundet tal, der viser, hvor mange der udskiftede en maskine, som stadig virkede.",
+  "sv": "Det mesta här kommer från USA och handlar mycket om Singer. Vi har inte hittat siffror som visar hur många som bytte ut en maskin som fortfarande fungerade.",
+  "en": "Most of this comes from the United States and deals largely with Singer. We have found no figures showing how many people replaced a machine that still worked.",
+  "de": "Das meiste hier kommt aus den USA und handelt vor allem von Singer. Zahlen dazu, wie viele Menschen eine noch funktionierende Maschine ersetzten, haben wir nicht gefunden."
+ },
+ "deler": [
+  {
+   "id": "varig",
+   "tittel": {
+    "no": "Maskiner som varte lenge",
+    "da": "Maskiner, der holdt længe",
+    "sv": "Maskiner som höll länge",
+    "en": "Machines that lasted",
+    "de": "Maschinen, die lange hielten"
+   },
+   "avsnitt": [
+    {
+     "id": "forti-ar",
+     "tittel": {
+      "no": "Laget for 40 år eller mer",
+      "da": "Lavet til 40 år eller mere",
+      "sv": "Gjorda för 40 år eller mer",
+      "en": "Made for 40 years or more",
+      "de": "Gebaut für 40 Jahre oder mehr"
+     },
+     "tekst": {
+      "no": "En amerikansk veiledning fra 1950 regnet med at en symaskin i hjemmet skulle vare i 40 år eller mer. Mange ble satt bort som utslitte, selv om de bare trengte rengjøring, olje og små justeringer.",
+      "da": "En amerikansk vejledning fra 1950 regnede med, at en symaskine i hjemmet skulle holde i 40 år eller mere. Mange blev sat væk som udslidte, selv om de kun trængte til rengøring, olie og små justeringer.",
+      "sv": "En amerikansk vägledning från 1950 räknade med att en symaskin i hemmet skulle hålla i 40 år eller mer. Många ställdes undan som utslitna, fast de bara behövde rengöring, olja och små justeringar.",
+      "en": "An American guide from 1950 expected a home sewing machine to last 40 years or more. Many were put away as worn out, although they only needed cleaning, oil and small adjustments.",
+      "de": "Eine amerikanische Anleitung von 1950 rechnete damit, dass eine Haushaltsnähmaschine 40 Jahre oder länger hält. Viele wurden als verschlissen weggestellt, obwohl sie nur Reinigung, Öl und kleine Einstellungen brauchten."
+     },
+     "kilder": [
+      "nebraska-ec791"
+     ]
+    },
+    {
+     "id": "ubrukt",
+     "tittel": {
+      "no": "Da mange alt hadde en",
+      "da": "Da mange allerede havde en",
+      "sv": "När många redan hade en",
+      "en": "When many already owned one",
+      "de": "Als viele schon eine hatten"
+     },
+     "tekst": {
+      "no": "I 1960 hadde 72 prosent av husholdningene i Japan symaskin. Salget i landet nådde toppen i 1969 og gikk så langsomt ned. Tidlig i 1970-årene skrev avisene at mange maskiner sto ubrukt hjemme.",
+      "da": "I 1960 havde 72 procent af husstandene i Japan en symaskine. Salget i landet toppede i 1969 og faldt derefter langsomt. Tidligt i 1970'erne skrev aviserne, at mange maskiner stod ubrugte i hjemmene.",
+      "sv": "År 1960 hade 72 procent av hushållen i Japan symaskin. Försäljningen i landet nådde sin topp 1969 och sjönk sedan långsamt. I början av 1970-talet skrev tidningarna att många maskiner stod oanvända hemma.",
+      "en": "In 1960, 72 per cent of households in Japan had a sewing machine. Sales within the country peaked in 1969 and then slowly fell. In the early 1970s newspapers wrote that many machines stood unused at home.",
+      "de": "1960 besaßen 72 Prozent der Haushalte in Japan eine Nähmaschine. Der Absatz im Land erreichte 1969 seinen Höhepunkt und ging dann langsam zurück. Anfang der 1970er Jahre schrieben Zeitungen, dass viele Maschinen ungenutzt zu Hause standen."
+     },
+     "kilder": [
+      "gordon-bamboo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "innbytte",
+   "tittel": {
+    "no": "Gi oss den gamle, få en ny",
+    "da": "Giv os den gamle, få en ny",
+    "sv": "Ge oss den gamla, få en ny",
+    "en": "Bring us the old one, take a new one",
+    "de": "Alt gegen neu"
+   },
+   "avsnitt": [
+    {
+     "id": "clark",
+     "tittel": {
+      "no": "Innbytte fra 1850-årene",
+      "da": "Bytte fra 1850'erne",
+      "sv": "Inbyte från 1850-talet",
+      "en": "Trade-ins from the 1850s",
+      "de": "Inzahlungnahme seit den 1850er Jahren"
+     },
+     "tekst": {
+      "no": "Innbytte er nesten like gammelt som Singer. Edward Clark, som eide firmaet sammen med Isaac Singer, lot folk levere inn en gammel maskin når de kjøpte en ny. Det oppgis at den gamle ga 50 dollar i avslag, og at tilbudet kom i februar 1856. Andre daterer det til 1857.",
+      "da": "Bytte er næsten lige så gammelt som Singer. Edward Clark, der ejede firmaet sammen med Isaac Singer, lod folk aflevere en gammel maskine, når de købte en ny. Det oplyses, at den gamle gav 50 dollar i afslag, og at tilbuddet kom i februar 1856. Andre daterer det til 1857.",
+      "sv": "Inbyte är nästan lika gammalt som Singer. Edward Clark, som ägde företaget tillsammans med Isaac Singer, lät folk lämna in en gammal maskin när de köpte en ny. Det uppges att den gamla gav 50 dollar i avdrag och att erbjudandet kom i februari 1856. Andra daterar det till 1857.",
+      "en": "Trade-ins are almost as old as Singer. Edward Clark, who owned the firm together with Isaac Singer, let people hand in an old machine when they bought a new one. The old one is said to have been worth 50 dollars off, and the offer to have come in February 1856. Others date it to 1857.",
+      "de": "Die Inzahlungnahme ist fast so alt wie Singer. Edward Clark, der die Firma zusammen mit Isaac Singer besaß, ließ Kunden beim Neukauf eine alte Maschine abgeben. Genannt werden 50 Dollar Nachlass und den Februar 1856. Andere datieren das Angebot auf 1857."
+     },
+     "kilder": [
+      "lyon-heritage-1958",
+      "ismacs-gregory-1996"
+     ]
+    },
+    {
+     "id": "knust",
+     "tittel": {
+      "no": "Ble de gamle ødelagt?",
+      "da": "Blev de gamle ødelagt?",
+      "sv": "Förstördes de gamla?",
+      "en": "Were the old ones destroyed?",
+      "de": "Wurden die alten zerstört?"
+     },
+     "tekst": {
+      "no": "Ja, det var i alle fall løftet. I tilbudet fra 1857 sto det at den gamle maskinen skulle tas til kontoret i New York og straks brytes opp og ødelegges. Slik kom den ikke ut på bruktmarkedet. Martin Gregory, som har skrevet om symaskinens historie, hevder at Singer fortsatte med dette i godt over hundre år. Han viser ikke hvor det er dokumentert.",
+      "da": "Ja, det var i hvert fald løftet. I tilbuddet fra 1857 stod der, at den gamle maskine skulle bringes til kontoret i New York og straks brydes op og ødelægges. Så kom den ikke ud på brugtmarkedet. Martin Gregory, der har skrevet om symaskinens historie, hævder, at Singer fortsatte med det i godt over hundrede år. Han viser ikke, hvor det er dokumenteret.",
+      "sv": "Ja, det var i alla fall löftet. I erbjudandet från 1857 stod det att den gamla maskinen skulle tas till kontoret i New York och genast brytas sönder och förstöras. Då kom den inte ut på begagnatmarknaden. Martin Gregory, som har skrivit om symaskinens historia, hävdar att Singer fortsatte med detta i gott över hundra år. Han visar inte var det är dokumenterat.",
+      "en": "Yes, that was at least the promise. The 1857 offer said the old machine would be taken to the New York office and at once broken up and destroyed. That kept it off the second-hand market. Martin Gregory, who has written about the history of the sewing machine, claims Singer went on doing this for well over a hundred years. He does not show where this is documented.",
+      "de": "Ja, zumindest wurde es so angekündigt. Im Angebot von 1857 stand, die alte Maschine werde ins Büro nach New York gebracht und sofort zerlegt und zerstört. So kam sie nicht auf den Gebrauchtmarkt. Martin Gregory, der über die Geschichte der Nähmaschine geschrieben hat, behauptet, Singer habe das weit über hundert Jahre lang getan. Einen Beleg nennt er nicht."
+     },
+     "kilder": [
+      "ismacs-gregory-1996"
+     ]
+    },
+    {
+     "id": "slegge",
+     "tittel": {
+      "no": "Fortellingen om sleggen",
+      "da": "Fortællingen om forhammeren",
+      "sv": "Berättelsen om släggan",
+      "en": "The sledgehammer story",
+      "de": "Die Geschichte vom Vorschlaghammer"
+     },
+     "tekst": {
+      "no": "Blant samlere fortelles det at Singer knuste gamle maskiner med slegge. Vi har funnet det i et innlegg på et nettforum, uten at det står hvor det kommer fra. Regn det som en påstand.",
+      "da": "Blandt samlere fortælles det, at Singer smadrede gamle maskiner med forhammer. Vi har fundet det i et indlæg på et netforum, uden at det står, hvor det kommer fra. Regn det som en påstand.",
+      "sv": "Bland samlare berättas det att Singer krossade gamla maskiner med slägga. Vi har hittat det i ett inlägg på ett nätforum, utan att det står var det kommer ifrån. Se det som ett påstående.",
+      "en": "Collectors tell that Singer smashed old machines with sledgehammers. We found this in a post on an online forum, which does not say where it comes from. Treat it as a claim.",
+      "de": "Unter Sammlern heißt es, Singer habe alte Maschinen mit dem Vorschlaghammer zerschlagen. Wir fanden das in einem Forumsbeitrag ohne Quellenangabe. Es ist als Behauptung zu verstehen."
+     },
+     "kilder": [
+      "quiltingboard-slegge"
+     ]
+    },
+    {
+     "id": "brukt",
+     "tittel": {
+      "no": "Kjøpte opp brukte maskiner",
+      "da": "Opkøbte brugte maskiner",
+      "sv": "Köpte upp begagnade maskiner",
+      "en": "Buying up used machines",
+      "de": "Aufkauf gebrauchter Maschinen"
+     },
+     "tekst": {
+      "no": "Smithsonian skriver at Singer kjøpte opp brukte symaskiner for å holde bruktmarkedet nede. Samtidig kom firmaet med nye modeller og oppfordret folk til å bytte ut den gamle. En estisk avis forteller også at Singer begynte å kjøpe opp gamle maskiner.",
+      "da": "Smithsonian skriver, at Singer opkøbte brugte symaskiner for at holde brugtmarkedet nede. Samtidig kom firmaet med nye modeller og opfordrede folk til at udskifte den gamle. En estisk avis fortæller også, at Singer begyndte at opkøbe gamle maskiner.",
+      "sv": "Smithsonian skriver att Singer köpte upp begagnade symaskiner för att hålla nere begagnatmarknaden. Samtidigt kom företaget med nya modeller och uppmanade folk att byta ut den gamla. En estnisk tidning berättar också att Singer började köpa upp gamla maskiner.",
+      "en": "Smithsonian writes that Singer bought up used sewing machines to hold down the second-hand market. At the same time the firm brought out new models and encouraged people to replace the old one. An Estonian newspaper also says that Singer began buying up old machines.",
+      "de": "Smithsonian schreibt, Singer habe gebrauchte Nähmaschinen aufgekauft, um den Gebrauchtmarkt klein zu halten. Zugleich brachte die Firma neue Modelle heraus und ermunterte die Menschen, die alte zu ersetzen. Auch eine estnische Zeitung berichtet, dass Singer begann, alte Maschinen aufzukaufen."
+     },
+     "kilder": [
+      "smithsonian-palmer-2015",
+      "virumaa-singer-historie-2012"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nytt",
+   "tittel": {
+    "no": "Noe den gamle ikke kunne",
+    "da": "Noget, den gamle ikke kunne",
+    "sv": "Något den gamla inte kunde",
+    "en": "Something the old one could not do",
+    "de": "Etwas, das die alte nicht konnte"
+   },
+   "avsnitt": [
+    {
+     "id": "somme",
+     "tittel": {
+      "no": "Nye sømmer og nye modeller",
+      "da": "Nye sømme og nye modeller",
+      "sv": "Nya sömmar och nya modeller",
+      "en": "New stitches and new models",
+      "de": "Neue Stiche und neue Modelle"
+     },
+     "tekst": {
+      "no": "En gammel rettsømsmaskin kunne virke fint, men den sydde ikke zigzag. Det ble et salgsargument. I 1958 ble Singers Slant-O-Matic omtalt som en maskin som kunne sy like mye som de utenlandske. I skap kostet den 399,50 dollar. I annonser fra 1961 ble den solgt med hundrevis av pyntesømmer.",
+      "da": "En gammel ligesømsmaskine kunne virke fint, men den syede ikke zigzag. Det blev et salgsargument. I 1958 blev Singers Slant-O-Matic omtalt som en maskine, der kunne sy lige så meget som de udenlandske. I skab kostede den 399,50 dollar. I annoncer fra 1961 blev den solgt med hundredvis af pyntesømme.",
+      "sv": "En gammal raksömsmaskin kunde fungera bra, men den sydde inte sicksack. Det blev ett säljargument. År 1958 beskrevs Singers Slant-O-Matic som en maskin som kunde sy lika mycket som de utländska. I skåp kostade den 399,50 dollar. I annonser från 1961 såldes den med hundratals dekorsömmar.",
+      "en": "An old straight-stitch machine could work well, but it did not sew zigzag. That became a selling point. In 1958 Singer’s Slant-O-Matic was described as able to match the stitches of any foreign make. In a cabinet it cost 399.50 dollars. In advertisements from 1961 it was sold with hundreds of decorative stitches.",
+      "de": "Eine alte Geradstichmaschine konnte gut funktionieren, nähte aber keinen Zickzack. Das wurde zum Verkaufsargument. 1958 hieß es, Singers Slant-O-Matic könne alles nähen, was ausländische Maschinen nähten. Im Schrank kostete sie 399,50 Dollar. In Anzeigen von 1961 wurde sie mit Hunderten von Zierstichen verkauft."
+     },
+     "kilder": [
+      "time-sew-and-reap-1958",
+      "clickamericana-1960-symaskiner"
+     ]
+    },
+    {
+     "id": "kurs",
+     "tittel": {
+      "no": "Kurs, konkurranser og motevisning",
+      "da": "Kurser, konkurrencer og modeshow",
+      "sv": "Kurser, tävlingar och modevisning",
+      "en": "Lessons, contests and fashion shows",
+      "de": "Kurse, Wettbewerbe und Modenschauen"
+     },
+     "tekst": {
+      "no": "Singer solgte også selve syingen. I 1958 fikk 363 000 kvinner i året gratis opplæring i 1700 butikker i USA. Firmaet holdt sykonkurranser med premier for 210 000 dollar og brukte 3 millioner dollar i året på reklame.",
+      "da": "Singer solgte også selve syningen. I 1958 fik 363.000 kvinder om året gratis undervisning i 1700 butikker i USA. Firmaet holdt sykonkurrencer med præmier for 210.000 dollar og brugte 3 millioner dollar om året på reklame.",
+      "sv": "Singer sålde också själva sömnaden. År 1958 fick 363 000 kvinnor om året gratis undervisning i 1 700 butiker i USA. Företaget höll sömnadstävlingar med priser för 210 000 dollar och lade 3 miljoner dollar om året på reklam.",
+      "en": "Singer also sold sewing itself. In 1958, 363,000 women a year got free lessons in 1,700 shops in the USA. The firm held sewing contests with 210,000 dollars in prizes and spent 3 million dollars a year on advertising.",
+      "de": "Singer verkaufte auch das Nähen selbst. 1958 erhielten in den USA jährlich 363.000 Frauen in 1700 Geschäften kostenlosen Unterricht. Die Firma veranstaltete Nähwettbewerbe mit Preisen im Wert von 210.000 Dollar und gab jährlich 3 Millionen Dollar für Werbung aus."
+     },
+     "kilder": [
+      "time-sew-and-reap-1958"
+     ]
+    },
+    {
+     "id": "lokkemaskin",
+     "tittel": {
+      "no": "Lokketilbud",
+      "da": "Lokketilbud",
+      "sv": "Lockerbjudanden",
+      "en": "Bait offers",
+      "de": "Lockangebote"
+     },
+     "tekst": {
+      "no": "Noen amerikanske butikker annonserte en svært billig maskin, som selgeren så snakket ned for å selge en dyrere. I 1955 grep handelstilsynet inn mot et firma i Washington som gjorde dette. En annen butikk der lokket med brukte Singer-maskiner. På 21 måneder solgte den 36 av dem og 613 dyrere maskiner. Også det ble forbudt, i 1967.",
+      "da": "Nogle amerikanske butikker annoncerede en meget billig maskine, som sælgeren så talte ned for at sælge en dyrere. I 1955 greb handelstilsynet ind over for et firma i Washington, der gjorde det. En anden butik der lokkede med brugte Singer-maskiner. På 21 måneder solgte den 36 af dem og 613 dyrere maskiner. Også det blev forbudt, i 1967.",
+      "sv": "Vissa amerikanska butiker annonserade en mycket billig maskin, som säljaren sedan talade illa om för att sälja en dyrare. År 1955 ingrep handelsmyndigheten mot ett företag i Washington som gjorde så. En annan butik där lockade med begagnade Singer-maskiner. På 21 månader sålde den 36 av dem och 613 dyrare maskiner. Också det förbjöds, 1967.",
+      "en": "Some American shops advertised a very cheap machine, which the salesman then ran down in order to sell a dearer one. In 1955 the trade commission acted against a firm in Washington that did this. Another shop there used second-hand Singers as bait. In 21 months it sold 36 of them and 613 dearer machines. That too was banned, in 1967.",
+      "de": "Einige amerikanische Geschäfte warben mit einer sehr billigen Maschine, die der Verkäufer dann schlechtredete, um eine teurere zu verkaufen. 1955 ging die Handelsaufsicht gegen eine solche Firma in Washington vor. Ein anderes Geschäft dort lockte mit gebrauchten Singer-Maschinen. In 21 Monaten verkaufte es 36 davon und 613 teurere Maschinen. Auch das wurde verboten, 1967."
+     },
+     "kilder": [
+      "time-suckers-1955",
+      "ftc-household-1955",
+      "ftc-olson-1967"
+     ]
+    },
+    {
+     "id": "foreldelse",
+     "tittel": {
+      "no": "Ble de laget for å gå i stykker?",
+      "da": "Blev de lavet til at gå i stykker?",
+      "sv": "Gjordes de för att gå sönder?",
+      "en": "Were they made to break?",
+      "de": "Wurden sie gebaut, um kaputtzugehen?"
+     },
+     "tekst": {
+      "no": "Vi har ikke funnet noe som viser at en symaskinfabrikk med vilje lagde maskiner som skulle vare kort. Det vi har funnet, er noe annet: Nye modeller skulle få den gamle til å virke umoderne. Smithsonian sammenligner det med måten nye telefoner selges på i dag.",
+      "da": "Vi har ikke fundet noget, der viser, at en symaskinefabrik med vilje lavede maskiner, som skulle holde kort. Det, vi har fundet, er noget andet: Nye modeller skulle få den gamle til at virke umoderne. Smithsonian sammenligner det med den måde, nye telefoner sælges på i dag.",
+      "sv": "Vi har inte hittat något som visar att en symaskinsfabrik med avsikt gjorde maskiner som skulle hålla kort tid. Det vi har hittat är något annat: Nya modeller skulle få den gamla att verka omodern. Smithsonian jämför det med hur nya telefoner säljs i dag.",
+      "en": "We have found nothing showing that a sewing machine factory deliberately made machines with a short life. What we have found is something else: new models were meant to make the old one seem out of date. Smithsonian compares it to the way new phones are sold today.",
+      "de": "Wir haben nichts gefunden, das zeigt, dass eine Nähmaschinenfabrik absichtlich kurzlebige Maschinen baute. Gefunden haben wir etwas anderes: Neue Modelle sollten die alte unmodern wirken lassen. Smithsonian vergleicht das mit dem heutigen Verkauf neuer Telefone."
+     },
+     "kilder": [
+      "smithsonian-palmer-2015"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "asia",
+   "tittel": {
+    "no": "Fabrikkene i Japan og Taiwan",
+    "da": "Fabrikkerne i Japan og Taiwan",
+    "sv": "Fabrikerna i Japan och Taiwan",
+    "en": "The factories in Japan and Taiwan",
+    "de": "Die Fabriken in Japan und Taiwan"
+   },
+   "avsnitt": [
+    {
+     "id": "japan-vekst",
+     "tittel": {
+      "no": "Japan ble størst",
+      "da": "Japan blev størst",
+      "sv": "Japan blev störst",
+      "en": "Japan became the largest",
+      "de": "Japan wurde zum größten Hersteller"
+     },
+     "tekst": {
+      "no": "I 1949 fikk Japan felles standarder for symaskiner og deler. Da kunne små firmaer, mest i Osaka, sette sammen maskiner av deler fra mange verksteder. Janome, Riccar og Brother laget de fleste delene selv. Staten kontrollerte kvaliteten på det som ble eksportert. I 1957 laget Japan flere symaskiner enn Singer.",
+      "da": "I 1949 fik Japan fælles standarder for symaskiner og dele. Så kunne små firmaer, mest i Osaka, samle maskiner af dele fra mange værksteder. Janome, Riccar og Brother lavede selv de fleste dele. Staten kontrollerede kvaliteten af det, der blev eksporteret. I 1957 lavede Japan flere symaskiner end Singer.",
+      "sv": "År 1949 fick Japan gemensamma standarder för symaskiner och delar. Då kunde små företag, mest i Osaka, sätta ihop maskiner av delar från många verkstäder. Janome, Riccar och Brother gjorde de flesta delarna själva. Staten kontrollerade kvaliteten på det som exporterades. År 1957 tillverkade Japan fler symaskiner än Singer.",
+      "en": "In 1949 Japan introduced shared standards for sewing machines and parts. Small firms, mostly in Osaka, could then assemble machines from parts made in many workshops. Janome, Riccar and Brother made most of their parts themselves. The state inspected the quality of exports. In 1957 Japan made more sewing machines than Singer.",
+      "de": "1949 führte Japan gemeinsame Normen für Nähmaschinen und Teile ein. So konnten kleine Firmen, vor allem in Osaka, Maschinen aus Teilen vieler Werkstätten zusammenbauen. Janome, Riccar und Brother fertigten die meisten Teile selbst. Der Staat prüfte die Qualität der Exportware. 1957 baute Japan mehr Nähmaschinen als Singer."
+     },
+     "kilder": [
+      "sawai-assembling",
+      "takeuchi-export"
+     ]
+    },
+    {
+     "id": "minstepris",
+     "tittel": {
+      "no": "Staten satte en minstepris",
+      "da": "Staten satte en mindstepris",
+      "sv": "Staten satte ett minimipris",
+      "en": "The state set a minimum price",
+      "de": "Der Staat setzte einen Mindestpreis"
+     },
+     "tekst": {
+      "no": "Prisen ble også styrt fra Japan. Fra desember 1951 kunne en hel symaskin ikke eksporteres for under 36 dollar, og et maskinhode ikke for under 17. I 1954 ble eksporten av maskinhoder til Nord-Amerika stanset for en tid.",
+      "da": "Prisen blev også styret fra Japan. Fra december 1951 måtte en hel symaskine ikke eksporteres for under 36 dollar, og et maskinhoved ikke for under 17. I 1954 blev eksporten af maskinhoveder til Nordamerika standset for en tid.",
+      "sv": "Priset styrdes också från Japan. Från december 1951 fick en hel symaskin inte exporteras för under 36 dollar, och ett maskinhuvud inte för under 17. År 1954 stoppades exporten av maskinhuvuden till Nordamerika en tid.",
+      "en": "The price was also controlled from Japan. From December 1951 a complete sewing machine could not be exported for less than 36 dollars, nor a machine head for less than 17. In 1954 exports of machine heads to North America were halted for a time.",
+      "de": "Auch der Preis wurde von Japan aus gelenkt. Ab Dezember 1951 durfte eine komplette Nähmaschine nicht unter 36 Dollar exportiert werden, ein Maschinenkopf nicht unter 17. 1954 wurde die Ausfuhr von Maschinenköpfen nach Nordamerika zeitweise gestoppt."
+     },
+     "kilder": [
+      "teramura-eksportpolitikk"
+     ]
+    },
+    {
+     "id": "taiwan",
+     "tittel": {
+      "no": "Taiwan fra 1960-årene",
+      "da": "Taiwan fra 1960'erne",
+      "sv": "Taiwan från 1960-talet",
+      "en": "Taiwan from the 1960s",
+      "de": "Taiwan ab den 1960er Jahren"
+     },
+     "tekst": {
+      "no": "Singer startet i Taiwan i 1963. Staten krevde at 83 prosent av delene skulle kjøpes i landet, og at maskinene skulle eksporteres. Singer lærte opp lokale delefabrikker. Janome åpnet fabrikk i Taichung i 1969, og flere japanske firmaer fulgte etter. Rundt 1983 eksporterte Taiwan 3,1 millioner maskiner på ett år, og over halvparten gikk til rike land.",
+      "da": "Singer startede i Taiwan i 1963. Staten krævede, at 83 procent af delene skulle købes i landet, og at maskinerne skulle eksporteres. Singer oplærte lokale delefabrikker. Janome åbnede fabrik i Taichung i 1969, og flere japanske firmaer fulgte efter. Omkring 1983 eksporterede Taiwan 3,1 millioner maskiner på ét år, og over halvdelen gik til rige lande.",
+      "sv": "Singer startade i Taiwan 1963. Staten krävde att 83 procent av delarna skulle köpas i landet och att maskinerna skulle exporteras. Singer lärde upp lokala delfabriker. Janome öppnade fabrik i Taichung 1969, och fler japanska företag följde efter. Omkring 1983 exporterade Taiwan 3,1 miljoner maskiner på ett år, och över hälften gick till rika länder.",
+      "en": "Singer started in Taiwan in 1963. The state required 83 per cent of the parts to be bought locally and the machines to be exported. Singer trained local parts factories. Janome opened a factory in Taichung in 1969, and more Japanese firms followed. Around 1983 Taiwan exported 3.1 million machines in one year, more than half of them to wealthy countries.",
+      "de": "Singer begann 1963 in Taiwan. Der Staat verlangte, dass 83 Prozent der Teile im Land gekauft und die Maschinen exportiert wurden. Singer schulte örtliche Teilefabriken. Janome eröffnete 1969 ein Werk in Taichung, weitere japanische Firmen folgten. Um 1983 exportierte Taiwan in einem Jahr 3,1 Millionen Maschinen, mehr als die Hälfte in reiche Länder."
+     },
+     "kilder": [
+      "cw-taiwan-1984"
+     ]
+    },
+    {
+     "id": "taiwan-1995",
+     "tittel": {
+      "no": "Kjente navn, laget i Taiwan",
+      "da": "Kendte navne, lavet i Taiwan",
+      "sv": "Kända namn, tillverkade i Taiwan",
+      "en": "Well-known names, made in Taiwan",
+      "de": "Bekannte Namen, gebaut in Taiwan"
+     },
+     "tekst": {
+      "no": "I 1993 kom hver fjerde symaskin i verden fra Taiwan, ifølge et taiwansk tidsskrift. Fabrikkene konstruerte og bygde maskinene, men de fleste ble solgt under navn som Singer, Janome og Brother. Nesten alle underleverandørene lå innenfor fire mil i og rundt Taichung.",
+      "da": "I 1993 kom hver fjerde symaskine i verden fra Taiwan ifølge et taiwansk tidsskrift. Fabrikkerne konstruerede og byggede maskinerne, men de fleste blev solgt under navne som Singer, Janome og Brother. Næsten alle underleverandører lå inden for 40 kilometer i og omkring Taichung.",
+      "sv": "År 1993 kom var fjärde symaskin i världen från Taiwan, enligt en taiwanesisk tidskrift. Fabrikerna konstruerade och byggde maskinerna, men de flesta såldes under namn som Singer, Janome och Brother. Nästan alla underleverantörer låg inom fyra mil i och runt Taichung.",
+      "en": "In 1993 one in four sewing machines in the world came from Taiwan, according to a Taiwanese magazine. The factories designed and built the machines, but most were sold under names such as Singer, Janome and Brother. Nearly all the suppliers were within 40 kilometres in and around Taichung.",
+      "de": "1993 kam laut einer taiwanischen Zeitschrift jede vierte Nähmaschine der Welt aus Taiwan. Die Fabriken konstruierten und bauten die Maschinen, doch die meisten wurden unter Namen wie Singer, Janome und Brother verkauft. Fast alle Zulieferer lagen im Umkreis von 40 Kilometern in und um Taichung."
+     },
+     "kilder": [
+      "cw-taiwan-1995"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vesten",
+   "tittel": {
+    "no": "Hva det betød i Vesten",
+    "da": "Hvad det betød i Vesten",
+    "sv": "Vad det betydde i väst",
+    "en": "What it meant in the West",
+    "de": "Was es im Westen bedeutete"
+   },
+   "avsnitt": [
+    {
+     "id": "import-usa",
+     "tittel": {
+      "no": "Fra 3000 til over én million",
+      "da": "Fra 3000 til over en million",
+      "sv": "Från 3 000 till över en miljon",
+      "en": "From 3,000 to over a million",
+      "de": "Von 3000 auf über eine Million"
+     },
+     "tekst": {
+      "no": "I 1948 kom omtrent 3000 japanske symaskiner til USA. I 1959 var det omtrent 1,1 millioner. Fra Europa kom det 100 000 samme år. De japanske kostet omtrent 100 dollar mindre enn Singers billigste automatiske maskin.",
+      "da": "I 1948 kom omtrent 3000 japanske symaskiner til USA. I 1959 var det omtrent 1,1 millioner. Fra Europa kom der 100.000 samme år. De japanske kostede omtrent 100 dollar mindre end Singers billigste automatiske maskine.",
+      "sv": "År 1948 kom ungefär 3 000 japanska symaskiner till USA. År 1959 var det ungefär 1,1 miljoner. Från Europa kom 100 000 samma år. De japanska kostade omkring 100 dollar mindre än Singers billigaste automatiska maskin.",
+      "en": "In 1948 about 3,000 Japanese sewing machines came to the USA. In 1959 it was about 1.1 million. From Europe came 100,000 that year. The Japanese ones cost about 100 dollars less than Singer’s cheapest automatic machine.",
+      "de": "1948 kamen etwa 3000 japanische Nähmaschinen in die USA, 1959 waren es etwa 1,1 Millionen. Aus Europa kamen in jenem Jahr 100.000. Die japanischen kosteten etwa 100 Dollar weniger als Singers günstigste Automatikmaschine."
+     },
+     "kilder": [
+      "us-v-singer-1963",
+      "us-v-singer-sdny-1962"
+     ]
+    },
+    {
+     "id": "flere-kjopte",
+     "tittel": {
+      "no": "Salget vokste, men Singers andel falt",
+      "da": "Salget voksede, men Singers andel faldt",
+      "sv": "Försäljningen växte, men Singers andel sjönk",
+      "en": "Sales grew, but Singer’s share fell",
+      "de": "Der Absatz wuchs, Singers Anteil sank"
+     },
+     "tekst": {
+      "no": "Importen tok ikke bare kunder fra andre. Salget i USA ble mer enn doblet fra 1948 til 1958, til rundt 1,5 millioner maskiner i året. Omtrent én million var laget i andre land. Singers andel falt i samme tid fra to av tre maskiner til én av tre.",
+      "da": "Importen tog ikke kun kunder fra andre. Salget i USA blev mere end fordoblet fra 1948 til 1958, til omkring 1,5 millioner maskiner om året. Omtrent en million var lavet i andre lande. Singers andel faldt i samme tid fra to af tre maskiner til én af tre.",
+      "sv": "Importen tog inte bara kunder från andra. Försäljningen i USA mer än fördubblades från 1948 till 1958, till omkring 1,5 miljoner maskiner om året. Ungefär en miljon var tillverkade i andra länder. Singers andel sjönk under samma tid från två av tre maskiner till en av tre.",
+      "en": "Imports did not only take customers from others. Sales in the USA more than doubled from 1948 to 1958, to around 1.5 million machines a year. About one million were made in other countries. Over the same period Singer’s share fell from two machines in three to one in three.",
+      "de": "Die Importe nahmen nicht nur anderen Kunden weg. Der Absatz in den USA stieg von 1948 bis 1958 auf mehr als das Doppelte, auf rund 1,5 Millionen Maschinen im Jahr. Etwa eine Million war in anderen Ländern gebaut. Singers Anteil fiel im selben Zeitraum von zwei auf eine von drei Maschinen."
+     },
+     "kilder": [
+      "time-sew-and-reap-1958"
+     ]
+    },
+    {
+     "id": "singer-svar",
+     "tittel": {
+      "no": "Singer lagde maskiner i utlandet selv",
+      "da": "Singer lavede selv maskiner i udlandet",
+      "sv": "Singer tillverkade själv utomlands",
+      "en": "Singer made machines abroad itself",
+      "de": "Singer baute selbst im Ausland"
+     },
+     "tekst": {
+      "no": "Singer kjøpte halvparten av den japanske fabrikken Pine i Utsunomiya i 1954. I 1963 skrev Time at maskiner fra Singers fabrikker i utlandet ble solgt i USA og kunne konkurrere med de japanske på pris. Da hadde Singer mer enn 40 prosent av markedet i USA. «Singer» på maskinen betyr altså ikke at den er laget i USA.",
+      "da": "Singer købte halvdelen af den japanske fabrik Pine i Utsunomiya i 1954. I 1963 skrev Time, at maskiner fra Singers fabrikker i udlandet blev solgt i USA og kunne konkurrere med de japanske på pris. Da havde Singer over 40 procent af markedet i USA. »Singer« på maskinen betyder altså ikke, at den er lavet i USA.",
+      "sv": "Singer köpte hälften av den japanska fabriken Pine i Utsunomiya 1954. År 1963 skrev Time att maskiner från Singers fabriker utomlands såldes i USA och kunde konkurrera med de japanska i pris. Då hade Singer mer än 40 procent av marknaden i USA. ”Singer” på maskinen betyder alltså inte att den är tillverkad i USA.",
+      "en": "Singer bought half of the Japanese factory Pine in Utsunomiya in 1954. In 1963 Time wrote that machines from Singer’s overseas plants were sold in the USA and could compete with the Japanese ones on price. By then Singer had more than 40 per cent of the US market. So “Singer” on a machine does not mean it was made in the USA.",
+      "de": "Singer kaufte 1954 die Hälfte der japanischen Fabrik Pine in Utsunomiya. 1963 schrieb Time, dass Maschinen aus Singers Auslandswerken in den USA verkauft wurden und preislich mit den japanischen mithalten konnten. Damals hatte Singer über 40 Prozent des US-Marktes. „Singer“ auf der Maschine heißt also nicht, dass sie aus den USA stammt."
+     },
+     "kilder": [
+      "time-singer-1963",
+      "ssi-utsunomiya"
+     ]
+    },
+    {
+     "id": "white",
+     "tittel": {
+      "no": "White sluttet å lage maskiner selv",
+      "da": "White holdt op med selv at lave maskiner",
+      "sv": "White slutade tillverka själv",
+      "en": "White stopped making its own",
+      "de": "White baute nicht mehr selbst"
+     },
+     "tekst": {
+      "no": "White i Cleveland merket hardere konkurranse fra importerte maskiner i 1954. I 1956 sluttet firmaet å lage egne symaskiner. Etter det fikk det dem laget i utlandet og solgte dem under eget navn.",
+      "da": "White i Cleveland mærkede hårdere konkurrence fra importerede maskiner i 1954. I 1956 holdt firmaet op med at lave egne symaskiner. Derefter fik det dem lavet i udlandet og solgte dem under eget navn.",
+      "sv": "White i Cleveland märkte hårdare konkurrens från importerade maskiner 1954. År 1956 slutade företaget tillverka egna symaskiner. Därefter lät det tillverka dem utomlands och sålde dem under eget namn.",
+      "en": "White in Cleveland felt harder competition from imported machines in 1954. In 1956 the firm stopped making its own sewing machines. After that it had them made abroad and sold them under its own name.",
+      "de": "White in Cleveland spürte 1954 stärkere Konkurrenz durch importierte Maschinen. 1956 stellte die Firma die eigene Produktion ein. Danach ließ sie Nähmaschinen im Ausland bauen und verkaufte sie unter eigenem Namen."
+     },
+     "kilder": [
+      "case-white-cleveland"
+     ]
+    },
+    {
+     "id": "storbritannia",
+     "tittel": {
+      "no": "Storbritannia holdt døren nesten lukket",
+      "da": "Storbritannien holdt døren næsten lukket",
+      "sv": "Storbritannien höll dörren nästan stängd",
+      "en": "Britain kept the door almost shut",
+      "de": "Großbritannien ließ kaum welche herein"
+     },
+     "tekst": {
+      "no": "Virkningen var ikke den samme overalt. I 1959 sa den britiske regjeringen at det vanligvis ikke ble gitt lisens til å importere japanske symaskiner, og at importen hadde vært ubetydelig.",
+      "da": "Virkningen var ikke den samme overalt. I 1959 sagde den britiske regering, at der normalt ikke blev givet licens til at importere japanske symaskiner, og at importen havde været ubetydelig.",
+      "sv": "Verkan var inte densamma överallt. År 1959 sade den brittiska regeringen att licens för att importera japanska symaskiner normalt inte gavs, och att importen hade varit obetydlig.",
+      "en": "The effect was not the same everywhere. In 1959 the British government said that licences to import Japanese sewing machines were not normally given, and that imports had been negligible.",
+      "de": "Die Wirkung war nicht überall gleich. 1959 erklärte die britische Regierung, dass Einfuhrlizenzen für japanische Nähmaschinen in der Regel nicht erteilt würden und die Einfuhr unbedeutend gewesen sei."
+     },
+     "kilder": [
+      "hansard-japan-1959"
+     ]
+    },
+    {
+     "id": "clydebank",
+     "tittel": {
+      "no": "Fabrikken i Clydebank stengte",
+      "da": "Fabrikken i Clydebank lukkede",
+      "sv": "Fabriken i Clydebank stängde",
+      "en": "The Clydebank factory closed",
+      "de": "Das Werk in Clydebank schloss"
+     },
+     "tekst": {
+      "no": "Singers store fabrikk i Clydebank i Skottland stengte i juni 1980. Arkivet etter fabrikken nevner konkurranse fra både europeiske merker og rimelige japanske maskiner. Men det peker også på at folk kjøpte færre symaskiner: Salget i USA nådde toppen i 1972, og veksten i Europa stanset to år senere.",
+      "da": "Singers store fabrik i Clydebank i Skotland lukkede i juni 1980. Arkivet efter fabrikken nævner konkurrence fra både europæiske mærker og billige japanske maskiner. Men det peger også på, at folk købte færre symaskiner: Salget i USA toppede i 1972, og væksten i Europa standsede to år senere.",
+      "sv": "Singers stora fabrik i Clydebank i Skottland stängde i juni 1980. Arkivet efter fabriken nämner konkurrens från både europeiska märken och billiga japanska maskiner. Men det pekar också på att folk köpte färre symaskiner: Försäljningen i USA nådde sin topp 1972, och tillväxten i Europa stannade två år senare.",
+      "en": "Singer’s large factory in Clydebank in Scotland closed in June 1980. The factory’s archive mentions competition from both European makes and low-cost Japanese machines. But it also points out that people were buying fewer sewing machines: the US market peaked in 1972, and growth in Europe stopped two years later.",
+      "de": "Singers großes Werk in Clydebank in Schottland schloss im Juni 1980. Das Archiv des Werks nennt Konkurrenz durch europäische Marken und preiswerte japanische Maschinen. Es weist aber auch darauf hin, dass weniger Nähmaschinen gekauft wurden: Der US-Markt erreichte 1972 seinen Höhepunkt, und das Wachstum in Europa endete zwei Jahre später."
+     },
+     "kilder": [
+      "wdc-arkiv-gdwd1",
+      "fundinguniverse-singer"
+     ]
+    },
+    {
+     "id": "klaer",
+     "tittel": {
+      "no": "Klær i butikken ble billigere",
+      "da": "Tøj i butikken blev billigere",
+      "sv": "Kläderna i butiken blev billigare",
+      "en": "Shop clothes got cheaper",
+      "de": "Kleidung im Laden wurde billiger"
+     },
+     "tekst": {
+      "no": "Billige symaskiner var ikke den eneste forklaringen. En amerikansk avisartikkel fra 1989 forteller at rimelige klær fra Asia gjorde det mindre lønnsomt å sy selv. Flere kvinner hadde lønnet arbeid, og skolene underviste mindre i søm. Singers salg falt fra 3 millioner maskiner i året midt i 1970-årene til omtrent 2 millioner i 1985.",
+      "da": "Billige symaskiner var ikke den eneste forklaring. En amerikansk avisartikel fra 1989 fortæller, at billigt tøj fra Asien gjorde det mindre fordelagtigt at sy selv. Flere kvinder havde lønnet arbejde, og skolerne underviste mindre i syning. Singers salg faldt fra 3 millioner maskiner om året midt i 1970'erne til omtrent 2 millioner i 1985.",
+      "sv": "Billiga symaskiner var inte den enda förklaringen. En amerikansk tidningsartikel från 1989 berättar att billiga kläder från Asien gjorde det mindre lönsamt att sy själv. Fler kvinnor hade lönearbete, och skolorna undervisade mindre i sömnad. Singers försäljning sjönk från 3 miljoner maskiner om året i mitten av 1970-talet till ungefär 2 miljoner 1985.",
+      "en": "Less expensive sewing machines were not the only reason. An American newspaper article from 1989 says that low-priced clothes from Asia made it less worthwhile to sew your own. More women had paid work, and schools taught less sewing. Singer’s sales fell from 3 million machines a year in the mid-1970s to about 2 million in 1985.",
+      "de": "Preiswerte Nähmaschinen waren nicht der einzige Grund. Ein amerikanischer Zeitungsartikel von 1989 berichtet, dass günstige Kleidung aus Asien das Selbernähen weniger lohnend machte. Mehr Frauen waren berufstätig, und in Schulen wurde weniger Nähen gelehrt. Singers Absatz fiel von 3 Millionen Maschinen im Jahr Mitte der 1970er Jahre auf etwa 2 Millionen 1985."
+     },
+     "kilder": [
+      "deseret-1989",
+      "time-dropped-1986"
+     ]
+    }
+   ]
+  }
+ ]
+}
