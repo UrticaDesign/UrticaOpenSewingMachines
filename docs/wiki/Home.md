@@ -1,6 +1,6 @@
 # UrticaOpenSewingMachines
 
-[English](Home-English)
+**Norsk** · [English](Home-English) · [Dansk](Home-Dansk) · [Svenska](Home-Svenska) · [Deutsch](Home-Deutsch)
 
 > [!WARNING]
 > **Dette er et utkast.** Rådene om strøm er ikke med i generatoren, fordi ingen fagperson har godkjent dem ennå. Ikke alle kilder og oversettelser er kontrollert. Har maskinen motor, lys eller ledning, ikke koble den til strøm før en fagperson har kontrollert den.

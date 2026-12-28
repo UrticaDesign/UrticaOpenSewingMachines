@@ -1,0 +1,11 @@
+# Etik
+
+[Norsk](Etikk) · [English](Ethics) · **Dansk** · [Svenska](Etik-Svenska) · [Deutsch](Ethik)
+
+- **Menneskene bag maskinerne.** En symaskine blev lavet af mange mennesker på en fabrik. Teksterne skelner mellem grundlægger, konstruktør, firma og fabrik. Tvangsarbejde nævnes, hvor vi har fundet kilder til det, foreløbig hos Pfaff og Gritzner. Oversigten er ikke fuldstændig.
+- **Ophavsret.** Vi linker til kilderne og gengiver indholdet med egne ord. Billeder og brugsanvisninger kopieres ikke. Tegningerne af maskinerne er vores egne.
+- **Privatliv.** Generatoren sporer ingen og fører ingen statistik. Formularen til bidrag er ikke åbnet. Når den åbner, bliver bidragydernes personoplysninger ikke offentliggjort.
+- **Åbenhed om AI.** Tekst, data, tegninger og kode er lavet med støtte fra AI. Oversættelserne er lavet med AI og er ikke kontrolleret af et menneske.
+- **Mennesker afgør.** Et menneske godkender eller afviser kilderne. AI godkender aldrig en kilde. Mange kilder venter stadig på kontrol.
+- **Ingen markedsplads.** Projektet sælger ingenting og henter ikke annoncer. Det er ikke tilknyttet producenterne.
+- **Dette mangler.** En fagperson skal godkende sikkerhedsteksterne, og projektet skal have en kontaktadresse til rettelser og fjernelse.
