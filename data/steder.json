@@ -422,7 +422,8 @@
         "wikipedia-singer",
         "wikipedia-singer-27",
         "watson-clydebank-1984",
-        "hansard-singer-1930-juli-8"
+        "hansard-singer-1930-juli-8",
+        "kalavryta-singer-1913"
       ]
     },
     {
@@ -577,7 +578,11 @@
         "armia-alfa-vedtekter",
         "euskadi-alfa-modelo-a",
         "museum-alfa-103",
-        "wikipedia-alfa"
+        "wikipedia-alfa",
+        "euskonews-alfa-2007",
+        "apraiz-alfa-microfusion",
+        "egoibarra-symaskinen",
+        "hispanopedia-sigma"
       ]
     },
     {
@@ -671,7 +676,10 @@
         "geneve-tavaro-1995",
         "meister-geneve-industri",
         "ismacs-elna-historie",
-        "mfg-elna-blad-1940"
+        "mfg-elna-blad-1940",
+        "uek-hug-rustung-2002",
+        "dodis-tavaro",
+        "stabbymachine-elna"
       ]
     },
     {
@@ -1235,7 +1243,10 @@
       "kilder": [
         "adi-supernova",
         "wikipedia-borletti",
-        "adi-mirella"
+        "adi-mirella",
+        "ferrari-unive-2018",
+        "letteraicompagni-borletti-1943",
+        "ilfoglio-necchi-2021"
       ]
     },
     {
@@ -1264,7 +1275,8 @@
         "ilgiorno-singer-monza",
         "ssi-306",
         "ssi-monza",
-        "tightacres-237"
+        "tightacres-237",
+        "lrcrafts-monza"
       ]
     },
     {
@@ -1584,7 +1596,12 @@
         "moma-mirella-1956",
         "adi-mirella",
         "boijmans-logica-1981",
-        "italdesign-logica"
+        "italdesign-logica",
+        "ferrari-unive-2018",
+        "difesaonline-necchi-granatiere",
+        "fiddlebase-vigorelli",
+        "paviafree-necchi",
+        "ilfoglio-necchi-2021"
       ]
     },
     {
@@ -1874,7 +1891,8 @@
         "bernina-sangen-1937",
         "stgt-bernina-overtid-1941",
         "stgt-bernina-utvidelse-1954",
-        "stgt-bernina-bedrift-1967"
+        "stgt-bernina-bedrift-1967",
+        "encyclopedia-bernina"
       ]
     },
     {
@@ -1967,7 +1985,8 @@
         "ikeda-singer-avhandling-2016",
         "ikeda-broderi-2020",
         "kosugi-janome",
-        "frus-singer-1933-januar"
+        "frus-singer-1933-januar",
+        "sawai-kikkert-2013"
       ]
     },
     {
@@ -2202,7 +2221,8 @@
         "Trabzon"
       ],
       "kilder": [
-        "karamursel-ottoman"
+        "karamursel-ottoman",
+        "eie-singer-trabzon-1911"
       ]
     },
     {
@@ -2451,7 +2471,12 @@
         "gordon-consumption",
         "gordon-gazette-2007",
         "iwamoto-utbredelse-2007",
-        "kosugi-janome"
+        "kosugi-janome",
+        "teramura-eksportpolitikk",
+        "japan-lov-144-1959",
+        "shashi-husholdninger-symaskin",
+        "shashi-brother",
+        "shashi-janome-sparing"
       ]
     },
     {
@@ -2496,7 +2521,10 @@
         "ndb-pfaff-karl",
         "time-singer-1936",
         "baker-decals-2015",
-        "smithsonian-singer-dekaler"
+        "smithsonian-singer-dekaler",
+        "teramura-eksportpolitikk",
+        "sawai-kikkert-2013",
+        "shashi-brother"
       ]
     },
     {
@@ -2651,7 +2679,8 @@
         "janome-525-manual",
         "edwards-buy-now",
         "yen-viktoriansk-2014",
-        "ismacs-singer-krigen"
+        "ismacs-singer-krigen",
+        "hansard-japan-1959"
       ]
     },
     {
@@ -6200,7 +6229,8 @@
         "Barcelona"
       ],
       "kilder": [
-        "fiddlebase-wertheim"
+        "fiddlebase-wertheim",
+        "ismacs-singer-spania"
       ]
     },
     {
@@ -6360,6 +6390,375 @@
       ],
       "kilder": [
         "hansen-zambia-2019"
+      ]
+    },
+    {
+      "id": "elgoibar",
+      "type": "by",
+      "navn": {
+        "no": "Elgoibar",
+        "da": "Elgoibar",
+        "sv": "Elgoibar",
+        "en": "Elgoibar",
+        "de": "Elgoibar"
+      },
+      "land": {
+        "no": "Spania",
+        "da": "Spanien",
+        "sv": "Spanien",
+        "en": "Spain",
+        "de": "Spanien"
+      },
+      "lat": 43.21,
+      "lon": -2.41,
+      "ord": [
+        "Elgoibar"
+      ],
+      "kilder": [
+        "hispanopedia-sigma"
+      ]
+    },
+    {
+      "id": "madrid",
+      "type": "by",
+      "navn": {
+        "no": "Madrid",
+        "da": "Madrid",
+        "sv": "Madrid",
+        "en": "Madrid",
+        "de": "Madrid"
+      },
+      "land": {
+        "no": "Spania",
+        "da": "Spanien",
+        "sv": "Spanien",
+        "en": "Spain",
+        "de": "Spanien"
+      },
+      "lat": 40.42,
+      "lon": -3.7,
+      "ord": [
+        "Madrid"
+      ],
+      "kilder": [
+        "ismacs-singer-spania"
+      ]
+    },
+    {
+      "id": "sevilla",
+      "type": "by",
+      "navn": {
+        "no": "Sevilla",
+        "da": "Sevilla",
+        "sv": "Sevilla",
+        "en": "Seville",
+        "de": "Sevilla"
+      },
+      "land": {
+        "no": "Spania",
+        "da": "Spanien",
+        "sv": "Spanien",
+        "en": "Spain",
+        "de": "Spanien"
+      },
+      "lat": 37.39,
+      "lon": -5.99,
+      "ord": [
+        "Sevilla",
+        "Seville"
+      ],
+      "kilder": [
+        "ismacs-singer-spania"
+      ]
+    },
+    {
+      "id": "ourense",
+      "type": "by",
+      "navn": {
+        "no": "Ourense",
+        "da": "Ourense",
+        "sv": "Ourense",
+        "en": "Ourense",
+        "de": "Ourense"
+      },
+      "land": {
+        "no": "Spania",
+        "da": "Spanien",
+        "sv": "Spanien",
+        "en": "Spain",
+        "de": "Spanien"
+      },
+      "lat": 42.34,
+      "lon": -7.86,
+      "ord": [
+        "Ourense"
+      ],
+      "kilder": [
+        "prada-rodriguez-2022"
+      ]
+    },
+    {
+      "id": "a-coruna",
+      "type": "by",
+      "navn": {
+        "no": "A Coruña",
+        "da": "A Coruña",
+        "sv": "A Coruña",
+        "en": "A Coruña",
+        "de": "A Coruña"
+      },
+      "land": {
+        "no": "Spania",
+        "da": "Spanien",
+        "sv": "Spanien",
+        "en": "Spain",
+        "de": "Spanien"
+      },
+      "lat": 43.37,
+      "lon": -8.4,
+      "ord": [
+        "A Coruña"
+      ],
+      "kilder": [
+        "prada-rodriguez-2022"
+      ]
+    },
+    {
+      "id": "athen",
+      "type": "by",
+      "navn": {
+        "no": "Athen",
+        "da": "Athen",
+        "sv": "Aten",
+        "en": "Athens",
+        "de": "Athen"
+      },
+      "land": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "lat": 37.98,
+      "lon": 23.73,
+      "ord": [
+        "Athen",
+        "Athens"
+      ],
+      "kilder": [
+        "papastefanaki-hellas-2021",
+        "ethessalia-singer-volos"
+      ]
+    },
+    {
+      "id": "volos",
+      "type": "by",
+      "navn": {
+        "no": "Volos",
+        "da": "Volos",
+        "sv": "Volos",
+        "en": "Volos",
+        "de": "Volos"
+      },
+      "land": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "lat": 39.36,
+      "lon": 22.94,
+      "ord": [
+        "Volos"
+      ],
+      "kilder": [
+        "ethessalia-singer-volos"
+      ]
+    },
+    {
+      "id": "thessaloniki",
+      "type": "by",
+      "navn": {
+        "no": "Thessaloniki",
+        "da": "Thessaloniki",
+        "sv": "Thessaloniki",
+        "en": "Thessaloniki",
+        "de": "Thessaloniki"
+      },
+      "land": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "lat": 40.64,
+      "lon": 22.94,
+      "ord": [
+        "Thessaloniki"
+      ],
+      "kilder": [
+        "eie-singer-trabzon-1911",
+        "100sources-medgift"
+      ]
+    },
+    {
+      "id": "kalamaria",
+      "type": "by",
+      "navn": {
+        "no": "Kalamaria",
+        "da": "Kalamaria",
+        "sv": "Kalamaria",
+        "en": "Kalamaria",
+        "de": "Kalamaria"
+      },
+      "land": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "lat": 40.58,
+      "lon": 22.95,
+      "ord": [
+        "Kalamaria"
+      ],
+      "kilder": [
+        "100sources-medgift"
+      ]
+    },
+    {
+      "id": "kalavryta",
+      "type": "by",
+      "navn": {
+        "no": "Kalavryta",
+        "da": "Kalavryta",
+        "sv": "Kalavryta",
+        "en": "Kalavryta",
+        "de": "Kalavryta"
+      },
+      "land": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "lat": 38.03,
+      "lon": 22.11,
+      "ord": [
+        "Kalavryta"
+      ],
+      "kilder": [
+        "kalavryta-singer-1913",
+        "kalavryta-foto-singer"
+      ]
+    },
+    {
+      "id": "cella-di-varzi",
+      "type": "by",
+      "navn": {
+        "no": "Cella di Varzi",
+        "da": "Cella di Varzi",
+        "sv": "Cella di Varzi",
+        "en": "Cella di Varzi",
+        "de": "Cella di Varzi"
+      },
+      "land": {
+        "no": "Italia",
+        "da": "Italien",
+        "sv": "Italien",
+        "en": "Italy",
+        "de": "Italien"
+      },
+      "lat": 44.77,
+      "lon": 9.2,
+      "ord": [
+        "Cella di Varzi"
+      ],
+      "kilder": [
+        "difesaonline-necchi-granatiere"
+      ]
+    },
+    {
+      "id": "ascoli-piceno",
+      "type": "by",
+      "navn": {
+        "no": "Ascoli Piceno",
+        "da": "Ascoli Piceno",
+        "sv": "Ascoli Piceno",
+        "en": "Ascoli Piceno",
+        "de": "Ascoli Piceno"
+      },
+      "land": {
+        "no": "Italia",
+        "da": "Italien",
+        "sv": "Italien",
+        "en": "Italy",
+        "de": "Italien"
+      },
+      "lat": 42.85,
+      "lon": 13.58,
+      "ord": [
+        "Ascoli Piceno"
+      ],
+      "kilder": [
+        "cronachepicene-singer-ascoli"
+      ]
+    },
+    {
+      "id": "naha",
+      "type": "by",
+      "navn": {
+        "no": "Naha",
+        "da": "Naha",
+        "sv": "Naha",
+        "en": "Naha",
+        "de": "Naha"
+      },
+      "land": {
+        "no": "Japan",
+        "da": "Japan",
+        "sv": "Japan",
+        "en": "Japan",
+        "de": "Japan"
+      },
+      "lat": 26.21,
+      "lon": 127.68,
+      "ord": [
+        "Naha"
+      ],
+      "kilder": [
+        "ryukyu-shimpo-okinawa-2015"
+      ]
+    },
+    {
+      "id": "musashino",
+      "type": "by",
+      "navn": {
+        "no": "Musashino",
+        "da": "Musashino",
+        "sv": "Musashino",
+        "en": "Musashino",
+        "de": "Musashino"
+      },
+      "land": {
+        "no": "Japan",
+        "da": "Japan",
+        "sv": "Japan",
+        "en": "Japan",
+        "de": "Japan"
+      },
+      "lat": 35.72,
+      "lon": 139.57,
+      "ord": [
+        "Musashino"
+      ],
+      "kilder": [
+        "musashino-krigsminner"
       ]
     },
     {
@@ -6754,6 +7153,63 @@
       ],
       "kilder": [
         "kaunodiena-jubileum-2015"
+      ]
+    },
+    {
+      "id": "land-hellas",
+      "type": "land",
+      "navn": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "land": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "lat": 39.1,
+      "lon": 22.4,
+      "ord": [
+        "Greece",
+        "Grekland",
+        "Griechenland",
+        "Grækenland",
+        "Hellas"
+      ],
+      "kilder": [
+        "papastefanaki-hellas-2021"
+      ]
+    },
+    {
+      "id": "land-irland",
+      "type": "land",
+      "navn": {
+        "no": "Irland",
+        "da": "Irland",
+        "sv": "Irland",
+        "en": "Ireland",
+        "de": "Irland"
+      },
+      "land": {
+        "no": "Irland",
+        "da": "Irland",
+        "sv": "Irland",
+        "en": "Ireland",
+        "de": "Irland"
+      },
+      "lat": 53.2,
+      "lon": -7.8,
+      "ord": [
+        "Ireland",
+        "Irland"
+      ],
+      "kilder": [
+        "oireachtas-japan-deler-1959"
       ]
     }
   ]
