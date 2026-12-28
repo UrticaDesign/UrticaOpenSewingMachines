@@ -33,7 +33,7 @@ class Data(unittest.TestCase):
 
     def test_maskinene_er_med(self):
         ider = {m["id"] for m in self.d["maskiner"]}
-        self.assertEqual(len(ider), 123)
+        self.assertEqual(len(ider), 135)
         self.assertLessEqual({"elna-1-grasshopper", "singer-201k", "japansk-ha-1", "pfaff-31", "necchi-bu"}, ider)
 
     def test_historien_viser_bare_godkjente_kilder(self):

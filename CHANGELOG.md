@@ -1,5 +1,12 @@
 # Endringslogg
 
+## 0.17.0 – 2026-12-28
+
+- Tolv nye modeller fra testene i Forbrukerrapporten 1970, 1971 og 1972.
+- Ny side: Symaskinen i mellomkrigstiden.
+- Papirbøkene viser om de også finnes digitalt, og hvem som kan lese dem.
+- Resultater fra testen i 1971 på sidene til Bernina 707 og Pfaff 97.
+
 ## 0.16.0 – 2026-12-28
 
 - Papirbøker om symaskiner har fått en egen liste under Kilder.

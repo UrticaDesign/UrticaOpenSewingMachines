@@ -1,0 +1,75 @@
+---
+id: "elna-21"
+merke: "Elna"
+modell: "21"
+klasse: "21"
+aar_fra: null
+aar_til: null
+dato_presisjon: "ukjent"
+stingtype: ["rettsom", "zigzag"]
+drivverk: []
+betjening: []
+gripertype: ""
+spolesystem: ""
+naalesystem: ""
+belegg:
+  aar: "kildebelagt_utkast"
+  sted: "kildebelagt_utkast"
+  sting: "kildebelagt_utkast"
+  drivverk: "trenger_kilde"
+  arm: "kildebelagt_utkast"
+  naalretning: "trenger_kilde"
+  spenning: "trenger_kilde"
+  naal: "trenger_kilde"
+  spole: "trenger_kilde"
+sources:
+  - nr: 3410
+    id: "forbrukerrapporten-1970-7"
+    tittel: "Forbrukerrapporten 1970, nr. 7"
+    url: "https://www.nb.no/items/de973c908717fb6abdf2f8cf8ad2c66f"
+    ressurstype: "database"
+    status: "approved"
+    lenkestatus: "ikke_testet"
+    kontrollert_dato: "2026-12-28"
+    sosial_kilde: false
+    rettigheter: "fri"
+    hva_kilden_skrev: "Norsk forbrukerblad med test av tolv nye siksakmaskiner fra 1970, blant dem Elna Lotus, Husqvarna 1020, Bernina 708 og Singer 722. Testen står på side 51 til 62. Danske, svenske og norske forbrukerorganisasjoner samarbeidet om den."
+---
+
+# Elna 21
+
+Friarm. Var med i en norsk forbrukertest i 1970.
+
+## Stoppregel for strøm
+
+1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
+2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
+4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
+5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Elna 21 ble solgt som ny i 1970. Det norske Forbrukerrådet testet den sammen med andre maskiner, tolv i alt. Den ble laget i Sveits og kostet 1575 kroner i Norge. (3410)
+
+
+## Dette er spesielt
+
+Den veide 8,2 kg med bord. Dette er en test fra 1970 av nye maskiner, to av hver modell. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3410)
+
+
+## Opplysninger
+
+- **Produsert:** I salg som ny i 1970. Byggeårene er ikke bekreftet. (3410)
+- **Laget i:** Sveits (3410)
+- **Sting:** Rettsøm og zigzagsøm (3410)
+- **Drivverk:** Elektrisk maskin. Motortypen er ikke bekreftet. (mangler kilde)
+- **Arm:** Friarm (3410)
+- **Slik vender nålen:** Hvilken vei nålen skal vende, er ikke bekreftet (mangler kilde)
+- **Spenning:** Voltallet står på maskinens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
+- **Nål:** Nålesystemet er ikke bekreftet (mangler kilde)
+- **Spole:** Spolen er ikke bekreftet (mangler kilde)
+
+## Ansvar
+
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

@@ -118,7 +118,9 @@
         "riksdagen-hemarbete-1912",
         "wikipedia-frister-rossmann",
         "mek-singer-sylys-1924",
-        "singersewinginfo-tyske-leker"
+        "singersewinginfo-tyske-leker",
+        "bpb-hausvogteiplatz",
+        "ghdi-berlin-1938"
       ]
     },
     {
@@ -405,7 +407,9 @@
         "wdc-arkiv-gdc2",
         "wdc-singer-fabrikken",
         "wikipedia-singer",
-        "wikipedia-singer-27"
+        "wikipedia-singer-27",
+        "watson-clydebank-1984",
+        "hansard-singer-1930-juli-8"
       ]
     },
     {
@@ -920,7 +924,8 @@
         "pfaff-ringschiff-manual",
         "wikipedia-kayser",
         "wikipedia-lina-pfaff",
-        "zimmermann-ostarbeiter"
+        "zimmermann-ostarbeiter",
+        "ndb-pfaff-karl"
       ]
     },
     {
@@ -1147,7 +1152,9 @@
       ],
       "kilder": [
         "wikipedia-gibbs",
-        "vam-ward-1875"
+        "vam-ward-1875",
+        "hackney-rego-2023",
+        "hansard-unigar-1934"
       ]
     },
     {
@@ -1919,7 +1926,8 @@
         "ikeda-singer-skole-2015",
         "ikeda-singer-avhandling-2016",
         "ikeda-broderi-2020",
-        "kosugi-janome"
+        "kosugi-janome",
+        "frus-singer-1933-januar"
       ]
     },
     {
@@ -2431,7 +2439,9 @@
         "henryford-mobler",
         "smithsonian-white-pult-1888",
         "breakwell-borgerkrig-2010",
-        "tenement-grandmothers-machine"
+        "tenement-grandmothers-machine",
+        "ndb-pfaff-karl",
+        "time-singer-1936"
       ]
     },
     {
@@ -2522,7 +2532,8 @@
         "arnold-india",
         "ssi-48",
         "ismacs-indisk-sfinks",
-        "material-memory-singer-15k"
+        "material-memory-singer-15k",
+        "ndb-pfaff-karl"
       ]
     },
     {
@@ -2542,7 +2553,8 @@
       "kilder": [
         "cruz-fernandez-atlantic",
         "puertas-parallel-lives",
-        "cruz-marketing-hearth-2014"
+        "cruz-marketing-hearth-2014",
+        "time-singer-1936"
       ]
     },
     {
@@ -4209,6 +4221,84 @@
       ]
     },
     {
+      "id": "yokohama",
+      "type": "by",
+      "navn": {
+        "no": "Yokohama",
+        "da": "Yokohama",
+        "sv": "Yokohama",
+        "en": "Yokohama",
+        "de": "Yokohama"
+      },
+      "land": {
+        "no": "Japan",
+        "da": "Japan",
+        "sv": "Japan",
+        "en": "Japan",
+        "de": "Japan"
+      },
+      "lat": 35.44,
+      "lon": 139.64,
+      "ord": [
+        "Yokohama"
+      ],
+      "kilder": [
+        "frus-singer-1933-januar"
+      ]
+    },
+    {
+      "id": "los-angeles",
+      "type": "by",
+      "navn": {
+        "no": "Los Angeles",
+        "da": "Los Angeles",
+        "sv": "Los Angeles",
+        "en": "Los Angeles",
+        "de": "Los Angeles"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 34.05,
+      "lon": -118.24,
+      "ord": [
+        "Los Angeles"
+      ],
+      "kilder": [
+        "wikipedia-la-1933"
+      ]
+    },
+    {
+      "id": "romsdal",
+      "type": "region",
+      "navn": {
+        "no": "Romsdal",
+        "da": "Romsdal",
+        "sv": "Romsdal",
+        "en": "Romsdal",
+        "de": "Romsdal"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 62.55,
+      "lon": 7.7,
+      "ord": [
+        "Romsdal"
+      ],
+      "kilder": [
+        "snl-tekstilhistorie"
+      ]
+    },
+    {
       "id": "land-korea",
       "type": "land",
       "navn": {
@@ -4293,7 +4383,8 @@
       ],
       "kilder": [
         "ligorio-maquina-costura",
-        "alves-cunha-livro-singer"
+        "alves-cunha-livro-singer",
+        "ndb-pfaff-karl"
       ]
     }
   ]

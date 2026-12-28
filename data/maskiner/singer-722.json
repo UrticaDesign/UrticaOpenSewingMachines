@@ -1,0 +1,194 @@
+{
+  "id": "singer-722",
+  "merke": "Singer",
+  "modell": "722",
+  "klasse": "722",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "I salg som ny i 1970. Byggeårene er ikke bekreftet.",
+        "da": "Til salg som ny i 1970. Byggeårene er ikke bekræftet.",
+        "sv": "Såldes som ny 1970. Tillverkningsåren är inte bekräftade.",
+        "en": "On sale new in 1970. The years of manufacture are not confirmed.",
+        "de": "1970 neu im Handel. Die Baujahre sind nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "forbrukerrapporten-1970-7"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Vest-Tyskland",
+        "da": "Vesttyskland",
+        "sv": "Västtyskland",
+        "en": "West Germany",
+        "de": "Westdeutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "forbrukerrapporten-1970-7"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "forbrukerrapporten-1970-7"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk maskin. Motortypen er ikke bekreftet.",
+        "da": "Elektrisk maskine. Motortypen er ikke bekræftet.",
+        "sv": "Elektrisk maskin. Motortypen är inte bekräftad.",
+        "en": "Electric machine. The type of motor is not confirmed.",
+        "de": "Elektrische Maschine. Der Motortyp ist nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "forbrukerrapporten-1970-7"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på maskinens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på maskinens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på maskinens märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the machine's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild der Maschine. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Friarm. Var med i en norsk forbrukertest i 1970.",
+    "da": "Friarm. Var med i en norsk forbrugertest i 1970.",
+    "sv": "Friarm. Var med i ett norskt konsumenttest 1970.",
+    "en": "Free arm. Was in a Norwegian consumer test in 1970.",
+    "de": "Freiarm. War 1970 in einem norwegischen Verbrauchertest."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Singer 722 ble solgt som ny i 1970. Det norske Forbrukerrådet testet den sammen med andre maskiner, tolv i alt. Den ble laget i Vest-Tyskland og kostet 1890 kroner i Norge.",
+          "da": "Singer 722 blev solgt som ny i 1970. Forbrukerrådet i Norge testede den sammen med andre maskiner, tolv i alt. Den blev lavet i Vesttyskland og kostede 1890 norske kroner.",
+          "sv": "Singer 722 såldes som ny 1970. Forbrukerrådet i Norge testade den tillsammans med andra maskiner, tolv totalt. Den tillverkades i Västtyskland och kostade 1890 norska kronor.",
+          "en": "The Singer 722 was sold new in 1970. The Norwegian Consumer Council tested it along with other machines, twelve in all. It was made in West Germany and cost 1,890 Norwegian kroner.",
+          "de": "Die Singer 722 wurde 1970 neu verkauft. Der norwegische Verbraucherrat prüfte sie zusammen mit anderen Maschinen, insgesamt zwölf. Sie wurde in Westdeutschland gebaut und kostete 1890 norwegische Kronen."
+        },
+        "kilder": [
+          "forbrukerrapporten-1970-7"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den veide 9,8 kg med bord.",
+          "da": "Den vejede 9,8 kg med bord.",
+          "sv": "Den vägde 9,8 kg med bord.",
+          "en": "It weighed 9.8 kg with its table.",
+          "de": "Sie wog mit Tisch 9,8 kg."
+        },
+        "kilder": [
+          "forbrukerrapporten-1970-7"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den kan også sy blindsting. Du kan spole tråd mens spolen sitter i maskinen. Dette er en test fra 1970 av nye maskiner, to av hver modell. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene.",
+          "da": "Den kan også sy blindsting. Du kan spole tråd, mens spolen sidder i maskinen. Dette er en test fra 1970 af nye maskiner, to af hver model. En brugt maskine i dag kan være anderledes. Bladet advarer mod at lægge karaktererne sammen.",
+          "sv": "Den kan också sy blindstygn. Du kan spola tråd medan spolen sitter i maskinen. Det här är ett test från 1970 av nya maskiner, två av varje modell. En begagnad maskin i dag kan vara annorlunda. Tidningen varnar för att lägga ihop betygen.",
+          "en": "It can also sew blind stitch. You can wind the bobbin while it sits in the machine. This is a 1970 test of new machines, two of each model. A used machine today may be different. The magazine warns against adding up the grades.",
+          "de": "Sie kann auch Blindstich nähen. Die Spule lässt sich aufspulen, während sie in der Maschine sitzt. Dies ist ein Test neuer Maschinen von 1970, zwei je Modell. Eine gebrauchte Maschine kann heute anders sein. Die Zeitschrift warnt davor, die Noten zusammenzuzählen."
+        },
+        "kilder": [
+          "forbrukerrapporten-1970-7"
+        ]
+      }
+    ]
+  }
+}

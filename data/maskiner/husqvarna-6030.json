@@ -1,0 +1,193 @@
+{
+  "id": "husqvarna-6030",
+  "merke": "Husqvarna",
+  "modell": "6030",
+  "klasse": "6030",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "I salg som ny i 1972. Byggeårene er ikke bekreftet.",
+        "da": "Til salg som ny i 1972. Byggeårene er ikke bekræftet.",
+        "sv": "Såldes som ny 1972. Tillverkningsåren är inte bekräftade.",
+        "en": "On sale new in 1972. The years of manufacture are not confirmed.",
+        "de": "1972 neu im Handel. Die Baujahre sind nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "forbrukerrapporten-1972-7"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Sverige",
+        "da": "Sverige",
+        "sv": "Sverige",
+        "en": "Sweden",
+        "de": "Schweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "forbrukerrapporten-1972-7"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og mønstersømmer",
+        "da": "Ligesøm, zigzagsøm og mønstersømme",
+        "sv": "Raksöm, sicksacksöm och mönstersömmar",
+        "en": "Straight stitch, zigzag and pattern stitches",
+        "de": "Geradstich, Zickzack und Musterstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "forbrukerrapporten-1972-7"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk maskin. Motortypen er ikke bekreftet.",
+        "da": "Elektrisk maskine. Motortypen er ikke bekræftet.",
+        "sv": "Elektrisk maskin. Motortypen är inte bekräftad.",
+        "en": "Electric machine. The type of motor is not confirmed.",
+        "de": "Elektrische Maschine. Der Motortyp ist nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Ikke bekreftet om den har friarm",
+        "da": "Ikke bekræftet, om den har friarm",
+        "sv": "Inte bekräftat om den har friarm",
+        "en": "Not confirmed whether it has a free arm",
+        "de": "Nicht bestätigt, ob sie einen Freiarm hat"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på maskinens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på maskinens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på maskinens märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the machine's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild der Maschine. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Var med i en norsk forbrukertest i 1972.",
+    "da": "Var med i en norsk forbrugertest i 1972.",
+    "sv": "Var med i ett norskt konsumenttest 1972.",
+    "en": "Was in a Norwegian consumer test in 1972.",
+    "de": "War 1972 in einem norwegischen Verbrauchertest."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Husqvarna 6030 ble solgt som ny i 1972. Det norske Forbrukerrådet testet den sammen med andre maskiner, fem i alt. Den ble laget i Sverige og kostet 2590 kroner i Norge.",
+          "da": "Husqvarna 6030 blev solgt som ny i 1972. Forbrukerrådet i Norge testede den sammen med andre maskiner, fem i alt. Den blev lavet i Sverige og kostede 2590 norske kroner.",
+          "sv": "Husqvarna 6030 såldes som ny 1972. Forbrukerrådet i Norge testade den tillsammans med andra maskiner, fem totalt. Den tillverkades i Sverige och kostade 2590 norska kronor.",
+          "en": "The Husqvarna 6030 was sold new in 1972. The Norwegian Consumer Council tested it along with other machines, five in all. It was made in Sweden and cost 2,590 Norwegian kroner.",
+          "de": "Die Husqvarna 6030 wurde 1972 neu verkauft. Der norwegische Verbraucherrat prüfte sie zusammen mit anderen Maschinen, insgesamt fünf. Sie wurde in Schweden gebaut und kostete 2590 norwegische Kronen."
+        },
+        "kilder": [
+          "forbrukerrapporten-1972-7"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Testen talte 17 mønstersømmer, 5 av dem nyttesømmer. Den veide 11,3 kg med bord.",
+          "da": "Testen talte 17 mønstersømme, 5 af dem nyttesømme. Den vejede 11,3 kg med bord.",
+          "sv": "Testet räknade 17 mönstersömmar, 5 av dem nyttosömmar. Den vägde 11,3 kg med bord.",
+          "en": "The test counted 17 pattern stitches, 5 of them utility stitches. It weighed 11.3 kg with its table.",
+          "de": "Der Test zählte 17 Musterstiche, davon 5 Nutzstiche. Sie wog mit Tisch 11,3 kg."
+        },
+        "kilder": [
+          "forbrukerrapporten-1972-7"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bladet syntes at den var den mest oversiktlige å betjene i testen. Dette er en test fra 1972 av nye maskiner, to av hvert merke. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene.",
+          "da": "Bladet fandt, at den var den mest overskuelige at betjene i testen. Dette er en test fra 1972 af nye maskiner, to af hvert mærke. En brugt maskine i dag kan være anderledes. Bladet advarer mod at lægge karaktererne sammen.",
+          "sv": "Tidningen tyckte att den var mest överskådlig att använda i testet. Det här är ett test från 1972 av nya maskiner, två av varje märke. En begagnad maskin i dag kan vara annorlunda. Tidningen varnar för att lägga ihop betygen.",
+          "en": "The magazine found it the clearest to operate in the test. This is a 1972 test of new machines, two of each brand. A used machine today may be different. The magazine warns against adding up the grades.",
+          "de": "Die Zeitschrift fand sie im Test am übersichtlichsten zu bedienen. Dies ist ein Test neuer Maschinen von 1972, zwei je Marke. Eine gebrauchte Maschine kann heute anders sein. Die Zeitschrift warnt davor, die Noten zusammenzuzählen."
+        },
+        "kilder": [
+          "forbrukerrapporten-1972-7"
+        ]
+      }
+    ]
+  }
+}
