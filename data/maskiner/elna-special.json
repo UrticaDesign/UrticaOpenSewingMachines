@@ -1,0 +1,237 @@
+{
+  "id": "elna-special",
+  "merke": "Elna",
+  "modell": "Special og SP",
+  "klasse": "SP",
+  "undermerker": [
+    "Klasse 31",
+    "Plana 33",
+    "SP"
+  ],
+  "aar_fra": 1966,
+  "aar_til": 1977,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Genève",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ovenfra",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1966–1977",
+        "da": "1966–1977",
+        "sv": "1966–1977",
+        "en": "1966–1977",
+        "de": "1966–1977"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-special"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Genève, Sveits",
+        "da": "Genève, Schweiz",
+        "sv": "Genève, Schweiz",
+        "en": "Genève, Switzerland",
+        "de": "Genf, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-elna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og fire nyttesting, sju på SP",
+        "da": "Ligesøm, zigzagsøm og fire nyttesting, syv på SP",
+        "sv": "Raksöm, sicksacksöm och fyra nyttostygn, sju på SP",
+        "en": "Straight stitch, zigzag and four practical stitches, seven on the SP",
+        "de": "Geradstich, Zickzack und vier Nutzstiche, sieben bei der SP"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-special"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor",
+        "de": "Elektromotor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control",
+        "de": "Fußanlasser"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-special"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm. Det finnes også en flat utgave, Plana.",
+        "da": "Friarm. Der findes også en flad udgave, Plana.",
+        "sv": "Friarm. Det finns också ett plant utförande, Plana.",
+        "en": "Free arm. There is also a flat version, Plana.",
+        "de": "Freiarm. Es gibt auch eine flache Ausführung, Plana."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen legges rett i griperen",
+        "da": "Spolen lægges direkte i griberen",
+        "sv": "Spolen läggs direkt i griparen",
+        "en": "The bobbin goes straight into the hook",
+        "de": "Die Spule wird direkt in den Greifer gelegt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot spolen",
+        "da": "Flad side mod spolen",
+        "sv": "Platt sida mot spolen",
+        "en": "Flat side towards the bobbin",
+        "de": "Flache Seite zur Spule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på merkeplaten. Sammenlign med strømnettet.",
+        "da": "Spændingen står på mærkepladen. Sammenlign med elnettet.",
+        "sv": "Spänningen står på märkplåten. Jämför med elnätet.",
+        "en": "The voltage is on the rating plate. Compare it with the mains.",
+        "de": "Die Spannung steht auf dem Typenschild. Vergleiche sie mit dem Stromnetz."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Elfenbenshvit Elna med innebygde nyttesting.",
+    "da": "Elfenbenshvid Elna med indbyggede nyttesting.",
+    "sv": "Elfenbensvit Elna med inbyggda nyttostygn.",
+    "en": "Ivory Elna with built-in practical stitches.",
+    "de": "Elfenbeinweiße Elna mit eingebauten Nutzstichen."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Den het Zig Zag Special i 1966, Special fra 1967 og SP fra 1972 til 1977.",
+          "da": "Den hed Zig Zag Special i 1966, Special fra 1967 og SP fra 1972 til 1977.",
+          "sv": "Den hette Zig Zag Special 1966, Special från 1967 och SP från 1972 till 1977.",
+          "en": "It was called the Zig Zag Special in 1966, the Special from 1967 and the SP from 1972 to 1977.",
+          "de": "1966 hieß sie Zig Zag Special, ab 1967 Special und von 1972 bis 1977 SP."
+        },
+        "kilder": [
+          "ismacs-elna-special"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Toppen er grå på de første og rosa fra 1970. På SP velger du sting med et hjul som stikker opp av toppen.",
+          "da": "Toppen er grå på de første og rosa fra 1970. På SP vælger du sting med et hjul, der stikker op af toppen.",
+          "sv": "Toppen är grå på de första och rosa från 1970. På SP väljer du stygn med ett hjul som sticker upp ur toppen.",
+          "en": "The top is grey on the first ones and pink from 1970. On the SP you choose stitches with a wheel that sticks up from the top.",
+          "de": "Das Oberteil ist bei den ersten grau und ab 1970 rosa. Bei der SP wählst du Stiche mit einem Rad, das oben herausragt."
+        },
+        "kilder": [
+          "ismacs-elna-special"
+        ]
+      }
+    ]
+  }
+}

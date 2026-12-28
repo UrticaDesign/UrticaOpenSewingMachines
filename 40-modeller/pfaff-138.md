@@ -29,9 +29,9 @@ sources:
     tittel: "Pfaff 138, bruksanvisning"
     url: "https://archive.org/details/pfaff-138-user-manual-de"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Nålesystemet avhenger av underklassen: 438 KK, 1308 eller 134 EK. Lang rille på nålen vender framover. Knespak for trykkfoten."
@@ -40,9 +40,9 @@ sources:
     tittel: "Pfaff, oversikt over modeller"
     url: "https://www.naehmaschinenverzeichnis.de/verzeichnis-der-naehmaschinen/pfaff/"
     ressurstype: "database"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Oversikt over Pfaff-modeller. Knytter 38-6 til 1936 og omtrent 1940, med flat plate og CB-griper. 138 har roterende griper og flat plate."
@@ -51,9 +51,9 @@ sources:
     tittel: "Nähmaschine Pfaff 138-6 U (1950)"
     url: "https://rlp.museum-digital.de/object/123989"
     ressurstype: "museum"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "fri"
     hva_kilden_skrev: "138-6 U fra 1950, serienummer 4366851. Rask zigzagmaskin for skreddere, konfeksjon og vaskerier. Tråkke, men også tilbudt med motor. Svart lakk."
@@ -70,6 +70,16 @@ Rask profesjonell zigzagmaskin i svart lakk.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Pfaff 138 ble brukt av skreddere, klesfabrikker og vaskerier. En bevart 138-6 U er fra 1950. (430)
+
+
+## Dette er spesielt
+
+Den er laget for rask zigzagsøm i arbeidslivet, ikke for hjemmebruk. Likevel ble den også levert med tråkke. (430)
+
 
 ## Opplysninger
 

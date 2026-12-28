@@ -1,0 +1,191 @@
+{
+  "id": "alfa-40",
+  "merke": "Alfa",
+  "modell": "40",
+  "klasse": "40",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Eibar",
+      "region": "",
+      "land": "Spania",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "venstre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-40-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Eibar, Spania",
+        "da": "Eibar, Spanien",
+        "sv": "Eibar, Spanien",
+        "en": "Eibar, Spain",
+        "de": "Eibar, Spanien"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-40-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, også bakover. Zigzagsøm krever tilbehør.",
+        "da": "Ligesøm, også baglæns. Zigzagsøm kræver tilbehør.",
+        "sv": "Raksöm, även bakåt. Sicksacksöm kräver tillbehör.",
+        "en": "Straight stitch, also in reverse. Zigzag needs an attachment.",
+        "de": "Geradstich, auch rückwärts. Zickzack nur mit Zusatzgerät."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-40-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkking, eller påbygd motor",
+        "da": "Trædedrift eller påbygget motor",
+        "sv": "Trampdrift eller påbyggd motor",
+        "en": "Treadle, or an attached motor",
+        "de": "Tretantrieb oder angebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-40-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i spolekapsel",
+        "da": "Rund spole i spolekapsel",
+        "sv": "Rund spole i spolkapsel",
+        "en": "Round bobbin in a bobbin case",
+        "de": "Rundspule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-40-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130/705 H (15x1)",
+        "da": "130/705 H (15x1)",
+        "sv": "130/705 H (15x1)",
+        "en": "130/705 H (15x1)",
+        "de": "130/705 H (15x1)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-40-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot venstre",
+        "da": "Flad side mod venstre",
+        "sv": "Platt sida åt vänster",
+        "en": "Flat side to the left",
+        "de": "Flache Seite nach links"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-40-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Motoren er laget for 110–125 V. Den må aldri rett i 230 V.",
+        "da": "Motoren er lavet til 110–125 V. Den må aldrig sluttes direkte til 230 V.",
+        "sv": "Motorn är gjord för 110–125 V. Den får aldrig anslutas direkt till 230 V.",
+        "en": "The motor is made for 110–125 V. It must never go straight into 230 V.",
+        "de": "Der Motor ist für 110–125 V gebaut. Er darf nie direkt an 230 V."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-40-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Spansk rettsømsmaskin til hjem og lett arbeid.",
+    "da": "Spansk ligesømsmaskine til hjemmet og let arbejde.",
+    "sv": "Spansk raksömsmaskin för hemmet och lätt arbete.",
+    "en": "Spanish straight stitch machine for home and light work.",
+    "de": "Spanische Geradstichmaschine für Haushalt und leichte Arbeit."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Alfa 40 ble laget i Eibar i Baskerland. Den var ment både til hjemmet og til å sy klær for salg.",
+          "da": "Alfa 40 blev lavet i Eibar i Baskerlandet. Den var tænkt både til hjemmet og til konfektion.",
+          "sv": "Alfa 40 tillverkades i Eibar i Baskien. Den var tänkt både för hemmet och för konfektion.",
+          "en": "The Alfa 40 was made in Eibar in the Basque Country. It was meant both for the home and for garment making.",
+          "de": "Die Alfa 40 wurde in Eibar im Baskenland gebaut. Sie war für den Haushalt und für die Konfektion gedacht."
+        },
+        "kilder": [
+          "alfa-40-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den syr like lange sting forover og bakover. Farten bør ikke være over 1200 sting i minuttet.",
+          "da": "Den syr lige lange sting forlæns og baglæns. Farten bør ikke være over 1200 sting i minuttet.",
+          "sv": "Den syr lika långa stygn framåt och bakåt. Farten bör inte vara över 1200 stygn i minuten.",
+          "en": "It sews equally long stitches forwards and backwards. Keep the speed below 1,200 stitches a minute.",
+          "de": "Sie näht vorwärts und rückwärts gleich lange Stiche. Mehr als 1200 Stiche pro Minute sollten es nicht sein."
+        },
+        "kilder": [
+          "alfa-40-manual"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "vesta-zz-302",
+  "merke": "Vesta",
+  "modell": "ZZ 302",
+  "klasse": "302",
+  "undermerker": [],
+  "aar_fra": 1930,
+  "aar_til": 1939,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Altenburg",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "CB",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "ukjent",
+  "materiale": [
+    "stopejern"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1930-årene",
+        "da": "1930'erne",
+        "sv": "1930-talet",
+        "en": "1930s",
+        "de": "1930er-Jahre"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-vesta"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Altenburg, Tyskland",
+        "da": "Altenburg, Tyskland",
+        "sv": "Altenburg, Tyskland",
+        "en": "Altenburg, Germany",
+        "de": "Altenburg, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-vesta"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-vesta"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkking, eller påbygd motor",
+        "da": "Trædedrift eller påbygget motor",
+        "sv": "Trampdrift eller påbyggd motor",
+        "en": "Treadle, or an attached motor",
+        "de": "Tretantrieb oder angebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-vesta"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-vesta"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende CB-griper",
+        "da": "Oscillerende CB-griber",
+        "sv": "Oscillerande CB-gripare",
+        "en": "Oscillating CB hook",
+        "de": "Schwingender CB-Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-vesta"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i spolekapsel",
+        "da": "Rund spole i spolekapsel",
+        "sv": "Rund spole i spolkapsel",
+        "en": "Round bobbin in a bobbin case",
+        "de": "Rundspule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-vesta"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130/705 H (15x1)",
+        "da": "130/705 H (15x1)",
+        "sv": "130/705 H (15x1)",
+        "en": "130/705 H (15x1)",
+        "de": "130/705 H (15x1)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-vesta"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Tung maskin i støpejern med zigzagsøm, fra før krigen.",
+    "da": "Tung maskine i støbejern med zigzagsøm, fra før krigen.",
+    "sv": "Tung maskin i gjutjärn med sicksacksöm, från före kriget.",
+    "en": "Heavy cast-iron zigzag machine from before the war.",
+    "de": "Schwere Zickzackmaschine aus Gusseisen, aus der Vorkriegszeit."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "ZZ 302 kom i 1930-årene og ble laget i Altenburg i Thüringen. Navnet Vesta ble brukt der til andre verdenskrig var over.",
+          "da": "ZZ 302 kom i 1930'erne og blev lavet i Altenburg i Thüringen. Navnet Vesta blev brugt der, til anden verdenskrig var forbi.",
+          "sv": "ZZ 302 kom på 1930-talet och tillverkades i Altenburg i Thüringen. Namnet Vesta användes där tills andra världskriget var över.",
+          "en": "The ZZ 302 arrived in the 1930s and was made in Altenburg, Thuringia. The Vesta name was used there until the end of the Second World War.",
+          "de": "Die ZZ 302 kam in den 1930er-Jahren und wurde in Altenburg in Thüringen gebaut. Der Name Vesta wurde dort bis zum Ende des Zweiten Weltkriegs verwendet."
+        },
+        "kilder": [
+          "nmv-vesta"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den har zigzagsøm og veier omtrent 16 kg. Transportøren kan senkes.",
+          "da": "Den har zigzagsøm og vejer omkring 16 kg. Transportøren kan sænkes.",
+          "sv": "Den har sicksacksöm och väger omkring 16 kg. Mataren kan sänkas.",
+          "en": "It has zigzag and weighs about 16 kg. The feed dogs can be lowered.",
+          "de": "Sie näht Zickzack und wiegt etwa 16 kg. Der Transporteur lässt sich versenken."
+        },
+        "kilder": [
+          "nmv-vesta"
+        ]
+      }
+    ]
+  }
+}

@@ -26,7 +26,7 @@
     }
   ],
   "samme_plattform_som": [],
-  "klon_av": "",
+  "konstruksjon_fra": "",
   "produksjonstall": [],
   "prisutvikling": [],
   "stingtype": [
@@ -57,7 +57,8 @@
         "no": "Omkring 1936–1940. Sluttåret er ikke kjent.",
         "da": "Omkring 1936–1940. Slutåret kendes ikke.",
         "sv": "Omkring 1936–1940. Slutåret är inte känt.",
-        "en": "Around 1936–1940. The end year is not known."
+        "en": "Around 1936–1940. The end year is not known.",
+        "de": "Um 1936–1940. Das Endjahr ist nicht bekannt."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -69,7 +70,8 @@
         "no": "Kaiserslautern, Tyskland",
         "da": "Kaiserslautern, Tyskland",
         "sv": "Kaiserslautern, Tyskland",
-        "en": "Kaiserslautern, Germany"
+        "en": "Kaiserslautern, Germany",
+        "de": "Kaiserslautern, Deutschland"
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -79,7 +81,8 @@
         "no": "Rettsøm og zigzagsøm, forover og bakover",
         "da": "Ligesøm og zigzagsøm, frem og tilbage",
         "sv": "Raksöm och sicksacksöm, framåt och bakåt",
-        "en": "Straight and zigzag, forward and reverse"
+        "en": "Straight and zigzag, forward and reverse",
+        "de": "Geradstich und Zickzack, vorwärts und rückwärts"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -92,7 +95,8 @@
         "no": "Tråkke eller motorbord",
         "da": "Trædeværk eller motorbord",
         "sv": "Trampa eller motorbord",
-        "en": "Treadle or motor table"
+        "en": "Treadle or motor table",
+        "de": "Tretantrieb oder Motortisch"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -104,7 +108,8 @@
         "no": "Flat plate",
         "da": "Flad plade",
         "sv": "Plan bädd",
-        "en": "Flat bed"
+        "en": "Flat bed",
+        "de": "Flachbett"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -116,7 +121,8 @@
         "no": "Oscillerende sentralspolegriper",
         "da": "Oscillerende centralspolegriber",
         "sv": "Oscillerande centralspolgripare",
-        "en": "Oscillating central bobbin hook"
+        "en": "Oscillating central bobbin hook",
+        "de": "Schwingender Zentralspulengreifer"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -129,7 +135,8 @@
         "no": "Spole i løst spolehus",
         "da": "Spole i løs spolekapsel",
         "sv": "Spole i lös spolkapsel",
-        "en": "Bobbin in a removable case"
+        "en": "Bobbin in a removable case",
+        "de": "Spule in loser Spulenkapsel"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -141,7 +148,8 @@
         "no": "System 130 med flat kolbe på 38-6",
         "da": "System 130 med flad kolbe på 38-6",
         "sv": "System 130 med platt kolv på 38-6",
-        "en": "System 130 with a flat shank on the 38-6"
+        "en": "System 130 with a flat shank on the 38-6",
+        "de": "System 130 mit Flachkolben bei der 38-6"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -151,7 +159,8 @@
         "no": "Andre underklasser kan bruke en annen nål. Se på skyveplaten.",
         "da": "Andre underklasser kan bruge en anden nål. Se på skydepladen.",
         "sv": "Andra underklasser kan använda en annan nål. Titta på skjutplåten.",
-        "en": "Other subclasses may use a different needle. Look at the slide plate."
+        "en": "Other subclasses may use a different needle. Look at the slide plate.",
+        "de": "Andere Unterklassen können eine andere Nadel brauchen. Sieh auf die Schieberplatte."
       }
     },
     "spenning": {
@@ -159,7 +168,8 @@
         "no": "Ingen strøm på tråkkeutgaven. Er det motor på, gjelder motorens merkeplate.",
         "da": "Ingen strøm på trædeudgaven. Er der motor på, gælder motorens mærkeplade.",
         "sv": "Ingen ström på trampmodellen. Sitter det en motor på gäller motorns märkplåt.",
-        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate."
+        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate.",
+        "de": "Kein Strom bei der Tretausführung. Ist ein Motor dran, gilt dessen Typenschild."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -171,7 +181,8 @@
     "no": "Kraftig skreddermaskin med stor plass under armen, 295 × 130 mm.",
     "da": "Kraftig skræddermaskine med stor plads under armen, 295 × 130 mm.",
     "sv": "Kraftig skräddarmaskin med stor plats under armen, 295 × 130 mm.",
-    "en": "Sturdy tailoring machine with a large space under the arm, 295 × 130 mm."
+    "en": "Sturdy tailoring machine with a large space under the arm, 295 × 130 mm.",
+    "de": "Kräftige Schneidermaschine mit viel Platz unter dem Arm, 295 × 130 mm."
   },
   "omtale": {
     "historie": [
@@ -180,7 +191,8 @@
           "no": "Pfaff 38 var en maskin for skreddere.",
           "da": "Pfaff 38 var en maskine til skræddere.",
           "sv": "Pfaff 38 var en maskin för skräddare.",
-          "en": "The Pfaff 38 was a machine for tailors."
+          "en": "The Pfaff 38 was a machine for tailors.",
+          "de": "Die Pfaff 38 war eine Maschine für Schneidereien."
         },
         "kilder": [
           "wikipedia-pfaff"
@@ -191,7 +203,8 @@
           "no": "Den er kjent fra omkring 1936.",
           "da": "Den er kendt fra omkring 1936.",
           "sv": "Den är känd från omkring 1936.",
-          "en": "It is known from around 1936."
+          "en": "It is known from around 1936.",
+          "de": "Bekannt ist sie ab etwa 1936."
         },
         "kilder": [
           "nmv-pfaff"
@@ -204,7 +217,8 @@
           "no": "Maskinen fantes i flere spesialutgaver. 38-14 lager hull i blonder, 38-115 syr biser med to nåler, og 38-166 er for luer.",
           "da": "Maskinen fandtes i flere specialudgaver. 38-14 laver huller i blonder, 38-115 syr paspoler med to nåle, og 38-166 er til huer.",
           "sv": "Maskinen fanns i flera specialutföranden. 38-14 gör hål i spets, 38-115 syr bieser med två nålar och 38-166 är för mössor.",
-          "en": "The machine came in several special versions. The 38-14 makes holes in lace, the 38-115 sews tucks with two needles, and the 38-166 is for caps."
+          "en": "The machine came in several special versions. The 38-14 makes holes in lace, the 38-115 sews tucks with two needles, and the 38-166 is for caps.",
+          "de": "Es gab mehrere Sonderausführungen. Die 38-14 macht Löcher in Spitze, die 38-115 näht Biesen mit zwei Nadeln, und die 38-166 ist für Mützen."
         },
         "kilder": [
           "pfaff-38-manual-de"

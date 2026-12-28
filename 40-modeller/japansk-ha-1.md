@@ -1,7 +1,7 @@
 ---
 id: "japansk-ha-1"
 merke: "Flere merker"
-modell: "Japansk HA-1 (15-klone)"
+modell: "Japansk HA-1 (klasse 15)"
 klasse: "15"
 aar_fra: 1946
 aar_til: 1969
@@ -27,7 +27,7 @@ belegg:
 sources:
   - nr: 112
     id: "ha1-manual"
-    tittel: "HA-1, felles bruksanvisning for 15-kloner"
+    tittel: "HA-1, felles bruksanvisning for klasse 15-maskiner"
     url: "https://archive.org/details/15-clone-ha-1-manual"
     ressurstype: "user_manual"
     status: "approved"
@@ -35,7 +35,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "En moderne fellesveiledning av Bill Holman. Skriver at HA-1 mekanisk er en klone av eldre Singer 15, solgt med hundrevis av navneskilt og bygd i Østen etter andre verdenskrig. Spole i klasse 15. Nål 15x1, 705 eller HAx1 med flat side mot høyre. Bare symaskinolje."
+    hva_kilden_skrev: "En moderne fellesveiledning av Bill Holman. Skriver at HA-1 har samme mekaniske konstruksjon som eldre Singer 15, ble solgt med hundrevis av navneskilt og ble bygd i Østen etter andre verdenskrig. Spole i klasse 15. Nål 15x1, 705 eller HAx1 med flat side mot høyre. Bare symaskinolje."
   - nr: 411
     id: "needlebar-badged"
     tittel: "What is a badged machine?"
@@ -47,9 +47,20 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Forklarer at forhandlere fikk sitt eget navn på maskinene. HA-1 har vertikal griper, nål 15x1, lav trykkfotskaft, senkbar transportør og bakoversøm. Motor og kasse ble ofte montert i mottakerlandet."
+  - nr: 710
+    id: "takeuchi-export"
+    tittel: "Quality Improvement of Japanese Sewing Machine and Export Inspection Law"
+    url: "https://www.jstage.jst.go.jp/article/sisj1986/2003/18/2003_18_65/_pdf/-char/en"
+    ressurstype: "forskning"
+    status: "approved"
+    lenkestatus: "ikke_testet"
+    kontrollert_dato: "2026-12-28"
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "I 1949 ble husholdningsmaskiner og deler standardisert i Japan. Japansk produksjon gikk forbi Singer i antall i 1957. Eksporten var under offentlig kvalitetskontroll til 1974."
 ---
 
-# Flere merker Japansk HA-1 (15-klone)
+# Flere merker Japansk HA-1 (klasse 15)
 
 Ligner en Singer 15, men har et annet navn og flat side av nålen mot høyre.
 
@@ -69,10 +80,12 @@ Ofte ble bare selve maskinhodet sendt ut av Japan. Motor, kasse og pedal ble sat
 
 På slutten av 1950-tallet laget 125 japanske firmaer symaskiner. I 1969 var det 25 igjen, men da sto Japan for over halvparten av salget i USA. (411)
 
+Fra 1949 hadde Japan felles mål for symaskiner og deler. Derfor passet deler fra ulike fabrikker sammen. Maskiner som skulle ut av landet, ble kontrollert av det offentlige til 1974. (710)
+
 
 ## Dette er spesielt
 
-Den ligner Singer 15, men er ikke en ren kopi. På en maskin solgt som Piedmont er lampen bygd inn, dekkplaten er hengslet, og ringen rundt griperen løsnes med klips. (411)
+Den ligner Singer 15, men er ikke helt lik. På en maskin solgt som Piedmont er lampen bygd inn, dekkplaten er hengslet, og ringen rundt griperen løsnes med klips. (411)
 
 Den samme maskinen har en knapp som senker transportøren til to høyder. Detaljene kan være annerledes på din. (411)
 
@@ -80,7 +93,7 @@ Den samme maskinen har en knapp som senker transportøren til to høyder. Detalj
 ## Opplysninger
 
 - **Produsert:** Etter andre verdenskrig, trolig til slutten av 1960-tallet (112, 411). Årene i filteret er et anslag.
-- **Laget i:** Japan og andre land i Øst-Asia (112, 411)
+- **Laget i:** Japan og andre land i Øst-Asia (112, 411, 710)
 - **Sting:** Rettsøm, forover og bakover (112, 411)
 - **Drivverk:** Påbygd motor, ofte montert i mottakerlandet (411)
 - **Griper:** Vertikal oscillerende griper (411)
@@ -88,7 +101,7 @@ Den samme maskinen har en knapp som senker transportøren til to høyder. Detalj
 - **Nål:** 15x1, 705 eller HAx1 (112)
 - **Slik vender nålen:** Flat side mot høyre (112)
 - **Trykkfot:** Lavt skaft (411)
-- **Slekt:** Mekanisk klone av eldre Singer 15, solgt under hundrevis av navn (112). Navnet på maskinen sier derfor lite om hvem som laget den.
+- **Slekt:** Samme konstruksjon som eldre Singer 15, solgt under hundrevis av navn (112). Navnet på maskinen sier derfor lite om hvem som laget den.
 - **Spenning:** Kan være laget for 100 V eller 110 V. Les av motorskiltet. (mangler kilde)
 
 ## Beslektede maskiner

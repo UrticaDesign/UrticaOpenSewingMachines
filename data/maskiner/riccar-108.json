@@ -1,0 +1,190 @@
+{
+  "id": "riccar-108",
+  "merke": "Riccar",
+  "modell": "108",
+  "klasse": "108",
+  "undermerker": [],
+  "aar_fra": 1968,
+  "aar_til": null,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "",
+      "region": "",
+      "land": "Japan",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "riccar-104b"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Omtrent 1968",
+        "da": "Omkring 1968",
+        "sv": "Omkring 1968",
+        "en": "About 1968",
+        "de": "Etwa 1968"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "riccar-108-manual",
+        "ismacs-riccar",
+        "shashi-riccar"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Fabrikken er ikke bekreftet. Riccar hadde fabrikker i Tachikawa og Hachioji i Japan.",
+        "da": "Fabrikken er ikke bekræftet. Riccar havde fabrikker i Tachikawa og Hachioji i Japan.",
+        "sv": "Fabriken är inte bekräftad. Riccar hade fabriker i Tachikawa och Hachioji i Japan.",
+        "en": "The factory is not confirmed. Riccar had factories in Tachikawa and Hachioji, Japan.",
+        "de": "Das Werk ist nicht bestätigt. Riccar hatte Werke in Tachikawa und Hachioji in Japan."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "shashi-riccar"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "riccar-108-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Løst spolehus med rund spole",
+        "da": "Løst spolehus med rund spole",
+        "sv": "Löst spolhus med rund spole",
+        "en": "Removable bobbin case with a round bobbin",
+        "de": "Lose Spulenkapsel mit Rundspule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "riccar-108-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "riccar-108-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor. Hvor den sitter, er ikke bekreftet.",
+        "da": "Elektrisk motor. Hvor den sidder, er ikke bekræftet.",
+        "sv": "Elektrisk motor. Var den sitter är inte bekräftat.",
+        "en": "Electric motor. Where it sits is not confirmed.",
+        "de": "Elektromotor. Wo er sitzt, ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "riccar-108-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Zigzagmaskin der du lager mønstrene selv med en knapp.",
+    "da": "Zigzagmaskine, hvor du selv laver mønstrene med en knap.",
+    "sv": "Sicksackmaskin där du gör mönstren själv med ett vred.",
+    "en": "Zigzag machine on which you make patterns yourself with a knob.",
+    "de": "Zickzackmaschine, bei der du Muster selbst mit einem Knopf machst."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Riccar laget symaskiner i Tachikawa ved Tokyo fra 1948. Firmaet lot folk betale litt hver måned, så flere fikk råd til en maskin.",
+          "da": "Riccar lavede symaskiner i Tachikawa ved Tokyo fra 1948. Firmaet lod folk betale lidt hver måned, så flere fik råd til en maskine.",
+          "sv": "Riccar tillverkade symaskiner i Tachikawa vid Tokyo från 1948. Företaget lät folk betala lite varje månad så att fler fick råd med en maskin.",
+          "en": "Riccar made sewing machines in Tachikawa near Tokyo from 1948. The company let people pay a little each month, so more could afford a machine.",
+          "de": "Riccar baute ab 1948 Nähmaschinen in Tachikawa bei Tokio. Die Firma ließ die Leute monatlich abzahlen, so konnten sich mehr eine Maschine leisten."
+        },
+        "kilder": [
+          "ismacs-riccar",
+          "shashi-riccar"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Vri på zigzagknappen mens du syr, så blir det mønstre. Ingen skiver trengs.",
+          "da": "Drej på zigzagknappen, mens du syr, så bliver der mønstre. Der skal ingen skiver til.",
+          "sv": "Vrid på sicksackvredet medan du syr så blir det mönster. Inga skivor behövs.",
+          "en": "Turn the zigzag knob while you sew and patterns appear. No discs are needed.",
+          "de": "Drehst du beim Nähen am Zickzackknopf, entstehen Muster. Scheiben brauchst du nicht."
+        },
+        "kilder": [
+          "riccar-108-manual"
+        ]
+      }
+    ]
+  }
+}

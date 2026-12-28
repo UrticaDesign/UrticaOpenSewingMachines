@@ -23,7 +23,7 @@
   "samme_plattform_som": [
     "pfaff-30"
   ],
-  "klon_av": "",
+  "konstruksjon_fra": "",
   "produksjonstall": [],
   "prisutvikling": [],
   "stingtype": [
@@ -53,7 +53,8 @@
         "no": "Fra omtrent 1916. Sluttåret er ikke kjent.",
         "da": "Fra cirka 1916. Slutåret kendes ikke.",
         "sv": "Från ungefär 1916. Slutåret är inte känt.",
-        "en": "From about 1916. The end year is not known."
+        "en": "From about 1916. The end year is not known.",
+        "de": "Ab etwa 1916. Das Endjahr ist nicht bekannt."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -63,7 +64,8 @@
         "no": "Årene bygger på Wikipedia, som ikke oppgir egen kilde for dem.",
         "da": "Årene bygger på Wikipedia, som ikke angiver egen kilde til dem.",
         "sv": "Åren bygger på Wikipedia, som inte anger någon egen källa för dem.",
-        "en": "The years rely on Wikipedia, which gives no source for them."
+        "en": "The years rely on Wikipedia, which gives no source for them.",
+        "de": "Die Jahre beruhen auf Wikipedia, die dafür keine eigene Quelle nennt."
       }
     },
     "sted": {
@@ -71,7 +73,8 @@
         "no": "Kaiserslautern, Tyskland",
         "da": "Kaiserslautern, Tyskland",
         "sv": "Kaiserslautern, Tyskland",
-        "en": "Kaiserslautern, Germany"
+        "en": "Kaiserslautern, Germany",
+        "de": "Kaiserslautern, Deutschland"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -84,7 +87,8 @@
         "no": "Rettsøm",
         "da": "Ligesøm",
         "sv": "Raksöm",
-        "en": "Straight stitch"
+        "en": "Straight stitch",
+        "de": "Geradstich"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -96,7 +100,8 @@
         "no": "Tråkke. Motor kan være ettermontert.",
         "da": "Trædeværk. Motoren kan være eftermonteret.",
         "sv": "Trampa. Motorn kan vara eftermonterad.",
-        "en": "Treadle. A motor may have been added later."
+        "en": "Treadle. A motor may have been added later.",
+        "de": "Tretantrieb. Ein Motor kann nachgerüstet sein."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -108,7 +113,8 @@
         "no": "Flat plate",
         "da": "Flad plade",
         "sv": "Plan bädd",
-        "en": "Flat bed"
+        "en": "Flat bed",
+        "de": "Flachbett"
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -118,7 +124,8 @@
         "no": "Pendlende sentralspolegriper",
         "da": "Pendulerende centralspolegriber",
         "sv": "Pendlande centralspolgripare",
-        "en": "Oscillating central bobbin hook"
+        "en": "Oscillating central bobbin hook",
+        "de": "Schwingender Zentralspulengreifer"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -130,7 +137,8 @@
         "no": "Spole i løst spolehus",
         "da": "Spole i løs spolekapsel",
         "sv": "Spole i lös spolkapsel",
-        "en": "Bobbin in a removable case"
+        "en": "Bobbin in a removable case",
+        "de": "Spule in loser Spulenkapsel"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -142,7 +150,8 @@
         "no": "15x1 (130/705 H)",
         "da": "15x1 (130/705 H)",
         "sv": "15x1 (130/705 H)",
-        "en": "15x1 (130/705 H)"
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -154,7 +163,8 @@
         "no": "Flat side til høyre, mot håndhjulet",
         "da": "Flad side mod højre, mod håndhjulet",
         "sv": "Platt sida åt höger, mot handhjulet",
-        "en": "Flat side to the right, towards the handwheel"
+        "en": "Flat side to the right, towards the handwheel",
+        "de": "Flache Seite nach rechts, zum Handrad"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -166,7 +176,8 @@
         "no": "Ingen strøm på tråkkeutgaven. Er motor ettermontert, gjelder motorens merkeplate.",
         "da": "Ingen strøm på trædeudgaven. Er motoren eftermonteret, gælder motorens mærkeplade.",
         "sv": "Ingen ström på trampmodellen. Är en motor eftermonterad gäller motorns märkplåt.",
-        "en": "No electricity on the treadle version. If a motor has been added, go by the motor plate."
+        "en": "No electricity on the treadle version. If a motor has been added, go by the motor plate.",
+        "de": "Kein Strom bei der Tretausführung. Ist ein Motor nachgerüstet, gilt dessen Typenschild."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -178,7 +189,8 @@
     "no": "Forgjengeren til Pfaff 30. Rettsømsmaskin med sentralspole.",
     "da": "Forgængeren til Pfaff 30. Ligesømsmaskine med centralspole.",
     "sv": "Föregångaren till Pfaff 30. Raksömsmaskin med centralspole.",
-    "en": "Predecessor of the Pfaff 30. Straight-stitch machine with a central bobbin."
+    "en": "Predecessor of the Pfaff 30. Straight-stitch machine with a central bobbin.",
+    "de": "Vorgängerin der Pfaff 30. Geradstichmaschine mit Zentralspule."
   },
   "omtale": {
     "historie": [
@@ -187,7 +199,8 @@
           "no": "Pfaff 31 kom omkring 1916 og ble avløst av Pfaff 30 omkring 1933. Den syr bare rettsøm.",
           "da": "Pfaff 31 kom omkring 1916 og blev afløst af Pfaff 30 omkring 1933. Den syr kun ligesøm.",
           "sv": "Pfaff 31 kom omkring 1916 och ersattes av Pfaff 30 omkring 1933. Den syr bara raksöm.",
-          "en": "The Pfaff 31 came around 1916 and was replaced by the Pfaff 30 around 1933. It only sews a straight stitch."
+          "en": "The Pfaff 31 came around 1916 and was replaced by the Pfaff 30 around 1933. It only sews a straight stitch.",
+          "de": "Die Pfaff 31 kam um 1916 und wurde um 1933 von der Pfaff 30 abgelöst. Sie näht nur Geradstich."
         },
         "kilder": [
           "wikipedia-pfaff"
@@ -200,7 +213,8 @@
           "no": "Den har rund spole i midten, det Pfaff kalte sentralskyttel. Spolen ligger i et løst spolehus som klikker på plass.",
           "da": "Den har rund spole i midten, det Pfaff kaldte centralskyttel. Spolen ligger i en løs spolekapsel, der klikker på plads.",
           "sv": "Den har rund spole i mitten, det som Pfaff kallade centralskyttel. Spolen ligger i en lös spolkapsel som klickar på plats.",
-          "en": "It has a round bobbin in the centre, which Pfaff called a central shuttle. The bobbin sits in a removable case that clicks into place."
+          "en": "It has a round bobbin in the centre, which Pfaff called a central shuttle. The bobbin sits in a removable case that clicks into place.",
+          "de": "Sie hat eine runde Spule in der Mitte, von Pfaff Zentralspule genannt. Die Spule liegt in einer losen Kapsel, die einrastet."
         },
         "kilder": [
           "pfaff-31-manual-de"
@@ -211,7 +225,8 @@
           "no": "Pfaff framhevet at den egnet seg godt til stopping og brodering. Da trengs egne hjelpemidler, som broderiring og en tykkere stingplate.",
           "da": "Pfaff fremhævede, at den egnede sig godt til stopning og broderi. Det kræver særlige hjælpemidler som broderiring og en tykkere stingplade.",
           "sv": "Pfaff framhöll att den lämpade sig väl för stoppning och broderi. Då behövs särskilda hjälpmedel, som broderbåge och en tjockare stygnplåt.",
-          "en": "Pfaff pointed out that it was well suited to darning and embroidery. That takes special aids, such as an embroidery hoop and a thicker needle plate."
+          "en": "Pfaff pointed out that it was well suited to darning and embroidery. That takes special aids, such as an embroidery hoop and a thicker needle plate.",
+          "de": "Pfaff hob hervor, dass sie gut zum Stopfen und Sticken geeignet ist. Dafür braucht es Hilfsmittel wie einen Stickrahmen und eine dickere Stichplatte."
         },
         "kilder": [
           "pfaff-31-manual-de"

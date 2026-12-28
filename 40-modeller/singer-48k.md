@@ -29,9 +29,9 @@ sources:
     tittel: "Singer 48K"
     url: "https://www.singersewinginfo.co.uk/48/"
     ressurstype: "nettside"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Laget bare i Kilbowie, 1900–1913. 48K1 og 48K3 har tråkke, 48K2 og 48K4 har håndsveiv. Lang spole, skyttel som går i rett bane, og nål 15x1."
@@ -48,6 +48,16 @@ Skotsk Singer med rett skyttelbane og blomsterdekor.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+48K ble laget i årene 1900–1913, og bare på Singers fabrikk Kilbowie i Clydebank. (525)
+
+
+## Dette er spesielt
+
+Alle har samme dekor, kalt Ottoman Carnation. Maskiner solgt i India har i tillegg en stjerne midt på platen. (525)
+
 
 ## Opplysninger
 

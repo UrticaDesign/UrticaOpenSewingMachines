@@ -1,0 +1,768 @@
+{
+ "tittel": {
+  "no": "Da zigzagmaskinene kom",
+  "da": "Da zigzagmaskinerne kom",
+  "sv": "När sicksackmaskinerna kom",
+  "en": "When zigzag machines arrived",
+  "de": "Als die Zickzackmaschinen kamen"
+ },
+ "ingress": {
+  "no": "I en zigzagmaskin går nålen også fra side til side. Her kan du lese om veien fra fabrikkene til hjemmene, og hva den endret for dem som sydde.",
+  "da": "I en zigzagmaskine går nålen også fra side til side. Her kan du læse om vejen fra fabrikkerne til hjemmene, og hvad den ændrede for dem, der syede.",
+  "sv": "I en sicksackmaskin går nålen också från sida till sida. Här kan du läsa om vägen från fabrikerna till hemmen, och vad den ändrade för dem som sydde.",
+  "en": "In a zigzag machine the needle also moves from side to side. Read how it went from the factories to the home, and what it changed for the people sewing.",
+  "de": "Bei einer Zickzackmaschine bewegt sich die Nadel auch seitwärts. Hier liest du, wie sie aus den Fabriken in die Haushalte kam und was sie beim Nähen veränderte."
+ },
+ "deler": [
+  {
+   "id": "fabrikk",
+   "tittel": {
+    "no": "Først i fabrikkene",
+    "da": "Først i fabrikkerne",
+    "sv": "Först i fabrikerna",
+    "en": "First in the factories",
+    "de": "Zuerst in den Fabriken"
+   },
+   "avsnitt": [
+    {
+     "id": "blanchard",
+     "ar": "1873",
+     "land": "US",
+     "tittel": {
+      "no": "Helen Blanchards patent",
+      "da": "Helen Blanchards patent",
+      "sv": "Helen Blanchards patent",
+      "en": "Helen Blanchard’s patent",
+      "de": "Das Patent von Helen Blanchard"
+     },
+     "tekst": {
+      "no": "Helen Blanchard fra Boston fikk et symaskinpatent 19. august 1873. Hun er mest kjent for en maskin som syr zigzag over stoffkanten. Hun fikk omtrent 28 patenter i alt.",
+      "da": "Helen Blanchard fra Boston fik et symaskinepatent 19. august 1873. Hun er mest kendt for en maskine, der syr zigzag over stofkanten. Hun fik omkring 28 patenter i alt.",
+      "sv": "Helen Blanchard från Boston fick ett symaskinspatent den 19 augusti 1873. Hon är mest känd för en maskin som syr sicksack över tygkanten. Hon fick omkring 28 patent totalt.",
+      "en": "Helen Blanchard of Boston received a sewing machine patent on 19 August 1873. She is best known for a machine that sews zigzag over the edge of the fabric. She received about 28 patents in all.",
+      "de": "Helen Blanchard aus Boston erhielt am 19. August 1873 ein Nähmaschinenpatent. Sie ist vor allem für eine Maschine bekannt, die Zickzack über die Stoffkante näht. Insgesamt erhielt sie etwa 28 Patente."
+     },
+     "kilder": [
+      "si-blanchard-1873"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "overkast"
+      }
+     ]
+    },
+    {
+     "id": "for-1900",
+     "ar": "1888",
+     "tittel": {
+      "no": "I bruk før 1900",
+      "da": "I brug før 1900",
+      "sv": "I bruk före 1900",
+      "en": "In use before 1900",
+      "de": "Vor 1900 in Gebrauch"
+     },
+     "tekst": {
+      "no": "Fabrikker i USA og andre land brukte zigzagmaskiner før 1900. Et patent fra 1888 viser en maskin for pyntesøm. Løse kammer styrte mønsteret.",
+      "da": "Fabrikker i USA og andre lande brugte zigzagmaskiner før 1900. Et patent fra 1888 viser en maskine til pyntesøm. Løse kamme styrede mønstret.",
+      "sv": "Fabriker i USA och andra länder använde sicksackmaskiner före 1900. Ett patent från 1888 visar en maskin för prydnadssöm. Lösa kammar styrde mönstret.",
+      "en": "Factories in the USA and other countries used zigzag machines before 1900. A patent from 1888 shows a machine for decorative stitching. Removable cams controlled the pattern.",
+      "de": "Fabriken in den USA und anderen Ländern nutzten Zickzackmaschinen schon vor 1900. Ein Patent von 1888 zeigt eine Maschine für Zierstiche. Auswechselbare Kurvenscheiben steuerten das Muster."
+     },
+     "kilder": [
+      "us-v-singer-sdny-1962"
+     ]
+    },
+    {
+     "id": "verksted",
+     "tittel": {
+      "no": "Skreddere og vaskerier",
+      "da": "Skræddere og vaskerier",
+      "sv": "Skräddare och tvätterier",
+      "en": "Tailors and laundries",
+      "de": "Schneidereien und Wäschereien"
+     },
+     "tekst": {
+      "no": "Egne zigzagmaskiner for arbeidslivet ble laget også etter at hjemmene fikk sine. Pfaff 138 sydde raskt og ble brukt av skreddere, klesfabrikker og vaskerier.",
+      "da": "Særlige zigzagmaskiner til erhverv blev også lavet, efter at hjemmene fik deres. Pfaff 138 syede hurtigt og blev brugt af skræddere, tøjfabrikker og vaskerier.",
+      "sv": "Särskilda sicksackmaskiner för yrkesbruk tillverkades även efter att hemmen fått sina. Pfaff 138 sydde snabbt och användes av skräddare, klädfabriker och tvätterier.",
+      "en": "Special zigzag machines for trade use were still made after homes got theirs. The Pfaff 138 sewed fast and was used by tailors, clothing factories and laundries.",
+      "de": "Eigene Zickzackmaschinen für das Gewerbe gab es auch noch, als die Haushalte ihre hatten. Die Pfaff 138 nähte schnell und wurde in Schneidereien, Kleiderfabriken und Wäschereien genutzt."
+     },
+     "kilder": [
+      "museum-pfaff-138"
+     ],
+     "maskiner": {
+      "ider": [
+       "pfaff-138",
+       "pfaff-38",
+       "husqvarna-33"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "hjem",
+   "tittel": {
+    "no": "Inn i hjemmene",
+    "da": "Ind i hjemmene",
+    "sv": "In i hemmen",
+    "en": "Into the home",
+    "de": "In die Haushalte"
+   },
+   "avsnitt": [
+    {
+     "id": "necchi",
+     "ar": "1932",
+     "land": "IT",
+     "tittel": {
+      "no": "Necchi BU",
+      "da": "Necchi BU",
+      "sv": "Necchi BU",
+      "en": "Necchi BU",
+      "de": "Necchi BU"
+     },
+     "tekst": {
+      "no": "Necchi i Italia sier selv at BU fra 1932 var den første husholdningsmaskinen med zigzagsøm. Den kunne sy pynt, stoppe, sy i knapper og lage knapphull uten ekstra utstyr.",
+      "da": "Necchi i Italien siger selv, at BU fra 1932 var den første husholdningsmaskine med zigzagsøm. Den kunne sy pynt, stoppe, sy knapper i og lave knaphuller uden ekstra udstyr.",
+      "sv": "Necchi i Italien säger själva att BU från 1932 var den första hushållsmaskinen med sicksacksöm. Den kunde sy prydnadssöm, stoppa, sy i knappar och göra knapphål utan extra tillbehör.",
+      "en": "Necchi in Italy says that its BU from 1932 was the first household machine with zigzag. It could sew decorative stitches, darn, sew on buttons and make buttonholes without extra equipment.",
+      "de": "Necchi in Italien gibt selbst an, die BU von 1932 sei die erste Haushaltsmaschine mit Zickzackstich gewesen. Sie konnte Zierstiche nähen, stopfen, Knöpfe annähen und Knopflöcher nähen, ohne Zubehör."
+     },
+     "kilder": [
+      "necchi-historie"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "necchi-bu"
+      }
+     ]
+    },
+    {
+     "id": "pfaff-130",
+     "ar": "1932",
+     "land": "DE",
+     "tittel": {
+      "no": "Pfaff 130",
+      "da": "Pfaff 130",
+      "sv": "Pfaff 130",
+      "en": "Pfaff 130",
+      "de": "Pfaff 130"
+     },
+     "tekst": {
+      "no": "Pfaff oppgir at zigzagmaskinen 130 kom i 1932, samme år som Necchi BU. Andre oppgir omtrent 1934. Derfor er det ikke sikkert hvem som var først.",
+      "da": "Pfaff oplyser, at zigzagmaskinen 130 kom i 1932, samme år som Necchi BU. Andre angiver omkring 1934. Derfor er det ikke sikkert, hvem der var først.",
+      "sv": "Pfaff uppger att sicksackmaskinen 130 kom 1932, samma år som Necchi BU. Andra uppger omkring 1934. Därför är det inte säkert vem som var först.",
+      "en": "Pfaff says its zigzag machine, the 130, came in 1932, the same year as the Necchi BU. Others say about 1934. So it is not certain who was first.",
+      "de": "Pfaff gibt an, die Zickzackmaschine 130 sei 1932 erschienen, im selben Jahr wie die Necchi BU. Andere nennen etwa 1934. Wer die Ersten waren, ist deshalb nicht sicher."
+     },
+     "kilder": [
+      "singer-pfaff-historie",
+      "wikipedia-pfaff",
+      "necchi-historie"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "pfaff-130"
+      }
+     ]
+    },
+    {
+     "id": "singer-206",
+     "ar": "1936",
+     "tittel": {
+      "no": "Singer 206",
+      "da": "Singer 206",
+      "sv": "Singer 206",
+      "en": "Singer 206",
+      "de": "Singer 206"
+     },
+     "tekst": {
+      "no": "Singer 206 ble laget fra 1936 og omtales som Singers første husholdningsmaskin med zigzagsøm. Den ble laget på fabrikker i Tyskland, Skottland og USA.",
+      "da": "Singer 206 blev lavet fra 1936 og omtales som Singers første husholdningsmaskine med zigzagsøm. Den blev lavet på fabrikker i Tyskland, Skotland og USA.",
+      "sv": "Singer 206 tillverkades från 1936 och beskrivs som Singers första hushållsmaskin med sicksacksöm. Den tillverkades vid fabriker i Tyskland, Skottland och USA.",
+      "en": "The Singer 206 was made from 1936 and is described as Singer’s first household machine with zigzag. It was made in factories in Germany, Scotland and the USA.",
+      "de": "Die Singer 206 wurde ab 1936 gebaut und gilt als erste Haushaltsmaschine von Singer mit Zickzackstich. Sie entstand in Fabriken in Deutschland, Schottland und den USA."
+     },
+     "kilder": [
+      "ssi-206"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "singer-206-306"
+      }
+     ]
+    },
+    {
+     "id": "singer-206-usa",
+     "ar": "1951",
+     "land": "US",
+     "tittel": {
+      "no": "Sent til USA",
+      "da": "Sent til USA",
+      "sv": "Sent till USA",
+      "en": "Late to the USA",
+      "de": "Spät in den USA"
+     },
+     "tekst": {
+      "no": "I rettssaken om patentene ble det oppgitt at 206 ble laget i Tyskland alt fra omtrent 1934. I USA begynte Singer å selge den først i 1951.",
+      "da": "I retssagen om patenterne blev det oplyst, at 206 blev lavet i Tyskland allerede fra omkring 1934. I USA begyndte Singer først at sælge den i 1951.",
+      "sv": "I rättegången om patenten uppgavs att 206 tillverkades i Tyskland redan från omkring 1934. I USA började Singer sälja den först 1951.",
+      "en": "The court case about the patents stated that the 206 was made in Germany from as early as about 1934. Singer did not start selling it in the USA until 1951.",
+      "de": "Im Prozess um die Patente hieß es, die 206 sei schon ab etwa 1934 in Deutschland gebaut worden. In den USA verkaufte Singer sie erst ab 1951."
+     },
+     "kilder": [
+      "us-v-singer-sdny-1962"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "singer-206-306"
+      }
+     ]
+    },
+    {
+     "id": "bernina",
+     "ar": "1938",
+     "land": "CH",
+     "tittel": {
+      "no": "Bernina 117",
+      "da": "Bernina 117",
+      "sv": "Bernina 117",
+      "en": "Bernina 117",
+      "de": "Bernina 117"
+     },
+     "tekst": {
+      "no": "Bernina i Sveits fikk sin første husholdningsmaskin med zigzagsøm i 1938. I 1945 kom en bærbar maskin.",
+      "da": "Bernina i Schweiz fik sin første husholdningsmaskine med zigzagsøm i 1938. I 1945 kom en bærbar maskine.",
+      "sv": "Bernina i Schweiz fick sin första hushållsmaskin med sicksacksöm 1938. År 1945 kom en bärbar maskin.",
+      "en": "Bernina in Switzerland brought out its first household machine with zigzag in 1938. A portable one followed in 1945.",
+      "de": "Bernina in der Schweiz brachte 1938 die erste eigene Haushaltsmaschine mit Zickzackstich heraus. 1945 folgte eine tragbare."
+     },
+     "kilder": [
+      "bernina-historie",
+      "fiddlebase-bernina"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "bernina-117"
+      },
+      {
+       "side": "maskin",
+       "id": "bernina-125"
+      }
+     ]
+    },
+    {
+     "id": "husqvarna",
+     "ar": "1947",
+     "land": "SE",
+     "tittel": {
+      "no": "Husqvarna med friarm",
+      "da": "Husqvarna med friarm",
+      "sv": "Husqvarna med friarm",
+      "en": "Husqvarna with a free arm",
+      "de": "Husqvarna mit Freiarm"
+     },
+     "tekst": {
+      "no": "I 1947 laget Husqvarna i Sverige en maskin med både friarm og zigzagsøm. Friarmen gjør det lettere å sy ermer og bukseben.",
+      "da": "I 1947 lavede Husqvarna i Sverige en maskine med både friarm og zigzagsøm. Friarmen gør det lettere at sy ærmer og bukseben.",
+      "sv": "År 1947 tillverkade Husqvarna i Sverige en maskin med både friarm och sicksacksöm. Friarmen gör det lättare att sy ärmar och byxben.",
+      "en": "In 1947 Husqvarna in Sweden made a machine with both a free arm and zigzag. The free arm makes it easier to sew sleeves and trouser legs.",
+      "de": "1947 baute Husqvarna in Schweden eine Maschine mit Freiarm und Zickzackstich. Der Freiarm erleichtert das Nähen von Ärmeln und Hosenbeinen."
+     },
+     "kilder": [
+      "ismacs-husqvarna"
+     ],
+     "lenker": [
+      {
+       "side": "ordliste",
+       "id": "friarm"
+      }
+     ]
+    },
+    {
+     "id": "elna",
+     "ar": "1956",
+     "land": "CH",
+     "tittel": {
+      "no": "Elna Zig-Zag",
+      "da": "Elna Zig-Zag",
+      "sv": "Elna Zig-Zag",
+      "en": "Elna Zig-Zag",
+      "de": "Elna Zig-Zag"
+     },
+     "tekst": {
+      "no": "Elna laget en enklere maskin med bare rettsøm og zigzagsøm fra 1956. Den ble laget helt til 1977.",
+      "da": "Elna lavede en enklere maskine med kun ligesøm og zigzagsøm fra 1956. Den blev lavet helt til 1977.",
+      "sv": "Elna tillverkade en enklare maskin med bara raksöm och sicksacksöm från 1956. Den tillverkades ända till 1977.",
+      "en": "From 1956 Elna made a simpler machine with only straight stitch and zigzag. It was made until 1977.",
+      "de": "Ab 1956 baute Elna eine einfachere Maschine nur mit Geradstich und Zickzackstich. Sie wurde bis 1977 gebaut."
+     },
+     "kilder": [
+      "ismacs-elna-zz"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "elna-zig-zag"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "krig",
+   "tittel": {
+    "no": "Etter krigen",
+    "da": "Efter krigen",
+    "sv": "Efter kriget",
+    "en": "After the war",
+    "de": "Nach dem Krieg"
+   },
+   "avsnitt": [
+    {
+     "id": "necchi-usa",
+     "ar": "1948",
+     "land": "US",
+     "tittel": {
+      "no": "Necchi kommer til USA",
+      "da": "Necchi kommer til USA",
+      "sv": "Necchi kommer till USA",
+      "en": "Necchi comes to the USA",
+      "de": "Necchi kommt in die USA"
+     },
+     "tekst": {
+      "no": "De første zigzagmaskinene fra Necchi kom til USA i 1948. Innen 1951 var det klart at mange ville ha zigzag hjemme.",
+      "da": "De første zigzagmaskiner fra Necchi kom til USA i 1948. I 1951 stod det klart, at mange ville have zigzag derhjemme.",
+      "sv": "De första sicksackmaskinerna från Necchi kom till USA 1948. År 1951 stod det klart att många ville ha sicksack hemma.",
+      "en": "The first Necchi zigzag machines reached the USA in 1948. By 1951 it was clear that many people wanted zigzag at home.",
+      "de": "Die ersten Zickzackmaschinen von Necchi kamen 1948 in die USA. Bis 1951 war klar, dass viele Menschen Zickzack zu Hause wollten."
+     },
+     "kilder": [
+      "us-v-singer-sdny-1962"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "necchi-bu"
+      }
+     ]
+    },
+    {
+     "id": "jolson",
+     "ar": "1952",
+     "land": "US",
+     "tittel": {
+      "no": "Dyrere enn en Singer",
+      "da": "Dyrere end en Singer",
+      "sv": "Dyrare än en Singer",
+      "en": "Dearer than a Singer",
+      "de": "Teurer als eine Singer"
+     },
+     "tekst": {
+      "no": "Leon Jolson importerte Necchi til USA. I 1952 ventet firmaet å selge over 50 000 maskiner på ett år. De kostet 25 til 60 dollar mer enn en Singer, men lagde knapphull uten ekstra utstyr.",
+      "da": "Leon Jolson importerede Necchi til USA. I 1952 ventede firmaet at sælge over 50.000 maskiner på et år. De kostede 25 til 60 dollar mere end en Singer, men lavede knaphuller uden ekstra udstyr.",
+      "sv": "Leon Jolson importerade Necchi till USA. År 1952 räknade företaget med att sälja över 50 000 maskiner på ett år. De kostade 25 till 60 dollar mer än en Singer, men gjorde knapphål utan extra tillbehör.",
+      "en": "Leon Jolson imported Necchi machines to the USA. In 1952 the company expected to sell more than 50,000 in a year. They cost 25 to 60 dollars more than a Singer, but made buttonholes without extra equipment.",
+      "de": "Leon Jolson importierte Necchi in die USA. 1952 rechnete die Firma mit über 50 000 verkauften Maschinen in einem Jahr. Sie kosteten 25 bis 60 Dollar mehr als eine Singer, nähten aber Knopflöcher ohne Zubehör."
+     },
+     "kilder": [
+      "time-necchi-1952"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "necchi-bu"
+      }
+     ]
+    },
+    {
+     "id": "japan",
+     "ar": "1950",
+     "land": "JP",
+     "tittel": {
+      "no": "Zigzag fra Japan",
+      "da": "Zigzag fra Japan",
+      "sv": "Sicksack från Japan",
+      "en": "Zigzag from Japan",
+      "de": "Zickzack aus Japan"
+     },
+     "tekst": {
+      "no": "Firmaet Sanshin viste en japansk zigzagmaskin for hjemmet i Tokyo i mars 1950. Etter strid om patenter og design stanset produksjonen i 1951–1952. Fra 1953 solgte blant andre Mitsubishi Electric og Brother zigzagmaskiner i USA og Japan.",
+      "da": "Firmaet Sanshin viste en japansk zigzagmaskine til hjemmet i Tokyo i marts 1950. Efter strid om patenter og design stoppede produktionen i 1951–1952. Fra 1953 solgte blandt andre Mitsubishi Electric og Brother zigzagmaskiner i USA og Japan.",
+      "sv": "Företaget Sanshin visade en japansk sicksackmaskin för hemmet i Tokyo i mars 1950. Efter tvister om patent och design stoppades tillverkningen 1951–1952. Från 1953 sålde bland andra Mitsubishi Electric och Brother sicksackmaskiner i USA och Japan.",
+      "en": "The company Sanshin showed a Japanese zigzag machine for the home in Tokyo in March 1950. After disputes over patents and design, production stopped in 1951–1952. From 1953 Mitsubishi Electric, Brother and others sold zigzag machines in the USA and Japan.",
+      "de": "Die Firma Sanshin zeigte im März 1950 in Tokio eine japanische Zickzackmaschine für den Haushalt. Nach Streit um Patente und Gestaltung ruhte die Produktion 1951–1952. Ab 1953 verkauften unter anderem Mitsubishi Electric und Brother Zickzackmaschinen in den USA und Japan."
+     },
+     "kilder": [
+      "ebata-kahaku-2022"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "brother-opus-141"
+      }
+     ]
+    },
+    {
+     "id": "import",
+     "ar": "1959",
+     "land": "US",
+     "tittel": {
+      "no": "Over en million maskiner",
+      "da": "Over en million maskiner",
+      "sv": "Över en miljon maskiner",
+      "en": "Over a million machines",
+      "de": "Über eine Million Maschinen"
+     },
+     "tekst": {
+      "no": "I 1959 kom omtrent 1,1 millioner symaskiner fra Japan til USA, og 100 000 fra Europa. Tallene gjelder alle slags symaskiner, ikke bare zigzag.",
+      "da": "I 1959 kom omkring 1,1 millioner symaskiner fra Japan til USA og 100.000 fra Europa. Tallene gælder alle slags symaskiner, ikke kun zigzag.",
+      "sv": "År 1959 kom omkring 1,1 miljoner symaskiner från Japan till USA, och 100 000 från Europa. Siffrorna gäller alla slags symaskiner, inte bara sicksack.",
+      "en": "In 1959 about 1.1 million sewing machines reached the USA from Japan, and 100,000 from Europe. The figures cover all kinds of sewing machines, not only zigzag.",
+      "de": "1959 kamen etwa 1,1 Millionen Nähmaschinen aus Japan in die USA und 100 000 aus Europa. Die Zahlen gelten für alle Nähmaschinen, nicht nur für Zickzack."
+     },
+     "kilder": [
+      "us-v-singer-1963"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sydde",
+   "tittel": {
+    "no": "Hva zigzag endret for den som sydde",
+    "da": "Hvad zigzag ændrede for den, der syede",
+    "sv": "Vad sicksack ändrade för den som sydde",
+    "en": "What zigzag changed for the person sewing",
+    "de": "Was Zickzack beim Nähen veränderte"
+   },
+   "avsnitt": [
+    {
+     "id": "knapphull",
+     "tittel": {
+      "no": "Knapphull",
+      "da": "Knaphuller",
+      "sv": "Knapphål",
+      "en": "Buttonholes",
+      "de": "Knopflöcher"
+     },
+     "tekst": {
+      "no": "Et knapphull er to smale rader med tett zigzag og en stolpe i hver ende. Med zigzagsøm kan maskinen sy det i stedet for at du syr det for hånd.",
+      "da": "Et knaphul er to smalle rækker med tæt zigzag og en stolpe i hver ende. Med zigzagsøm kan maskinen sy det, så du ikke skal sy det i hånden.",
+      "sv": "Ett knapphål är två smala rader med tät sicksack och en träns i varje ände. Med sicksacksöm kan maskinen sy det, så att du slipper sy det för hand.",
+      "en": "A buttonhole is two narrow rows of close zigzag with a bar at each end. With zigzag the machine can sew it, so you do not have to do it by hand.",
+      "de": "Ein Knopfloch besteht aus zwei schmalen Raupen aus dichtem Zickzack und einem Riegel an jedem Ende. Mit Zickzackstich kann die Maschine es nähen, statt dass du es von Hand nähst."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "knapphull"
+      }
+     ]
+    },
+    {
+     "id": "kanter",
+     "tittel": {
+      "no": "Kanter som ikke rakner",
+      "da": "Kanter der ikke trævler",
+      "sv": "Kanter som inte fransar sig",
+      "en": "Edges that do not fray",
+      "de": "Kanten, die nicht ausfransen"
+     },
+     "tekst": {
+      "no": "Zigzag over kanten hindrer at stoffet rakner. Sømmen kan også strekke seg, og passer derfor til trikot.",
+      "da": "Zigzag over kanten forhindrer, at stoffet trævler. Sømmen kan også strække sig og passer derfor til trikot.",
+      "sv": "Sicksack över kanten hindrar tyget från att fransa sig. Sömmen kan också töjas och passar därför till trikå.",
+      "en": "Zigzag over the edge stops the fabric from fraying. The stitch can also stretch, so it suits knitted fabric.",
+      "de": "Zickzack über der Kante verhindert, dass der Stoff ausfranst. Der Stich ist auch dehnbar und eignet sich deshalb für Trikot."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "overkast"
+      },
+      {
+       "side": "sommer",
+       "id": "zigzag"
+      }
+     ]
+    },
+    {
+     "id": "stopping",
+     "tittel": {
+      "no": "Lapping og stopping",
+      "da": "Lapning og stopning",
+      "sv": "Lappning och stoppning",
+      "en": "Patching and darning",
+      "de": "Flicken und Stopfen"
+     },
+     "tekst": {
+      "no": "I flerstegs zigzag består hver strek av flere små sting. Den er god til å lappe og stoppe elastisk stoff.",
+      "da": "I flertrins zigzag består hver streg af flere små sting. Den er god til at lappe og stoppe elastisk stof.",
+      "sv": "I flerstegs sicksack består varje streck av flera små stygn. Den är bra för att lappa och stoppa elastiskt tyg.",
+      "en": "In multi-step zigzag each line is made of several small stitches. It is good for patching and darning stretchy fabric.",
+      "de": "Beim Mehrfach-Zickzack besteht jede Linie aus mehreren kleinen Stichen. Er eignet sich gut zum Flicken und Stopfen von elastischem Stoff."
+     },
+     "kilder": [
+      "singer-650-670-manual-sv"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "flersteg"
+      }
+     ]
+    },
+    {
+     "id": "apparat",
+     "ar": "1949",
+     "tittel": {
+      "no": "Zigzag på en gammel maskin",
+      "da": "Zigzag på en gammel maskine",
+      "sv": "Sicksack på en gammal maskin",
+      "en": "Zigzag on an older machine",
+      "de": "Zickzack auf einer älteren Maschine"
+     },
+     "tekst": {
+      "no": "Den som hadde en maskin med bare rettsøm, kunne kjøpe et zigzagapparat. Singer solgte et med løse mønsterskiver, der bredden kunne stilles.",
+      "da": "Den, der havde en maskine med kun ligesøm, kunne købe et zigzagapparat. Singer solgte et med løse mønsterskiver, hvor bredden kunne indstilles.",
+      "sv": "Den som hade en maskin med bara raksöm kunde köpa en sicksackapparat. Singer sålde en med lösa mönsterskivor, där bredden kunde ställas in.",
+      "en": "People whose machine only sewed straight stitch could buy a zigzag attachment. Singer sold one with removable pattern discs and adjustable width.",
+      "de": "Wer eine Maschine nur mit Geradstich hatte, konnte einen Zickzackapparat kaufen. Singer verkaufte einen mit auswechselbaren Musterscheiben und einstellbarer Breite."
+     },
+     "kilder": [
+      "singer-zigzagger-1949"
+     ],
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "zigzagapparat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monstre",
+   "tittel": {
+    "no": "Kammer og automatiske mønstre",
+    "da": "Kamme og automatiske mønstre",
+    "sv": "Kammar och automatiska mönster",
+    "en": "Cams and automatic patterns",
+    "de": "Kurvenscheiben und automatische Muster"
+   },
+   "avsnitt": [
+    {
+     "id": "tre-typer",
+     "tittel": {
+      "no": "Tre slags maskiner",
+      "da": "Tre slags maskiner",
+      "sv": "Tre slags maskiner",
+      "en": "Three kinds of machine",
+      "de": "Drei Arten von Maschinen"
+     },
+     "tekst": {
+      "no": "De enkleste maskinene sydde bare vanlig zigzag. Andre hadde løse kammer som du byttet selv. De mest avanserte hadde kammene inne i maskinen, og du valgte mønster med en bryter.",
+      "da": "De enkleste maskiner syede kun almindelig zigzag. Andre havde løse kamme, som du selv skiftede. De mest avancerede havde kammene inde i maskinen, og du valgte mønster med en knap.",
+      "sv": "De enklaste maskinerna sydde bara vanlig sicksack. Andra hade lösa kammar som du bytte själv. De mest avancerade hade kammarna inne i maskinen, och du valde mönster med ett reglage.",
+      "en": "The simplest machines only sewed plain zigzag. Others had removable cams that you changed yourself. The most advanced had the cams inside the machine, and you chose a pattern with a control.",
+      "de": "Die einfachsten Maschinen nähten nur normalen Zickzack. Andere hatten lose Kurvenscheiben, die man selbst wechselte. Die aufwendigsten hatten die Scheiben im Gehäuse, und man wählte das Muster mit einem Schalter."
+     },
+     "kilder": [
+      "us-v-singer-sdny-1962"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "monstersom"
+      }
+     ]
+    },
+    {
+     "id": "elna-supermatic",
+     "ar": "1952",
+     "land": "CH",
+     "tittel": {
+      "no": "Elna Supermatic",
+      "da": "Elna Supermatic",
+      "sv": "Elna Supermatic",
+      "en": "Elna Supermatic",
+      "de": "Elna Supermatic"
+     },
+     "tekst": {
+      "no": "Supermatic ble vist i Basel i april 1952. Den omtales som den første som kunne sy sting der maskinen selv mater stoffet både fram og tilbake.",
+      "da": "Supermatic blev vist i Basel i april 1952. Den omtales som den første, der kunne sy sting, hvor maskinen selv fører stoffet både frem og tilbage.",
+      "sv": "Supermatic visades i Basel i april 1952. Den beskrivs som den första som kunde sy stygn där maskinen själv matar tyget både framåt och bakåt.",
+      "en": "The Supermatic was shown in Basel in April 1952. It is described as the first that could sew stitches where the machine itself feeds the fabric both forwards and backwards.",
+      "de": "Die Supermatic wurde im April 1952 in Basel gezeigt. Sie gilt als die erste, bei der die Maschine den Stoff für Zierstiche selbst vor und zurück transportiert."
+     },
+     "kilder": [
+      "needlebar-elna"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "elna-supermatic"
+      }
+     ]
+    },
+    {
+     "id": "innebygd",
+     "ar": "1955",
+     "land": "SE",
+     "tittel": {
+      "no": "Mønstre i maskinen",
+      "da": "Mønstre i maskinen",
+      "sv": "Mönster i maskinen",
+      "en": "Patterns inside the machine",
+      "de": "Muster in der Maschine"
+     },
+     "tekst": {
+      "no": "Husqvarna Automatic 21 kom i 1955 med mønstrene bygd inn. I 1961 kom utgaver med løse mønsterhjul.",
+      "da": "Husqvarna Automatic 21 kom i 1955 med mønstrene bygget ind. I 1961 kom udgaver med løse mønsterhjul.",
+      "sv": "Husqvarna Automatic 21 kom 1955 med mönstren inbyggda. År 1961 kom versioner med lösa mönsterhjul.",
+      "en": "The Husqvarna Automatic 21 came in 1955 with the patterns built in. Versions with removable pattern wheels followed in 1961.",
+      "de": "Die Husqvarna Automatic 21 kam 1955 mit eingebauten Mustern. 1961 folgten Ausführungen mit auswechselbaren Musterrädern."
+     },
+     "kilder": [
+      "heltborg-husqvarna"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "husqvarna-automatic-21"
+      }
+     ]
+    },
+    {
+     "id": "singer-319",
+     "ar": "1956",
+     "tittel": {
+      "no": "Taster som på et piano",
+      "da": "Tangenter som på et klaver",
+      "sv": "Tangenter som på ett piano",
+      "en": "Keys like a piano",
+      "de": "Tasten wie am Klavier"
+     },
+     "tekst": {
+      "no": "På Singer 319 valgte du mønster med taster som på et lite piano. Det fulgte også med 25 løse skiver.",
+      "da": "På Singer 319 valgte du mønster med tangenter som på et lille klaver. Der fulgte også 25 løse skiver med.",
+      "sv": "På Singer 319 valde du mönster med tangenter som på ett litet piano. Det följde också med 25 lösa skivor.",
+      "en": "On the Singer 319 you chose a pattern with keys like those on a small piano. It also came with 25 removable discs.",
+      "de": "Bei der Singer 319 wählte man das Muster mit Tasten wie an einem kleinen Klavier. Dazu gehörten auch 25 lose Scheiben."
+     },
+     "kilder": [
+      "ssi-319"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "singer-319"
+      },
+      {
+       "side": "maskin",
+       "id": "singer-401"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "patenter",
+   "tittel": {
+    "no": "Striden om patentene",
+    "da": "Striden om patenterne",
+    "sv": "Striden om patenten",
+    "en": "The fight over the patents",
+    "de": "Der Streit um die Patente"
+   },
+   "avsnitt": [
+    {
+     "id": "gegauf",
+     "ar": "1952",
+     "tittel": {
+      "no": "Patentet fra Gegauf",
+      "da": "Patentet fra Gegauf",
+      "sv": "Patentet från Gegauf",
+      "en": "The Gegauf patent",
+      "de": "Das Patent von Gegauf"
+     },
+     "tekst": {
+      "no": "Firmaet Gegauf, som laget Bernina, søkte i Sveits i 1952 om patent på en måte å velge mellom flere kammer i samme maskin. Patentet kom i USA i 1958. Vigorelli i Italia arbeidet med det samme.",
+      "da": "Firmaet Gegauf, som lavede Bernina, søgte i Schweiz i 1952 om patent på en måde at vælge mellem flere kamme i samme maskine. Patentet kom i USA i 1958. Vigorelli i Italien arbejdede med det samme.",
+      "sv": "Företaget Gegauf, som tillverkade Bernina, sökte 1952 patent i Schweiz på ett sätt att välja mellan flera kammar i samma maskin. Patentet kom i USA 1958. Vigorelli i Italien arbetade med samma sak.",
+      "en": "The company Gegauf, which made Bernina machines, applied in Switzerland in 1952 for a patent on a way to choose between several cams in one machine. The US patent came in 1958. Vigorelli in Italy was working on the same thing.",
+      "de": "Die Firma Gegauf, Herstellerin der Bernina, beantragte 1952 in der Schweiz ein Patent auf eine Art, zwischen mehreren Kurvenscheiben in einer Maschine zu wählen. Das US-Patent kam 1958. Vigorelli in Italien arbeitete am Gleichen."
+     },
+     "kilder": [
+      "us-v-singer-sdny-1962"
+     ]
+    },
+    {
+     "id": "klage",
+     "ar": "1959",
+     "land": "US",
+     "tittel": {
+      "no": "Singer klager på importen",
+      "da": "Singer klager over importen",
+      "sv": "Singer klagar på importen",
+      "en": "Singer complains about imports",
+      "de": "Singer klagt über die Importe"
+     },
+     "tekst": {
+      "no": "I 1959 ba Singer om å få stanset import av zigzagmaskiner til USA, mest fra Japan, og viste til patentet fra Gegauf. Saken ble satt på vent i 1960, fordi staten hadde saksøkt Singer.",
+      "da": "I 1959 bad Singer om at få stoppet import af zigzagmaskiner til USA, mest fra Japan, og henviste til patentet fra Gegauf. Sagen blev sat på pause i 1960, fordi staten havde sagsøgt Singer.",
+      "sv": "År 1959 begärde Singer att importen av sicksackmaskiner till USA, mest från Japan, skulle stoppas och hänvisade till patentet från Gegauf. Ärendet vilandeförklarades 1960, eftersom staten hade stämt Singer.",
+      "en": "In 1959 Singer asked for imports of zigzag machines to the USA, mostly from Japan, to be stopped, citing the Gegauf patent. The case was put on hold in 1960 because the government had sued Singer.",
+      "de": "1959 wollte Singer die Einfuhr von Zickzackmaschinen in die USA, meist aus Japan, stoppen lassen und berief sich auf das Patent von Gegauf. 1960 ruhte die Sache, weil der Staat Singer verklagt hatte."
+     },
+     "kilder": [
+      "us-tariff-zigzag-1961"
+     ]
+    },
+    {
+     "id": "dom",
+     "ar": "1963",
+     "land": "US",
+     "tittel": {
+      "no": "Staten vant",
+      "da": "Staten vandt",
+      "sv": "Staten vann",
+      "en": "The government won",
+      "de": "Der Staat gewann"
+     },
+     "tekst": {
+      "no": "Høyesterett i USA ga staten medhold i 1963. Året etter måtte Singer la andre bruke fem zigzagpatenter mot rimelig betaling.",
+      "da": "Højesteret i USA gav staten medhold i 1963. Året efter måtte Singer lade andre bruge fem zigzagpatenter mod rimelig betaling.",
+      "sv": "Högsta domstolen i USA gav staten rätt 1963. Året därpå måste Singer låta andra använda fem sicksackpatent mot rimlig betalning.",
+      "en": "The US Supreme Court ruled for the government in 1963. The following year Singer had to let others use five zigzag patents for a reasonable fee.",
+      "de": "Der Oberste Gerichtshof der USA gab 1963 dem Staat recht. Im Jahr darauf musste Singer andere fünf Zickzackpatente gegen angemessene Zahlung nutzen lassen."
+     },
+     "kilder": [
+      "us-v-singer-1963",
+      "us-singer-judgment-1964"
+     ],
+     "lenker": [
+      {
+       "side": "rettssaker",
+       "id": "zigzag"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

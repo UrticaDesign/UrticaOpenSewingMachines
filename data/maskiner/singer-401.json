@@ -1,0 +1,214 @@
+{
+  "id": "singer-401",
+  "merke": "Singer",
+  "modell": "401 «Slant-O-Matic»",
+  "klasse": "401",
+  "undermerker": [
+    "401A",
+    "401G"
+  ],
+  "aar_fra": 1957,
+  "aar_til": 1961,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Anderson, South Carolina",
+      "region": "",
+      "land": "USA",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "singer-404",
+    "singer-411-431"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "ovenfra",
+  "gripertype": "roterende, horisontal",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1957–1961",
+        "da": "1957–1961",
+        "sv": "1957–1961",
+        "en": "1957–1961",
+        "de": "1957–1961"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-anderson"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Anderson, South Carolina, USA",
+        "da": "Anderson, South Carolina, USA",
+        "sv": "Anderson, South Carolina, USA",
+        "en": "Anderson, South Carolina, USA",
+        "de": "Anderson, South Carolina, USA"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ssi-anderson"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight stitch, zigzag and decorative stitches",
+        "de": "Geradstich, Zickzack und Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-singer-400",
+        "singer-401-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor. Plasseringen er ikke bekreftet.",
+        "da": "Elektrisk motor. Placeringen er ikke bekræftet.",
+        "sv": "Elektrisk motor. Placeringen är inte bekräftad.",
+        "en": "Electric motor. Its position is not confirmed.",
+        "de": "Elektromotor. Seine Lage ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-401-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-singer-400"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i en kapsel som kan tas ut",
+        "da": "Rund spole i en kapsel, der kan tages ud",
+        "sv": "Rund spole i en kapsel som kan tas ut",
+        "en": "Round bobbin in a case that comes out",
+        "de": "Rundspule in einer herausnehmbaren Kapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-401-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-singer-400",
+        "singer-401-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "singer-401-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Zigzagmaskin med skrå nål og mange innebygde mønstre.",
+    "da": "Zigzagmaskine med skrå nål og mange indbyggede mønstre.",
+    "sv": "Sicksackmaskin med sned nål och många inbyggda mönster.",
+    "en": "Zigzag machine with a slanted needle and many built-in patterns.",
+    "de": "Zickzackmaschine mit schräger Nadel und vielen eingebauten Mustern."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "401A ble laget på fabrikken i Anderson fra 1957 til 1961. Navnet Slant-O-Matic viser til den skrå nålen.",
+          "da": "401A blev lavet på fabrikken i Anderson fra 1957 til 1961. Navnet Slant-O-Matic henviser til den skrå nål.",
+          "sv": "401A tillverkades på fabriken i Anderson från 1957 till 1961. Namnet Slant-O-Matic syftar på den sneda nålen.",
+          "en": "The 401A was made at the factory in Anderson from 1957 to 1961. The name Slant-O-Matic refers to the slanted needle.",
+          "de": "Die 401A wurde von 1957 bis 1961 im Werk Anderson gebaut. Der Name Slant-O-Matic bezieht sich auf die schräge Nadel."
+        },
+        "kilder": [
+          "ssi-anderson",
+          "ismacs-singer-400"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den har mønstre innebygd, og tar løse skiver i tillegg.",
+          "da": "Den har indbyggede mønstre og tager desuden løse skiver.",
+          "sv": "Den har inbyggda mönster och tar dessutom lösa skivor.",
+          "en": "It has built-in patterns and also takes loose discs.",
+          "de": "Sie hat eingebaute Muster und nimmt zusätzlich lose Scheiben."
+        },
+        "kilder": [
+          "ismacs-singer-400"
+        ]
+      }
+    ]
+  }
+}

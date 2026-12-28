@@ -1,0 +1,311 @@
+{
+  "id": "elna-lotus",
+  "merke": "Elna",
+  "modell": "Lotus",
+  "klasse": "Lotus",
+  "undermerker": [
+    "EC",
+    "ZZ",
+    "SP",
+    "TSP"
+  ],
+  "aar_fra": 1968,
+  "aar_til": 1980,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Genève",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ovenfra",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1968–1980",
+        "da": "1968–1980",
+        "sv": "1968–1980",
+        "en": "1968–1980",
+        "de": "1968–1980"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-lotus",
+        "forbrukerrapporten-1970-7"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Genève, Sveits",
+        "da": "Genève, Schweiz",
+        "sv": "Genève, Schweiz",
+        "en": "Genève, Switzerland",
+        "de": "Genf, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-elna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "EC syr rettsøm, ZZ også zigzagsøm. SP har fire nyttesting og TSP åtte.",
+        "da": "EC syr ligesøm, ZZ også zigzagsøm. SP har fire nyttesting og TSP otte.",
+        "sv": "EC syr raksöm, ZZ även sicksacksöm. SP har fyra nyttostygn och TSP åtta.",
+        "en": "The EC sews straight stitch, the ZZ also zigzag. The SP has four practical stitches and the TSP eight.",
+        "de": "Die EC näht Geradstich, die ZZ auch Zickzack. Die SP hat vier Nutzstiche, die TSP acht."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-lotus"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor",
+        "de": "Elektromotor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-lotus-manual-de"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control",
+        "de": "Fußanlasser"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-lotus"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-lotus"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-lotus-manual-de"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen legges rett i griperen",
+        "da": "Spolen lægges direkte i griberen",
+        "sv": "Spolen läggs direkt i griparen",
+        "en": "The bobbin goes straight into the hook",
+        "de": "Die Spule wird direkt in den Greifer gelegt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-lotus-manual-de"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på merkeplaten. Sammenlign med strømnettet.",
+        "da": "Spændingen står på mærkepladen. Sammenlign med elnettet.",
+        "sv": "Spänningen står på märkplåten. Jämför med elnätet.",
+        "en": "The voltage is on the rating plate. Compare it with the mains.",
+        "de": "Die Spannung steht auf dem Typenschild. Vergleiche sie mit dem Stromnetz."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-lotus-manual-de"
+      ]
+    },
+    "konstruktor": {
+      "tekst": {
+        "no": "Formen knyttes til Raymond Loewy.",
+        "da": "Formen knyttes til Raymond Loewy.",
+        "sv": "Formen kopplas till Raymond Loewy.",
+        "en": "The design is linked to Raymond Loewy.",
+        "de": "Die Form wird mit Raymond Loewy in Verbindung gebracht."
+      },
+      "kilder": [
+        "hagley-lotus"
+      ],
+      "nivaa": "kildebelagt_utkast"
+    }
+  },
+  "kjennetegn": {
+    "no": "Liten, firkantet maskin med klaffer som lukker seg rundt den.",
+    "da": "Lille, firkantet maskine med klapper, der lukker sig om den.",
+    "sv": "Liten, fyrkantig maskin med klaffar som stängs runt den.",
+    "en": "Small, square machine with flaps that close around it.",
+    "de": "Kleine, eckige Maschine mit Klappen, die sich um sie schließen."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Lotus ble laget fra 1968 til 1980 i utgavene EC, ZZ, SP og TSP. Formen knyttes til designeren Raymond Loewy.",
+          "da": "Lotus blev lavet fra 1968 til 1980 i udgaverne EC, ZZ, SP og TSP. Formen knyttes til designeren Raymond Loewy.",
+          "sv": "Lotus tillverkades från 1968 till 1980 i utförandena EC, ZZ, SP och TSP. Formen kopplas till formgivaren Raymond Loewy.",
+          "en": "The Lotus was made from 1968 to 1980 in the versions EC, ZZ, SP and TSP. The design is linked to the designer Raymond Loewy.",
+          "de": "Die Lotus wurde von 1968 bis 1980 in den Ausführungen EC, ZZ, SP und TSP gebaut. Die Form wird mit dem Designer Raymond Loewy in Verbindung gebracht."
+        },
+        "kilder": [
+          "ismacs-elna-lotus",
+          "hagley-lotus"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Klaffene beskytter maskinen når de er lukket. De første er av metall. Fra 1977 er de av gjennomsiktig plast og kan tas av.",
+          "da": "Klapperne beskytter maskinen, når de er lukket. De første er af metal. Fra 1977 er de af gennemsigtig plast og kan tages af.",
+          "sv": "Klaffarna skyddar maskinen när de är stängda. De första är av metall. Från 1977 är de av genomskinlig plast och kan tas av.",
+          "en": "The flaps protect the machine when closed. The first ones are metal. From 1977 they are see-through plastic and can be removed.",
+          "de": "Die Klappen schützen die Maschine im geschlossenen Zustand. Die ersten sind aus Metall. Ab 1977 sind sie aus durchsichtigem Kunststoff und abnehmbar."
+        },
+        "kilder": [
+          "ismacs-elna-lotus"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Tilbehøret ligger under topplokket.",
+          "da": "Tilbehøret ligger under toplåget.",
+          "sv": "Tillbehören ligger under topplocket.",
+          "en": "The accessories are stored under the top cover.",
+          "de": "Das Zubehör liegt unter dem oberen Deckel."
+        },
+        "kilder": [
+          "ismacs-elna-lotus"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Forbrukerrådet testet to nye Lotus i 1970, sammen med elleve andre modeller. Lotus og Husqvarna 1020 var de eneste som klarte langtidsprøven uten merknader. Prisen var 1190 kroner.",
+          "da": "Forbrukerrådet i Norge testede to nye Lotus i 1970 sammen med elleve andre modeller. Lotus og Husqvarna 1020 var de eneste, der klarede langtidsprøven uden bemærkninger. Prisen var 1190 norske kroner.",
+          "sv": "Forbrukerrådet i Norge testade två nya Lotus 1970, tillsammans med elva andra modeller. Lotus och Husqvarna 1020 var de enda som klarade långtidsprovet utan anmärkningar. Priset var 1190 norska kronor.",
+          "en": "The Norwegian Consumer Council tested two new Lotus machines in 1970, along with eleven other models. The Lotus and the Husqvarna 1020 were the only ones to pass the long-term test without remarks. The price was 1,190 Norwegian kroner.",
+          "de": "Der norwegische Verbraucherrat prüfte 1970 zwei neue Lotus zusammen mit elf anderen Modellen. Nur die Lotus und die Husqvarna 1020 bestanden den Dauertest ohne Beanstandung. Der Preis betrug 1190 norwegische Kronen."
+        },
+        "kilder": [
+          "forbrukerrapporten-1970-7"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den var lettest av alle i testen, 5,7 kg. Den fikk beste karakter for skifte av spole og for å komme til når den skal smøres.",
+          "da": "Den var lettest af alle i testen, 5,7 kg. Den fik bedste karakter for skift af spole og for at være let at komme til, når den skal smøres.",
+          "sv": "Den var lättast av alla i testet, 5,7 kg. Den fick högsta betyg för byte av spole och för att vara lätt att komma åt vid smörjning.",
+          "en": "It was the lightest in the test, at 5.7 kg. It got the top grade for changing the bobbin and for easy access when oiling.",
+          "de": "Sie war mit 5,7 kg die leichteste im Test. Für den Spulenwechsel und den Zugang beim Ölen bekam sie die Bestnote."
+        },
+        "kilder": [
+          "forbrukerrapporten-1970-7"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Nålen hadde minst kraft av maskinene med målt verdi, 1,3 til 1,8 kp. Tykt ulsterstoff ble for mye for den.",
+          "da": "Nålen havde mindst kraft af maskinerne med målt værdi, 1,3 til 1,8 kp. Tykt ulsterstof blev for meget for den.",
+          "sv": "Nålen hade minst kraft av maskinerna med uppmätt värde, 1,3 till 1,8 kp. Tjockt ulstertyg blev för mycket för den.",
+          "en": "Its needle had the least force of the machines with a measured value, 1.3 to 1.8 kp. Thick overcoat fabric was too much for it.",
+          "de": "Die Nadel hatte die geringste Kraft unter den Maschinen mit Messwert, 1,3 bis 1,8 kp. Dicker Mantelstoff war zu viel für sie."
+        },
+        "kilder": [
+          "forbrukerrapporten-1970-7"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Pass på overtråden når du lukker lokket på toppen. Testen fant at den lett kan komme i klem. Dette er en test fra 1970 av nye maskiner, to av hver modell. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene.",
+          "da": "Pas på overtråden, når du lukker låget på toppen. Testen viste, at den let kan komme i klemme. Dette er en test fra 1970 af nye maskiner, to af hver model. En brugt maskine i dag kan være anderledes. Bladet advarer mod at lægge karaktererne sammen.",
+          "sv": "Var försiktig med övertråden när du stänger locket på ovansidan. Testet visade att den lätt kan komma i kläm. Det här är ett test från 1970 av nya maskiner, två av varje modell. En begagnad maskin i dag kan vara annorlunda. Tidningen varnar för att lägga ihop betygen.",
+          "en": "Mind the top thread when you close the lid. The test found that it can easily get caught. This is a 1970 test of new machines, two of each model. A used machine today may be different. The magazine warns against adding up the grades.",
+          "de": "Achte auf den Oberfaden, wenn du den Deckel schließt. Im Test wurde er leicht eingeklemmt. Dies ist ein Test neuer Maschinen von 1970, zwei je Modell. Eine gebrauchte Maschine kann heute anders sein. Die Zeitschrift warnt davor, die Noten zusammenzuzählen."
+        },
+        "kilder": [
+          "forbrukerrapporten-1970-7"
+        ]
+      }
+    ]
+  }
+}

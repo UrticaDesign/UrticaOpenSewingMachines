@@ -1,0 +1,193 @@
+{
+  "id": "bernina-121",
+  "merke": "Bernina",
+  "modell": "121",
+  "klasse": "121",
+  "undermerker": [],
+  "aar_fra": 1943,
+  "aar_til": null,
+  "datering_type": "introduksjon",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-125"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1943",
+        "da": "Fra 1943",
+        "sv": "Från 1943",
+        "en": "From 1943",
+        "de": "Ab 1943"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Rettsømsmaskin med friarm, forløperen til 125.",
+    "da": "Ligesømsmaskine med friarm, forløberen for 125.",
+    "sv": "Raksömsmaskin med friarm, föregångaren till 125.",
+    "en": "Straight stitch free-arm machine, the forerunner of the 125.",
+    "de": "Geradstichmaschine mit Freiarm, Vorläuferin der 125."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "121 kom i 1943. To år senere fikk Bernina også zigzagsøm på en friarm, med modell 125.",
+          "da": "121 kom i 1943. To år senere fik Bernina også zigzagsøm på en friarm med model 125.",
+          "sv": "121 kom 1943. Två år senare fick Bernina även sicksacksöm på en friarm, med modell 125.",
+          "en": "The 121 arrived in 1943. Two years later Bernina put zigzag on a free arm too, with the 125.",
+          "de": "Die 121 kam 1943. Zwei Jahre später bot Bernina mit der 125 auch Zickzack am Freiarm."
+        },
+        "kilder": [
+          "nmv-bernina"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Ermer og bukseben kan tres rundt friarmen.",
+          "da": "Ærmer og bukseben kan trækkes om friarmen.",
+          "sv": "Ärmar och byxben kan träs runt friarmen.",
+          "en": "The free arm lets you slip sleeves and trouser legs around it.",
+          "de": "Über den Freiarm lassen sich Ärmel und Hosenbeine ziehen."
+        },
+        "kilder": [
+          "nmv-bernina"
+        ]
+      }
+    ]
+  }
+}

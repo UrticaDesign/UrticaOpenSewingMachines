@@ -1,0 +1,197 @@
+{
+  "id": "pfaff-ringschiff",
+  "merke": "Pfaff",
+  "modell": "Ringschiff",
+  "klasse": "Ringschiff",
+  "undermerker": [],
+  "aar_fra": 1900,
+  "aar_til": null,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Kaiserslautern",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "ringskyttel",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Læreboken er oppført med omtrent 1900",
+        "da": "Lærebogen er registreret med omkring 1900",
+        "sv": "Läroboken är registrerad med omkring 1900",
+        "en": "The textbook is listed as about 1900",
+        "de": "Das Lehrbuch ist mit etwa 1900 verzeichnet"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-ringschiff-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Kaiserslautern, Tyskland",
+        "da": "Kaiserslautern, Tyskland",
+        "sv": "Kaiserslautern, Tyskland",
+        "en": "Kaiserslautern, Germany",
+        "de": "Kaiserslautern, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-ringschiff-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-ringschiff-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkkemaskin",
+        "da": "Trædemaskine",
+        "sv": "Trampmaskin",
+        "en": "Treadle",
+        "de": "Tretmaschine"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-ringschiff-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Ringskyttel",
+        "da": "Ringskytte",
+        "sv": "Ringskyttel",
+        "en": "Ring shuttle",
+        "de": "Ringschiffchen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-ringschiff-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right",
+        "de": "Flache Seite nach rechts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-ringschiff-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Tråkkemaskin med rund skyttel formet som en ring.",
+    "da": "Trædemaskine med rund skytte formet som en ring.",
+    "sv": "Trampmaskin med rund skyttel formad som en ring.",
+    "en": "Treadle machine with a round, ring-shaped shuttle.",
+    "de": "Tretmaschine mit ringförmigem Schiffchen."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Maskinen fulgte med en lærebok, slik at folk kunne lære å bruke den hjemme.",
+          "da": "Der fulgte en lærebog med, så folk kunne lære at bruge maskinen derhjemme.",
+          "sv": "Det följde med en lärobok så att folk kunde lära sig använda maskinen hemma.",
+          "en": "It came with a textbook so that people could learn to use the machine at home.",
+          "de": "Dazu gab es ein Lehrbuch, damit man den Umgang mit der Maschine zu Hause lernen konnte."
+        },
+        "kilder": [
+          "pfaff-ringschiff-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Skyttelen er en ring som ligger rundt spolen, i stedet for en lang båtformet skyttel.",
+          "da": "Skytten er en ring, der ligger rundt om spolen, i stedet for en lang bådformet skytte.",
+          "sv": "Skytteln är en ring runt spolen i stället för en lång båtformad skyttel.",
+          "en": "The shuttle is a ring around the bobbin instead of a long boat shape.",
+          "de": "Das Schiffchen ist ein Ring um die Spule statt einer langen Bootsform."
+        },
+        "kilder": [
+          "pfaff-ringschiff-manual"
+        ]
+      }
+    ]
+  }
+}

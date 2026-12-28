@@ -29,9 +29,9 @@ sources:
     tittel: "Pfaff, oversikt over modeller"
     url: "https://www.naehmaschinenverzeichnis.de/verzeichnis-der-naehmaschinen/pfaff/"
     ressurstype: "database"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Oversikt over Pfaff-modeller. Knytter 38-6 til 1936 og omtrent 1940, med flat plate og CB-griper. 138 har roterende griper og flat plate."
@@ -48,6 +48,16 @@ Tråkkemaskin med svingskyttel som også syr bakover.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Pfaff 11 ble produsert på Pfaffs fabrikk i Kaiserslautern fra omtrent 1914 til 1940. (429)
+
+
+## Dette er spesielt
+
+Den kunne sy både forover og bakover. (429)
+
 
 ## Opplysninger
 

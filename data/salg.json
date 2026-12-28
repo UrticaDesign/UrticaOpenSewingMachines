@@ -20,6 +20,11 @@
       "gb",
       "ie",
       "us"
+    ],
+    "de": [
+      "de",
+      "at",
+      "ch"
     ]
   },
   "sok": {
@@ -28,6 +33,33 @@
     "singer-15-88-89": "Singer 15",
     "tsjajka-115": "Chaika",
     "japansk-ha-1": "",
+    "janome-532": "New Home 532",
+    "janome-525": "New Home 525",
+    "janome-360-361": "Janome 360",
+    "riccar-104b": "Riccar 330",
+    "morse-4300": "Morse 4300",
+    "morse-4400": "Morse 4400",
+    "toyota-2260": "Toyota 2260",
+    "wards-urr-260": "Signature URR 260",
+    "universal-knb": "Universal KNB",
+    "pfaff-285-297": "Pfaff 297",
+    "pfaff-1222": "Pfaff 1222",
+    "pfaff-1212": "Pfaff 1212",
+    "pfaff-96-97": "Pfaff 97",
+    "bernina-600-700": "Bernina 600",
+    "helvetia-friarm": "Helvetia symaskin",
+    "zuendapp-elcona": "Zündapp Elcona",
+    "vesta-zz-302": "Vesta symaskin",
+    "koehler-11-30": "Köhler symaskin",
+    "singer-221-222": "Singer Featherweight",
+    "singer-206-306": "Singer 306",
+    "singer-319": "Singer 319",
+    "singer-301": "Singer 301",
+    "singer-411-431": "Singer 431",
+    "elna-rettsom": "Elna EC",
+    "elna-zig-zag": "Elna Zig-Zag",
+    "elna-automatic": "Elna Automatic",
+    "elna-special": "Elna Special",
     "singer-27-127": "Singer 127",
     "singer-28-128": "Singer 128",
     "singer-29k": "Singer 29K",
@@ -52,7 +84,8 @@
         "no": "Norge",
         "da": "Norge",
         "sv": "Norge",
-        "en": "Norway"
+        "en": "Norway",
+        "de": "Norwegen"
       },
       "ord": "symaskin",
       "steder": [
@@ -69,7 +102,8 @@
         "no": "Danmark",
         "da": "Danmark",
         "sv": "Danmark",
-        "en": "Denmark"
+        "en": "Denmark",
+        "de": "Dänemark"
       },
       "ord": "symaskine",
       "steder": [
@@ -86,7 +120,8 @@
         "no": "Sverige",
         "da": "Sverige",
         "sv": "Sverige",
-        "en": "Sweden"
+        "en": "Sweden",
+        "de": "Schweden"
       },
       "ord": "symaskin",
       "steder": [
@@ -103,7 +138,8 @@
         "no": "Finland",
         "da": "Finland",
         "sv": "Finland",
-        "en": "Finland"
+        "en": "Finland",
+        "de": "Finnland"
       },
       "ord": "ompelukone",
       "steder": [
@@ -120,7 +156,8 @@
         "no": "Tyskland",
         "da": "Tyskland",
         "sv": "Tyskland",
-        "en": "Germany"
+        "en": "Germany",
+        "de": "Deutschland"
       },
       "ord": "Nähmaschine",
       "steder": [
@@ -142,7 +179,8 @@
         "no": "Østerrike",
         "da": "Østrig",
         "sv": "Österrike",
-        "en": "Austria"
+        "en": "Austria",
+        "de": "Österreich"
       },
       "ord": "Nähmaschine",
       "steder": [
@@ -159,7 +197,8 @@
         "no": "Sveits",
         "da": "Schweiz",
         "sv": "Schweiz",
-        "en": "Switzerland"
+        "en": "Switzerland",
+        "de": "Schweiz"
       },
       "ord": "Nähmaschine",
       "steder": [
@@ -176,7 +215,8 @@
         "no": "Nederland",
         "da": "Nederlandene",
         "sv": "Nederländerna",
-        "en": "Netherlands"
+        "en": "Netherlands",
+        "de": "Niederlande"
       },
       "ord": "naaimachine",
       "steder": [
@@ -193,7 +233,8 @@
         "no": "Belgia",
         "da": "Belgien",
         "sv": "Belgien",
-        "en": "Belgium"
+        "en": "Belgium",
+        "de": "Belgien"
       },
       "ord": "naaimachine",
       "steder": [
@@ -210,7 +251,8 @@
         "no": "Frankrike",
         "da": "Frankrig",
         "sv": "Frankrike",
-        "en": "France"
+        "en": "France",
+        "de": "Frankreich"
       },
       "ord": "machine à coudre",
       "steder": [
@@ -232,7 +274,8 @@
         "no": "Italia",
         "da": "Italien",
         "sv": "Italien",
-        "en": "Italy"
+        "en": "Italy",
+        "de": "Italien"
       },
       "ord": "macchina da cucire",
       "steder": [
@@ -254,7 +297,8 @@
         "no": "Spania",
         "da": "Spanien",
         "sv": "Spanien",
-        "en": "Spain"
+        "en": "Spain",
+        "de": "Spanien"
       },
       "ord": "máquina de coser",
       "steder": [
@@ -276,7 +320,8 @@
         "no": "Polen",
         "da": "Polen",
         "sv": "Polen",
-        "en": "Poland"
+        "en": "Poland",
+        "de": "Polen"
       },
       "ord": "maszyna do szycia",
       "steder": [
@@ -293,7 +338,8 @@
         "no": "Romania",
         "da": "Rumænien",
         "sv": "Rumänien",
-        "en": "Romania"
+        "en": "Romania",
+        "de": "Rumänien"
       },
       "ord": "masina de cusut",
       "steder": [
@@ -310,7 +356,8 @@
         "no": "Storbritannia",
         "da": "Storbritannien",
         "sv": "Storbritannien",
-        "en": "United Kingdom"
+        "en": "United Kingdom",
+        "de": "Großbritannien"
       },
       "ord": "sewing machine",
       "steder": [
@@ -327,7 +374,8 @@
         "no": "Irland",
         "da": "Irland",
         "sv": "Irland",
-        "en": "Ireland"
+        "en": "Ireland",
+        "de": "Irland"
       },
       "ord": "sewing machine",
       "steder": [
@@ -344,7 +392,8 @@
         "no": "USA",
         "da": "USA",
         "sv": "USA",
-        "en": "United States"
+        "en": "United States",
+        "de": "USA"
       },
       "ord": "sewing machine",
       "steder": [

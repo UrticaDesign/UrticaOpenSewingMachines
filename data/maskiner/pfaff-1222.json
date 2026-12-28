@@ -1,0 +1,297 @@
+{
+  "id": "pfaff-1222",
+  "merke": "Pfaff",
+  "modell": "1221 og 1222",
+  "klasse": "1222",
+  "undermerker": [
+    "1222",
+    "1221"
+  ],
+  "aar_fra": 1968,
+  "aar_til": null,
+  "datering_type": "introduksjon",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Kaiserslautern",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "pfaff-1212"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "ukjent",
+  "materiale": [
+    "aluminium"
+  ],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1968",
+        "da": "Fra 1968",
+        "sv": "Från 1968",
+        "en": "From 1968",
+        "de": "Ab 1968"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": [
+        "singer-pfaff-historie"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Fabrikken er ikke bekreftet. Pfaff holdt til i Kaiserslautern.",
+        "da": "Fabrikken er ikke bekræftet. Pfaff holdt til i Kaiserslautern.",
+        "sv": "Fabriken är inte bekräftad. Pfaff höll till i Kaiserslautern.",
+        "en": "The factory is not confirmed. Pfaff was based in Kaiserslautern.",
+        "de": "Das Werk ist nicht bestätigt. Pfaff hatte seinen Sitz in Kaiserslautern."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight stitch, zigzag and decorative stitches",
+        "de": "Geradstich, Zickzack und Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service",
+        "forbrukerrapporten-1972-7"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor med elektronisk fartsstyring",
+        "da": "Indbygget motor med elektronisk hastighedsstyring",
+        "sv": "Inbyggd motor med elektronisk hastighetsstyrning",
+        "en": "Built-in motor with electronic speed control",
+        "de": "Eingebauter Motor mit elektronischer Drehzahlregelung"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "1222 har friarm, 1221 har flat plate",
+        "da": "1222 har friarm, 1221 har flad plade",
+        "sv": "1222 har friarm, 1221 har plan bädd",
+        "en": "The 1222 has a free arm, the 1221 a flat bed",
+        "de": "Die 1222 hat einen Freiarm, die 1221 ein Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper på tvers",
+        "da": "Roterende griber på tværs",
+        "sv": "Roterande gripare på tvären",
+        "en": "Rotary hook, set crosswise",
+        "de": "Quer liegender Umlaufgreifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i spolekapsel",
+        "da": "Rund spole i spolekapsel",
+        "sv": "Rund spole i spolkapsel",
+        "en": "Round bobbin in a bobbin case",
+        "de": "Rundspule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130 R (130/705 H)",
+        "da": "130 R (130/705 H)",
+        "sv": "130 R (130/705 H)",
+        "en": "130 R (130/705 H)",
+        "de": "130 R (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Støpt lettmetall",
+        "da": "Støbt letmetal",
+        "sv": "Gjuten lättmetall",
+        "en": "Cast light metal",
+        "de": "Leichtmetallguss"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Laget for 110 V, 220 V eller begge. Sjekk merkeplaten.",
+        "da": "Lavet til 110 V, 220 V eller begge. Tjek mærkepladen.",
+        "sv": "Gjord för 110 V, 220 V eller båda. Kontrollera märkplåten.",
+        "en": "Made for 110 V, 220 V or both. Check the rating plate.",
+        "de": "Für 110 V, 220 V oder beides gebaut. Prüfe das Typenschild."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "pfaff-1222-service"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Maskinen som mater stoffet både ovenfra og nedenfra.",
+    "da": "Maskinen, der fører stoffet både ovenfra og nedefra.",
+    "sv": "Maskinen som matar tyget både uppifrån och nerifrån.",
+    "en": "The machine that feeds fabric from above and below.",
+    "de": "Die Maschine, die den Stoff von oben und unten transportiert."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "1222 kom i 1968. Den var den første fra Pfaff som matet stoffet både ovenfra og nedenfra.",
+          "da": "1222 kom i 1968. Den var den første fra Pfaff, der førte stoffet både ovenfra og nedefra.",
+          "sv": "1222 kom 1968. Den var den första från Pfaff som matade tyget både uppifrån och nerifrån.",
+          "en": "The 1222 arrived in 1968. It was Pfaff's first to feed the fabric from both above and below.",
+          "de": "Die 1222 kam 1968. Sie war die erste Pfaff, die den Stoff von oben und unten transportierte."
+        },
+        "kilder": [
+          "singer-pfaff-historie"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Matingen ovenfra kan slås av når du ikke trenger den.",
+          "da": "Transporten ovenfra kan slås fra, når du ikke har brug for den.",
+          "sv": "Matningen uppifrån kan stängas av när du inte behöver den.",
+          "en": "The upper feed can be switched off when you do not need it.",
+          "de": "Der Obertransport lässt sich ausschalten, wenn du ihn nicht brauchst."
+        },
+        "kilder": [
+          "pfaff-1222-service"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "1222 veier omtrent 10 kg. Den har fem nyttesting og fem pyntesting som kan kombineres.",
+          "da": "1222 vejer omkring 10 kg. Den har fem nyttesting og fem pyntesting, der kan kombineres.",
+          "sv": "1222 väger omkring 10 kg. Den har fem nyttostygn och fem dekorstygn som kan kombineras.",
+          "en": "The 1222 weighs about 10 kg. It has five utility and five decorative stitches that can be combined.",
+          "de": "Die 1222 wiegt etwa 10 kg. Sie hat fünf Nutz- und fünf Zierstiche, die sich kombinieren lassen."
+        },
+        "kilder": [
+          "pfaff-1222-service"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Forbrukerrådet testet to nye 1222 i 1972. De fikk beste karakter for å sy rett fram, både før og etter langtidsprøven. Prisen var 2390 kroner.",
+          "da": "Forbrukerrådet i Norge testede to nye 1222 i 1972. De fik bedste karakter for at sy lige, både før og efter langtidsprøven. Prisen var 2390 norske kroner.",
+          "sv": "Forbrukerrådet i Norge testade två nya 1222 år 1972. De fick högsta betyg för att sy rakt, både före och efter långtidsprovet. Priset var 2390 norska kronor.",
+          "en": "The Norwegian Consumer Council tested two new 1222s in 1972. They got the top grade for sewing in a straight line, both before and after the long-term test. The price was 2,390 Norwegian kroner.",
+          "de": "Der norwegische Verbraucherrat prüfte 1972 zwei neue 1222. Für den Geradeauslauf gab es vor und nach dem Dauertest die Bestnote. Der Preis betrug 2390 norwegische Kronen."
+        },
+        "kilder": [
+          "forbrukerrapporten-1972-7"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Nålen hadde mest kraft av de fem maskinene i testen, 7,5 til 7,7 kp. Det sier noe om hvor godt maskinen syr i tykt og tett stoff.",
+          "da": "Nålen havde mest kraft af de fem maskiner i testen, 7,5 til 7,7 kp. Det siger noget om, hvor godt maskinen syr i tykt og tæt stof.",
+          "sv": "Nålen hade mest kraft av de fem maskinerna i testet, 7,5 till 7,7 kp. Det säger något om hur bra maskinen syr i tjockt och tätt tyg.",
+          "en": "Its needle had the most force of the five machines in the test, 7.5 to 7.7 kp. That says something about how well it sews thick, dense fabric.",
+          "de": "Die Nadel hatte von den fünf Maschinen im Test die größte Kraft, 7,5 bis 7,7 kp. Das sagt etwas darüber, wie gut sie dicken, festen Stoff näht."
+        },
+        "kilder": [
+          "forbrukerrapporten-1972-7"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "I testen sydde den 41 mønstersømmer, og sju av dem var nyttesømmer. Alle mønsterkammene var innebygd. Den kunne også sy sakte, ned til 60 sting i minuttet.",
+          "da": "I testen syede den 41 mønstersømme, og syv af dem var nyttesømme. Alle mønsterkammene var indbygget. Den kunne også sy langsomt, ned til 60 sting i minuttet.",
+          "sv": "I testet sydde den 41 mönstersömmar, och sju av dem var nyttosömmar. Alla mönsterkammar var inbyggda. Den kunde också sy långsamt, ner till 60 stygn i minuten.",
+          "en": "In the test it sewed 41 pattern stitches, seven of them utility stitches. All the pattern cams were built in. It could also sew slowly, down to 60 stitches a minute.",
+          "de": "Im Test nähte sie 41 Musterstiche, davon sieben Nutzstiche. Alle Musterkurven waren eingebaut. Sie konnte auch langsam nähen, bis hinunter zu 60 Stichen pro Minute."
+        },
+        "kilder": [
+          "forbrukerrapporten-1972-7"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Knapphullene fikk karakteren god, lavere enn på Elna, Husqvarna og Singer. Maskinen har innebygd nåltræder. Dette er en test fra 1972 av nye maskiner, to av hvert merke. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene.",
+          "da": "Knaphullerne fik karakteren god, lavere end på Elna, Husqvarna og Singer. Maskinen har indbygget nåletråder. Dette er en test fra 1972 af nye maskiner, to af hvert mærke. En brugt maskine i dag kan være anderledes. Bladet advarer mod at lægge karaktererne sammen.",
+          "sv": "Knapphålen fick betyget bra, lägre än på Elna, Husqvarna och Singer. Maskinen har inbyggd nålträdare. Det här är ett test från 1972 av nya maskiner, två av varje märke. En begagnad maskin i dag kan vara annorlunda. Tidningen varnar för att lägga ihop betygen.",
+          "en": "Its buttonholes were graded good, lower than on the Elna, Husqvarna and Singer. The machine has a built-in needle threader. This is a 1972 test of new machines, two of each brand. A used machine today may be different. The magazine warns against adding up the grades.",
+          "de": "Die Knopflöcher bekamen die Note gut, schlechter als bei Elna, Husqvarna und Singer. Die Maschine hat einen eingebauten Nadeleinfädler. Dies ist ein Test neuer Maschinen von 1972, zwei je Marke. Eine gebrauchte Maschine kann heute anders sein. Die Zeitschrift warnt davor, die Noten zusammenzuzählen."
+        },
+        "kilder": [
+          "forbrukerrapporten-1972-7"
+        ]
+      }
+    ]
+  }
+}

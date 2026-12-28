@@ -1,0 +1,192 @@
+{
+  "id": "morse-4400",
+  "merke": "Toyota",
+  "modell": "Morse 4400 «Fotomatic IV»",
+  "klasse": "Morse 4400 «Fotomatic IV»",
+  "undermerker": [
+    "Morse"
+  ],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Nagoya",
+      "region": "",
+      "land": "Japan",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "morse-4300"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4400-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Nagoya, Japan",
+        "da": "Nagoya, Japan",
+        "sv": "Nagoya, Japan",
+        "en": "Nagoya, Japan",
+        "de": "Nagoya, Japan"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4400-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight stitch, zigzag and decorative stitches",
+        "de": "Geradstich, Zickzack und Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4400-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Løst spolehus med rund spole",
+        "da": "Løst spolehus med rund spole",
+        "sv": "Löst spolhus med rund spole",
+        "en": "Removable bobbin case with a round bobbin",
+        "de": "Lose Spulenkapsel mit Rundspule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4400-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1, samme mål som 130/705 H",
+        "da": "15x1, samme mål som 130/705 H",
+        "sv": "15x1, samma mått som 130/705 H",
+        "en": "15x1, same size as 130/705 H",
+        "de": "15x1, gleiche Maße wie 130/705 H"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4400-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagud, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4400-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor. Hvor den sitter, er ikke bekreftet.",
+        "da": "Elektrisk motor. Hvor den sidder, er ikke bekræftet.",
+        "sv": "Elektrisk motor. Var den sitter är inte bekräftat.",
+        "en": "Electric motor. Where it sits is not confirmed.",
+        "de": "Elektromotor. Wo er sitzt, ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "morse-4400-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Etterfølgeren til Morse 4300, med innebygde mønstre.",
+    "da": "Efterfølgeren til Morse 4300, med indbyggede mønstre.",
+    "sv": "Efterföljaren till Morse 4300, med inbyggda mönster.",
+    "en": "Successor to the Morse 4300, with built-in patterns.",
+    "de": "Nachfolgerin der Morse 4300 mit eingebauten Mustern."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Fotomatic IV ble laget på Toyotas fabrikk i Nagoya og solgt i USA av Morse. Firmaet begynte å utvikle zigzagmaskiner i 1948.",
+          "da": "Fotomatic IV blev lavet på Toyotas fabrik i Nagoya og solgt i USA af Morse. Firmaet begyndte at udvikle zigzagmaskiner i 1948.",
+          "sv": "Fotomatic IV tillverkades på Toyotas fabrik i Nagoya och såldes i USA av Morse. Företaget började utveckla sicksackmaskiner 1948.",
+          "en": "The Fotomatic IV was made at Toyota's factory in Nagoya and sold in the USA by Morse. The company began developing zigzag machines in 1948.",
+          "de": "Die Fotomatic IV wurde im Toyota-Werk in Nagoya gebaut und in den USA von Morse verkauft. Die Firma begann 1948, Zickzackmaschinen zu entwickeln."
+        },
+        "kilder": [
+          "morse-4400-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Ni mønsterskiver er bygd inn. Du velger med en spak, og den siste skiven syr blindsøm.",
+          "da": "Ni mønsterskiver er bygget ind. Du vælger med et greb, og den sidste skive syr blindsøm.",
+          "sv": "Nio mönsterskivor är inbyggda. Du väljer med en spak, och den sista skivan syr blindsöm.",
+          "en": "Nine pattern discs are built in. You choose with a lever, and the last disc sews a blind hem.",
+          "de": "Neun Musterscheiben sind eingebaut. Du wählst mit einem Hebel, die letzte Scheibe näht den Blindstich."
+        },
+        "kilder": [
+          "morse-4400-manual"
+        ]
+      }
+    ]
+  }
+}

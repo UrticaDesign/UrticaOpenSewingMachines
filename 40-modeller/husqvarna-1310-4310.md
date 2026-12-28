@@ -28,9 +28,9 @@ sources:
     tittel: "Husqvarna 1310, 3310 og 4310, bruksanvisning"
     url: "https://archive.org/details/husquarna-1310-3310-4310-en"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Nål 705 med flat side vendt bort fra deg, løst spolehus og gir. Spenningen står på et skilt bak på motoren. Mønstersøm med mønsterskala."
@@ -62,6 +62,11 @@ Tre søstermodeller med flat plate: 1310, 3310 Combina og 4310 Practica.
 ## Historien
 
 De tre modellene ble laget fra 1967 til 1972. 3310 het Combina, og 4310 het Practica. Numrene ble brukt om igjen på senere maskiner. (503)
+
+
+## Dette er spesielt
+
+Giret lar deg sy sakte, for eksempel gjennom tykt stoff og når du lager knapphull. (142)
 
 
 ## Opplysninger

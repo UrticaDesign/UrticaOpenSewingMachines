@@ -1,0 +1,81 @@
+---
+id: "bernina-532"
+merke: "Bernina"
+modell: "532"
+klasse: "532"
+aar_fra: null
+aar_til: null
+dato_presisjon: "ukjent"
+stingtype: ["rettsom", "zigzag"]
+drivverk: ["integrert_motor"]
+betjening: ["knespak", "fotpedal"]
+gripertype: ""
+spolesystem: ""
+naalesystem: "130/705 H"
+belegg:
+  aar: "kildebelagt_utkast"
+  sted: "kildebelagt_utkast"
+  sting: "kildebelagt_utkast"
+  drivverk: "kildebelagt_utkast"
+  betjening: "kildebelagt_utkast"
+  arm: "kildebelagt_utkast"
+  spole: "kildebelagt_utkast"
+  naal: "kildebelagt_utkast"
+  naalretning: "kildebelagt_utkast"
+  spenning: "trenger_kilde"
+sources:
+  - nr: 163
+    id: "bernina-530-532-manual"
+    tittel: "Bernina Record 530-2 og 532-2, bruksanvisning"
+    url: "https://archive.org/details/manualsbase-id-47316"
+    ressurstype: "user_manual"
+    status: "approved"
+    lenkestatus: "virker"
+    kontrollert_dato: "2026-12-28"
+    sosial_kilde: false
+    rettigheter: "ukjent"
+    hva_kilden_skrev: "Nål 705 med flat side bakover. Motoren er bygd inn bak, med knespak eller pedal. Transportøren kan senkes. 530 har pyntesting, 532 har zigzagsøm."
+---
+
+# Bernina 532
+
+Enklere søster av 530, uten pyntesting.
+
+## Stoppregel for strøm
+
+1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
+2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
+4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
+5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+532 er søstermodellen til 530. De to deler bruksanvisning. (163)
+
+
+## Dette er spesielt
+
+Den har zigzagsøm og knapphull, men ikke automatikk for pyntesting. (163)
+
+
+## Opplysninger
+
+- **Produsert:** Årstallet er ikke bekreftet (163)
+- **Laget i:** Steckborn, Sveits (163)
+- **Sting:** Rettsøm, zigzagsøm og knapphull (163)
+- **Drivverk:** Innebygd motor bak (163)
+- **Betjening:** Knespak eller pedal, etter utgave (163)
+- **Arm:** Friarm (163)
+- **Spole:** Rund spole i spolekapsel (163)
+- **Nål:** 130/705 H (15x1) (163)
+- **Slik vender nålen:** Flat side bak, lang rille mot deg (163)
+- **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
+
+## Beslektede maskiner
+
+- [[bernina-530]]
+
+## Ansvar
+
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

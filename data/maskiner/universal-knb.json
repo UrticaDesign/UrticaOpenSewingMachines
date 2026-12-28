@@ -1,0 +1,187 @@
+{
+  "id": "universal-knb",
+  "merke": "Universal",
+  "modell": "KNB",
+  "klasse": "KNB",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "",
+      "region": "",
+      "land": "Japan",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "wards-urr-260"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "universal-knb-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Fabrikken er ikke bekreftet. Maskinen er laget i Japan.",
+        "da": "Fabrikken er ikke bekræftet. Maskinen er lavet i Japan.",
+        "sv": "Fabriken är inte bekräftad. Maskinen är tillverkad i Japan.",
+        "en": "The factory is not confirmed. The machine was made in Japan.",
+        "de": "Das Werk ist nicht bestätigt. Die Maschine wurde in Japan gebaut."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "universal-knb-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "universal-knb-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Løst spolehus med rund spole",
+        "da": "Løst spolehus med rund spole",
+        "sv": "Löst spolhus med rund spole",
+        "en": "Removable bobbin case with a round bobbin",
+        "de": "Lose Spulenkapsel mit Rundspule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "universal-knb-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right",
+        "de": "Flache Seite nach rechts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "universal-knb-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor. Hvor den sitter, er ikke bekreftet.",
+        "da": "Elektrisk motor. Hvor den sidder, er ikke bekræftet.",
+        "sv": "Elektrisk motor. Var den sitter är inte bekräftat.",
+        "en": "Electric motor. Where it sits is not confirmed.",
+        "de": "Elektromotor. Wo er sitzt, ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "universal-knb-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Japansk zigzagmaskin med automatisk knapphull, solgt under mange navn.",
+    "da": "Japansk zigzagmaskine med automatisk knaphul, solgt under mange navne.",
+    "sv": "Japansk sicksackmaskin med automatiskt knapphål, såld under många namn.",
+    "en": "Japanese zigzag machine with automatic buttonhole, sold under many names.",
+    "de": "Japanische Zickzackmaschine mit automatischem Knopfloch, unter vielen Namen verkauft."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Universal er bare navnet som står på maskinen. Like maskiner ble solgt under mange andre navn.",
+          "da": "Universal er kun det navn, der står på maskinen. Ens maskiner blev solgt under mange andre navne.",
+          "sv": "Universal är bara namnet som står på maskinen. Likadana maskiner såldes under många andra namn.",
+          "en": "Universal is only the name on the machine. Identical machines were sold under many other names.",
+          "de": "Universal ist nur der Name auf der Maschine. Gleiche Maschinen wurden unter vielen anderen Namen verkauft."
+        },
+        "kilder": [
+          "universal-knb-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "En egen bryter styrer knapphull og stopping. Du kan sy knapphullet i den lengden du vil.",
+          "da": "En særlig skive styrer knaphuller og stopning. Du kan sy knaphullet i den længde, du vil.",
+          "sv": "Ett eget vred styr knapphål och stoppning. Du kan sy knapphålet i den längd du vill.",
+          "en": "A separate dial controls buttonholes and darning. You can make the buttonhole any length you like.",
+          "de": "Ein eigenes Rad steuert Knopflöcher und Stopfen. Das Knopfloch kann beliebig lang werden."
+        },
+        "kilder": [
+          "universal-knb-manual"
+        ]
+      }
+    ]
+  }
+}

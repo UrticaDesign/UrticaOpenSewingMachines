@@ -7,11 +7,11 @@
 <path d="M120 258H204V262H116Z" fill="#d3d8d6"/>
 <path d="M388 236H502Q516 236 516 250V328H388Z" fill="#4d7a62"/>
 <rect x="484" y="116" width="18" height="24" fill="#646b6a"/>
-<rect x="498" y="82" width="24" height="92" rx="10.1" fill="#262c2b"/>
-<rect x="515" y="91.2" width="7" height="73.6" rx="3.5" fill="#d3d8d6"/>
-<path d="M134 122Q134 84 172 84H464Q502 84 502 122V328H392V212Q392 160 340 160H238Q222 160 214 174L196 214Q191 222 181 222H149Q137 222 136 210Z" fill="#4d7a62"/>
-<path d="M135 104V122Q135 85 172 85H464Q501 85 501 122V104Z" fill="#7ba38c"/>
-<path d="M240 157H340Q395 157 395 212V324" fill="none" stroke="#36594a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="498" y="68.2" width="32.4" height="119.6" rx="13.6" fill="#262c2b"/>
+<rect x="523.4" y="80.2" width="7" height="95.7" rx="3.5" fill="#d3d8d6"/>
+<path d="M124 135.3Q124 84 175.3 84H450.7Q502 84 502 135.3V328H392V222.4Q392 160 329.6 160H242Q226 160 218 174L200 223Q195 231 185 231H140.5Q128.5 231 127.5 219Z" fill="#4d7a62"/>
+<path d="M125 110V135.3Q125 85 175.3 85H450.7Q501 85 501 135.3V110Z" fill="#7ba38c"/>
+<path d="M244 157H329.6Q395 157 395 222.4V324" fill="none" stroke="#36594a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M138.0 112H176" fill="none" stroke="#7ba38c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M138.6 123H175" fill="none" stroke="#7ba38c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M139.2 134H174" fill="none" stroke="#7ba38c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -25,17 +25,17 @@
 <circle cx="214" cy="168" r="9" fill="#aab1af"/>
 <circle cx="396" cy="148" r="17" fill="#22282a"/>
 <path d="M396 136V160" fill="none" stroke="#d3d8d6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="436" y="116" width="38" height="122" rx="6" fill="#7ba38c"/>
-<circle cx="455" cy="142" r="16" fill="#22282a"/>
-<circle cx="455" cy="142" r="8" fill="#aab1af"/>
-<rect x="446" y="176" width="18" height="40" rx="6" fill="#22282a"/>
-<path d="M455 182V208" fill="none" stroke="#d3d8d6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="455" cy="228" r="6" fill="#aab1af"/>
+<rect x="429.8" y="101.4" width="47.1" height="151.3" rx="7.4" fill="#7ba38c"/>
+<circle cx="453.3" cy="133.6" r="19.8" fill="#22282a"/>
+<circle cx="453.3" cy="133.6" r="9.9" fill="#aab1af"/>
+<rect x="442.2" y="175.8" width="22.3" height="49.6" rx="7.4" fill="#22282a"/>
+<path d="M453.3 183.2L453.3 215.4" fill="none" stroke="#d3d8d6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="453.3" cy="240.2" r="7.4" fill="#aab1af"/>
 <circle cx="330" cy="290" r="4" fill="#d3d8d6"/>
 <circle cx="448" cy="296" r="7" fill="#c8a14a"/>
-<rect x="159" y="222" width="10" height="16.2" rx="2" fill="#aab1af"/>
-<rect x="162.5" y="236.4" width="3" height="19.6" fill="#646b6a"/>
-<rect x="172" y="222" width="5" height="22" fill="#aab1af"/>
+<rect x="159" y="231" width="10" height="12.2" rx="2" fill="#aab1af"/>
+<rect x="162.5" y="241.8" width="3" height="14.2" fill="#646b6a"/>
+<rect x="172" y="231" width="5" height="13" fill="#aab1af"/>
 <path d="M164 244H188V251H156Z" fill="#646b6a"/>
 <text x="298" y="145.1" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-weight="700" font-size="42" fill="#f2f6ef">19E</text>
 </svg>

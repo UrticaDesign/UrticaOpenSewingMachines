@@ -28,9 +28,9 @@ sources:
     tittel: "Husqvarna 33-10, bruksanvisning"
     url: "https://archive.org/details/husqvarna-33-10-user-manual-en"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "For konfeksjonsfabrikker. Rettsøm og zigzagsøm opptil 4,5 mm, tråkke, løst spolehus og nål 16x231 (1738) med rund kolbe og lang rille framover."
@@ -73,6 +73,11 @@ Zigzagmaskin for klesfabrikker.
 ## Historien
 
 Husqvarna 33 regnes som den første zigzagmaskinen fra Husqvarna. Den ble laget for industrien fra 1939 til 1965. (503)
+
+
+## Dette er spesielt
+
+Den er laget for klesfabrikker, og kan bygges om til å sy med to nåler. (134)
 
 
 ## Opplysninger

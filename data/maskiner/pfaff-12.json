@@ -1,0 +1,199 @@
+{
+  "id": "pfaff-12",
+  "merke": "Pfaff",
+  "modell": "12",
+  "klasse": "12",
+  "undermerker": [],
+  "aar_fra": 1916,
+  "aar_til": null,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Kaiserslautern",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "pfaff-11"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "svingskyttel",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Omtrent 1916",
+        "da": "Omkring 1916",
+        "sv": "Omkring 1916",
+        "en": "About 1916",
+        "de": "Etwa 1916"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Kaiserslautern, Tyskland",
+        "da": "Kaiserslautern, Tyskland",
+        "sv": "Kaiserslautern, Tyskland",
+        "en": "Kaiserslautern, Germany",
+        "de": "Kaiserslautern, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkkemaskin",
+        "da": "Trædemaskine",
+        "sv": "Trampmaskin",
+        "en": "Treadle",
+        "de": "Tretmaschine"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Buet skyttel",
+        "da": "Buet skytte",
+        "sv": "Böjd skyttel",
+        "en": "Curved shuttle",
+        "de": "Bogenschiffchen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Lang spole i skyttel",
+        "da": "Lang spole i skytte",
+        "sv": "Lång spole i skyttel",
+        "en": "Long bobbin in a shuttle",
+        "de": "Langspule im Schiffchen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Tråkkemaskin med buet skyttel, i slekt med 11.",
+    "da": "Trædemaskine med buet skytte, i slægt med 11.",
+    "sv": "Trampmaskin med böjd skyttel, släkt med 11.",
+    "en": "Treadle machine with a curved shuttle, related to the 11.",
+    "de": "Tretmaschine mit Bogenschiffchen, verwandt mit der 11."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "12 er fra omtrent 1916, midt under første verdenskrig.",
+          "da": "12 er fra omkring 1916, midt under første verdenskrig.",
+          "sv": "12 är från omkring 1916, mitt under första världskriget.",
+          "en": "The 12 is from about 1916, in the middle of the First World War.",
+          "de": "Die 12 stammt von etwa 1916, mitten im Ersten Weltkrieg."
+        },
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Skyttelen svinger i en bue, akkurat som på Pfaff 11.",
+          "da": "Skytten svinger i en bue, ligesom på Pfaff 11.",
+          "sv": "Skytteln svänger i en båge, precis som på Pfaff 11.",
+          "en": "The shuttle swings in an arc, just as on the Pfaff 11.",
+          "de": "Das Schiffchen schwingt im Bogen, genau wie bei der Pfaff 11."
+        },
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      }
+    ]
+  }
+}

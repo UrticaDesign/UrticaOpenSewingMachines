@@ -1,0 +1,659 @@
+{
+ "tittel": {
+  "no": "Sømmer",
+  "da": "Sømme",
+  "sv": "Sömmar",
+  "en": "Stitches and seams",
+  "de": "Stiche und Nähte"
+ },
+ "ingress": {
+  "no": "De vanligste sømmene, hva de brukes til, og hvilke maskiner som kan sy dem. Tegningene er forenklet.",
+  "da": "De mest almindelige sømme, hvad de bruges til, og hvilke maskiner der kan sy dem. Tegningerne er forenklede.",
+  "sv": "De vanligaste sömmarna, vad de används till och vilka maskiner som kan sy dem. Teckningarna är förenklade.",
+  "en": "The most common stitches and seams, what they are for and which machines can sew them. The drawings are simplified.",
+  "de": "Die gebräuchlichsten Stiche und Nähte, wofür sie dienen und welche Maschinen sie nähen können. Die Zeichnungen sind vereinfacht."
+ },
+ "grupper": [
+  {
+   "id": "sting",
+   "tittel": {
+    "no": "Sting og maskinsømmer",
+    "da": "Sting og maskinsømme",
+    "sv": "Stygn och maskinsömmar",
+    "en": "Machine stitches",
+    "de": "Maschinenstiche"
+   },
+   "forklaring": {
+    "no": "Tegnet ovenfra. Tråden er rød.",
+    "da": "Tegnet oppefra. Tråden er rød.",
+    "sv": "Tecknat uppifrån. Tråden är röd.",
+    "en": "Drawn from above. The thread is red.",
+    "de": "Von oben gezeichnet. Der Faden ist rot."
+   },
+   "sommer": [
+    {
+     "id": "rettsom",
+     "navn": {
+      "no": "Rettsøm",
+      "da": "Ligesøm",
+      "sv": "Raksöm",
+      "en": "Straight stitch",
+      "de": "Geradstich"
+     },
+     "tekst": {
+      "no": "Sømmen du bruker mest. Den holder sammen vevd stoff. Korte sting er sterke, lange sting er lette å ta opp.",
+      "da": "Den søm, du bruger mest. Den holder vævet stof sammen. Korte sting er stærke, lange sting er lette at pille op.",
+      "sv": "Sömmen du använder mest. Den håller ihop vävt tyg. Korta stygn är starka, långa stygn är lätta att sprätta upp.",
+      "en": "The stitch you will use most. It joins woven fabric. Short stitches are strong, long ones are easy to unpick.",
+      "de": "Der Stich, den du am häufigsten brauchst. Er verbindet gewebten Stoff. Kurze Stiche sind fest, lange lassen sich leicht auftrennen."
+     },
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 80\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"80\" fill=\"#d6e8f7\"/><path d=\"M10 40H240\" stroke=\"#b3201b\" stroke-width=\"3\" stroke-dasharray=\"19 9\"/></svg>",
+     "lenker": [
+      {
+       "side": "virker",
+       "id": "sting"
+      }
+     ]
+    },
+    {
+     "id": "zigzag",
+     "navn": {
+      "no": "Zigzagsøm",
+      "da": "Zigzagsøm",
+      "sv": "Sicksacksöm",
+      "en": "Zigzag stitch",
+      "de": "Zickzackstich"
+     },
+     "tekst": {
+      "no": "Nålen går fra side til side. Sømmen kan strekke seg, så den passer til trikot. Den brukes også til kanter, blonder og applikasjon.",
+      "da": "Nålen går fra side til side. Sømmen kan strække sig, så den passer til trikot. Den bruges også til kanter, blonder og applikation.",
+      "sv": "Nålen går från sida till sida. Sömmen kan töjas, så den passar till trikå. Den används också till kanter, spets och applikation.",
+      "en": "The needle moves from side to side. The seam can stretch, so it suits knits. It is also used for edges, lace and appliqué.",
+      "de": "Die Nadel geht von Seite zu Seite. Die Naht ist dehnbar und eignet sich für Trikot. Sie dient auch für Kanten, Spitze und Applikationen."
+     },
+     "maskiner": {
+      "stingtype": "zigzag"
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "bernina-730-manual"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 80\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"80\" fill=\"#d6e8f7\"/><path d=\"M12 60L31 20L50 60L69 20L88 60L107 20L126 60L145 20L164 60L183 20L202 60L221 20L240 60\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": [
+      {
+       "side": "virker",
+       "id": "sting"
+      },
+      {
+       "side": "ordliste",
+       "id": "zigzag"
+      }
+     ]
+    },
+    {
+     "id": "flersteg",
+     "navn": {
+      "no": "Flerstegs zigzag",
+      "da": "Flertrins zigzag",
+      "sv": "Flerstegs sicksack",
+      "en": "Multi-step zigzag",
+      "de": "Mehrfach-Zickzack"
+     },
+     "tekst": {
+      "no": "Hver strek i zigzagen består av flere små sting. God til lapping og stopping, særlig i elastisk stoff.",
+      "da": "Hver streg i zigzaggen består af flere små sting. God til lapning og stopning, især i elastisk stof.",
+      "sv": "Varje streck i sicksacken består av flera små stygn. Bra till lagning och stoppning, särskilt i elastiskt tyg.",
+      "en": "Each leg of the zigzag is made of several small stitches. Good for patching and darning, especially in stretch fabric.",
+      "de": "Jeder Schenkel des Zickzacks besteht aus mehreren kleinen Stichen. Gut zum Flicken und Stopfen, besonders bei dehnbarem Stoff."
+     },
+     "maskiner": {
+      "ider": [
+       "husqvarna-automatic-21",
+       "elna-supermatic",
+       "pfaff-1222"
+      ]
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "singer-650-670-manual-sv"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 80\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"80\" fill=\"#d6e8f7\"/><path d=\"M15.5 60L24.8 49\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M27.8 45L37.1 34\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M40.1 30L49.4 19\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M52.5 20L61.8 31\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M64.8 35L74.1 46\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M77.1 50L86.4 61\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M89.5 60L98.8 49\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M101.8 45L111.1 34\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M114.1 30L123.4 19\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M126.5 20L135.8 31\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M138.8 35L148.1 46\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M151.1 50L160.4 61\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M163.5 60L172.8 49\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M175.8 45L185.1 34\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M188.1 30L197.4 19\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M200.5 20L209.8 31\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M212.8 35L222.1 46\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M225.1 50L234.4 61\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": [
+      {
+       "side": "sytips",
+       "id": "sparetips"
+      }
+     ]
+    },
+    {
+     "id": "overkast",
+     "navn": {
+      "no": "Overkasting",
+      "da": "Kastning med zigzag",
+      "sv": "Överkastning",
+      "en": "Overcasting",
+      "de": "Versäubern"
+     },
+     "tekst": {
+      "no": "Zigzag over stoffkanten, så den ikke rakner. Nålen skal gå ned like utenfor kanten på den ene siden.",
+      "da": "Zigzag over stofkanten, så den ikke trævler. Nålen skal gå ned lige uden for kanten på den ene side.",
+      "sv": "Sicksack över tygkanten så att den inte repar upp sig. Nålen ska gå ner precis utanför kanten på ena sidan.",
+      "en": "Zigzag over the fabric edge to stop it fraying. On one side the needle should go down just outside the edge.",
+      "de": "Zickzack über die Stoffkante, damit sie nicht ausfranst. Auf einer Seite sticht die Nadel knapp neben der Kante ein."
+     },
+     "maskiner": {
+      "stingtype": "zigzag"
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 80\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"58\" fill=\"#d6e8f7\"/><path d=\"M0 58H250\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M10 28L24 64L38 28L52 64L66 28L80 64L94 28L108 64L122 28L136 64L150 28L164 64L178 28L192 64L206 28L220 64L234 28\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": []
+    },
+    {
+     "id": "overlock",
+     "navn": {
+      "no": "Overlocksøm",
+      "da": "Overlocksøm",
+      "sv": "Overlocksöm",
+      "en": "Overlock-type stitch",
+      "de": "Overlockstich"
+     },
+     "tekst": {
+      "no": "Syr sammen og kaster over kanten i samme omgang. Passer til strikk og strekkstoff. Singer 650 og 670 fra 1967 hadde den.",
+      "da": "Syr sammen og kaster over kanten i samme omgang. Passer til strik og strækstof. Singer 650 og 670 fra 1967 havde den.",
+      "sv": "Syr ihop och kastar över kanten på en gång. Passar till stickat och stretchtyg. Singer 650 och 670 från 1967 hade den.",
+      "en": "Joins the fabric and finishes the edge in one go. Suits knits and stretch fabric. The Singer 650 and 670 from 1967 had it.",
+      "de": "Näht zusammen und versäubert die Kante in einem Gang. Geeignet für Strick und Stretch. Die Singer 650 und 670 von 1967 hatte ihn."
+     },
+     "maskiner": {
+      "ider": [
+       "elna-supermatic",
+       "pfaff-1222"
+      ]
+     },
+     "kilder": [
+      "singer-650-670-manual-sv"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 80\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"58\" fill=\"#d6e8f7\"/><path d=\"M0 58H250\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M8 58L21 26H34L21 58H34L47 26H60L47 58H60L73 26H86L73 58H86L99 26H112L99 58H112L125 26H138L125 58H138L151 26H164L151 58H164L177 26H190L177 58H190L203 26H216L203 58H216L229 26H242L229 58H242\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": []
+    },
+    {
+     "id": "blindsom",
+     "navn": {
+      "no": "Blindsøm",
+      "da": "Blindsøm",
+      "sv": "Blindsöm",
+      "en": "Blind stitch",
+      "de": "Blindstich"
+     },
+     "tekst": {
+      "no": "Legger opp en fall som nesten ikke synes på retten. Nålen syr i fallkanten og tar bare et lite stikk i brettekanten innimellom.",
+      "da": "Lægger en kant op, så det næsten ikke ses på retsiden. Nålen syr i kanten og tager kun et lille stik i folden indimellem.",
+      "sv": "Lägger upp en fåll som nästan inte syns på rätsidan. Nålen syr i fållkanten och tar bara ett litet stick i vecket då och då.",
+      "en": "Makes a hem that hardly shows on the right side. The needle sews along the hem edge and only catches the fold now and then.",
+      "de": "Ergibt einen Saum, der rechts kaum zu sehen ist. Die Nadel näht auf der Saumkante und sticht nur ab und zu in den Umbruch."
+     },
+     "maskiner": {
+      "ider": [
+       "singer-401",
+       "husqvarna-automatic-21",
+       "elna-supermatic",
+       "pfaff-1222"
+      ]
+     },
+     "kilder": [
+      "singer-401-manual",
+      "husqvarna-21e-manual-no"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 80\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"80\" fill=\"#d6e8f7\"/><path d=\"M0 36H250\" stroke=\"#2c6fad\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><path d=\"M8 52H42L54 22L66 52H100L112 22L124 52H158L170 22L182 52H216L228 22L240 52\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": []
+    },
+    {
+     "id": "tettsom",
+     "navn": {
+      "no": "Tettsøm",
+      "da": "Tætsøm",
+      "sv": "Plattsöm",
+      "en": "Satin stitch",
+      "de": "Satinstich"
+     },
+     "tekst": {
+      "no": "Zigzag med sting tett i tett, så stoffet dekkes helt. Brukes til applikasjon og monogram. Legg silkepapir under mykt stoff, så det ikke rynker seg.",
+      "da": "Zigzag med sting tæt ved hinanden, så stoffet dækkes helt. Bruges til applikation og monogrammer. Læg silkepapir under blødt stof, så det ikke rynker.",
+      "sv": "Sicksack med stygn tätt intill varandra så att tyget täcks helt. Används till applikation och monogram. Lägg silkespapper under mjukt tyg så att det inte rynkar sig.",
+      "en": "Zigzag with the stitches packed close, covering the fabric completely. Used for appliqué and monograms. Put tissue paper under soft fabric to stop it puckering.",
+      "de": "Zickzack mit dicht liegenden Stichen, die den Stoff ganz bedecken. Für Applikationen und Monogramme. Lege bei weichem Stoff Seidenpapier unter, damit er sich nicht kräuselt."
+     },
+     "maskiner": {
+      "stingtype": "zigzag"
+     },
+     "kilder": [
+      "singer-650-670-manual-sv"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 80\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"80\" fill=\"#d6e8f7\"/><path d=\"M12 26L15.5 54L19 26L22.5 54L26 26L29.5 54L33 26L36.5 54L40 26L43.5 54L47 26L50.5 54L54 26L57.5 54L61 26L64.5 54L68 26L71.5 54L75 26L78.5 54L82 26L85.5 54L89 26L92.5 54L96 26L99.5 54L103 26L106.5 54L110 26L113.5 54L117 26L120.5 54L124 26L127.5 54L131 26L134.5 54L138 26L141.5 54L145 26L148.5 54L152 26L155.5 54L159 26L162.5 54L166 26L169.5 54L173 26L176.5 54L180 26L183.5 54L187 26L190.5 54L194 26L197.5 54L201 26L204.5 54L208 26L211.5 54L215 26L218.5 54L222 26L225.5 54L229 26L232.5 54L236 26\" stroke=\"#b3201b\" stroke-width=\"2.4\"/></svg>",
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "applikasjon"
+      }
+     ]
+    },
+    {
+     "id": "knapphull",
+     "navn": {
+      "no": "Knapphullsøm",
+      "da": "Knaphulssøm",
+      "sv": "Knapphålssöm",
+      "en": "Buttonhole stitch",
+      "de": "Knopflochstich"
+     },
+     "tekst": {
+      "no": "To smale rader med tettsøm og en bred stolpe i hver ende. Hullet klippes opp til slutt. Sy alltid et prøveknapphull først.",
+      "da": "To smalle rækker med tætsøm og en bred stolpe i hver ende. Hullet klippes op til sidst. Sy altid et prøveknaphul først.",
+      "sv": "Två smala rader med plattsöm och en bred träns i varje ände. Hålet klipps upp sist. Sy alltid ett provknapphål först.",
+      "en": "Two narrow rows of satin stitch with a wide bar at each end. The hole is cut last. Always sew a test buttonhole first.",
+      "de": "Zwei schmale Reihen Satinstich mit einem breiten Riegel an jedem Ende. Das Loch wird zuletzt aufgeschnitten. Nähe immer zuerst ein Probeknopfloch."
+     },
+     "maskiner": {
+      "stingtype": "zigzag"
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "singer-650-670-manual-sv"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 110\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"110\" fill=\"#d6e8f7\"/><path d=\"M52 30L55.5 46L59 30L62.5 46L66 30L69.5 46L73 30L76.5 46L80 30L83.5 46L87 30L90.5 46L94 30L97.5 46L101 30L104.5 46L108 30L111.5 46L115 30L118.5 46L122 30L125.5 46L129 30L132.5 46L136 30L139.5 46L143 30L146.5 46L150 30L153.5 46L157 30L160.5 46L164 30L167.5 46L171 30L174.5 46L178 30L181.5 46L185 30L188.5 46L192 30L195.5 46\" stroke=\"#b3201b\" stroke-width=\"2\"/><path d=\"M52 64L55.5 80L59 64L62.5 80L66 64L69.5 80L73 64L76.5 80L80 64L83.5 80L87 64L90.5 80L94 64L97.5 80L101 64L104.5 80L108 64L111.5 80L115 64L118.5 80L122 64L125.5 80L129 64L132.5 80L136 64L139.5 80L143 64L146.5 80L150 64L153.5 80L157 64L160.5 80L164 64L167.5 80L171 64L174.5 80L178 64L181.5 80L185 64L188.5 80L192 64L195.5 80\" stroke=\"#b3201b\" stroke-width=\"2\"/><path d=\"M46 30V80M42 30V80M204 30V80M208 30V80\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M54 55H196\" stroke=\"#10263b\" stroke-width=\"2.5\"/></svg>",
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "knapphullsapparat"
+      }
+     ]
+    },
+    {
+     "id": "monstersom",
+     "navn": {
+      "no": "Mønstersøm",
+      "da": "Mønstersøm",
+      "sv": "Mönstersöm",
+      "en": "Decorative stitch",
+      "de": "Zierstich"
+     },
+     "tekst": {
+      "no": "Pyntesømmer som maskinen lager selv med innebygde eller løse kammer og skiver. Broder- eller stoppegarn gir ofte penest resultat.",
+      "da": "Pyntesømme, som maskinen selv laver med indbyggede eller løse kamme og skiver. Broderi- eller stoppegarn giver ofte det pæneste resultat.",
+      "sv": "Prydnadssömmar som maskinen gör själv med inbyggda eller lösa kammar och skivor. Broder- eller stoppgarn ger ofta snyggast resultat.",
+      "en": "Decorative stitches the machine makes by itself with built-in or loose cams and discs. Embroidery or darning thread often looks best.",
+      "de": "Zierstiche, die die Maschine mit eingebauten oder losen Nocken und Scheiben selbst näht. Stick- oder Stopfgarn sieht oft am schönsten aus."
+     },
+     "maskiner": {
+      "stingtype": "kam_monster"
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "elna-supermatic-manual"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 80\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"80\" fill=\"#d6e8f7\"/><path d=\"M10 58L20 22L30 58L40 22L50 58H86L96 22L106 58L116 22L126 58H162L172 22L182 58L192 22L202 58H240\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "monsterkammer"
+      }
+     ]
+    },
+    {
+     "id": "kjedesom",
+     "navn": {
+      "no": "Kjedesøm",
+      "da": "Kædesøm",
+      "sv": "Kedjesöm",
+      "en": "Chain stitch",
+      "de": "Kettenstich"
+     },
+     "tekst": {
+      "no": "Sys med én tråd som danner løkker på undersiden. Den er tøyelig og kan dras opp i ett rykk. Fin til tråkling og andre sømmer som skal bort igjen.",
+      "da": "Sys med én tråd, der danner løkker på undersiden. Den er elastisk og kan trækkes op i ét ryk. God til at ri med og til andre sømme, der skal væk igen.",
+      "sv": "Sys med en tråd som bildar öglor på undersidan. Den är töjbar och kan dras upp i ett ryck. Bra till tråckling och andra sömmar som ska bort igen.",
+      "en": "Sewn with one thread that forms loops underneath. It stretches and can be pulled out in one go. Good for basting and other temporary seams.",
+      "de": "Wird mit einem Faden genäht, der auf der Unterseite Schlingen bildet. Er ist dehnbar und lässt sich in einem Zug auftrennen. Gut zum Heften und für andere vorläufige Nähte."
+     },
+     "maskiner": {
+      "stingtype": "kjedesom"
+     },
+     "kilder": [
+      "singer-650-670-manual-sv"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 80\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"80\" fill=\"#d6e8f7\"/><ellipse cx=\"24\" cy=\"40\" rx=\"15\" ry=\"8\" stroke=\"#b3201b\" stroke-width=\"3\"/><ellipse cx=\"49\" cy=\"40\" rx=\"15\" ry=\"8\" stroke=\"#b3201b\" stroke-width=\"3\"/><ellipse cx=\"74\" cy=\"40\" rx=\"15\" ry=\"8\" stroke=\"#b3201b\" stroke-width=\"3\"/><ellipse cx=\"99\" cy=\"40\" rx=\"15\" ry=\"8\" stroke=\"#b3201b\" stroke-width=\"3\"/><ellipse cx=\"124\" cy=\"40\" rx=\"15\" ry=\"8\" stroke=\"#b3201b\" stroke-width=\"3\"/><ellipse cx=\"149\" cy=\"40\" rx=\"15\" ry=\"8\" stroke=\"#b3201b\" stroke-width=\"3\"/><ellipse cx=\"174\" cy=\"40\" rx=\"15\" ry=\"8\" stroke=\"#b3201b\" stroke-width=\"3\"/><ellipse cx=\"199\" cy=\"40\" rx=\"15\" ry=\"8\" stroke=\"#b3201b\" stroke-width=\"3\"/><ellipse cx=\"224\" cy=\"40\" rx=\"15\" ry=\"8\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": [
+      {
+       "side": "ordliste",
+       "id": "kjedesting"
+      }
+     ]
+    },
+    {
+     "id": "kamsiksak",
+     "navn": {
+      "no": "Kamsiksak",
+      "da": "Kamzigzag",
+      "sv": "Elastisk fållsöm",
+      "en": "Stretch blind hem",
+      "de": "Elastischer Blindstich"
+     },
+     "tekst": {
+      "no": "Små zigzagsting mellom de store stingene. Sømmen er mer elastisk enn vanlig blindsøm og passer til å falde stoff som strekker seg.",
+      "da": "Små zigzagsting mellem de store sting. Sømmen er mere elastisk end almindelig blindsøm og passer til at sømme stof, der strækker sig.",
+      "sv": "Små sicksackstygn mellan de stora stygnen. Sömmen är mer elastisk än vanlig blindsöm och passar till att fålla tyg som töjer sig.",
+      "en": "Small zigzags between the large stitches. It stretches more than an ordinary blind hem and suits hems in stretchy fabric.",
+      "de": "Kleine Zickzackstiche zwischen den großen. Der Stich ist dehnbarer als ein normaler Blindstich und eignet sich zum Säumen dehnbarer Stoffe."
+     },
+     "maskiner": {
+      "ider": [
+       "elna-supermatic",
+       "pfaff-1222"
+      ]
+     },
+     "kilder": [
+      "forbrukerrapporten-1972-7"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "forsterket-rettsom",
+     "navn": {
+      "no": "Forsterket rettsøm",
+      "da": "Forstærket ligesøm",
+      "sv": "Förstärkt raksöm",
+      "en": "Reinforced straight stitch",
+      "de": "Verstärkter Geradstich"
+     },
+     "tekst": {
+      "no": "En tredobbelt rettsøm som både er sterk og kan strekke seg. Den passer til ermer, buksebak og stoff klippet på skrå. Maskinen må kunne mate stoffet fram og tilbake selv.",
+      "da": "En tredobbelt ligesøm, der både er stærk og kan strække sig. Den passer til ærmer, buksebag og stof klippet på skrå. Maskinen skal selv kunne føre stoffet frem og tilbage.",
+      "sv": "En tredubbel raksöm som både är stark och kan töjas. Den passar till ärmar, byxbak och tyg klippt på snedden. Maskinen måste själv kunna mata tyget fram och tillbaka.",
+      "en": "A triple straight stitch that is strong and can stretch. It suits sleeves, trouser seats and fabric cut on the bias. The machine must be able to feed the fabric back and forth by itself.",
+      "de": "Ein dreifacher Geradstich, der fest und zugleich dehnbar ist. Er eignet sich für Ärmel, Hosenboden und schräg geschnittenen Stoff. Die Maschine muss den Stoff selbst vor und zurück bewegen können."
+     },
+     "maskiner": {
+      "ider": [
+       "elna-supermatic",
+       "pfaff-1222"
+      ]
+     },
+     "kilder": [
+      "forbrukerrapporten-1972-7"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "bindsom",
+     "navn": {
+      "no": "Bindsøm",
+      "da": "Bindsøm",
+      "sv": "Bindsöm",
+      "en": "Closed overlock stitch",
+      "de": "Geschlossener Overlockstich"
+     },
+     "tekst": {
+      "no": "Syr sammen og kaster over kanten i samme omgang. Den strekker seg og passer til strikkede plagg og jersey.",
+      "da": "Syr sammen og kaster over kanten i samme omgang. Den strækker sig og passer til strikket tøj og jersey.",
+      "sv": "Syr ihop och kastar över kanten i samma omgång. Den töjer sig och passar till stickade plagg och jersey.",
+      "en": "Joins the fabric and finishes the edge in one go. It stretches and suits knitted garments and jersey.",
+      "de": "Näht zusammen und versäubert die Kante in einem Gang. Der Stich ist dehnbar und eignet sich für Strick und Jersey."
+     },
+     "maskiner": {
+      "ider": [
+       "elna-supermatic"
+      ]
+     },
+     "kilder": [
+      "forbrukerrapporten-1972-7"
+     ],
+     "lenker": []
+    }
+   ]
+  },
+  {
+   "id": "sammenfoyning",
+   "tittel": {
+    "no": "Sømmer som holder stoff sammen",
+    "da": "Sømme, der holder stof sammen",
+    "sv": "Sömmar som håller ihop tyg",
+    "en": "Seams that join fabric",
+    "de": "Nähte, die Stoff verbinden"
+   },
+   "forklaring": {
+    "no": "Tegnet som et snitt gjennom stoffet. De to stoffene har hver sin blåfarge, og tråden er rød.",
+    "da": "Tegnet som et snit gennem stoffet. De to stoffer har hver sin blå farve, og tråden er rød.",
+    "sv": "Tecknat som ett snitt genom tyget. De två tygerna har var sin blå färg och tråden är röd.",
+    "en": "Drawn as a slice through the fabric. Each fabric has its own shade of blue, and the thread is red.",
+    "de": "Als Schnitt durch den Stoff gezeichnet. Jeder Stoff hat einen eigenen Blauton, der Faden ist rot."
+   },
+   "sommer": [
+    {
+     "id": "enkel",
+     "navn": {
+      "no": "Enkel søm",
+      "da": "Almindelig søm",
+      "sv": "Enkel söm",
+      "en": "Plain seam",
+      "de": "Einfache Naht"
+     },
+     "tekst": {
+      "no": "Legg stoffene rett mot rett, sy, og press sømrommene fra hverandre. Kantene må ofte kastes over, så de ikke rakner.",
+      "da": "Læg stofferne ret mod ret, sy, og pres sømrummene fra hinanden. Kanterne skal ofte kastes over, så de ikke trævler.",
+      "sv": "Lägg tygerna räta mot räta, sy och pressa isär sömsmånerna. Kanterna behöver ofta kastas så att de inte repar upp sig.",
+      "en": "Put the right sides together, sew, and press the seam allowances apart. The edges often need finishing to stop them fraying.",
+      "de": "Stoffe rechts auf rechts legen, nähen und die Nahtzugaben auseinanderbügeln. Die Kanten müssen oft versäubert werden, damit sie nicht ausfransen."
+     },
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "kilder": [
+      "lewis-bowers-1955"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 120\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 78H112Q121 78 121 69Q121 60 112 60H72\" stroke=\"#2c6fad\" stroke-width=\"6\"/><path d=\"M240 78H138Q129 78 129 69Q129 60 138 60H178\" stroke=\"#7fb2db\" stroke-width=\"6\"/><path d=\"M113 69H137\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "overkast"
+      }
+     ]
+    },
+    {
+     "id": "fransk",
+     "navn": {
+      "no": "Fransk søm",
+      "da": "Fransk søm",
+      "sv": "Fransk söm",
+      "en": "French seam",
+      "de": "Französische Naht"
+     },
+     "tekst": {
+      "no": "Sys to ganger, først vrang mot vrang og så rett mot rett. Kantene blir liggende skjult inni. Passer til tynt stoff, men blir for tykk i kraftig stoff.",
+      "da": "Sys to gange, først vrang mod vrang og så ret mod ret. Kanterne ligger skjult indeni. Passer til tyndt stof, men bliver for tyk i kraftigt stof.",
+      "sv": "Sys två gånger, först avig mot avig och sedan rät mot rät. Kanterna göms inuti. Passar tunt tyg men blir för tjock i kraftigt tyg.",
+      "en": "Sewn twice, first with wrong sides together, then right sides together. The raw edges are hidden inside. Suits thin fabric but is too bulky in heavy fabric.",
+      "de": "Wird zweimal genäht, zuerst links auf links, dann rechts auf rechts. Die Kanten liegen verdeckt im Inneren. Gut für dünnen Stoff, bei schwerem zu dick."
+     },
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "kilder": [
+      "lewis-bowers-1955",
+      "gutenberg-textiles-and-clothing-1907"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 120\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 96H100Q108 96 108 88V34Q108 24 114 24Q120 24 120 34V60\" stroke=\"#2c6fad\" stroke-width=\"6\"/><path d=\"M240 96H150Q142 96 142 88V34Q142 24 136 24Q130 24 130 34V60\" stroke=\"#7fb2db\" stroke-width=\"6\"/><path d=\"M116 34H134\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M100 74H150\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": []
+    },
+    {
+     "id": "fellsom",
+     "navn": {
+      "no": "Fellsøm (skjortesøm)",
+      "da": "Kapsøm",
+      "sv": "Fällsöm",
+      "en": "Flat-felled seam",
+      "de": "Kappnaht"
+     },
+     "tekst": {
+      "no": "En sterk søm uten løse kanter. La det underste stoffet stikke omtrent 4 mm utenfor. Brett kanten over det andre stoffet, og sy den ned.",
+      "da": "En stærk søm uden løse kanter. Lad det nederste stof stikke cirka 4 mm udenfor. Fold kanten over det andet stof, og sy den ned.",
+      "sv": "En stark söm utan lösa kanter. Låt det undre tyget sticka ut ungefär 4 mm. Vik kanten över det andra tyget och sy ner den.",
+      "en": "A strong seam with no loose edges. Let the lower fabric stick out about 4 mm. Fold that edge over the other fabric and sew it down.",
+      "de": "Eine feste Naht ohne offene Kanten. Lass den unteren Stoff etwa 4 mm vorstehen. Schlage diese Kante über den anderen Stoff und nähe sie fest."
+     },
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "kilder": [
+      "pfaff-230-manual-de",
+      "pfaff-360-manual-sv"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 120\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 92H152Q164 92 164 80.5Q164 69 152 69H112\" stroke=\"#2c6fad\" stroke-width=\"6\"/><path d=\"M240 57H102Q90 57 90 69Q90 80.5 102 80.5H142\" stroke=\"#7fb2db\" stroke-width=\"6\"/><path d=\"M106 49V100\" stroke=\"#b3201b\" stroke-width=\"3\"/><path d=\"M148 49V100\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "fallefot"
+      }
+     ]
+    },
+    {
+     "id": "overlappet",
+     "navn": {
+      "no": "Overlappsøm",
+      "da": "Overlapsøm",
+      "sv": "Överlappssöm",
+      "en": "Lapped seam",
+      "de": "Überlappte Naht"
+     },
+     "tekst": {
+      "no": "Brett kanten på det ene stoffet, legg den over det andre og sy fra retten. Fin der sømmen skal synes, for eksempel på et bærestykke.",
+      "da": "Fold kanten på det ene stof, læg den over det andet, og sy fra retsiden. God, hvor sømmen skal ses, for eksempel på et bærestykke.",
+      "sv": "Vik kanten på det ena tyget, lägg den över det andra och sy från rätsidan. Fin där sömmen ska synas, till exempel på ett ok.",
+      "en": "Fold the edge of one fabric, lay it over the other and sew from the right side. Good where the seam should show, for example on a yoke.",
+      "de": "Schlage die Kante des einen Stoffs um, lege sie über den anderen und nähe von rechts. Schön, wo die Naht sichtbar sein soll, etwa an einer Passe."
+     },
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "kilder": [
+      "lewis-bowers-1955"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 120\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 86H168\" stroke=\"#2c6fad\" stroke-width=\"6\"/><path d=\"M240 60H104Q94 60 94 67Q94 74 104 74H150\" stroke=\"#7fb2db\" stroke-width=\"6\"/><path d=\"M108 52V94\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": []
+    }
+   ]
+  },
+  {
+   "id": "kanter",
+   "tittel": {
+    "no": "Faller og kanter",
+    "da": "Ombuk og kanter",
+    "sv": "Fållar och kanter",
+    "en": "Hems and edges",
+    "de": "Säume und Kanten"
+   },
+   "forklaring": {
+    "no": "Fallen er tegnet som et snitt, de to andre ovenfra.",
+    "da": "Ombukket er tegnet som et snit, de to andre oppefra.",
+    "sv": "Fållen är tecknad som ett snitt, de två andra uppifrån.",
+    "en": "The hem is drawn as a slice, the other two from above.",
+    "de": "Der Saum ist als Schnitt gezeichnet, die beiden anderen von oben."
+   },
+   "sommer": [
+    {
+     "id": "fall",
+     "navn": {
+      "no": "Fall",
+      "da": "Ombuk",
+      "sv": "Fåll",
+      "en": "Hem",
+      "de": "Saum"
+     },
+     "tekst": {
+      "no": "Stoffkanten brettes to ganger og sys ned. Da rakner den ikke. Du kan brette for hånd eller bruke en fallefot.",
+      "da": "Stofkanten foldes to gange og sys ned. Så trævler den ikke. Du kan folde i hånden eller bruge en sømfolder.",
+      "sv": "Tygkanten viks två gånger och sys ner. Då repar den inte upp sig. Du kan vika för hand eller använda en fållvikare.",
+      "en": "The fabric edge is folded twice and sewn down, so it cannot fray. Fold it by hand or use a hemmer foot.",
+      "de": "Die Stoffkante wird zweimal umgeschlagen und festgenäht. So franst sie nicht aus. Du kannst sie von Hand falten oder einen Säumer verwenden."
+     },
+     "maskiner": {
+      "stingtype": "rettsom"
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 120\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 90H196Q212 90 212 75Q212 60 196 60H122Q112 60 112 67.5Q112 75 122 75H194\" stroke=\"#2c6fad\" stroke-width=\"6\"/><path d=\"M126 52V98\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "fallefot"
+      }
+     ]
+    },
+    {
+     "id": "rullefall",
+     "navn": {
+      "no": "Rullefall",
+      "da": "Rullesøm",
+      "sv": "Rullfåll",
+      "en": "Rolled hem",
+      "de": "Rollsaum"
+     },
+     "tekst": {
+      "no": "En svært smal fall der zigzagen går rundt den rullede kanten. Pen på tynn silke og gardinkapper.",
+      "da": "En meget smal kant, hvor zigzaggen går rundt om den rullede kant. Pæn på tynd silke og gardinkapper.",
+      "sv": "En mycket smal fåll där sicksacken går runt den rullade kanten. Fin på tunt siden och gardinkappor.",
+      "en": "A very narrow hem where the zigzag wraps around the rolled edge. Neat on thin silk and curtain frills.",
+      "de": "Ein sehr schmaler Saum, bei dem der Zickzack die gerollte Kante umschließt. Schön bei dünner Seide und Volants an Gardinen."
+     },
+     "maskiner": {
+      "stingtype": "zigzag"
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 80\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"0\" y=\"0\" width=\"250\" height=\"46\" fill=\"#d6e8f7\"/><rect x=\"0\" y=\"44\" width=\"250\" height=\"14\" rx=\"7\" fill=\"#7fb2db\"/><path d=\"M10 36L24 66L38 36L52 66L66 36L80 66L94 36L108 66L122 36L136 66L150 36L164 66L178 36L192 66L206 36L220 66L234 36\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": [
+      {
+       "side": "tilbehor",
+       "id": "fallefot"
+      }
+     ]
+    },
+    {
+     "id": "musselfall",
+     "navn": {
+      "no": "Musselsøm",
+      "da": "Muslingesøm",
+      "sv": "Musselsöm",
+      "en": "Shell hem",
+      "de": "Muschelsaum"
+     },
+     "tekst": {
+      "no": "Som rullefall, men med stram overtråd og store sting. Tråden trekker kanten sammen i små buer. Best i tynt, mykt stoff.",
+      "da": "Som rullesøm, men med stram overtråd og store sting. Tråden trækker kanten sammen i små buer. Bedst i tyndt, blødt stof.",
+      "sv": "Som rullfåll men med hårt spänd övertråd och stora stygn. Tråden drar ihop kanten i små bågar. Bäst i tunt, mjukt tyg.",
+      "en": "Like a rolled hem, but with a tight upper thread and large stitches. The thread draws the edge into small scallops. Best in thin, soft fabric.",
+      "de": "Wie ein Rollsaum, aber mit straffem Oberfaden und großen Stichen. Der Faden zieht die Kante zu kleinen Bögen zusammen. Am besten bei dünnem, weichem Stoff."
+     },
+     "maskiner": {
+      "stingtype": "zigzag"
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "necchi-bu-manual"
+     ],
+     "figur": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 80\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M0 0H250V52Q225 78 200 52Q175 78 150 52Q125 78 100 52Q75 78 50 52Q25 78 0 52Z\" fill=\"#d6e8f7\" stroke=\"#2c6fad\" stroke-width=\"2\"/><path d=\"M0 40H250\" stroke=\"#b3201b\" stroke-width=\"3\" stroke-dasharray=\"9 6\"/><path d=\"M50 40V54M100 40V54M150 40V54M200 40V54\" stroke=\"#b3201b\" stroke-width=\"3\"/></svg>",
+     "lenker": []
+    }
+   ]
+  }
+ ]
+}

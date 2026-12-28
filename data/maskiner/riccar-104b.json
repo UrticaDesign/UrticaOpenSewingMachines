@@ -1,0 +1,195 @@
+{
+  "id": "riccar-104b",
+  "merke": "Riccar",
+  "modell": "104B og 330",
+  "klasse": "104B og 330",
+  "undermerker": [
+    "Belvedere Adler 304B",
+    "Riccar 330"
+  ],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "",
+      "region": "",
+      "land": "Japan",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "riccar-108"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "riccar-104b-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Fabrikken er ikke bekreftet. Riccar hadde fabrikker i Tachikawa og Hachioji i Japan.",
+        "da": "Fabrikken er ikke bekræftet. Riccar havde fabrikker i Tachikawa og Hachioji i Japan.",
+        "sv": "Fabriken är inte bekräftad. Riccar hade fabriker i Tachikawa och Hachioji i Japan.",
+        "en": "The factory is not confirmed. Riccar had factories in Tachikawa and Hachioji, Japan.",
+        "de": "Das Werk ist nicht bestätigt. Riccar hatte Werke in Tachikawa und Hachioji in Japan."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "shashi-riccar"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight stitch, zigzag and decorative stitches",
+        "de": "Geradstich, Zickzack und Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "riccar-104b-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Påbygd motor med reim",
+        "da": "Påbygget motor med rem",
+        "sv": "Påbyggd motor med rem",
+        "en": "Attached motor with a belt",
+        "de": "Angebauter Motor mit Riemen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "riccar-104b-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Løst spolehus med rund spole",
+        "da": "Løst spolehus med rund spole",
+        "sv": "Löst spolhus med rund spole",
+        "en": "Removable bobbin case with a round bobbin",
+        "de": "Lose Spulenkapsel mit Rundspule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "riccar-104b-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1, samme mål som 130/705 H",
+        "da": "15x1, samme mål som 130/705 H",
+        "sv": "15x1, samma mått som 130/705 H",
+        "en": "15x1, same size as 130/705 H",
+        "de": "15x1, gleiche Maße wie 130/705 H"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "riccar-104b-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right",
+        "de": "Flache Seite nach rechts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "riccar-104b-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Zigzagmaskin med mønsterskiver, solgt under flere navn.",
+    "da": "Zigzagmaskine med mønsterskiver, solgt under flere navne.",
+    "sv": "Sicksackmaskin med mönsterskivor, såld under flera namn.",
+    "en": "Zigzag machine with pattern discs, sold under several names.",
+    "de": "Zickzackmaschine mit Musterscheiben, unter mehreren Namen verkauft."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Den samme maskinen ble solgt som Riccar 330 «Grand Duchess» og som Belvedere Adler 304B. Den er japansk, selv om det står Adler.",
+          "da": "Den samme maskine blev solgt som Riccar 330 «Grand Duchess» og som Belvedere Adler 304B. Den er japansk, selv om der står Adler.",
+          "sv": "Samma maskin såldes som Riccar 330 «Grand Duchess» och som Belvedere Adler 304B. Den är japansk, även om det står Adler.",
+          "en": "The same machine was sold as the Riccar 330 “Grand Duchess” and as the Belvedere Adler 304B. It is Japanese even though it says Adler.",
+          "de": "Dieselbe Maschine wurde als Riccar 330 „Grand Duchess“ und als Belvedere Adler 304B verkauft. Sie ist japanisch, auch wenn Adler draufsteht."
+        },
+        "kilder": [
+          "riccar-104b-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Mønsterskivene er flate og ligger under en luke. En egen knapp syr begge sidene av knapphullet.",
+          "da": "Mønsterskiverne er flade og ligger under en låge. En særlig knap syr begge sider af knaphullet.",
+          "sv": "Mönsterskivorna är platta och ligger under en lucka. Ett eget vred syr båda sidorna av knapphålet.",
+          "en": "The pattern discs are flat and sit under a door. A separate knob sews both sides of the buttonhole.",
+          "de": "Die Musterscheiben sind flach und liegen unter einer Klappe. Ein eigener Knopf näht beide Seiten des Knopflochs."
+        },
+        "kilder": [
+          "riccar-104b-manual"
+        ]
+      }
+    ]
+  }
+}

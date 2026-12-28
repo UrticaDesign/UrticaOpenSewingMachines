@@ -1,0 +1,191 @@
+{
+  "id": "bagat-jadranka",
+  "merke": "Bagat",
+  "modell": "Jadranka",
+  "klasse": "Jadranka",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Zadar",
+      "region": "",
+      "land": "Jugoslavia (Kroatia)",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bagat-maja"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bagat-jadranka-manual",
+        "tportal-bagat-2010"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Zadar, Jugoslavia (Kroatia)",
+        "da": "Zadar, Jugoslavien (Kroatien)",
+        "sv": "Zadar, Jugoslavien (Kroatien)",
+        "en": "Zadar, Yugoslavia (Croatia)",
+        "de": "Zadar, Jugoslawien (Kroatien)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bagat-jadranka-manual",
+        "tportal-bagat-2010"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, også bakover",
+        "da": "Ligesøm, også baglæns",
+        "sv": "Raksöm, även bakåt",
+        "en": "Straight stitch, also in reverse",
+        "de": "Geradstich, auch rückwärts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bagat-jadranka-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkking eller elektrisk motor",
+        "da": "Trædedrift eller elektrisk motor",
+        "sv": "Trampdrift eller elektrisk motor",
+        "en": "Treadle or electric motor",
+        "de": "Tretantrieb oder Elektromotor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bagat-jadranka-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 eller 705",
+        "da": "15x1 eller 705",
+        "sv": "15x1 eller 705",
+        "en": "15x1 or 705",
+        "de": "15x1 oder 705"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bagat-jadranka-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot skruen som holder nålen",
+        "da": "Flad side mod skruen, der holder nålen",
+        "sv": "Platt sida mot skruven som håller nålen",
+        "en": "Flat side towards the screw that holds the needle",
+        "de": "Flache Seite zur Schraube, die die Nadel hält"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bagat-jadranka-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Jugoslavisk rettsømsmaskin fra Zadar.",
+    "da": "Jugoslavisk ligesømsmaskine fra Zadar.",
+    "sv": "Jugoslavisk raksömsmaskin från Zadar.",
+    "en": "Yugoslav straight stitch machine from Zadar.",
+    "de": "Jugoslawische Geradstichmaschine aus Zadar."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Mekanikeren Šime Pavić gjorde konstruksjonen ferdig i Zadar i 1955. Serieproduksjonen på fabrikken begynte i 1958, med lisens fra Necchi. I 1969 var over 100 000 maskiner laget.",
+          "da": "Mekanikeren Šime Pavić gjorde konstruktionen færdig i Zadar i 1955. Serieproduktionen på fabrikken begyndte i 1958 med licens fra Necchi. I 1969 var over 100.000 maskiner lavet.",
+          "sv": "Mekanikern Šime Pavić gjorde konstruktionen färdig i Zadar 1955. Serietillverkningen på fabriken började 1958 med licens från Necchi. 1969 hade över 100 000 maskiner tillverkats.",
+          "en": "The mechanic Šime Pavić completed the design in Zadar in 1955. Series production at the factory began in 1958 under licence from Necchi. By 1969 more than 100,000 machines had been made.",
+          "de": "Der Mechaniker Šime Pavić stellte die Konstruktion 1955 in Zadar fertig. Die Serienfertigung im Werk begann 1958 mit Lizenz von Necchi. Bis 1969 waren über 100 000 Maschinen gebaut."
+        },
+        "kilder": [
+          "tportal-bagat-2010"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den bruker vanlige nåler av typen 15x1 eller 705. Den flate siden skal vende mot skruen som holder nålen.",
+          "da": "Den bruger almindelige nåle af typen 15x1 eller 705. Den flade side skal vende mod skruen, der holder nålen.",
+          "sv": "Den använder vanliga nålar av typen 15x1 eller 705. Den platta sidan ska vara vänd mot skruven som håller nålen.",
+          "en": "It takes ordinary 15x1 or 705 needles. The flat side must face the screw that holds the needle.",
+          "de": "Sie nimmt übliche Nadeln 15x1 oder 705. Die flache Seite muss zur Schraube zeigen, die die Nadel hält."
+        },
+        "kilder": [
+          "bagat-jadranka-manual"
+        ]
+      }
+    ]
+  }
+}

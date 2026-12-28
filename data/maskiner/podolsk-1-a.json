@@ -1,0 +1,173 @@
+{
+  "id": "podolsk-1-a",
+  "merke": "Podolsk",
+  "modell": "1-A",
+  "klasse": "1-A",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Podolsk",
+      "region": "",
+      "land": "Sovjetunionen (Russland)",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "podolsk-1-m"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "venstre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "podolsk-1a-manual"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Podolsk, Sovjetunionen (Russland)",
+        "da": "Podolsk, Sovjetunionen (Rusland)",
+        "sv": "Podolsk, Sovjetunionen (Ryssland)",
+        "en": "Podolsk, Soviet Union (Russia)",
+        "de": "Podolsk, Sowjetunion (Russland)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "podolsk-1a-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "podolsk-1a-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkkemaskin",
+        "da": "Trædemaskine",
+        "sv": "Trampmaskin",
+        "en": "Treadle",
+        "de": "Tretmaschine"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "podolsk-1a-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot venstre",
+        "da": "Flad side mod venstre",
+        "sv": "Platt sida åt vänster",
+        "en": "Flat side to the left",
+        "de": "Flache Seite nach links"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "podolsk-1a-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Sovjetisk familiemaskin i bord eller skap, også merket PMZ.",
+    "da": "Sovjetisk familiemaskine i bord eller skab, også mærket PMZ.",
+    "sv": "Sovjetisk familjemaskin i bord eller skåp, även märkt PMZ.",
+    "en": "Soviet family machine in a table or cabinet, also marked PMZ.",
+    "de": "Sowjetische Familienmaschine in Tisch oder Schrank, auch mit PMZ gekennzeichnet."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Klasse 1-A fantes med tråkke i lukket bord og i skapet «Ekstra».",
+          "da": "Klasse 1-A fandtes med trædeværk i lukket bord og i skabet «Ekstra».",
+          "sv": "Klass 1-A fanns med trampa i stängt bord och i skåpet ”Ekstra”.",
+          "en": "Class 1-A came with a treadle in a closed table and in the “Ekstra” cabinet.",
+          "de": "Klasse 1-A gab es mit Tretantrieb im geschlossenen Tisch und im Schrank „Ekstra“."
+        },
+        "kilder": [
+          "podolsk-1a-manual"
+        ]
+      }
+    ]
+  }
+}

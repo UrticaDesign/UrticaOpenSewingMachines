@@ -1,0 +1,570 @@
+{
+ "tittel": {
+  "no": "Symaskinen i retten",
+  "da": "Symaskinen i retten",
+  "sv": "Symaskinen i rätten",
+  "en": "The sewing machine in court",
+  "de": "Die Nähmaschine vor Gericht"
+ },
+ "ingress": {
+  "no": "Folk og firmaer har gått til retten om patenter, navn, betaling, toll og arbeid. Her er noen av sakene, og hva det ble til.",
+  "da": "Folk og firmaer er gået til retten om patenter, navne, betaling, told og arbejde. Her er nogle af sagerne, og hvad der kom ud af dem.",
+  "sv": "Människor och företag har gått till domstol om patent, namn, betalning, tull och arbete. Här är några av målen och hur det gick.",
+  "en": "People and companies have gone to court over patents, names, payment, customs and work. Here are some of the cases and how they ended.",
+  "de": "Menschen und Firmen zogen wegen Patenten, Namen, Zahlungen, Zoll und Arbeit vor Gericht. Hier sind einige Fälle und wie sie ausgingen."
+ },
+ "forbehold": {
+  "no": "Dette er historie, ikke juridiske råd. Reglene er annerledes i dag og fra land til land.",
+  "da": "Dette er historie, ikke juridisk rådgivning. Reglerne er anderledes i dag og fra land til land.",
+  "sv": "Detta är historia, inte juridisk rådgivning. Reglerna är annorlunda i dag och skiljer sig mellan länder.",
+  "en": "This is history, not legal advice. The rules are different today and vary between countries.",
+  "de": "Das ist Geschichte, keine Rechtsberatung. Die Regeln sind heute anders und je nach Land verschieden."
+ },
+ "deler": [
+  {
+   "id": "patenter",
+   "tittel": {
+    "no": "Hvem fant det opp?",
+    "da": "Hvem opfandt det?",
+    "sv": "Vem uppfann det?",
+    "en": "Who invented it?",
+    "de": "Wer hat es erfunden?"
+   },
+   "avsnitt": [
+    {
+     "id": "howe-underwood-1854",
+     "ar": "1854",
+     "land": "US",
+     "tittel": {
+      "no": "Howes patent holdt",
+      "da": "Howes patent holdt",
+      "sv": "Howes patent höll",
+      "en": "Howe’s patent stood",
+      "de": "Howes Patent hielt stand"
+     },
+     "tekst": {
+      "no": "Elias Howe gikk til sak mot folk som brukte symaskiner fra Singer. De svarte at Walter Hunt hadde laget en symaskin alt i 1834. Retten mente at Hunts maskin aldri ble ferdig utviklet, at Howes patent var gyldig, og at Singer-maskinen brukte det. Bruken ble forbudt mens saken gikk.",
+      "da": "Elias Howe gik til retten mod folk, der brugte symaskiner fra Singer. De svarede, at Walter Hunt havde lavet en symaskine allerede i 1834. Retten mente, at Hunts maskine aldrig blev færdigudviklet, at Howes patent var gyldigt, og at Singer-maskinen brugte det. Brugen blev forbudt, mens sagen kørte.",
+      "sv": "Elias Howe gick till domstol mot personer som använde symaskiner från Singer. De svarade att Walter Hunt hade gjort en symaskin redan 1834. Domstolen ansåg att Hunts maskin aldrig blev färdigutvecklad, att Howes patent var giltigt och att Singermaskinen använde det. Användningen förbjöds medan målet pågick.",
+      "en": "Elias Howe sued people who used Singer sewing machines. They answered that Walter Hunt had made a sewing machine back in 1834. The court found that Hunt’s machine was never perfected, that Howe’s patent was valid and that the Singer machine used it. The use was banned while the case went on.",
+      "de": "Elias Howe klagte gegen Leute, die Nähmaschinen von Singer benutzten. Sie entgegneten, Walter Hunt habe schon 1834 eine Nähmaschine gebaut. Das Gericht befand, dass Hunts Maschine nie ausgereift war, Howes Patent gültig war und die Singer-Maschine es nutzte. Die Nutzung wurde für die Dauer des Verfahrens verboten."
+     },
+     "kilder": [
+      "howe-underwood-1854"
+     ]
+    },
+    {
+     "id": "gegauf-luzern-1903",
+     "ar": "1903",
+     "land": "CH",
+     "tittel": {
+      "no": "Brødrene Gegauf vant patentsaken",
+      "da": "Brødrene Gegauf vandt patentsagen",
+      "sv": "Bröderna Gegauf vann patentmålet",
+      "en": "The Gegauf brothers won their patent case",
+      "de": "Die Brüder Gegauf gewannen den Patentstreit"
+     },
+     "tekst": {
+      "no": "En symaskinfabrikk i Luzern ville ha kjent et patent fra brødrene Gegauf i Steckborn ugyldig. Det gjaldt ru metallflater som fører stoffet fram i maskinen. Fabrikken mente at ideen alt sto i et eldre Gegauf-patent. Retten var uenig, og patentet ble stående.",
+      "da": "En symaskinefabrik i Luzern ville have et patent fra brødrene Gegauf i Steckborn kendt ugyldigt. Det gjaldt ru metalflader, der fører stoffet frem i maskinen. Fabrikken mente, at ideen allerede stod i et ældre Gegauf-patent. Retten var uenig, og patentet blev stående.",
+      "sv": "En symaskinsfabrik i Luzern ville få ett patent från bröderna Gegauf i Steckborn ogiltigförklarat. Det gällde sträva metallytor som matar fram tyget i maskinen. Fabriken menade att idén redan fanns i ett äldre Gegaufpatent. Domstolen höll inte med, och patentet stod kvar.",
+      "en": "A sewing machine factory in Lucerne wanted a patent held by the Gegauf brothers in Steckborn declared invalid. It covered roughened metal surfaces that feed the fabric through the machine. The factory said the idea was already in an older Gegauf patent. The court disagreed, and the patent stood.",
+      "de": "Eine Nähmaschinenfabrik in Luzern wollte ein Patent der Brüder Gegauf in Steckborn für nichtig erklären lassen. Es ging um aufgeraute Metallflächen, die den Stoff in der Maschine transportieren. Die Fabrik meinte, die Idee stehe schon in einem älteren Gegauf-Patent. Das Gericht sah das anders, und das Patent blieb bestehen."
+     },
+     "kilder": [
+      "gegauf-luzern-1903"
+     ]
+    },
+    {
+     "id": "zigzag",
+     "ar": "1959–1964",
+     "land": "US",
+     "tittel": {
+      "no": "Staten mot Singer om zigzag",
+      "da": "Staten mod Singer om zigzag",
+      "sv": "Staten mot Singer om sicksack",
+      "en": "The US government against Singer over zigzag",
+      "de": "Die USA gegen Singer im Zickzack-Streit"
+     },
+     "tekst": {
+      "no": "Den amerikanske staten mente at Singer brukte patentavtaler med Gegauf og Vigorelli til å stenge konkurrenter ute. Høyesterett ga staten medhold i 1963. I 1964 måtte Singer la andre bruke fem zigzagpatenter mot rimelig betaling.",
+      "da": "Den amerikanske stat mente, at Singer brugte patentaftaler med Gegauf og Vigorelli til at lukke konkurrenter ude. Højesteret gav staten medhold i 1963. I 1964 skulle Singer lade andre bruge fem zigzagpatenter mod rimelig betaling.",
+      "sv": "Den amerikanska staten ansåg att Singer använde patentavtal med Gegauf och Vigorelli för att stänga ute konkurrenter. Högsta domstolen gav staten rätt 1963. År 1964 måste Singer låta andra använda fem sicksackpatent mot rimlig betalning.",
+      "en": "The US government said Singer used patent agreements with Gegauf and Vigorelli to shut out competitors. The Supreme Court ruled for the government in 1963. In 1964 Singer had to let others use five zigzag patents for a reasonable fee.",
+      "de": "Die US-Regierung warf Singer vor, mit Patentabsprachen mit Gegauf und Vigorelli Konkurrenten auszusperren. Der Oberste Gerichtshof gab der Regierung 1963 recht. 1964 musste Singer anderen fünf Zickzack-Patente gegen angemessene Bezahlung überlassen."
+     },
+     "kilder": [
+      "us-v-singer-1963",
+      "us-singer-judgment-1964"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "navn",
+   "tittel": {
+    "no": "Navn og konkurranse",
+    "da": "Navne og konkurrence",
+    "sv": "Namn och konkurrens",
+    "en": "Names and competition",
+    "de": "Namen und Wettbewerb"
+   },
+   "avsnitt": [
+    {
+     "id": "singer-loog-1882",
+     "ar": "1882",
+     "land": "GB",
+     "tittel": {
+      "no": "«Singers system» på tyske maskiner",
+      "da": "»Singers system« på tyske maskiner",
+      "sv": "”Singers system” på tyska maskiner",
+      "en": "“Singer’s system” on German machines",
+      "de": "„Singers System“ auf deutschen Maschinen"
+     },
+     "tekst": {
+      "no": "En forhandler i Storbritannia solgte tyske maskiner fra Frister & Rossmann og skrev at de brukte Singers system. Singer krevde forbud. Overhuset sa nei, fordi papirene tydelig viste hvem som hadde laget maskinen.",
+      "da": "En forhandler i Storbritannien solgte tyske maskiner fra Frister & Rossmann og skrev, at de brugte Singers system. Singer krævede et forbud. Overhuset sagde nej, fordi papirerne tydeligt viste, hvem der havde lavet maskinen.",
+      "sv": "En återförsäljare i Storbritannien sålde tyska maskiner från Frister & Rossmann och skrev att de använde Singers system. Singer krävde ett förbud. Överhuset sa nej, eftersom papperen tydligt visade vem som hade tillverkat maskinen.",
+      "en": "A dealer in Britain sold German machines by Frister & Rossmann and wrote that they used Singer’s system. Singer asked for a ban. The House of Lords refused, because the papers clearly showed who had made the machine.",
+      "de": "Ein Händler in Großbritannien verkaufte deutsche Maschinen von Frister & Rossmann und schrieb, sie nutzten Singers System. Singer verlangte ein Verbot. Das Oberhaus lehnte ab, weil aus den Papieren klar hervorging, wer die Maschine gebaut hatte."
+     },
+     "kilder": [
+      "singer-loog-1882"
+     ]
+    },
+    {
+     "id": "furrer-singer-1895",
+     "ar": "1895",
+     "land": "CH",
+     "tittel": {
+      "no": "Konkurrenten som snakket ned Singer",
+      "da": "Konkurrenten, der talte dårligt om Singer",
+      "sv": "Konkurrenten som talade illa om Singer",
+      "en": "The rival who ran down Singer",
+      "de": "Der Konkurrent, der Singer schlechtmachte"
+     },
+     "tekst": {
+      "no": "En symaskinhandler i Bern snakket ned Singer og fikk kunder til å sende maskinene tilbake. Sveits’ høyesterett mente det var urettferdig konkurranse. Men Singer hadde selv solgt noen brukte maskiner som nye, og derfor ble erstatningen satt ned fra 500 til 250 franc.",
+      "da": "En symaskinehandler i Bern talte dårligt om Singer og fik kunder til at sende maskinerne tilbage. Schweiz' højesteret mente, at det var illoyal konkurrence. Men Singer havde selv solgt nogle brugte maskiner som nye, og derfor blev erstatningen sat ned fra 500 til 250 franc.",
+      "sv": "En symaskinshandlare i Bern talade illa om Singer och fick kunder att skicka tillbaka maskinerna. Schweiz högsta domstol ansåg att det var illojal konkurrens. Men Singer hade själv sålt några begagnade maskiner som nya, och därför sänktes skadeståndet från 500 till 250 franc.",
+      "en": "A sewing machine dealer in Bern ran down Singer and got customers to send their machines back. Switzerland’s highest court found this to be unfair competition. But Singer had itself sold some used machines as new, so the damages were cut from 500 to 250 francs.",
+      "de": "Ein Nähmaschinenhändler in Bern machte Singer schlecht und brachte Kunden dazu, ihre Maschinen zurückzuschicken. Das Schweizerische Bundesgericht sah darin unlautere Konkurrenz. Singer hatte aber selbst einige gebrauchte Maschinen als neu verkauft, deshalb wurde der Schadenersatz von 500 auf 250 Franken gesenkt."
+     },
+     "kilder": [
+      "furrer-singer-1895"
+     ]
+    },
+    {
+     "id": "singer-june-1896",
+     "ar": "1896",
+     "land": "US",
+     "tittel": {
+      "no": "Hvem eide navnet «Singer»?",
+      "da": "Hvem ejede navnet »Singer«?",
+      "sv": "Vem ägde namnet ”Singer”?",
+      "en": "Who owned the name “Singer”?",
+      "de": "Wem gehörte der Name „Singer“?"
+     },
+     "tekst": {
+      "no": "Singer ville stanse June, som laget lignende maskiner og kalte dem Singer. USAs høyesterett sa at alle kunne lage maskintypen og bruke navnet når patentene var utløpt. Men det måtte stå tydelig hvem som hadde laget maskinen. Det hadde ikke June gjort, så Singer fikk medhold på det punktet.",
+      "da": "Singer ville stoppe June, som lavede lignende maskiner og kaldte dem Singer. USA's højesteret sagde, at alle kunne lave maskintypen og bruge navnet, når patenterne var udløbet. Men det skulle stå tydeligt, hvem der havde lavet maskinen. Det havde June ikke gjort, så Singer fik medhold på det punkt.",
+      "sv": "Singer ville stoppa June, som gjorde liknande maskiner och kallade dem Singer. USA:s högsta domstol sa att alla fick tillverka maskintypen och använda namnet när patenten hade gått ut. Men det måste stå tydligt vem som hade gjort maskinen. Det hade June inte gjort, så Singer fick rätt på den punkten.",
+      "en": "Singer wanted to stop June, which made similar machines and called them Singer. The US Supreme Court said that anyone could make this type of machine and use the name once the patents had expired. But it had to be clear who had made the machine. June had not done that, so Singer won on that point.",
+      "de": "Singer wollte June stoppen, eine Firma, die ähnliche Maschinen baute und sie Singer nannte. Der Oberste Gerichtshof der USA entschied: Nach Ablauf der Patente durfte jeder den Maschinentyp bauen und den Namen verwenden. Es musste aber klar erkennbar sein, wer die Maschine gebaut hatte. Das war bei June nicht der Fall, daher bekam Singer in diesem Punkt recht."
+     },
+     "kilder": [
+      "singer-june-1896"
+     ]
+    },
+    {
+     "id": "singer-briley-1953",
+     "ar": "1953",
+     "land": "US",
+     "tittel": {
+      "no": "Ombygde Singer-maskiner måtte merkes",
+      "da": "Ombyggede Singer-maskiner skulle mærkes",
+      "sv": "Ombyggda Singermaskiner måste märkas",
+      "en": "Rebuilt Singers had to be labelled",
+      "de": "Umgebaute Singer-Maschinen mussten gekennzeichnet werden"
+     },
+     "tekst": {
+      "no": "Selgere i Atlanta satte motor og nye deler på gamle tråmaskiner fra Singer, malte dem og satte på nyere Singer-merker. Retten sa at det var lov å bygge om og selge maskinene. Men kjøperen måtte få vite at maskinen var ombygd, og at den en gang var en tråmaskin.",
+      "da": "Sælgere i Atlanta satte motor og nye dele på gamle trædemaskiner fra Singer, malede dem og satte nyere Singer-mærker på. Retten sagde, at det var lovligt at bygge om og sælge maskinerne. Men køberen skulle have at vide, at maskinen var ombygget, og at den engang var en trædemaskine.",
+      "sv": "Försäljare i Atlanta satte motor och nya delar på gamla trampmaskiner från Singer, målade dem och satte på nyare Singermärken. Domstolen sa att det var tillåtet att bygga om och sälja maskinerna. Men köparen måste få veta att maskinen var ombyggd och att den en gång var en trampmaskin.",
+      "en": "Dealers in Atlanta fitted motors and new parts to old Singer treadle machines, repainted them and added newer Singer decals. The court said it was lawful to rebuild and sell the machines. But buyers had to be told that the machine was rebuilt, and that it had once been a treadle machine.",
+      "de": "Händler in Atlanta rüsteten alte Singer-Tretmaschinen mit Motor und neuen Teilen aus, lackierten sie und brachten neuere Singer-Schriftzüge an. Das Gericht sagte, Umbau und Verkauf seien erlaubt. Käufer mussten aber erfahren, dass die Maschine umgebaut und früher eine Tretmaschine war."
+     },
+     "kilder": [
+      "singer-briley-1953"
+     ]
+    },
+    {
+     "id": "singer-sagar-1964",
+     "ar": "1964",
+     "land": "IN",
+     "tittel": {
+      "no": "«Sagar» var ikke for likt «Singer»",
+      "da": "»Sagar« lignede ikke »Singer« for meget",
+      "sv": "”Sagar” var inte för likt ”Singer”",
+      "en": "“Sagar” was not too close to “Singer”",
+      "de": "„Sagar“ war „Singer“ nicht zu ähnlich"
+     },
+     "tekst": {
+      "no": "En indisk symaskinhandler ville registrere varemerket «Sagar», et ord som betyr hav. Singer mente at det lignet for mye. Retten i Calcutta var uenig. Folk kjøper symaskin en eller to ganger i livet, og de ser og prøver den først.",
+      "da": "En indisk symaskinehandler ville registrere varemærket »Sagar«, et ord, der betyder hav. Singer mente, at det lignede for meget. Retten i Calcutta var uenig. Folk køber symaskine en eller to gange i livet, og de ser og prøver den først.",
+      "sv": "En indisk symaskinshandlare ville registrera varumärket ”Sagar”, ett ord som betyder hav. Singer ansåg att det var för likt. Domstolen i Calcutta höll inte med. Folk köper symaskin en eller två gånger i livet, och de ser och provar den först.",
+      "en": "An Indian sewing machine dealer wanted to register the trade mark “Sagar”, a word meaning sea. Singer said it was too similar. The court in Calcutta disagreed. People buy a sewing machine once or twice in their lives, and they look at it and try it first.",
+      "de": "Ein indischer Nähmaschinenhändler wollte die Marke „Sagar“ eintragen lassen, ein Wort für Meer. Singer fand sie zu ähnlich. Das Gericht in Kalkutta sah das anders. Eine Nähmaschine kauft man ein- oder zweimal im Leben, und man sieht sie an und probiert sie vorher aus."
+     },
+     "kilder": [
+      "singer-sagar-1964"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avbetaling",
+   "tittel": {
+    "no": "Når maskinen ikke var betalt",
+    "da": "Når maskinen ikke var betalt",
+    "sv": "När maskinen inte var betald",
+    "en": "When the machine was not paid for",
+    "de": "Wenn die Maschine nicht bezahlt war"
+   },
+   "avsnitt": [
+    {
+     "id": "singer-jernbanen-1888",
+     "ar": "1888",
+     "land": "GB",
+     "tittel": {
+      "no": "Symaskinen som pant for en togbillett",
+      "da": "Symaskinen som pant for en togbillet",
+      "sv": "Symaskinen som pant för en tågbiljett",
+      "en": "The sewing machine left as security for a train fare",
+      "de": "Die Nähmaschine als Pfand für eine Fahrkarte"
+     },
+     "tekst": {
+      "no": "En reisende uten billett satte igjen symaskinen sin som pant på en engelsk stasjon og kom aldri tilbake. Singer krevde den fra jernbanen, fordi den ikke var ferdig betalt. Singer fikk maskinen, men måtte dekke et mulig krav fra den reisende. Artikkelen viser ikke til rettspapirene.",
+      "da": "En rejsende uden billet efterlod sin symaskine som pant på en engelsk station og kom aldrig tilbage. Singer krævede den af jernbanen, fordi den ikke var betalt færdig. Singer fik maskinen, men skulle dække et muligt krav fra den rejsende. Artiklen henviser ikke til retsdokumenterne.",
+      "sv": "En resenär utan biljett lämnade sin symaskin som pant på en engelsk station och kom aldrig tillbaka. Singer krävde den av järnvägen, eftersom den inte var färdigbetald. Singer fick maskinen men skulle täcka ett eventuellt krav från resenären. Artikeln hänvisar inte till domstolshandlingarna.",
+      "en": "A traveller without a ticket left a sewing machine as security at an English station and never came back. Singer claimed it from the railway because it was not fully paid for. Singer got the machine but had to cover any later claim from the traveller. The article does not cite the court records.",
+      "de": "Eine reisende Person ohne Fahrkarte ließ ihre Nähmaschine als Pfand an einem englischen Bahnhof und kam nie zurück. Singer forderte sie von der Bahn, weil sie nicht abbezahlt war. Singer bekam die Maschine, musste aber für mögliche Ansprüche der reisenden Person einstehen. Der Artikel nennt keine Gerichtsakten."
+     },
+     "kilder": [
+      "singer-jernbanen-1888"
+     ]
+    },
+    {
+     "id": "mclaughlin-singer-1921",
+     "ar": "1921",
+     "land": "US",
+     "tittel": {
+      "no": "Symaskinen ble hentet med makt",
+      "da": "Symaskinen blev hentet med magt",
+      "sv": "Symaskinen hämtades med våld",
+      "en": "The machine was taken by force",
+      "de": "Die Maschine wurde mit Gewalt geholt"
+     },
+     "tekst": {
+      "no": "Et par i Pennsylvania leide en symaskin med faste betalinger. Singer mente de lå etter, paret mente alt var betalt. To menn tok maskinen med makt mens kona var syk og mannen var borte, og hun besvimte. Juryen ga paret erstatning, og ankedomstolen lot den stå.",
+      "da": "Et par i Pennsylvania lejede en symaskine med faste betalinger. Singer mente, at de var bagud, parret mente, at alt var betalt. To mænd tog maskinen med magt, mens konen var syg og manden var væk, og hun besvimede. Juryen gav parret erstatning, og appelretten lod den stå.",
+      "sv": "Ett par i Pennsylvania hyrde en symaskin mot fasta betalningar. Singer menade att de låg efter, paret att allt var betalt. Två män tog maskinen med våld medan hustrun var sjuk och mannen var borta, och hon svimmade. Juryn gav paret skadestånd, och appellationsdomstolen lät det stå fast.",
+      "en": "A couple in Pennsylvania leased a sewing machine with regular payments. Singer said they were behind; the couple said everything was paid. Two men took the machine by force while the wife was ill and her husband was away, and she fainted. The jury awarded the couple damages, and the appeal court upheld them.",
+      "de": "Ein Paar in Pennsylvania mietete eine Nähmaschine gegen regelmäßige Zahlungen. Singer sagte, sie seien im Rückstand, das Paar sagte, alles sei bezahlt. Zwei Männer nahmen die Maschine mit Gewalt mit, während die Frau krank und ihr Mann nicht da war, und sie wurde ohnmächtig. Die Jury sprach dem Paar Schadenersatz zu, und das Berufungsgericht bestätigte das."
+     },
+     "kilder": [
+      "mclaughlin-singer-1921"
+     ]
+    },
+    {
+     "id": "wilson-singer-1922",
+     "ar": "1922",
+     "land": "US",
+     "tittel": {
+      "no": "Firmaet hadde ansvar for innkreveren",
+      "da": "Firmaet havde ansvar for opkræveren",
+      "sv": "Företaget ansvarade för inkasseraren",
+      "en": "The company answered for its collector",
+      "de": "Die Firma haftete für ihren Kassierer"
+     },
+     "tekst": {
+      "no": "En kvinne i North Carolina kunne ikke betale avdraget den dagen innkreveren kom. Hun fortalte at han skjelte henne ut og dro i symaskinen. Delstatens høyesterett mente at Singer hadde ansvaret, selv om mannen gikk lenger enn han hadde lov til.",
+      "da": "En kvinde i North Carolina kunne ikke betale afdraget den dag, opkræveren kom. Hun fortalte, at han skældte hende ud og trak i symaskinen. Delstatens højesteret mente, at Singer havde ansvaret, selv om manden gik længere, end han havde lov til.",
+      "sv": "En kvinna i North Carolina kunde inte betala den dag inkasseraren kom. Hon berättade att han skällde ut henne och drog i symaskinen. Delstatens högsta domstol ansåg att Singer hade ansvaret, även om mannen gick längre än han fick.",
+      "en": "A woman in North Carolina could not pay the instalment on the day the collector came. She said he cursed her and pulled at the sewing machine. The state’s highest court found Singer responsible, even though the man went further than he was allowed to.",
+      "de": "Eine Frau in North Carolina konnte die Rate an dem Tag nicht zahlen, als der Kassierer kam. Sie sagte aus, er habe sie beschimpft und an der Nähmaschine gezerrt. Das oberste Gericht des Bundesstaats hielt Singer für verantwortlich, obwohl der Mann weiter ging, als er durfte."
+     },
+     "kilder": [
+      "wilson-singer-1922"
+     ]
+    },
+    {
+     "id": "singer-hayes-1927",
+     "ar": "1927",
+     "land": "US",
+     "tittel": {
+      "no": "Retten til maskinen, men ikke til å bryte seg inn",
+      "da": "Ret til maskinen, men ikke til at bryde ind",
+      "sv": "Rätt till maskinen, men inte att bryta sig in",
+      "en": "A right to the machine, but not to break in",
+      "de": "Recht auf die Maschine, aber nicht auf Einbruch"
+     },
+     "tekst": {
+      "no": "En kunde i Alabama lå flere måneder etter med betalingen, og Singer hentet symaskinen mens hun var borte. Ankedomstolen sa at Singer eide maskinen og kunne ta den tilbake på fredelig vis. Men ingen eier har lov til å bryte seg inn i et hjem. Saken ble sendt tilbake til ny behandling.",
+      "da": "En kunde i Alabama var flere måneder bagud med betalingen, og Singer hentede symaskinen, mens hun var væk. Appelretten sagde, at Singer ejede maskinen og kunne tage den tilbage på fredelig vis. Men ingen ejer har lov til at bryde ind i et hjem. Sagen blev sendt tilbage til ny behandling.",
+      "sv": "En kund i Alabama låg flera månader efter med betalningen, och Singer hämtade symaskinen medan hon var borta. Appellationsdomstolen sa att Singer ägde maskinen och fick ta tillbaka den på ett fredligt sätt. Men ingen ägare får bryta sig in i ett hem. Målet skickades tillbaka för ny prövning.",
+      "en": "A customer in Alabama was several months behind with payments, and Singer took the sewing machine while she was away. The appeal court said Singer owned the machine and could take it back peaceably. But no owner may break into a home. The case was sent back to be heard again.",
+      "de": "Eine Kundin in Alabama war mehrere Monate im Rückstand, und Singer holte die Nähmaschine, während sie weg war. Das Berufungsgericht sagte, die Maschine gehöre Singer und dürfe friedlich zurückgeholt werden. Aber kein Eigentümer darf in eine Wohnung einbrechen. Der Fall wurde zur neuen Verhandlung zurückgegeben."
+     },
+     "kilder": [
+      "singer-hayes-1927"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "handel",
+   "tittel": {
+    "no": "Salg, reklame og toll",
+    "da": "Salg, reklame og told",
+    "sv": "Försäljning, reklam och tull",
+    "en": "Sales, advertising and customs",
+    "de": "Verkauf, Werbung und Zoll"
+   },
+   "avsnitt": [
+    {
+     "id": "webber-virginia-1880",
+     "ar": "1880",
+     "land": "US",
+     "tittel": {
+      "no": "Symaskinselgeren og avgiften",
+      "da": "Symaskinesælgeren og afgiften",
+      "sv": "Symaskinsförsäljaren och avgiften",
+      "en": "The sewing machine agent and the licence tax",
+      "de": "Der Nähmaschinenvertreter und die Abgabe"
+     },
+     "tekst": {
+      "no": "En selger for Singer ble dømt i Virginia fordi han solgte symaskiner uten lokal bevilling. USAs høyesterett opphevet dommen. Avgiften gjaldt bare selgere av varer fra andre delstater, og det var ulovlig forskjellsbehandling. Et patent ga derimot ikke fritak fra avgifter.",
+      "da": "En sælger for Singer blev dømt i Virginia, fordi han solgte symaskiner uden lokal bevilling. USA's højesteret ophævede dommen. Afgiften gjaldt kun sælgere af varer fra andre delstater, og det var ulovlig forskelsbehandling. Et patent gav derimod ikke fritagelse for afgifter.",
+      "sv": "En försäljare för Singer dömdes i Virginia för att han sålde symaskiner utan lokalt tillstånd. USA:s högsta domstol upphävde domen. Avgiften gällde bara försäljare av varor från andra delstater, och det var olaglig särbehandling. Ett patent gav däremot ingen befrielse från avgifter.",
+      "en": "An agent for Singer was convicted in Virginia for selling sewing machines without a local licence. The US Supreme Court reversed the judgment. The tax applied only to agents selling goods from other states, which was unlawful discrimination. A patent, however, gave no exemption from licence rules.",
+      "de": "Ein Vertreter von Singer wurde in Virginia verurteilt, weil er Nähmaschinen ohne örtliche Lizenz verkaufte. Der Oberste Gerichtshof der USA hob das Urteil auf. Die Abgabe galt nur für Verkäufer von Waren aus anderen Bundesstaaten, und das war eine unzulässige Benachteiligung. Ein Patent befreite dagegen nicht von solchen Regeln."
+     },
+     "kilder": [
+      "webber-virginia-1880"
+     ]
+    },
+    {
+     "id": "herko-1954",
+     "ar": "1954",
+     "land": "US",
+     "tittel": {
+      "no": "To flyktninger og en tollregning",
+      "da": "To flygtninge og en toldregning",
+      "sv": "Två flyktingar och en tullräkning",
+      "en": "Two refugees and a customs bill",
+      "de": "Zwei Flüchtlinge und eine Zollrechnung"
+     },
+     "tekst": {
+      "no": "To flyktninger startet firma i New York i 1950. Den ene hadde vært mekaniker i en symaskinfabrikk, så de importerte nåler og symaskindeler fra Tyskland. Verdien ble oppgitt for lavt, og de fikk ekstra toll. Tollretten mente at de ikke hadde prøvd å lure noen, og ga dem medhold.",
+      "da": "To flygtninge startede firma i New York i 1950. Den ene havde været mekaniker på en symaskinefabrik, så de importerede nåle og symaskinedele fra Tyskland. Værdien blev oplyst for lavt, og de fik ekstra told. Toldretten mente, at de ikke havde prøvet at snyde nogen, og gav dem medhold.",
+      "sv": "Två flyktingar startade företag i New York 1950. Den ene hade varit mekaniker på en symaskinsfabrik, så de importerade nålar och symaskinsdelar från Tyskland. Värdet angavs för lågt, och de fick extra tull. Tulldomstolen ansåg att de inte hade försökt lura någon och gav dem rätt.",
+      "en": "Two refugees started a company in New York in 1950. One had been a mechanic in a sewing machine factory, so they imported needles and sewing machine parts from Germany. The value was declared too low, and they were charged extra duty. The customs court found they had not tried to deceive anyone and ruled for them.",
+      "de": "Zwei Flüchtlinge gründeten 1950 in New York eine Firma. Einer war Mechaniker in einer Nähmaschinenfabrik gewesen, also importierten sie Nadeln und Nähmaschinenteile aus Deutschland. Der Wert wurde zu niedrig angegeben, und sie mussten zusätzlichen Zoll zahlen. Das Zollgericht sah keine Täuschungsabsicht und gab ihnen recht."
+     },
+     "kilder": [
+      "herko-1954"
+     ]
+    },
+    {
+     "id": "ftc-household-1955",
+     "ar": "1955",
+     "land": "US",
+     "tittel": {
+      "no": "Produksjonslandet måtte stå tydelig",
+      "da": "Produktionslandet skulle stå tydeligt",
+      "sv": "Tillverkningslandet måste synas tydligt",
+      "en": "The country of origin had to be clear",
+      "de": "Das Herstellungsland musste klar erkennbar sein"
+     },
+     "tekst": {
+      "no": "En butikk i Washington solgte japanske symaskiner under navnet «American Home». Handelstilsynet krevde at produksjonslandet skulle stå tydelig på maskinen. Butikken fikk heller ikke lokke med tilbud den ikke mente å selge. Saken gjaldt markedsføringen, ikke kvaliteten på maskinene. Dette var et tilsyn, ikke en domstol.",
+      "da": "En butik i Washington solgte japanske symaskiner under navnet »American Home«. Handelstilsynet krævede, at produktionslandet skulle stå tydeligt på maskinen. Butikken måtte heller ikke lokke med tilbud, den ikke mente at sælge. Sagen gjaldt markedsføringen, ikke maskinernes kvalitet. Det var et tilsyn, ikke en domstol.",
+      "sv": "En butik i Washington sålde japanska symaskiner under namnet ”American Home”. Handelsmyndigheten krävde att tillverkningslandet skulle stå tydligt på maskinen. Butiken fick inte heller locka med erbjudanden den inte menade att sälja. Ärendet gällde marknadsföringen, inte maskinernas kvalitet. Detta var en myndighet, inte en domstol.",
+      "en": "A shop in Washington sold Japanese sewing machines under the name “American Home”. The trade commission required the country of origin to be clearly shown on the machine. The shop was also told to stop advertising offers it did not mean to sell. The case was about the marketing, not the quality of the machines. This was a government agency, not a court.",
+      "de": "Ein Geschäft in Washington verkaufte japanische Nähmaschinen unter dem Namen „American Home“. Die Handelsbehörde verlangte, dass das Herstellungsland deutlich auf der Maschine steht. Das Geschäft durfte auch nicht mit Angeboten locken, die es gar nicht verkaufen wollte. Es ging um die Werbung, nicht um die Qualität der Maschinen. Dies war eine Behörde, kein Gericht."
+     },
+     "kilder": [
+      "ftc-household-1955"
+     ]
+    },
+    {
+     "id": "necchi-1965",
+     "ar": "1965",
+     "land": "US",
+     "tittel": {
+      "no": "Necchi og importøren skilte lag",
+      "da": "Necchi og importøren gik hver til sit",
+      "sv": "Necchi och importören gick skilda vägar",
+      "en": "Necchi and its importer parted ways",
+      "de": "Necchi und der Importeur trennten sich"
+     },
+     "tekst": {
+      "no": "Ett firma hadde enerett på å selge Necchi i USA fra 1948 til 1963. Da Necchi ikke ville forlenge avtalen, kom firmaet med ni krav. Retten sa at bare to av dem, om deler og garanti, skulle avgjøres av voldgift.",
+      "da": "Et firma havde eneret på at sælge Necchi i USA fra 1948 til 1963. Da Necchi ikke ville forlænge aftalen, kom firmaet med ni krav. Retten sagde, at kun to af dem, om dele og garanti, skulle afgøres ved voldgift.",
+      "sv": "Ett företag hade ensamrätt att sälja Necchi i USA från 1948 till 1963. När Necchi inte ville förlänga avtalet kom företaget med nio krav. Domstolen sa att bara två av dem, om delar och garanti, skulle avgöras genom skiljedom.",
+      "en": "One company had the sole right to sell Necchi in the USA from 1948 to 1963. When Necchi would not renew the agreement, the company made nine claims. The court said that only two of them, on parts and warranty, should go to arbitration.",
+      "de": "Eine Firma hatte von 1948 bis 1963 das alleinige Recht, Necchi in den USA zu verkaufen. Als Necchi den Vertrag nicht verlängern wollte, stellte die Firma neun Forderungen. Das Gericht entschied, dass nur zwei davon, zu Teilen und Garantie, vor ein Schiedsgericht gehörten."
+     },
+     "kilder": [
+      "necchi-1965"
+     ]
+    },
+    {
+     "id": "steeb-1965",
+     "ar": "1965",
+     "land": "US",
+     "tittel": {
+      "no": "White-maskiner laget i Japan",
+      "da": "White-maskiner lavet i Japan",
+      "sv": "White-maskiner tillverkade i Japan",
+      "en": "White machines made in Japan",
+      "de": "White-Maschinen aus Japan"
+     },
+     "tekst": {
+      "no": "Saken gjaldt hvilken verdi tollen skulle regnes av. Dommen viser at Fukusuke Tabi i Sakai i Japan laget symaskiner med motor som ble solgt under merket White i USA. Modellene var 263, 363, 463 og 1563.",
+      "da": "Sagen gjaldt, hvilken værdi tolden skulle beregnes af. Dommen viser, at Fukusuke Tabi i Sakai i Japan lavede symaskiner med motor, der blev solgt under mærket White i USA. Modellerne var 263, 363, 463 og 1563.",
+      "sv": "Målet gällde vilket värde tullen skulle räknas på. Domen visar att Fukusuke Tabi i Sakai i Japan tillverkade symaskiner med motor som såldes under märket White i USA. Modellerna var 263, 363, 463 och 1563.",
+      "en": "The case was about which value the duty should be based on. The decision shows that Fukusuke Tabi in Sakai, Japan, made motorised sewing machines sold under the White brand in the USA. The models were 263, 363, 463 and 1563.",
+      "de": "Es ging darum, nach welchem Wert der Zoll berechnet wird. Die Entscheidung zeigt, dass Fukusuke Tabi in Sakai in Japan Nähmaschinen mit Motor baute, die in den USA unter der Marke White verkauft wurden. Die Modelle waren 263, 363, 463 und 1563."
+     },
+     "kilder": [
+      "steeb-1965"
+     ]
+    },
+    {
+     "id": "ftc-olson-1967",
+     "ar": "1967",
+     "land": "US",
+     "tittel": {
+      "no": "Den billige Singeren var bare et lokketilbud",
+      "da": "Den billige Singer var kun et lokketilbud",
+      "sv": "Den billiga Singern var bara ett lockerbjudande",
+      "en": "The cheap Singer was only bait",
+      "de": "Die billige Singer war nur ein Lockangebot"
+     },
+     "tekst": {
+      "no": "En butikk i Washington annonserte billige, brukte Singer-maskiner, men styrte kundene over til dyrere maskiner. På 21 måneder solgte den 36 brukte Singer og 613 dyrere maskiner av andre merker. Handelstilsynet forbød metoden. Dette var et tilsyn, ikke en domstol.",
+      "da": "En butik i Washington annoncerede med billige, brugte Singer-maskiner, men styrede kunderne over til dyrere maskiner. På 21 måneder solgte den 36 brugte Singer og 613 dyrere maskiner af andre mærker. Handelstilsynet forbød metoden. Det var et tilsyn, ikke en domstol.",
+      "sv": "En butik i Washington annonserade om billiga, begagnade Singermaskiner men styrde över kunderna till dyrare maskiner. På 21 månader sålde den 36 begagnade Singer och 613 dyrare maskiner av andra märken. Handelsmyndigheten förbjöd metoden. Detta var en myndighet, inte en domstol.",
+      "en": "A shop in Washington advertised cheap used Singers but steered customers to dearer machines. In 21 months it sold 36 used Singers and 613 dearer machines of other makes. The trade commission banned the method. This was a government agency, not a court.",
+      "de": "Ein Geschäft in Washington warb mit billigen gebrauchten Singer-Maschinen, lenkte die Kundschaft aber zu teureren Maschinen. In 21 Monaten verkaufte es 36 gebrauchte Singer und 613 teurere Maschinen anderer Marken. Die Handelsbehörde verbot die Methode. Dies war eine Behörde, kein Gericht."
+     },
+     "kilder": [
+      "ftc-olson-1967"
+     ]
+    },
+    {
+     "id": "symaskinfirma-hokkaido",
+     "ar": "",
+     "land": "JP",
+     "tittel": {
+      "no": "Symaskinfirmaet på Hokkaido",
+      "da": "Symaskinefirmaet på Hokkaido",
+      "sv": "Symaskinsföretaget på Hokkaido",
+      "en": "The sewing machine company in Hokkaido",
+      "de": "Die Nähmaschinenfirma auf Hokkaido"
+     },
+     "tekst": {
+      "no": "Et japansk symaskinfirma lot en mann selge symaskiner i firmaets navn på Hokkaido. Han solgte også elektriske apparater uten lov. Japans høyesterett sa at firmaet bare hadde ansvar for det som hørte til symaskinhandelen. Siden oppgir ikke året.",
+      "da": "Et japansk symaskinefirma lod en mand sælge symaskiner i firmaets navn på Hokkaido. Han solgte også elektriske apparater uden lov. Japans højesteret sagde, at firmaet kun havde ansvar for det, der hørte til symaskinehandlen. Siden oplyser ikke året.",
+      "sv": "Ett japanskt symaskinsföretag lät en man sälja symaskiner i företagets namn på Hokkaido. Han sålde också elapparater utan lov. Japans högsta domstol sa att företaget bara ansvarade för det som hörde till symaskinshandeln. Sidan anger inte året.",
+      "en": "A Japanese sewing machine company let a man sell sewing machines under its name in Hokkaido. He also sold electrical appliances without permission. Japan’s Supreme Court said the company was responsible only for what belonged to the sewing machine trade. The page does not give the year.",
+      "de": "Eine japanische Nähmaschinenfirma ließ einen Mann auf Hokkaido unter ihrem Namen Nähmaschinen verkaufen. Er verkaufte ohne Erlaubnis auch Elektrogeräte. Japans Oberster Gerichtshof sagte, die Firma hafte nur für das, was zum Nähmaschinenhandel gehöre. Die Seite nennt kein Jahr."
+     },
+     "kilder": [
+      "symaskinfirma-hokkaido"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arbeid",
+   "tittel": {
+    "no": "Folk som arbeidet med symaskiner",
+    "da": "Folk, der arbejdede med symaskiner",
+    "sv": "Människor som arbetade med symaskiner",
+    "en": "People who worked with sewing machines",
+    "de": "Menschen, die mit Nähmaschinen arbeiteten"
+   },
+   "avsnitt": [
+    {
+     "id": "portolano-albano-1955",
+     "ar": "1955",
+     "land": "US",
+     "tittel": {
+      "no": "Hjemmesyersken som ble skadet",
+      "da": "Hjemmesyersken, der kom til skade",
+      "sv": "Hemsömmerskan som skadades",
+      "en": "The home sewer who was injured",
+      "de": "Die verletzte Heimnäherin"
+     },
+     "tekst": {
+      "no": "En kvinne i New York sydde kjoler hjemme på akkord. Hun slo beinet mot symaskinen mens hun arbeidet, og døde omtrent åtte uker senere. Arbeidsskadenemnda regnet det som en arbeidsulykke. Domstolen skrev at vedtaket hadde støtte, men resten av dommen er ikke åpen på siden.",
+      "da": "En kvinde i New York syede kjoler hjemme på akkord. Hun slog benet mod symaskinen, mens hun arbejdede, og døde omkring otte uger senere. Arbejdsskadenævnet regnede det som en arbejdsulykke. Domstolen skrev, at afgørelsen havde støtte, men resten af dommen er ikke åben på siden.",
+      "sv": "En kvinna i New York sydde klänningar hemma på ackord. Hon slog benet i symaskinen medan hon arbetade och dog ungefär åtta veckor senare. Arbetsskadenämnden räknade det som en arbetsolycka. Domstolen skrev att beslutet hade stöd, men resten av domen är inte öppen på sidan.",
+      "en": "A woman in New York sewed dresses at home for piece rates. She hit her leg on the sewing machine while working and died about eight weeks later. The compensation board treated it as an accident at work. The court wrote that the finding was supported, but the rest of the decision is not open on the page.",
+      "de": "Eine Frau in New York nähte zu Hause Kleider im Stücklohn. Sie stieß sich bei der Arbeit das Bein an der Nähmaschine und starb etwa acht Wochen später. Die Unfallbehörde wertete es als Arbeitsunfall. Das Gericht schrieb, die Feststellung sei gestützt, der Rest der Entscheidung ist auf der Seite aber nicht frei zugänglich."
+     },
+     "kilder": [
+      "portolano-albano-1955"
+     ]
+    },
+    {
+     "id": "singer-tokyo-sluttvederlag",
+     "ar": "1966–1968",
+     "land": "JP",
+     "tittel": {
+      "no": "Sluttpakken hos Singer i Japan",
+      "da": "Fratrædelsesgodtgørelsen hos Singer i Japan",
+      "sv": "Avgångsvederlaget hos Singer i Japan",
+      "en": "The leaving allowance at Singer in Japan",
+      "de": "Die Abfindung bei Singer in Japan"
+     },
+     "tekst": {
+      "no": "En ansatt sluttet hos Singer i Japan i 1966 og skrev under på at han ikke hadde flere krav. Siden krevde han sluttvederlag på litt over 4 millioner yen. Han vant i Tokyo i 1968, men tapte i ankedomstolen, som mente at han frivillig hadde gitt fra seg pengene.",
+      "da": "En ansat stoppede hos Singer i Japan i 1966 og skrev under på, at han ikke havde flere krav. Senere krævede han en fratrædelsesgodtgørelse på lidt over 4 millioner yen. Han vandt i Tokyo i 1968, men tabte i appelretten, som mente, at han frivilligt havde givet afkald på pengene.",
+      "sv": "En anställd slutade hos Singer i Japan 1966 och skrev under på att han inte hade fler krav. Senare krävde han ett avgångsvederlag på drygt 4 miljoner yen. Han vann i Tokyo 1968 men förlorade i appellationsdomstolen, som ansåg att han frivilligt hade avstått från pengarna.",
+      "en": "An employee left Singer in Japan in 1966 and signed that he had no further claims. He later claimed a leaving allowance of just over 4 million yen. He won in Tokyo in 1968 but lost in the appeal court, which found that he had given up the money of his own free will.",
+      "de": "Ein Angestellter verließ Singer in Japan 1966 und unterschrieb, dass er keine Ansprüche mehr habe. Später forderte er eine Abfindung von gut 4 Millionen Yen. Er gewann 1968 in Tokio, verlor aber vor dem Berufungsgericht, das meinte, er habe freiwillig auf das Geld verzichtet."
+     },
+     "kilder": [
+      "singer-tokyo-sluttvederlag"
+     ]
+    },
+    {
+     "id": "ford-syersker-lse",
+     "ar": "1968–1984",
+     "land": "GB",
+     "tittel": {
+      "no": "Syerskene hos Ford",
+      "da": "Syerskerne hos Ford",
+      "sv": "Sömmerskorna hos Ford",
+      "en": "The sewing machinists at Ford",
+      "de": "Die Näherinnen bei Ford"
+     },
+     "tekst": {
+      "no": "Kvinnene som sydde bilseter hos Ford i England, streiket i 1968 fordi arbeidet deres ble satt i en lavere lønnsklasse. De fikk høyere lønn, men ikke klassen. Etter en ny streik i 1984 avgjorde en uavhengig voldgift at arbeidet var faglært. Dette var voldgift, ikke en domstol.",
+      "da": "Kvinderne, der syede bilsæder hos Ford i England, strejkede i 1968, fordi deres arbejde blev sat i en lavere lønklasse. De fik højere løn, men ikke klassen. Efter en ny strejke i 1984 afgjorde en uafhængig voldgift, at arbejdet var faglært. Det var voldgift, ikke en domstol.",
+      "sv": "Kvinnorna som sydde bilsäten hos Ford i England strejkade 1968 eftersom deras arbete placerades i en lägre löneklass. De fick högre lön men inte klassen. Efter en ny strejk 1984 avgjorde en oberoende skiljenämnd att arbetet var yrkesarbete. Detta var skiljedom, inte en domstol.",
+      "en": "The women who sewed car seats at Ford in England went on strike in 1968 because their work was put in a lower pay grade. They got higher pay but not the grade. After another strike in 1984, an independent arbitration panel ruled that the work was skilled. This was arbitration, not a court.",
+      "de": "Die Frauen, die bei Ford in England Autositze nähten, streikten 1968, weil ihre Arbeit niedriger eingestuft wurde. Sie bekamen mehr Lohn, aber nicht die Einstufung. Nach einem weiteren Streik 1984 entschied ein unabhängiges Schiedsgremium, dass es Facharbeit war. Das war ein Schiedsverfahren, kein Gericht."
+     },
+     "kilder": [
+      "ford-syersker-lse"
+     ]
+    }
+   ]
+  }
+ ]
+}

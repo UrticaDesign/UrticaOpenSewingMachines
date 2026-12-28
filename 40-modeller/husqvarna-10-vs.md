@@ -29,9 +29,9 @@ sources:
     tittel: "Husqvarna VS, bruksanvisning"
     url: "https://archive.org/details/husqvarna-vs-user-manual-en"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Trykt i Jönköping i 1946. Tråkke, lang spole i skyttel som svinger, og nål Husqvarna type 705."
@@ -74,6 +74,11 @@ Svart rettsømsmaskin med svingende skyttel og lang spole.
 ## Historien
 
 Klasse 10, også kalt VS, ble laget helt fra 1914 til 1960. (503)
+
+
+## Dette er spesielt
+
+Skyttelen svinger fram og tilbake med en lang spole inni. Tråden må ligge riktig i skyttelen for at maskinen skal sy. (141)
 
 
 ## Opplysninger

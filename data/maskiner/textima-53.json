@@ -1,0 +1,171 @@
+{
+  "id": "textima-53",
+  "merke": "Textima",
+  "modell": "53",
+  "klasse": "53",
+  "undermerker": [],
+  "aar_fra": 1961,
+  "aar_til": 1961,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Altenburg",
+      "region": "",
+      "land": "DDR (Tyskland)",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Museets maskin er laget i 1961",
+        "da": "Museets maskine er lavet i 1961",
+        "sv": "Museets maskin är tillverkad 1961",
+        "en": "The museum's machine was made in 1961",
+        "de": "Die Maschine des Museums wurde 1961 gebaut"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-textima-53"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Altenburg, DDR (Tyskland)",
+        "da": "Altenburg, DDR (Tyskland)",
+        "sv": "Altenburg, DDR (Tyskland)",
+        "en": "Altenburg, East Germany",
+        "de": "Altenburg, DDR (Deutschland)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-textima-53"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight stitch, zigzag and decorative stitches",
+        "de": "Geradstich, Zickzack und Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-textima-53"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkkemaskin",
+        "da": "Trædemaskine",
+        "sv": "Trampmaskin",
+        "en": "Treadle",
+        "de": "Tretmaschine"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-textima-53"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Østtysk zigzagmaskin med tråkke.",
+    "da": "Østtysk zigzagmaskine med trædeværk.",
+    "sv": "Östtysk sicksackmaskin med trampa.",
+    "en": "East German zigzag machine with a treadle.",
+    "de": "Ostdeutsche Zickzackmaschine mit Tretantrieb."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Maskinen syr både nyttesting og pyntesting, og drives likevel med føttene. Den står i skap.",
+          "da": "Maskinen syr både nyttesting og pyntesting og drives alligevel med fødderne. Den står i skab.",
+          "sv": "Maskinen syr både nyttostygn och dekorstygn men drivs ändå med fötterna. Den står i skåp.",
+          "en": "The machine sews both utility and decorative stitches, yet it is driven by foot. It stands in a cabinet.",
+          "de": "Die Maschine näht Nutz- und Zierstiche und wird trotzdem mit den Füßen angetrieben. Sie steht in einem Schrank."
+        },
+        "kilder": [
+          "museum-textima-53"
+        ]
+      }
+    ]
+  }
+}

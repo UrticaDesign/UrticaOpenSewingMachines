@@ -1,0 +1,237 @@
+{
+  "id": "elna-zig-zag",
+  "merke": "Elna",
+  "modell": "Zig-Zag og ZZ",
+  "klasse": "ZZ",
+  "undermerker": [
+    "Klasse 21",
+    "Plana 23",
+    "ZZ"
+  ],
+  "aar_fra": 1956,
+  "aar_til": 1977,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Genève",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal",
+    "knespak"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ovenfra",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1956–1977",
+        "da": "1956–1977",
+        "sv": "1956–1977",
+        "en": "1956–1977",
+        "de": "1956–1977"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-zz"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Genève, Sveits",
+        "da": "Genève, Schweiz",
+        "sv": "Genève, Schweiz",
+        "en": "Genève, Switzerland",
+        "de": "Genf, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-elna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight and zigzag stitch",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-zz"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor",
+        "de": "Elektromotor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-plana-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal eller knespak til 1964, deretter fotpedal",
+        "da": "Fodpedal eller knæarm til 1964, derefter fodpedal",
+        "sv": "Fotpedal eller knäspak till 1964, därefter fotpedal",
+        "en": "Foot control or knee lever until 1964, then foot control",
+        "de": "Fußpedal oder Kniehebel bis 1964, danach Fußpedal"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-zz"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm. Det finnes også en flat utgave, Plana.",
+        "da": "Friarm. Der findes også en flad udgave, Plana.",
+        "sv": "Friarm. Det finns också ett plant utförande, Plana.",
+        "en": "Free arm. There is also a flat version, Plana.",
+        "de": "Freiarm. Es gibt auch eine flache Ausführung, Plana."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-plana-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-plana-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen legges rett i griperen",
+        "da": "Spolen lægges direkte i griberen",
+        "sv": "Spolen läggs direkt i griparen",
+        "en": "The bobbin goes straight into the hook",
+        "de": "Die Spule wird direkt in den Greifer gelegt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-plana-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot spolen",
+        "da": "Flad side mod spolen",
+        "sv": "Platt sida mot spolen",
+        "en": "Flat side towards the bobbin",
+        "de": "Flache Seite zur Spule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på merkeplaten. Sammenlign med strømnettet.",
+        "da": "Spændingen står på mærkepladen. Sammenlign med elnettet.",
+        "sv": "Spänningen står på märkplåten. Jämför med elnätet.",
+        "en": "The voltage is on the rating plate. Compare it with the mains.",
+        "de": "Die Spannung steht auf dem Typenschild. Vergleiche sie mit dem Stromnetz."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-plana-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Friarmsmaskin med rettsøm og zigzagsøm.",
+    "da": "Friarmsmaskine med ligesøm og zigzagsøm.",
+    "sv": "Friarmsmaskin med raksöm och sicksacksöm.",
+    "en": "Free-arm machine with straight stitch and zigzag.",
+    "de": "Freiarmmaschine mit Geradstich und Zickzack."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Zig-Zag ble laget fra 1956 til 1977. De første har rund kropp. Senere ble den kantet, og fra 1964 fikk den samme form som Star-serien.",
+          "da": "Zig-Zag blev lavet fra 1956 til 1977. De første har rund krop. Senere blev den kantet, og fra 1964 fik den samme form som Star-serien.",
+          "sv": "Zig-Zag tillverkades från 1956 till 1977. De första har rund kropp. Senare blev den kantig, och från 1964 fick den samma form som Star-serien.",
+          "en": "The Zig-Zag was made from 1956 to 1977. The first ones have a rounded body. Later it became square, and from 1964 it had the same shape as the Star series.",
+          "de": "Die Zig-Zag wurde von 1956 bis 1977 gebaut. Die ersten haben ein rundes Gehäuse. Später wurde es kantig, und ab 1964 hatte sie dieselbe Form wie die Star-Serie."
+        },
+        "kilder": [
+          "ismacs-elna-zz"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Fargen hjelper deg å finne alderen: lysegrønn til 1958, beige til 1963, grå til 1964 og hvit med grå topp etterpå.",
+          "da": "Farven hjælper dig med at finde alderen: lysegrøn til 1958, beige til 1963, grå til 1964 og hvid med grå top derefter.",
+          "sv": "Färgen hjälper dig att hitta åldern: ljusgrön till 1958, beige till 1963, grå till 1964 och vit med grå topp därefter.",
+          "en": "The colour helps you find its age: light green until 1958, beige until 1963, grey until 1964 and white with a grey top after that.",
+          "de": "Die Farbe hilft dir beim Alter: hellgrün bis 1958, beige bis 1963, grau bis 1964 und danach weiß mit grauem Oberteil."
+        },
+        "kilder": [
+          "ismacs-elna-zz"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "id": "elna-rettsom",
+  "merke": "Elna",
+  "modell": "Rettsøm og EC",
+  "klasse": "EC",
+  "undermerker": [
+    "Klasse 11",
+    "Plana 13",
+    "EC"
+  ],
+  "aar_fra": 1958,
+  "aar_til": 1975,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Genève",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal",
+    "knespak"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ovenfra",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1958–1975",
+        "da": "1958–1975",
+        "sv": "1958–1975",
+        "en": "1958–1975",
+        "de": "1958–1975"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-ss"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Genève, Sveits",
+        "da": "Genève, Schweiz",
+        "sv": "Genève, Schweiz",
+        "en": "Genève, Switzerland",
+        "de": "Genf, Schweiz"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "needlebar-elna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-ss"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor",
+        "de": "Elektromotor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-plana-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal eller knespak til 1964, deretter fotpedal",
+        "da": "Fodpedal eller knæarm til 1964, derefter fodpedal",
+        "sv": "Fotpedal eller knäspak till 1964, därefter fotpedal",
+        "en": "Foot control or knee lever until 1964, then foot control",
+        "de": "Fußpedal oder Kniehebel bis 1964, danach Fußpedal"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ismacs-elna-ss"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm. Det finnes også en flat utgave, Plana.",
+        "da": "Friarm. Der findes også en flad udgave, Plana.",
+        "sv": "Friarm. Det finns också ett plant utförande, Plana.",
+        "en": "Free arm. There is also a flat version, Plana.",
+        "de": "Freiarm. Es gibt auch eine flache Ausführung, Plana."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-plana-manual"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-plana-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen legges rett i griperen",
+        "da": "Spolen lægges direkte i griberen",
+        "sv": "Spolen läggs direkt i griparen",
+        "en": "The bobbin goes straight into the hook",
+        "de": "Die Spule wird direkt in den Greifer gelegt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-plana-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot spolen",
+        "da": "Flad side mod spolen",
+        "sv": "Platt sida mot spolen",
+        "en": "Flat side towards the bobbin",
+        "de": "Flache Seite zur Spule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-sp-st-su-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på merkeplaten. Sammenlign med strømnettet.",
+        "da": "Spændingen står på mærkepladen. Sammenlign med elnettet.",
+        "sv": "Spänningen står på märkplåten. Jämför med elnätet.",
+        "en": "The voltage is on the rating plate. Compare it with the mains.",
+        "de": "Die Spannung steht auf dem Typenschild. Vergleiche sie mit dem Stromnetz."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "elna-plana-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Enkel Elna som bare syr rettsøm.",
+    "da": "Enkel Elna, der kun syr ligesøm.",
+    "sv": "Enkel Elna som bara syr raksöm.",
+    "en": "Simple Elna that sews straight stitch only.",
+    "de": "Einfache Elna, die nur Geradstich näht."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Den enkleste Elna ble laget i flere utgaver: beige fra 1958, grå fra 1963 og elfenbenshvit med grå topp fra 1964. Fra 1972 het den EC.",
+          "da": "Den enkleste Elna blev lavet i flere udgaver: beige fra 1958, grå fra 1963 og elfenbenshvid med grå top fra 1964. Fra 1972 hed den EC.",
+          "sv": "Den enklaste Elna tillverkades i flera utföranden: beige från 1958, grå från 1963 och elfenbensvit med grå topp från 1964. Från 1972 hette den EC.",
+          "en": "The simplest Elna was made in several versions: beige from 1958, grey from 1963 and ivory with a grey top from 1964. From 1972 it was called the EC.",
+          "de": "Die einfachste Elna gab es in mehreren Ausführungen: beige ab 1958, grau ab 1963 und elfenbeinweiß mit grauem Oberteil ab 1964. Ab 1972 hieß sie EC."
+        },
+        "kilder": [
+          "ismacs-elna-ss"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Fra 1968 kom fotpedal med elektronisk styring og to fartsområder.",
+          "da": "Fra 1968 kom fodpedal med elektronisk styring og to hastighedsområder.",
+          "sv": "Från 1968 kom en fotpedal med elektronisk styrning och två hastighetsområden.",
+          "en": "From 1968 it came with an electronic foot control with two speed ranges.",
+          "de": "Ab 1968 gab es ein Fußpedal mit elektronischer Steuerung und zwei Geschwindigkeitsbereichen."
+        },
+        "kilder": [
+          "ismacs-elna-ss"
+        ]
+      }
+    ]
+  }
+}

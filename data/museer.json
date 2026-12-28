@@ -1,0 +1,397 @@
+{
+  "kontrollert": "2026-12-28",
+  "sok": [
+    {
+      "id": "digitaltmuseum",
+      "navn": "DigitaltMuseum",
+      "omraade": {
+        "no": "Norge og Sverige",
+        "en": "Norway and Sweden",
+        "da": "Norge og Sverige",
+        "sv": "Norge och Sverige",
+        "de": "Norwegen und Schweden"
+      },
+      "ord": "symaskin",
+      "url": "https://digitaltmuseum.org/search?q={q}",
+      "mellomrom": "+",
+      "status": "ikke_provd"
+    },
+    {
+      "id": "natmus",
+      "navn": "Nationalmuseet",
+      "omraade": {
+        "no": "Danmark",
+        "en": "Denmark",
+        "da": "Danmark",
+        "sv": "Danmark",
+        "de": "Dänemark"
+      },
+      "ord": "symaskine",
+      "url": "https://samlinger.natmus.dk/assetbrowse?keyword={q}",
+      "mellomrom": "%20",
+      "status": "ikke_provd"
+    },
+    {
+      "id": "finna",
+      "navn": "Finna",
+      "omraade": {
+        "no": "Finland",
+        "en": "Finland",
+        "da": "Finland",
+        "sv": "Finland",
+        "de": "Finnland"
+      },
+      "ord": "ompelukone",
+      "url": "https://finna.fi/Search/Results?lookfor={q}",
+      "mellomrom": "+",
+      "status": "ikke_provd"
+    },
+    {
+      "id": "museum-digital",
+      "navn": "museum-digital",
+      "omraade": {
+        "no": "Tyskland og flere land",
+        "en": "Germany and other countries",
+        "da": "Tyskland og flere lande",
+        "sv": "Tyskland och fler länder",
+        "de": "Deutschland und weitere Länder"
+      },
+      "ord": "nähmaschine",
+      "url": "https://global.museum-digital.org/objects?s={q}",
+      "mellomrom": "+",
+      "status": "provd"
+    },
+    {
+      "id": "ddb",
+      "navn": "Deutsche Digitale Bibliothek",
+      "omraade": {
+        "no": "Tyskland",
+        "en": "Germany",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "de": "Deutschland"
+      },
+      "ord": "nähmaschine",
+      "url": "https://www.deutsche-digitale-bibliothek.de/searchresults?query={q}",
+      "mellomrom": "+",
+      "status": "ikke_provd"
+    },
+    {
+      "id": "europeana",
+      "navn": "Europeana",
+      "omraade": {
+        "no": "Hele Europa",
+        "en": "All of Europe",
+        "da": "Hele Europa",
+        "sv": "Hela Europa",
+        "de": "Ganz Europa"
+      },
+      "ord": "sewing machine",
+      "url": "https://www.europeana.eu/en/search?query={q}",
+      "mellomrom": "%20",
+      "status": "ikke_provd"
+    },
+    {
+      "id": "smg",
+      "navn": "Science Museum Group",
+      "omraade": {
+        "no": "Storbritannia",
+        "en": "United Kingdom",
+        "da": "Storbritannien",
+        "sv": "Storbritannien",
+        "de": "Großbritannien"
+      },
+      "ord": "sewing machine",
+      "url": "https://collection.sciencemuseumgroup.org.uk/search?q={q}",
+      "mellomrom": "+",
+      "status": "ikke_provd"
+    },
+    {
+      "id": "vam",
+      "navn": "Victoria and Albert Museum",
+      "omraade": {
+        "no": "Storbritannia",
+        "en": "United Kingdom",
+        "da": "Storbritannien",
+        "sv": "Storbritannien",
+        "de": "Großbritannien"
+      },
+      "ord": "sewing machine",
+      "url": "https://collections.vam.ac.uk/search/?q={q}",
+      "mellomrom": "+",
+      "status": "provd"
+    },
+    {
+      "id": "smithsonian",
+      "navn": "National Museum of American History",
+      "omraade": {
+        "no": "USA",
+        "en": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "de": "USA"
+      },
+      "ord": "sewing machine",
+      "url": "https://americanhistory.si.edu/collections/search?edan_q={q}",
+      "mellomrom": "%20",
+      "status": "provd"
+    },
+    {
+      "id": "victoria",
+      "navn": "Museums Victoria",
+      "omraade": {
+        "no": "Australia",
+        "en": "Australia",
+        "da": "Australien",
+        "sv": "Australien",
+        "de": "Australien"
+      },
+      "ord": "sewing machine",
+      "url": "https://collections.museumsvictoria.com.au/search?query={q}",
+      "mellomrom": "+",
+      "status": "ikke_provd"
+    }
+  ],
+  "besok": [
+    {
+      "id": "teknisk-oslo",
+      "navn": "Norsk Teknisk Museum",
+      "sted": "Oslo",
+      "land": {
+        "no": "Norge",
+        "en": "Norway",
+        "da": "Norge",
+        "sv": "Norge",
+        "de": "Norwegen"
+      },
+      "url": "https://www.tekniskmuseum.no/",
+      "om": {
+        "no": "Har symaskiner i samlingen, også norske. Spør hva som er utstilt.",
+        "en": "Has sewing machines in its collection, including Norwegian ones. Ask what is on display.",
+        "da": "Har symaskiner i samlingen, også norske. Spørg, hvad der er udstillet.",
+        "sv": "Har symaskiner i samlingen, även norska. Fråga vad som är utställt.",
+        "de": "Hat Nähmaschinen in der Sammlung, auch norwegische. Frage, was ausgestellt ist."
+      }
+    },
+    {
+      "id": "husqvarna",
+      "navn": "Husqvarna museum",
+      "sted": "Huskvarna",
+      "land": {
+        "no": "Sverige",
+        "en": "Sweden",
+        "da": "Sverige",
+        "sv": "Sverige",
+        "de": "Schweden"
+      },
+      "url": "https://husqvarnamuseum.se/en/about-us/",
+      "om": {
+        "no": "Viser Husqvarnas symaskiner og mye annet fra fabrikken.",
+        "en": "Shows Husqvarna sewing machines and much else from the factory.",
+        "da": "Viser Husqvarnas symaskiner og meget andet fra fabrikken.",
+        "sv": "Visar Husqvarnas symaskiner och mycket annat från fabriken.",
+        "de": "Zeigt die Nähmaschinen von Husqvarna und vieles andere aus der Fabrik."
+      }
+    },
+    {
+      "id": "wittenberge",
+      "navn": "Singer-Uhrenturm",
+      "sted": "Wittenberge",
+      "land": {
+        "no": "Tyskland",
+        "en": "Germany",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "de": "Deutschland"
+      },
+      "url": "https://www.reiseland-brandenburg.de/poi/prignitz/museen/singer-uhrenturm-wittenberge/",
+      "om": {
+        "no": "Utstilling i klokketårnet på den gamle Singer-fabrikken. Åpent fra påske til slutten av oktober.",
+        "en": "Exhibition in the clock tower of the old Singer factory. Open from Easter to the end of October.",
+        "da": "Udstilling i klokketårnet på den gamle Singer-fabrik. Åbent fra påske til slutningen af oktober.",
+        "sv": "Utställning i klocktornet på den gamla Singerfabriken. Öppet från påsk till slutet av oktober.",
+        "de": "Ausstellung im Uhrenturm der alten Singer-Fabrik. Geöffnet von Ostern bis Ende Oktober."
+      }
+    },
+    {
+      "id": "st-ottilien",
+      "navn": "Nähmaschinenmuseum",
+      "sted": "St. Ottilien",
+      "land": {
+        "no": "Tyskland",
+        "en": "Germany",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "de": "Deutschland"
+      },
+      "url": "https://erzabtei.de/naehmaschinenmuseum",
+      "om": {
+        "no": "Omtrent 380 symaskiner i vaskeriet til et kloster.",
+        "en": "About 380 sewing machines in the laundry of a monastery.",
+        "da": "Omkring 380 symaskiner i et klosters vaskeri.",
+        "sv": "Omkring 380 symaskiner i ett klosters tvätteri.",
+        "de": "Rund 380 Nähmaschinen in der Wäscherei eines Klosters."
+      }
+    },
+    {
+      "id": "albstadt",
+      "navn": "Nähmaschinenmuseum Sammlung Albrecht Mey",
+      "sted": "Albstadt",
+      "land": {
+        "no": "Tyskland",
+        "en": "Germany",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "de": "Deutschland"
+      },
+      "url": "https://www.mey.com/en/sewing-machine-museum",
+      "om": {
+        "no": "Mer enn 420 maskiner, mange av dem eldre enn perioden vår.",
+        "en": "More than 420 machines, many of them older than our period.",
+        "da": "Mere end 420 maskiner, mange af dem ældre end vores periode.",
+        "sv": "Mer än 420 maskiner, många av dem äldre än vår period.",
+        "de": "Mehr als 420 Maschinen, viele davon älter als unser Zeitraum."
+      }
+    },
+    {
+      "id": "duernten",
+      "navn": "Nähmaschinen-Museum",
+      "sted": "Dürnten",
+      "land": {
+        "no": "Sveits",
+        "en": "Switzerland",
+        "da": "Schweiz",
+        "sv": "Schweiz",
+        "de": "Schweiz"
+      },
+      "url": "https://farm.myswitzerland.com/en/culture-portraits/naehmaschinen-museum-duernten_ACCGQgN",
+      "om": {
+        "no": "Flere hundre symaskiner. Åpent på lørdager.",
+        "en": "Several hundred sewing machines. Open on Saturdays.",
+        "da": "Flere hundrede symaskiner. Åbent om lørdagen.",
+        "sv": "Flera hundra symaskiner. Öppet på lördagar.",
+        "de": "Mehrere hundert Nähmaschinen. Samstags geöffnet."
+      }
+    },
+    {
+      "id": "chur",
+      "navn": "Nähmaschinenmuseum",
+      "sted": "Chur",
+      "land": {
+        "no": "Sveits",
+        "en": "Switzerland",
+        "da": "Schweiz",
+        "sv": "Schweiz",
+        "de": "Schweiz"
+      },
+      "url": "https://www.chur.graubuenden.ch/en/attractions/sewing-machine-museum",
+      "om": {
+        "no": "Omtrent 120 maskiner utstilt. Du må avtale besøket.",
+        "en": "About 120 machines on display. Visits by appointment.",
+        "da": "Omkring 120 maskiner udstillet. Du skal aftale besøget.",
+        "sv": "Omkring 120 maskiner utställda. Du måste boka besöket.",
+        "de": "Rund 120 Maschinen ausgestellt. Besuch nur nach Absprache."
+      }
+    },
+    {
+      "id": "amplepuis",
+      "navn": "Musée Barthélemy Thimonnier",
+      "sted": "Amplepuis",
+      "land": {
+        "no": "Frankrike",
+        "en": "France",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "de": "Frankreich"
+      },
+      "url": "https://pop.culture.gouv.fr/notice/museo/M1140",
+      "om": {
+        "no": "Museum for symaskiner og sykler.",
+        "en": "Museum of sewing machines and bicycles.",
+        "da": "Museum for symaskiner og cykler.",
+        "sv": "Museum för symaskiner och cyklar.",
+        "de": "Museum für Nähmaschinen und Fahrräder."
+      }
+    },
+    {
+      "id": "clydebank",
+      "navn": "Clydebank Town Hall Museum",
+      "sted": "Clydebank",
+      "land": {
+        "no": "Storbritannia",
+        "en": "United Kingdom",
+        "da": "Storbritannien",
+        "sv": "Storbritannien",
+        "de": "Großbritannien"
+      },
+      "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/museums-and-galleries/exhibitions/singer-sewing-machines",
+      "om": {
+        "no": "Singer-samlingen fra byen der Singer hadde fabrikk. Noen av de sjeldneste maskinene er utstilt.",
+        "en": "The Singer collection from the town where Singer had a factory. Some of the rarest machines are on display.",
+        "da": "Singer-samlingen fra byen, hvor Singer havde fabrik. Nogle af de sjældneste maskiner er udstillet.",
+        "sv": "Singersamlingen från staden där Singer hade fabrik. Några av de mest sällsynta maskinerna är utställda.",
+        "de": "Die Singer-Sammlung aus der Stadt, in der Singer eine Fabrik hatte. Einige der seltensten Maschinen sind ausgestellt."
+      }
+    },
+    {
+      "id": "london",
+      "navn": "London Sewing Machine Museum",
+      "sted": "London",
+      "land": {
+        "no": "Storbritannia",
+        "en": "United Kingdom",
+        "da": "Storbritannien",
+        "sv": "Storbritannien",
+        "de": "Großbritannien"
+      },
+      "url": "https://www.ianvisits.co.uk/venues/sewing-machine-museum/",
+      "om": {
+        "no": "Åpent én dag i måneden, etter opplysninger fra 2025.",
+        "en": "Open one day a month, according to information from 2025.",
+        "da": "Åbent én dag om måneden, ifølge oplysninger fra 2025.",
+        "sv": "Öppet en dag i månaden, enligt uppgifter från 2025.",
+        "de": "An einem Tag im Monat geöffnet, nach Angaben von 2025."
+      }
+    },
+    {
+      "id": "eibar",
+      "navn": "Museo de la Industria Armera",
+      "sted": "Eibar",
+      "land": {
+        "no": "Spania",
+        "en": "Spain",
+        "da": "Spanien",
+        "sv": "Spanien",
+        "de": "Spanien"
+      },
+      "url": "https://turismo.euskadi.eus/es/museos/museo-de-la-industria-armera/webtur00-content/es/",
+      "om": {
+        "no": "Industrimuseum i byen der Alfa ble laget. Har også symaskiner.",
+        "en": "Industrial museum in the town where Alfa was made. Also has sewing machines.",
+        "da": "Industrimuseum i byen, hvor Alfa blev lavet. Har også symaskiner.",
+        "sv": "Industrimuseum i staden där Alfa tillverkades. Har även symaskiner.",
+        "de": "Industriemuseum in der Stadt, in der Alfa gebaut wurde. Hat auch Nähmaschinen."
+      }
+    },
+    {
+      "id": "nagoya",
+      "navn": "Brother Museum",
+      "sted": "Nagoya",
+      "land": {
+        "no": "Japan",
+        "en": "Japan",
+        "da": "Japan",
+        "sv": "Japan",
+        "de": "Japan"
+      },
+      "url": "https://global.brother/en/museum/visit",
+      "om": {
+        "no": "Gratis, men du må bestille på forhånd. Stengt i helgene.",
+        "en": "Free, but you must book in advance. Closed at weekends.",
+        "da": "Gratis, men du skal bestille på forhånd. Lukket i weekenden.",
+        "sv": "Gratis, men du måste boka i förväg. Stängt på helger.",
+        "de": "Kostenlos, aber du musst vorher buchen. Am Wochenende geschlossen."
+      }
+    }
+  ]
+}

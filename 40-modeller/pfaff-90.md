@@ -30,9 +30,9 @@ sources:
     tittel: "Pfaff 90, bruksanvisning"
     url: "https://archive.org/details/pfaff-90-user-manual-de"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Rettsøm og zigzagsøm, roterende griper, løst spolehus og nål 130 R med flat side bakover. Motor med fotpedal eller tråkke. Kaiserslautern."
@@ -64,6 +64,11 @@ Husholdningsmaskin med zigzagsøm og spak for nålestilling.
 ## Historien
 
 Pfaff 90 er en husholdningsmaskin med zigzagsøm fra 1960-årene. (413)
+
+
+## Dette er spesielt
+
+Stingplaten kan snus. Den bærbare utgaven har et bord som gjør arbeidsflaten større. (129)
 
 
 ## Opplysninger

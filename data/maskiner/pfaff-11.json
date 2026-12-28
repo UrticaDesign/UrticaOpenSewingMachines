@@ -21,7 +21,7 @@
     }
   ],
   "samme_plattform_som": [],
-  "klon_av": "",
+  "konstruksjon_fra": "",
   "produksjonstall": [],
   "prisutvikling": [],
   "stingtype": [
@@ -51,7 +51,8 @@
         "no": "Omtrent 1914–1940",
         "da": "Omkring 1914–1940",
         "sv": "Omkring 1914–1940",
-        "en": "About 1914–1940"
+        "en": "About 1914–1940",
+        "de": "Etwa 1914–1940"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -63,7 +64,8 @@
         "no": "Kaiserslautern, Tyskland",
         "da": "Kaiserslautern, Tyskland",
         "sv": "Kaiserslautern, Tyskland",
-        "en": "Kaiserslautern, Germany"
+        "en": "Kaiserslautern, Germany",
+        "de": "Kaiserslautern, Deutschland"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -75,7 +77,8 @@
         "no": "Rettsøm",
         "da": "Ligesøm",
         "sv": "Raksöm",
-        "en": "Straight stitch"
+        "en": "Straight stitch",
+        "de": "Geradstich"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -87,7 +90,8 @@
         "no": "Tråkke eller påbygd motor",
         "da": "Trædeværk eller påbygget motor",
         "sv": "Trampa eller påbyggd motor",
-        "en": "Treadle or attached motor"
+        "en": "Treadle or attached motor",
+        "de": "Tretantrieb oder angebauter Motor"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -99,7 +103,8 @@
         "no": "Flat plate",
         "da": "Flad plade",
         "sv": "Plan bädd",
-        "en": "Flat bed"
+        "en": "Flat bed",
+        "de": "Flachbett"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -111,7 +116,8 @@
         "no": "Svingskyttel",
         "da": "Svingskyttel",
         "sv": "Svängskyttel",
-        "en": "Vibrating shuttle"
+        "en": "Vibrating shuttle",
+        "de": "Schwingschiffchen"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -123,7 +129,8 @@
         "no": "Lang, smal spole i en skyttel",
         "da": "Lang, smal spole i en skyttel",
         "sv": "Lång, smal spole i en skyttel",
-        "en": "Long, narrow bobbin in a shuttle"
+        "en": "Long, narrow bobbin in a shuttle",
+        "de": "Lange, schmale Spule im Schiffchen"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -135,7 +142,8 @@
         "no": "Nålesystemet er ikke bekreftet",
         "da": "Nålesystemet er ikke bekræftet",
         "sv": "Nålsystemet är inte bekräftat",
-        "en": "The needle system is not confirmed"
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -145,7 +153,8 @@
         "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
         "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
         "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
-        "en": "Which way the needle faces is not confirmed"
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -155,7 +164,8 @@
         "no": "Ingen strøm med tråkke eller håndsveiv. Er det satt på motor eller lampe, gjelder merkeplaten på den.",
         "da": "Ingen strøm med trædeværk eller håndsving. Er der sat motor eller lampe på, gælder mærkepladen på den.",
         "sv": "Ingen ström med trampa eller handvev. Har motor eller lampa satts på gäller märkplåten på den.",
-        "en": "No electricity with treadle or hand crank. If a motor or lamp has been added, go by its rating plate."
+        "en": "No electricity with treadle or hand crank. If a motor or lamp has been added, go by its rating plate.",
+        "de": "Kein Strom bei Tretantrieb oder Handkurbel. Ist ein Motor oder eine Lampe angebaut, gilt deren Typenschild."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -167,7 +177,8 @@
     "no": "Tråkkemaskin med svingskyttel som også syr bakover.",
     "da": "Trædemaskine med svingskyttel, der også syr baglæns.",
     "sv": "Trampmaskin med svängskyttel som även syr bakåt.",
-    "en": "Treadle machine with a vibrating shuttle that also sews backwards."
+    "en": "Treadle machine with a vibrating shuttle that also sews backwards.",
+    "de": "Tretmaschine mit Schwingschiffchen, die auch rückwärts näht."
   },
   "omtale": {
     "historie": [
@@ -176,7 +187,8 @@
           "no": "Pfaff 11 ble produsert på Pfaffs fabrikk i Kaiserslautern fra omtrent 1914 til 1940.",
           "da": "Pfaff 11 blev produceret på Pfaffs fabrik i Kaiserslautern fra omkring 1914 til 1940.",
           "sv": "Pfaff 11 tillverkades på Pfaffs fabrik i Kaiserslautern från omkring 1914 till 1940.",
-          "en": "The Pfaff 11 was produced at Pfaff's factory in Kaiserslautern from about 1914 to 1940."
+          "en": "The Pfaff 11 was produced at Pfaff's factory in Kaiserslautern from about 1914 to 1940.",
+          "de": "Die Pfaff 11 wurde von etwa 1914 bis 1940 im Pfaff-Werk in Kaiserslautern gebaut."
         },
         "kilder": [
           "nmv-pfaff"
@@ -189,7 +201,8 @@
           "no": "Den kunne sy både forover og bakover.",
           "da": "Den kunne sy både forlæns og baglæns.",
           "sv": "Den kunde sy både framåt och bakåt.",
-          "en": "It could sew both forwards and backwards."
+          "en": "It could sew both forwards and backwards.",
+          "de": "Sie konnte vorwärts und rückwärts nähen."
         },
         "kilder": [
           "nmv-pfaff"

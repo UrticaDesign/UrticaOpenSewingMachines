@@ -1,0 +1,685 @@
+{
+ "tittel": {
+  "no": "Tilbehør og teknikker",
+  "da": "Tilbehør og teknikker",
+  "sv": "Tillbehör och tekniker",
+  "en": "Attachments and techniques",
+  "de": "Zubehör und Techniken"
+ },
+ "ingress": {
+  "no": "Hva de små metalldelene i tilbehørsesken er til, og hva du kan lage med dem. Nederst finner du bøker og hefter om tilbehør og maskinbroderi.",
+  "da": "Hvad de små metaldele i tilbehørsæsken er til, og hvad du kan lave med dem. Nederst finder du bøger og hæfter om tilbehør og maskinbroderi.",
+  "sv": "Vad de små metalldelarna i tillbehörsasken är till för och vad du kan göra med dem. Längst ner finns böcker och häften om tillbehör och maskinbroderi.",
+  "en": "What the small metal parts in the attachment box are for, and what you can make with them. Books and leaflets on attachments and machine embroidery are at the bottom.",
+  "de": "Wozu die kleinen Metallteile in der Zubehörschachtel dienen und was du damit machen kannst. Unten findest du Bücher und Hefte über Zubehör und Maschinensticken."
+ },
+ "trygghet": {
+  "no": "Slå av maskinen før du bytter fot eller apparat. Drei håndhjulet sakte én runde for hånd etterpå, så du ser at nålen ikke treffer metall.",
+  "da": "Sluk maskinen, før du skifter fod eller apparat. Drej bagefter håndhjulet langsomt en omgang med hånden, så du ser, at nålen ikke rammer metal.",
+  "sv": "Stäng av maskinen innan du byter fot eller apparat. Vrid sedan handhjulet långsamt ett varv för hand så att du ser att nålen inte träffar metall.",
+  "en": "Switch the machine off before changing a foot or attachment. Then turn the handwheel slowly once by hand to check that the needle does not hit metal.",
+  "de": "Schalte die Maschine aus, bevor du Fuß oder Apparat wechselst. Drehe danach das Handrad langsam einmal von Hand, um zu sehen, dass die Nadel kein Metall trifft."
+ },
+ "deler": [
+  {
+   "id": "tilbehor",
+   "tittel": {
+    "no": "Tilbehør",
+    "da": "Tilbehør",
+    "sv": "Tillbehör",
+    "en": "Attachments",
+    "de": "Zubehör"
+   },
+   "avsnitt": [
+    {
+     "id": "fallefot",
+     "tittel": {
+      "no": "Fallefot",
+      "da": "Sømfolder",
+      "sv": "Fållvikare",
+      "en": "Hemmer foot",
+      "de": "Säumer"
+     },
+     "tekst": {
+      "no": "En fot med en liten spiral. Den bretter stoffkanten dobbelt mens du syr. Smale føtter passer til tynt stoff.",
+      "da": "En fod med en lille spiral. Den folder stofkanten dobbelt, mens du syr. Smalle fødder passer til tyndt stof.",
+      "sv": "En fot med en liten spiral. Den viker tygkanten dubbelt medan du syr. Smala fötter passar till tunt tyg.",
+      "en": "A foot with a small scroll. It folds the fabric edge double as you sew. Narrow ones suit thin fabric.",
+      "de": "Ein Fuß mit einer kleinen Spirale. Er schlägt die Stoffkante beim Nähen doppelt um. Schmale Säumer passen zu dünnem Stoff."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "pfaff-230-manual-de"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "fall"
+      },
+      {
+       "side": "sommer",
+       "id": "rullefall"
+      }
+     ]
+    },
+    {
+     "id": "rynkeapparat",
+     "tittel": {
+      "no": "Rynkeapparat",
+      "da": "Rynkeapparat",
+      "sv": "Rynkapparat",
+      "en": "Ruffler",
+      "de": "Kräuselapparat (Ruffler)"
+     },
+     "tekst": {
+      "no": "Et apparat med en arm som griper om nåleklemmen. Når nålen går opp og ned, skyver apparatet stoffet i rynker eller små legg. En skrue styrer hvor tett det blir.",
+      "da": "Et apparat med en arm, der griber om nåleklemmen. Når nålen går op og ned, skubber apparatet stoffet i rynker eller små læg. En skrue styrer, hvor tæt det bliver.",
+      "sv": "En apparat med en arm som griper om nålklämman. När nålen går upp och ner skjuter apparaten tyget i rynkor eller små veck. En skruv styr hur tätt det blir.",
+      "en": "An attachment with an arm that fits around the needle clamp. As the needle goes up and down, it pushes the fabric into gathers or small pleats. A screw controls how full they are.",
+      "de": "Ein Apparat mit einem Arm, der die Nadelhalterung umgreift. Mit jeder Nadelbewegung schiebt er den Stoff in Kräusel oder kleine Falten. Eine Schraube regelt, wie dicht sie werden."
+     },
+     "kilder": [
+      "singer-15-88-manual"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "singer-15-88-89"
+      }
+     ]
+    },
+    {
+     "id": "kantebandapparat",
+     "tittel": {
+      "no": "Kantebåndapparat",
+      "da": "Kantbåndsapparat",
+      "sv": "Kantbandsapparat",
+      "en": "Binder",
+      "de": "Einfasser"
+     },
+     "tekst": {
+      "no": "Legger et bånd rundt stoffkanten og syr det fast i én omgang. Ikke dra i båndet, for skråbånd strekker seg lett og blir for smalt.",
+      "da": "Lægger et bånd om stofkanten og syr det fast i én omgang. Træk ikke i båndet, for skråbånd strækker sig let og bliver for smalt.",
+      "sv": "Lägger ett band runt tygkanten och syr fast det i ett moment. Dra inte i bandet, för snedremsor töjs lätt och blir för smala.",
+      "en": "Wraps a tape around the fabric edge and sews it on in one go. Do not pull the tape: bias tape stretches easily and becomes too narrow.",
+      "de": "Legt ein Band um die Stoffkante und näht es in einem Gang an. Ziehe nicht am Band, denn Schrägband dehnt sich leicht und wird zu schmal."
+     },
+     "kilder": [
+      "singer-15-88-manual"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "singer-15-88-89"
+      }
+     ]
+    },
+    {
+     "id": "glidelasfot",
+     "tittel": {
+      "no": "Glidelåsfot",
+      "da": "Lynlåsfod",
+      "sv": "Blixtlåsfot",
+      "en": "Zipper foot",
+      "de": "Reißverschlussfuß"
+     },
+     "tekst": {
+      "no": "En smal fot som kan stå på høyre eller venstre side av nålen. Da kommer sømmen helt inntil glidelåsen. Den brukes også til kantsnor.",
+      "da": "En smal fod, der kan stå på højre eller venstre side af nålen. Så kommer sømmen helt ind til lynlåsen. Den bruges også til kantsnor.",
+      "sv": "En smal fot som kan stå till höger eller vänster om nålen. Då kommer sömmen tätt intill blixtlåset. Den används också till passpoal.",
+      "en": "A narrow foot that can sit to the right or left of the needle, so the seam runs close to the zip. It is also used for piping.",
+      "de": "Ein schmaler Fuß, der rechts oder links der Nadel stehen kann. So liegt die Naht dicht am Reißverschluss. Er dient auch für Paspeln."
+     },
+     "kilder": [
+      "singer-650-670-manual-sv"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "linjal",
+     "tittel": {
+      "no": "Linjal",
+      "da": "Lineal",
+      "sv": "Linjal",
+      "en": "Seam or quilting guide",
+      "de": "Lineal für Parallelnähte"
+     },
+     "tekst": {
+      "no": "En bøyd stang som festes ved trykkfoten. Den følger forrige søm, så radene får lik avstand. Nyttig til legg og quilting.",
+      "da": "En bøjet stang, der sættes fast ved trykfoden. Den følger den forrige søm, så rækkerne får ens afstand. Nyttig til læg og quiltning.",
+      "sv": "En böjd stång som fästs vid pressarfoten. Den följer föregående söm så att raderna får lika avstånd. Användbar till veck och quiltning.",
+      "en": "A bent bar fixed by the presser foot. It follows the previous seam, so the rows are evenly spaced. Useful for tucks and quilting.",
+      "de": "Ein gebogener Stab, der am Nähfuß befestigt wird. Er folgt der vorigen Naht, so bleiben die Reihen gleich weit auseinander. Nützlich für Biesen und Quilts."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "necchi-bu-manual"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "knapphullsapparat",
+     "tittel": {
+      "no": "Knapphullsapparat",
+      "da": "Knaphulsapparat",
+      "sv": "Knapphålsapparat",
+      "en": "Buttonholer",
+      "de": "Knopflochapparat"
+     },
+     "tekst": {
+      "no": "Gjør at en maskin med bare rettsøm kan sy knapphull. Apparatet holder stoffet fast og flytter det under nålen. Utskiftbare maler styrer lengde og form.",
+      "da": "Gør, at en maskine med kun ligesøm kan sy knaphuller. Apparatet holder stoffet fast og flytter det under nålen. Udskiftelige skabeloner styrer længde og form.",
+      "sv": "Gör att en maskin med bara raksöm kan sy knapphål. Apparaten håller fast tyget och flyttar det under nålen. Utbytbara mallar styr längd och form.",
+      "en": "Lets a straight-stitch machine sew buttonholes. It grips the fabric and moves it under the needle. Changeable templates set the length and shape.",
+      "de": "Damit kann eine reine Geradstichmaschine Knopflöcher nähen. Der Apparat hält den Stoff und bewegt ihn unter der Nadel. Auswechselbare Schablonen bestimmen Länge und Form."
+     },
+     "kilder": [
+      "singer-buttonholer-1948",
+      "greist-buttonholer-1939"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "knapphull"
+      }
+     ]
+    },
+    {
+     "id": "zigzagapparat",
+     "tittel": {
+      "no": "Zigzagapparat",
+      "da": "Zigzagapparat",
+      "sv": "Sicksackapparat",
+      "en": "Zigzagger",
+      "de": "Zickzackapparat"
+     },
+     "tekst": {
+      "no": "Skrus på en maskin med bare rettsøm. Små mønsterskiver gir zigzag og pyntesømmer. Hos Greist ga én av skivene også blindsøm.",
+      "da": "Skrues på en maskine med kun ligesøm. Små mønsterskiver giver zigzag og pyntesømme. Hos Greist gav en af skiverne også blindsøm.",
+      "sv": "Skruvas på en maskin med bara raksöm. Små mönsterskivor ger sicksack och prydnadssömmar. Hos Greist gav en av skivorna även blindsöm.",
+      "en": "Screws onto a straight-stitch machine. Small pattern discs give zigzag and decorative stitches. One of Greist's discs also made a blind stitch.",
+      "de": "Wird an eine Geradstichmaschine geschraubt. Kleine Musterscheiben ergeben Zickzack und Zierstiche. Bei Greist erzeugte eine Scheibe auch den Blindstich."
+     },
+     "kilder": [
+      "singer-zigzagger-1949",
+      "greist-1957"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "zigzag"
+      }
+     ]
+    },
+    {
+     "id": "monsterkammer",
+     "tittel": {
+      "no": "Mønsterkammer og mønsterskiver",
+      "da": "Mønsterkamme og mønsterskiver",
+      "sv": "Mönsterkammar och mönsterskivor",
+      "en": "Pattern cams and discs",
+      "de": "Musterscheiben und Nocken"
+     },
+     "tekst": {
+      "no": "Løse kammer eller skiver som settes inn i maskinen og styrer nålen. Slik får du flere mønstre enn dem som er innebygd. Hvert merke har sine egne, så de kan ikke byttes mellom merker.",
+      "da": "Løse kamme eller skiver, der sættes ind i maskinen og styrer nålen. Sådan får du flere mønstre end dem, der er indbygget. Hvert mærke har sine egne, så de kan ikke byttes mellem mærker.",
+      "sv": "Lösa kammar eller skivor som sätts in i maskinen och styr nålen. Så får du fler mönster än de inbyggda. Varje märke har sina egna, så de kan inte bytas mellan märken.",
+      "en": "Loose cams or discs that go into the machine and steer the needle. They give more patterns than the built-in ones. Each brand has its own, so they cannot be swapped between brands.",
+      "de": "Lose Nocken oder Scheiben, die in die Maschine eingesetzt werden und die Nadel steuern. So gibt es mehr Muster als die eingebauten. Jede Marke hat eigene, sie sind nicht untereinander austauschbar."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "elna-supermatic-manual"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "husqvarna-automatic-21"
+      },
+      {
+       "side": "maskin",
+       "id": "elna-supermatic"
+      },
+      {
+       "side": "sommer",
+       "id": "monstersom"
+      }
+     ]
+    },
+    {
+     "id": "passer-foten",
+     "tittel": {
+      "no": "Passer delen til maskinen din?",
+      "da": "Passer delen til din maskine?",
+      "sv": "Passar delen till din maskin?",
+      "en": "Does the part fit your machine?",
+      "de": "Passt das Teil zu deiner Maschine?"
+     },
+     "tekst": {
+      "no": "Singer laget egne stoppe- og broderføtter for klasse 301 og klasse 401. Se etter klassen på esken eller i heftet før du kjøper brukt tilbehør.",
+      "da": "Singer lavede særskilte stoppe- og broderifødder til klasse 301 og klasse 401. Se efter klassen på æsken eller i hæftet, før du køber brugt tilbehør.",
+      "sv": "Singer gjorde egna stopp- och broderfötter för klass 301 och klass 401. Leta efter klassen på asken eller i häftet innan du köper begagnade tillbehör.",
+      "en": "Singer made separate darning and embroidery feet for class 301 and class 401. Look for the class on the box or in the leaflet before you buy used attachments.",
+      "de": "Singer stellte für Klasse 301 und Klasse 401 eigene Stopf- und Stickfüße her. Achte vor dem Kauf gebrauchter Teile auf die Klasse auf Schachtel oder Anleitung."
+     },
+     "kilder": [
+      "singer-darning-301-1953",
+      "singer-darning-401-1958"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "singer-301"
+      },
+      {
+       "side": "maskin",
+       "id": "singer-401"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "broderi",
+   "tittel": {
+    "no": "Broderi på symaskin",
+    "da": "Broderi på symaskine",
+    "sv": "Broderi på symaskin",
+    "en": "Machine embroidery",
+    "de": "Sticken mit der Nähmaschine"
+   },
+   "avsnitt": [
+    {
+     "id": "broderramme",
+     "tittel": {
+      "no": "Broderramme",
+      "da": "Broderiramme",
+      "sv": "Broderbåge",
+      "en": "Embroidery hoop",
+      "de": "Stickrahmen"
+     },
+     "tekst": {
+      "no": "To ringer som holder stoffet stramt. På symaskinen ligger den største ringen under stoffet, så arbeidet ligger flatt mot maskinen. Surr bånd rundt den indre ringen hvis stoffet glir.",
+      "da": "To ringe, der holder stoffet stramt. På symaskinen ligger den største ring under stoffet, så arbejdet ligger fladt mod maskinen. Vikl bånd om den inderste ring, hvis stoffet glider.",
+      "sv": "Två ringar som håller tyget spänt. På symaskinen ligger den största ringen under tyget så att arbetet ligger plant mot maskinen. Linda band runt den inre ringen om tyget glider.",
+      "en": "Two rings that hold the fabric taut. On a sewing machine the larger ring goes under the fabric, so the work lies flat. Wrap tape around the inner ring if the fabric slips.",
+      "de": "Zwei Ringe, die den Stoff straff halten. An der Nähmaschine liegt der größere Ring unter dem Stoff, damit die Arbeit flach aufliegt. Umwickle den inneren Ring mit Band, wenn der Stoff rutscht."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "singer-darning-301-1953"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "broderfot",
+     "tittel": {
+      "no": "Stoppe- og broderfot",
+      "da": "Stoppe- og broderifod",
+      "sv": "Stopp- och broderfot",
+      "en": "Darning and embroidery foot",
+      "de": "Stopf- und Stickfuß"
+     },
+     "tekst": {
+      "no": "Holder stoffet nede når nålen går opp, men lar deg flytte rammen fritt. Slå av transportøren, eller dekk den til hvis den ikke kan senkes.",
+      "da": "Holder stoffet nede, når nålen går op, men lader dig flytte rammen frit. Slå transportøren fra, eller dæk den til, hvis den ikke kan sænkes.",
+      "sv": "Håller ner tyget när nålen går upp men låter dig flytta bågen fritt. Koppla ur mataren eller täck över den om den inte kan sänkas.",
+      "en": "Holds the fabric down as the needle rises, but lets you move the hoop freely. Disengage the feed dog, or cover it if it cannot be lowered.",
+      "de": "Hält den Stoff unten, wenn die Nadel steigt, lässt dich den Rahmen aber frei bewegen. Schalte den Transporteur aus oder decke ihn ab, wenn er sich nicht versenken lässt."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "singer-66-1-manual"
+     ],
+     "lenker": [
+      {
+       "side": "ordliste",
+       "id": "transportor"
+      },
+      {
+       "side": "sytips",
+       "id": "stopping"
+      }
+     ]
+    },
+    {
+     "id": "brodertrad",
+     "tittel": {
+      "no": "Tråd og nål til broderi",
+      "da": "Tråd og nål til broderi",
+      "sv": "Tråd och nål till broderi",
+      "en": "Thread and needle for embroidery",
+      "de": "Garn und Nadel zum Sticken"
+     },
+     "tekst": {
+      "no": "Bruk mykt broder- eller stoppegarn, og litt løsere overtråd enn ellers. Prøv på en rest i samme stoff først.",
+      "da": "Brug blødt broderi- eller stoppegarn og lidt løsere overtråd end ellers. Prøv først på en rest af samme stof.",
+      "sv": "Använd mjukt broder- eller stoppgarn och lite lösare övertråd än annars. Prova först på en rest av samma tyg.",
+      "en": "Use soft embroidery or darning thread and a slightly looser upper thread than usual. Test on a scrap of the same fabric first.",
+      "de": "Nimm weiches Stick- oder Stopfgarn und stelle den Oberfaden etwas lockerer als sonst. Probiere es zuerst auf einem Rest desselben Stoffs."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "gritzner-gu-manual"
+     ],
+     "lenker": [
+      {
+       "side": "ordliste",
+       "id": "traadspenning"
+      }
+     ]
+    },
+    {
+     "id": "frihand",
+     "tittel": {
+      "no": "Frihåndsbroderi",
+      "da": "Frihåndsbroderi",
+      "sv": "Frihandsbroderi",
+      "en": "Free-motion embroidery",
+      "de": "Freihandsticken"
+     },
+     "tekst": {
+      "no": "Du er selv transportøren. Hold rammen med begge hender og flytt den jevnt mens maskinen går sakte. Singers bok fra 1911 begynner med denne øvelsen: Sy fram og tilbake mellom to streker, og gjør avstanden mindre etter hvert.",
+      "da": "Du er selv transportøren. Hold rammen med begge hænder, og flyt den jævnt, mens maskinen går langsomt. Singers bog fra 1911 begynder med denne øvelse: Sy frem og tilbage mellem to streger, og gør afstanden mindre efterhånden.",
+      "sv": "Du är själv mataren. Håll bågen med båda händerna och flytta den jämnt medan maskinen går långsamt. Singers bok från 1911 börjar med denna övning: Sy fram och tillbaka mellan två streck och gör avståndet mindre efter hand.",
+      "en": "You do the feeding yourself. Hold the hoop with both hands and move it evenly while the machine runs slowly. Singer's 1911 book starts with this exercise: sew back and forth between two lines, and bring the lines closer as you improve.",
+      "de": "Du bist selbst der Transporteur. Halte den Rahmen mit beiden Händen und bewege ihn gleichmäßig, während die Maschine langsam läuft. Singers Buch von 1911 beginnt mit dieser Übung: zwischen zwei Linien hin- und hernähen und den Abstand nach und nach verkleinern."
+     },
+     "kilder": [
+      "singer-embroidery-1911",
+      "singer-darning-301-1953"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "tre-broderisting",
+     "tittel": {
+      "no": "Tre broderisting å begynne med",
+      "da": "Tre broderisting at begynde med",
+      "sv": "Tre broderstygn att börja med",
+      "en": "Three embroidery stitches to start with",
+      "de": "Drei Stickstiche für den Anfang"
+     },
+     "tekst": {
+      "no": "Konturen: flytt rammen langs streken. Små ringer tett i tett: fyller en flate, men holder den lett. Tettsøm: flytt rammen raskt fram og tilbake så stingene ligger side om side.",
+      "da": "Konturen: flyt rammen langs stregen. Små ringe tæt ved hinanden: fylder en flade, men holder den let. Tætsøm: flyt rammen hurtigt frem og tilbage, så stingene ligger side om side.",
+      "sv": "Konturen: flytta bågen längs strecket. Små ringar tätt intill varandra: fyller en yta men håller den lätt. Plattsöm: flytta bågen snabbt fram och tillbaka så att stygnen ligger sida vid sida.",
+      "en": "Outline: move the hoop along the line. Tiny circles packed together: fill an area but keep it light. Satin stitch: move the hoop quickly back and forth so the stitches lie side by side.",
+      "de": "Kontur: den Rahmen an der Linie entlangführen. Kleine Kreise dicht an dicht: füllen eine Fläche und wirken leicht. Satinstich: den Rahmen schnell hin und her bewegen, sodass die Stiche nebeneinanderliegen."
+     },
+     "kilder": [
+      "singer-darning-301-1953"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "tettsom"
+      }
+     ]
+    },
+    {
+     "id": "monogram",
+     "tittel": {
+      "no": "Monogram",
+      "da": "Monogram",
+      "sv": "Monogram",
+      "en": "Monograms",
+      "de": "Monogramme"
+     },
+     "tekst": {
+      "no": "Tegn bokstavene på retten og spenn stoffet i en ramme som rommer hele mønsteret. Sy med smal zigzag. Tynt stoff trenger et stivt underlag.",
+      "da": "Tegn bogstaverne på retsiden, og spænd stoffet i en ramme, der rummer hele mønsteret. Sy med smal zigzag. Tyndt stof kræver et stift underlag.",
+      "sv": "Rita bokstäverna på rätsidan och spänn tyget i en båge som rymmer hela mönstret. Sy med smal sicksack. Tunt tyg behöver ett styvt underlägg.",
+      "en": "Draw the letters on the right side and stretch the fabric in a hoop that holds the whole design. Sew with a narrow zigzag. Thin fabric needs a firm backing.",
+      "de": "Zeichne die Buchstaben auf die rechte Seite und spanne den Stoff in einen Rahmen, der das ganze Motiv fasst. Nähe mit schmalem Zickzack. Dünner Stoff braucht eine feste Unterlage."
+     },
+     "kilder": [
+      "singer-650-670-manual-sv"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "zigzag"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teknikker",
+   "tittel": {
+    "no": "Teknikker",
+    "da": "Teknikker",
+    "sv": "Tekniker",
+    "en": "Techniques",
+    "de": "Techniken"
+   },
+   "avsnitt": [
+    {
+     "id": "applikasjon",
+     "tittel": {
+      "no": "Applikasjon",
+      "da": "Applikation",
+      "sv": "Applikation",
+      "en": "Appliqué",
+      "de": "Applikation"
+     },
+     "tekst": {
+      "no": "Tegn figuren på et stoffstykke og sy langs streken med smal zigzag. Klipp bort stoffet utenfor. Sy så over kanten med bredere, tette sting.",
+      "da": "Tegn figuren på et stykke stof, og sy langs stregen med smal zigzag. Klip stoffet udenfor væk. Sy så over kanten med bredere, tætte sting.",
+      "sv": "Rita figuren på en tygbit och sy längs strecket med smal sicksack. Klipp bort tyget utanför. Sy sedan över kanten med bredare, täta stygn.",
+      "en": "Draw the shape on a piece of fabric and sew along the line with a narrow zigzag. Trim away the fabric outside. Then cover the edge with wider, close stitches.",
+      "de": "Zeichne die Figur auf ein Stück Stoff und nähe mit schmalem Zickzack an der Linie entlang. Schneide den Stoff außerhalb weg. Übernähe die Kante dann mit breiteren, dichten Stichen."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no",
+      "singer-401-manual"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "tettsom"
+      }
+     ]
+    },
+    {
+     "id": "quilting",
+     "tittel": {
+      "no": "Quilting",
+      "da": "Quiltning",
+      "sv": "Quiltning",
+      "en": "Quilting",
+      "de": "Quilten"
+     },
+     "tekst": {
+      "no": "Sy den første raden. Still linjalen på ønsket avstand, og la den følge raden du nettopp sydde. Du kan bruke både rettsøm og zigzag.",
+      "da": "Sy den første række. Indstil linealen på den ønskede afstand, og lad den følge den række, du lige har syet. Du kan bruge både ligesøm og zigzag.",
+      "sv": "Sy den första raden. Ställ in linjalen på önskat avstånd och låt den följa raden du just sydde. Du kan använda både raksöm och sicksack.",
+      "en": "Sew the first row. Set the guide to the distance you want and let it follow the row you have just sewn. Both straight stitch and zigzag work.",
+      "de": "Nähe die erste Reihe. Stelle das Lineal auf den gewünschten Abstand und lass es der eben genähten Reihe folgen. Geradstich und Zickzack sind beide möglich."
+     },
+     "kilder": [
+      "necchi-bu-manual"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "rettsom"
+      }
+     ]
+    },
+    {
+     "id": "snor",
+     "tittel": {
+      "no": "Sy fast snor og lisser",
+      "da": "Sy snor og lidser fast",
+      "sv": "Sy fast snoddar och band",
+      "en": "Sewing on cord and braid",
+      "de": "Schnüre und Litzen aufnähen"
+     },
+     "tekst": {
+      "no": "Still zigzagen så bred at nålen går ned på hver side av snoren. Korte sting dekker snoren, lange sting lar den synes.",
+      "da": "Indstil zigzaggen så bred, at nålen går ned på hver side af snoren. Korte sting dækker snoren, lange sting lader den ses.",
+      "sv": "Ställ in sicksacken så bred att nålen går ner på var sida om snodden. Korta stygn täcker snodden, långa stygn låter den synas.",
+      "en": "Set the zigzag wide enough for the needle to go down on each side of the cord. Short stitches cover the cord, long stitches let it show.",
+      "de": "Stelle den Zickzack so breit ein, dass die Nadel auf beiden Seiten der Schnur einsticht. Kurze Stiche verdecken die Schnur, lange lassen sie sichtbar."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "lenker": [
+      {
+       "side": "sommer",
+       "id": "zigzag"
+      }
+     ]
+    },
+    {
+     "id": "blonder",
+     "tittel": {
+      "no": "Sy på blonder",
+      "da": "Sy blonder på",
+      "sv": "Sy på spets",
+      "en": "Sewing on lace",
+      "de": "Spitze annähen"
+     },
+     "tekst": {
+      "no": "Legg blonden på stoffet og sy med smal zigzag. Klipp bort det overflødige stoffet like ved sømmen på baksiden.",
+      "da": "Læg blonden på stoffet, og sy med smal zigzag. Klip det overskydende stof væk tæt ved sømmen på bagsiden.",
+      "sv": "Lägg spetsen på tyget och sy med smal sicksack. Klipp bort överflödigt tyg tätt intill sömmen på baksidan.",
+      "en": "Lay the lace on the fabric and sew with a narrow zigzag. Trim the extra fabric close to the seam at the back.",
+      "de": "Lege die Spitze auf den Stoff und nähe mit schmalem Zickzack. Schneide den überstehenden Stoff auf der Rückseite dicht an der Naht ab."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "smyrna",
+     "tittel": {
+      "no": "Teppe med ullgarn",
+      "da": "Tæppe med uldgarn",
+      "sv": "Matta med ullgarn",
+      "en": "A rug made with wool yarn",
+      "de": "Ein Teppich aus Wollgarn"
+     },
+     "tekst": {
+      "no": "Husqvarna solgte en smyrnalinjal av stål med et spor til nålen. Med den kunne du sy ullgarn fast på en rutet bunn og lage et teppe med luv.",
+      "da": "Husqvarna solgte en smyrnalineal af stål med en rille til nålen. Med den kunne du sy uldgarn fast på en ternet bund og lave et tæppe med luv.",
+      "sv": "Husqvarna sålde en smyrnalinjal av stål med ett spår för nålen. Med den kunde du sy fast ullgarn på en rutad botten och göra en matta med lugg.",
+      "en": "Husqvarna sold a steel rug guide with a slot for the needle. With it you could sew wool yarn onto a squared base and make a pile rug.",
+      "de": "Husqvarna verkaufte ein Smyrna-Lineal aus Stahl mit einem Schlitz für die Nadel. Damit ließ sich Wollgarn auf einen karierten Grund nähen, sodass ein Teppich mit Flor entstand."
+     },
+     "kilder": [
+      "husqvarna-21e-manual-no"
+     ],
+     "lenker": [
+      {
+       "side": "maskin",
+       "id": "husqvarna-automatic-21"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "litteratur": {
+  "tittel": {
+   "no": "Bøker og hefter",
+   "da": "Bøger og hæfter",
+   "sv": "Böcker och häften",
+   "en": "Books and leaflets",
+   "de": "Bücher und Hefte"
+  },
+  "grupper": {
+   "tilbehor": {
+    "no": "Tilbehør",
+    "da": "Tilbehør",
+    "sv": "Tillbehör",
+    "en": "Attachments",
+    "de": "Zubehör"
+   },
+   "broderi": {
+    "no": "Broderi",
+    "da": "Broderi",
+    "sv": "Broderi",
+    "en": "Embroidery",
+    "de": "Sticken"
+   },
+   "teknikk": {
+    "no": "Sømteknikk",
+    "da": "Syteknik",
+    "sv": "Sömnadsteknik",
+    "en": "Sewing techniques",
+    "de": "Nähtechnik"
+   }
+  },
+  "liste": [
+   {
+    "kilde": "greist-1957",
+    "gruppe": "tilbehor"
+   },
+   {
+    "kilde": "greist-buttonholer-1939",
+    "gruppe": "tilbehor"
+   },
+   {
+    "kilde": "singer-buttonholer-1948",
+    "gruppe": "tilbehor"
+   },
+   {
+    "kilde": "singer-buttonholer-1959",
+    "gruppe": "tilbehor"
+   },
+   {
+    "kilde": "singer-zigzagger-1949",
+    "gruppe": "tilbehor"
+   },
+   {
+    "kilde": "wheeler-wilson-attachments-1905",
+    "gruppe": "tilbehor"
+   },
+   {
+    "kilde": "singer-embroidery-1911",
+    "gruppe": "broderi"
+   },
+   {
+    "kilde": "singer-darning-301-1953",
+    "gruppe": "broderi"
+   },
+   {
+    "kilde": "singer-darning-401-1958",
+    "gruppe": "broderi"
+   },
+   {
+    "kilde": "lillow-1967",
+    "gruppe": "broderi"
+   },
+   {
+    "kilde": "lillow-1975",
+    "gruppe": "broderi"
+   },
+   {
+    "kilde": "singer-laerebok-1930",
+    "gruppe": "teknikk"
+   },
+   {
+    "kilde": "necchi-modern-home-sewing",
+    "gruppe": "teknikk"
+   },
+   {
+    "kilde": "lewis-bowers-1955",
+    "gruppe": "teknikk"
+   },
+   {
+    "kilde": "singer-650-670-manual-sv",
+    "gruppe": "teknikk"
+   },
+   {
+    "kilde": "gutenberg-needlework-economies",
+    "gruppe": "teknikk"
+   }
+  ]
+ }
+}

@@ -29,9 +29,9 @@ sources:
     tittel: "Husqvarna 51 A Automatic, bruksanvisning"
     url: "https://archive.org/details/husqvarna-51-a-user-manual-de"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Nål 705 (15x1), løst spolehus og fotpedal. Rettsøm, zigzagsøm og automatisk pyntesøm med utskiftbare mønstersatser. Griper som ikke setter seg fast."
@@ -74,6 +74,11 @@ Automatic med flat plate og løse mønsterhjul.
 ## Historien
 
 51 A ble laget fra 1960 til 1962. Den er i slekt med 21 A, men har flat plate i stedet for friarm. (503)
+
+
+## Dette er spesielt
+
+Pyntesømmene lages av mønstersatser som du bytter selv. Pedalen gir myk start, og griperen er laget for ikke å sette seg fast. (140)
 
 
 ## Opplysninger

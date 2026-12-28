@@ -1,0 +1,347 @@
+{
+ "tittel": {
+  "no": "Maskiner for andre behov",
+  "da": "Maskiner til andre behov",
+  "sv": "Maskiner för andra behov",
+  "en": "Machines for other needs",
+  "de": "Maschinen für andere Zwecke"
+ },
+ "ingress": {
+  "no": "Ikke alle symaskiner er laget for klær hjemme. Noen er små nok for barn. Andre syr sko, seil eller bøker.",
+  "da": "Ikke alle symaskiner er lavet til tøj derhjemme. Nogle er små nok til børn. Andre syr sko, sejl eller bøger.",
+  "sv": "Alla symaskiner är inte gjorda för kläder hemma. Några är små nog för barn. Andra syr skor, segel eller böcker.",
+  "en": "Not all sewing machines are made for clothes at home. Some are small enough for children. Others sew shoes, sails or books.",
+  "de": "Nicht alle Nähmaschinen sind für Kleidung zu Hause gemacht. Manche sind klein genug für Kinder. Andere nähen Schuhe, Segel oder Bücher."
+ },
+ "deler": [
+  {
+   "id": "barn",
+   "tittel": {
+    "no": "For barn",
+    "da": "Til børn",
+    "sv": "För barn",
+    "en": "For children",
+    "de": "Für Kinder"
+   },
+   "avsnitt": [
+    {
+     "id": "ekte-eller-leke",
+     "tittel": {
+      "no": "Leke eller ekte maskin?",
+      "da": "Legetøj eller rigtig maskine?",
+      "sv": "Leksak eller riktig maskin?",
+      "en": "Toy or real machine?",
+      "de": "Spielzeug oder echte Maschine?"
+     },
+     "tekst": {
+      "no": "Fra 1880-årene til 1960-årene sto barnesymaskiner i varekatalogene, ofte sammen med dukker og teservise. Annonsene vendte seg til jenter. De fleste maskinene hadde håndsveiv og sydde kjedesting med én tråd, som lett kan trekkes opp. Noen voksenmaskiner var mindre enn lekene, så størrelsen avgjør ikke hva som er en leke.",
+      "da": "Fra 1880'erne til 1960'erne stod børnesymaskiner i varekatalogerne, ofte sammen med dukker og testel. Annoncerne henvendte sig til piger. De fleste maskiner havde håndsving og syede kædesting med én tråd, som let kan trækkes op. Nogle voksenmaskiner var mindre end legetøjet, så størrelsen afgør ikke, hvad der er legetøj.",
+      "sv": "Från 1880-talet till 1960-talet fanns barnsymaskiner i varukatalogerna, ofta tillsammans med dockor och teserviser. Annonserna vände sig till flickor. De flesta maskinerna hade handvev och sydde kedjestygn med en tråd, som lätt kan dras upp. Några vuxenmaskiner var mindre än leksakerna, så storleken avgör inte vad som är en leksak.",
+      "en": "From the 1880s to the 1960s, children's sewing machines were in the mail-order catalogues, often next to dolls and tea sets. The advertisements were aimed at girls. Most of the machines had a hand crank and sewed a chain stitch with one thread, which is easy to pull out. Some adult machines were smaller than the toys, so size does not decide what is a toy.",
+      "de": "Von den 1880er- bis in die 1960er-Jahre standen Kindernähmaschinen in den Versandkatalogen, oft neben Puppen und Teeservice. Die Werbung richtete sich an Mädchen. Die meisten Maschinen hatten eine Handkurbel und nähten einen Kettenstich mit einem Faden, der sich leicht aufziehen lässt. Manche Maschinen für Erwachsene waren kleiner als das Spielzeug. Die Größe entscheidet also nicht, was ein Spielzeug ist."
+     },
+     "kilder": [
+      "toyminiature-tsm"
+     ]
+    },
+    {
+     "id": "singer-20",
+     "tittel": {
+      "no": "Singer 20",
+      "da": "Singer 20",
+      "sv": "Singer 20",
+      "en": "Singer 20",
+      "de": "Singer 20"
+     },
+     "tekst": {
+      "no": "Singer 20 kom i 1910 og ble laget i Elizabeth i USA til 1950-årene. Den var en leke, men ble også solgt som en lett reisemaskin for kvinner. Den passet til blonder, tynne stoffer og til å tråkle før prøving.",
+      "da": "Singer 20 kom i 1910 og blev lavet i Elizabeth i USA til 1950'erne. Den var legetøj, men blev også solgt som en let rejsemaskine til kvinder. Den passede til blonder, tynde stoffer og til at ri før prøvning.",
+      "sv": "Singer 20 kom 1910 och tillverkades i Elizabeth i USA till 1950-talet. Den var en leksak men såldes också som en lätt resemaskin för kvinnor. Den passade för spets, tunna tyger och för att tråckla före provning.",
+      "en": "The Singer 20 came out in 1910 and was made in Elizabeth in the USA until the 1950s. It was a toy but was also sold as a light travel machine for women. It suited lace, thin fabrics and tacking before a fitting.",
+      "de": "Die Singer 20 kam 1910 heraus und wurde bis in die 1950er-Jahre in Elizabeth in den USA gebaut. Sie war ein Spielzeug, wurde aber auch als leichte Reisemaschine für Frauen verkauft. Sie eignete sich für Spitze, dünne Stoffe und zum Heften vor der Anprobe."
+     },
+     "kilder": [
+      "sciencemuseum-singer-20"
+     ]
+    },
+    {
+     "id": "tyske",
+     "tittel": {
+      "no": "Müller og Casige",
+      "da": "Müller og Casige",
+      "sv": "Müller och Casige",
+      "en": "Müller and Casige",
+      "de": "Müller und Casige"
+     },
+     "tekst": {
+      "no": "I Tyskland begynte Friedrich Wilhelm Müller i Berlin med barnesymaskiner omkring 1885. Carl Sieper i Gevelsberg begynte i 1902, og merket Casige er laget av navnet hans og byen. De første maskinene var av støpejern, senere ble det brukt blikk. Casige holdt på til 1975.",
+      "da": "I Tyskland begyndte Friedrich Wilhelm Müller i Berlin med børnesymaskiner omkring 1885. Carl Sieper i Gevelsberg begyndte i 1902, og mærket Casige er lavet af hans navn og byen. De første maskiner var af støbejern, senere blev der brugt blik. Casige fortsatte til 1975.",
+      "sv": "I Tyskland började Friedrich Wilhelm Müller i Berlin med barnsymaskiner omkring 1885. Carl Sieper i Gevelsberg började 1902, och märket Casige är bildat av hans namn och staden. De första maskinerna var av gjutjärn, senare användes plåt. Casige höll på till 1975.",
+      "en": "In Germany, Friedrich Wilhelm Müller in Berlin began with children's sewing machines around 1885. Carl Sieper in Gevelsberg began in 1902, and the brand name Casige is made from his name and the town's. The first machines were cast iron, and later ones were tin plate. Casige went on until 1975.",
+      "de": "In Deutschland begann Friedrich Wilhelm Müller in Berlin um 1885 mit Kindernähmaschinen. Carl Sieper in Gevelsberg fing 1902 an, und der Markenname Casige ist aus seinem Namen und dem der Stadt gebildet. Die ersten Maschinen waren aus Gusseisen, spätere aus Blech. Casige bestand bis 1975."
+     },
+     "kilder": [
+      "singersewinginfo-tyske-leker"
+     ]
+    },
+    {
+     "id": "tyrkia",
+     "tittel": {
+      "no": "Samme form fra Tyrkia",
+      "da": "Samme form fra Tyrkiet",
+      "sv": "Samma form från Turkiet",
+      "en": "The same shape from Turkey",
+      "de": "Dieselbe Form aus der Türkei"
+     },
+     "tekst": {
+      "no": "Et museum i Konz i Tyskland har en barnesymaskin fra Tyrkia, laget etter mønster av Singer 20. Den er fra 1950- eller 1960-årene, har kropp av støpejern og var laget for å sy dukkeklær. Den ligger fortsatt i esken.",
+      "da": "Et museum i Konz i Tyskland har en børnesymaskine fra Tyrkiet, lavet efter mønster af Singer 20. Den er fra 1950'erne eller 1960'erne, har krop af støbejern og var lavet til at sy dukketøj. Den ligger stadig i æsken.",
+      "sv": "Ett museum i Konz i Tyskland har en barnsymaskin från Turkiet, gjord efter mönster av Singer 20. Den är från 1950- eller 1960-talet, har kropp av gjutjärn och gjordes för att sy dockkläder. Den ligger fortfarande i kartongen.",
+      "en": "A museum in Konz, Germany, has a children's sewing machine from Turkey, modelled on the Singer 20. It dates from the 1950s or 1960s, has a cast-iron body and was made for sewing dolls' clothes. It is still in its box.",
+      "de": "Ein Museum in Konz hat eine Kindernähmaschine aus der Türkei, gebaut nach dem Vorbild der Singer 20. Sie stammt aus den 1950er- oder 1960er-Jahren, hat ein Gehäuse aus Gusseisen und war zum Nähen von Puppenkleidern gedacht. Sie liegt noch im Karton."
+     },
+     "kilder": [
+      "museum-k20-tyrkia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skomakere",
+   "tittel": {
+    "no": "For skomakere",
+    "da": "Til skomagere",
+    "sv": "För skomakare",
+    "en": "For shoemakers",
+    "de": "Für Schuhmacher"
+   },
+   "avsnitt": [
+    {
+     "id": "lapping",
+     "tittel": {
+      "no": "Singer 29 syr i alle retninger",
+      "da": "Singer 29 syr i alle retninger",
+      "sv": "Singer 29 syr åt alla håll",
+      "en": "The Singer 29 sews in every direction",
+      "de": "Die Singer 29 näht in alle Richtungen"
+     },
+     "tekst": {
+      "no": "Singer 29 er laget for sko, lær og tøy. Armen er så smal at den går inn i en sko. Foten flytter arbeidet og kan snus, så skomakeren kan sy i alle retninger uten å vri på skoen. Den drives med hånd eller tråkke.",
+      "da": "Singer 29 er lavet til sko, læder og stof. Armen er så smal, at den går ind i en sko. Foden flytter arbejdet og kan drejes, så skomageren kan sy i alle retninger uden at vride skoen. Den drives med hånd eller trædeværk.",
+      "sv": "Singer 29 är gjord för skor, läder och tyg. Armen är så smal att den går in i en sko. Foten flyttar arbetet och kan vridas, så skomakaren kan sy åt alla håll utan att vrida på skon. Den drivs med hand eller trampa.",
+      "en": "The Singer 29 is made for shoes, leather and cloth. The arm is narrow enough to go inside a shoe. The foot moves the work and can be turned, so the shoemaker can sew in every direction without twisting the shoe. It is worked by hand or treadle.",
+      "de": "Die Singer 29 ist für Schuhe, Leder und Stoff gemacht. Der Arm ist so schmal, dass er in einen Schuh passt. Der Fuß bewegt die Arbeit und lässt sich drehen. So kann der Schuhmacher in alle Richtungen nähen, ohne den Schuh zu verdrehen. Der Antrieb ist Hand oder Tritt."
+     },
+     "kilder": [
+      "ismacs-singer-29",
+      "singer-29-4-manual"
+     ]
+    },
+    {
+     "id": "adler",
+     "tittel": {
+      "no": "Adler 30 fra Bielefeld",
+      "da": "Adler 30 fra Bielefeld",
+      "sv": "Adler 30 från Bielefeld",
+      "en": "Adler 30 from Bielefeld",
+      "de": "Adler 30 aus Bielefeld"
+     },
+     "tekst": {
+      "no": "Kochs Adler i Bielefeld laget Adler 30 for lær og skomakere. Et museum har bruksanvisningen fra 1935.",
+      "da": "Kochs Adler i Bielefeld lavede Adler 30 til læder og skomagere. Et museum har brugsanvisningen fra 1935.",
+      "sv": "Kochs Adler i Bielefeld tillverkade Adler 30 för läder och skomakare. Ett museum har bruksanvisningen från 1935.",
+      "en": "Kochs Adler in Bielefeld made the Adler 30 for leather and shoemakers. A museum has the instruction book from 1935.",
+      "de": "Kochs Adler in Bielefeld baute die Adler 30 für Leder und Schuhmacher. Ein Museum hat die Gebrauchsanleitung von 1935."
+     },
+     "kilder": [
+      "museum-adler-30"
+     ]
+    },
+    {
+     "id": "norge",
+     "tittel": {
+      "no": "En norsk maskin for skosåler",
+      "da": "En norsk maskine til skosåler",
+      "sv": "En norsk maskin för skosulor",
+      "en": "A Norwegian machine for soles",
+      "de": "Eine norwegische Maschine für Sohlen"
+     },
+     "tekst": {
+      "no": "Paul Svendsen i Oslo reklamerte for skosålemaskinen «Norge», en norsk symaskin for skomakere. Reklamen er fra mellom 1890 og 1910.",
+      "da": "Paul Svendsen i Oslo reklamerede for skosålmaskinen »Norge«, en norsk symaskine til skomagere. Reklamen er fra mellem 1890 og 1910.",
+      "sv": "Paul Svendsen i Oslo gjorde reklam för skosulemaskinen ”Norge”, en norsk symaskin för skomakare. Reklamen är från mellan 1890 och 1910.",
+      "en": "Paul Svendsen in Oslo advertised the sole-sewing machine “Norge”, a Norwegian machine for shoemakers. The advertisement is from between 1890 and 1910.",
+      "de": "Paul Svendsen in Oslo warb für die Sohlennähmaschine „Norge“, eine norwegische Nähmaschine für Schuhmacher. Die Werbung stammt aus der Zeit zwischen 1890 und 1910."
+     },
+     "kilder": [
+      "ntm-skosalemaskinen-norge"
+     ]
+    },
+    {
+     "id": "mckay",
+     "tittel": {
+      "no": "Maskinen som sydde på sålen",
+      "da": "Maskinen, der syede sålen på",
+      "sv": "Maskinen som sydde fast sulan",
+      "en": "The machine that sewed on the sole",
+      "de": "Die Maschine, die die Sohle annähte"
+     },
+     "tekst": {
+      "no": "Lyman Blake fant opp en maskin som sydde overdelen av skoen til sålen. Gordon McKay kjøpte patentet i 1858 og forbedret maskinen. Fra 1866 leide han den ut til skofabrikker mot en avgift for hvert par sko.",
+      "da": "Lyman Blake opfandt en maskine, der syede skoens overdel til sålen. Gordon McKay købte patentet i 1858 og forbedrede maskinen. Fra 1866 lejede han den ud til skofabrikker mod en afgift for hvert par sko.",
+      "sv": "Lyman Blake uppfann en maskin som sydde ihop skons ovandel med sulan. Gordon McKay köpte patentet 1858 och förbättrade maskinen. Från 1866 hyrde han ut den till skofabriker mot en avgift för varje par skor.",
+      "en": "Lyman Blake invented a machine that sewed the upper of a shoe to the sole. Gordon McKay bought the patent in 1858 and improved the machine. From 1866 he leased it to shoe factories for a fee on every pair of shoes.",
+      "de": "Lyman Blake erfand eine Maschine, die das Oberteil des Schuhs an die Sohle nähte. Gordon McKay kaufte 1858 das Patent und verbesserte die Maschine. Ab 1866 vermietete er sie an Schuhfabriken gegen eine Gebühr für jedes Paar Schuhe."
+     },
+     "kilder": [
+      "masshist-mckay"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seilmakere",
+   "tittel": {
+    "no": "For seilmakere",
+    "da": "Til sejlmagere",
+    "sv": "För segelmakare",
+    "en": "For sailmakers",
+    "de": "Für Segelmacher"
+   },
+   "avsnitt": [
+    {
+     "id": "lange-sommer",
+     "tittel": {
+      "no": "Maskin til sømmene, hånd til tauet",
+      "da": "Maskine til sømmene, hånd til tovet",
+      "sv": "Maskin till sömmarna, hand till repet",
+      "en": "Machine for the seams, hand for the rope",
+      "de": "Maschine für die Nähte, Hand für das Tau"
+     },
+     "tekst": {
+      "no": "Fra midten av 1800-tallet kunne de lange sømmene i et seil sys på maskin. Tauet langs kanten og beslagene ble fortsatt sydd på for hånd. Seilet ble tegnet opp og klippet på gulvet. Derfor hang ovnen i taket i et seilloft som er bevart i Mystic i USA.",
+      "da": "Fra midten af 1800-tallet kunne de lange sømme i et sejl sys på maskine. Tovet langs kanten og beslagene blev stadig syet på i hånden. Sejlet blev tegnet op og klippet på gulvet. Derfor hang ovnen i loftet på et sejlloft, der er bevaret i Mystic i USA.",
+      "sv": "Från mitten av 1800-talet kunde de långa sömmarna i ett segel sys på maskin. Repet längs kanten och beslagen syddes fortfarande fast för hand. Seglet ritades upp och klipptes på golvet. Därför hängde kaminen i taket på ett segelloft som är bevarat i Mystic i USA.",
+      "en": "From the middle of the 1800s the long seams in a sail could be sewn by machine. The rope along the edge and the fittings were still sewn on by hand. The sail was drawn and cut out on the floor. That is why the stove hung from the ceiling in a sail loft preserved in Mystic in the USA.",
+      "de": "Seit der Mitte des 19. Jahrhunderts konnten die langen Nähte eines Segels mit der Maschine genäht werden. Das Tau am Rand und die Beschläge wurden weiter von Hand angenäht. Das Segel wurde auf dem Boden aufgezeichnet und zugeschnitten. Deshalb hing der Ofen in einem erhaltenen Segelboden in Mystic in den USA an der Decke."
+     },
+     "kilder": [
+      "mysticseaport-sail-loft"
+     ]
+    },
+    {
+     "id": "aberdeen",
+     "tittel": {
+      "no": "En Singer for seil og oljeklær",
+      "da": "En Singer til sejl og olietøj",
+      "sv": "En Singer för segel och oljekläder",
+      "en": "A Singer for sails and oilskins",
+      "de": "Eine Singer für Segel und Ölzeug"
+     },
+     "tekst": {
+      "no": "Museene i Aberdeen har en Singer for seilmakere fra omkring 1910, med tilbehør. Den ble brukt av en håndverker som laget seil, oljeklær og bøyer.",
+      "da": "Museerne i Aberdeen har en Singer til sejlmagere fra omkring 1910, med tilbehør. Den blev brugt af en håndværker, der lavede sejl, olietøj og bøjer.",
+      "sv": "Museerna i Aberdeen har en Singer för segelmakare från omkring 1910, med tillbehör. Den användes av en hantverkare som gjorde segel, oljekläder och bojar.",
+      "en": "The museums in Aberdeen have a Singer for sailmakers from about 1910, with accessories. It was used by a craftsman who made sails, oilskins and buoys.",
+      "de": "Die Museen in Aberdeen haben eine Singer für Segelmacher von etwa 1910 mit Zubehör. Benutzt hat sie ein Handwerker, der Segel, Ölzeug und Bojen herstellte."
+     },
+     "kilder": [
+      "aberdeen-seilmaker-singer"
+     ]
+    },
+    {
+     "id": "faerre-hender",
+     "tittel": {
+      "no": "Færre hender på loftet",
+      "da": "Færre hænder på loftet",
+      "sv": "Färre händer på loftet",
+      "en": "Fewer hands in the loft",
+      "de": "Weniger Hände auf dem Segelboden"
+     },
+     "tekst": {
+      "no": "I 1890-årene begynte symaskiner å ta over arbeid fra seilmakerne, fordi de var raskere. I 1960-årene var maskinsøm for lengst vanlig.",
+      "da": "I 1890'erne begyndte symaskiner at overtage arbejde fra sejlmagerne, fordi de var hurtigere. I 1960'erne var maskinsyning for længst almindelig.",
+      "sv": "På 1890-talet började symaskiner ta över arbete från segelmakarna, eftersom de var snabbare. På 1960-talet var maskinsömnad sedan länge vanlig.",
+      "en": "In the 1890s sewing machines began to take over work from the sailmakers, because they were faster. By the 1960s machine sewing had long been normal.",
+      "de": "In den 1890er-Jahren begannen Nähmaschinen, den Segelmachern Arbeit abzunehmen, weil sie schneller waren. In den 1960er-Jahren war das Nähen mit der Maschine längst üblich."
+     },
+     "kilder": [
+      "boothbay-seilmaking-2018"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bokbindere",
+   "tittel": {
+    "no": "For bokbindere",
+    "da": "Til bogbindere",
+    "sv": "För bokbindare",
+    "en": "For bookbinders",
+    "de": "Für Buchbinder"
+   },
+   "avsnitt": [
+    {
+     "id": "for-maskinen",
+     "tittel": {
+      "no": "Fra syramme til maskin",
+      "da": "Fra syramme til maskine",
+      "sv": "Från syram till maskin",
+      "en": "From sewing frame to machine",
+      "de": "Vom Heftrahmen zur Maschine"
+     },
+     "tekst": {
+      "no": "Før maskinene brettet bokbinderen arkene, la dem i en ramme og sydde hvert falsede ark til snorer eller bånd for hånd. Fra 1860-årene kom det patenter på maskiner til dette. I 1876 tilpasset også Singer en maskin til å sy bøker.",
+      "da": "Før maskinerne foldede bogbinderen arkene, lagde dem i en ramme og syede hvert falset ark til snore eller bånd i hånden. Fra 1860'erne kom der patenter på maskiner til dette. I 1876 tilpassede også Singer en maskine til at sy bøger.",
+      "sv": "Före maskinerna vek bokbindaren arken, lade dem i en ram och sydde varje vikt ark till snören eller band för hand. Från 1860-talet kom patent på maskiner för detta. År 1876 anpassade också Singer en maskin för att sy böcker.",
+      "en": "Before the machines, the bookbinder folded the sheets, put them in a frame and sewed each fold to cords or tapes by hand. From the 1860s there were patents for machines to do this. In 1876 Singer too adapted a machine to sew books.",
+      "de": "Vor den Maschinen faltete der Buchbinder die Bogen, legte sie in einen Rahmen und nähte jeden gefalzten Bogen von Hand an Schnüre oder Bänder. Ab den 1860er-Jahren gab es Patente auf Maschinen dafür. 1876 passte auch Singer eine Maschine zum Nähen von Büchern an."
+     },
+     "kilder": [
+      "fiddlebase-boksymaskiner"
+     ]
+    },
+    {
+     "id": "smyth",
+     "tittel": {
+      "no": "Smyth og de krumme nålene",
+      "da": "Smyth og de krumme nåle",
+      "sv": "Smyth och de böjda nålarna",
+      "en": "Smyth and the curved needles",
+      "de": "Smyth und die gebogenen Nadeln"
+     },
+     "tekst": {
+      "no": "Den irsk-amerikanske oppfinneren David McConnell Smyth laget en boksymaskin med krumme nåler. En øvd operatør kunne sy omtrent 3000 falsede ark i timen. Én maskin kunne gjøre arbeidet til ti som sydde for hånd.",
+      "da": "Den irsk-amerikanske opfinder David McConnell Smyth lavede en bogsymaskine med krumme nåle. En øvet operatør kunne sy omkring 3000 falsede ark i timen. Én maskine kunne gøre arbejdet for ti, der syede i hånden.",
+      "sv": "Den irländsk-amerikanske uppfinnaren David McConnell Smyth gjorde en boksymaskin med böjda nålar. En van operatör kunde sy omkring 3000 vikta ark i timmen. En maskin kunde göra arbetet för tio som sydde för hand.",
+      "en": "The Irish American inventor David McConnell Smyth made a book-sewing machine with curved needles. A trained operator could sew about 3,000 folded sheets an hour. One machine could do the work of ten hand sewers.",
+      "de": "Der irisch-amerikanische Erfinder David McConnell Smyth baute eine Buchnähmaschine mit gebogenen Nadeln. Eine geübte Kraft konnte etwa 3000 gefalzte Bogen in der Stunde nähen. Eine Maschine konnte die Arbeit von zehn Handheftern leisten."
+     },
+     "kilder": [
+      "bookbindersmuseum-smyth-3"
+     ]
+    },
+    {
+     "id": "brehmer",
+     "tittel": {
+      "no": "Brehmer i Leipzig",
+      "da": "Brehmer i Leipzig",
+      "sv": "Brehmer i Leipzig",
+      "en": "Brehmer in Leipzig",
+      "de": "Brehmer in Leipzig"
+     },
+     "tekst": {
+      "no": "August og Hugo Brehmer reiste til Philadelphia i 1871 og hjalp til med å bygge en heftemaskin for bokbindere. I 1879 var de tilbake i Tyskland og startet eget firma i Leipzig, en viktig by for trykking av bøker. Et museum i Canada har en Brehmer fra slutten av 1890-årene som fester arkene med tråd av metall.",
+      "da": "August og Hugo Brehmer rejste til Philadelphia i 1871 og hjalp med at bygge en hæftemaskine til bogbindere. I 1879 var de tilbage i Tyskland og startede eget firma i Leipzig, en vigtig by for trykning af bøger. Et museum i Canada har en Brehmer fra slutningen af 1890'erne, der fæstner arkene med metaltråd.",
+      "sv": "August och Hugo Brehmer reste till Philadelphia 1871 och hjälpte till att bygga en häftmaskin för bokbindare. År 1879 var de tillbaka i Tyskland och startade eget företag i Leipzig, en viktig stad för boktryck. Ett museum i Kanada har en Brehmer från slutet av 1890-talet som fäster arken med metalltråd.",
+      "en": "August and Hugo Brehmer went to Philadelphia in 1871 and helped build a stitching machine for bookbinders. By 1879 they were back in Germany and started their own firm in Leipzig, an important city for book printing. A museum in Canada has a Brehmer from the late 1890s that fastens the sheets with wire.",
+      "de": "August und Hugo Brehmer gingen 1871 nach Philadelphia und halfen beim Bau einer Heftmaschine für Buchbinder. 1879 waren sie zurück in Deutschland und gründeten in Leipzig, einer wichtigen Stadt des Buchdrucks, eine eigene Firma. Ein Museum in Kanada hat eine Brehmer aus den späten 1890er-Jahren, die die Bogen mit Draht heftet."
+     },
+     "kilder": [
+      "howardironworks-brehmer"
+     ]
+    }
+   ]
+  }
+ ]
+}

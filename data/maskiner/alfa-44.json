@@ -1,0 +1,190 @@
+{
+  "id": "alfa-44",
+  "merke": "Alfa",
+  "modell": "44",
+  "klasse": "44",
+  "undermerker": [],
+  "aar_fra": 1950,
+  "aar_til": 1959,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Eibar",
+      "region": "",
+      "land": "Spania",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "alfa-40"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "hoyre",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Bruksanvisningen er oppført med 1950-årene",
+        "da": "Brugsanvisningen er registreret med 1950'erne",
+        "sv": "Bruksanvisningen är registrerad med 1950-talet",
+        "en": "The manual is listed with the 1950s",
+        "de": "Die Anleitung ist mit den 1950er-Jahren verzeichnet"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-alfa-103"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Eibar, Spania",
+        "da": "Eibar, Spanien",
+        "sv": "Eibar, Spanien",
+        "en": "Eibar, Spain",
+        "de": "Eibar, Spanien"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-alfa-103"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-44-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Påbygd motor",
+        "da": "Påbygget motor",
+        "sv": "Påbyggd motor",
+        "en": "Attached motor",
+        "de": "Angebauter Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-44-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i spolekapsel",
+        "da": "Rund spole i spolekapsel",
+        "sv": "Rund spole i spolkapsel",
+        "en": "Round bobbin in a bobbin case",
+        "de": "Rundspule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-44-manual"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130/705 H (15x1)",
+        "da": "130/705 H (15x1)",
+        "sv": "130/705 H (15x1)",
+        "en": "130/705 H (15x1)",
+        "de": "130/705 H (15x1)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-44-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side mot høyre",
+        "da": "Flad side mod højre",
+        "sv": "Platt sida åt höger",
+        "en": "Flat side to the right",
+        "de": "Flache Seite nach rechts"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "alfa-44-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Rettsømsmaskin som bruker vanlige nåler.",
+    "da": "Ligesømsmaskine, der bruger almindelige nåle.",
+    "sv": "Raksömsmaskin som använder vanliga nålar.",
+    "en": "Straight stitch machine that takes ordinary needles.",
+    "de": "Geradstichmaschine für gewöhnliche Nadeln."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Alfa 44 fikk en bruksanvisning på engelsk. Den er trolig fra 1950-årene.",
+          "da": "Alfa 44 fik en brugsanvisning på engelsk. Den er formentlig fra 1950'erne.",
+          "sv": "Alfa 44 fick en bruksanvisning på engelska. Den är troligen från 1950-talet.",
+          "en": "The Alfa 44 came with a manual in English. It is probably from the 1950s.",
+          "de": "Zur Alfa 44 gab es eine Anleitung auf Englisch. Sie stammt vermutlich aus den 1950er-Jahren."
+        },
+        "kilder": [
+          "alfa-44-manual"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Transportøren kan senkes, så du kan stoppe og brodere på frihånd.",
+          "da": "Transportøren kan sænkes, så du kan stoppe og brodere på frihånd.",
+          "sv": "Mataren kan sänkas så att du kan stoppa och brodera på frihand.",
+          "en": "The feed dogs can be lowered for darning and free embroidery.",
+          "de": "Der Transporteur lässt sich zum Stopfen und freien Sticken versenken."
+        },
+        "kilder": [
+          "alfa-44-manual"
+        ]
+      }
+    ]
+  }
+}

@@ -28,9 +28,9 @@ sources:
     tittel: "Frister & Rossmann med svingskyttel, 1900–1925"
     url: "https://www.fiddlebase.com/frister-rossmann/v-s-models/v-s-models-part-1-1900-1925/"
     ressurstype: "nettside"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Modeller med svingskyttel fra 1900 til 1925, med dekor som «Daisies», «Carnations» og «Egyptian». Modell E fra 1920 til 1925. Gritzner overtok i 1925."
@@ -39,9 +39,9 @@ sources:
     tittel: "150 år med Frister & Roßmann"
     url: "https://www.archivspiegel.de/wirtschaftsgeschichte/zum-150-geburtstag-von-frister-rossmann/"
     ressurstype: "nettside"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Robert Frister og Gustav Roßmann startet i Berlin i 1864. Omtrent 1000 arbeidere i 1886. Firmaet ble avviklet i 1929, og Gritzner fikk rettighetene til symaskinene."
@@ -58,6 +58,16 @@ Tysk symaskin med svingskyttel og blomsterdekor.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Maskinene ble laget på firmaets fabrikk i Berlin fra 1900 til 1925. Deretter overtok firmaet Gritzner. (528, 529)
+
+
+## Dette er spesielt
+
+Dekoren skiller utgavene fra hverandre. Samlere kaller dem blant annet «Daisies», «Carnations», «Egyptian» og «Lilies». (528)
+
 
 ## Opplysninger
 

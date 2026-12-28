@@ -1,0 +1,790 @@
+{
+ "tittel": {
+  "no": "Symønstre og sybøker",
+  "da": "Symønstre og sybøger",
+  "sv": "Symönster och syböcker",
+  "en": "Sewing patterns and sewing books",
+  "de": "Schnittmuster und Nähbücher"
+ },
+ "ingress": {
+  "no": "Med symaskin og papirmønster kunne flere sy klær selv. Her kan du lese hvordan mønstrene utviklet seg, og finne sybøker fra omtrent 1900 til 1970.",
+  "da": "Med symaskine og papirmønster kunne flere sy tøj selv. Her kan du læse, hvordan mønstrene udviklede sig, og finde sybøger fra omkring 1900 til 1970.",
+  "sv": "Med symaskin och pappersmönster kunde fler sy kläder själva. Här kan du läsa hur mönstren utvecklades och hitta syböcker från ungefär 1900 till 1970.",
+  "en": "With a sewing machine and a paper pattern, more people could make their own clothes. Here you can read how patterns developed and find sewing books from about 1900 to 1970.",
+  "de": "Mit Nähmaschine und Papierschnitt konnten mehr Menschen ihre Kleidung selbst nähen. Hier liest du, wie sich die Schnitte entwickelten, und findest Nähbücher von etwa 1900 bis 1970."
+ },
+ "deler": [
+  {
+   "id": "starten",
+   "tittel": {
+    "no": "Fra skredderen til hjemmet",
+    "da": "Fra skrædderen til hjemmet",
+    "sv": "Från skräddaren till hemmet",
+    "en": "From the tailor to the home",
+    "de": "Vom Schneider nach Hause"
+   },
+   "avsnitt": [
+    {
+     "id": "sammen",
+     "tittel": {
+      "no": "Symaskinen og papirmønsteret",
+      "da": "Symaskinen og papirmønstret",
+      "sv": "Symaskinen och pappersmönstret",
+      "en": "The sewing machine and the paper pattern",
+      "de": "Nähmaschine und Papierschnitt"
+     },
+     "tekst": {
+      "no": "Symaskinen og papirmønstre til salg kom begge i andre halvdel av 1800-tallet. Sammen gjorde de det mulig for mange kvinner å sy klær til seg selv og barna hjemme.",
+      "da": "Symaskinen og papirmønstre til salg kom begge i anden halvdel af 1800-tallet. Sammen gjorde de det muligt for mange kvinder at sy tøj til sig selv og børnene hjemme.",
+      "sv": "Symaskinen och pappersmönster till försäljning kom båda under andra halvan av 1800-talet. Tillsammans gjorde de det möjligt för många kvinnor att sy kläder åt sig själva och barnen hemma.",
+      "en": "The sewing machine and paper patterns for sale both arrived in the second half of the 1800s. Together they let many women make clothes for themselves and their children at home.",
+      "de": "Nähmaschine und käufliche Papierschnitte kamen beide in der zweiten Hälfte des 19. Jahrhunderts auf. Zusammen machten sie es vielen Frauen möglich, zu Hause Kleidung für sich und die Kinder zu nähen."
+     },
+     "kilder": [
+      "tornvall-monster-1881-1981"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "en-storrelse",
+     "tittel": {
+      "no": "Først bare én størrelse",
+      "da": "Først kun én størrelse",
+      "sv": "Först bara en storlek",
+      "en": "At first only one size",
+      "de": "Zuerst nur eine Größe"
+     },
+     "tekst": {
+      "no": "Tidlig på 1850-tallet trykte amerikanske dameblader små tegninger av mønsterdeler. I 1854 kunne leserne av Godey's Lady's Book bestille mønstre i full størrelse fra Madame Demorest i posten. De kom bare i én størrelse.",
+      "da": "Tidligt i 1850'erne trykte amerikanske dameblade små tegninger af mønsterdele. I 1854 kunne læserne af Godey's Lady's Book bestille mønstre i fuld størrelse fra Madame Demorest med posten. De kom kun i én størrelse.",
+      "sv": "I början av 1850-talet tryckte amerikanska damtidningar små ritningar av mönsterdelar. 1854 kunde läsarna av Godey's Lady's Book beställa mönster i full storlek från Madame Demorest per post. De fanns bara i en storlek.",
+      "en": "In the early 1850s American women's magazines printed small drawings of pattern pieces. In 1854 readers of Godey's Lady's Book could order full-size patterns by Madame Demorest by post. They came in one size only.",
+      "de": "Anfang der 1850er Jahre druckten amerikanische Frauenzeitschriften kleine Zeichnungen von Schnittteilen. 1854 konnten die Leserinnen von Godey's Lady's Book Schnitte von Madame Demorest in voller Größe per Post bestellen. Es gab sie nur in einer Größe."
+     },
+     "kilder": [
+      "emery-patterns-encyclopedia"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "butterick",
+     "tittel": {
+      "no": "Butterick og faste størrelser",
+      "da": "Butterick og faste størrelser",
+      "sv": "Butterick och fasta storlekar",
+      "en": "Butterick and set sizes",
+      "de": "Butterick und feste Größen"
+     },
+     "tekst": {
+      "no": "Skredderen Ebenezer Butterick og kona Ellen startet mønsterfirmaet sitt i Massachusetts i 1863. De begynte med klær til barn og menn og la til dameklær i 1866. Mønstrene kom i faste størrelser, slik at kundene kunne velge en som passet.",
+      "da": "Skrædderen Ebenezer Butterick og hans kone Ellen startede deres mønsterfirma i Massachusetts i 1863. De begyndte med tøj til børn og mænd og tilføjede dametøj i 1866. Mønstrene kom i faste størrelser, så kunderne kunne vælge en, der passede.",
+      "sv": "Skräddaren Ebenezer Butterick och hustrun Ellen startade sitt mönsterföretag i Massachusetts 1863. De började med kläder för barn och män och lade till damkläder 1866. Mönstren kom i fasta storlekar, så att kunderna kunde välja en som passade.",
+      "en": "The tailor Ebenezer Butterick and his wife Ellen started their pattern company in Massachusetts in 1863. They began with clothes for children and men and added women's clothes in 1866. The patterns came in set sizes, so customers could choose one that fitted.",
+      "de": "Der Schneider Ebenezer Butterick und seine Frau Ellen gründeten 1863 in Massachusetts ihre Schnittmusterfirma. Sie begannen mit Kleidung für Kinder und Männer, 1866 kam Damenkleidung dazu. Die Schnitte gab es in festen Größen, sodass die Kundschaft eine passende wählen konnte."
+     },
+     "kilder": [
+      "uri-butterick-samling"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "domestic",
+     "tittel": {
+      "no": "Symaskinfirma med egne mønstre",
+      "da": "Symaskinefirma med egne mønstre",
+      "sv": "Symaskinsföretag med egna mönster",
+      "en": "A sewing machine company with its own patterns",
+      "de": "Eine Nähmaschinenfirma mit eigenen Schnitten"
+     },
+     "tekst": {
+      "no": "Fra 1873 solgte også symaskinfirmaet Domestic i USA papirmønstre, gjennom et eget datterselskap. De kom i flere størrelser. Salget av mønstre tok slutt i 1895.",
+      "da": "Fra 1873 solgte også symaskinefirmaet Domestic i USA papirmønstre gennem et eget datterselskab. De kom i flere størrelser. Salget af mønstre stoppede i 1895.",
+      "sv": "Från 1873 sålde även symaskinsföretaget Domestic i USA pappersmönster genom ett eget dotterbolag. De fanns i flera storlekar. Mönsterförsäljningen upphörde 1895.",
+      "en": "From 1873 the American sewing machine company Domestic also sold paper patterns, through a subsidiary. They came in several sizes. The pattern business ended in 1895.",
+      "de": "Ab 1873 verkaufte auch die amerikanische Nähmaschinenfirma Domestic über eine Tochterfirma Papierschnitte. Es gab sie in mehreren Größen. 1895 endete das Geschäft mit den Schnitten."
+     },
+     "kilder": [
+      "emery-patterns-encyclopedia"
+     ],
+     "lenker": []
+    }
+   ]
+  },
+  {
+   "id": "norden",
+   "tittel": {
+    "no": "Mønstre i nordiske blader",
+    "da": "Mønstre i nordiske blade",
+    "sv": "Mönster i nordiska tidningar",
+    "en": "Patterns in Nordic magazines",
+    "de": "Schnitte in nordischen Zeitschriften"
+   },
+   "avsnitt": [
+    {
+     "id": "monster-tidende",
+     "tittel": {
+      "no": "Nordisk Mønster-Tidende",
+      "da": "Nordisk Mønster-Tidende",
+      "sv": "Nordisk Mønster-Tidende",
+      "en": "Nordisk Mønster-Tidende",
+      "de": "Nordisk Mønster-Tidende"
+     },
+     "tekst": {
+      "no": "Laura og Carl Aller i København ga ut det første nummeret av Nordisk Mønster-Tidende i januar 1874. Bladet ble lest i Danmark, Norge og Sverige. Den danske utgaven skiftet navn til Femina i 1952.",
+      "da": "Laura og Carl Aller i København udgav det første nummer af Nordisk Mønster-Tidende i januar 1874. Bladet blev læst i Danmark, Norge og Sverige. Den danske udgave skiftede navn til Femina i 1952.",
+      "sv": "Laura och Carl Aller i Köpenhamn gav ut det första numret av Nordisk Mønster-Tidende i januari 1874. Tidningen lästes i Danmark, Norge och Sverige. Den danska utgåvan bytte namn till Femina 1952.",
+      "en": "Laura and Carl Aller in Copenhagen published the first issue of Nordisk Mønster-Tidende in January 1874. The magazine was read in Denmark, Norway and Sweden. The Danish edition changed its name to Femina in 1952.",
+      "de": "Laura und Carl Aller in Kopenhagen gaben im Januar 1874 die erste Nummer von Nordisk Mønster-Tidende heraus. Die Zeitschrift wurde in Dänemark, Norwegen und Schweden gelesen. Die dänische Ausgabe wurde 1952 in Femina umbenannt."
+     },
+     "kilder": [
+      "dragtjournalen-13-2015"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "gule-ark",
+     "tittel": {
+      "no": "Gule ark og ferdige mønstre",
+      "da": "Gule ark og færdige mønstre",
+      "sv": "Gula ark och färdiga mönster",
+      "en": "Yellow sheets and ready-cut patterns",
+      "de": "Gelbe Bögen und fertige Schnitte"
+     },
+     "tekst": {
+      "no": "Fra 1902 fulgte det gule ark med mønstre som leserne selv måtte forstørre. I 1913 kunne de kjøpe ferdig klipte mønstre i silkepapir, i tre størrelser.",
+      "da": "Fra 1902 fulgte der gule ark med mønstre, som læserne selv skulle forstørre. I 1913 kunne de købe færdigklippede mønstre i silkepapir i tre størrelser.",
+      "sv": "Från 1902 följde gula ark med mönster som läsarna själva fick förstora. 1913 kunde de köpa färdigklippta mönster i silkespapper i tre storlekar.",
+      "en": "From 1902 yellow sheets came with patterns that readers had to enlarge themselves. In 1913 they could buy ready-cut tissue paper patterns in three sizes.",
+      "de": "Ab 1902 lagen gelbe Bögen mit Schnitten bei, die die Leserinnen selbst vergrößern mussten. 1913 konnten sie fertig ausgeschnittene Schnitte aus Seidenpapier in drei Größen kaufen."
+     },
+     "kilder": [
+      "dragtjournalen-13-2015"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "svensk-ark",
+     "tittel": {
+      "no": "Ett stort ark i Sverige",
+      "da": "Ét stort ark i Sverige",
+      "sv": "Ett stort ark i Sverige",
+      "en": "One large sheet in Sweden",
+      "de": "Ein großer Bogen in Schweden"
+     },
+     "tekst": {
+      "no": "Nordisk Mönster-Tidning kom i Sverige fra 1881. Den var ett stort ark, med bilder på forsiden og mønstre i full størrelse på baksiden.",
+      "da": "Nordisk Mönster-Tidning kom i Sverige fra 1881. Den var ét stort ark med billeder på forsiden og mønstre i fuld størrelse på bagsiden.",
+      "sv": "Nordisk Mönster-Tidning kom i Sverige från 1881. Den var ett enda stort ark, med bilder på framsidan och mönster i full storlek på baksidan.",
+      "en": "Nordisk Mönster-Tidning appeared in Sweden from 1881. It was one large sheet, with pictures on the front and full-size patterns on the back.",
+      "de": "Nordisk Mönster-Tidning erschien in Schweden ab 1881. Sie war ein einziger großer Bogen, mit Bildern auf der Vorderseite und Schnitten in voller Größe auf der Rückseite."
+     },
+     "kilder": [
+      "tornvall-monster-1881-1981"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "maskinklipt",
+     "tittel": {
+      "no": "Klipt med maskin",
+      "da": "Klippet med maskine",
+      "sv": "Klippt med maskin",
+      "en": "Cut by machine",
+      "de": "Mit der Maschine geschnitten"
+     },
+     "tekst": {
+      "no": "I 1902 fikk trykkeriet til Aller en maskin som skar ut mønstre. Etter det kunne abonnentene bestille ferdig klipte mønstre i silkepapir. Maskinen var i bruk til 1948.",
+      "da": "I 1902 fik Allers trykkeri en maskine, der skar mønstre ud. Derefter kunne abonnenterne bestille færdigklippede mønstre i silkepapir. Maskinen var i brug til 1948.",
+      "sv": "1902 fick Allers tryckeri en maskin som skar ut mönster. Därefter kunde prenumeranterna beställa färdigklippta mönster i silkespapper. Maskinen användes till 1948.",
+      "en": "In 1902 the Aller printing house got a machine that cut out patterns. After that, subscribers could order ready-cut tissue paper patterns. The machine was used until 1948.",
+      "de": "1902 bekam die Druckerei von Aller eine Maschine, die Schnitte ausschnitt. Danach konnten Abonnentinnen fertig geschnittene Schnitte aus Seidenpapier bestellen. Die Maschine war bis 1948 in Gebrauch."
+     },
+     "kilder": [
+      "tornvall-monster-1881-1981"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "fire-millioner",
+     "tittel": {
+      "no": "Fire millioner mønstre",
+      "da": "Fire millioner mønstre",
+      "sv": "Fyra miljoner mönster",
+      "en": "Four million patterns",
+      "de": "Vier Millionen Schnitte"
+     },
+     "tekst": {
+      "no": "I 1950 laget Stil-mönster i Sverige fire millioner symønstre. Det var omtrent to til hver svensk kvinne det året.",
+      "da": "I 1950 lavede Stil-mönster i Sverige fire millioner symønstre. Det var omkring to til hver svensk kvinde det år.",
+      "sv": "1950 tillverkade Stil-mönster fyra miljoner symönster. Det var ungefär två till varje svensk kvinna det året.",
+      "en": "In 1950 Stil-mönster in Sweden made four million sewing patterns. That was about two for every Swedish woman that year.",
+      "de": "1950 stellte Stil-mönster in Schweden vier Millionen Schnittmuster her. Das waren in jenem Jahr etwa zwei für jede Schwedin."
+     },
+     "kilder": [
+      "tornvall-monster-for-drommar"
+     ],
+     "lenker": []
+    }
+   ]
+  },
+  {
+   "id": "papiret",
+   "tittel": {
+    "no": "Fra hull til trykte streker",
+    "da": "Fra huller til trykte streger",
+    "sv": "Från hål till tryckta linjer",
+    "en": "From holes to printed lines",
+    "de": "Von Löchern zu gedruckten Linien"
+   },
+   "avsnitt": [
+    {
+     "id": "hull",
+     "tittel": {
+      "no": "Hull som kode",
+      "da": "Huller som kode",
+      "sv": "Hål som kod",
+      "en": "Holes as a code",
+      "de": "Löcher als Code"
+     },
+     "tekst": {
+      "no": "Eldre silkepapirmønstre har ofte ingen trykte streker, bare små hull. I et mønster fra tiden rundt 1916 kunne en lang rad med hull vise trådretningen. Tre hull ved kanten betydde at delen skulle ligge mot en brett i stoffet.",
+      "da": "Ældre silkepapirmønstre har ofte ingen trykte streger, kun små huller. I et mønster fra tiden omkring 1916 kunne en lang række huller vise trådretningen. Tre huller ved kanten betød, at delen skulle ligge mod en fold i stoffet.",
+      "sv": "Äldre silkespappersmönster har ofta inga tryckta linjer, bara små hål. I ett mönster från tiden kring 1916 kunde en lång rad hål visa trådriktningen. Tre hål vid kanten betydde att delen skulle ligga mot tygets vikning.",
+      "en": "Older tissue patterns often have no printed lines, only small holes. In a pattern from around 1916 a long row of holes could show the grain. Three holes at the edge meant that the piece should lie on a fold in the fabric.",
+      "de": "Ältere Seidenpapierschnitte haben oft keine gedruckten Linien, nur kleine Löcher. Bei einem Schnitt aus der Zeit um 1916 konnte eine lange Lochreihe den Fadenlauf zeigen. Drei Löcher am Rand bedeuteten, dass das Teil an den Stoffbruch gehörte."
+     },
+     "kilder": [
+      "gutenberg-clothing-and-health-1916"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "somrom",
+     "tittel": {
+      "no": "Sjekk sømrommet",
+      "da": "Tjek sømrummet",
+      "sv": "Kontrollera sömsmånen",
+      "en": "Check the seam allowance",
+      "de": "Nahtzugabe prüfen"
+     },
+     "tekst": {
+      "no": "Noen gamle mønstre har sømrom med i papiret, andre ikke. Les teksten på mønsteret før du klipper. Ofte er det bare laget en halv forside eller et halvt belte, og da må stoffet ligge dobbelt.",
+      "da": "Nogle gamle mønstre har sømrum med i papiret, andre ikke. Læs teksten på mønstret, før du klipper. Ofte er der kun lavet et halvt forstykke eller et halvt bælte, og så skal stoffet ligge dobbelt.",
+      "sv": "Vissa gamla mönster har sömsmån inräknad, andra inte. Läs texten på mönstret innan du klipper. Ofta finns bara ett halvt framstycke eller ett halvt skärp, och då ska tyget ligga dubbelt.",
+      "en": "Some old patterns include the seam allowance and some do not. Read the text on the pattern before you cut. Often there is only half a front or half a belt, and then the fabric must lie double.",
+      "de": "Manche alten Schnitte enthalten die Nahtzugabe, andere nicht. Lies den Text auf dem Schnitt, bevor du zuschneidest. Oft gibt es nur ein halbes Vorderteil oder einen halben Gürtel, dann muss der Stoff doppelt liegen."
+     },
+     "kilder": [
+      "gutenberg-clothing-and-health-1916"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "bruksanvisning",
+     "tittel": {
+      "no": "Forklaringen ble et eget ark",
+      "da": "Forklaringen blev et eget ark",
+      "sv": "Beskrivningen blev ett eget ark",
+      "en": "The instructions got their own sheet",
+      "de": "Die Anleitung bekam ein eigenes Blatt"
+     },
+     "tekst": {
+      "no": "De første mønstrene hadde nesten ingen forklaring. I 1916 la Butterick ved et eget ark som viste hvordan plagget skulle sys. Arket ble kalt Deltor.",
+      "da": "De første mønstre havde næsten ingen forklaring. I 1916 vedlagde Butterick et særskilt ark, der viste, hvordan tøjet skulle sys. Arket blev kaldt Deltor.",
+      "sv": "De första mönstren hade nästan ingen beskrivning. 1916 lade Butterick med ett eget ark som visade hur plagget skulle sys. Arket kallades Deltor.",
+      "en": "The first patterns had almost no instructions. In 1916 Butterick added a separate sheet showing how to sew the garment. The sheet was called the Deltor.",
+      "de": "Die ersten Schnitte hatten kaum eine Anleitung. 1916 legte Butterick ein eigenes Blatt bei, das zeigte, wie das Kleidungsstück genäht wird. Das Blatt hieß Deltor."
+     },
+     "kilder": [
+      "emery-patterns-encyclopedia"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "trykte",
+     "tittel": {
+      "no": "Trykte mønstre",
+      "da": "Trykte mønstre",
+      "sv": "Tryckta mönster",
+      "en": "Printed patterns",
+      "de": "Gedruckte Schnitte"
+     },
+     "tekst": {
+      "no": "I 1921 begynte McCall i USA å trykke streker og tekst rett på mønsterpapiret. Noen oppgir 1919. Firmaet hadde patent, og andre gikk over til trykte mønstre da patentet gikk ut i 1938. Vogue brukte hull helt til 1956.",
+      "da": "I 1921 begyndte McCall i USA at trykke streger og tekst direkte på mønsterpapiret. Nogle angiver 1919. Firmaet havde patent, og andre gik over til trykte mønstre, da patentet udløb i 1938. Vogue brugte huller helt til 1956.",
+      "sv": "1921 började McCall i USA trycka linjer och text direkt på mönsterpapperet. Vissa anger 1919. Företaget hade patent, och andra gick över till tryckta mönster när patentet löpte ut 1938. Vogue använde hål ända till 1956.",
+      "en": "In 1921 McCall in the USA began printing lines and text directly on the pattern paper. Some say 1919. The company held a patent, and others changed to printed patterns when it ran out in 1938. Vogue used holes until 1956.",
+      "de": "1921 begann McCall in den USA, Linien und Text direkt auf das Schnittpapier zu drucken. Manche nennen 1919. Die Firma hatte ein Patent, und andere stellten auf gedruckte Schnitte um, als es 1938 auslief. Vogue nutzte bis 1956 Löcher."
+     },
+     "kilder": [
+      "emery-patterns-encyclopedia"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "flere-storrelser",
+     "tittel": {
+      "no": "Flere størrelser på ett ark",
+      "da": "Flere størrelser på ét ark",
+      "sv": "Flera storlekar på ett ark",
+      "en": "Several sizes on one sheet",
+      "de": "Mehrere Größen auf einem Bogen"
+     },
+     "tekst": {
+      "no": "I 1948 gikk svenske Femina og Vi modemönster fra klipte mønstre med hull til trykte mønstre. Da fikk flere størrelser plass på samme ark. De trykte kostet omtrent tre ganger så mye.",
+      "da": "I 1948 gik svenske Femina og Vi modemönster fra klippede mønstre med huller til trykte mønstre. Så kunne flere størrelser være på samme ark. De trykte kostede omkring tre gange så meget.",
+      "sv": "1948 gick svenska Femina och Vi modemönster från klippta mönster med hål till tryckta mönster. Då fick flera storlekar plats på samma ark. De tryckta kostade ungefär tre gånger så mycket.",
+      "en": "In 1948 the Swedish Femina and Vi modemönster changed from cut patterns with holes to printed ones. Several sizes could then fit on one sheet. The printed ones cost about three times as much.",
+      "de": "1948 wechselten die schwedischen Hefte Femina und Vi modemönster von geschnittenen Schnitten mit Löchern zu gedruckten. So passten mehrere Größen auf einen Bogen. Die gedruckten kosteten etwa dreimal so viel."
+     },
+     "kilder": [
+      "tornvall-monster-1881-1981"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "monsterark",
+     "tittel": {
+      "no": "Mønsterark i moteblader",
+      "da": "Mønsterark i modeblade",
+      "sv": "Mönsterark i modetidningar",
+      "en": "Pattern sheets in fashion magazines",
+      "de": "Schnittmusterbogen in Modeheften"
+     },
+     "tekst": {
+      "no": "Noen blader samlet mange mønstre på ett ark. I Burda Moden fra november 1953 lå alle modellene på et fargerikt mønsterark.",
+      "da": "Nogle blade samlede mange mønstre på ét ark. I Burda Moden fra november 1953 lå alle modellerne på et farverigt mønsterark.",
+      "sv": "Vissa tidningar samlade många mönster på ett ark. I Burda Moden från november 1953 låg alla modeller på ett färgglatt mönsterark.",
+      "en": "Some magazines gathered many patterns on one sheet. In Burda Moden for November 1953 all the designs were on one colourful pattern sheet.",
+      "de": "Manche Hefte sammelten viele Schnitte auf einem Bogen. In Burda Moden vom November 1953 lagen alle Modelle auf einem bunten Schnittmusterbogen."
+     },
+     "kilder": [
+      "museumdigital-burda-1953"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "paa-stoffet",
+     "tittel": {
+      "no": "Mønsteret rett på stoffet",
+      "da": "Mønstret direkte på stoffet",
+      "sv": "Mönstret direkt på tyget",
+      "en": "The pattern on the fabric itself",
+      "de": "Der Schnitt direkt auf dem Stoff"
+     },
+     "tekst": {
+      "no": "Det gikk også an å slippe papiret. Svenske Husmodern solgte stoff med mønsteret tegnet på fra 1948. Femina solgte ferdig klipt stoff fra 1956, og Husmodern gjorde det samme fra 1966. Da var det bare å sette seg ved symaskinen.",
+      "da": "Man kunne også slippe for papiret. Svenske Husmodern solgte stof med mønstret tegnet på fra 1948. Femina solgte færdigklippet stof fra 1956, og Husmodern gjorde det samme fra 1966. Så var det bare at sætte sig ved symaskinen.",
+      "sv": "Det gick också att slippa papperet. Husmodern sålde tyg med mönstret ritat på från 1948. Femina sålde färdigklippt tyg från 1956, och Husmodern gjorde likadant från 1966. Då var det bara att sätta sig vid symaskinen.",
+      "en": "You could also do without the paper. The Swedish magazine Husmodern sold fabric with the pattern drawn on it from 1948. Femina sold ready-cut fabric from 1956, and Husmodern did the same from 1966. Then you could go straight to the sewing machine.",
+      "de": "Es ging auch ohne Papier. Die schwedische Zeitschrift Husmodern verkaufte ab 1948 Stoff mit aufgezeichnetem Schnitt. Femina verkaufte ab 1956 fertig zugeschnittenen Stoff, Husmodern ab 1966 ebenso. Dann konnte man sich gleich an die Nähmaschine setzen."
+     },
+     "kilder": [
+      "tornvall-monster-1881-1981"
+     ],
+     "lenker": []
+    }
+   ]
+  },
+  {
+   "id": "storrelser",
+   "tittel": {
+    "no": "Størrelsene har endret seg",
+    "da": "Størrelserne har ændret sig",
+    "sv": "Storlekarna har ändrats",
+    "en": "Sizes have changed",
+    "de": "Die Größen haben sich geändert"
+   },
+   "avsnitt": [
+    {
+     "id": "alder-og-bryst",
+     "tittel": {
+      "no": "Etter alder eller mål",
+      "da": "Efter alder eller mål",
+      "sv": "Efter ålder eller mått",
+      "en": "By age or by measurement",
+      "de": "Nach Alter oder Maß"
+     },
+     "tekst": {
+      "no": "Rundt 1916 kjøpte man skjørtemønster til jenter etter alder, for eksempel fjorten år. Bluser gikk etter brystmål. Skoleboken minnet om at noen er store og andre små for alderen, så det var lurt å måle først.",
+      "da": "Omkring 1916 købte man nederdelsmønstre til piger efter alder, for eksempel fjorten år. Bluser gik efter brystmål. Skolebogen mindede om, at nogle er store og andre små af deres alder, så det var klogt at måle først.",
+      "sv": "Omkring 1916 köpte man kjolmönster till flickor efter ålder, till exempel fjorton år. Blusar gick efter bystmått. Skolboken påminde om att vissa är stora och andra små för sin ålder, så det var klokt att mäta först.",
+      "en": "Around 1916 skirt patterns for girls were bought by age, for example fourteen years. Blouses went by bust measurement. The school book pointed out that some girls are large and some small for their age, so it was wise to measure first.",
+      "de": "Um 1916 kaufte man Rockschnitte für Mädchen nach Alter, zum Beispiel vierzehn Jahre. Blusen gingen nach Brustumfang. Das Schulbuch erinnerte daran, dass manche für ihr Alter groß und andere klein sind. Es war also klug, erst zu messen."
+     },
+     "kilder": [
+      "gutenberg-clothing-and-health-1916"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "standard-1930",
+     "tittel": {
+      "no": "En felles måltabell",
+      "da": "En fælles måltabel",
+      "sv": "En gemensam måttabell",
+      "en": "A shared table of measurements",
+      "de": "Eine gemeinsame Maßtabelle"
+     },
+     "tekst": {
+      "no": "Mønsterfirmaer, butikker og lærere i USA ble i 1929 enige om en felles måltabell for kjolemønstre. Den gjaldt fra 1930 og ble endret flere ganger. Den var et kompromiss, så mange måtte fortsatt tilpasse mønsteret.",
+      "da": "Mønsterfirmaer, butikker og lærere i USA blev i 1929 enige om en fælles måltabel til kjolemønstre. Den gjaldt fra 1930 og blev ændret flere gange. Den var et kompromis, så mange måtte stadig tilpasse mønstret.",
+      "sv": "Mönsterföretag, butiker och lärare i USA enades 1929 om en gemensam måttabell för klänningsmönster. Den gällde från 1930 och ändrades flera gånger. Den var en kompromiss, så många fick ändå anpassa mönstret.",
+      "en": "In 1929 pattern companies, shops and teachers in the USA agreed on a shared table of measurements for dress patterns. It applied from 1930 and was changed several times. It was a compromise, so many people still had to adjust the pattern.",
+      "de": "1929 einigten sich Schnittmusterfirmen, Geschäfte und Lehrkräfte in den USA auf eine gemeinsame Maßtabelle für Kleiderschnitte. Sie galt ab 1930 und wurde mehrmals geändert. Sie war ein Kompromiss, viele mussten den Schnitt also weiter anpassen."
+     },
+     "kilder": [
+      "nist-cs13-44"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "maaling-1939",
+     "tittel": {
+      "no": "Hvem ble målt?",
+      "da": "Hvem blev målt?",
+      "sv": "Vilka mättes?",
+      "en": "Who was measured?",
+      "de": "Wer wurde vermessen?"
+     },
+     "tekst": {
+      "no": "Fra 1939 ble nesten 15 000 kvinner i USA målt for å lage bedre størrelser til klær og mønstre. Målene til kvinner som ikke var hvite, ble holdt utenfor sluttallene. Tabellene viste altså ikke alle.",
+      "da": "Fra 1939 blev næsten 15.000 kvinder i USA målt for at lave bedre størrelser til tøj og mønstre. Målene på kvinder, der ikke var hvide, blev holdt uden for de endelige tal. Tabellerne viste altså ikke alle.",
+      "sv": "Från 1939 mättes nästan 15 000 kvinnor i USA för att få bättre storlekar till kläder och mönster. Måtten på kvinnor som inte var vita lämnades utanför slutsiffrorna. Tabellerna visade alltså inte alla.",
+      "en": "From 1939 almost 15,000 women in the USA were measured to improve sizes for clothes and patterns. The measurements of women who were not white were left out of the final figures. So the tables did not show everyone.",
+      "de": "Ab 1939 wurden in den USA fast 15.000 Frauen vermessen, um bessere Größen für Kleidung und Schnitte zu finden. Die Maße von Frauen, die nicht weiß waren, fehlten in den Endzahlen. Die Tabellen zeigten also nicht alle."
+     },
+     "kilder": [
+      "seamwork-storrelser"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "storrelse-14",
+     "tittel": {
+      "no": "Gå etter målene, ikke tallet",
+      "da": "Gå efter målene, ikke tallet",
+      "sv": "Gå efter måtten, inte siffran",
+      "en": "Go by the measurements, not the number",
+      "de": "Nach den Maßen gehen, nicht nach der Zahl"
+     },
+     "tekst": {
+      "no": "Størrelse 14 på et amerikansk mønster betydde 81 cm rundt brystet på 1920-tallet, og 91 cm fra 1967. Har du et gammelt mønster, bør du se på målene på konvolutten og ikke på størrelsestallet.",
+      "da": "Størrelse 14 på et amerikansk mønster betød 81 cm om brystet i 1920'erne og 91 cm fra 1967. Har du et gammelt mønster, bør du se på målene på konvolutten og ikke på størrelsestallet.",
+      "sv": "Storlek 14 på ett amerikanskt mönster betydde 81 cm runt bysten på 1920-talet och 91 cm från 1967. Har du ett gammalt mönster bör du titta på måtten på kuvertet och inte på storlekssiffran.",
+      "en": "Size 14 on an American pattern meant an 81 cm (32 inch) bust in the 1920s and 91 cm (36 inches) from 1967. If you have an old pattern, look at the measurements on the envelope and not the size number.",
+      "de": "Größe 14 bedeutete bei einem amerikanischen Schnitt in den 1920er Jahren 81 cm Brustumfang, ab 1967 waren es 91 cm. Bei einem alten Schnitt solltest du auf die Maße auf dem Umschlag achten, nicht auf die Größenzahl."
+     },
+     "kilder": [
+      "emery-patterns-encyclopedia"
+     ],
+     "lenker": []
+    }
+   ]
+  },
+  {
+   "id": "maskinen",
+   "tittel": {
+    "no": "Mønsteret og symaskinen hjemme",
+    "da": "Mønstret og symaskinen hjemme",
+    "sv": "Mönstret och symaskinen hemma",
+    "en": "The pattern and the sewing machine at home",
+    "de": "Schnitt und Nähmaschine zu Hause"
+   },
+   "avsnitt": [
+    {
+     "id": "skolen-1904",
+     "tittel": {
+      "no": "De tegnet mønsteret selv",
+      "da": "De tegnede selv mønstret",
+      "sv": "De ritade mönstret själva",
+      "en": "They drew the pattern themselves",
+      "de": "Sie zeichneten den Schnitt selbst"
+     },
+     "tekst": {
+      "no": "I svenske jenteskoler i 1904 tok elevene mål og tegnet mønsteret selv. De limte sammen ark med ruter på for å få plass til hele plagget. Læreren Andrea Eneroth ville ha høyst seks elever per symaskin.",
+      "da": "I svenske pigeskoler i 1904 tog eleverne mål og tegnede selv mønstret. De limede ark med tern sammen for at få plads til hele tøjstykket. Læreren Andrea Eneroth ville have højst seks elever pr. symaskine.",
+      "sv": "I svenska flickskolor 1904 tog eleverna mått och ritade mönstret själva. De klistrade ihop rutade ark för att få plats med hela plagget. Läraren Andrea Eneroth ville ha högst sex elever per symaskin.",
+      "en": "In Swedish girls' schools in 1904 pupils took measurements and drew the pattern themselves. They glued squared sheets together to make room for the whole garment. The teacher Andrea Eneroth wanted no more than six pupils to a sewing machine.",
+      "de": "In schwedischen Mädchenschulen nahmen die Schülerinnen 1904 Maß und zeichneten den Schnitt selbst. Sie klebten karierte Bögen zusammen, damit das ganze Kleidungsstück Platz hatte. Die Lehrerin Andrea Eneroth wollte höchstens sechs Schülerinnen pro Nähmaschine."
+     },
+     "kilder": [
+      "eneroth-1904"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "ni-av-ti",
+     "tittel": {
+      "no": "Ni av ti hadde symaskin",
+      "da": "Ni ud af ti havde symaskine",
+      "sv": "Nio av tio hade symaskin",
+      "en": "Nine in ten had a sewing machine",
+      "de": "Neun von zehn hatten eine Nähmaschine"
+     },
+     "tekst": {
+      "no": "Tidlig på 1940-tallet hadde omtrent ni av ti svenske hjem blant arbeidere, lavere funksjonærer og middelklasse en symaskin. I 1947 ble mest herreklær kjøpt ferdige, mens undertøy til kvinner og barneklær for det meste ble sydd hjemme.",
+      "da": "Tidligt i 1940'erne havde omkring ni ud af ti svenske hjem blandt arbejdere, lavere funktionærer og middelklasse en symaskine. I 1947 blev herretøj mest købt færdigt, mens undertøj til kvinder og børnetøj for det meste blev syet hjemme.",
+      "sv": "I början av 1940-talet hade ungefär nio av tio svenska hem bland arbetare, lägre tjänstemän och medelklass en symaskin. 1947 köptes herrkläder mest färdiga, medan underkläder till kvinnor och barnkläder för det mesta syddes hemma.",
+      "en": "In the early 1940s about nine in ten Swedish working-class, lower white-collar and middle-class homes had a sewing machine. In 1947 men's clothes were mostly bought ready-made, while women's underwear and children's clothes were mostly sewn at home.",
+      "de": "Anfang der 1940er Jahre hatten etwa neun von zehn schwedischen Haushalten von Arbeitern, kleinen Angestellten und Mittelschicht eine Nähmaschine. 1947 wurde Herrenkleidung meist fertig gekauft, während Damenunterwäsche und Kinderkleidung überwiegend zu Hause genäht wurden."
+     },
+     "kilder": [
+      "tornvall-monster-for-drommar"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "krigen",
+     "tittel": {
+      "no": "Mønstre under krigen",
+      "da": "Mønstre under krigen",
+      "sv": "Mönster under kriget",
+      "en": "Patterns during the war",
+      "de": "Schnitte im Krieg"
+     },
+     "tekst": {
+      "no": "Under andre verdenskrig var klær rasjonert i Sverige, og mange kvinner måtte sy hjemme. Mønsterbladene viste blant annet bukseskjørt og varme pysjamaser.",
+      "da": "Under anden verdenskrig var tøj rationeret i Sverige, og mange kvinder måtte sy hjemme. Mønsterbladene viste blandt andet buksenederdele og varme pyjamasser.",
+      "sv": "Under andra världskriget var kläder ransonerade i Sverige, och många kvinnor fick sy hemma. Mönstertidningarna visade bland annat byxkjolar och varma pyjamasar.",
+      "en": "During the Second World War clothes were rationed in Sweden, and many women had to sew at home. The pattern magazines showed culottes and warm pyjamas, among other things.",
+      "de": "Im Zweiten Weltkrieg war Kleidung in Schweden rationiert, und viele Frauen mussten zu Hause nähen. Die Schnittmusterhefte zeigten unter anderem Hosenröcke und warme Pyjamas."
+     },
+     "kilder": [
+      "erudit-andre-verdenskrig"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "ungdom",
+     "tittel": {
+      "no": "Tenåringene syr",
+      "da": "Teenagerne syr",
+      "sv": "Tonåringarna syr",
+      "en": "Teenagers sew",
+      "de": "Die Jugend näht"
+     },
+     "tekst": {
+      "no": "På 1950-tallet laget mønsterfirmaene egne mønstre for tenåringer. Mange svenske jenter sydde sine egne klær også på 1960- og 1970-tallet.",
+      "da": "I 1950'erne lavede mønsterfirmaerne særlige mønstre til teenagere. Mange svenske piger syede også deres eget tøj i 1960'erne og 1970'erne.",
+      "sv": "På 1950-talet gjorde mönsterföretagen särskilda mönster för tonåringar. Många svenska flickor sydde sina egna kläder även på 1960- och 1970-talen.",
+      "en": "In the 1950s the pattern companies made patterns specially for teenagers. Many Swedish girls went on sewing their own clothes in the 1960s and 1970s.",
+      "de": "In den 1950er Jahren machten die Schnittmusterfirmen eigene Schnitte für Teenager. Viele schwedische Mädchen nähten auch in den 1960er und 1970er Jahren ihre Kleidung selbst."
+     },
+     "kilder": [
+      "tornvall-monster-for-drommar"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "skolekjole-1961",
+     "tittel": {
+      "no": "Først mønsteret, så maskinen",
+      "da": "Først mønstret, så maskinen",
+      "sv": "Först mönstret, sedan maskinen",
+      "en": "First the pattern, then the machine",
+      "de": "Erst der Schnitt, dann die Maschine"
+     },
+     "tekst": {
+      "no": "Et amerikansk kurshefte fra 1961 lot nybegynnere lære alle merkene på mønsteret før de klippet. Så prøvde de stinget på dobbelt stoff før de sydde kjolen. Det rådet er like godt i dag.",
+      "da": "Et amerikansk kursushæfte fra 1961 lod begyndere lære alle mærkerne på mønstret, før de klippede. Så prøvede de stinget på dobbelt stof, før de syede kjolen. Det råd er lige så godt i dag.",
+      "sv": "Ett amerikanskt kurshäfte från 1961 lät nybörjare lära sig alla märken på mönstret innan de klippte. Sedan provade de stygnet på dubbelt tyg innan de sydde klänningen. Det rådet är lika bra i dag.",
+      "en": "An American course booklet from 1961 had beginners learn all the marks on the pattern before cutting. Then they tested the stitch on double fabric before sewing the dress. That advice is just as good today.",
+      "de": "Ein amerikanisches Kursheft von 1961 ließ Anfängerinnen und Anfänger vor dem Zuschneiden alle Zeichen auf dem Schnitt lernen. Dann probierten sie den Stich auf doppeltem Stoff, bevor sie das Kleid nähten. Der Rat ist heute noch genauso gut."
+     },
+     "kilder": [
+      "gutenberg-fun-to-sew-dress-1961"
+     ],
+     "lenker": []
+    },
+    {
+     "id": "slutten",
+     "tittel": {
+      "no": "Slutt på bladmønstrene",
+      "da": "Slut på bladmønstrene",
+      "sv": "Slut på tidningsmönstren",
+      "en": "The end of the magazine patterns",
+      "de": "Das Ende der Zeitschriftenschnitte"
+     },
+     "tekst": {
+      "no": "På 1980-tallet falt salget av symaskiner og stoff i Sverige. Femina sluttet med symønstre i 1981. Vi modemönster, som da het Sy & Sticka, ble lagt ned i 1990.",
+      "da": "I 1980'erne faldt salget af symaskiner og stof i Sverige. Femina holdt op med symønstre i 1981. Vi modemönster, som da hed Sy & Sticka, lukkede i 1990.",
+      "sv": "På 1980-talet sjönk försäljningen av symaskiner och tyg i Sverige. Femina slutade med symönster 1981. Vi modemönster, som då hette Sy & Sticka, lades ner 1990.",
+      "en": "In the 1980s sales of sewing machines and fabric fell in Sweden. Femina stopped its sewing patterns in 1981. Vi modemönster, by then called Sy & Sticka, closed in 1990.",
+      "de": "In den 1980er Jahren ging in Schweden der Verkauf von Nähmaschinen und Stoff zurück. Femina hörte 1981 mit Schnittmustern auf. Vi modemönster, das damals Sy & Sticka hieß, wurde 1990 eingestellt."
+     },
+     "kilder": [
+      "tornvall-monster-1881-1981"
+     ],
+     "lenker": []
+    }
+   ]
+  },
+  {
+   "id": "finne",
+   "tittel": {
+    "no": "Finne gamle mønstre",
+    "da": "Finde gamle mønstre",
+    "sv": "Hitta gamla mönster",
+    "en": "Finding old patterns",
+    "de": "Alte Schnitte finden"
+   },
+   "forbehold": {
+    "no": "Gamle mønstre, tegninger og blader kan fortsatt være vernet av opphavsrett. Derfor viser vi ingen mønstre her, bare lenker.",
+    "da": "Gamle mønstre, tegninger og blade kan stadig være beskyttet af ophavsret. Derfor viser vi ingen mønstre her, kun links.",
+    "sv": "Gamla mönster, teckningar och tidningar kan fortfarande vara skyddade av upphovsrätt. Därför visar vi inga mönster här, bara länkar.",
+    "en": "Old patterns, drawings and magazines may still be protected by copyright. That is why we show no patterns here, only links.",
+    "de": "Alte Schnitte, Zeichnungen und Hefte können noch urheberrechtlich geschützt sein. Deshalb zeigen wir hier keine Schnitte, nur Links."
+   },
+   "avsnitt": [
+    {
+     "id": "copa",
+     "tittel": {
+      "no": "Et arkiv for papirmønstre",
+      "da": "Et arkiv for papirmønstre",
+      "sv": "Ett arkiv för pappersmönster",
+      "en": "An archive of paper patterns",
+      "de": "Ein Archiv für Papierschnitte"
+     },
+     "tekst": {
+      "no": "University of Rhode Island i USA tar vare på mer enn 56 000 papirmønstre fra 1847 til 2016. Du kan søke gratis i databasen deres. Der finner du bilder av plaggene og små tegninger av delene, og det kan hjelpe deg å finne årstallet på et mønster.",
+      "da": "University of Rhode Island i USA bevarer mere end 56.000 papirmønstre fra 1847 til 2016. Du kan søge gratis i deres database. Der finder du billeder af tøjet og små tegninger af delene, og det kan hjælpe dig med at finde årstallet på et mønster.",
+      "sv": "University of Rhode Island i USA bevarar mer än 56 000 pappersmönster från 1847 till 2016. Du kan söka gratis i deras databas. Där finns bilder på plaggen och små ritningar av delarna, och det kan hjälpa dig att hitta årtalet på ett mönster.",
+      "en": "The University of Rhode Island in the USA keeps more than 56,000 paper patterns from 1847 to 2016. You can search their database for free. It has pictures of the garments and small drawings of the pieces, which can help you date a pattern.",
+      "de": "Die University of Rhode Island in den USA bewahrt mehr als 56.000 Papierschnitte von 1847 bis 2016 auf. Du kannst kostenlos in der Datenbank suchen. Dort gibt es Bilder der Kleidungsstücke und kleine Zeichnungen der Teile. Das kann helfen, einen Schnitt zu datieren."
+     },
+     "kilder": [
+      "uri-copa"
+     ],
+     "lenker": []
+    }
+   ]
+  }
+ ],
+ "litteratur": {
+  "tittel": {
+   "no": "Sybøker fra perioden",
+   "da": "Sybøger fra perioden",
+   "sv": "Syböcker från perioden",
+   "en": "Sewing books from the period",
+   "de": "Nähbücher aus der Zeit"
+  },
+  "grupper": {
+   "norden": {
+    "no": "Norske og svenske bøker",
+    "da": "Norske og svenske bøger",
+    "sv": "Norska och svenska böcker",
+    "en": "Norwegian and Swedish books",
+    "de": "Norwegische und schwedische Bücher"
+   },
+   "skole": {
+    "no": "Skolebøker og kurs på engelsk",
+    "da": "Skolebøger og kurser på engelsk",
+    "sv": "Skolböcker och kurser på engelska",
+    "en": "School books and courses in English",
+    "de": "Schulbücher und Kurse auf Englisch"
+   },
+   "hjem": {
+    "no": "Bøker for hjemmet på engelsk",
+    "da": "Bøger til hjemmet på engelsk",
+    "sv": "Böcker för hemmet på engelska",
+    "en": "Books for the home in English",
+    "de": "Bücher für zu Hause auf Englisch"
+   }
+  },
+  "liste": [
+   {
+    "kilde": "eneroth-1904",
+    "gruppe": "norden"
+   },
+   {
+    "kilde": "halvorsen-kjolesombok-1925",
+    "gruppe": "norden"
+   },
+   {
+    "kilde": "handarbeidsbok-husmorskoler-1944",
+    "gruppe": "norden"
+   },
+   {
+    "kilde": "lund-sybok-1951",
+    "gruppe": "norden"
+   },
+   {
+    "kilde": "moksnes-monsterforming-1953",
+    "gruppe": "norden"
+   },
+   {
+    "kilde": "lutterloh-gyldne-snitt-1956",
+    "gruppe": "norden"
+   },
+   {
+    "kilde": "nb-symaskinen-var-gode-venn",
+    "gruppe": "norden"
+   },
+   {
+    "kilde": "smedal-vi-syr-1965",
+    "gruppe": "norden"
+   },
+   {
+    "kilde": "andersen-tilskjaering-1969",
+    "gruppe": "norden"
+   },
+   {
+    "kilde": "woolman-1908",
+    "gruppe": "skole"
+   },
+   {
+    "kilde": "gutenberg-handicraft-for-girls-1910",
+    "gruppe": "skole"
+   },
+   {
+    "kilde": "ontario-sewing-1914",
+    "gruppe": "skole"
+   },
+   {
+    "kilde": "gutenberg-clothing-and-health-1916",
+    "gruppe": "skole"
+   },
+   {
+    "kilde": "lewis-bowers-1955",
+    "gruppe": "skole"
+   },
+   {
+    "kilde": "gutenberg-fun-to-sew-dress-1961",
+    "gruppe": "skole"
+   },
+   {
+    "kilde": "gutenberg-textiles-and-clothing-1907",
+    "gruppe": "hjem"
+   },
+   {
+    "kilde": "butterick-dressmaker",
+    "gruppe": "hjem"
+   },
+   {
+    "kilde": "picken-modern-dressmaking",
+    "gruppe": "hjem"
+   },
+   {
+    "kilde": "picken-singer-childrens-clothes",
+    "gruppe": "hjem"
+   },
+   {
+    "kilde": "singer-laerebok-1930",
+    "gruppe": "hjem"
+   },
+   {
+    "kilde": "necchi-modern-home-sewing",
+    "gruppe": "hjem"
+   },
+   {
+    "kilde": "gutenberg-singer-draperies-1960",
+    "gruppe": "hjem"
+   },
+   {
+    "kilde": "singer-dressmaking-course-1961",
+    "gruppe": "hjem"
+   }
+  ]
+ }
+}

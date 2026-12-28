@@ -1,0 +1,274 @@
+{
+ "tittel": {
+  "no": "Symaskinen på skolen",
+  "da": "Symaskinen i skolen",
+  "sv": "Symaskinen i skolan",
+  "en": "The sewing machine at school",
+  "de": "Die Nähmaschine in der Schule"
+ },
+ "ingress": {
+  "no": "Hvem fikk lære å sy på maskin, og når kom maskinen inn i klasserommet? Det var ulikt fra land til land. Her er det vi har funnet så langt.",
+  "da": "Hvem fik lov at lære at sy på maskine, og hvornår kom maskinen ind i klasseværelset? Det var forskelligt fra land til land. Her er det, vi har fundet indtil nu.",
+  "sv": "Vem fick lära sig att sy på maskin, och när kom maskinen in i klassrummet? Det skilde sig från land till land. Här är det vi har hittat hittills.",
+  "en": "Who was taught to sew on a machine, and when did the machine enter the classroom? It differed from country to country. This is what we have found so far.",
+  "de": "Wer durfte das Nähen mit der Maschine lernen, und wann kam sie ins Klassenzimmer? Das war von Land zu Land verschieden. Hier steht, was wir bisher gefunden haben."
+ },
+ "deler": [
+  {
+   "id": "hvem",
+   "tittel": {
+    "no": "Jenter først, gutter senere",
+    "da": "Piger først, drenge senere",
+    "sv": "Flickor först, pojkar senare",
+    "en": "Girls first, boys later",
+    "de": "Erst die Mädchen, später die Jungen"
+   },
+   "avsnitt": [
+    {
+     "id": "danmark-1889",
+     "tittel": {
+      "no": "Danmark: fra 1889 til 1975",
+      "da": "Danmark: fra 1889 til 1975",
+      "sv": "Danmark: från 1889 till 1975",
+      "en": "Denmark: from 1889 to 1975",
+      "de": "Dänemark: von 1889 bis 1975"
+     },
+     "tekst": {
+      "no": "Håndarbeid ble et fag i den offentlige skolen i Danmark i 1889, bare for jenter. Elevene sydde prøver av hver teknikk på en lang prøveklut. Først i 1975 ble faget også for gutter.",
+      "da": "Håndarbejde blev et fag i den offentlige skole i Danmark i 1889, kun for piger. Eleverne syede prøver af hver teknik på en lang prøveklud. Først i 1975 blev faget også for drenge.",
+      "sv": "Handarbete blev ett ämne i den offentliga skolan i Danmark 1889, bara för flickor. Eleverna sydde prov på varje teknik på en lång provlapp. Först 1975 öppnades ämnet även för pojkar.",
+      "en": "Needlework became a subject in Danish state schools in 1889, for girls only. Pupils sewed samples of each technique on one long sampler. Only in 1975 was the subject opened to boys.",
+      "de": "Handarbeit wurde 1889 Fach an den öffentlichen Schulen in Dänemark, nur für Mädchen. Die Kinder nähten Proben jeder Technik auf ein langes Übungstuch. Erst 1975 stand das Fach auch Jungen offen."
+     },
+     "kilder": [
+      "lex-haandarbejde"
+     ]
+    },
+    {
+     "id": "ekstratimer",
+     "tittel": {
+      "no": "Ekstra timer for jentene",
+      "da": "Ekstra timer til pigerne",
+      "sv": "Extra timmar för flickorna",
+      "en": "Extra hours for the girls",
+      "de": "Zusatzstunden für die Mädchen"
+     },
+     "tekst": {
+      "no": "I Danmark i 1920- og 1930-årene hadde jentene ofte håndarbeid i timer utenom den vanlige planen. På landet var det gjerne lærerens kone eller en kvinne i nærheten som underviste. Noen få smågutter lærte å sy i knapper.",
+      "da": "I Danmark i 1920'erne og 1930'erne havde pigerne ofte håndarbejde i timer uden for det almindelige skema. På landet var det tit lærerens kone eller en kvinde fra egnen, der underviste. Nogle få små drenge lærte at sy knapper i.",
+      "sv": "I Danmark på 1920- och 1930-talen hade flickorna ofta handarbete på timmar utanför det vanliga schemat. På landet var det gärna lärarens hustru eller en kvinna i trakten som undervisade. Några få småpojkar lärde sig att sy i knappar.",
+      "en": "In Denmark in the 1920s and 1930s, girls often had needlework in extra hours outside the normal timetable. In the countryside the teacher was often the schoolmaster's wife or a local woman. A few small boys learned to sew on buttons.",
+      "de": "In Dänemark hatten die Mädchen in den 1920er- und 1930er-Jahren Handarbeit oft in Zusatzstunden außerhalb des normalen Stundenplans. Auf dem Land unterrichtete häufig die Frau des Lehrers oder eine Frau aus der Umgebung. Einige wenige kleine Jungen lernten, Knöpfe anzunähen."
+     },
+     "kilder": [
+      "skolehistorie-naal-og-traad"
+     ]
+    },
+    {
+     "id": "sverige-1962",
+     "tittel": {
+      "no": "Sverige: begge deler for alle",
+      "da": "Sverige: begge dele for alle",
+      "sv": "Sverige: båda delarna för alla",
+      "en": "Sweden: both crafts for everyone",
+      "de": "Schweden: beides für alle"
+     },
+     "tekst": {
+      "no": "Den svenske læreplanen fra 1962 sa at både jenter og gutter burde prøve begge retninger i sløyd: tekstil, og tre og metall. Elektriske symaskiner ble anbefalt.",
+      "da": "Den svenske læseplan fra 1962 sagde, at både piger og drenge burde prøve begge retninger i sløjd: tekstil, og træ og metal. Elektriske symaskiner blev anbefalet.",
+      "sv": "Den svenska läroplanen från 1962 sade att både flickor och pojkar borde få pröva båda inriktningarna i slöjden: textil samt trä och metall. Elektriska symaskiner rekommenderades.",
+      "en": "The Swedish curriculum of 1962 said that both girls and boys should try both kinds of craft: textiles, and wood and metal. Electric sewing machines were recommended.",
+      "de": "Der schwedische Lehrplan von 1962 sah vor, dass Mädchen und Jungen beide Richtungen des Werkunterrichts kennenlernen: Textil sowie Holz und Metall. Elektrische Nähmaschinen wurden empfohlen."
+     },
+     "kilder": [
+      "fredriksson-textilslojd-2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "klasserommet",
+   "tittel": {
+    "no": "Maskinen kommer inn i klasserommet",
+    "da": "Maskinen kommer ind i klasseværelset",
+    "sv": "Maskinen kommer in i klassrummet",
+    "en": "The machine enters the classroom",
+    "de": "Die Maschine kommt ins Klassenzimmer"
+   },
+   "avsnitt": [
+    {
+     "id": "krefter",
+     "tittel": {
+      "no": "Når kreftene strakk til",
+      "da": "Når kræfterne slog til",
+      "sv": "När krafterna räckte till",
+      "en": "Once they were strong enough",
+      "de": "Sobald die Kraft reichte"
+     },
+     "tekst": {
+      "no": "I den svenske planen fra 1919 skulle elevene først lære å sy for hånd. Symaskinen fikk de bruke når de var sterke nok, i sjette eller sjuende klasse. Noen små skoler hadde ingen symaskin selv i 1940- og 1950-årene.",
+      "da": "I den svenske plan fra 1919 skulle eleverne først lære at sy i hånden. Symaskinen måtte de bruge, når de var stærke nok, i sjette eller syvende klasse. Nogle små skoler havde ingen symaskine selv i 1940'erne og 1950'erne.",
+      "sv": "Enligt den svenska planen från 1919 skulle eleverna först lära sig att sy för hand. Symaskinen fick de använda när de var starka nog, i sjätte eller sjunde klass. En del små skolor hade ingen symaskin ens på 1940- och 1950-talen.",
+      "en": "Under the Swedish plan of 1919, pupils first learned to sew by hand. They could use the sewing machine once they were strong enough, in year six or seven. Some small schools had no sewing machine even in the 1940s and 1950s.",
+      "de": "Nach dem schwedischen Lehrplan von 1919 lernten die Kinder zuerst das Nähen von Hand. An die Nähmaschine durften sie, wenn sie kräftig genug waren, in der sechsten oder siebten Klasse. Manche kleinen Schulen hatten noch in den 1940er- und 1950er-Jahren keine Nähmaschine."
+     },
+     "kilder": [
+      "fredriksson-textilslojd-2024"
+     ]
+    },
+    {
+     "id": "usa-1910",
+     "tittel": {
+      "no": "Hvis skolen har en",
+      "da": "Hvis skolen har en",
+      "sv": "Om skolan har en",
+      "en": "If the school has one",
+      "de": "Falls die Schule eine hat"
+     },
+     "tekst": {
+      "no": "En amerikansk plan for søm gjennom fem skoleår, fra 1910, handler mest om håndsøm: tråkling, falder, lapping og knapphull. Symaskinen skal brukes når skolen har en.",
+      "da": "En amerikansk plan for syning gennem fem skoleår, fra 1910, handler mest om håndsyning: ritråde, sømme, lapning og knaphuller. Symaskinen skal bruges, når skolen har en.",
+      "sv": "En amerikansk plan för sömnad genom fem skolår, från 1910, handlar mest om handsömnad: tråckling, fållar, lagning och knapphål. Symaskinen ska användas när skolan har en.",
+      "en": "An American plan for five school years of sewing, from 1910, is mostly about hand sewing: basting, hems, patching and buttonholes. The sewing machine is to be used where the school has one.",
+      "de": "Ein amerikanischer Plan für fünf Schuljahre Nähen von 1910 behandelt vor allem das Nähen von Hand: Heften, Säume, Flicken und Knopflöcher. Die Nähmaschine soll benutzt werden, wenn die Schule eine hat."
+     },
+     "kilder": [
+      "gutenberg-handicraft-for-girls-1910"
+     ]
+    },
+    {
+     "id": "slede",
+     "tittel": {
+      "no": "Med symaskinen på slede",
+      "da": "Med symaskinen på slæde",
+      "sv": "Med symaskinen på släde",
+      "en": "With the machine on a sledge",
+      "de": "Mit der Nähmaschine auf dem Schlitten"
+     },
+     "tekst": {
+      "no": "I Sør-Aurdal i Norge reiste en lærer i håndarbeid fra skole til skole og trakk symaskinen etter seg på en slede. Hun fortalte om det i radioen i 1981.",
+      "da": "I Sør-Aurdal i Norge rejste en lærer i håndarbejde fra skole til skole og trak symaskinen efter sig på en slæde. Hun fortalte om det i radioen i 1981.",
+      "sv": "I Sør-Aurdal i Norge reste en lärare i handarbete från skola till skola och drog symaskinen efter sig på en släde. Hon berättade om det i radio 1981.",
+      "en": "In Sør-Aurdal in Norway, a needlework teacher travelled from school to school, pulling her sewing machine behind her on a sledge. She told the story on the radio in 1981.",
+      "de": "In Sør-Aurdal in Norwegen zog eine Handarbeitslehrerin von Schule zu Schule und zog die Nähmaschine auf einem Schlitten hinter sich her. 1981 erzählte sie davon im Radio."
+     },
+     "kilder": [
+      "nb-radio-symaskin-pa-slep-1981"
+     ]
+    },
+    {
+     "id": "film",
+     "tittel": {
+      "no": "Film om symaskinen",
+      "da": "Film om symaskinen",
+      "sv": "Film om symaskinen",
+      "en": "A film about the machine",
+      "de": "Ein Film über die Nähmaschine"
+     },
+     "tekst": {
+      "no": "I 1933 lånte Husqvarna ut en film om symaskinen gratis til svenske skoler. Den varte i omtrent 50 minutter. Tilbudet sto som annonse i et blad for lærere, så det var også reklame.",
+      "da": "I 1933 lånte Husqvarna en film om symaskinen ud gratis til svenske skoler. Den varede omkring 50 minutter. Tilbuddet stod som annonce i et blad for lærere, så det var også reklame.",
+      "sv": "År 1933 lånade Husqvarna gratis ut en film om symaskinen till svenska skolor. Den var ungefär 50 minuter lång. Erbjudandet stod som annons i en tidning för lärare, så det var också reklam.",
+      "en": "In 1933 Husqvarna lent Swedish schools a film about the sewing machine free of charge. It lasted about 50 minutes. The offer was an advertisement in a teachers' magazine, so it was also marketing.",
+      "de": "1933 verlieh Husqvarna kostenlos einen Film über die Nähmaschine an schwedische Schulen. Er dauerte etwa 50 Minuten. Das Angebot stand als Anzeige in einer Zeitschrift für Lehrkräfte, war also auch Werbung."
+     },
+     "kilder": [
+      "runeberg-husqvarna-film-1933"
+     ]
+    },
+    {
+     "id": "sikksakk-1974",
+     "tittel": {
+      "no": "Zigzag for de minste",
+      "da": "Zigzag for de mindste",
+      "sv": "Sicksack för de minsta",
+      "en": "Zigzag for the youngest",
+      "de": "Zickzack für die Jüngsten"
+     },
+     "tekst": {
+      "no": "Et dansk utkast til veiledning fra 1974 anbefalte elektrisk zigzagmaskin alt i første til tredje klasse. Den sparer arbeid, og barn kan også bruke den, sto det.",
+      "da": "Et dansk udkast til undervisningsvejledning fra 1974 anbefalede den elektriske zigzagmaskine allerede i første til tredje klasse. Den sparer arbejde, og børn kan også betjene den, stod der.",
+      "sv": "Ett danskt utkast till vägledning från 1974 rekommenderade elektrisk sicksackmaskin redan i första till tredje klass. Den sparar arbete, och barn kan också använda den, stod det.",
+      "en": "A Danish draft teaching guide from 1974 recommended electric zigzag machines as early as years one to three. They save work, and children can operate them too, it said.",
+      "de": "Ein dänischer Entwurf für Unterrichtsrichtlinien von 1974 empfahl elektrische Zickzackmaschinen schon für die erste bis dritte Klasse. Sie sparten Arbeit, und auch Kinder könnten sie bedienen, hieß es."
+     },
+     "kilder": [
+      "dk-vejledning-haandarbejde-1974"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yrke",
+   "tittel": {
+    "no": "Syskoler og yrke",
+    "da": "Syskoler og erhverv",
+    "sv": "Syskolor och yrke",
+    "en": "Sewing schools and trades",
+    "de": "Nähschulen und Beruf"
+   },
+   "avsnitt": [
+    {
+     "id": "new-york",
+     "tittel": {
+      "no": "Yrkesskole for jenter i New York",
+      "da": "Fagskole for piger i New York",
+      "sv": "Yrkesskola för flickor i New York",
+      "en": "A trade school for girls in New York",
+      "de": "Eine Berufsschule für Mädchen in New York"
+     },
+     "tekst": {
+      "no": "En yrkesskole i New York lærte jenter å sy på maskiner drevet med strøm og med fot. I 1903 tjente de som kom rett fra skolen, 3 til 6 dollar i uken som maskinsyersker.",
+      "da": "En fagskole i New York lærte piger at sy på maskiner drevet med strøm og med fod. I 1903 tjente de, der kom direkte fra skolen, 3 til 6 dollar om ugen som maskinsyersker.",
+      "sv": "En yrkesskola i New York lärde flickor att sy på maskiner som drevs med ström och med fot. År 1903 tjänade de som kom direkt från skolan 3 till 6 dollar i veckan som maskinsömmerskor.",
+      "en": "A trade school in New York taught girls to sew on power-driven and foot-driven machines. In 1903, those who came straight from the school earned 3 to 6 dollars a week as machine operators.",
+      "de": "Eine Berufsschule in New York brachte Mädchen das Nähen auf Maschinen mit Strom- und mit Fußantrieb bei. 1903 verdienten die Absolventinnen anfangs 3 bis 6 Dollar pro Woche als Maschinennäherinnen."
+     },
+     "kilder": [
+      "gutenberg-making-of-a-trade-school-1910"
+     ]
+    },
+    {
+     "id": "tokyo",
+     "tittel": {
+      "no": "Fire elever om hver maskin",
+      "da": "Fire elever om hver maskine",
+      "sv": "Fyra elever per maskin",
+      "en": "Four pupils to a machine",
+      "de": "Vier Schülerinnen an einer Maschine"
+     },
+     "tekst": {
+      "no": "Singer drev en skole for maskinsøm i Tokyo. I 1907 hadde den 269 elever, og fire delte hver maskin.",
+      "da": "Singer drev en skole for maskinsyning i Tokyo. I 1907 havde den 269 elever, og fire delte hver maskine.",
+      "sv": "Singer drev en skola för maskinsömnad i Tokyo. År 1907 hade den 269 elever, och fyra delade på varje maskin.",
+      "en": "Singer ran a school of machine sewing in Tokyo. In 1907 it had 269 pupils, and four shared each machine.",
+      "de": "Singer betrieb in Tokio eine Schule für Maschinennähen. 1907 hatte sie 269 Lernende, und vier teilten sich eine Maschine."
+     },
+     "kilder": [
+      "ikeda-singer-skole-2015"
+     ]
+    },
+    {
+     "id": "tyrkia",
+     "tittel": {
+      "no": "Gratis kurs i Tyrkia",
+      "da": "Gratis kurser i Tyrkiet",
+      "sv": "Gratis kurser i Turkiet",
+      "en": "Free courses in Turkey",
+      "de": "Kostenlose Kurse in der Türkei"
+     },
+     "tekst": {
+      "no": "Fra 1930-årene holdt Singer gratis sykurs i Tyrkia. Deltakerne fikk vitnemål, og arbeidene deres ble vist på utstillinger.",
+      "da": "Fra 1930'erne holdt Singer gratis sykurser i Tyrkiet. Deltagerne fik bevis, og deres arbejder blev vist på udstillinger.",
+      "sv": "Från 1930-talet höll Singer gratis sykurser i Turkiet. Deltagarna fick intyg, och deras arbeten visades på utställningar.",
+      "en": "From the 1930s, Singer held free sewing courses in Turkey. Participants received certificates, and their work was shown at exhibitions.",
+      "de": "Ab den 1930er-Jahren bot Singer in der Türkei kostenlose Nähkurse an. Die Teilnehmenden erhielten Zeugnisse, und ihre Arbeiten wurden in Ausstellungen gezeigt."
+     },
+     "kilder": [
+      "kasapoglu-singer-kurs-2017"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -92,7 +92,8 @@
           "no": "I 1877 arbeidet omtrent 180 mennesker i firmaet. I 1946 var det omtrent 4000 på fabrikken i Huskvarna. Der ble det laget mye annet enn symaskiner også.",
           "da": "I 1877 arbejdede omkring 180 mennesker i firmaet. I 1946 var der omkring 4000 på fabrikken i Huskvarna. Der blev også lavet meget andet end symaskiner.",
           "sv": "År 1877 arbetade omkring 180 människor i företaget. År 1946 var det omkring 4000 på fabriken i Huskvarna. Där tillverkades mycket annat än symaskiner också.",
-          "en": "In 1877 about 180 people worked for the company. In 1946 there were about 4,000 at the Huskvarna factory, which also made much more than sewing machines."
+          "en": "In 1877 about 180 people worked for the company. In 1946 there were about 4,000 at the Huskvarna factory, which also made much more than sewing machines.",
+          "de": "1877 arbeiteten etwa 180 Menschen in der Firma. 1946 waren es im Werk Huskvarna etwa 4000. Dort wurde neben Nähmaschinen vieles andere hergestellt."
         },
         "kilder": [
           "husqvarna-museum"
@@ -103,10 +104,68 @@
           "no": "I årene 1945–1955 var det flest menn som laget symaskinene, mens det var kvinner som sydde på dem hjemme.",
           "da": "I årene 1945–1955 var det flest mænd, der lavede symaskinerne, mens det var kvinder, der syede på dem derhjemme.",
           "sv": "Åren 1945–1955 var det flest män som tillverkade symaskinerna, medan det var kvinnor som sydde på dem hemma.",
-          "en": "In 1945–1955 it was mostly men who made the sewing machines, while women sewed with them at home."
+          "en": "In 1945–1955 it was mostly men who made the sewing machines, while women sewed with them at home.",
+          "de": "In den Jahren 1945–1955 bauten vor allem Männer die Nähmaschinen, während Frauen zu Hause damit nähten."
         },
         "kilder": [
           "walden-symaskinens-nalsoga"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Symaskindelen av Husqvarna ble solgt i 1997 og fikk navnet VSM Group. Fra 2006 er Husqvarna Viking, Pfaff og Singer samlet i SVP Worldwide, og produksjonen ble flyttet til Kina.",
+          "da": "Symaskinedelen af Husqvarna blev solgt i 1997 og fik navnet VSM Group. Fra 2006 er Husqvarna Viking, Pfaff og Singer samlet i SVP Worldwide, og produktionen blev flyttet til Kina.",
+          "sv": "Symaskinsdelen av Husqvarna såldes 1997 och fick namnet VSM Group. Sedan 2006 är Husqvarna Viking, Pfaff och Singer samlade i SVP Worldwide, och tillverkningen flyttades till Kina.",
+          "en": "The sewing machine part of Husqvarna was sold in 1997 and was named VSM Group. Since 2006 Husqvarna Viking, Pfaff and Singer have been together in SVP Worldwide, and production moved to China.",
+          "de": "Die Nähmaschinensparte von Husqvarna wurde 1997 verkauft und hieß VSM Group. Seit 2006 gehören Husqvarna Viking, Pfaff und Singer zu SVP Worldwide, die Produktion wurde nach China verlegt."
+        },
+        "kilder": [
+          "wikipedia-vsm-group"
+        ]
+      }
+    ],
+    "ikon": "husqvarna-automatic-21",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Svensk merke med symaskiner fra 1872. Kjent for maskiner med friarm og zigzagsøm.",
+          "da": "Svensk mærke med symaskiner fra 1872. Kendt for maskiner med friarm og zigzagsøm.",
+          "sv": "Svenskt märke med symaskiner från 1872. Känt för maskiner med friarm och sicksacksöm.",
+          "en": "Swedish brand with sewing machines from 1872. Known for free-arm zigzag machines.",
+          "de": "Schwedische Marke mit Nähmaschinen ab 1872. Bekannt für Maschinen mit Freiarm und Zickzack."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "ismacs-husqvarna",
+          "fiddlebase-husqvarna"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Den første elektriske maskinen kom i 1934, og den første med friarm og zigzagsøm i 1947. Fra 1951 laget fabrikken over 100 000 maskiner i året. Electrolux kjøpte firmaet i 1977.",
+          "da": "Den første elektriske maskine kom i 1934, og den første med friarm og zigzagsøm i 1947. Fra 1951 lavede fabrikken over 100.000 maskiner om året. Electrolux købte firmaet i 1977.",
+          "sv": "Den första elektriska maskinen kom 1934, och den första med friarm och sicksacksöm 1947. Från 1951 tillverkade fabriken över 100 000 maskiner om året. Electrolux köpte företaget 1977.",
+          "en": "The first electric machine arrived in 1934, and the first with a free arm and zigzag in 1947. From 1951 the factory made over 100,000 machines a year. Electrolux bought the company in 1977.",
+          "de": "Die erste elektrische Maschine kam 1934, die erste mit Freiarm und Zickzack 1947. Ab 1951 baute das Werk über 100 000 Maschinen im Jahr. Electrolux kaufte die Firma 1977."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "fiddlebase-husqvarna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Husqvarna er merket. En del av maskinene som ble solgt i USA, fikk navnet Viking. Senere ble Husqvarna Viking brukt som merkenavn.",
+          "da": "Husqvarna er mærket. En del af de maskiner, der blev solgt i USA, fik navnet Viking. Senere blev Husqvarna Viking brugt som mærkenavn.",
+          "sv": "Husqvarna är märket. En del av maskinerna som såldes i USA fick namnet Viking. Senare användes Husqvarna Viking som märkesnamn.",
+          "en": "Husqvarna is the brand. Some of the machines sold in the USA were named Viking. Later, Husqvarna Viking was used as the brand name.",
+          "de": "Husqvarna ist die Marke. Einige der in den USA verkauften Maschinen hießen Viking. Später wurde Husqvarna Viking als Markenname verwendet."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "silverbobbin-viking"
         ]
       }
     ]
@@ -119,7 +178,8 @@
           "no": "Firmaet Kochs Adler vokste ut av verkstedet Baer & Koch i Bielefeld.",
           "da": "Firmaet Kochs Adler voksede ud af værkstedet Baer & Koch i Bielefeld.",
           "sv": "Företaget Kochs Adler växte fram ur verkstaden Baer & Koch i Bielefeld.",
-          "en": "The company Kochs Adler grew out of the workshop Baer & Koch in Bielefeld."
+          "en": "The company Kochs Adler grew out of the workshop Baer & Koch in Bielefeld.",
+          "de": "Die Firma Kochs Adler ging aus der Werkstatt Baer & Koch in Bielefeld hervor."
         },
         "kilder": [
           "uni-bielefeld-naehmaschinen"
@@ -130,13 +190,43 @@
           "no": "I 1871 arbeidet omtrent 300 mennesker på symaskinfabrikkene i Bielefeld til sammen. De laget 8600 maskiner det året.",
           "da": "I 1871 arbejdede omkring 300 mennesker på symaskinefabrikkerne i Bielefeld tilsammen. De lavede 8600 maskiner det år.",
           "sv": "År 1871 arbetade omkring 300 människor på symaskinsfabrikerna i Bielefeld sammanlagt. De tillverkade 8600 maskiner det året.",
-          "en": "In 1871 about 300 people worked in the sewing machine factories in Bielefeld altogether. They made 8,600 machines that year."
+          "en": "In 1871 about 300 people worked in the sewing machine factories in Bielefeld altogether. They made 8,600 machines that year.",
+          "de": "1871 arbeiteten in den Bielefelder Nähmaschinenfabriken zusammen etwa 300 Menschen. Sie bauten in dem Jahr 8600 Maschinen."
         },
         "kilder": [
           "uni-bielefeld-naehmaschinen"
         ]
+      },
+      {
+        "tekst": {
+          "no": "Carl Baer og Heinrich Koch startet den første symaskinfabrikken i Bielefeld i 1860. Koch & Co. brukte merket Adler, og firmaet het Kochs Adler fra 1920. Det ble slått sammen med Dürkopp i 1990.",
+          "da": "Carl Baer og Heinrich Koch startede den første symaskinefabrik i Bielefeld i 1860. Koch & Co. brugte mærket Adler, og firmaet hed Kochs Adler fra 1920. Det blev lagt sammen med Dürkopp i 1990.",
+          "sv": "Carl Baer och Heinrich Koch startade den första symaskinsfabriken i Bielefeld 1860. Koch & Co. använde märket Adler, och företaget hette Kochs Adler från 1920. Det slogs ihop med Dürkopp 1990.",
+          "en": "Carl Baer and Heinrich Koch started the first sewing machine factory in Bielefeld in 1860. Koch & Co. used the Adler brand, and the company was called Kochs Adler from 1920. It merged with Dürkopp in 1990.",
+          "de": "Carl Baer und Heinrich Koch gründeten 1860 die erste Nähmaschinenfabrik in Bielefeld. Koch & Co. nutzte die Marke Adler, ab 1920 hieß die Firma Kochs Adler. 1990 schloss sie sich mit Dürkopp zusammen."
+        },
+        "kilder": [
+          "wikipedia-duerkopp-adler"
+        ]
       }
-    ]
+    ],
+    "ikon": "adler-30",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke fra firmaet Kochs Adler i Bielefeld. Adler 30 er laget for sko og lær.",
+          "da": "Tysk mærke fra firmaet Kochs Adler i Bielefeld. Adler 30 er lavet til sko og læder.",
+          "sv": "Tyskt märke från företaget Kochs Adler i Bielefeld. Adler 30 är gjord för skor och läder.",
+          "en": "German brand from the company Kochs Adler in Bielefeld. The Adler 30 is made for shoes and leather.",
+          "de": "Deutsche Marke der Firma Kochs Adler in Bielefeld. Die Adler 30 ist für Schuhe und Leder gebaut."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "museum-adler-30"
+        ]
+      }
+    ],
+    "om": []
   },
   "Anker": {
     "mangler": [],
@@ -146,7 +236,8 @@
           "no": "Carl Schmidt grunnla firmaet i Bielefeld i 1876. I 1913 hadde de som arbeidet der, laget én million maskiner.",
           "da": "Carl Schmidt grundlagde firmaet i Bielefeld i 1876. I 1913 havde de, der arbejdede der, lavet én million maskiner.",
           "sv": "Carl Schmidt grundade företaget i Bielefeld 1876. År 1913 hade de som arbetade där tillverkat en miljon maskiner.",
-          "en": "Carl Schmidt founded the company in Bielefeld in 1876. By 1913 the people who worked there had made one million machines."
+          "en": "Carl Schmidt founded the company in Bielefeld in 1876. By 1913 the people who worked there had made one million machines.",
+          "de": "Carl Schmidt gründete die Firma 1876 in Bielefeld. Bis 1913 hatten die Menschen dort eine Million Maschinen gebaut."
         },
         "kilder": [
           "fiddlebase-anker"
@@ -157,23 +248,83 @@
           "no": "I 1871 arbeidet omtrent 300 mennesker på symaskinfabrikkene i Bielefeld til sammen. De laget 8600 maskiner det året.",
           "da": "I 1871 arbejdede omkring 300 mennesker på symaskinefabrikkerne i Bielefeld tilsammen. De lavede 8600 maskiner det år.",
           "sv": "År 1871 arbetade omkring 300 människor på symaskinsfabrikerna i Bielefeld sammanlagt. De tillverkade 8600 maskiner det året.",
-          "en": "In 1871 about 300 people worked in the sewing machine factories in Bielefeld altogether. They made 8,600 machines that year."
+          "en": "In 1871 about 300 people worked in the sewing machine factories in Bielefeld altogether. They made 8,600 machines that year.",
+          "de": "1871 arbeiteten in den Bielefelder Nähmaschinenfabriken zusammen etwa 300 Menschen. Sie bauten in dem Jahr 8600 Maschinen."
         },
         "kilder": [
           "uni-bielefeld-naehmaschinen"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Navnet Anker kom i 1906.",
+          "da": "Navnet Anker kom i 1906.",
+          "sv": "Namnet Anker kom 1906.",
+          "en": "The name Anker came in 1906.",
+          "de": "Der Name Anker kam 1906."
+        },
+        "kilder": [
+          "wikipedia-anker"
+        ]
+      }
+    ],
+    "ikon": "anker-rz",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke fra Bielefeld. Firmaet startet i 1876, og de siste symaskinene ble laget i 1969.",
+          "da": "Tysk mærke fra Bielefeld. Firmaet startede i 1876, og de sidste symaskiner blev lavet i 1969.",
+          "sv": "Tyskt märke från Bielefeld. Företaget startade 1876, och de sista symaskinerna tillverkades 1969.",
+          "en": "German brand from Bielefeld. The company started in 1876, and the last sewing machines were made in 1969.",
+          "de": "Deutsche Marke aus Bielefeld. Die Firma begann 1876, die letzten Nähmaschinen entstanden 1969."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "fiddlebase-anker"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Anker ble slått sammen med Phoenix i 1958–1959. Firmaet gikk konkurs i 1976.",
+          "da": "Anker blev slået sammen med Phoenix i 1958–1959. Firmaet gik konkurs i 1976.",
+          "sv": "Anker slogs ihop med Phoenix 1958–1959. Företaget gick i konkurs 1976.",
+          "en": "Anker merged with Phoenix in 1958–1959. The company went bankrupt in 1976.",
+          "de": "Anker wurde 1958–1959 mit Phoenix zusammengelegt. 1976 ging die Firma in Konkurs."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "fiddlebase-anker"
         ]
       }
     ]
   },
   "Bernina": {
-    "mangler": [],
+    "mangler": [
+      {
+        "modell": "113 (friarm for industri)",
+        "aar": "1942–1946",
+        "kilder": [
+          "nmv-bernina"
+        ]
+      },
+      {
+        "modell": "114",
+        "aar": "",
+        "kilder": [
+          "nmv-bernina"
+        ]
+      }
+    ],
     "fabrikk": [
       {
         "tekst": {
           "no": "Familien Gegauf eide firmaet. Den første husholdningsmaskinen fra 1932 ble utviklet av Fritz Gegauf og Wilhelm Brütsch.",
           "da": "Familien Gegauf ejede firmaet. Den første husholdningsmaskine fra 1932 blev udviklet af Fritz Gegauf og Wilhelm Brütsch.",
           "sv": "Familjen Gegauf ägde företaget. Den första hushållsmaskinen från 1932 utvecklades av Fritz Gegauf och Wilhelm Brütsch.",
-          "en": "The Gegauf family owned the company. The first household machine, from 1932, was developed by Fritz Gegauf and Wilhelm Brütsch."
+          "en": "The Gegauf family owned the company. The first household machine, from 1932, was developed by Fritz Gegauf and Wilhelm Brütsch.",
+          "de": "Die Firma gehörte der Familie Gegauf. Die erste Haushaltsmaschine von 1932 entwickelten Fritz Gegauf und Wilhelm Brütsch."
         },
         "kilder": [
           "hls-bernina",
@@ -185,11 +336,56 @@
           "no": "Maskinene ble laget av dem som arbeidet på fabrikken i Steckborn: 35 personer i 1929, 600 i 1954 og 1400 i 1972.",
           "da": "Maskinerne blev lavet af dem, der arbejdede på fabrikken i Steckborn: 35 personer i 1929, 600 i 1954 og 1400 i 1972.",
           "sv": "Maskinerna tillverkades av dem som arbetade på fabriken i Steckborn: 35 personer 1929, 600 år 1954 och 1400 år 1972.",
-          "en": "The machines were made by the people who worked at the factory in Steckborn: 35 in 1929, 600 in 1954 and 1,400 in 1972."
+          "en": "The machines were made by the people who worked at the factory in Steckborn: 35 in 1929, 600 in 1954 and 1,400 in 1972.",
+          "de": "Gebaut wurden die Maschinen von den Beschäftigten im Werk Steckborn: 35 Personen 1929, 600 im Jahr 1954 und 1400 im Jahr 1972."
         },
         "kilder": [
           "hls-bernina",
           "hls-gegauf"
+        ]
+      }
+    ],
+    "ikon": "bernina-record-730",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Sveitsisk merke. Kjent for maskiner med friarm, som Record 730.",
+          "da": "Schweizisk mærke. Kendt for maskiner med friarm som Record 730.",
+          "sv": "Schweiziskt märke. Känt för maskiner med friarm, som Record 730.",
+          "en": "Swiss brand. Known for free-arm machines such as the Record 730.",
+          "de": "Schweizer Marke. Bekannt für Maschinen mit Freiarm wie die Record 730."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-bernina"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Karl Friedrich Gegauf fant opp en maskin for hullsøm i 1893, og firmaet i Steckborn vokste fram rundt den. I 1932 kom den første husholdningsmaskinen med navnet Bernina.",
+          "da": "Karl Friedrich Gegauf opfandt en maskine til hulsøm i 1893, og firmaet i Steckborn voksede op omkring den. I 1932 kom den første husholdningsmaskine med navnet Bernina.",
+          "sv": "Karl Friedrich Gegauf uppfann en maskin för hålsöm 1893, och företaget i Steckborn växte fram kring den. 1932 kom den första hushållsmaskinen med namnet Bernina.",
+          "en": "Karl Friedrich Gegauf invented a hemstitching machine in 1893, and the company in Steckborn grew up around it. The first household machine with the Bernina name came in 1932.",
+          "de": "Karl Friedrich Gegauf erfand 1893 eine Hohlsaummaschine, um sie herum wuchs die Firma in Steckborn. 1932 kam die erste Haushaltsmaschine mit dem Namen Bernina."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "bernina-historie"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Zigzagsøm kom i 1938, og i 1945 en bærbar zigzagmaskin. Fram til 1963 hadde fabrikken laget én million zigzagmaskiner.",
+          "da": "Zigzagsøm kom i 1938, og i 1945 en bærbar zigzagmaskine. Frem til 1963 havde fabrikken lavet én million zigzagmaskiner.",
+          "sv": "Sicksacksöm kom 1938, och 1945 en bärbar sicksackmaskin. Fram till 1963 hade fabriken tillverkat en miljon sicksackmaskiner.",
+          "en": "Zigzag came in 1938, and a portable zigzag machine in 1945. By 1963 the factory had made one million zigzag machines.",
+          "de": "1938 kam der Zickzack, 1945 eine tragbare Zickzackmaschine. Bis 1963 hatte die Fabrik eine Million Zickzackmaschinen gebaut."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "bernina-historie"
         ]
       }
     ]
@@ -202,7 +398,8 @@
           "no": "Ramón Casas Robert hadde ideen til den første Elna. Firmaet Tavaro i Genève produserte den.",
           "da": "Ramón Casas Robert havde ideen til den første Elna. Firmaet Tavaro i Genève producerede den.",
           "sv": "Ramón Casas Robert hade idén till den första Elna. Företaget Tavaro i Genève tillverkade den.",
-          "en": "Ramón Casas Robert had the idea for the first Elna. The company Tavaro in Geneva produced it."
+          "en": "Ramón Casas Robert had the idea for the first Elna. The company Tavaro in Geneva produced it.",
+          "de": "Ramón Casas Robert hatte die Idee zur ersten Elna. Die Firma Tavaro in Genf baute sie."
         },
         "kilder": [
           "needlebar-elna"
@@ -213,7 +410,8 @@
           "no": "Tavaro ble startet i 1934 for å lage tennrør til granater. Fra 1940 til 1943 leverte firmaet 1,7 millioner av dem til Tyskland.",
           "da": "Tavaro blev startet i 1934 for at lave brandrør til granater. Fra 1940 til 1943 leverede firmaet 1,7 millioner af dem til Tyskland.",
           "sv": "Tavaro startades 1934 för att tillverka tändrör till granater. Från 1940 till 1943 levererade företaget 1,7 miljoner av dem till Tyskland.",
-          "en": "Tavaro was set up in 1934 to make shell fuses. From 1940 to 1943 the company supplied 1.7 million of them to Germany."
+          "en": "Tavaro was set up in 1934 to make shell fuses. From 1940 to 1943 the company supplied 1.7 million of them to Germany.",
+          "de": "Tavaro wurde 1934 gegründet, um Granatzünder herzustellen. Von 1940 bis 1943 lieferte die Firma 1,7 Millionen davon nach Deutschland."
         },
         "kilder": [
           "hls-tavaro"
@@ -224,10 +422,44 @@
           "no": "Omtrent 400 mennesker arbeidet hos Tavaro i Genève før oppsigelsene i 1994.",
           "da": "Omkring 400 mennesker arbejdede hos Tavaro i Genève før afskedigelserne i 1994.",
           "sv": "Omkring 400 människor arbetade hos Tavaro i Genève före uppsägningarna 1994.",
-          "en": "About 400 people worked at Tavaro in Geneva before the dismissals in 1994."
+          "en": "About 400 people worked at Tavaro in Geneva before the dismissals in 1994.",
+          "de": "Vor den Entlassungen 1994 arbeiteten etwa 400 Menschen bei Tavaro in Genf."
         },
         "kilder": [
           "geneve-tavaro-1994"
+        ]
+      }
+    ],
+    "ikon": "elna-1-grasshopper",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Sveitsisk merke, laget av firmaet Tavaro i Genève fra omtrent 1940. Kjent for den lille, grønne maskinen i koffert.",
+          "da": "Schweizisk mærke, lavet af firmaet Tavaro i Genève fra omkring 1940. Kendt for den lille, grønne maskine i kuffert.",
+          "sv": "Schweiziskt märke, tillverkat av företaget Tavaro i Genève från omkring 1940. Känt för den lilla, gröna maskinen i koffert.",
+          "en": "Swiss brand, made by the company Tavaro in Geneva from about 1940. Known for the small green machine in a case.",
+          "de": "Schweizer Marke, ab etwa 1940 von der Firma Tavaro in Genf gebaut. Bekannt für die kleine grüne Maschine im Koffer."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "needlebar-elna",
+          "tekniska-elna-1"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "I 1952 kom Supermatic, som lager pyntesømmer med løse mønsterskiver. Den ble bygd i flere utgaver helt til 1977.",
+          "da": "I 1952 kom Supermatic, som laver pyntesømme med løse mønsterskiver. Den blev bygget i flere udgaver helt til 1977.",
+          "sv": "År 1952 kom Supermatic, som gör dekorsömmar med lösa mönsterskivor. Den byggdes i flera utföranden ända till 1977.",
+          "en": "The Supermatic arrived in 1952 and makes decorative stitches with loose pattern discs. It was built in several versions until 1977.",
+          "de": "1952 kam die Supermatic, die mit losen Musterscheiben Ziernähte macht. Sie wurde in mehreren Ausführungen bis 1977 gebaut."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "ismacs-supermatic",
+          "elna-supermatic-manual"
         ]
       }
     ]
@@ -240,7 +472,8 @@
           "no": "Max-Carl Gritzner grunnla firmaet i Durlach i 1872. På fabrikken arbeidet det 2700 mennesker i 1903, og opptil 3500 på det meste.",
           "da": "Max-Carl Gritzner grundlagde firmaet i Durlach i 1872. På fabrikken arbejdede der 2700 mennesker i 1903 og op til 3500 på det højeste.",
           "sv": "Max-Carl Gritzner grundade företaget i Durlach 1872. På fabriken arbetade 2700 människor 1903, och som mest upp till 3500.",
-          "en": "Max-Carl Gritzner founded the company in Durlach in 1872. The factory had 2,700 workers in 1903 and up to 3,500 at its peak."
+          "en": "Max-Carl Gritzner founded the company in Durlach in 1872. The factory had 2,700 workers in 1903 and up to 3,500 at its peak.",
+          "de": "Max-Carl Gritzner gründete die Firma 1872 in Durlach. Im Werk arbeiteten 1903 2700 Menschen, auf dem Höhepunkt bis zu 3500."
         },
         "kilder": [
           "stadtlexikon-gritzner"
@@ -251,7 +484,8 @@
           "no": "Mange kvinner arbeidet der. Kvinnene som polerte, fikk omtrent halvparten av lønnen til mennene.",
           "da": "Mange kvinder arbejdede der. Kvinderne, der polerede, fik omkring halvdelen af mændenes løn.",
           "sv": "Många kvinnor arbetade där. Kvinnorna som polerade fick ungefär hälften av männens lön.",
-          "en": "Many women worked there. The women who polished earned about half the men's wages."
+          "en": "Many women worked there. The women who polished earned about half the men's wages.",
+          "de": "Viele Frauen arbeiteten dort. Die Poliererinnen bekamen etwa die Hälfte des Lohns der Männer."
         },
         "kilder": [
           "stadtlexikon-gritzner"
@@ -262,13 +496,31 @@
           "no": "Fra 1939 laget fabrikken ammunisjon, også med tvangsarbeidere.",
           "da": "Fra 1939 lavede fabrikken ammunition, også med tvangsarbejdere.",
           "sv": "Från 1939 tillverkade fabriken ammunition, även med tvångsarbetare.",
-          "en": "From 1939 the factory made munitions, also using forced labourers."
+          "en": "From 1939 the factory made munitions, also using forced labourers.",
+          "de": "Ab 1939 stellte das Werk Munition her, auch mit Zwangsarbeitern."
         },
         "kilder": [
           "stadtlexikon-gritzner"
         ]
       }
-    ]
+    ],
+    "ikon": "gritzner-gu",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke. Zauber-Automatic fra 1958 er tung og har flat plate.",
+          "da": "Tysk mærke. Zauber-Automatic fra 1958 er tung og har flad plade.",
+          "sv": "Tyskt märke. Zauber-Automatic från 1958 är tung och har plan bädd.",
+          "en": "German brand. The Zauber-Automatic from 1958 is heavy and has a flat bed.",
+          "de": "Deutsche Marke. Die Zauber-Automatic von 1958 ist schwer und hat ein Flachbett."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-gritzner"
+        ]
+      }
+    ],
+    "om": []
   },
   "Kayser": {
     "mangler": [],
@@ -278,7 +530,8 @@
           "no": "Kayser og Gritzner ble ett firma i 1931. Maskinene ble deretter laget på fabrikken i Durlach.",
           "da": "Kayser og Gritzner blev ét firma i 1931. Maskinerne blev derefter lavet på fabrikken i Durlach.",
           "sv": "Kayser och Gritzner blev ett företag 1931. Maskinerna tillverkades därefter på fabriken i Durlach.",
-          "en": "Kayser and Gritzner became one company in 1931. The machines were then made at the Durlach factory."
+          "en": "Kayser and Gritzner became one company in 1931. The machines were then made at the Durlach factory.",
+          "de": "Kayser und Gritzner wurden 1931 eine Firma. Die Maschinen kamen danach aus dem Werk in Durlach."
         },
         "kilder": [
           "stadtlexikon-gritzner"
@@ -289,7 +542,8 @@
           "no": "Mange kvinner arbeidet der. Kvinnene som polerte, fikk omtrent halvparten av lønnen til mennene.",
           "da": "Mange kvinder arbejdede der. Kvinderne, der polerede, fik omkring halvdelen af mændenes løn.",
           "sv": "Många kvinnor arbetade där. Kvinnorna som polerade fick ungefär hälften av männens lön.",
-          "en": "Many women worked there. The women who polished earned about half the men's wages."
+          "en": "Many women worked there. The women who polished earned about half the men's wages.",
+          "de": "Viele Frauen arbeiteten dort. Die Poliererinnen bekamen etwa die Hälfte des Lohns der Männer."
         },
         "kilder": [
           "stadtlexikon-gritzner"
@@ -300,13 +554,43 @@
           "no": "Fra 1939 laget fabrikken ammunisjon, også med tvangsarbeidere.",
           "da": "Fra 1939 lavede fabrikken ammunition, også med tvangsarbejdere.",
           "sv": "Från 1939 tillverkade fabriken ammunition, även med tvångsarbetare.",
-          "en": "From 1939 the factory made munitions, also using forced labourers."
+          "en": "From 1939 the factory made munitions, also using forced labourers.",
+          "de": "Ab 1939 stellte das Werk Munition her, auch mit Zwangsarbeitern."
         },
         "kilder": [
           "stadtlexikon-gritzner"
         ]
+      },
+      {
+        "tekst": {
+          "no": "I 1914 hadde fabrikken omtrent 1100 arbeidere, både kvinner og menn.",
+          "da": "I 1914 havde fabrikken omkring 1100 arbejdere, både kvinder og mænd.",
+          "sv": "År 1914 hade fabriken omkring 1100 arbetare, både kvinnor och män.",
+          "en": "In 1914 the factory had about 1,100 workers, both women and men.",
+          "de": "1914 hatte die Fabrik rund 1100 Beschäftigte, Frauen und Männer."
+        },
+        "kilder": [
+          "wikipedia-kayser"
+        ]
       }
-    ]
+    ],
+    "ikon": "kayser-ka-s",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke. Kayser og Gritzner ble ett firma i 1931.",
+          "da": "Tysk mærke. Kayser og Gritzner blev ét firma i 1931.",
+          "sv": "Tyskt märke. Kayser och Gritzner blev ett företag 1931.",
+          "en": "German brand. Kayser and Gritzner became one company in 1931.",
+          "de": "Deutsche Marke. Kayser und Gritzner wurden 1931 eine Firma."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "stadtlexikon-gritzner"
+        ]
+      }
+    ],
+    "om": []
   },
   "Necchi": {
     "mangler": [],
@@ -316,7 +600,8 @@
           "no": "Vittorio Necchi grunnla firmaet i Pavia i 1919. Emilio Cerri konstruerte husholdningsmaskinen med zigzagsøm på 1930-tallet. Marcello Nizzoli tegnet formen på Supernova.",
           "da": "Vittorio Necchi grundlagde firmaet i Pavia i 1919. Emilio Cerri konstruerede husholdningsmaskinen med zigzagsøm i 1930'erne. Marcello Nizzoli tegnede formen på Supernova.",
           "sv": "Vittorio Necchi grundade företaget i Pavia 1919. Emilio Cerri konstruerade hushållsmaskinen med sicksacksöm på 1930-talet. Marcello Nizzoli ritade formen på Supernova.",
-          "en": "Vittorio Necchi founded the company in Pavia in 1919. Emilio Cerri designed the household zigzag machine in the 1930s. Marcello Nizzoli drew the shape of the Supernova."
+          "en": "Vittorio Necchi founded the company in Pavia in 1919. Emilio Cerri designed the household zigzag machine in the 1930s. Marcello Nizzoli drew the shape of the Supernova.",
+          "de": "Vittorio Necchi gründete die Firma 1919 in Pavia. Emilio Cerri konstruierte in den 1930er Jahren die Haushaltsmaschine mit Zickzack. Marcello Nizzoli entwarf die Form der Supernova."
         },
         "kilder": [
           "treccani-necchi",
@@ -328,23 +613,109 @@
           "no": "Firmaet hadde 50 ansatte i 1919, omtrent 2000 i 1949 og omtrent 4500 midt på 1950-tallet.",
           "da": "Firmaet havde 50 ansatte i 1919, omkring 2000 i 1949 og omkring 4500 midt i 1950'erne.",
           "sv": "Företaget hade 50 anställda 1919, omkring 2000 år 1949 och omkring 4500 i mitten av 1950-talet.",
-          "en": "The company had 50 employees in 1919, about 2,000 in 1949 and about 4,500 in the mid-1950s."
+          "en": "The company had 50 employees in 1919, about 2,000 in 1949 and about 4,500 in the mid-1950s.",
+          "de": "Die Firma hatte 1919 50 Beschäftigte, 1949 etwa 2000 und Mitte der 1950er Jahre etwa 4500."
         },
         "kilder": [
           "treccani-necchi"
         ]
       }
+    ],
+    "ikon": "necchi-bu",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Italiensk merke. BU fra 1932 omtales som den første husholdningsmaskinen med zigzagsøm.",
+          "da": "Italiensk mærke. BU fra 1932 omtales som den første husholdningsmaskine med zigzagsøm.",
+          "sv": "Italienskt märke. BU från 1932 beskrivs som den första hushållsmaskinen med sicksacksöm.",
+          "en": "Italian brand. The BU from 1932 is described as the first household machine with zigzag.",
+          "de": "Italienische Marke. Die BU von 1932 gilt als erste Haushaltsmaschine mit Zickzack."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "necchi-historie",
+          "wikipedia-necchi"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Firmaet startet i 1919. I 1946 laget fabrikken tusen maskiner om dagen. Supernova kom i 1953 og Mirella i 1956.",
+          "da": "Firmaet startede i 1919. I 1946 lavede fabrikken tusind maskiner om dagen. Supernova kom i 1953 og Mirella i 1956.",
+          "sv": "Företaget startade 1919. År 1946 tillverkade fabriken tusen maskiner om dagen. Supernova kom 1953 och Mirella 1956.",
+          "en": "The company started in 1919. In 1946 the factory made a thousand machines a day. The Supernova arrived in 1953 and the Mirella in 1956.",
+          "de": "Die Firma begann 1919. 1946 baute das Werk tausend Maschinen am Tag. Die Supernova kam 1953, die Mirella 1956."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "necchi-historie",
+          "fiddlebase-necchi",
+          "wikipedia-necchi"
+        ]
+      }
     ]
   },
   "Pfaff": {
-    "mangler": [],
+    "mangler": [
+      {
+        "modell": "A",
+        "aar": "1883",
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      },
+      {
+        "modell": "104",
+        "aar": "",
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      },
+      {
+        "modell": "114",
+        "aar": "ca. 1952",
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      },
+      {
+        "modell": "133",
+        "aar": "",
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      },
+      {
+        "modell": "150",
+        "aar": "ca. 1931",
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      },
+      {
+        "modell": "1196, 1197 og 1199",
+        "aar": "",
+        "kilder": [
+          "pfaff-1222-service"
+        ]
+      },
+      {
+        "modell": "1213 og 1214",
+        "aar": "",
+        "kilder": [
+          "pfaff-1222-service"
+        ]
+      }
+    ],
     "fabrikk": [
       {
         "tekst": {
           "no": "Georg Michael Pfaff grunnla firmaet i Kaiserslautern i 1862. I 1913 arbeidet 1650 mennesker der, og i 1961 var de 7200.",
           "da": "Georg Michael Pfaff grundlagde firmaet i Kaiserslautern i 1862. I 1913 arbejdede 1650 mennesker der, og i 1961 var de 7200.",
           "sv": "Georg Michael Pfaff grundade företaget i Kaiserslautern 1862. År 1913 arbetade 1650 människor där, och 1961 var de 7200.",
-          "en": "Georg Michael Pfaff founded the company in Kaiserslautern in 1862. In 1913 it had 1,650 workers, and in 1961 there were 7,200."
+          "en": "Georg Michael Pfaff founded the company in Kaiserslautern in 1862. In 1913 it had 1,650 workers, and in 1961 there were 7,200.",
+          "de": "Georg Michael Pfaff gründete die Firma 1862 in Kaiserslautern. 1913 arbeiteten dort 1650 Menschen, 1961 waren es 7200."
         },
         "kilder": [
           "kuladig-pfaff",
@@ -356,7 +727,8 @@
           "no": "Under første verdenskrig var det mest kvinner som holdt produksjonen i gang.",
           "da": "Under første verdenskrig var det mest kvinder, der holdt produktionen i gang.",
           "sv": "Under första världskriget var det mest kvinnor som höll produktionen igång.",
-          "en": "During the First World War it was mostly women who kept production going."
+          "en": "During the First World War it was mostly women who kept production going.",
+          "de": "Im Ersten Weltkrieg hielten vor allem Frauen die Produktion in Gang."
         },
         "kilder": [
           "pfaff-quartier-historie"
@@ -367,10 +739,69 @@
           "no": "Fra 1939 til 1945 ble mennesker fra Frankrike, Italia, Polen og Sovjetunionen satt til tvangsarbeid i fabrikken. Minst 733 er talt opp.",
           "da": "Fra 1939 til 1945 blev mennesker fra Frankrig, Italien, Polen og Sovjetunionen sat til tvangsarbejde på fabrikken. Mindst 733 er talt op.",
           "sv": "Från 1939 till 1945 sattes människor från Frankrike, Italien, Polen och Sovjetunionen i tvångsarbete på fabriken. Minst 733 har räknats.",
-          "en": "From 1939 to 1945 people from France, Italy, Poland and the Soviet Union were put to forced labour in the factory. At least 733 have been counted."
+          "en": "From 1939 to 1945 people from France, Italy, Poland and the Soviet Union were put to forced labour in the factory. At least 733 have been counted.",
+          "de": "Von 1939 bis 1945 mussten Menschen aus Frankreich, Italien, Polen und der Sowjetunion im Werk Zwangsarbeit leisten. Mindestens 733 sind gezählt."
         },
         "kilder": [
           "pfaff-quartier-historie"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Lina Pfaff overtok ledelsen av fabrikken i 1917. Hun fikk bygd boliger til de ansatte i 1923 og et badehus og en barnekrybbe i Kaiserslautern.",
+          "da": "Lina Pfaff overtog ledelsen af fabrikken i 1917. Hun fik bygget boliger til de ansatte i 1923 samt et badehus og en vuggestue i Kaiserslautern.",
+          "sv": "Lina Pfaff tog över ledningen av fabriken 1917. Hon lät bygga bostäder åt de anställda 1923 samt ett badhus och en barnkrubba i Kaiserslautern.",
+          "en": "Lina Pfaff took over the running of the factory in 1917. She had homes built for the employees in 1923, and a public bath and a nursery in Kaiserslautern.",
+          "de": "Lina Pfaff übernahm 1917 die Leitung der Fabrik. Sie ließ 1923 Wohnungen für die Beschäftigten bauen, dazu ein Bad und eine Kinderkrippe in Kaiserslautern."
+        },
+        "kilder": [
+          "wikipedia-lina-pfaff"
+        ]
+      }
+    ],
+    "ikon": "pfaff-130",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke fra Kaiserslautern, startet i 1862. Kjent for modell 30, som var svært populær, og modell 130 med zigzagsøm.",
+          "da": "Tysk mærke fra Kaiserslautern, startet i 1862. Kendt for model 30, som var meget populær, og model 130 med zigzagsøm.",
+          "sv": "Tyskt märke från Kaiserslautern, startat 1862. Känt för modell 30, som var mycket populär, och modell 130 med sicksacksöm.",
+          "en": "German brand from Kaiserslautern, started in 1862. Known for the very popular model 30 and the zigzag model 130.",
+          "de": "Deutsche Marke aus Kaiserslautern, gegründet 1862. Bekannt für das sehr beliebte Modell 30 und das Modell 130 mit Zickzack."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "singer-pfaff-historie",
+          "museum-pfaff-30-1948",
+          "museum-pfaff-130-side"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "I 1910 hadde fabrikken laget over én million symaskiner.",
+          "da": "I 1910 havde fabrikken lavet over en million symaskiner.",
+          "sv": "År 1910 hade fabriken tillverkat över en miljon symaskiner.",
+          "en": "By 1910 the factory had made over one million sewing machines.",
+          "de": "Bis 1910 hatte das Werk über eine Million Nähmaschinen gebaut."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "singer-pfaff-historie"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Modell 130 med zigzagsøm kom på 1930-tallet, og i 1951 kom den første bærbare maskinen med friarm. I 1968 kom 1222, som mater stoffet både ovenfra og nedenfra.",
+          "da": "Model 130 med zigzagsøm kom i 1930'erne, og i 1951 kom den første bærbare maskine med friarm. I 1968 kom 1222, der fører stoffet både ovenfra og nedefra.",
+          "sv": "Modell 130 med sicksacksöm kom på 1930-talet, och 1951 kom den första bärbara maskinen med friarm. 1968 kom 1222, som matar tyget både uppifrån och nerifrån.",
+          "en": "The zigzag model 130 arrived in the 1930s, and the first portable free-arm machine in 1951. The 1222, which feeds fabric from above and below, came in 1968.",
+          "de": "In den 1930er-Jahren kam das Zickzackmodell 130, 1951 die erste tragbare Maschine mit Freiarm. 1968 folgte die 1222, die den Stoff von oben und unten transportiert."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "singer-pfaff-historie"
         ]
       }
     ]
@@ -383,7 +814,8 @@
           "no": "Singer var et stort firma med fabrikker i flere land. På fabrikken i Clydebank i Skottland arbeidet over 12 000 mennesker i 1911. Omtrent 3000 av dem var kvinner.",
           "da": "Singer var et stort firma med fabrikker i flere lande. På fabrikken i Clydebank i Skotland arbejdede over 12.000 mennesker i 1911. Omkring 3000 af dem var kvinder.",
           "sv": "Singer var ett stort företag med fabriker i flera länder. På fabriken i Clydebank i Skottland arbetade över 12 000 människor 1911. Omkring 3000 av dem var kvinnor.",
-          "en": "Singer was a large company with factories in several countries. Over 12,000 people worked at the factory in Clydebank, Scotland, in 1911. About 3,000 of them were women."
+          "en": "Singer was a large company with factories in several countries. Over 12,000 people worked at the factory in Clydebank, Scotland, in 1911. About 3,000 of them were women.",
+          "de": "Singer war eine große Firma mit Werken in mehreren Ländern. Im Werk Clydebank in Schottland arbeiteten 1911 über 12 000 Menschen. Etwa 3000 davon waren Frauen."
         },
         "kilder": [
           "maguiness-singer-1911"
@@ -394,10 +826,83 @@
           "no": "Samme år streiket omtrent 10 000 av dem. Det begynte da 12 kvinner skulle gjøre arbeidet til 15, uten mer i lønn.",
           "da": "Samme år strejkede omkring 10.000 af dem. Det begyndte, da 12 kvinder skulle gøre 15 kvinders arbejde uden mere i løn.",
           "sv": "Samma år strejkade omkring 10 000 av dem. Det började när 12 kvinnor skulle göra 15 kvinnors arbete utan högre lön.",
-          "en": "That year about 10,000 of them went on strike. It began when 12 women were told to do the work of 15 without more pay."
+          "en": "That year about 10,000 of them went on strike. It began when 12 women were told to do the work of 15 without more pay.",
+          "de": "Im selben Jahr streikten etwa 10 000 von ihnen. Es begann, als 12 Frauen die Arbeit von 15 machen sollten, ohne mehr Lohn."
         },
         "kilder": [
           "maguiness-singer-1911"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Fabrikken på Kilbowie i Clydebank ble bygd fra 1882. I 1913 hadde den omtrent 14 000 ansatte og sendte ut over 1,3 millioner maskiner. Den stengte i juni 1980.",
+          "da": "Fabrikken på Kilbowie i Clydebank blev bygget fra 1882. I 1913 havde den omkring 14.000 ansatte og sendte over 1,3 millioner maskiner ud. Den lukkede i juni 1980.",
+          "sv": "Fabriken på Kilbowie i Clydebank byggdes från 1882. 1913 hade den omkring 14 000 anställda och skickade ut över 1,3 miljoner maskiner. Den stängde i juni 1980.",
+          "en": "The factory at Kilbowie in Clydebank was built from 1882. In 1913 it had about 14,000 employees and sent out more than 1.3 million machines. It closed in June 1980.",
+          "de": "Das Werk Kilbowie in Clydebank wurde ab 1882 gebaut. 1913 hatte es etwa 14 000 Beschäftigte und lieferte über 1,3 Millionen Maschinen aus. Im Juni 1980 wurde es geschlossen."
+        },
+        "kilder": [
+          "wdc-singer-fabrikken"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "I 1941 ble Clydebank bombet. 39 av dem som døde, arbeidet på Singer-fabrikken.",
+          "da": "I 1941 blev Clydebank bombet. 39 af dem, der døde, arbejdede på Singer-fabrikken.",
+          "sv": "1941 bombades Clydebank. 39 av dem som dog arbetade på Singerfabriken.",
+          "en": "Clydebank was bombed in 1941. Of those who died, 39 worked at the Singer factory.",
+          "de": "1941 wurde Clydebank bombardiert. 39 der Toten arbeiteten im Singer-Werk."
+        },
+        "kilder": [
+          "hes-sew-on"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Hovedkontoret i New York, Singer Building, ble tegnet av arkitekten Ernest Flagg og sto ferdig i 1908. Det var verdens høyeste bygning i omtrent halvannet år. Rivingen begynte i 1967.",
+          "da": "Hovedkontoret i New York, Singer Building, blev tegnet af arkitekten Ernest Flagg og stod færdigt i 1908. Det var verdens højeste bygning i omkring halvandet år. Nedrivningen begyndte i 1967.",
+          "sv": "Huvudkontoret i New York, Singer Building, ritades av arkitekten Ernest Flagg och stod klart 1908. Det var världens högsta byggnad i ungefär ett och ett halvt år. Rivningen började 1967.",
+          "en": "The New York head office, the Singer Building, was designed by the architect Ernest Flagg and finished in 1908. It was the world's tallest building for about a year and a half. Demolition began in 1967.",
+          "de": "Der Hauptsitz in New York, das Singer Building, wurde vom Architekten Ernest Flagg entworfen und 1908 fertig. Etwa anderthalb Jahre lang war es das höchste Gebäude der Welt. Der Abriss begann 1967."
+        },
+        "kilder": [
+          "skyscraper-museum-singer",
+          "daytonian-singer",
+          "nypap-singer"
+        ]
+      }
+    ],
+    "ikon": "singer-221-222",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Amerikansk merke med fabrikker i blant annet USA, Skottland og Tyskland. Kjent for modeller som 15, 66 og 201.",
+          "da": "Amerikansk mærke med fabrikker i blandt andet USA, Skotland og Tyskland. Kendt for modeller som 15, 66 og 201.",
+          "sv": "Amerikanskt märke med fabriker i bland annat USA, Skottland och Tyskland. Känt för modeller som 15, 66 och 201.",
+          "en": "American brand with factories in the USA, Scotland, Germany and elsewhere. Known for models such as the 15, 66 and 201.",
+          "de": "Amerikanische Marke mit Werken unter anderem in den USA, Schottland und Deutschland. Bekannt für Modelle wie 15, 66 und 201."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "ssi-15",
+          "ssi-66",
+          "ssi-201",
+          "ssi-karlsruhe"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Klasse 15 kom i 1895 og ble laget blant annet i Elizabethport i USA og Kilbowie i Skottland. Nålen den bruker, 15x1, er den samme som 130/705 H.",
+          "da": "Klasse 15 kom i 1895 og blev lavet blandt andet i Elizabethport i USA og Kilbowie i Skotland. Nålen, den bruger, 15x1, er den samme som 130/705 H.",
+          "sv": "Klass 15 kom 1895 och tillverkades bland annat i Elizabethport i USA och Kilbowie i Skottland. Nålen den använder, 15x1, är samma som 130/705 H.",
+          "en": "Class 15 arrived in 1895 and was made at Elizabethport in the USA and Kilbowie in Scotland, among other places. The needle it uses, 15x1, is the same as 130/705 H.",
+          "de": "Die Klasse 15 kam 1895 und wurde unter anderem in Elizabethport in den USA und Kilbowie in Schottland gebaut. Ihre Nadel 15x1 ist dieselbe wie 130/705 H."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "ssi-15"
         ]
       }
     ]
@@ -410,7 +915,8 @@
           "no": "Maskinene ble laget på fabrikken i Podolsk, som firmaet Singer åpnet i 1902. I 1914 arbeidet 4154 mennesker i produksjonen og 567 på kontorene. Senere tok staten over.",
           "da": "Maskinerne blev lavet på fabrikken i Podolsk, som firmaet Singer åbnede i 1902. I 1914 arbejdede 4154 mennesker i produktionen og 567 på kontorerne. Senere overtog staten den.",
           "sv": "Maskinerna tillverkades på fabriken i Podolsk, som företaget Singer öppnade 1902. År 1914 arbetade 4154 människor i produktionen och 567 på kontoren. Senare tog staten över.",
-          "en": "The machines were made at the factory in Podolsk, which the company Singer opened in 1902. In 1914, 4,154 people worked in production and 567 in the offices. The state later took over."
+          "en": "The machines were made at the factory in Podolsk, which the company Singer opened in 1902. In 1914, 4,154 people worked in production and 567 in the offices. The state later took over.",
+          "de": "Die Maschinen entstanden im Werk Podolsk, das die Firma Singer 1902 eröffnete. 1914 arbeiteten 4154 Menschen in der Produktion und 567 in den Büros. Später übernahm der Staat."
         },
         "kilder": [
           "sawyer-podolsk",
@@ -422,13 +928,43 @@
           "no": "Over 30 000 kvinner og menn arbeidet for Singer i Det russiske riket i 1914.",
           "da": "Over 30.000 kvinder og mænd arbejdede for Singer i Det Russiske Kejserrige i 1914.",
           "sv": "Över 30 000 kvinnor och män arbetade för Singer i Ryska riket 1914.",
-          "en": "More than 30,000 women and men worked for Singer in the Russian Empire in 1914."
+          "en": "More than 30,000 women and men worked for Singer in the Russian Empire in 1914.",
+          "de": "Über 30 000 Frauen und Männer arbeiteten 1914 im Russischen Reich für Singer."
         },
         "kilder": [
           "himsl-singer-russland"
         ]
+      },
+      {
+        "tekst": {
+          "no": "Støpingen av stativer startet i 1902, og i 1905 laget fabrikken 5430 maskiner. Staten overtok i 1918, og produksjonen kom i gang igjen i 1923.",
+          "da": "Støbningen af stel startede i 1902, og i 1905 lavede fabrikken 5430 maskiner. Staten overtog i 1918, og produktionen kom i gang igen i 1923.",
+          "sv": "Gjutningen av stativ startade 1902, och 1905 tillverkade fabriken 5430 maskiner. Staten tog över 1918, och tillverkningen kom i gång igen 1923.",
+          "en": "Casting of stands started in 1902, and in 1905 the factory made 5,430 machines. The state took over in 1918, and production resumed in 1923.",
+          "de": "Der Guss von Gestellen startete 1902, 1905 baute die Fabrik 5430 Maschinen. 1918 übernahm der Staat, 1923 lief die Produktion wieder an."
+        },
+        "kilder": [
+          "wikipedia-singer-russisk"
+        ]
       }
-    ]
+    ],
+    "ikon": "tsjajka-115",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Sovjetisk merke fra fabrikken i Podolsk. Fabrikken laget sin første symaskin i 1905.",
+          "da": "Sovjetisk mærke fra fabrikken i Podolsk. Fabrikken lavede sin første symaskine i 1905.",
+          "sv": "Sovjetiskt märke från fabriken i Podolsk. Fabriken tillverkade sin första symaskin 1905.",
+          "en": "Soviet brand from the factory in Podolsk. The factory made its first sewing machine in 1905.",
+          "de": "Sowjetische Marke aus dem Werk Podolsk. Das Werk baute 1905 seine erste Nähmaschine."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "ssi-podolsk"
+        ]
+      }
+    ],
+    "om": []
   },
   "Flere merker": {
     "mangler": [],
@@ -438,13 +974,31 @@
           "no": "På 1950-tallet laget store japanske firmaer de fleste delene selv. Mange små firmaer, særlig i Osaka, satte sammen maskiner av kjøpte deler. De ble ofte solgt uten merkenavn.",
           "da": "I 1950'erne lavede store japanske firmaer de fleste dele selv. Mange små firmaer, især i Osaka, samlede maskiner af købte dele. De blev ofte solgt uden mærkenavn.",
           "sv": "På 1950-talet tillverkade stora japanska företag de flesta delarna själva. Många små företag, särskilt i Osaka, satte ihop maskiner av köpta delar. De såldes ofta utan märkesnamn.",
-          "en": "In the 1950s large Japanese companies made most of the parts themselves. Many small firms, especially in Osaka, assembled machines from bought parts. They were often sold without a brand name."
+          "en": "In the 1950s large Japanese companies made most of the parts themselves. Many small firms, especially in Osaka, assembled machines from bought parts. They were often sold without a brand name.",
+          "de": "In den 1950er Jahren stellten große japanische Firmen die meisten Teile selbst her. Viele kleine Firmen, vor allem in Osaka, montierten Maschinen aus gekauften Teilen. Sie wurden oft ohne Markennamen verkauft."
         },
         "kilder": [
           "sawai-assembling"
         ]
       }
-    ]
+    ],
+    "ikon": "japansk-ha-1",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Japanske maskiner med samme konstruksjon som Singer 15. Forhandlerne satte ofte sitt eget navn på dem.",
+          "da": "Japanske maskiner med samme konstruktion som Singer 15. Forhandlerne satte ofte deres eget navn på dem.",
+          "sv": "Japanska maskiner med samma konstruktion som Singer 15. Återförsäljarna satte ofta sitt eget namn på dem.",
+          "en": "Japanese machines with the same design as the Singer 15. Dealers often put their own name on them.",
+          "de": "Japanische Maschinen mit der gleichen Konstruktion wie die Singer 15. Händler setzten oft ihren eigenen Namen darauf."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "needlebar-badged"
+        ]
+      }
+    ],
+    "om": []
   },
   "Jones": {
     "mangler": [],
@@ -454,14 +1008,33 @@
           "no": "William Jones startet firmaet, og fabrikken i Guide Bridge åpnet i 1869. Der arbeidet det en gang tusenvis av mennesker. Under andre verdenskrig ble det også laget uniformer og fallskjermer.",
           "da": "William Jones startede firmaet, og fabrikken i Guide Bridge åbnede i 1869. Der arbejdede på et tidspunkt tusindvis af mennesker. Under anden verdenskrig blev der også lavet uniformer og faldskærme.",
           "sv": "William Jones startade företaget, och fabriken i Guide Bridge öppnade 1869. Där arbetade en gång tusentals människor. Under andra världskriget tillverkades även uniformer och fallskärmar.",
-          "en": "William Jones started the company, and the Guide Bridge factory opened in 1869. Thousands of people once worked there. In the Second World War it also made uniforms and parachutes."
+          "en": "William Jones started the company, and the Guide Bridge factory opened in 1869. Thousands of people once worked there. In the Second World War it also made uniforms and parachutes.",
+          "de": "William Jones gründete die Firma, das Werk in Guide Bridge öffnete 1869. Dort arbeiteten einst Tausende. Im Zweiten Weltkrieg entstanden dort auch Uniformen und Fallschirme."
         },
         "kilder": [
           "gracesguide-jones",
           "collectionswa-jones"
         ]
       }
-    ]
+    ],
+    "ikon": "jones-family-cs",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Engelsk merke med fabrikk i Guide Bridge ved Manchester fra 1869. Kjent for Family CS med svingskyttel.",
+          "da": "Engelsk mærke med fabrik i Guide Bridge ved Manchester fra 1869. Kendt for Family CS med svingskyttel.",
+          "sv": "Engelskt märke med fabrik i Guide Bridge vid Manchester från 1869. Känt för Family CS med svängskyttel.",
+          "en": "English brand with a factory in Guide Bridge near Manchester from 1869. Known for the vibrating shuttle Family CS.",
+          "de": "Englische Marke mit Werk in Guide Bridge bei Manchester ab 1869. Bekannt für die Family CS mit Schwingschiffchen."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "collectionswa-jones",
+          "fiddlebase-jones-cs"
+        ]
+      }
+    ],
+    "om": []
   },
   "Frister & Rossmann": {
     "mangler": [],
@@ -471,13 +1044,32 @@
           "no": "Robert Frister og Gustav Roßmann startet firmaet i Berlin i 1864. I 1886 arbeidet omtrent 1000 mennesker der.",
           "da": "Robert Frister og Gustav Roßmann startede firmaet i Berlin i 1864. I 1886 arbejdede omkring 1000 mennesker der.",
           "sv": "Robert Frister och Gustav Roßmann startade företaget i Berlin 1864. År 1886 arbetade omkring 1000 människor där.",
-          "en": "Robert Frister and Gustav Roßmann started the company in Berlin in 1864. In 1886 about 1,000 people worked there."
+          "en": "Robert Frister and Gustav Roßmann started the company in Berlin in 1864. In 1886 about 1,000 people worked there.",
+          "de": "Robert Frister und Gustav Roßmann gründeten die Firma 1864 in Berlin. 1886 arbeiteten dort etwa 1000 Menschen."
         },
         "kilder": [
           "archivspiegel-frister"
         ]
       }
-    ]
+    ],
+    "ikon": "frister-rossmann-vs",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke fra Berlin, startet i 1864. Kjent for maskiner med svingskyttel og blomsterdekor.",
+          "da": "Tysk mærke fra Berlin, startet i 1864. Kendt for maskiner med svingskyttel og blomsterdekoration.",
+          "sv": "Tyskt märke från Berlin, startat 1864. Känt för maskiner med svängskyttel och blomsterdekor.",
+          "en": "German brand from Berlin, started in 1864. Known for vibrating shuttle machines with floral decoration.",
+          "de": "Deutsche Marke aus Berlin, gegründet 1864. Bekannt für Maschinen mit Schwingschiffchen und Blumendekor."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "archivspiegel-frister",
+          "fiddlebase-frister-vs"
+        ]
+      }
+    ],
+    "om": []
   },
   "Willcox & Gibbs": {
     "mangler": [],
@@ -487,13 +1079,1380 @@
           "no": "Firmaet solgte maskinene, men de ble laget av arbeiderne hos Brown & Sharpe i Providence.",
           "da": "Firmaet solgte maskinerne, men de blev lavet af arbejderne hos Brown & Sharpe i Providence.",
           "sv": "Företaget sålde maskinerna, men de tillverkades av arbetarna hos Brown & Sharpe i Providence.",
-          "en": "The company sold the machines, but they were made by the workers at Brown & Sharpe in Providence."
+          "en": "The company sold the machines, but they were made by the workers at Brown & Sharpe in Providence.",
+          "de": "Die Firma verkaufte die Maschinen, gebaut wurden sie von den Arbeitern bei Brown & Sharpe in Providence."
         },
         "kilder": [
           "ssi-willcox",
           "sciencemuseum-willcox"
         ]
       }
+    ],
+    "ikon": "willcox-gibbs",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Amerikansk merke, startet i 1857. Kjent for små maskiner som syr kjedesøm med én tråd.",
+          "da": "Amerikansk mærke, startet i 1857. Kendt for små maskiner, der syr kædesting med én tråd.",
+          "sv": "Amerikanskt märke, startat 1857. Känt för små maskiner som syr kedjestygn med en tråd.",
+          "en": "American brand, started in 1857. Known for small machines that sew chain stitch with one thread.",
+          "de": "Amerikanische Marke, gegründet 1857. Bekannt für kleine Maschinen, die Kettenstich mit einem Faden nähen."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "ssi-willcox"
+        ]
+      }
+    ],
+    "om": []
+  },
+  "Anker-Phoenix": {
+    "ikon": "anker-phoenix-gloria",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke fra tiden etter at Anker og Phoenix ble slått sammen i 1958–1959.",
+          "da": "Tysk mærke fra tiden efter, at Anker og Phoenix blev slået sammen i 1958–1959.",
+          "sv": "Tyskt märke från tiden efter att Anker och Phoenix slogs ihop 1958–1959.",
+          "en": "German brand from after Anker and Phoenix merged in 1958–1959.",
+          "de": "Deutsche Marke aus der Zeit nach dem Zusammenschluss von Anker und Phoenix 1958–1959."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "fiddlebase-anker"
+        ]
+      }
+    ],
+    "om": [],
+    "fabrikk": [],
+    "mangler": []
+  },
+  "Naumann": {
+    "ikon": "naumann-9",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke fra firmaet Seidel & Naumann. Klasse 9 er en tråkkemaskin med svingende skyttel.",
+          "da": "Tysk mærke fra firmaet Seidel & Naumann. Klasse 9 er en trædemaskine med svingende skyttel.",
+          "sv": "Tyskt märke från företaget Seidel & Naumann. Klass 9 är en trampmaskin med svängande skyttel.",
+          "en": "German brand from the company Seidel & Naumann. Class 9 is a treadle machine with an oscillating shuttle.",
+          "de": "Deutsche Marke der Firma Seidel & Naumann. Die Klasse 9 ist eine Tretmaschine mit Schwingschiffchen."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-naumann"
+        ]
+      }
+    ],
+    "om": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "Bruno Naumann åpnet et verksted i Dresden i 1868 og laget symaskiner på lisens fra Wheeler & Wilson fra 1869. I 1880-årene laget 1000 arbeidere rundt 80 000 maskiner i året.",
+          "da": "Bruno Naumann åbnede et værksted i Dresden i 1868 og lavede symaskiner på licens fra Wheeler & Wilson fra 1869. I 1880'erne lavede 1000 arbejdere omkring 80.000 maskiner om året.",
+          "sv": "Bruno Naumann öppnade en verkstad i Dresden 1868 och tillverkade symaskiner på licens från Wheeler & Wilson från 1869. På 1880-talet tillverkade 1000 arbetare omkring 80 000 maskiner om året.",
+          "en": "Bruno Naumann opened a workshop in Dresden in 1868 and made sewing machines under licence from Wheeler & Wilson from 1869. In the 1880s, 1,000 workers made about 80,000 machines a year.",
+          "de": "Bruno Naumann eröffnete 1868 eine Werkstatt in Dresden und baute ab 1869 Nähmaschinen in Lizenz von Wheeler & Wilson. In den 1880er Jahren fertigten 1000 Arbeiter rund 80.000 Maschinen im Jahr."
+        },
+        "kilder": [
+          "wikipedia-seidel-naumann"
+        ]
+      }
+    ],
+    "mangler": []
+  },
+  "Vesta": {
+    "ikon": "vesta-zz-302",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke fra Altenburg i Thüringen.",
+          "da": "Tysk mærke fra Altenburg i Thüringen.",
+          "sv": "Tyskt märke från Altenburg i Thüringen.",
+          "en": "German brand from Altenburg in Thuringia.",
+          "de": "Deutsche Marke aus Altenburg in Thüringen."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "wikipedia-vesta"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Vesta var merkenavnet til symaskinfabrikken L.O. Dietrich i Altenburg. Over tusen mennesker arbeidet der i 1920-årene. Navnet forsvant fra fabrikken etter andre verdenskrig.",
+          "da": "Vesta var mærkenavnet på symaskinefabrikken L.O. Dietrich i Altenburg. Over tusind mennesker arbejdede der i 1920'erne. Navnet forsvandt fra fabrikken efter anden verdenskrig.",
+          "sv": "Vesta var varumärket för symaskinsfabriken L.O. Dietrich i Altenburg. Över tusen människor arbetade där på 1920-talet. Namnet försvann från fabriken efter andra världskriget.",
+          "en": "Vesta was the brand of the L.O. Dietrich sewing machine factory in Altenburg. More than a thousand people worked there in the 1920s. The name left the factory after the Second World War.",
+          "de": "Vesta war die Marke der Nähmaschinenfabrik L.O. Dietrich in Altenburg. In den 1920er-Jahren arbeiteten dort über tausend Menschen. Nach dem Zweiten Weltkrieg verschwand der Name aus dem Werk."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "wikipedia-vesta",
+          "nmv-vesta"
+        ]
+      }
+    ],
+    "mangler": [
+      {
+        "modell": "Vestazinha (håndsveiv)",
+        "aar": "",
+        "kilder": [
+          "nmv-vesta"
+        ]
+      },
+      {
+        "modell": "VS",
+        "aar": "",
+        "kilder": [
+          "nmv-vesta"
+        ]
+      },
+      {
+        "modell": "Central",
+        "aar": "ca. 1903",
+        "kilder": [
+          "nmv-vesta"
+        ]
+      }
+    ],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "Vesta-maskinene ble laget av firmaet L.O. Dietrich i Altenburg. I 1927 hadde fabrikken 1252 arbeidere.",
+          "da": "Vesta-maskinerne blev lavet af firmaet L.O. Dietrich i Altenburg. I 1927 havde fabrikken 1252 arbejdere.",
+          "sv": "Vestamaskinerna tillverkades av företaget L.O. Dietrich i Altenburg. 1927 hade fabriken 1252 arbetare.",
+          "en": "Vesta machines were made by the company L.O. Dietrich in Altenburg. In 1927 the factory had 1,252 workers.",
+          "de": "Die Vesta-Maschinen wurden von der Firma L.O. Dietrich in Altenburg gebaut. 1927 hatte die Fabrik 1252 Beschäftigte."
+        },
+        "kilder": [
+          "wikipedia-vesta"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Dietrich, Köhler og Winselmann startet sammen i Altenburg i 1871, men gikk hver til sitt. Köhler ble tatt over av staten i 1947 og slått sammen med firmaet bak Vesta i 1948.",
+          "da": "Dietrich, Köhler og Winselmann startede sammen i Altenburg i 1871, men gik hver til sit. Köhler blev overtaget af staten i 1947 og lagt sammen med firmaet bag Vesta i 1948.",
+          "sv": "Dietrich, Köhler och Winselmann startade tillsammans i Altenburg 1871 men gick skilda vägar. Köhler togs över av staten 1947 och slogs ihop med företaget bakom Vesta 1948.",
+          "en": "Dietrich, Köhler and Winselmann started together in Altenburg in 1871 but went separate ways. Köhler was taken over by the state in 1947 and merged with the company behind Vesta in 1948.",
+          "de": "Dietrich, Köhler und Winselmann begannen 1871 gemeinsam in Altenburg, trennten sich aber. Köhler wurde 1947 verstaatlicht und 1948 mit der Firma hinter Vesta zusammengelegt."
+        },
+        "kilder": [
+          "wikipedia-altenburg"
+        ]
+      }
     ]
+  },
+  "Köhler": {
+    "ikon": "koehler-11-30",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke fra symaskinbyen Altenburg.",
+          "da": "Tysk mærke fra symaskinebyen Altenburg.",
+          "sv": "Tyskt märke från symaskinsstaden Altenburg.",
+          "en": "German brand from the sewing machine town of Altenburg.",
+          "de": "Deutsche Marke aus der Nähmaschinenstadt Altenburg."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "koehler-11-30-manual"
+        ]
+      }
+    ],
+    "om": [],
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "Dietrich, Köhler og Winselmann startet sammen i Altenburg i 1871, men gikk hver til sitt. Köhler ble tatt over av staten i 1947 og slått sammen med firmaet bak Vesta i 1948.",
+          "da": "Dietrich, Köhler og Winselmann startede sammen i Altenburg i 1871, men gik hver til sit. Köhler blev overtaget af staten i 1947 og lagt sammen med firmaet bag Vesta i 1948.",
+          "sv": "Dietrich, Köhler och Winselmann startade tillsammans i Altenburg 1871 men gick skilda vägar. Köhler togs över av staten 1947 och slogs ihop med företaget bakom Vesta 1948.",
+          "en": "Dietrich, Köhler and Winselmann started together in Altenburg in 1871 but went separate ways. Köhler was taken over by the state in 1947 and merged with the company behind Vesta in 1948.",
+          "de": "Dietrich, Köhler und Winselmann begannen 1871 gemeinsam in Altenburg, trennten sich aber. Köhler wurde 1947 verstaatlicht und 1948 mit der Firma hinter Vesta zusammengelegt."
+        },
+        "kilder": [
+          "wikipedia-altenburg"
+        ]
+      }
+    ]
+  },
+  "Haid & Neu": {
+    "ikon": "haid-neu-unimatic",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke fra Karlsruhe, i gang fra 1860-årene.",
+          "da": "Tysk mærke fra Karlsruhe, i gang fra 1860'erne.",
+          "sv": "Tyskt märke från Karlsruhe, i gång från 1860-talet.",
+          "en": "German brand from Karlsruhe, active from the 1860s.",
+          "de": "Deutsche Marke aus Karlsruhe, seit den 1860er-Jahren aktiv."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-haid-neu-historie"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Firmaet Haid & Neu ble grunnlagt i Karlsruhe i 1860-årene. Der laget arbeiderne symaskiner i nesten hundre år, til Singer overtok.",
+          "da": "Firmaet Haid & Neu blev grundlagt i Karlsruhe i 1860'erne. Der lavede arbejderne symaskiner i næsten hundrede år, til Singer tog over.",
+          "sv": "Företaget Haid & Neu grundades i Karlsruhe på 1860-talet. Där tillverkade arbetarna symaskiner i nästan hundra år, tills Singer tog över.",
+          "en": "The company Haid & Neu was founded in Karlsruhe in the 1860s. Workers made sewing machines there for almost a hundred years, until Singer took over.",
+          "de": "Die Firma Haid & Neu wurde in den 1860er-Jahren in Karlsruhe gegründet. Dort wurden fast hundert Jahre lang Nähmaschinen gebaut, bis Singer übernahm."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-haid-neu-historie"
+        ]
+      }
+    ],
+    "mangler": [
+      {
+        "modell": "LZ",
+        "aar": "midten av 1950-årene",
+        "kilder": [
+          "nmv-haid-neu"
+        ]
+      },
+      {
+        "modell": "Excella",
+        "aar": "ca. 1912",
+        "kilder": [
+          "nmv-haid-neu"
+        ]
+      },
+      {
+        "modell": "Gloriosa B",
+        "aar": "ca. 1902",
+        "kilder": [
+          "nmv-haid-neu"
+        ]
+      }
+    ],
+    "fabrikk": []
+  },
+  "Meister": {
+    "ikon": "meister-r6",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke fra Schweinfurt, kjent for maskiner fra etterkrigstiden.",
+          "da": "Tysk mærke fra Schweinfurt, kendt for maskiner fra efterkrigstiden.",
+          "sv": "Tyskt märke från Schweinfurt, känt för maskiner från efterkrigstiden.",
+          "en": "German brand from Schweinfurt, known for its post-war machines.",
+          "de": "Deutsche Marke aus Schweinfurt, bekannt für Maschinen der Nachkriegszeit."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-meister"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Meister var et symaskinfirma i Schweinfurt, ledet av Friedrich Meister. Produksjonen tok slutt i 1970-årene, og Husqvarna overtok.",
+          "da": "Meister var et symaskinefirma i Schweinfurt, ledet af Friedrich Meister. Produktionen sluttede i 1970'erne, og Husqvarna tog over.",
+          "sv": "Meister var ett symaskinsföretag i Schweinfurt, lett av Friedrich Meister. Produktionen upphörde på 1970-talet och Husqvarna tog över.",
+          "en": "Meister was a sewing machine company in Schweinfurt, headed by Friedrich Meister. Production ended in the 1970s and Husqvarna took over.",
+          "de": "Meister war eine Nähmaschinenfirma in Schweinfurt unter der Leitung von Friedrich Meister. Die Produktion endete in den 1970er-Jahren, Husqvarna übernahm."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-meister"
+        ]
+      }
+    ],
+    "mangler": [],
+    "fabrikk": []
+  },
+  "Phoenix": {
+    "ikon": "phoenix-universa-229",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke fra Bielefeld, tidlig ute med zigzagsøm.",
+          "da": "Tysk mærke fra Bielefeld, tidligt ude med zigzagsøm.",
+          "sv": "Tyskt märke från Bielefeld, tidigt ute med sicksacksöm.",
+          "en": "German brand from Bielefeld, early with zigzag.",
+          "de": "Deutsche Marke aus Bielefeld, früh beim Zickzack dabei."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-phoenix"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Phoenix laget symaskiner i Bielefeld. Mot slutten av 1950-årene gikk firmaet sammen med Anker, og maskinene fikk navnet Anker-Phoenix.",
+          "da": "Phoenix lavede symaskiner i Bielefeld. Mod slutningen af 1950'erne gik firmaet sammen med Anker, og maskinerne fik navnet Anker-Phoenix.",
+          "sv": "Phoenix tillverkade symaskiner i Bielefeld. Mot slutet av 1950-talet gick företaget ihop med Anker, och maskinerna fick namnet Anker-Phoenix.",
+          "en": "Phoenix made sewing machines in Bielefeld. Towards the end of the 1950s the company merged with Anker, and the machines took the name Anker-Phoenix.",
+          "de": "Phoenix baute Nähmaschinen in Bielefeld. Gegen Ende der 1950er-Jahre schloss sich die Firma mit Anker zusammen, und die Maschinen hießen nun Anker-Phoenix."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-phoenix",
+          "fiddlebase-anker"
+        ]
+      }
+    ],
+    "mangler": [
+      {
+        "modell": "250 og 350",
+        "aar": "",
+        "kilder": [
+          "nmv-phoenix"
+        ]
+      }
+    ],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "Carl Baer og Rudolf Rempel startet firmaet bak Phoenix i Bielefeld i 1865. I 1914 laget 850 ansatte 60 000 maskiner i året.",
+          "da": "Carl Baer og Rudolf Rempel startede firmaet bag Phoenix i Bielefeld i 1865. I 1914 lavede 850 ansatte 60.000 maskiner om året.",
+          "sv": "Carl Baer och Rudolf Rempel startade företaget bakom Phoenix i Bielefeld 1865. År 1914 tillverkade 850 anställda 60 000 maskiner om året.",
+          "en": "Carl Baer and Rudolf Rempel started the company behind Phoenix in Bielefeld in 1865. In 1914 its 850 employees made 60,000 machines a year.",
+          "de": "Carl Baer und Rudolf Rempel gründeten 1865 in Bielefeld die Firma hinter Phoenix. 1914 bauten 850 Beschäftigte 60.000 Maschinen im Jahr."
+        },
+        "kilder": [
+          "wikipedia-phoenix"
+        ]
+      }
+    ]
+  },
+  "Helvetia": {
+    "ikon": "helvetia-friarm",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Sveitsisk merke fra Luzern, laget til 1961.",
+          "da": "Schweizisk mærke fra Luzern, lavet til 1961.",
+          "sv": "Schweiziskt märke från Luzern, tillverkat till 1961.",
+          "en": "Swiss brand from Lucerne, made until 1961.",
+          "de": "Schweizer Marke aus Luzern, bis 1961 gebaut."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-helvetia"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Fritz Kreis grunnla firmaet i Luzern i 1897, og fra 1912 het maskinene Helvetia. Fabrikken laget symaskiner til firmaet gikk konkurs tidlig i 1960-årene.",
+          "da": "Fritz Kreis grundlagde firmaet i Luzern i 1897, og fra 1912 hed maskinerne Helvetia. Fabrikken lavede symaskiner, til firmaet gik konkurs i begyndelsen af 1960'erne.",
+          "sv": "Fritz Kreis grundade företaget i Luzern 1897, och från 1912 hette maskinerna Helvetia. Fabriken tillverkade symaskiner tills företaget gick i konkurs i början av 1960-talet.",
+          "en": "Fritz Kreis founded the company in Lucerne in 1897, and from 1912 the machines were called Helvetia. The factory made sewing machines until the company went bankrupt in the early 1960s.",
+          "de": "Fritz Kreis gründete die Firma 1897 in Luzern, und ab 1912 hießen die Maschinen Helvetia. Das Werk baute Nähmaschinen, bis die Firma Anfang der 1960er-Jahre in Konkurs ging."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-helvetia"
+        ]
+      }
+    ],
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "Fritz Kreis startet fabrikken i Luzern i 1897. Den brant i 1908 og ble bygd opp igjen. Den første maskinen med friarm kom i 1947. Firmaet ble oppløst i 1966.",
+          "da": "Fritz Kreis startede fabrikken i Luzern i 1897. Den brændte i 1908 og blev bygget op igen. Den første maskine med friarm kom i 1947. Firmaet blev opløst i 1966.",
+          "sv": "Fritz Kreis startade fabriken i Luzern 1897. Den brann 1908 och byggdes upp igen. Den första maskinen med friarm kom 1947. Företaget upplöstes 1966.",
+          "en": "Fritz Kreis started the factory in Lucerne in 1897. It burned down in 1908 and was rebuilt. The first free-arm machine came in 1947. The company was dissolved in 1966.",
+          "de": "Fritz Kreis gründete die Fabrik 1897 in Luzern. Sie brannte 1908 ab und wurde wieder aufgebaut. Die erste Freiarmmaschine kam 1947. 1966 wurde die Firma aufgelöst."
+        },
+        "kilder": [
+          "wikipedia-helvetia"
+        ]
+      }
+    ]
+  },
+  "Veritas": {
+    "ikon": "veritas-8014",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Merket fra DDR, laget i Wittenberge.",
+          "da": "Mærket fra DDR, lavet i Wittenberge.",
+          "sv": "Märket från DDR, tillverkat i Wittenberge.",
+          "en": "The East German brand, made in Wittenberge.",
+          "de": "Die Marke aus der DDR, gebaut in Wittenberge."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "ssi-veritas"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Navnet Veritas er fra 1894 og hørte først til Clemens Müller i Dresden. Fra 1955 ble det brukt på maskinene fra Wittenberge. Der laget arbeiderne 7,5 millioner symaskiner mellom 1945 og 1991.",
+          "da": "Navnet Veritas er fra 1894 og hørte først til Clemens Müller i Dresden. Fra 1955 blev det brugt på maskinerne fra Wittenberge. Der lavede arbejderne 7,5 millioner symaskiner mellem 1945 og 1991.",
+          "sv": "Namnet Veritas är från 1894 och hörde först till Clemens Müller i Dresden. Från 1955 användes det på maskinerna från Wittenberge. Där tillverkade arbetarna 7,5 miljoner symaskiner mellan 1945 och 1991.",
+          "en": "The name Veritas dates from 1894 and first belonged to Clemens Müller in Dresden. From 1955 it was used on the machines from Wittenberge. Workers there made 7.5 million sewing machines between 1945 and 1991.",
+          "de": "Der Name Veritas stammt von 1894 und gehörte zuerst Clemens Müller in Dresden. Ab 1955 trugen ihn die Maschinen aus Wittenberge. Dort bauten die Beschäftigten zwischen 1945 und 1991 7,5 Millionen Nähmaschinen."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "ssi-veritas"
+        ]
+      }
+    ],
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "Singer åpnet fabrikken i Wittenberge i 1904. Den ble tatt fra hverandre som krigserstatning i 1945–1946. I DDR kom maskinene derfra under navnet Veritas. Omtrent 3200 arbeidet der i 1989, og fabrikken ble avviklet i januar 1992.",
+          "da": "Singer åbnede fabrikken i Wittenberge i 1904. Den blev skilt ad som krigserstatning i 1945–1946. I DDR kom maskinerne derfra under navnet Veritas. Omkring 3200 arbejdede der i 1989, og fabrikken blev afviklet i januar 1992.",
+          "sv": "Singer öppnade fabriken i Wittenberge 1904. Den monterades ned som krigsskadestånd 1945–1946. I DDR såldes maskinerna därifrån under namnet Veritas. Omkring 3200 arbetade där 1989, och fabriken avvecklades i januari 1992.",
+          "en": "Singer opened the factory in Wittenberge in 1904. It was dismantled as war reparations in 1945–1946. In the GDR its machines were sold as Veritas. About 3,200 people worked there in 1989, and the factory was wound up in January 1992.",
+          "de": "Singer eröffnete das Werk in Wittenberge 1904. 1945–1946 wurde es als Reparation demontiert. In der DDR trugen die Maschinen den Namen Veritas. 1989 arbeiteten dort etwa 3200 Menschen, im Januar 1992 wurde das Werk abgewickelt."
+        },
+        "kilder": [
+          "wikipedia-wittenberge"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Clemens Müller startet en symaskinfabrikk i Dresden i 1855. Firmaet søkte om vern av navnet Veritas i 1894. Navnet gikk til fabrikken i Wittenberge i 1955.",
+          "da": "Clemens Müller startede en symaskinefabrik i Dresden i 1855. Firmaet søgte om beskyttelse af navnet Veritas i 1894. Navnet gik til fabrikken i Wittenberge i 1955.",
+          "sv": "Clemens Müller startade en symaskinsfabrik i Dresden 1855. Företaget ansökte om skydd för namnet Veritas 1894. Namnet gick till fabriken i Wittenberge 1955.",
+          "en": "Clemens Müller started a sewing machine factory in Dresden in 1855. The company applied to protect the name Veritas in 1894. The name passed to the Wittenberge factory in 1955.",
+          "de": "Clemens Müller gründete 1855 in Dresden eine Nähmaschinenfabrik. 1894 beantragte die Firma den Schutz des Namens Veritas. 1955 ging der Name an das Werk in Wittenberge."
+        },
+        "kilder": [
+          "wikipedia-clemens-mueller"
+        ]
+      }
+    ]
+  },
+  "Zündapp": {
+    "ikon": "zuendapp-elcona",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tysk merke med symaskiner fra etterkrigstiden.",
+          "da": "Tysk mærke med symaskiner fra efterkrigstiden.",
+          "sv": "Tyskt märke med symaskiner från efterkrigstiden.",
+          "en": "German brand with sewing machines from the post-war years.",
+          "de": "Deutsche Marke mit Nähmaschinen aus der Nachkriegszeit."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-zuendapp"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Zündapp-verkene laget symaskiner fra 1948. Et teknisk museum har skåret opp en Elcona, så du kan se mekanikken innvendig.",
+          "da": "Zündapp-værkerne lavede symaskiner fra 1948. Et teknisk museum har en gennemskåret Elcona, så man kan se mekanikken indvendigt.",
+          "sv": "Zündappverken tillverkade symaskiner från 1948. Ett tekniskt museum har en genomskuren Elcona, så att man kan se mekaniken inuti.",
+          "en": "The Zündapp works made sewing machines from 1948. A technical museum has a cutaway Elcona that shows the mechanism inside.",
+          "de": "Die Zündapp-Werke bauten ab 1948 Nähmaschinen. Ein Technikmuseum zeigt eine aufgeschnittene Elcona, an der die Mechanik im Inneren zu sehen ist."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "nmv-zuendapp",
+          "museum-zuendapp-elcona"
+        ]
+      }
+    ],
+    "mangler": [
+      {
+        "modell": "Zeta",
+        "aar": "1948",
+        "kilder": [
+          "nmv-zuendapp"
+        ]
+      },
+      {
+        "modell": "ZR 18a",
+        "aar": "",
+        "kilder": [
+          "nmv-zuendapp"
+        ]
+      }
+    ],
+    "fabrikk": []
+  },
+  "Borletti": {
+    "ikon": "borletti-1102",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Italiensk merke, kjent for industridesign.",
+          "da": "Italiensk mærke, kendt for industrielt design.",
+          "sv": "Italienskt märke, känt för industridesign.",
+          "en": "Italian brand known for industrial design.",
+          "de": "Italienische Marke, bekannt für Industriedesign."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "adi-borletti-1102"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Fratelli Borletti laget symaskiner fra 1936. Mange av arbeiderne på fabrikken var kvinner.",
+          "da": "Fratelli Borletti lavede symaskiner fra 1936. Mange af arbejderne på fabrikken var kvinder.",
+          "sv": "Fratelli Borletti tillverkade symaskiner från 1936. Många av arbetarna på fabriken var kvinnor.",
+          "en": "Fratelli Borletti made sewing machines from 1936. Many of the factory's workers were women.",
+          "de": "Fratelli Borletti baute ab 1936 Nähmaschinen. Viele der Beschäftigten im Werk waren Frauen."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "fiddlebase-italia"
+        ]
+      }
+    ],
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "Romualdo Borletti startet firmaet i Milano i 1897 for å lage klokker. Symaskin 1102, tegnet av Marco Zanuso, vant designprisen Compasso d’Oro i 1956.",
+          "da": "Romualdo Borletti startede firmaet i Milano i 1897 for at lave ure. Symaskine 1102, tegnet af Marco Zanuso, vandt designprisen Compasso d’Oro i 1956.",
+          "sv": "Romualdo Borletti startade företaget i Milano 1897 för att tillverka klockor. Symaskin 1102, formgiven av Marco Zanuso, vann designpriset Compasso d’Oro 1956.",
+          "en": "Romualdo Borletti started the company in Milan in 1897 to make clocks. Sewing machine 1102, designed by Marco Zanuso, won the Compasso d’Oro design award in 1956.",
+          "de": "Romualdo Borletti gründete die Firma 1897 in Mailand, um Uhren herzustellen. Die Nähmaschine 1102, entworfen von Marco Zanuso, gewann 1956 den Designpreis Compasso d’Oro."
+        },
+        "kilder": [
+          "wikipedia-borletti"
+        ]
+      }
+    ]
+  },
+  "Alfa": {
+    "ikon": "alfa-40",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Spansk merke som startet som et arbeiderkooperativ.",
+          "da": "Spansk mærke, der begyndte som et arbejderkooperativ.",
+          "sv": "Spanskt märke som började som ett arbetarkooperativ.",
+          "en": "Spanish brand that began as a workers' cooperative.",
+          "de": "Spanische Marke, die als Arbeitergenossenschaft begann."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "museum-alfa-103"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Alfa ble startet av arbeidere i Eibar i 1920, som et kooperativ som laget våpen. Fra 1925 laget de symaskiner, og de ble solgt til mer enn 70 land.",
+          "da": "Alfa blev startet i Eibar i 1920 som et arbejderkooperativ, der lavede våben. Fra 1925 lavede de symaskiner, og de blev solgt til mere end 70 lande.",
+          "sv": "Alfa startades i Eibar 1920 som ett arbetarkooperativ som tillverkade vapen. Från 1925 tillverkade de symaskiner, som såldes till mer än 70 länder.",
+          "en": "Alfa began in Eibar in 1920 as a workers' cooperative making firearms. From 1925 they made sewing machines, which were sold to more than 70 countries.",
+          "de": "Alfa begann 1920 in Eibar als Arbeitergenossenschaft, die Waffen herstellte. Ab 1925 bauten sie Nähmaschinen, die in mehr als 70 Länder verkauft wurden."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "museum-alfa-103"
+        ]
+      }
+    ],
+    "mangler": [
+      {
+        "modell": "Alfamatic 103",
+        "aar": "",
+        "kilder": [
+          "museum-alfa-103"
+        ]
+      }
+    ],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "Kooperativet i Eibar ble startet i 1920 av arbeidere knyttet til fagforeningen UGT etter en lang streik. De vedtok å lage symaskiner i 1925 og laget 13 009 i 1933. I 1940 ble Alfa et vanlig aksjeselskap.",
+          "da": "Kooperativet i Eibar blev startet i 1920 af arbejdere knyttet til fagforeningen UGT efter en lang strejke. De besluttede at lave symaskiner i 1925 og lavede 13.009 i 1933. I 1940 blev Alfa et almindeligt aktieselskab.",
+          "sv": "Kooperativet i Eibar startades 1920 av arbetare knutna till fackföreningen UGT efter en lång strejk. De beslutade att tillverka symaskiner 1925 och gjorde 13 009 år 1933. År 1940 blev Alfa ett vanligt aktiebolag.",
+          "en": "The cooperative in Eibar was started in 1920 by workers linked to the UGT trade union after a long strike. They decided to make sewing machines in 1925 and made 13,009 in 1933. In 1940 Alfa became an ordinary limited company.",
+          "de": "Die Genossenschaft in Eibar wurde 1920 nach einem langen Streik von Arbeitern aus dem Umfeld der Gewerkschaft UGT gegründet. 1925 beschlossen sie, Nähmaschinen zu bauen, 1933 waren es 13.009. 1940 wurde Alfa eine gewöhnliche Aktiengesellschaft."
+        },
+        "kilder": [
+          "wikipedia-alfa"
+        ]
+      }
+    ]
+  },
+  "Brother": {
+    "ikon": "brother-opus-141",
+    "kort": [],
+    "om": [
+      {
+        "tekst": {
+          "no": "Den første maskinen sydde stråhatter med kjedesting.",
+          "da": "Den første maskine syede stråhatte med kædesting.",
+          "sv": "Den första maskinen sydde stråhattar med kedjestygn.",
+          "en": "The first machine sewed straw hats with a chain stitch.",
+          "de": "Die erste Maschine nähte Strohhüte mit Kettenstich."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "brother-museum"
+        ]
+      }
+    ],
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "På 1950-tallet var Brother, Janome og Riccar blant de store firmaene som laget de fleste delene i egne fabrikker.",
+          "da": "I 1950'erne var Brother, Janome og Riccar blandt de store firmaer, der lavede de fleste dele på egne fabrikker.",
+          "sv": "På 1950-talet var Brother, Janome och Riccar bland de stora företagen som tillverkade de flesta delarna i egna fabriker.",
+          "en": "In the 1950s Brother, Janome and Riccar were among the large companies that made most parts in their own factories.",
+          "de": "In den 1950er Jahren gehörten Brother, Janome und Riccar zu den großen Firmen, die die meisten Teile in eigenen Werken herstellten."
+        },
+        "kilder": [
+          "sawai-assembling"
+        ]
+      }
+    ]
+  },
+  "Janome": {
+    "ikon": "janome-532",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Japansk merke fra Tokyo. Mange av maskinene ble solgt med det amerikanske navnet New Home.",
+          "da": "Japansk mærke fra Tokyo. Mange af maskinerne blev solgt med det amerikanske navn New Home.",
+          "sv": "Japanskt märke från Tokyo. Många av maskinerna såldes under det amerikanska namnet New Home.",
+          "en": "Japanese brand from Tokyo. Many of the machines were sold under the American name New Home.",
+          "de": "Japanische Marke aus Tokio. Viele der Maschinen wurden unter dem amerikanischen Namen New Home verkauft."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "janome-historie"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Yosaku Ose startet firmaet, som begynte i 1921. Navnet Janome betyr slangeøye, fordi den runde spolen lignet et øye.",
+          "da": "Yosaku Ose grundlagde firmaet, som begyndte i 1921. Navnet Janome betyder slangeøje, fordi den runde spole lignede et øje.",
+          "sv": "Yosaku Ose grundade företaget, som började 1921. Namnet Janome betyder ormöga, eftersom den runda spolen liknade ett öga.",
+          "en": "Yosaku Ose founded the company, which began in 1921. The name Janome means snake's eye, because the round bobbin looked like an eye.",
+          "de": "Yosaku Ose gründete die Firma, die 1921 begann. Der Name Janome bedeutet Schlangenauge, weil die runde Spule einem Auge ähnelte."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "janome-historie",
+          "wikipedia-janome"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "I 1960 kjøpte Janome det amerikanske firmaet New Home, som hadde laget symaskiner siden 1860-årene.",
+          "da": "I 1960 købte Janome det amerikanske firma New Home, der havde lavet symaskiner siden 1860'erne.",
+          "sv": "1960 köpte Janome det amerikanska företaget New Home, som hade tillverkat symaskiner sedan 1860-talet.",
+          "en": "In 1960 Janome bought the American company New Home, which had made sewing machines since the 1860s.",
+          "de": "1960 kaufte Janome die amerikanische Firma New Home, die seit den 1860er Jahren Nähmaschinen baute."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "janome-historie",
+          "wikipedia-janome"
+        ]
+      }
+    ],
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "På 1950-tallet var Brother, Janome og Riccar blant de store firmaene som laget de fleste delene i egne fabrikker.",
+          "da": "I 1950'erne var Brother, Janome og Riccar blandt de store firmaer, der lavede de fleste dele på egne fabrikker.",
+          "sv": "På 1950-talet var Brother, Janome och Riccar bland de stora företagen som tillverkade de flesta delarna i egna fabriker.",
+          "en": "In the 1950s Brother, Janome and Riccar were among the large companies that made most parts in their own factories.",
+          "de": "In den 1950er Jahren gehörten Brother, Janome und Riccar zu den großen Firmen, die die meisten Teile in eigenen Werken herstellten."
+        },
+        "kilder": [
+          "sawai-assembling"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Firmaet startet i Tokyo i 1921 under navnet Pine. Det het Teikoku fra 1935 og Janome fra 1949.",
+          "da": "Firmaet startede i Tokyo i 1921 under navnet Pine. Det hed Teikoku fra 1935 og Janome fra 1949.",
+          "sv": "Företaget startade i Tokyo 1921 under namnet Pine. Det hette Teikoku från 1935 och Janome från 1949.",
+          "en": "The company started in Tokyo in 1921 under the name Pine. It was called Teikoku from 1935 and Janome from 1949.",
+          "de": "Die Firma begann 1921 in Tokio unter dem Namen Pine. Ab 1935 hieß sie Teikoku, ab 1949 Janome."
+        },
+        "kilder": [
+          "wikipedia-janome-ja"
+        ]
+      }
+    ]
+  },
+  "Riccar": {
+    "ikon": "riccar-108",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Japansk merke med fabrikk i Tachikawa ved Tokyo. Solgte maskiner på avbetaling.",
+          "da": "Japansk mærke med fabrik i Tachikawa ved Tokyo. Solgte maskiner på afbetaling.",
+          "sv": "Japanskt märke med fabrik i Tachikawa vid Tokyo. Sålde maskiner på avbetalning.",
+          "en": "Japanese brand with a factory in Tachikawa near Tokyo. Sold machines on instalments.",
+          "de": "Japanische Marke mit Werk in Tachikawa bei Tokio. Verkaufte Maschinen auf Raten."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "ismacs-riccar",
+          "shashi-riccar"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Firmaet startet i 1939 og fikk navnet Riccar i 1949. Den første maskinen med friarm kom i 1970.",
+          "da": "Firmaet startede i 1939 og fik navnet Riccar i 1949. Den første maskine med friarm kom i 1970.",
+          "sv": "Företaget startade 1939 och fick namnet Riccar 1949. Den första maskinen med friarm kom 1970.",
+          "en": "The company started in 1939 and took the name Riccar in 1949. Its first free-arm machine came in 1970.",
+          "de": "Die Firma begann 1939 und hieß ab 1949 Riccar. Die erste Maschine mit Freiarm kam 1970."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "ismacs-riccar"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Fra 1961 kunne fabrikkene lage 50 000 maskiner i måneden. I 1984 gikk firmaet under.",
+          "da": "Fra 1961 kunne fabrikkerne lave 50.000 maskiner om måneden. I 1984 bukkede firmaet under.",
+          "sv": "Från 1961 kunde fabrikerna tillverka 50 000 maskiner i månaden. 1984 gick företaget omkull.",
+          "en": "From 1961 the factories could make 50,000 machines a month. In 1984 the company collapsed.",
+          "de": "Ab 1961 konnten die Werke 50 000 Maschinen im Monat bauen. 1984 brach die Firma zusammen."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "shashi-riccar"
+        ]
+      }
+    ],
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "På 1950-tallet var Brother, Janome og Riccar blant de store firmaene som laget de fleste delene i egne fabrikker.",
+          "da": "I 1950'erne var Brother, Janome og Riccar blandt de store firmaer, der lavede de fleste dele på egne fabrikker.",
+          "sv": "På 1950-talet var Brother, Janome och Riccar bland de stora företagen som tillverkade de flesta delarna i egna fabriker.",
+          "en": "In the 1950s Brother, Janome and Riccar were among the large companies that made most parts in their own factories.",
+          "de": "In den 1950er Jahren gehörten Brother, Janome und Riccar zu den großen Firmen, die die meisten Teile in eigenen Werken herstellten."
+        },
+        "kilder": [
+          "sawai-assembling"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Riccar begynte å lage symaskiner i Tachikawa ved Tokyo i 1948 og tok navnet Riccar i 1949.",
+          "da": "Riccar begyndte at lave symaskiner i Tachikawa ved Tokyo i 1948 og tog navnet Riccar i 1949.",
+          "sv": "Riccar började tillverka symaskiner i Tachikawa vid Tokyo 1948 och tog namnet Riccar 1949.",
+          "en": "Riccar began making sewing machines in Tachikawa near Tokyo in 1948 and took the name Riccar in 1949.",
+          "de": "Riccar begann 1948 in Tachikawa bei Tokio mit dem Bau von Nähmaschinen und nahm 1949 den Namen Riccar an."
+        },
+        "kilder": [
+          "wikipedia-riccar"
+        ]
+      }
+    ]
+  },
+  "Toyota": {
+    "ikon": "morse-4300",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Toyota laget ikke bare biler. Noen av symaskinene ble solgt under andre navn, som Morse i USA.",
+          "da": "Toyota lavede ikke kun biler. Nogle af symaskinerne blev solgt under andre navne, som Morse i USA.",
+          "sv": "Toyota tillverkade inte bara bilar. Några av symaskinerna såldes under andra namn, som Morse i USA.",
+          "en": "Toyota did not only make cars. Some of the sewing machines were sold under other names, such as Morse in the USA.",
+          "de": "Toyota baute nicht nur Autos. Einige der Nähmaschinen wurden unter anderen Namen verkauft, etwa Morse in den USA."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "toyota-historie-aichi",
+          "morse-4300-manual"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Etter andre verdenskrig gikk en flyfabrikk over til fredelige varer og ble til Aichi Kogyo. Den første symaskinen derfra het HA-1.",
+          "da": "Efter anden verdenskrig gik en flyfabrik over til fredelige varer og blev til Aichi Kogyo. Den første symaskine derfra hed HA-1.",
+          "sv": "Efter andra världskriget gick en flygplansfabrik över till fredliga varor och blev Aichi Kogyo. Den första symaskinen därifrån hette HA-1.",
+          "en": "After the Second World War an aircraft factory switched to peacetime goods and became Aichi Kogyo. Its first sewing machine was called HA-1.",
+          "de": "Nach dem Zweiten Weltkrieg stellte ein Flugzeugwerk auf Friedensgüter um und wurde zu Aichi Kogyo. Seine erste Nähmaschine hieß HA-1."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "toyota-historie-aichi"
+        ]
+      }
+    ],
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "Firmaet bak Toyota-symaskinene het Aichi Kogyo. I 1949 gikk det fra flydeler til symaskiner og bildeler. Det ble Aisin Seiki i 1965, og salget av symaskiner tok slutt i 2019.",
+          "da": "Firmaet bag Toyota-symaskinerne hed Aichi Kogyo. I 1949 gik det fra flydele til symaskiner og bildele. Det blev Aisin Seiki i 1965, og salget af symaskiner sluttede i 2019.",
+          "sv": "Företaget bakom Toyotas symaskiner hette Aichi Kogyo. År 1949 gick det från flygplansdelar till symaskiner och bildelar. Det blev Aisin Seiki 1965, och försäljningen av symaskiner upphörde 2019.",
+          "en": "The company behind Toyota sewing machines was called Aichi Kogyo. In 1949 it moved from aircraft parts to sewing machines and car parts. It became Aisin Seiki in 1965, and sales of sewing machines ended in 2019.",
+          "de": "Die Firma hinter den Toyota-Nähmaschinen hieß Aichi Kogyo. 1949 stellte sie von Flugzeugteilen auf Nähmaschinen und Autoteile um. 1965 wurde sie zu Aisin Seiki, 2019 endete der Verkauf von Nähmaschinen."
+        },
+        "kilder": [
+          "wikipedia-aisin-toyota"
+        ]
+      }
+    ]
+  },
+  "Nelco": {
+    "ikon": "nelco-deluxe",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Merkenavn på maskiner som ble laget i blant annet Japan.",
+          "da": "Mærkenavn på maskiner, der blev lavet i blandt andet Japan.",
+          "sv": "Märkesnamn på maskiner som tillverkades i bland annat Japan.",
+          "en": "Brand name on machines made in Japan and elsewhere.",
+          "de": "Markenname für Maschinen, die unter anderem in Japan gebaut wurden."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "possumjim-nelco"
+        ]
+      }
+    ],
+    "om": [],
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "I Japan ble mange maskiner satt sammen av deler fra flere fabrikker. Derfor kan like maskiner ha forskjellige navn.",
+          "da": "I Japan blev mange maskiner samlet af dele fra flere fabrikker. Derfor kan ens maskiner have forskellige navne.",
+          "sv": "I Japan sattes många maskiner ihop av delar från flera fabriker. Därför kan likadana maskiner ha olika namn.",
+          "en": "In Japan many machines were assembled from parts made by several factories. That is why identical machines can have different names.",
+          "de": "In Japan wurden viele Maschinen aus Teilen mehrerer Fabriken montiert. Deshalb können gleiche Maschinen verschiedene Namen tragen."
+        },
+        "kilder": [
+          "sawai-assembling"
+        ]
+      }
+    ]
+  },
+  "Montgomery Ward": {
+    "ikon": "wards-urr-260",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Amerikansk forhandler som solgte japanske maskiner under eget navn.",
+          "da": "Amerikansk forhandler, der solgte japanske maskiner under eget navn.",
+          "sv": "Amerikansk återförsäljare som sålde japanska maskiner under eget namn.",
+          "en": "American retailer that sold Japanese machines under its own name.",
+          "de": "Amerikanischer Händler, der japanische Maschinen unter eigenem Namen verkaufte."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "wards-urr-260-manual"
+        ]
+      }
+    ],
+    "om": [],
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "I Japan ble mange maskiner satt sammen av deler fra flere fabrikker. Derfor kan like maskiner ha forskjellige navn.",
+          "da": "I Japan blev mange maskiner samlet af dele fra flere fabrikker. Derfor kan ens maskiner have forskellige navne.",
+          "sv": "I Japan sattes många maskiner ihop av delar från flera fabriker. Därför kan likadana maskiner ha olika namn.",
+          "en": "In Japan many machines were assembled from parts made by several factories. That is why identical machines can have different names.",
+          "de": "In Japan wurden viele Maschinen aus Teilen mehrerer Fabriken montiert. Deshalb können gleiche Maschinen verschiedene Namen tragen."
+        },
+        "kilder": [
+          "sawai-assembling"
+        ]
+      }
+    ]
+  },
+  "Universal": {
+    "ikon": "universal-knb",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Navn på japanske maskiner som også ble solgt under mange andre navn.",
+          "da": "Navn på japanske maskiner, der også blev solgt under mange andre navne.",
+          "sv": "Namn på japanska maskiner som också såldes under många andra namn.",
+          "en": "Name on Japanese machines that were also sold under many other names.",
+          "de": "Name auf japanischen Maschinen, die auch unter vielen anderen Namen verkauft wurden."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "universal-knb-manual"
+        ]
+      }
+    ],
+    "om": [],
+    "mangler": [],
+    "fabrikk": [
+      {
+        "tekst": {
+          "no": "I Japan ble mange maskiner satt sammen av deler fra flere fabrikker. Derfor kan like maskiner ha forskjellige navn.",
+          "da": "I Japan blev mange maskiner samlet af dele fra flere fabrikker. Derfor kan ens maskiner have forskellige navne.",
+          "sv": "I Japan sattes många maskiner ihop av delar från flera fabriker. Därför kan likadana maskiner ha olika namn.",
+          "en": "In Japan many machines were assembled from parts made by several factories. That is why identical machines can have different names.",
+          "de": "In Japan wurden viele Maschinen aus Teilen mehrerer Fabriken montiert. Deshalb können gleiche Maschinen verschiedene Namen tragen."
+        },
+        "kilder": [
+          "sawai-assembling"
+        ]
+      }
+    ]
+  },
+  "Podolsk": {
+    "ikon": "podolsk-1-m",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Sovjetiske familiemaskiner fra fabrikken i Podolsk, også merket PMZ (ПМЗ).",
+          "da": "Sovjetiske familiemaskiner fra fabrikken i Podolsk, også mærket PMZ (ПМЗ).",
+          "sv": "Sovjetiska familjemaskiner från fabriken i Podolsk, även märkta PMZ (ПМЗ).",
+          "en": "Soviet family machines from the Podolsk factory, also marked PMZ (ПМЗ).",
+          "de": "Sowjetische Familienmaschinen aus dem Werk Podolsk, auch mit PMZ (ПМЗ) gekennzeichnet."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "podolsk-1m-manual",
+          "podolsk-1a-manual"
+        ]
+      }
+    ],
+    "om": [
+      {
+        "tekst": {
+          "no": "Tsjajka kom fra den samme fabrikken.",
+          "da": "Tsjajka kom fra den samme fabrik.",
+          "sv": "Tjajka kom från samma fabrik.",
+          "en": "The Chaika came from the same factory.",
+          "de": "Die Tschaika kam aus demselben Werk."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "podolsk-1m-manual"
+        ]
+      }
+    ],
+    "mangler": [
+      {
+        "modell": "Kabinetnaja",
+        "aar": {
+          "no": "før 1962",
+          "da": "før 1962",
+          "sv": "före 1962",
+          "en": "before 1962",
+          "de": "vor 1962"
+        },
+        "kilder": [
+          "cia-ussr-husholdning-1962"
+        ]
+      }
+    ],
+    "fabrikk": []
+  },
+  "Tula": {
+    "ikon": "",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Sovjetisk elektrisk symaskin fra Tula. Modell 6 syr også zigzagsøm.",
+          "da": "Sovjetisk elektrisk symaskine fra Tula. Model 6 syr også zigzagsøm.",
+          "sv": "Sovjetisk elektrisk symaskin från Tula. Modell 6 syr även sicksacksöm.",
+          "en": "Soviet electric sewing machine from Tula. The Model 6 also sews zigzag.",
+          "de": "Sowjetische elektrische Nähmaschine aus Tula. Das Modell 6 näht auch Zickzack."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "fiddlebase-tula",
+          "cia-ussr-husholdning-1962"
+        ]
+      }
+    ],
+    "om": [],
+    "mangler": [
+      {
+        "modell": "6",
+        "aar": {
+          "no": "før 1962",
+          "da": "før 1962",
+          "sv": "före 1962",
+          "en": "before 1962",
+          "de": "vor 1962"
+        },
+        "kilder": [
+          "cia-ussr-husholdning-1962"
+        ]
+      }
+    ],
+    "fabrikk": []
+  },
+  "Lada": {
+    "ikon": "",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Tsjekkisk merke fra Soběslav. Arbeidere startet fabrikken sammen i 1919.",
+          "da": "Tjekkisk mærke fra Soběslav. Arbejdere startede fabrikken sammen i 1919.",
+          "sv": "Tjeckiskt märke från Soběslav. Arbetare startade fabriken tillsammans 1919.",
+          "en": "Czech brand from Soběslav. Workers started the factory together in 1919.",
+          "de": "Tschechische Marke aus Soběslav. Arbeiter gründeten das Werk 1919 gemeinsam."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "mjh-lada-2019"
+        ]
+      }
+    ],
+    "om": [],
+    "mangler": [
+      {
+        "modell": "7",
+        "aar": "",
+        "kilder": [
+          "mjh-lada-2019"
+        ]
+      },
+      {
+        "modell": "121",
+        "aar": "",
+        "kilder": [
+          "mjh-lada-2019"
+        ]
+      },
+      {
+        "modell": "132",
+        "aar": "",
+        "kilder": [
+          "mjh-lada-2019"
+        ]
+      },
+      {
+        "modell": "136",
+        "aar": {
+          "no": "til 1972",
+          "da": "til 1972",
+          "sv": "till 1972",
+          "en": "until 1972",
+          "de": "bis 1972"
+        },
+        "kilder": [
+          "mjh-lada-2019"
+        ]
+      },
+      {
+        "modell": "137",
+        "aar": {
+          "no": "til 1972",
+          "da": "til 1972",
+          "sv": "till 1972",
+          "en": "until 1972",
+          "de": "bis 1972"
+        },
+        "kilder": [
+          "mjh-lada-2019"
+        ]
+      }
+    ],
+    "fabrikk": []
+  },
+  "Minerva": {
+    "ikon": "",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Merke fra 1881, først i Wien, så i Opava og Boskovice i dagens Tsjekkia.",
+          "da": "Mærke fra 1881, først i Wien, så i Opava og Boskovice i dagens Tjekkiet.",
+          "sv": "Märke från 1881, först i Wien, sedan i Opava och Boskovice i dagens Tjeckien.",
+          "en": "Brand from 1881, first in Vienna, then in Opava and Boskovice in today's Czechia.",
+          "de": "Marke von 1881, zuerst in Wien, dann in Opava und Boskovice im heutigen Tschechien."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "minerva-historie"
+        ]
+      }
+    ],
+    "om": [],
+    "mangler": [
+      {
+        "modell": "A",
+        "aar": "",
+        "kilder": [
+          "minerva-historie"
+        ]
+      },
+      {
+        "modell": "B",
+        "aar": "",
+        "kilder": [
+          "minerva-historie"
+        ]
+      },
+      {
+        "modell": "C",
+        "aar": "",
+        "kilder": [
+          "minerva-historie"
+        ]
+      },
+      {
+        "modell": "M16",
+        "aar": {
+          "no": "til 1930, igjen i 1939",
+          "da": "til 1930, igen i 1939",
+          "sv": "till 1930, igen 1939",
+          "en": "until 1930, again in 1939",
+          "de": "bis 1930, wieder 1939"
+        },
+        "kilder": [
+          "minerva-historie"
+        ]
+      },
+      {
+        "modell": "M21",
+        "aar": {
+          "no": "fra 1940–1941",
+          "da": "fra 1940–1941",
+          "sv": "från 1940–1941",
+          "en": "from 1940–1941",
+          "de": "ab 1940–1941"
+        },
+        "kilder": [
+          "minerva-historie"
+        ]
+      }
+    ],
+    "fabrikk": []
+  },
+  "Łucznik": {
+    "ikon": "lucznik-82-83",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Polsk merke fra Radom. Navnet betyr «bueskytter».",
+          "da": "Polsk mærke fra Radom. Navnet betyder «bueskytte».",
+          "sv": "Polskt märke från Radom. Namnet betyder ”bågskytt”.",
+          "en": "Polish brand from Radom. The name means “archer”.",
+          "de": "Polnische Marke aus Radom. Der Name bedeutet „Bogenschütze“."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "fabrykabroni-lucznik-1948",
+          "fabrykabroni-lucznik-1957"
+        ]
+      }
+    ],
+    "om": [],
+    "mangler": [
+      {
+        "modell": "LZ3",
+        "aar": "1948–1952",
+        "kilder": [
+          "fabrykabroni-lucznik-1948"
+        ]
+      }
+    ],
+    "fabrikk": []
+  },
+  "Bagat": {
+    "ikon": "bagat-jadranka",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Jugoslavisk merke fra Zadar i dagens Kroatia. Serieproduksjonen begynte i 1958.",
+          "da": "Jugoslavisk mærke fra Zadar i dagens Kroatien. Serieproduktionen begyndte i 1958.",
+          "sv": "Jugoslaviskt märke från Zadar i dagens Kroatien. Serietillverkningen började 1958.",
+          "en": "Yugoslav brand from Zadar in today's Croatia. Series production began in 1958.",
+          "de": "Jugoslawische Marke aus Zadar im heutigen Kroatien. Die Serienfertigung begann 1958."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "tportal-bagat-2010"
+        ]
+      }
+    ],
+    "om": [],
+    "mangler": [
+      {
+        "modell": "Slavica",
+        "aar": {
+          "no": "før 1970",
+          "da": "før 1970",
+          "sv": "före 1970",
+          "en": "before 1970",
+          "de": "vor 1970"
+        },
+        "kilder": [
+          "tportal-bagat-2010"
+        ]
+      }
+    ],
+    "fabrikk": []
+  },
+  "Cugir": {
+    "ikon": "",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Rumenske maskiner fra Cugir, solgt med navn som Casnica, Ileana og Sanda.",
+          "da": "Rumænske maskiner fra Cugir, solgt med navne som Casnica, Ileana og Sanda.",
+          "sv": "Rumänska maskiner från Cugir, sålda med namn som Casnica, Ileana och Sanda.",
+          "en": "Romanian machines from Cugir, sold under names such as Casnica, Ileana and Sanda.",
+          "de": "Rumänische Maschinen aus Cugir, verkauft unter Namen wie Casnica, Ileana und Sanda."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "alba24-casnica"
+        ]
+      }
+    ],
+    "om": [],
+    "mangler": [
+      {
+        "modell": "Casnica",
+        "aar": "1948–1955",
+        "kilder": [
+          "alba24-casnica"
+        ]
+      },
+      {
+        "modell": "Casnica Super",
+        "aar": {
+          "no": "fra 1955",
+          "da": "fra 1955",
+          "sv": "från 1955",
+          "en": "from 1955",
+          "de": "ab 1955"
+        },
+        "kilder": [
+          "alba24-casnica"
+        ]
+      },
+      {
+        "modell": "Ileana",
+        "aar": "1959–1960",
+        "kilder": [
+          "alba24-casnica"
+        ]
+      },
+      {
+        "modell": "Ileana 67",
+        "aar": "",
+        "kilder": [
+          "alba24-ileana-reklame"
+        ]
+      },
+      {
+        "modell": "Sanda",
+        "aar": "1968–1972",
+        "kilder": [
+          "alba24-casnica"
+        ]
+      }
+    ],
+    "fabrikk": []
+  },
+  "Csepel": {
+    "ikon": "",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Ungarsk merke fra Weiss Manfréd-fabrikken i Csepel i Budapest.",
+          "da": "Ungarsk mærke fra Weiss Manfréd-fabrikken i Csepel i Budapest.",
+          "sv": "Ungerskt märke från Weiss Manfréd-fabriken i Csepel i Budapest.",
+          "en": "Hungarian brand from the Weiss Manfréd factory in Csepel, Budapest.",
+          "de": "Ungarische Marke aus dem Werk Weiss Manfréd in Csepel, Budapest."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "museum-csepel-30",
+          "toth-varrogep-2005"
+        ]
+      }
+    ],
+    "om": [],
+    "mangler": [
+      {
+        "modell": "30",
+        "aar": {
+          "no": "1930-årene",
+          "da": "1930'erne",
+          "sv": "1930-talet",
+          "en": "1930s",
+          "de": "1930er Jahre"
+        },
+        "kilder": [
+          "museum-csepel-30"
+        ]
+      },
+      {
+        "modell": "Adria",
+        "aar": "",
+        "kilder": [
+          "toth-varrogep-2005"
+        ]
+      }
+    ],
+    "fabrikk": []
+  },
+  "Textima": {
+    "ikon": "textima-53",
+    "kort": [
+      {
+        "tekst": {
+          "no": "Navn på maskiner fra DDR, blant annet fra Altenburg og Saalfeld.",
+          "da": "Navn på maskiner fra DDR, blandt andet fra Altenburg og Saalfeld.",
+          "sv": "Namn på maskiner från DDR, bland annat från Altenburg och Saalfeld.",
+          "en": "Name on machines from the GDR, including from Altenburg and Saalfeld.",
+          "de": "Name auf Maschinen aus der DDR, unter anderem aus Altenburg und Saalfeld."
+        },
+        "nivaa": "kildebelagt_utkast",
+        "kilder": [
+          "museum-textima-altenburg",
+          "museum-textima-saalfeld"
+        ]
+      }
+    ],
+    "om": [],
+    "mangler": [
+      {
+        "modell": "Altenburg",
+        "aar": {
+          "no": "omtrent 1960",
+          "da": "omkring 1960",
+          "sv": "omkring 1960",
+          "en": "about 1960",
+          "de": "um 1960"
+        },
+        "kilder": [
+          "museum-textima-altenburg"
+        ]
+      }
+    ],
+    "fabrikk": []
   }
 }

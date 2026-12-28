@@ -1,0 +1,202 @@
+{
+  "id": "pfaff-b",
+  "merke": "Pfaff",
+  "modell": "B",
+  "klasse": "B",
+  "undermerker": [],
+  "aar_fra": 1885,
+  "aar_til": null,
+  "datering_type": "introduksjon",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Kaiserslautern",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "pfaff-k-l"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "haandsveiv",
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "langskyttel",
+  "spolesystem": "",
+  "naalesystem": "339",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1885",
+        "da": "Fra 1885",
+        "sv": "Från 1885",
+        "en": "From 1885",
+        "de": "Ab 1885"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Kaiserslautern, Tyskland",
+        "da": "Kaiserslautern, Tyskland",
+        "sv": "Kaiserslautern, Tyskland",
+        "en": "Kaiserslautern, Germany",
+        "de": "Kaiserslautern, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Håndsveiv eller tråkking",
+        "da": "Håndsving eller trædedrift",
+        "sv": "Handvev eller trampdrift",
+        "en": "Hand crank or treadle",
+        "de": "Handkurbel oder Tretantrieb"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Lang skyttel",
+        "da": "Lang skytte",
+        "sv": "Lång skyttel",
+        "en": "Long shuttle",
+        "de": "Langschiffchen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Lang spole i skyttel",
+        "da": "Lang spole i skytte",
+        "sv": "Lång spole i skyttel",
+        "en": "Long bobbin in a shuttle",
+        "de": "Langspule im Schiffchen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "339. Ikke den vanlige 130/705 H.",
+        "da": "339. Ikke den almindelige 130/705 H.",
+        "sv": "339. Inte den vanliga 130/705 H.",
+        "en": "339. Not the ordinary 130/705 H.",
+        "de": "339. Nicht die übliche 130/705 H."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-pfaff"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Gammel Pfaff med lang skyttel.",
+    "da": "Gammel Pfaff med lang skytte.",
+    "sv": "Gammal Pfaff med lång skyttel.",
+    "en": "Old Pfaff with a long shuttle.",
+    "de": "Alte Pfaff mit Langschiffchen."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "B kom i 1885 og er blant de eldste modellene i denne samlingen. Et kjent eksemplar er fra omtrent 1900.",
+          "da": "B kom i 1885 og er blandt de ældste modeller i denne samling. Et kendt eksemplar er fra omkring 1900.",
+          "sv": "B kom 1885 och är bland de äldsta modellerna i den här samlingen. Ett känt exemplar är från omkring 1900.",
+          "en": "The B arrived in 1885 and is among the oldest models in this collection. One known example is from about 1900.",
+          "de": "Die B kam 1885 und gehört zu den ältesten Modellen dieser Sammlung. Ein bekanntes Exemplar stammt von etwa 1900."
+        },
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Skyttelen går fram og tilbake i en lang bane. Nålen heter 339, så sjekk at du får tak i den før du begynner.",
+          "da": "Skytten går frem og tilbage i en lang bane. Nålen hedder 339, så tjek, at du kan få fat i den, før du går i gang.",
+          "sv": "Skytteln går fram och tillbaka i en lång bana. Nålen heter 339, så kontrollera att du får tag i den innan du börjar.",
+          "en": "The shuttle runs back and forth in a long race. The needle is called 339, so check you can get it before you start.",
+          "de": "Das Schiffchen läuft auf einer langen Bahn hin und her. Die Nadel heißt 339, prüfe zuerst, ob du sie bekommst."
+        },
+        "kilder": [
+          "nmv-pfaff"
+        ]
+      }
+    ]
+  }
+}

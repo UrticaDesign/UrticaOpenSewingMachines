@@ -1,0 +1,614 @@
+{
+  "tittel": {
+    "no": "Design og dekor",
+    "da": "Design og dekoration",
+    "sv": "Design och dekor",
+    "en": "Design and decoration",
+    "de": "Design und Dekor"
+  },
+  "ingress": {
+    "no": "Symaskinen skulle ikke bare sy. Den skulle også se fin ut hjemme. Her kan du lese om lakk, gull, møbler, farger og menneskene som ga maskinene form.",
+    "da": "Symaskinen skulle ikke kun sy. Den skulle også se pæn ud derhjemme. Her kan du læse om lak, guld, møbler, farver og menneskene, der gav maskinerne form.",
+    "sv": "Symaskinen skulle inte bara sy. Den skulle också se fin ut hemma. Här kan du läsa om lack, guld, möbler, färger och människorna som gav maskinerna form.",
+    "en": "A sewing machine was not only meant to sew. It was meant to look good at home too. Here you can read about lacquer, gold, furniture, colours and the people who shaped the machines.",
+    "de": "Die Nähmaschine sollte nicht nur nähen. Sie sollte zu Hause auch gut aussehen. Hier liest du über Lack, Gold, Möbel, Farben und die Menschen, die den Maschinen ihre Form gaben."
+  },
+  "forbehold": {
+    "no": "Vask gammel dekor forsiktig. Prøv først på et lite sted som ikke synes.",
+    "da": "Vask gammel dekoration forsigtigt. Prøv først på et lille sted, der ikke ses.",
+    "sv": "Tvätta gammal dekor försiktigt. Prova först på ett litet ställe som inte syns.",
+    "en": "Clean old decoration gently. Try a small hidden spot first.",
+    "de": "Reinige alte Dekore vorsichtig. Probiere es zuerst an einer kleinen verdeckten Stelle."
+  },
+  "deler": [
+    {
+      "id": "svart-gull",
+      "tittel": {
+        "no": "Svart lakk og gull",
+        "da": "Sort lak og guld",
+        "sv": "Svart lack och guld",
+        "en": "Black lacquer and gold",
+        "de": "Schwarzer Lack und Gold"
+      },
+      "avsnitt": [
+        {
+          "id": "lakk",
+          "tittel": {
+            "no": "Slik ble den blank og svart",
+            "da": "Sådan blev den blank og sort",
+            "sv": "Så blev den blank och svart",
+            "en": "How it became shiny and black",
+            "de": "So wurde sie glänzend schwarz"
+          },
+          "tekst": {
+            "no": "Arbeiderne strøk svart lakk på støpejernet, bakte det i ovn over natten og slipte det glatt. En amerikansk beskrivelse fra 1880 sier at dette ble gjort tre ganger.",
+            "da": "Arbejderne strøg sort lak på støbejernet, bagte det i ovn natten over og sleb det glat. En amerikansk beskrivelse fra 1880 siger, at det blev gjort tre gange.",
+            "sv": "Arbetarna strök svart lack på gjutjärnet, brände det i ugn över natten och slipade det slätt. En amerikansk beskrivning från 1880 säger att detta gjordes tre gånger.",
+            "en": "Workers brushed black lacquer onto the cast iron, baked it in an oven overnight and rubbed it smooth. An American description from 1880 says this was done three times.",
+            "de": "Arbeiter strichen schwarzen Lack auf das Gusseisen, brannten ihn über Nacht im Ofen ein und schliffen ihn glatt. Laut einer amerikanischen Beschreibung von 1880 geschah das dreimal."
+          },
+          "kilder": [
+            "ismacs-japanning"
+          ]
+        },
+        {
+          "id": "bladgull",
+          "tittel": {
+            "no": "Gull og overføringsbilder",
+            "da": "Guld og overføringsbilleder",
+            "sv": "Guld och överföringsbilder",
+            "en": "Gold and transfers",
+            "de": "Gold und Abziehbilder"
+          },
+          "tekst": {
+            "no": "Pynten kunne lages for hånd med tynt bladgull på et klebrig underlag. Så ble maskinen lakkert og bakt igjen. Overføringsbilder var billigere enn håndarbeidet.",
+            "da": "Pynten kunne laves i hånden med tyndt bladguld på et klæbrigt underlag. Så blev maskinen lakeret og bagt igen. Overføringsbilleder var billigere end håndarbejdet.",
+            "sv": "Dekoren kunde göras för hand med tunt bladguld på ett klibbigt underlag. Sedan lackades maskinen och brändes igen. Överföringsbilder var billigare än handarbetet.",
+            "en": "The decoration could be made by hand with thin gold leaf on a sticky base. Then the machine was varnished and baked again. Transfers were cheaper than the handwork.",
+            "de": "Die Verzierung konnte von Hand mit dünnem Blattgold auf klebrigem Grund entstehen. Danach wurde die Maschine lackiert und wieder eingebrannt. Abziehbilder waren billiger als die Handarbeit."
+          },
+          "kilder": [
+            "ismacs-japanning"
+          ]
+        },
+        {
+          "id": "perlemor",
+          "tittel": {
+            "no": "Perlemor",
+            "da": "Perlemor",
+            "sv": "Pärlemor",
+            "en": "Mother-of-pearl",
+            "de": "Perlmutt"
+          },
+          "tekst": {
+            "no": "Noen maskiner fikk biter av perlemor. De ble lagt i den myke lakken og slipt fram etterpå.",
+            "da": "Nogle maskiner fik stykker af perlemor. De blev lagt i den bløde lak og slebet frem bagefter.",
+            "sv": "Några maskiner fick bitar av pärlemor. De lades i den mjuka lacken och slipades fram efteråt.",
+            "en": "Some machines were given pieces of mother-of-pearl. They were laid in the soft lacquer and then exposed by rubbing.",
+            "de": "Manche Maschinen bekamen Stücke aus Perlmutt. Sie wurden in den weichen Lack gelegt und danach freigeschliffen."
+          },
+          "kilder": [
+            "ismacs-japanning"
+          ]
+        },
+        {
+          "id": "forsiden",
+          "tittel": {
+            "no": "Den fine siden mot deg",
+            "da": "Den fine side mod dig",
+            "sv": "Den fina sidan mot dig",
+            "en": "The fine side towards you",
+            "de": "Die schöne Seite zu dir"
+          },
+          "tekst": {
+            "no": "En engelsk maskin fra omkring 1875 til 1880 har blader i gull på siden som vendte mot den som sydde. Baksiden er enkel. Lakken skulle få maskinen til å passe inn i en fin stue.",
+            "da": "En engelsk maskine fra omkring 1875 til 1880 har blade i guld på den side, der vendte mod den, der syede. Bagsiden er enkel. Lakken skulle få maskinen til at passe ind i en fin stue.",
+            "sv": "En engelsk maskin från omkring 1875 till 1880 har blad i guld på sidan som vändes mot den som sydde. Baksidan är enkel. Lacken skulle få maskinen att passa i en fin salong.",
+            "en": "An English machine from around 1875 to 1880 has gold leaves on the side facing the person sewing. The back is plain. The finish was meant to help the machine fit into an elegant room.",
+            "de": "Eine englische Maschine von etwa 1875 bis 1880 hat goldene Blätter auf der Seite, die zur nähenden Person zeigte. Die Rückseite ist schlicht. Der Lack sollte die Maschine in einen feinen Salon passen lassen."
+          },
+          "kilder": [
+            "vam-ward-1875"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monstre",
+      "tittel": {
+        "no": "Blomster, sfinkser og stjerner",
+        "da": "Blomster, sfinkser og stjerner",
+        "sv": "Blommor, sfinxer och stjärnor",
+        "en": "Flowers, sphinxes and stars",
+        "de": "Blumen, Sphinxe und Sterne"
+      },
+      "avsnitt": [
+        {
+          "id": "blomster",
+          "tittel": {
+            "no": "De som tegnet blomstene",
+            "da": "De, der tegnede blomsterne",
+            "sv": "De som ritade blommorna",
+            "en": "The people who drew the flowers",
+            "de": "Wer die Blumen zeichnete"
+          },
+          "tekst": {
+            "no": "Mønstrene ble tegnet av egne formgivere. Ewald Hähnel tegnet forglemmegei i 1883 og leverte pynt til flere symaskinfirmaer. George A. Squire tegnet et blomstermønster i 1884.",
+            "da": "Mønstrene blev tegnet af særlige formgivere. Ewald Hähnel tegnede forglemmigej i 1883 og leverede pynt til flere symaskinefirmaer. George A. Squire tegnede et blomstermønster i 1884.",
+            "sv": "Mönstren ritades av särskilda formgivare. Ewald Hähnel ritade förgätmigej 1883 och levererade dekor till flera symaskinsföretag. George A. Squire ritade ett blomstermönster 1884.",
+            "en": "The patterns were drawn by specialist designers. Ewald Hähnel drew forget-me-nots in 1883 and supplied decoration to several sewing machine companies. George A. Squire drew a floral pattern in 1884.",
+            "de": "Die Muster stammten von eigenen Gestaltern. Ewald Hähnel entwarf 1883 Vergissmeinnicht und lieferte Dekore an mehrere Nähmaschinenfirmen. George A. Squire entwarf 1884 ein Blumenmuster."
+          },
+          "kilder": [
+            "ismacs-blomsterdekor"
+          ]
+        },
+        {
+          "id": "sfinks",
+          "tittel": {
+            "no": "Egypt på symaskinen",
+            "da": "Egypten på symaskinen",
+            "sv": "Egypten på symaskinen",
+            "en": "Egypt on the sewing machine",
+            "de": "Ägypten auf der Nähmaschine"
+          },
+          "tekst": {
+            "no": "En Singer 27 fra omkring 1906 har sfinks og lotus i grønt og gull på svart lakk.",
+            "da": "En Singer 27 fra omkring 1906 har sfinks og lotus i grønt og guld på sort lak.",
+            "sv": "En Singer 27 från omkring 1906 har sfinx och lotus i grönt och guld på svart lack.",
+            "en": "A Singer 27 from around 1906 has a sphinx and lotus in green and gold on black enamel.",
+            "de": "Eine Singer 27 von etwa 1906 hat Sphinx und Lotus in Grün und Gold auf schwarzem Lack."
+          },
+          "maskiner": {
+            "ider": [
+              "singer-27-127"
+            ]
+          },
+          "kilder": [
+            "ingenium-singer-27-1906"
+          ]
+        },
+        {
+          "id": "lotus",
+          "tittel": {
+            "no": "Lotus og alder",
+            "da": "Lotus og alder",
+            "sv": "Lotus och ålder",
+            "en": "Lotus and age",
+            "de": "Lotus und Alter"
+          },
+          "tekst": {
+            "no": "De eldste Singer 66 fra Skottland har lotusblomster. Senere kom sfinksen, og til slutt en enklere pynt. Mønsteret kan altså hjelpe deg å anslå alderen.",
+            "da": "De ældste Singer 66 fra Skotland har lotusblomster. Senere kom sfinksen og til sidst en enklere pynt. Mønsteret kan altså hjælpe dig med at anslå alderen.",
+            "sv": "De äldsta Singer 66 från Skottland har lotusblommor. Senare kom sfinxen och till slut en enklare dekor. Mönstret kan alltså hjälpa dig att uppskatta åldern.",
+            "en": "The oldest Singer 66 machines from Scotland have lotus flowers. Later came the sphinx, and finally a plainer pattern. The pattern can help you estimate the age.",
+            "de": "Die ältesten Singer 66 aus Schottland haben Lotusblüten. Später kam die Sphinx und zuletzt ein einfacheres Dekor. Das Muster kann dir also helfen, das Alter zu schätzen."
+          },
+          "maskiner": {
+            "ider": [
+              "singer-66"
+            ]
+          },
+          "kilder": [
+            "ssi-66"
+          ]
+        },
+        {
+          "id": "india",
+          "tittel": {
+            "no": "En stjerne for India",
+            "da": "En stjerne til Indien",
+            "sv": "En stjärna för Indien",
+            "en": "A star for India",
+            "de": "Ein Stern für Indien"
+          },
+          "tekst": {
+            "no": "I 1956 laget Singer en utgave av sfinksmønsteret i Indias nasjonalfarger, med en stjerne på platen.",
+            "da": "I 1956 lavede Singer en udgave af sfinksmønsteret i Indiens nationalfarver med en stjerne på pladen.",
+            "sv": "1956 gjorde Singer en version av sfinxmönstret i Indiens nationalfärger, med en stjärna på plattan.",
+            "en": "In 1956 Singer made a version of the sphinx pattern in India's national colours, with a star on the bed.",
+            "de": "1956 brachte Singer das Sphinxmuster in den Nationalfarben Indiens heraus, mit einem Stern auf der Platte."
+          },
+          "kilder": [
+            "ismacs-indisk-sfinks"
+          ]
+        },
+        {
+          "id": "navn",
+          "tittel": {
+            "no": "Navn fra samlerne",
+            "da": "Navne fra samlerne",
+            "sv": "Namn från samlarna",
+            "en": "Names from collectors",
+            "de": "Namen von Sammlern"
+          },
+          "tekst": {
+            "no": "Mange navn på mønstrene er funnet på av samlere. Singer brukte selv numre, og bare noen av navnene var firmaets egne.",
+            "da": "Mange navne på mønstrene er fundet på af samlere. Singer brugte selv numre, og kun nogle af navnene var firmaets egne.",
+            "sv": "Många namn på mönstren har samlare hittat på. Singer använde själv nummer, och bara några av namnen var företagets egna.",
+            "en": "Many of the pattern names were made up by collectors. Singer itself used numbers, and only some of the names were the company's own.",
+            "de": "Viele Namen der Muster stammen von Sammlern. Singer selbst verwendete Nummern, und nur einige Namen kamen von der Firma."
+          },
+          "kilder": [
+            "ismacs-singer-dekor"
+          ]
+        },
+        {
+          "id": "frister",
+          "tittel": {
+            "no": "Tusenfryd og nelliker",
+            "da": "Tusindfryd og nelliker",
+            "sv": "Tusenskönor och nejlikor",
+            "en": "Daisies and carnations",
+            "de": "Gänseblümchen und Nelken"
+          },
+          "tekst": {
+            "no": "Også andre firmaer pyntet maskinene sine. Frister & Rossmann hadde mønstre som samlere kaller Daisies, Carnations og Egyptian.",
+            "da": "Også andre firmaer pyntede deres maskiner. Frister & Rossmann havde mønstre, som samlere kalder Daisies, Carnations og Egyptian.",
+            "sv": "Också andra företag dekorerade sina maskiner. Frister & Rossmann hade mönster som samlare kallar Daisies, Carnations och Egyptian.",
+            "en": "Other companies decorated their machines too. Frister & Rossmann had patterns that collectors call Daisies, Carnations and Egyptian.",
+            "de": "Auch andere Firmen verzierten ihre Maschinen. Frister & Rossmann hatte Muster, die Sammler Daisies, Carnations und Egyptian nennen."
+          },
+          "maskiner": {
+            "ider": [
+              "frister-rossmann-vs"
+            ]
+          },
+          "kilder": [
+            "fiddlebase-frister-vs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobler",
+      "tittel": {
+        "no": "Møbler og kofferter",
+        "da": "Møbler og kufferter",
+        "sv": "Möbler och väskor",
+        "en": "Furniture and cases",
+        "de": "Möbel und Koffer"
+      },
+      "avsnitt": [
+        {
+          "id": "stuemobel",
+          "tittel": {
+            "no": "Ben som et stuebord",
+            "da": "Ben som et stuebord",
+            "sv": "Ben som ett salongsbord",
+            "en": "Legs like a parlour table",
+            "de": "Beine wie ein Salontisch"
+          },
+          "tekst": {
+            "no": "En amerikansk maskin fra Florence fra 1860–1865 har svungne jernben med hull i mønster. De var laget etter mønster av tidens stuemøbler.",
+            "da": "En amerikansk maskine fra Florence fra 1860–1865 har svungne jernben med hulmønster. De var lavet efter tidens stuemøbler.",
+            "sv": "En amerikansk maskin från Florence från 1860–1865 har svängda järnben med hålmönster. De gjordes med tidens salongsmöbler som förebild.",
+            "en": "An American Florence machine from 1860–1865 has scrolled iron legs with pierced patterns. They were modelled on the parlour furniture of the time.",
+            "de": "Eine amerikanische Florence von 1860–1865 hat geschwungene, durchbrochene Eisenbeine. Vorbild waren die Salonmöbel der Zeit."
+          },
+          "kilder": [
+            "henryford-mobler"
+          ]
+        },
+        {
+          "id": "skrivebord",
+          "tittel": {
+            "no": "Symaskin og skrivebord i ett",
+            "da": "Symaskine og skrivebord i ét",
+            "sv": "Symaskin och skrivbord i ett",
+            "en": "Sewing machine and desk in one",
+            "de": "Nähmaschine und Schreibtisch in einem"
+          },
+          "tekst": {
+            "no": "I 1888 kjøpte Mrs. John Sands i St. Louis en symaskin som kunne lukkes til et møbel. Med én klaff nede var den et skrivebord. Firmaet White laget maskinen, og firmaet Kundtz laget skapet.",
+            "da": "I 1888 købte Mrs. John Sands i St. Louis en symaskine, der kunne lukkes til et møbel. Med én klap nede var den et skrivebord. Firmaet White lavede maskinen, og firmaet Kundtz lavede skabet.",
+            "sv": "1888 köpte Mrs. John Sands i St. Louis en symaskin som kunde stängas till en möbel. Med en klaff nere var den ett skrivbord. Företaget White gjorde maskinen, och företaget Kundtz gjorde skåpet.",
+            "en": "In 1888 Mrs. John Sands of St. Louis bought a sewing machine that closed up into a piece of furniture. With one leaf down it was a desk. The White company made the machine and the Kundtz company made the cabinet.",
+            "de": "1888 kaufte Mrs. John Sands in St. Louis eine Nähmaschine, die sich zu einem Möbel schließen ließ. Mit einer Klappe unten war sie ein Schreibtisch. Die Firma White baute die Maschine, die Firma Kundtz den Schrank."
+          },
+          "kilder": [
+            "smithsonian-white-pult-1888"
+          ]
+        },
+        {
+          "id": "innebygd",
+          "tittel": {
+            "no": "Bygd inn i et møbel",
+            "da": "Bygget ind i et møbel",
+            "sv": "Inbyggd i en möbel",
+            "en": "Built into furniture",
+            "de": "Ins Möbel eingebaut"
+          },
+          "tekst": {
+            "no": "I 1928 annonserte Husqvarna både vanlige maskiner og modeller som var bygd inn i møbler.",
+            "da": "I 1928 annoncerede Husqvarna både almindelige maskiner og modeller, der var bygget ind i møbler.",
+            "sv": "1928 annonserade Husqvarna både vanliga maskiner och modeller som var inbyggda i möbler.",
+            "en": "In 1928 Husqvarna advertised both ordinary machines and models built into furniture.",
+            "de": "1928 warb Husqvarna für gewöhnliche Maschinen und für Modelle, die in Möbel eingebaut waren."
+          },
+          "kilder": [
+            "runeberg-husqvarna-annonse-1928"
+          ]
+        },
+        {
+          "id": "koffert",
+          "tittel": {
+            "no": "Kofferten som ble bord",
+            "da": "Kufferten, der blev bord",
+            "sv": "Väskan som blev bord",
+            "en": "The case that became a table",
+            "de": "Der Koffer, der zum Tisch wurde"
+          },
+          "tekst": {
+            "no": "Den første Elna fikk en koffert som også var et arbeidsbord. Slik fikk du både oppbevaring og sybord uten et stort møbel.",
+            "da": "Den første Elna fik en kuffert, der også var et arbejdsbord. Sådan fik du både opbevaring og sybord uden et stort møbel.",
+            "sv": "Den första Elna fick en väska som också var ett arbetsbord. Så fick du både förvaring och sybord utan en stor möbel.",
+            "en": "The first Elna came with a case that was also a work table. You got both storage and a sewing table without a large piece of furniture.",
+            "de": "Die erste Elna hatte einen Koffer, der auch ein Arbeitstisch war. So gab es Aufbewahrung und Nähtisch ohne großes Möbel."
+          },
+          "maskiner": {
+            "ider": [
+              "elna-1-grasshopper"
+            ]
+          },
+          "kilder": [
+            "elna-supermatic-manual"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "farger",
+      "tittel": {
+        "no": "Fra svart til farger",
+        "da": "Fra sort til farver",
+        "sv": "Från svart till färger",
+        "en": "From black to colour",
+        "de": "Von Schwarz zu Farbe"
+      },
+      "avsnitt": [
+        {
+          "id": "gronn",
+          "tittel": {
+            "no": "Den grønne Elna",
+            "da": "Den grønne Elna",
+            "sv": "Den gröna Elna",
+            "en": "The green Elna",
+            "de": "Die grüne Elna"
+          },
+          "tekst": {
+            "no": "Den første Elna var grønn og strømlinjeformet, med motoren bygd inn.",
+            "da": "Den første Elna var grøn og strømlinet med motoren bygget ind.",
+            "sv": "Den första Elna var grön och strömlinjeformad, med motorn inbyggd.",
+            "en": "The first Elna was green and streamlined, with the motor built in.",
+            "de": "Die erste Elna war grün und stromlinienförmig, mit eingebautem Motor."
+          },
+          "maskiner": {
+            "ider": [
+              "elna-1-grasshopper"
+            ]
+          },
+          "kilder": [
+            "tekniska-elna-1"
+          ]
+        },
+        {
+          "id": "skiftende",
+          "tittel": {
+            "no": "Nye farger med årene",
+            "da": "Nye farver med årene",
+            "sv": "Nya färger med åren",
+            "en": "New colours over the years",
+            "de": "Neue Farben mit den Jahren"
+          },
+          "tekst": {
+            "no": "Elna Zig-Zag var først lysegrønn, så beige, så grå og til slutt hvit. Fargen kan hjelpe deg å finne alderen.",
+            "da": "Elna Zig-Zag var først lysegrøn, så beige, så grå og til sidst hvid. Farven kan hjælpe dig med at finde alderen.",
+            "sv": "Elna Zig-Zag var först ljusgrön, sedan beige, sedan grå och till slut vit. Färgen kan hjälpa dig att hitta åldern.",
+            "en": "The Elna Zig-Zag was first light green, then beige, then grey and finally white. The colour can help you find the age.",
+            "de": "Die Elna Zig-Zag war erst hellgrün, dann beige, dann grau und zuletzt weiß. Die Farbe kann dir helfen, das Alter zu bestimmen."
+          },
+          "maskiner": {
+            "ider": [
+              "elna-zig-zag"
+            ]
+          },
+          "kilder": [
+            "ismacs-elna-zz"
+          ]
+        },
+        {
+          "id": "tofarget",
+          "tittel": {
+            "no": "Singer i brunt og blått",
+            "da": "Singer i brunt og blåt",
+            "sv": "Singer i brunt och blått",
+            "en": "Singer in brown and blue",
+            "de": "Singer in Braun und Blau"
+          },
+          "tekst": {
+            "no": "Singer 185K og 301K kom i to brune toner, og 185K fantes også i blått. Noen maskiner fikk rynket lakk som skulle gi mindre gjenskinn.",
+            "da": "Singer 185K og 301K kom i to brune toner, og 185K fandtes også i blåt. Nogle maskiner fik rynket lak, der skulle give mindre genskin.",
+            "sv": "Singer 185K och 301K fanns i två bruna toner, och 185K fanns också i blått. Några maskiner fick skrynkellack som skulle ge mindre reflexer.",
+            "en": "The Singer 185K and 301K came in two shades of brown, and the 185K also in blue. Some machines had a wrinkled finish meant to reduce glare.",
+            "de": "Die Singer 185K und 301K gab es in zwei Brauntönen, die 185K auch in Blau. Manche Maschinen bekamen Kräusellack, der Spiegelungen mindern sollte."
+          },
+          "maskiner": {
+            "ider": [
+              "singer-185k",
+              "singer-301"
+            ]
+          },
+          "kilder": [
+            "ismacs-singer-dekorsett"
+          ]
+        },
+        {
+          "id": "enkel",
+          "tittel": {
+            "no": "Uten pynt",
+            "da": "Uden pynt",
+            "sv": "Utan dekor",
+            "en": "Without ornament",
+            "de": "Ohne Verzierung"
+          },
+          "tekst": {
+            "no": "En amerikansk Kenmore fra første halvdel av 1950-tallet er enkel og glatt. Den later ikke som om den er et møbel.",
+            "da": "En amerikansk Kenmore fra første halvdel af 1950'erne er enkel og glat. Den lader ikke, som om den er et møbel.",
+            "sv": "En amerikansk Kenmore från första halvan av 1950-talet är enkel och slät. Den låtsas inte vara en möbel.",
+            "en": "An American Kenmore from the first half of the 1950s is plain and smooth. It does not pretend to be furniture.",
+            "de": "Eine amerikanische Kenmore aus der ersten Hälfte der 1950er Jahre ist schlicht und glatt. Sie tut nicht so, als wäre sie ein Möbel."
+          },
+          "kilder": [
+            "henryford-mobler"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formgivere",
+      "tittel": {
+        "no": "Formgiverne",
+        "da": "Formgiverne",
+        "sv": "Formgivarna",
+        "en": "The designers",
+        "de": "Die Gestalter"
+      },
+      "avsnitt": [
+        {
+          "id": "bf",
+          "tittel": {
+            "no": "Necchi på museum",
+            "da": "Necchi på museum",
+            "sv": "Necchi på museum",
+            "en": "Necchi in the museum",
+            "de": "Necchi im Museum"
+          },
+          "tekst": {
+            "no": "Necchi BF fra 1934 ble vist på en designutstilling i New York i 1949. Museum of Modern Art fikk den til samlingen sin i 1950 og oppgir Emilio Cerri, som var konstruktør hos Necchi.",
+            "da": "Necchi BF fra 1934 blev vist på en designudstilling i New York i 1949. Museum of Modern Art fik den til sin samling i 1950 og angiver Emilio Cerri, som var konstruktør hos Necchi.",
+            "sv": "Necchi BF från 1934 visades på en designutställning i New York 1949. Museum of Modern Art fick den till sin samling 1950 och anger Emilio Cerri, som var konstruktör hos Necchi.",
+            "en": "The Necchi BF from 1934 was shown at a design exhibition in New York in 1949. The Museum of Modern Art received it for its collection in 1950 and credits Emilio Cerri, an engineer at Necchi.",
+            "de": "Die Necchi BF von 1934 war 1949 in einer Designausstellung in New York zu sehen. Das Museum of Modern Art erhielt sie 1950 für seine Sammlung und nennt Emilio Cerri, der bei Necchi Konstrukteur war."
+          },
+          "kilder": [
+            "moma-necchi-bf-1934",
+            "treccani-necchi"
+          ]
+        },
+        {
+          "id": "nizzoli",
+          "tittel": {
+            "no": "Nizzoli og Supernova",
+            "da": "Nizzoli og Supernova",
+            "sv": "Nizzoli och Supernova",
+            "en": "Nizzoli and the Supernova",
+            "de": "Nizzoli und die Supernova"
+          },
+          "tekst": {
+            "no": "Marcello Nizzoli ga Necchi Supernova formen. Den fikk den italienske designprisen Compasso d'Oro i 1954.",
+            "da": "Marcello Nizzoli gav Necchi Supernova formen. Den fik den italienske designpris Compasso d'Oro i 1954.",
+            "sv": "Marcello Nizzoli gav Necchi Supernova dess form. Den fick det italienska designpriset Compasso d'Oro 1954.",
+            "en": "Marcello Nizzoli gave the Necchi Supernova its shape. It won the Italian design prize Compasso d'Oro in 1954.",
+            "de": "Marcello Nizzoli gab der Necchi Supernova ihre Form. Sie erhielt 1954 den italienischen Designpreis Compasso d'Oro."
+          },
+          "maskiner": {
+            "ider": [
+              "necchi-supernova"
+            ]
+          },
+          "kilder": [
+            "adi-supernova"
+          ]
+        },
+        {
+          "id": "mirella",
+          "tittel": {
+            "no": "Mirella og skulpturen",
+            "da": "Mirella og skulpturen",
+            "sv": "Mirella och skulpturen",
+            "en": "The Mirella and sculpture",
+            "de": "Die Mirella und die Skulptur"
+          },
+          "tekst": {
+            "no": "Nizzoli formga også Necchi Mirella fra 1956. Den fikk samme pris i 1957. Juryen mente at den myke formen var inspirert av tidens abstrakte skulpturer.",
+            "da": "Nizzoli formgav også Necchi Mirella fra 1956. Den fik samme pris i 1957. Juryen mente, at den bløde form var inspireret af tidens abstrakte skulpturer.",
+            "sv": "Nizzoli formgav också Necchi Mirella från 1956. Den fick samma pris 1957. Juryn menade att den mjuka formen var inspirerad av tidens abstrakta skulpturer.",
+            "en": "Nizzoli also designed the Necchi Mirella of 1956. It won the same prize in 1957. The jury felt its soft form was inspired by the abstract sculpture of the day.",
+            "de": "Nizzoli gestaltete auch die Necchi Mirella von 1956. Sie erhielt 1957 denselben Preis. Die Jury sah die weiche Form von der abstrakten Skulptur der Zeit angeregt."
+          },
+          "kilder": [
+            "moma-mirella-1956",
+            "adi-mirella"
+          ]
+        },
+        {
+          "id": "zanuso",
+          "tittel": {
+            "no": "Zanuso og Borletti",
+            "da": "Zanuso og Borletti",
+            "sv": "Zanuso och Borletti",
+            "en": "Zanuso and Borletti",
+            "de": "Zanuso und Borletti"
+          },
+          "tekst": {
+            "no": "Marco Zanuso formga symaskinen 1102 for firmaet Fratelli Borletti. Den fikk Compasso d'Oro i 1956.",
+            "da": "Marco Zanuso formgav symaskinen 1102 for firmaet Fratelli Borletti. Den fik Compasso d'Oro i 1956.",
+            "sv": "Marco Zanuso formgav symaskinen 1102 för företaget Fratelli Borletti. Den fick Compasso d'Oro 1956.",
+            "en": "Marco Zanuso designed the 1102 sewing machine for the company Fratelli Borletti. It won the Compasso d'Oro in 1956.",
+            "de": "Marco Zanuso gestaltete die Nähmaschine 1102 für die Firma Fratelli Borletti. Sie erhielt 1956 den Compasso d'Oro."
+          },
+          "maskiner": {
+            "ider": [
+              "borletti-1102"
+            ]
+          },
+          "kilder": [
+            "adi-borletti-1102"
+          ]
+        },
+        {
+          "id": "kosugi",
+          "tittel": {
+            "no": "Kosugi og Janome",
+            "da": "Kosugi og Janome",
+            "sv": "Kosugi och Janome",
+            "en": "Kosugi and Janome",
+            "de": "Kosugi und Janome"
+          },
+          "tekst": {
+            "no": "Den japanske formgiveren Jiro Kosugi vant en stor designkonkurranse i 1953 med en symaskin for Janome. Den kom som modell 320 året etter. Ifølge et intervju formga han 27 symaskiner.",
+            "da": "Den japanske formgiver Jiro Kosugi vandt en stor designkonkurrence i 1953 med en symaskine for Janome. Den kom som model 320 året efter. Ifølge et interview formgav han 27 symaskiner.",
+            "sv": "Den japanska formgivaren Jiro Kosugi vann en stor designtävling 1953 med en symaskin för Janome. Den kom som modell 320 året därpå. Enligt en intervju formgav han 27 symaskiner.",
+            "en": "The Japanese designer Jiro Kosugi won a major design competition in 1953 with a sewing machine for Janome. It came out as model 320 the next year. According to an interview he designed 27 sewing machines.",
+            "de": "Der japanische Gestalter Jiro Kosugi gewann 1953 einen großen Designwettbewerb mit einer Nähmaschine für Janome. Sie erschien im Jahr darauf als Modell 320. Laut einem Interview gestaltete er 27 Nähmaschinen."
+          },
+          "kilder": [
+            "kosugi-janome"
+          ]
+        },
+        {
+          "id": "logica",
+          "tittel": {
+            "no": "Logica fra Necchi",
+            "da": "Logica fra Necchi",
+            "sv": "Logica från Necchi",
+            "en": "The Logica from Necchi",
+            "de": "Die Logica von Necchi"
+          },
+          "tekst": {
+            "no": "Giorgetto Giugiaro og designfirmaet hans ga Necchi Logica formen. Årstallet oppgis til 1981 eller 1982. Knappene sitter på en skrå flate, og armen strekker seg mot den som syr.",
+            "da": "Giorgetto Giugiaro og hans designfirma gav Necchi Logica formen. Årstallet angives til 1981 eller 1982. Knapperne sidder på en skrå flade, og armen rækker frem mod den, der syr.",
+            "sv": "Giorgetto Giugiaro och hans designföretag gav Necchi Logica dess form. Årtalet anges till 1981 eller 1982. Knapparna sitter på en lutande yta, och armen sträcker sig mot den som syr.",
+            "en": "Giorgetto Giugiaro and his design firm gave the Necchi Logica its shape. The year is given as 1981 or 1982. The controls sit on a sloping surface, and the arm reaches towards the person sewing.",
+            "de": "Giorgetto Giugiaro und seine Designfirma gaben der Necchi Logica ihre Form. Als Jahr wird 1981 oder 1982 genannt. Die Bedienung liegt auf einer schrägen Fläche, und der Arm reicht zur nähenden Person hin."
+          },
+          "kilder": [
+            "boijmans-logica-1981",
+            "italdesign-logica"
+          ]
+        }
+      ]
+    }
+  ]
+}

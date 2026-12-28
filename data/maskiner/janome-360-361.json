@@ -1,0 +1,227 @@
+{
+  "id": "janome-360-361",
+  "merke": "Janome",
+  "modell": "360 og 361",
+  "klasse": "360 og 361",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "",
+      "region": "",
+      "land": "Japan",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-360-361-manual",
+        "wikipedia-janome"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Fabrikken er ikke bekreftet. Janome holdt til i Tokyo i Japan.",
+        "da": "Fabrikken er ikke bekræftet. Janome holdt til i Tokyo i Japan.",
+        "sv": "Fabriken är inte bekräftad. Janome höll till i Tokyo i Japan.",
+        "en": "The factory is not confirmed. Janome was based in Tokyo, Japan.",
+        "de": "Das Werk ist nicht bestätigt. Janome hatte seinen Sitz in Tokio in Japan."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-historie"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og elastiske sting",
+        "da": "Ligesøm, zigzagsøm og elastiske sting",
+        "sv": "Raksöm, sicksacksöm och elastiska stygn",
+        "en": "Straight stitch, zigzag and stretch stitches",
+        "de": "Geradstich, Zickzack und elastische Stiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-360-361-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm med bord som kan tas av",
+        "da": "Friarm med aftageligt bord",
+        "sv": "Friarm med löstagbart bord",
+        "en": "Free arm with a removable table",
+        "de": "Freiarm mit abnehmbarem Tisch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-360-361-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Løst spolehus med rund spole",
+        "da": "Løst spolehus med rund spole",
+        "sv": "Löst spolhus med rund spole",
+        "en": "Removable bobbin case with a round bobbin",
+        "de": "Lose Spulenkapsel mit Rundspule"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-360-361-manual"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side vendt bort fra deg",
+        "da": "Flad side vendt væk fra dig",
+        "sv": "Platt sida vänd bort från dig",
+        "en": "Flat side facing away from you",
+        "de": "Flache Seite von dir weg"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-360-361-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot control",
+        "de": "Fußanlasser"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-360-361-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor. Hvor den sitter, er ikke bekreftet.",
+        "da": "Elektrisk motor. Hvor den sidder, er ikke bekræftet.",
+        "sv": "Elektrisk motor. Var den sitter är inte bekräftat.",
+        "en": "Electric motor. Where it sits is not confirmed.",
+        "de": "Elektromotor. Wo er sitzt, ist nicht bestätigt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "janome-360-361-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Friarmsmaskin fra Janome der fargede soner viser stingene.",
+    "da": "Friarmsmaskine fra Janome, hvor farvede zoner viser stingene.",
+    "sv": "Friarmsmaskin från Janome där färgade zoner visar stygnen.",
+    "en": "Janome free-arm machine with coloured zones for the stitches.",
+    "de": "Freiarmmaschine von Janome mit farbigen Zonen für die Stiche."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Firmaet begynte som fabrikken Pine i 1921. Navnet Janome betyr slangeøye og kommer av den runde spolen som avløste den lange skyttelen.",
+          "da": "Firmaet begyndte som fabrikken Pine i 1921. Navnet Janome betyder slangeøje og kommer af den runde spole, der afløste den lange skytte.",
+          "sv": "Företaget började som fabriken Pine 1921. Namnet Janome betyder ormöga och kommer av den runda spolen som ersatte den långa skytteln.",
+          "en": "The company began as the Pine factory in 1921. The name Janome means snake's eye and comes from the round bobbin that replaced the long shuttle.",
+          "de": "Die Firma begann 1921 als Fabrik Pine. Der Name Janome bedeutet Schlangenauge und kommt von der runden Spule, die das Langschiffchen ablöste."
+        },
+        "kilder": [
+          "wikipedia-janome"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Velgeren har fargede soner. Den blå sonen er for elastiske sting, og da stiller du stinglengden på S.S.",
+          "da": "Vælgeren har farvede zoner. Den blå zone er til elastiske sting, og så indstiller du stinglængden på S.S.",
+          "sv": "Väljaren har färgade zoner. Den blå zonen är för elastiska stygn, och då ställer du stygnlängden på S.S.",
+          "en": "The selector has coloured zones. The blue zone is for stretch stitches, and then you set the stitch length to S.S.",
+          "de": "Der Wähler hat farbige Zonen. Die blaue Zone ist für elastische Stiche, dann stellst du die Stichlänge auf S.S."
+        },
+        "kilder": [
+          "janome-360-361-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bordet kan tas av, så ermer og bukseben kan tres inn på armen.",
+          "da": "Bordet kan tages af, så ærmer og bukseben kan trækkes ind på armen.",
+          "sv": "Bordet kan tas av så att ärmar och byxben kan träs på armen.",
+          "en": "The table comes off so sleeves and trouser legs slip onto the arm.",
+          "de": "Der Tisch ist abnehmbar, so passen Ärmel und Hosenbeine auf den Arm."
+        },
+        "kilder": [
+          "janome-360-361-manual"
+        ]
+      }
+    ]
+  }
+}

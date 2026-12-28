@@ -1,0 +1,225 @@
+{
+  "id": "zuendapp-elcona",
+  "merke": "Zündapp",
+  "modell": "Elcona",
+  "klasse": "Elcona",
+  "undermerker": [
+    "Elcona 1A",
+    "Elcona 2a"
+  ],
+  "aar_fra": 1953,
+  "aar_til": null,
+  "datering_type": "introduksjon",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "München",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra omtrent 1953",
+        "da": "Fra omkring 1953",
+        "sv": "Från omkring 1953",
+        "en": "From about 1953",
+        "de": "Ab etwa 1953"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-zuendapp"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "München, Tyskland",
+        "da": "München, Tyskland",
+        "sv": "München, Tyskland",
+        "en": "München, Germany",
+        "de": "München, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-zuendapp"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "1A har rettsøm og kan bygges om til zigzagsøm",
+        "da": "1A har ligesøm og kan bygges om til zigzagsøm",
+        "sv": "1A har raksöm och kan byggas om till sicksacksöm",
+        "en": "The 1A has straight stitch and can be converted to zigzag",
+        "de": "Die 1A näht Geradstich und lässt sich auf Zickzack umrüsten"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-zuendapp"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Innebygd motor på 65 W med tannreim",
+        "da": "Indbygget motor på 65 W med tandrem",
+        "sv": "Inbyggd motor på 65 W med kuggrem",
+        "en": "Built-in 65 W motor with a toothed belt",
+        "de": "Eingebauter 65-W-Motor mit Zahnriemen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-zuendapp"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-zuendapp"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper som går to ganger rundt per sting",
+        "da": "Roterende griber, der går to gange rundt per sting",
+        "sv": "Roterande gripare som går två varv per stygn",
+        "en": "Rotary hook turning twice per stitch",
+        "de": "Umlaufender Greifer mit zwei Umdrehungen pro Stich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-zuendapp"
+      ]
+    },
+    "materiale": {
+      "tekst": {
+        "no": "Et museum har en gjennomskåret maskin som viser mekanikken",
+        "da": "Et museum har en gennemskåret maskine, der viser mekanikken",
+        "sv": "Ett museum har en genomskuren maskin som visar mekaniken",
+        "en": "A museum has a cutaway machine that shows the mechanism",
+        "de": "Ein Museum besitzt ein Schnittmodell, das die Mechanik zeigt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "museum-zuendapp-elcona"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Lett koffertmaskin med innebygd motor.",
+    "da": "Let kuffertmaskine med indbygget motor.",
+    "sv": "Lätt väskmaskin med inbyggd motor.",
+    "en": "Light portable machine with a built-in motor.",
+    "de": "Leichte Koffermaschine mit eingebautem Motor."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Elcona 1A kom omtrent i 1953 og ble laget av Zündapp i München. En eldre symaskin derfra er Zeta, fra 1948.",
+          "da": "Elcona 1A kom omkring 1953 og blev lavet af Zündapp i München. En ældre symaskine derfra er Zeta fra 1948.",
+          "sv": "Elcona 1A kom omkring 1953 och tillverkades av Zündapp i München. En äldre symaskin därifrån är Zeta, från 1948.",
+          "en": "The Elcona 1A arrived about 1953 and was made by Zündapp in Munich. An older sewing machine from there is the Zeta, from 1948.",
+          "de": "Die Elcona 1A kam etwa 1953 und wurde von Zündapp in München gebaut. Eine ältere Nähmaschine von dort ist die Zeta von 1948."
+        },
+        "kilder": [
+          "nmv-zuendapp"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Den veier bare omtrent 8 kg med innebygd motor. Transportøren kan senkes.",
+          "da": "Den vejer kun omkring 8 kg med indbygget motor. Transportøren kan sænkes.",
+          "sv": "Den väger bara omkring 8 kg med inbyggd motor. Mataren kan sänkas.",
+          "en": "It weighs only about 8 kg with its built-in motor. The feed dogs can be lowered.",
+          "de": "Sie wiegt mit eingebautem Motor nur etwa 8 kg. Der Transporteur lässt sich versenken."
+        },
+        "kilder": [
+          "nmv-zuendapp"
+        ]
+      }
+    ]
+  }
+}

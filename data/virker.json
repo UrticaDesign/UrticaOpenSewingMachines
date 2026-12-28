@@ -1,0 +1,419 @@
+{
+ "tittel": {
+  "no": "Slik virker symaskinen",
+  "da": "Sådan virker symaskinen",
+  "sv": "Så fungerar symaskinen",
+  "en": "How a sewing machine works",
+  "de": "So funktioniert die Nähmaschine"
+ },
+ "ingress": {
+  "no": "En symaskin syr med to tråder. Den ene kommer ovenfra gjennom nålen, den andre ligger på en spole under stoffet. Maskinen låser dem sammen, sting for sting.",
+  "da": "En symaskine syr med to tråde. Den ene kommer ovenfra gennem nålen, den anden ligger på en spole under stoffet. Maskinen låser dem sammen, sting for sting.",
+  "sv": "En symaskin syr med två trådar. Den ena kommer uppifrån genom nålen, den andra ligger på en spole under tyget. Maskinen låser ihop dem, stygn för stygn.",
+  "en": "A sewing machine sews with two threads. One comes from above through the needle, the other sits on a bobbin under the fabric. The machine locks them together, stitch by stitch.",
+  "de": "Eine Nähmaschine näht mit zwei Fäden. Der eine kommt von oben durch die Nadel, der andere liegt auf einer Spule unter dem Stoff. Die Maschine verschlingt sie, Stich für Stich."
+ },
+ "steg": [
+  {
+   "tittel": {
+    "no": "Nålen går ned",
+    "da": "Nålen går ned",
+    "sv": "Nålen går ner",
+    "en": "The needle goes down",
+    "de": "Die Nadel geht nach unten"
+   },
+   "tekst": {
+    "no": "Nålen stikker gjennom stoffet og tar med seg overtråden. Øyet sitter nederst, like ved spissen.",
+    "da": "Nålen stikker gennem stoffet og tager overtråden med. Øjet sidder nederst, lige ved spidsen.",
+    "sv": "Nålen sticker genom tyget och tar med sig övertråden. Ögat sitter längst ner, nära spetsen.",
+    "en": "The needle pierces the fabric and takes the upper thread with it. The eye is at the bottom, close to the point.",
+    "de": "Die Nadel sticht durch den Stoff und nimmt den Oberfaden mit. Das Öhr sitzt unten, nahe der Spitze."
+   },
+   "kilder": [
+    "pfaff-260-360-service",
+    "lex-symaskine"
+   ]
+  },
+  {
+   "tittel": {
+    "no": "Tråden lager en løkke",
+    "da": "Tråden danner en løkke",
+    "sv": "Tråden bildar en ögla",
+    "en": "The thread forms a loop",
+    "de": "Der Faden bildet eine Schlinge"
+   },
+   "tekst": {
+    "no": "Nålen begynner å gå opp igjen. Da buler tråden ut ved øyet og blir til en liten løkke.",
+    "da": "Nålen begynder at gå op igen. Så buler tråden ud ved øjet og bliver til en lille løkke.",
+    "sv": "Nålen börjar gå upp igen. Då buktar tråden ut vid ögat och blir en liten ögla.",
+    "en": "The needle starts to rise again. The thread bulges out by the eye and becomes a small loop.",
+    "de": "Die Nadel beginnt wieder zu steigen. Der Faden wölbt sich am Öhr und wird zu einer kleinen Schlinge."
+   },
+   "kilder": [
+    "pfaff-260-360-service"
+   ]
+  },
+  {
+   "tittel": {
+    "no": "Griperen fanger løkken",
+    "da": "Griberen fanger løkken",
+    "sv": "Griparen fångar öglan",
+    "en": "The hook catches the loop",
+    "de": "Der Greifer fängt die Schlinge"
+   },
+   "tekst": {
+    "no": "Spissen på griperen går inn i løkken i akkurat det øyeblikket den er åpen.",
+    "da": "Spidsen på griberen går ind i løkken i netop det øjeblik, den er åben.",
+    "sv": "Griparens spets går in i öglan precis när den är öppen.",
+    "en": "The point of the hook enters the loop at exactly the moment it is open.",
+    "de": "Die Greiferspitze fährt genau in dem Moment in die Schlinge, in dem sie offen ist."
+   },
+   "kilder": [
+    "pfaff-260-360-service",
+    "necchi-service"
+   ]
+  },
+  {
+   "tittel": {
+    "no": "Løkken føres rundt spolen",
+    "da": "Løkken føres rundt om spolen",
+    "sv": "Öglan förs runt spolen",
+    "en": "The loop passes round the bobbin",
+    "de": "Die Schlinge läuft um die Spule"
+   },
+   "tekst": {
+    "no": "Griperen gjør løkken større og fører den rundt spolehuset. Nå ligger undertråden inni løkken.",
+    "da": "Griberen gør løkken større og fører den rundt om spolekapslen. Nu ligger undertråden inde i løkken.",
+    "sv": "Griparen gör öglan större och för den runt spolkapseln. Nu ligger undertråden inne i öglan.",
+    "en": "The hook makes the loop larger and carries it round the bobbin case. The lower thread now lies inside the loop.",
+    "de": "Der Greifer weitet die Schlinge und führt sie um die Spulenkapsel. Jetzt liegt der Unterfaden in der Schlinge."
+   },
+   "kilder": [
+    "pfaff-260-360-service",
+    "necchi-service"
+   ]
+  },
+  {
+   "tittel": {
+    "no": "Stinget strammes",
+    "da": "Stinget strammes",
+    "sv": "Stygnet dras åt",
+    "en": "The stitch is pulled tight",
+    "de": "Der Stich wird festgezogen"
+   },
+   "tekst": {
+    "no": "Trådgiveren går opp og trekker tilbake tråden som er til overs. Trådene låses midt i stoffet.",
+    "da": "Trådgiveren går op og trækker den overskydende tråd tilbage. Trådene låses midt i stoffet.",
+    "sv": "Trådgivaren går upp och drar tillbaka tråden som blir över. Trådarna låses mitt i tyget.",
+    "en": "The take-up lever rises and pulls back the spare thread. The threads lock in the middle of the fabric.",
+    "de": "Der Fadenhebel geht nach oben und zieht den überschüssigen Faden zurück. Die Fäden verschlingen sich in der Mitte des Stoffs."
+   },
+   "kilder": [
+    "pfaff-260-360-service"
+   ]
+  },
+  {
+   "tittel": {
+    "no": "Stoffet flyttes",
+    "da": "Stoffet flyttes",
+    "sv": "Tyget matas fram",
+    "en": "The fabric moves on",
+    "de": "Der Stoff rückt weiter"
+   },
+   "tekst": {
+    "no": "Nålen er ute av stoffet. Transportøren skyver stoffet ett sting videre, og alt begynner på nytt.",
+    "da": "Nålen er ude af stoffet. Transportøren skubber stoffet ét sting videre, og det hele begynder forfra.",
+    "sv": "Nålen är ute ur tyget. Mataren skjuter tyget ett stygn framåt och allt börjar om.",
+    "en": "The needle is out of the fabric. The feed dog moves the fabric on by one stitch, and it all starts again.",
+    "de": "Die Nadel ist aus dem Stoff heraus. Der Transporteur schiebt den Stoff einen Stich weiter, und alles beginnt von vorn."
+   },
+   "kilder": [
+    "necchi-service",
+    "lex-symaskine",
+    "snl-symaskin"
+   ]
+  }
+ ],
+ "deler": [
+  {
+   "id": "deler",
+   "figur": "maskin",
+   "tittel": {
+    "no": "Delene du ser",
+    "da": "Delene, du ser",
+    "sv": "Delarna du ser",
+    "en": "The parts you can see",
+    "de": "Die Teile, die du siehst"
+   },
+   "avsnitt": [
+    {
+     "tekst": {
+      "no": "Alt følger samme takt. En aksel i armen driver nålen, trådgiveren, griperen og transportøren, slik at de møtes til rett tid.",
+      "da": "Alt følger samme takt. En aksel i armen driver nålen, trådgiveren, griberen og transportøren, så de mødes på rette tid.",
+      "sv": "Allt följer samma takt. En axel i armen driver nålen, trådgivaren, griparen och mataren, så att de möts i rätt tid.",
+      "en": "Everything keeps the same time. A shaft in the arm drives the needle, take-up lever, hook and feed dog, so that they meet at the right moment.",
+      "de": "Alles läuft im selben Takt. Eine Welle im Arm treibt Nadel, Fadenhebel, Greifer und Transporteur an, damit sie sich im richtigen Moment treffen."
+     },
+     "kilder": [
+      "pfaff-260-360-service"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spenning",
+   "figur": "spenning",
+   "tittel": {
+    "no": "Trådspenning",
+    "da": "Trådspænding",
+    "sv": "Trådspänning",
+    "en": "Thread tension",
+    "de": "Fadenspannung"
+   },
+   "avsnitt": [
+    {
+     "tekst": {
+      "no": "Begge trådene bremses litt, så stinget blir fast. Overtråden går mellom små skiver på maskinen. Undertråden går under en fjær på spolehuset. Når de er i balanse, møtes trådene midt i stoffet, og sømmen er lik på begge sider.",
+      "da": "Begge tråde bremses lidt, så stinget bliver fast. Overtråden går mellem små skiver på maskinen. Undertråden går under en fjeder på spolekapslen. Når de er i balance, mødes trådene midt i stoffet, og sømmen er ens på begge sider.",
+      "sv": "Båda trådarna bromsas lite så att stygnet blir fast. Övertråden går mellan små skivor på maskinen. Undertråden går under en fjäder på spolkapseln. När de är i balans möts trådarna mitt i tyget och sömmen ser likadan ut på båda sidor.",
+      "en": "Both threads are held back slightly to make the stitch firm. The upper thread runs between small discs on the machine. The lower thread runs under a spring on the bobbin case. When they are balanced, the threads meet in the middle of the fabric and the seam looks the same on both sides.",
+      "de": "Beide Fäden werden leicht gebremst, damit der Stich fest wird. Der Oberfaden läuft zwischen kleinen Scheiben an der Maschine. Der Unterfaden läuft unter einer Feder an der Spulenkapsel. Sind sie im Gleichgewicht, treffen sich die Fäden in der Mitte des Stoffs, und die Naht sieht auf beiden Seiten gleich aus."
+     },
+     "kilder": [
+      "pfaff-260-360-service",
+      "singer-15-88-manual"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mating",
+   "figur": "mating",
+   "tittel": {
+    "no": "Trykkfot og transportør",
+    "da": "Trykfod og transportør",
+    "sv": "Pressarfot och matare",
+    "en": "Presser foot and feed dog",
+    "de": "Nähfuß und Transporteur"
+   },
+   "avsnitt": [
+    {
+     "tekst": {
+      "no": "Trykkfoten holder stoffet ned mot tennene på transportøren. Tennene går opp, skyver stoffet bakover, går ned og kommer tilbake. De skyver bare når nålen er ute av stoffet.",
+      "da": "Trykfoden holder stoffet ned mod tænderne på transportøren. Tænderne går op, skubber stoffet bagud, går ned og kommer tilbage. De skubber kun, når nålen er ude af stoffet.",
+      "sv": "Pressarfoten håller ner tyget mot matarens tänder. Tänderna går upp, skjuter tyget bakåt, går ner och kommer tillbaka. De skjuter bara när nålen är ute ur tyget.",
+      "en": "The presser foot holds the fabric down on the teeth of the feed dog. The teeth rise, push the fabric back, drop and return. They only push when the needle is out of the fabric.",
+      "de": "Der Nähfuß drückt den Stoff auf die Zähne des Transporteurs. Die Zähne heben sich, schieben den Stoff nach hinten, senken sich und kehren zurück. Sie schieben nur, wenn die Nadel nicht im Stoff steckt."
+     },
+     "kilder": [
+      "necchi-service"
+     ]
+    },
+    {
+     "tekst": {
+      "no": "Jo lenger transportøren skyver, desto lengre blir stinget. Det er dette du stiller inn med stinglengden. Mange maskiner kan også sy bakover, for å feste sømmen.",
+      "da": "Jo længere transportøren skubber, desto længere bliver stinget. Det er det, du indstiller med stinglængden. Mange maskiner kan også sy baglæns for at hæfte sømmen.",
+      "sv": "Ju längre mataren skjuter, desto längre blir stygnet. Det är det du ställer in med stygnlängden. Många maskiner kan också sy bakåt för att fästa sömmen.",
+      "en": "The further the feed dog pushes, the longer the stitch. This is what you set with the stitch length. Many machines can also sew backwards, to secure the seam.",
+      "de": "Je weiter der Transporteur schiebt, desto länger wird der Stich. Das stellst du mit der Stichlänge ein. Viele Maschinen können auch rückwärts nähen, um die Naht zu sichern."
+     },
+     "kilder": [
+      "pfaff-260-360-service",
+      "snl-symaskin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gripere",
+   "figur": "gripere",
+   "tittel": {
+    "no": "Skyttel eller griper",
+    "da": "Skyttel eller griber",
+    "sv": "Skyttel eller gripare",
+    "en": "Shuttle or hook",
+    "de": "Schiffchen oder Greifer"
+   },
+   "avsnitt": [
+    {
+     "tekst": {
+      "no": "Alle fører den ene tråden gjennom løkken i den andre, men på ulike måter. De eldste maskinene hadde en skyttel formet som en liten båt. Senere kom runde skytler som svinger, og til slutt gripere som går helt rundt.",
+      "da": "Alle fører den ene tråd gennem løkken i den anden, men på forskellige måder. De ældste maskiner havde en skyttel formet som en lille båd. Senere kom runde skytler, der svinger, og til sidst gribere, der går helt rundt.",
+      "sv": "Alla för den ena tråden genom öglan i den andra, men på olika sätt. De äldsta maskinerna hade en skyttel formad som en liten båt. Senare kom runda skyttlar som svänger och till sist gripare som går hela varvet runt.",
+      "en": "They all pass one thread through the loop of the other, but in different ways. The earliest machines had a shuttle shaped like a small boat. Later came round shuttles that swing, and finally hooks that turn all the way round.",
+      "de": "Alle führen den einen Faden durch die Schlinge des anderen, aber auf verschiedene Weise. Die ältesten Maschinen hatten ein Schiffchen in Form eines kleinen Boots. Später kamen runde Schiffchen, die schwingen, und schließlich Greifer, die ganz umlaufen."
+     },
+     "kilder": [
+      "snl-symaskin",
+      "lex-symaskine"
+     ]
+    }
+   ],
+   "typer": [
+    {
+     "id": "lang",
+     "treff": "langskyttel",
+     "tittel": {
+      "no": "Langskyttel",
+      "da": "Langskyttel",
+      "sv": "Långskyttel",
+      "en": "Long shuttle",
+      "de": "Langschiffchen"
+     },
+     "tekst": {
+      "no": "Skyttelen går rett fram og tilbake.",
+      "da": "Skyttelen går lige frem og tilbage.",
+      "sv": "Skytteln går rakt fram och tillbaka.",
+      "en": "The shuttle runs straight back and forth.",
+      "de": "Das Schiffchen läuft gerade hin und her."
+     },
+     "kilder": [
+      "snl-symaskin",
+      "lex-symaskine"
+     ]
+    },
+    {
+     "id": "sving",
+     "treff": "svingskyttel",
+     "tittel": {
+      "no": "Svingskyttel",
+      "da": "Svingskyttel",
+      "sv": "Svängskyttel",
+      "en": "Vibrating shuttle",
+      "de": "Schwingschiffchen"
+     },
+     "tekst": {
+      "no": "En lang skyttel som svinger i en bue.",
+      "da": "En lang skyttel, der svinger i en bue.",
+      "sv": "En lång skyttel som svänger i en båge.",
+      "en": "A long shuttle that swings in an arc.",
+      "de": "Ein langes Schiffchen, das in einem Bogen schwingt."
+     },
+     "kilder": [
+      "wikipedia-singer-27"
+     ]
+    },
+    {
+     "id": "osc",
+     "treff": "oscillerende|sentralspole|CB",
+     "tittel": {
+      "no": "Pendlende griper",
+      "da": "Pendlende griber",
+      "sv": "Pendlande gripare",
+      "en": "Oscillating hook",
+      "de": "Schwinggreifer"
+     },
+     "tekst": {
+      "no": "Rund. Den svinger et stykke rundt og så tilbake. Kalles også sentralspole eller CB.",
+      "da": "Rund. Den svinger et stykke rundt og så tilbage. Kaldes også centralspole eller CB.",
+      "sv": "Rund. Den svänger en bit runt och sedan tillbaka. Kallas även centralspole eller CB.",
+      "en": "Round. It swings part of the way round and then back. Also called central bobbin or CB.",
+      "de": "Rund. Er schwingt ein Stück herum und wieder zurück. Auch Zentralspule oder CB genannt."
+     },
+     "kilder": [
+      "necchi-service",
+      "pfaff-260-360-service"
+     ]
+    },
+    {
+     "id": "rot",
+     "treff": "roterende",
+     "tittel": {
+      "no": "Roterende griper",
+      "da": "Roterende griber",
+      "sv": "Roterande gripare",
+      "en": "Rotary hook",
+      "de": "Umlaufgreifer"
+     },
+     "tekst": {
+      "no": "Går rundt hele tiden, samme vei.",
+      "da": "Går rundt hele tiden, samme vej.",
+      "sv": "Går runt hela tiden, åt samma håll.",
+      "en": "Turns all the time, in the same direction.",
+      "de": "Dreht sich ständig in dieselbe Richtung."
+     },
+     "kilder": [
+      "pfaff-260-360-service"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stingtyper",
+   "figur": "sting",
+   "tittel": {
+    "no": "Rettsøm, zigzagsøm og kjedesting",
+    "da": "Ligesøm, zigzagsøm og kædesting",
+    "sv": "Raksöm, sicksacksöm och kedjestygn",
+    "en": "Straight stitch, zigzag and chain stitch",
+    "de": "Geradstich, Zickzack und Kettenstich"
+   },
+   "avsnitt": [
+    {
+     "tekst": {
+      "no": "I rettsøm går nålen bare opp og ned. I zigzagsøm svinger den også fra side til side. Stingbredden bestemmer hvor langt. Automatiske maskiner kan styre svingen med en mønsterskive, og da blir det pyntesømmer.",
+      "da": "I ligesøm går nålen kun op og ned. I zigzagsøm svinger den også fra side til side. Stingbredden bestemmer hvor langt. Automatiske maskiner kan styre svinget med en mønsterskive, og så bliver det til pyntesømme.",
+      "sv": "I raksöm går nålen bara upp och ner. I sicksacksöm svänger den också från sida till sida. Stygnbredden bestämmer hur långt. Automatiska maskiner kan styra svängen med en mönsterskiva, och då blir det dekorsömmar.",
+      "en": "In a straight stitch the needle only moves up and down. In a zigzag it also swings from side to side. The stitch width decides how far. Automatic machines can control the swing with a pattern cam, which gives decorative stitches.",
+      "de": "Beim Geradstich geht die Nadel nur auf und ab. Beim Zickzack schwingt sie auch zur Seite. Die Stichbreite bestimmt, wie weit. Automatikmaschinen können die Bewegung mit einer Musterscheibe steuern, so entstehen Zierstiche."
+     },
+     "kilder": [
+      "pfaff-260-360-service"
+     ]
+    },
+    {
+     "tekst": {
+      "no": "Noen maskiner syr kjedesting med bare én tråd. Da har de ingen spole. Willcox & Gibbs er et kjent eksempel.",
+      "da": "Nogle maskiner syr kædesting med kun én tråd. Så har de ingen spole. Willcox & Gibbs er et kendt eksempel.",
+      "sv": "En del maskiner syr kedjestygn med bara en tråd. Då har de ingen spole. Willcox & Gibbs är ett känt exempel.",
+      "en": "Some machines sew a chain stitch with a single thread and have no bobbin. Willcox & Gibbs is a well-known example.",
+      "de": "Manche Maschinen nähen Kettenstiche mit nur einem Faden. Sie haben keine Spule. Willcox & Gibbs ist ein bekanntes Beispiel."
+     },
+     "kilder": [
+      "wikipedia-gibbs",
+      "ssi-willcox"
+     ]
+    },
+    {
+     "tekst": {
+      "no": "Et kjedesting kan rakes opp. Et låsesting må klippes.",
+      "da": "Et kædesting kan trævles op. Et låsesting skal klippes.",
+      "sv": "Ett kedjestygn kan repas upp. Ett låsstygn måste klippas.",
+      "en": "A chain stitch can be unravelled. A lockstitch has to be cut.",
+      "de": "Ein Kettenstich lässt sich aufziehen. Ein Steppstich muss aufgeschnitten werden."
+     },
+     "kilder": [
+      "ismacs-sting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drift",
+   "figur": "drift",
+   "tittel": {
+    "no": "Hva som driver maskinen",
+    "da": "Hvad der driver maskinen",
+    "sv": "Vad som driver maskinen",
+    "en": "What drives the machine",
+    "de": "Was die Maschine antreibt"
+   },
+   "avsnitt": [
+    {
+     "tekst": {
+      "no": "Noe må få håndhjulet til å gå rundt. På en tråkkemaskin driver føttene et stort hjul, og en reim fører kraften opp til maskinen. En håndsveiv sitter rett på maskinen. En motor gjør samme jobb. Inni er prinsippet det samme.",
+      "da": "Noget skal få håndhjulet til at dreje rundt. På en trædemaskine driver fødderne et stort hjul, og en rem fører kraften op til maskinen. Et håndsving sidder direkte på maskinen. En motor gør samme arbejde. Indeni er princippet det samme.",
+      "sv": "Något måste få handhjulet att gå runt. På en trampmaskin driver fötterna ett stort hjul, och en rem för kraften upp till maskinen. En handvev sitter direkt på maskinen. En motor gör samma jobb. Inuti är principen densamma.",
+      "en": "Something has to turn the handwheel. On a treadle machine the feet drive a large wheel, and a belt carries the power up to the machine. A hand crank sits on the machine itself. A motor does the same job. Inside, the principle is the same.",
+      "de": "Etwas muss das Handrad drehen. Bei einer Tretmaschine treiben die Füße ein großes Rad an, und ein Riemen bringt die Kraft nach oben zur Maschine. Eine Handkurbel sitzt direkt an der Maschine. Ein Motor macht dieselbe Arbeit. Im Inneren ist das Prinzip dasselbe."
+     },
+     "kilder": [
+      "wikipedia-singer-27",
+      "singer-27-4-manual",
+      "lex-symaskine"
+     ]
+    }
+   ]
+  }
+ ]
+}

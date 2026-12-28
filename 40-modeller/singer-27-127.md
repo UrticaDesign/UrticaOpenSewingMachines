@@ -29,9 +29,9 @@ sources:
     tittel: "Singer 27-4, bruksanvisning"
     url: "https://archive.org/details/instructions-for-use-of-27-4"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Tråkkemaskin med svingskyttel. Nål 15x1. Remmen skal være så stram at den ikke glir, men ikke strammere. Du kan koble fra remmen og korte den i enden."
@@ -40,9 +40,9 @@ sources:
     tittel: "Singer 127-3 og 128-3, bruksanvisning"
     url: "https://archive.org/details/manualsbase-id-577679"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Svingskyttel som løftes ut med en utløser. Nål 15x1 med flat side mot høyre. Viser tråkking, stramming av rem, remskifter, og hvor maskin og stativ skal ha olje."
@@ -51,9 +51,9 @@ sources:
     tittel: "Singer Model 27 and 127"
     url: "https://en.wikipedia.org/wiki/Singer_Model_27_and_127"
     ressurstype: "database"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "aapen_lisens"
     hva_kilden_skrev: "Model 27 omtrent 1891–1913, 127 omtrent 1910–1940-årene, 28 omtrent 1890–1918 og 128 omtrent 1910–1962. Fabrikker i Skottland, Canada og USA. Robert Whitehill konstruerte mekanismen. Én omdreining på håndsveiven gir tre sting. 28 og 128 er i trekvart størrelse."
@@ -70,6 +70,18 @@ Vanlig Singer med svingskyttel, ofte i tråkkebord.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Mekanismen ble konstruert av Robert Whitehill og kom i 1880-årene. Maskinene ble produsert på Singers fabrikker i Skottland, Canada og USA. 27 fikk en etterfølger i 127 rundt 1910. (448)
+
+
+## Dette er spesielt
+
+Skyttelen er formet som en liten båt og svinger fram og tilbake under stoffet. (448)
+
+127 har en knapp som løfter skyttelen ut, og feste for motor. 27 har ingen av delene. (448)
+
 
 ## Opplysninger
 

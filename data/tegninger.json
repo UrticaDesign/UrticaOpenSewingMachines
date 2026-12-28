@@ -1,5 +1,175 @@
 {
   "modeller": {
+    "adler-30": {
+      "navn": "30",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/adler-30-de-en-fr-es"
+      ],
+      "farge": [
+        "https://leatherworker.net/forum/topic/69330-adler-30-1"
+      ],
+      "merknad": {
+        "no": "De eldste var svarte. Senere kom grønne og grå.",
+        "en": "The oldest were black. Green and grey came later.",
+        "da": "De ældste var sorte. Senere kom grønne og grå.",
+        "sv": "De äldsta var svarta. Senare kom gröna och grå.",
+        "de": "Die ältesten waren schwarz. Später kamen grüne und graue."
+      }
+    },
+    "alfa-40": {
+      "navn": "40",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/ManualAlfaModelo40"
+      ],
+      "farge": [
+        "https://archive.org/details/ManualAlfaModelo40"
+      ],
+      "merknad": {
+        "no": "Svart er lest av et mørkt bilde uten farger.",
+        "en": "Black is read from a dark picture without colour.",
+        "da": "Sort er aflæst af et mørkt billede uden farver.",
+        "sv": "Svart är avläst från en mörk bild utan färg.",
+        "de": "Schwarz ist aus einem dunklen Bild ohne Farben abgelesen."
+      }
+    },
+    "alfa-44": {
+      "navn": "44",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/15-class-alfa-44-manual-donated-by-lesley-anne-baxendale"
+      ],
+      "farge": [
+        "https://archive.org/details/15-class-alfa-44-manual-donated-by-lesley-anne-baxendale"
+      ],
+      "merknad": {
+        "no": "Viser en blågrønn 44 på trebunn. Andre farger kan finnes.",
+        "en": "Shows a blue-green 44 on a wooden base. Other colours may exist.",
+        "da": "Viser en blågrøn 44 på træbund. Andre farver kan findes.",
+        "sv": "Visar en blågrön 44 på träbotten. Andra färger kan finnas.",
+        "de": "Zeigt eine blaugrüne 44 auf Holzsockel. Andere Farben sind möglich."
+      }
+    },
+    "anker-phoenix-gloria": {
+      "navn": "Gloria",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/anker-phoenix-gloria-a-zz-user-manual-de"
+      ],
+      "farge": [
+        "https://www.kleinanzeigen.de/s-n%C3%A4hmaschine-phoenix-gloria/k0"
+      ],
+      "merknad": {
+        "no": "Formen er tegnet etter en liten omrisstegning, så detaljene er omtrentlige.",
+        "en": "The shape is drawn from a small outline, so the details are approximate.",
+        "da": "Formen er tegnet efter en lille omridstegning, så detaljerne er omtrentlige.",
+        "sv": "Formen är tecknad efter en liten konturbild, så detaljerna är ungefärliga.",
+        "de": "Die Form folgt einer kleinen Umrisszeichnung, Einzelheiten sind also ungefähr."
+      }
+    },
+    "anker-rz": {
+      "navn": "RZ",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/anker-rz",
+        "https://archive.org/details/anker-rz-user-manual-de"
+      ],
+      "farge": [
+        "https://archive.org/details/anker-rz"
+      ],
+      "merknad": {
+        "no": "Viser en svart RZ. Den fantes også i mintgrønt.",
+        "en": "Shows a black RZ. It also came in mint green.",
+        "da": "Viser en sort RZ. Den fandtes også i mintgrøn.",
+        "sv": "Visar en svart RZ. Den fanns också i mintgrönt.",
+        "de": "Zeigt eine schwarze RZ. Es gab sie auch in Mintgrün."
+      }
+    },
+    "bernina-105": {
+      "navn": "105",
+      "farge_kjent": true,
+      "form": [
+        "https://commons.wikimedia.org/wiki/File:105_sw_ori.jpg"
+      ],
+      "farge": [
+        "https://commons.wikimedia.org/wiki/File:105_sw_ori.jpg"
+      ],
+      "merknad": {
+        "no": "Svart er lest av et mørkt bilde uten farger.",
+        "en": "Black is read from a dark picture without colour.",
+        "da": "Sort er aflæst af et mørkt billede uden farver.",
+        "sv": "Svart är avläst från en mörk bild utan färg.",
+        "de": "Schwarz ist aus einem dunklen Bild ohne Farben abgelesen."
+      }
+    },
+    "bernina-530": {
+      "navn": "530",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/manualsbase-id-47316"
+      ],
+      "farge": [
+        "https://www.etsy.com/ca/listing/1580179542/bernina-530-2-record-automatic-zig-zag"
+      ],
+      "merknad": {
+        "no": "Viser en hvit 530-2. Hvor mørk toppen var, er lest av et bilde uten farger.",
+        "en": "Shows a white 530-2. How dark the top was is read from a picture without colour.",
+        "da": "Viser en hvid 530-2. Hvor mørk toppen var, er aflæst af et billede uden farver.",
+        "sv": "Visar en vit 530-2. Hur mörk toppen var är avläst från en bild utan färg.",
+        "de": "Zeigt eine weiße 530-2. Wie dunkel das Oberteil war, ist aus einem Bild ohne Farben abgelesen."
+      }
+    },
+    "bernina-532": {
+      "navn": "532",
+      "farge_kjent": false,
+      "form": [
+        "https://archive.org/details/manualsbase-id-47316"
+      ],
+      "farge": [],
+      "merknad": {
+        "no": "Formen er tegnet etter søstermodellen 530, uten velgeren på toppen.",
+        "en": "The shape is drawn from the sister model 530, without the selector on top.",
+        "da": "Formen er tegnet efter søstermodellen 530, uden vælgeren på toppen.",
+        "sv": "Formen är tecknad efter systermodellen 530, utan väljaren på toppen.",
+        "de": "Die Form folgt dem Schwestermodell 530, ohne den Wähler oben."
+      }
+    },
+    "bernina-record-730": {
+      "navn": "730",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/bernina-record-730-archive"
+      ],
+      "farge": [
+        "https://tightacres.blogspot.com/2015/12/bernina-730-record.html"
+      ]
+    },
+    "borletti-1102": {
+      "navn": "1102",
+      "farge_kjent": true,
+      "form": [
+        "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_%28Milano%2C_1956%29_-_BEIC_6365639.jpg"
+      ],
+      "farge": [
+        "https://sewingmachinesandsewforth.blogspot.com/2017/01/borletti-1102.html"
+      ],
+      "merknad": {
+        "no": "Viser en grå 1102 med hvit topp. Andre farger kan finnes.",
+        "en": "Shows a grey 1102 with a white top. Other colours may exist.",
+        "da": "Viser en grå 1102 med hvid top. Andre farver kan findes.",
+        "sv": "Visar en grå 1102 med vit topp. Andra färger kan finnas.",
+        "de": "Zeigt eine graue 1102 mit weißem Oberteil. Es kann andere Farben geben."
+      }
+    },
+    "brother-opus-141": {
+      "navn": "141",
+      "farge_kjent": false,
+      "form": [
+        "https://archive.org/details/brother-opus-141"
+      ],
+      "farge": []
+    },
     "elna-1-grasshopper": {
       "navn": "Elna 1",
       "farge_kjent": true,
@@ -10,20 +180,72 @@
         "https://ismacs.net/elna/elna_1_the_grasshopper.html"
       ]
     },
-    "elna-supermatic": {
-      "navn": "Supermatic",
+    "elna-automatic": {
+      "navn": "ST",
       "farge_kjent": true,
       "form": [
-        "https://archive.org/details/elna-supermatic-archive"
+        "https://archive.org/details/elna-sp-st-su-user-manual-higher-quality"
       ],
       "farge": [
-        "https://ismacs.net/elna/supermatic.html"
+        "https://ismacs.net/elna/ss.html"
       ],
       "merknad": {
-        "no": "Viser den eldste fargen, mørkegrønn. Senere kom lysere grønn, beige og grå.",
-        "en": "Shows the earliest colour, dark green. Lighter green, beige and grey came later.",
-        "da": "Viser den ældste farve, mørkegrøn. Senere kom lysere grøn, beige og grå.",
-        "sv": "Visar den äldsta färgen, mörkgrön. Senare kom ljusare grönt, beige och grått."
+        "no": "Viser fargene fra 1964, elfenben med lysegrønn topp. Eldre maskiner var beige og brune eller grå.",
+        "en": "Shows the colours from 1964, ivory with a light green top. Older machines were beige and brown, or grey.",
+        "da": "Viser farverne fra 1964, elfenben med lysegrøn top. Ældre maskiner var beige og brune eller grå.",
+        "sv": "Visar färgerna från 1964, elfenben med ljusgrön topp. Äldre maskiner var beige och bruna eller grå.",
+        "de": "Zeigt die Farben von 1964, Elfenbein mit hellgrünem Oberteil. Ältere Maschinen waren beige und braun oder grau."
+      }
+    },
+    "elna-lotus": {
+      "navn": "Lotus",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/manualzz-id-857602"
+      ],
+      "farge": [
+        "https://ismacs.net/elna/ss.html"
+      ],
+      "merknad": {
+        "no": "Viser den lysegrå Lotus SP. Andre utgaver kan ha andre farger.",
+        "en": "Shows the light grey Lotus SP. Other versions may have other colours.",
+        "da": "Viser den lysegrå Lotus SP. Andre udgaver kan have andre farver.",
+        "sv": "Visar den ljusgrå Lotus SP. Andra utföranden kan ha andra färger.",
+        "de": "Zeigt die hellgraue Lotus SP. Andere Ausführungen können andere Farben haben."
+      }
+    },
+    "elna-rettsom": {
+      "navn": "EC",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/elna-plana-special-11-13-21-23-31-33-manual"
+      ],
+      "farge": [
+        "https://ismacs.net/elna/ss.html"
+      ],
+      "merknad": {
+        "no": "Viser fargene fra 1964, elfenben med grå topp. Eldre maskiner var beige eller grå.",
+        "en": "Shows the colours from 1964, ivory with a grey top. Older machines were beige or grey.",
+        "da": "Viser farverne fra 1964, elfenben med grå top. Ældre maskiner var beige eller grå.",
+        "sv": "Visar färgerna från 1964, elfenben med grå topp. Äldre maskiner var beige eller grå.",
+        "de": "Zeigt die Farben von 1964, Elfenbein mit grauem Oberteil. Ältere Maschinen waren beige oder grau."
+      }
+    },
+    "elna-special": {
+      "navn": "SP",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/elna-sp-st-su-user-manual-higher-quality"
+      ],
+      "farge": [
+        "https://ismacs.net/elna/ss.html"
+      ],
+      "merknad": {
+        "no": "Viser den rosa toppen fra 1970. Før det var toppen grå.",
+        "en": "Shows the pink top from 1970. Before that the top was grey.",
+        "da": "Viser den lyserøde top fra 1970. Før det var toppen grå.",
+        "sv": "Visar den rosa toppen från 1970. Före det var toppen grå.",
+        "de": "Zeigt das rosa Oberteil von 1970. Davor war es grau."
       }
     },
     "elna-star": {
@@ -39,7 +261,60 @@
         "no": "Viser lysegrønn topp, som på Star 41 og 43. Andre modeller i serien har andre farger på toppen.",
         "en": "Shows the light green top of Star 41 and 43. Other models in the series have other top colours.",
         "da": "Viser lysegrøn top, som på Star 41 og 43. Andre modeller i serien har andre farver på toppen.",
-        "sv": "Visar ljusgrön topp, som på Star 41 och 43. Andra modeller i serien har andra färger på toppen."
+        "sv": "Visar ljusgrön topp, som på Star 41 och 43. Andra modeller i serien har andra färger på toppen.",
+        "de": "Zeigt ein hellgrünes Oberteil wie bei Star 41 und 43. Andere Modelle der Serie haben andere Farben oben."
+      }
+    },
+    "elna-supermatic": {
+      "navn": "Supermatic",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/elna-supermatic-archive"
+      ],
+      "farge": [
+        "https://ismacs.net/elna/supermatic.html"
+      ],
+      "merknad": {
+        "no": "Viser den eldste fargen, mørkegrønn. Senere kom lysere grønn, beige og grå.",
+        "en": "Shows the earliest colour, dark green. Lighter green, beige and grey came later.",
+        "da": "Viser den ældste farve, mørkegrøn. Senere kom lysere grøn, beige og grå.",
+        "sv": "Visar den äldsta färgen, mörkgrön. Senare kom ljusare grönt, beige och grått.",
+        "de": "Zeigt die älteste Farbe, Dunkelgrün. Später kamen helleres Grün, Beige und Grau."
+      }
+    },
+    "elna-zig-zag": {
+      "navn": "ZZ",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/elna-plana-special-11-13-21-23-31-33-manual"
+      ],
+      "farge": [
+        "https://ismacs.net/elna/ss.html"
+      ],
+      "merknad": {
+        "no": "Viser fargene fra 1964, elfenben med grå topp. Eldre maskiner var lysegrønne, beige eller grå.",
+        "en": "Shows the colours from 1964, ivory with a grey top. Older machines were light green, beige or grey.",
+        "da": "Viser farverne fra 1964, elfenben med grå top. Ældre maskiner var lysegrønne, beige eller grå.",
+        "sv": "Visar färgerna från 1964, elfenben med grå topp. Äldre maskiner var ljusgröna, beige eller grå.",
+        "de": "Zeigt die Farben von 1964, Elfenbein mit grauem Oberteil. Ältere Maschinen waren hellgrün, beige oder grau."
+      }
+    },
+    "gritzner-gu": {
+      "navn": "GU",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/gritzner_gu-zauber-automatic_bedienungsanleitung_GUT"
+      ],
+      "farge": [
+        "https://nahtzugabe.blogspot.com/2013/11/neu-im-maschinenraum-die-gritzner-vz.html",
+        "http://www.hobbyschneiderin24.net/portal/archive/index.php/t-157398.html"
+      ],
+      "merknad": {
+        "no": "Viser den vanlige grønne utgaven. Den senere GU L var rosa.",
+        "en": "Shows the usual green version. The later GU L was pink.",
+        "da": "Viser den almindelige grønne udgave. Den senere GU L var lyserød.",
+        "sv": "Visar det vanliga gröna utförandet. Den senare GU L var rosa.",
+        "de": "Zeigt die übliche grüne Ausführung. Die spätere GU L war rosa."
       }
     },
     "husqvarna-10-vs": {
@@ -51,6 +326,14 @@
       "farge": [
         "http://www.heltborgfoto.dk/husqvarna_modeller.htm"
       ]
+    },
+    "husqvarna-1310-4310": {
+      "navn": "1310",
+      "farge_kjent": false,
+      "form": [
+        "https://archive.org/details/husquarna-1310-3310-4310-en"
+      ],
+      "farge": []
     },
     "husqvarna-19e": {
       "navn": "19E",
@@ -64,26 +347,20 @@
     },
     "husqvarna-20": {
       "navn": "20",
-      "farge_kjent": false,
+      "farge_kjent": true,
       "form": [
         "https://archive.org/details/husqvarna-20-zig-zag-user-manual-en"
       ],
-      "farge": []
-    },
-    "husqvarna-automatic-21": {
-      "navn": "21",
-      "farge_kjent": true,
-      "form": [
-        "https://archive.org/details/husqvarna21aautomaticmanual"
-      ],
       "farge": [
-        "http://www.heltborgfoto.dk/husqvarna_modeller.htm"
+        "https://www.etsy.com/listing/1729280114/antique-husqvarna-zig-zag-sewing-machine",
+        "http://zooivlooi.blogspot.com/2011/10/lean-green-sewing-machine.html"
       ],
       "merknad": {
-        "no": "21E fantes også i sølvgrått og grønt.",
-        "en": "The 21E also came in silver grey and green.",
-        "da": "21E fandtes også i sølvgrå og grøn.",
-        "sv": "21E fanns även i silvergrått och grönt."
+        "no": "Grønnfargen er hentet fra andre Husqvarna Zig-Zag fra samme tid.",
+        "en": "The green is taken from other Husqvarna Zig-Zag machines of the same period.",
+        "da": "Den grønne farve er hentet fra andre Husqvarna Zig-Zag fra samme tid.",
+        "sv": "Den gröna färgen är hämtad från andra Husqvarna Zig-Zag från samma tid.",
+        "de": "Das Grün stammt von anderen Husqvarna Zig-Zag derselben Zeit."
       }
     },
     "husqvarna-2000": {
@@ -99,7 +376,8 @@
         "no": "Viser den gullfargede utgaven Colormatic. Den vanlige 2000 var grønn.",
         "en": "Shows the gold Colormatic version. The ordinary 2000 was green.",
         "da": "Viser den guldfarvede udgave Colormatic. Den almindelige 2000 var grøn.",
-        "sv": "Visar den guldfärgade utgåvan Colormatic. Den vanliga 2000 var grön."
+        "sv": "Visar den guldfärgade utgåvan Colormatic. Den vanliga 2000 var grön.",
+        "de": "Zeigt die goldfarbene Ausführung Colormatic. Die normale 2000 war grün."
       }
     },
     "husqvarna-33": {
@@ -125,7 +403,25 @@
         "no": "Fordelingen av grått og svart er omtrentlig.",
         "en": "How the grey and black are divided is approximate.",
         "da": "Fordelingen af gråt og sort er omtrentlig.",
-        "sv": "Fördelningen av grått och svart är ungefärlig."
+        "sv": "Fördelningen av grått och svart är ungefärlig.",
+        "de": "Die Verteilung von Grau und Schwarz ist ungefähr."
+      }
+    },
+    "husqvarna-automatic-21": {
+      "navn": "21",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/husqvarna21aautomaticmanual"
+      ],
+      "farge": [
+        "http://www.heltborgfoto.dk/husqvarna_modeller.htm"
+      ],
+      "merknad": {
+        "no": "21E fantes også i sølvgrått og grønt.",
+        "en": "The 21E also came in silver grey and green.",
+        "da": "21E fandtes også i sølvgrå og grøn.",
+        "sv": "21E fanns även i silvergrått och grönt.",
+        "de": "Die 21E gab es auch in Silbergrau und Grün."
       }
     },
     "husqvarna-combina-ii": {
@@ -138,78 +434,47 @@
         "http://www.heltborgfoto.dk/husqvarna_modeller.htm"
       ]
     },
-    "singer-201k": {
-      "navn": "201K",
-      "farge_kjent": true,
+    "janome-360-361": {
+      "navn": "360",
+      "farge_kjent": false,
       "form": [
-        "https://archive.org/details/singer-201-k-en"
+        "https://archive.org/details/janome-360-361-instruction-book"
       ],
-      "farge": [
-        "https://singersewinginfo.co.uk/201"
-      ],
+      "farge": [],
       "merknad": {
-        "no": "Viser den nyere utgaven i aluminium, i svart. Den fantes også i brunt og beige, og de eldre i støpejern har en annen form.",
-        "en": "Shows the later aluminium version, in black. It also came in brown and beige, and the older cast-iron ones have a different shape.",
-        "da": "Viser den nyere udgave i aluminium, i sort. Den fandtes også i brun og beige, og de ældre i støbejern har en anden form.",
-        "sv": "Visar den nyare utgåvan i aluminium, i svart. Den fanns även i brunt och beige, och de äldre i gjutjärn har en annan form."
+        "no": "Viser 360 med friarm. 361 er tegnet med flat plate i bruksanvisningen.",
+        "en": "Shows the 360 with a free arm. The manual draws the 361 with a flat bed.",
+        "da": "Viser 360 med friarm. 361 er tegnet med flad plade i brugsanvisningen.",
+        "sv": "Visar 360 med friarm. 361 är tecknad med plan bädd i bruksanvisningen.",
+        "de": "Zeigt die 360 mit Freiarm. Die 361 ist in der Anleitung mit Flachbett gezeichnet."
       }
     },
-    "singer-15-88-89": {
-      "navn": "15",
+    "janome-525": {
+      "navn": "525",
       "farge_kjent": true,
       "form": [
-        "https://archive.org/details/singer-15-91-high-resolution"
+        "https://archive.org/details/janome-new-home-deluxe-sewing-machine-model-525-1975-uk"
       ],
       "farge": [
-        "https://singersewinginfo.co.uk/15"
-      ],
-      "merknad": {
-        "no": "Formen er tegnet etter søstermodellen 15-91. Svart er lest av et mørkt bilde uten farger.",
-        "en": "The shape is drawn from the sister model 15-91. Black is read from a dark picture without colour.",
-        "da": "Formen er tegnet efter søstermodellen 15-91. Sort er aflæst af et mørkt billede uden farver.",
-        "sv": "Formen är ritad efter systermodellen 15-91. Svart är avläst från en mörk bild utan färg."
-      }
-    },
-    "singer-66": {
-      "navn": "66",
-      "farge_kjent": true,
-      "form": [
-        "https://archive.org/details/Singer661Manual"
-      ],
-      "farge": [
-        "https://www.singersewinginfo.co.uk/66"
-      ],
-      "merknad": {
-        "no": "Pynten varierte mye og er sterkt forenklet.",
-        "en": "The decoration varied a lot and is much simplified.",
-        "da": "Pynten varierede meget og er stærkt forenklet.",
-        "sv": "Dekoren varierade mycket och är starkt förenklad."
-      }
-    },
-    "singer-99k": {
-      "navn": "99K",
-      "farge_kjent": true,
-      "form": [
-        "https://archive.org/details/singer-model-99-sewing-machine-manual"
-      ],
-      "farge": [
-        "https://www.singersewinginfo.co.uk/99k"
+        "https://archive.org/details/janome-new-home-deluxe-sewing-machine-model-525-1975-uk"
       ]
     },
-    "singer-215g": {
-      "navn": "215G",
+    "janome-532": {
+      "navn": "532",
       "farge_kjent": true,
       "form": [
-        "https://archive.org/details/singer_215_gebrauchsanweisung_instruction_manual"
+        "https://archive.org/details/new-home-532"
       ],
       "farge": [
-        "https://archive.org/details/singer_215_gebrauchsanweisung_instruction_manual"
+        "https://www.quiltingboard.com/main-f1/bought-dil-vintage-2-tone-green-new-home-janome-model-532-a-t125218.html",
+        "https://www.sewingmachinemuseum.com/sewing-machine-museum/1960-1969/new-home-532-sewing-machine/"
       ],
       "merknad": {
-        "no": "Svart er lest av et mørkt bilde uten farger.",
-        "en": "Black is read from a dark picture without colour.",
-        "da": "Sort er aflæst af et mørkt billede uden farver.",
-        "sv": "Svart är avläst från en mörk bild utan färg."
+        "no": "Viser den tofargede grønne utgaven. Hvilke deler som var lyse og mørke, er lest av et trykt bilde.",
+        "en": "Shows the two-tone green version. Which parts were light and dark is read from a printed picture.",
+        "da": "Viser den tofarvede grønne udgave. Hvilke dele der var lyse og mørke, er aflæst af et trykt billede.",
+        "sv": "Visar det tvåfärgade gröna utförandet. Vilka delar som var ljusa och mörka är avläst från en tryckt bild.",
+        "de": "Zeigt die zweifarbige grüne Ausführung. Welche Teile hell und dunkel waren, ist von einem gedruckten Bild abgelesen."
       }
     },
     "japansk-ha-1": {
@@ -220,46 +485,135 @@
       ],
       "farge": []
     },
-    "pfaff-30": {
-      "navn": "30",
+    "jones-family-cs": {
+      "navn": "CS",
       "farge_kjent": true,
       "form": [
-        "https://archive.org/details/pfaff-30-31-user-manual-en"
+        "https://commons.wikimedia.org/wiki/File:Jonescs.jpg"
       ],
       "farge": [
-        "https://rlp.museum-digital.de/object/127529"
-      ]
-    },
-    "pfaff-31": {
-      "navn": "31",
-      "farge_kjent": true,
-      "form": [
-        "https://archive.org/details/pfaff-31-manual"
-      ],
-      "farge": [
-        "https://archive.org/details/pfaff-31-manual"
+        "https://commons.wikimedia.org/wiki/File:Jonescs.jpg"
       ],
       "merknad": {
-        "no": "Svart er lest av et mørkt bilde uten farger.",
-        "en": "Black is read from a dark picture without colour.",
-        "da": "Sort er aflæst af et mørkt billede uden farver.",
-        "sv": "Svart är avläst från en mörk bild utan färg."
+        "no": "Viser en svart CS med håndsveiv. Pynten er sterkt forenklet.",
+        "en": "Shows a black CS with a hand crank. The decoration is much simplified.",
+        "da": "Viser en sort CS med håndsving. Pynten er stærkt forenklet.",
+        "sv": "Visar en svart CS med handvev. Dekoren är starkt förenklad.",
+        "de": "Zeigt eine schwarze CS mit Handkurbel. Die Verzierung ist stark vereinfacht."
       }
     },
-    "pfaff-38": {
-      "navn": "38",
+    "kayser-ka-s": {
+      "navn": "KA-S",
       "farge_kjent": true,
       "form": [
-        "https://archive.org/details/pfaff-38-user-manual-de"
+        "https://archive.org/details/kayser_ka-s_automatic_bedienungsanleitung"
       ],
       "farge": [
-        "https://archive.org/details/pfaff-38-user-manual-de"
+        "https://www.naehmaschinenverzeichnis.de/verzeichnis-der-naehmaschinen/kayser/"
+      ]
+    },
+    "koehler-11-30": {
+      "navn": "11-30",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/kohler_11-30_naehmaschine_bedienungsanleitung"
+      ],
+      "farge": [
+        "https://archive.org/details/kohler_11-30_naehmaschine_bedienungsanleitung"
       ],
       "merknad": {
         "no": "Svart er lest av et mørkt bilde uten farger.",
         "en": "Black is read from a dark picture without colour.",
         "da": "Sort er aflæst af et mørkt billede uden farver.",
-        "sv": "Svart är avläst från en mörk bild utan färg."
+        "sv": "Svart är avläst från en mörk bild utan färg.",
+        "de": "Schwarz ist aus einem dunklen Bild ohne Farben abgelesen."
+      }
+    },
+    "morse-4300": {
+      "navn": "4300",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/morse-4300-manual"
+      ],
+      "farge": [
+        "https://tightacres.blogspot.com/2015/09/morse-fotomatic-4300.html"
+      ],
+      "merknad": {
+        "no": "Viser en utgave i blått og krem. Hvilke deler som var blå, er lest av et bilde uten farger. Den fantes også i hvitt.",
+        "en": "Shows a version in blue and cream. Which parts were blue is read from a picture without colour. It also came in white.",
+        "da": "Viser en udgave i blå og creme. Hvilke dele der var blå, er aflæst af et billede uden farver. Den fandtes også i hvid.",
+        "sv": "Visar ett utförande i blått och kräm. Vilka delar som var blå är avläst från en bild utan färg. Den fanns också i vitt.",
+        "de": "Zeigt eine Ausführung in Blau und Creme. Welche Teile blau waren, ist von einem Bild ohne Farben abgelesen. Es gab sie auch in Weiß."
+      }
+    },
+    "morse-4400": {
+      "navn": "4400",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/morse-4400-manual"
+      ],
+      "farge": [
+        "https://archive.org/details/morse-4400-manual"
+      ]
+    },
+    "necchi-bu": {
+      "navn": "BU",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/necchi-bu-instruction-and-maintenance-guide-1951"
+      ],
+      "farge": [
+        "https://archive.org/details/necchi-bu-instruction-and-maintenance-guide-1951"
+      ],
+      "merknad": {
+        "no": "Den fantes også i andre farger.",
+        "en": "It also came in other colours.",
+        "da": "Den fandtes også i andre farver.",
+        "sv": "Den fanns även i andra färger.",
+        "de": "Es gab sie auch in anderen Farben."
+      }
+    },
+    "nelco-deluxe": {
+      "navn": "Deluxe",
+      "farge_kjent": false,
+      "form": [
+        "https://archive.org/details/nelco-deluxe-zig-zag-sewing-machine-manual"
+      ],
+      "farge": []
+    },
+    "pfaff-1212": {
+      "navn": "1212",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/pfaff-1196-1222-service-manual-en"
+      ],
+      "farge": [
+        "http://www.heltborgfoto.dk/pfaff_modeller.htm"
+      ],
+      "merknad": {
+        "no": "Tegnet etter en felles strektegning for hele serien. Forskjellene mellom modellene vises ikke.",
+        "en": "Drawn from one outline shared by the whole series. The differences between the models are not shown.",
+        "da": "Tegnet efter en fælles stregtegning for hele serien. Forskellene mellem modellerne vises ikke.",
+        "sv": "Tecknad efter en gemensam konturbild för hela serien. Skillnaderna mellan modellerna visas inte.",
+        "de": "Nach einer gemeinsamen Strichzeichnung der ganzen Serie. Unterschiede zwischen den Modellen sind nicht zu sehen."
+      }
+    },
+    "pfaff-1222": {
+      "navn": "1222",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/pfaff-1196-1222-service-manual-en",
+        "https://archive.org/details/pfaff-1213-1214-1222E-user-manual-de"
+      ],
+      "farge": [
+        "http://www.heltborgfoto.dk/pfaff_modeller.htm"
+      ],
+      "merknad": {
+        "no": "Tegnet etter en felles strektegning for hele serien. Forskjellene mellom modellene vises ikke.",
+        "en": "Drawn from one outline shared by the whole series. The differences between the models are not shown.",
+        "da": "Tegnet efter en fælles stregtegning for hele serien. Forskellene mellem modellerne vises ikke.",
+        "sv": "Tecknad efter en gemensam konturbild för hela serien. Skillnaderna mellan modellerna visas inte.",
+        "de": "Nach einer gemeinsamen Strichzeichnung der ganzen Serie. Unterschiede zwischen den Modellen sind nicht zu sehen."
       }
     },
     "pfaff-130": {
@@ -284,11 +638,20 @@
     },
     "pfaff-230": {
       "navn": "230",
-      "farge_kjent": false,
+      "farge_kjent": true,
       "form": [
         "https://archive.org/details/pfaff-230-user-manual-de"
       ],
-      "farge": []
+      "farge": [
+        "https://commons.wikimedia.org/wiki/File:Paff-230auto_hg.jpg"
+      ],
+      "merknad": {
+        "no": "Viser fargen på en 230 Automatic fra 1960. Den fantes også i svart.",
+        "en": "Shows the colour of a 230 Automatic from 1960. It also came in black.",
+        "da": "Viser farven på en 230 Automatic fra 1960. Den fandtes også i sort.",
+        "sv": "Visar färgen på en 230 Automatic från 1960. Den fanns också i svart.",
+        "de": "Zeigt die Farbe einer 230 Automatic von 1960. Es gab sie auch in Schwarz."
+      }
     },
     "pfaff-260": {
       "navn": "260",
@@ -303,22 +666,106 @@
         "no": "Tidlige maskiner hadde hammerlakk, og senere ble gråfargen lysere.",
         "en": "Early machines had a hammered finish, and later the grey became lighter.",
         "da": "Tidlige maskiner havde hammerlak, og senere blev den grå farve lysere.",
-        "sv": "Tidiga maskiner hade hammarlack, och senare blev den grå färgen ljusare."
+        "sv": "Tidiga maskiner hade hammarlack, och senare blev den grå färgen ljusare.",
+        "de": "Frühe Maschinen hatten Hammerschlaglack, später wurde das Grau heller."
       }
+    },
+    "pfaff-285-297": {
+      "navn": "285",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/pfaff-285-294-296-297-de"
+      ],
+      "farge": [
+        "http://www.heltborgfoto.dk/pfaff_modeller.htm"
+      ],
+      "merknad": {
+        "no": "Viser 285 med flat sokkel. 296 og 297 har friarm.",
+        "en": "Shows the 285 with a flat base. The 296 and 297 have a free arm.",
+        "da": "Viser 285 med flad sokkel. 296 og 297 har friarm.",
+        "sv": "Visar 285 med plan sockel. 296 och 297 har friarm.",
+        "de": "Zeigt die 285 mit flachem Sockel. 296 und 297 haben einen Freiarm."
+      }
+    },
+    "pfaff-30": {
+      "navn": "30",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/pfaff-30-31-user-manual-en"
+      ],
+      "farge": [
+        "https://rlp.museum-digital.de/object/127529"
+      ]
+    },
+    "pfaff-31": {
+      "navn": "31",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/pfaff-31-manual"
+      ],
+      "farge": [
+        "https://archive.org/details/pfaff-31-manual"
+      ],
+      "merknad": {
+        "no": "Svart er lest av et mørkt bilde uten farger.",
+        "en": "Black is read from a dark picture without colour.",
+        "da": "Sort er aflæst af et mørkt billede uden farver.",
+        "sv": "Svart är avläst från en mörk bild utan färg.",
+        "de": "Schwarz ist aus einem dunklen Bild ohne Farben abgelesen."
+      }
+    },
+    "pfaff-332": {
+      "navn": "332",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/pfaff-332-260-a-user-manual-de"
+      ],
+      "farge": [
+        "https://archive.org/details/pfaff-332-260-a-user-manual-de"
+      ]
     },
     "pfaff-360": {
       "navn": "360",
-      "farge_kjent": false,
+      "farge_kjent": true,
       "form": [
         "https://archive.org/details/pfaff-360-user-manual-se"
       ],
-      "farge": []
+      "farge": [
+        "http://www.heltborgfoto.dk/pfaff_modeller.htm"
+      ]
     },
     "pfaff-362": {
       "navn": "362",
-      "farge_kjent": false,
+      "farge_kjent": true,
       "form": [
         "https://archive.org/details/pfaff-362-a-user-manual-de"
+      ],
+      "farge": [
+        "http://www.heltborgfoto.dk/pfaff_modeller.htm"
+      ]
+    },
+    "pfaff-38": {
+      "navn": "38",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/pfaff-38-user-manual-de"
+      ],
+      "farge": [
+        "https://archive.org/details/pfaff-38-user-manual-de"
+      ],
+      "merknad": {
+        "no": "Svart er lest av et mørkt bilde uten farger.",
+        "en": "Black is read from a dark picture without colour.",
+        "da": "Sort er aflæst af et mørkt billede uden farver.",
+        "sv": "Svart är avläst från en mörk bild utan färg.",
+        "de": "Schwarz ist aus einem dunklen Bild ohne Farben abgelesen."
+      }
+    },
+    "pfaff-74": {
+      "navn": "74",
+      "farge_kjent": false,
+      "form": [
+        "https://archive.org/details/pfaff-74-archive"
       ],
       "farge": []
     },
@@ -330,6 +777,14 @@
       ],
       "farge": []
     },
+    "pfaff-92": {
+      "navn": "92",
+      "farge_kjent": false,
+      "form": [
+        "https://archive.org/details/pfaff-92-user-manual-de"
+      ],
+      "farge": []
+    },
     "pfaff-93": {
       "navn": "93",
       "farge_kjent": false,
@@ -338,57 +793,347 @@
       ],
       "farge": []
     },
-    "bernina-record-730": {
-      "navn": "730",
-      "farge_kjent": true,
-      "form": [
-        "https://archive.org/details/bernina-record-730-archive"
-      ],
-      "farge": [
-        "https://tightacres.blogspot.com/2015/12/bernina-730-record.html"
-      ]
-    },
-    "gritzner-gu": {
-      "navn": "GU",
+    "pfaff-96-97": {
+      "navn": "96 / 97",
       "farge_kjent": false,
       "form": [
-        "https://archive.org/details/gritzner_gu-zauber-automatic_bedienungsanleitung_GUT"
+        "https://archive.org/details/pfaff-96-97-manual"
       ],
-      "farge": []
-    },
-    "kayser-ka-s": {
-      "navn": "KA-S",
-      "farge_kjent": true,
-      "form": [
-        "https://archive.org/details/kayser_ka-s_automatic_bedienungsanleitung"
-      ],
-      "farge": [
-        "https://www.naehmaschinenverzeichnis.de/verzeichnis-der-naehmaschinen/kayser/"
-      ]
-    },
-    "necchi-bu": {
-      "navn": "BU",
-      "farge_kjent": true,
-      "form": [
-        "https://archive.org/details/necchi-bu-instruction-and-maintenance-guide-1951"
-      ],
-      "farge": [
-        "https://archive.org/details/necchi-bu-instruction-and-maintenance-guide-1951"
-      ],
+      "farge": [],
       "merknad": {
-        "no": "Den fantes også i andre farger.",
-        "en": "It also came in other colours.",
-        "da": "Den fandtes også i andre farver.",
-        "sv": "Den fanns även i andra färger."
+        "no": "Viser 97, som har friarm. 96 har samme kropp på flat plate.",
+        "en": "Shows the 97, which has a free arm. The 96 has the same body on a flat bed.",
+        "da": "Viser 97, som har friarm. 96 har samme krop på flad plade.",
+        "sv": "Visar 97, som har friarm. 96 har samma kropp på plan bädd.",
+        "de": "Zeigt die 97 mit Freiarm. Die 96 hat dasselbe Gehäuse auf einem Flachbett."
       }
     },
-    "adler-30": {
-      "navn": "30",
+    "pfaff-k-l": {
+      "navn": "K / L",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/pfaff-k-and-l-vibrating-shuttle-sewing-machines-ca.-1908"
+      ],
+      "farge": [
+        "https://archive.org/details/pfaff-k-and-l-vibrating-shuttle-sewing-machines-ca.-1908"
+      ],
+      "merknad": {
+        "no": "Svart er lest av et mørkt bilde uten farger.",
+        "en": "Black is read from a dark picture without colour.",
+        "da": "Sort er aflæst af et mørkt billede uden farver.",
+        "sv": "Svart är avläst från en mörk bild utan färg.",
+        "de": "Schwarz ist aus einem dunklen Bild ohne Farben abgelesen."
+      }
+    },
+    "pfaff-ringschiff": {
+      "navn": "Ringschiff",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/PfaffRingschiffNhmschine"
+      ],
+      "farge": [
+        "https://archive.org/details/PfaffRingschiffNhmschine"
+      ],
+      "merknad": {
+        "no": "Satt sammen av to bilder som viser hver sin side av maskinen. Svart er lest av mørke bilder uten farger.",
+        "en": "Put together from two pictures that each show one side of the machine. Black is read from dark pictures without colour.",
+        "da": "Sat sammen af to billeder, der viser hver sin side af maskinen. Sort er aflæst af mørke billeder uden farver.",
+        "sv": "Sammansatt av två bilder som visar var sin sida av maskinen. Svart är avläst från mörka bilder utan färg.",
+        "de": "Aus zwei Bildern zusammengesetzt, die je eine Seite der Maschine zeigen. Schwarz ist aus dunklen Bildern ohne Farben abgelesen."
+      }
+    },
+    "riccar-104b": {
+      "navn": "104B",
       "farge_kjent": false,
       "form": [
-        "https://archive.org/details/adler-30-de-en-fr-es"
+        "https://archive.org/details/belvedere-adler-304-b-manual-also-riccar-grand-dutchess-330-rz-104-b-have-manual"
       ],
       "farge": []
+    },
+    "riccar-108": {
+      "navn": "108",
+      "farge_kjent": false,
+      "form": [
+        "https://archive.org/details/riccar-model-108-sewing-machine"
+      ],
+      "farge": []
+    },
+    "singer-15-88-89": {
+      "navn": "15",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/singer-15-91-high-resolution"
+      ],
+      "farge": [
+        "https://singersewinginfo.co.uk/15"
+      ],
+      "merknad": {
+        "no": "Formen er tegnet etter søstermodellen 15-91. Svart er lest av et mørkt bilde uten farger.",
+        "en": "The shape is drawn from the sister model 15-91. Black is read from a dark picture without colour.",
+        "da": "Formen er tegnet efter søstermodellen 15-91. Sort er aflæst af et mørkt billede uden farver.",
+        "sv": "Formen är ritad efter systermodellen 15-91. Svart är avläst från en mörk bild utan färg.",
+        "de": "Die Form folgt dem Schwestermodell 15-91. Schwarz ist aus einem dunklen Bild ohne Farben abgelesen."
+      }
+    },
+    "singer-185k": {
+      "navn": "185K",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/singer-185-user-manual-en"
+      ],
+      "farge": [
+        "https://singersewinginfo.co.uk/185"
+      ],
+      "merknad": {
+        "no": "Viser den britiske utgaven i lysebrunt og brunt. Utgavene fra USA og Canada var grønne.",
+        "en": "Shows the British version in tan and brown. The versions from the USA and Canada were green.",
+        "da": "Viser den britiske udgave i lysebrun og brun. Udgaverne fra USA og Canada var grønne.",
+        "sv": "Visar det brittiska utförandet i ljusbrunt och brunt. Utförandena från USA och Kanada var gröna.",
+        "de": "Zeigt die britische Ausführung in Hellbraun und Braun. Die Ausführungen aus den USA und Kanada waren grün."
+      }
+    },
+    "singer-201k": {
+      "navn": "201K",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/singer-201-k-en"
+      ],
+      "farge": [
+        "https://singersewinginfo.co.uk/201"
+      ],
+      "merknad": {
+        "no": "Viser den nyere utgaven i aluminium, i svart. Den fantes også i brunt og beige, og de eldre i støpejern har en annen form.",
+        "en": "Shows the later aluminium version, in black. It also came in brown and beige, and the older cast-iron ones have a different shape.",
+        "da": "Viser den nyere udgave i aluminium, i sort. Den fandtes også i brun og beige, og de ældre i støbejern har en anden form.",
+        "sv": "Visar den nyare utgåvan i aluminium, i svart. Den fanns även i brunt och beige, och de äldre i gjutjärn har en annan form.",
+        "de": "Zeigt die neuere Ausführung aus Aluminium in Schwarz. Es gab sie auch in Braun und Beige, die älteren aus Gusseisen haben eine andere Form."
+      }
+    },
+    "singer-206-306": {
+      "navn": "306",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/gebruiksaanwijzing-voor-de-singer-automatische-zig-zag-naaimachine-model-306-by-"
+      ],
+      "farge": [
+        "https://singersewinginfo.co.uk/306"
+      ],
+      "merknad": {
+        "no": "Viser 306 i svart. Den fantes også i lysebrunt.",
+        "en": "Shows the 306 in black. It also came in tan.",
+        "da": "Viser 306 i sort. Den fandtes også i lysebrun.",
+        "sv": "Visar 306 i svart. Den fanns också i ljusbrunt.",
+        "de": "Zeigt die 306 in Schwarz. Es gab sie auch in Hellbraun."
+      }
+    },
+    "singer-215g": {
+      "navn": "215G",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/singer_215_gebrauchsanweisung_instruction_manual"
+      ],
+      "farge": [
+        "https://archive.org/details/singer_215_gebrauchsanweisung_instruction_manual"
+      ],
+      "merknad": {
+        "no": "Svart er lest av et mørkt bilde uten farger.",
+        "en": "Black is read from a dark picture without colour.",
+        "da": "Sort er aflæst af et mørkt billede uden farver.",
+        "sv": "Svart är avläst från en mörk bild utan färg.",
+        "de": "Schwarz ist aus einem dunklen Bild ohne Farben abgelesen."
+      }
+    },
+    "singer-221-222": {
+      "navn": "221",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/singer-221-k-service-manual-en"
+      ],
+      "farge": [
+        "https://www.singersewinginfo.co.uk/singer_machines/featherweight/models/221k"
+      ],
+      "merknad": {
+        "no": "Viser 221 i svart. Den fantes også i hvitt og lysebrunt.",
+        "en": "Shows the 221 in black. It also came in white and tan.",
+        "da": "Viser 221 i sort. Den fandtes også i hvid og lysebrun.",
+        "sv": "Visar 221 i svart. Den fanns också i vitt och ljusbrunt.",
+        "de": "Zeigt die 221 in Schwarz. Es gab sie auch in Weiß und Hellbraun."
+      }
+    },
+    "singer-237": {
+      "navn": "237",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/singer-237-user-manual-1965"
+      ],
+      "farge": [
+        "https://archive.org/details/singer-237-user-manual-1965",
+        "https://tightacres.blogspot.com/2014/06/singer-237.html"
+      ]
+    },
+    "singer-27-127": {
+      "navn": "127",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/manualsbase-id-577679"
+      ],
+      "farge": [
+        "https://en.wikipedia.org/wiki/Singer_Model_27_and_127"
+      ],
+      "merknad": {
+        "no": "Pynten varierte mye og er sterkt forenklet.",
+        "en": "The decoration varied a lot and is much simplified.",
+        "da": "Pynten varierede meget og er stærkt forenklet.",
+        "sv": "Dekoren varierade mycket och är starkt förenklad.",
+        "de": "Die Verzierung war sehr unterschiedlich und ist stark vereinfacht."
+      }
+    },
+    "singer-28-128": {
+      "navn": "128",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/istruzioni-macchina-per-cucire-singer-27-k-e-28-k"
+      ],
+      "farge": [
+        "https://digitaltmuseum.no/021028353264"
+      ],
+      "merknad": {
+        "no": "Pynten varierte mye og er sterkt forenklet.",
+        "en": "The decoration varied a lot and is much simplified.",
+        "da": "Pynten varierede meget og er stærkt forenklet.",
+        "sv": "Dekoren varierade mycket och är starkt förenklad.",
+        "de": "Die Verzierung war sehr unterschiedlich und ist stark vereinfacht."
+      }
+    },
+    "singer-29k": {
+      "navn": "29K",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/singer-29-4-user-manual-en"
+      ],
+      "farge": [
+        "https://archive.org/details/singer-29-4-user-manual-en"
+      ],
+      "merknad": {
+        "no": "Svart er lest av et mørkt bilde uten farger.",
+        "en": "Black is read from a dark picture without colour.",
+        "da": "Sort er aflæst af et mørkt billede uden farver.",
+        "sv": "Svart är avläst från en mörk bild utan färg.",
+        "de": "Schwarz ist aus einem dunklen Bild ohne Farben abgelesen."
+      }
+    },
+    "singer-301": {
+      "navn": "301",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/singer-301-archive"
+      ],
+      "farge": [
+        "https://singersewinginfo.co.uk/301"
+      ],
+      "merknad": {
+        "no": "Viser den svarte utgaven. Den fantes også i beige.",
+        "en": "Shows the black version. It also came in beige.",
+        "da": "Viser den sorte udgave. Den fandtes også i beige.",
+        "sv": "Visar det svarta utförandet. Den fanns också i beige.",
+        "de": "Zeigt die schwarze Ausführung. Es gab sie auch in Beige."
+      }
+    },
+    "singer-401": {
+      "navn": "401",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/singer-401-user-manual-en"
+      ],
+      "farge": [
+        "https://ismacs.net/singer_sewing_machine_company/model-list/classes-400-499.html"
+      ]
+    },
+    "singer-404": {
+      "navn": "404",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/singer-404-archive"
+      ],
+      "farge": [
+        "https://ismacs.net/singer_sewing_machine_company/model-list/classes-400-499.html"
+      ]
+    },
+    "singer-411-431": {
+      "navn": "431",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/singer-431-user-manual-en"
+      ],
+      "farge": [
+        "https://ismacs.net/singer_sewing_machine_company/model-list/classes-400-499.html"
+      ],
+      "merknad": {
+        "no": "Viser 431G med avtakbart bord.",
+        "en": "Shows the 431G with its removable bed.",
+        "da": "Viser 431G med aftageligt bord.",
+        "sv": "Visar 431G med löstagbart bord.",
+        "de": "Zeigt die 431G mit abnehmbarem Tisch."
+      }
+    },
+    "singer-48k": {
+      "navn": "48K",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/manual-pt-singer-48k"
+      ],
+      "farge": [
+        "https://archive.org/details/manual-pt-singer-48k"
+      ],
+      "merknad": {
+        "no": "Svart er lest av et mørkt bilde uten farger. Pynten er sterkt forenklet.",
+        "en": "Black is read from a dark picture without colour. The decoration is much simplified.",
+        "da": "Sort er aflæst af et mørkt billede uden farver. Pynten er stærkt forenklet.",
+        "sv": "Svart är avläst från en mörk bild utan färg. Dekoren är starkt förenklad.",
+        "de": "Schwarz ist aus einem dunklen Bild ohne Farben abgelesen. Die Verzierung ist stark vereinfacht."
+      }
+    },
+    "singer-66": {
+      "navn": "66",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/Singer661Manual"
+      ],
+      "farge": [
+        "https://www.singersewinginfo.co.uk/66"
+      ],
+      "merknad": {
+        "no": "Pynten varierte mye og er sterkt forenklet.",
+        "en": "The decoration varied a lot and is much simplified.",
+        "da": "Pynten varierede meget og er stærkt forenklet.",
+        "sv": "Dekoren varierade mycket och är starkt förenklad.",
+        "de": "Die Verzierung war sehr unterschiedlich und ist stark vereinfacht."
+      }
+    },
+    "singer-99k": {
+      "navn": "99K",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/singer-model-99-sewing-machine-manual"
+      ],
+      "farge": [
+        "https://www.singersewinginfo.co.uk/99k"
+      ]
+    },
+    "toyota-2260": {
+      "navn": "2260",
+      "farge_kjent": false,
+      "form": [
+        "https://archive.org/details/privileg-5006-nova-super-nutzstich-toyota-2260-2640-nahmaschine-betriebsanleitun"
+      ],
+      "farge": [],
+      "merknad": {
+        "no": "Formen er tegnet etter en liten omrisstegning, så detaljene er omtrentlige.",
+        "en": "The shape is drawn from a small outline, so the details are approximate.",
+        "da": "Formen er tegnet efter en lille omridstegning, så detaljerne er omtrentlige.",
+        "sv": "Formen är tecknad efter en liten konturbild, så detaljerna är ungefärliga.",
+        "de": "Die Form folgt einer kleinen Umrisszeichnung, Einzelheiten sind also ungefähr."
+      }
     },
     "tsjajka-115": {
       "navn": "115-1",
@@ -397,15 +1142,117 @@
         "https://archive.org/details/ussr-1972-sewing-machine-chayka-115-1-marked"
       ],
       "farge": []
+    },
+    "universal-knb": {
+      "navn": "KNB",
+      "farge_kjent": false,
+      "form": [
+        "https://archive.org/details/universal-knb-archive"
+      ],
+      "farge": []
+    },
+    "veritas-8014": {
+      "navn": "8014",
+      "farge_kjent": true,
+      "form": [
+        "https://archive.org/details/omajoo2-20251105-02-Veritas-Naehmaschine"
+      ],
+      "farge": [
+        "https://archive.org/details/omajoo2-20251105-02-Veritas-Naehmaschine"
+      ],
+      "merknad": {
+        "no": "Tegnet etter et bilde av en grønn Veritas med programautomatikk. Bildet oppgir ikke modellnummeret, så varianten er ikke bekreftet.",
+        "en": "Drawn from a picture of a green Veritas with automatic programmes. The picture does not give the model number, so the variant is not confirmed.",
+        "da": "Tegnet efter et billede af en grøn Veritas med programautomatik. Billedet oplyser ikke modelnummeret, så varianten er ikke bekræftet.",
+        "sv": "Tecknad efter en bild av en grön Veritas med programautomatik. Bilden anger inte modellnumret, så varianten är inte bekräftad.",
+        "de": "Nach einem Bild einer grünen Veritas mit Programmautomatik. Das Bild nennt keine Modellnummer, die Variante ist also nicht bestätigt."
+      }
+    },
+    "wards-urr-260": {
+      "navn": "260",
+      "farge_kjent": false,
+      "form": [
+        "https://archive.org/details/wards-urr-260-manual-archive"
+      ],
+      "farge": []
     }
   },
   "kortnavn": {
-    "pfaff-332": "332",
-    "husqvarna-1310-4310": "1310",
     "husqvarna-12-cbn": "CB-N",
     "husqvarna-freja": "Freja",
     "necchi-supernova": "Supernova",
-    "anker-rz": "RZ",
-    "anker-phoenix-gloria": "Gloria"
+    "elna-transforma": "Transforma",
+    "pfaff-11": "11",
+    "pfaff-103": "103",
+    "frister-rossmann-vs": "VS",
+    "naumann-9": "9",
+    "willcox-gibbs": "W & G",
+    "singer-319": "319K",
+    "bernina-600-700": "600 / 700",
+    "helvetia-friarm": "Helvetia",
+    "pfaff-34": "34-6",
+    "vesta-zz-302": "ZZ 302"
+  },
+  "skissefarge": {
+    "pfaff-11": {
+      "farge": "svart",
+      "kilder": [
+        "https://rlp.museum-digital.de/object/121939"
+      ]
+    },
+    "frister-rossmann-vs": {
+      "farge": "svart",
+      "kilder": [
+        "http://www.heltborgfoto.dk/modeloversigt_diverse.htm"
+      ]
+    },
+    "willcox-gibbs": {
+      "farge": "svart",
+      "kilder": [
+        "https://collections.museumsvictoria.com.au/items/414306"
+      ]
+    },
+    "husqvarna-12-cbn": {
+      "farge": "svart",
+      "kilder": [
+        "http://www.heltborgfoto.dk/husqvarna_modeller.htm"
+      ]
+    },
+    "elna-transforma": {
+      "farge": "lysegronn",
+      "kilder": [
+        "https://ismacs.net/elna/ss.html"
+      ]
+    },
+    "singer-319": {
+      "farge": "lysegronn",
+      "kilder": [
+        "https://www.singersewinginfo.co.uk/319/"
+      ]
+    },
+    "necchi-supernova": {
+      "farge": "beige",
+      "kilder": [
+        "https://www.ebay.com/itm/146787808532"
+      ]
+    },
+    "pfaff-b": {
+      "farge": "svart",
+      "kilder": [
+        "https://nat.museum-digital.de/object/1457722"
+      ]
+    },
+    "pfaff-12": {
+      "farge": "svart",
+      "kilder": [
+        "https://nat.museum-digital.de/object/1527040"
+      ]
+    },
+    "helvetia-friarm": {
+      "farge": "rod",
+      "kilder": [
+        "https://waywardsewingmachine.blogspot.com/2016/07/red-helvetia-free-arm-sewing-machine.html"
+      ]
+    }
   }
 }

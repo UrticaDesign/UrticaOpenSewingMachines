@@ -1,0 +1,215 @@
+{
+  "id": "haid-neu-unimatic",
+  "merke": "Haid & Neu",
+  "modell": "Torpedo Unimatic",
+  "klasse": "Unimatic",
+  "undermerker": [],
+  "aar_fra": 1955,
+  "aar_til": 1960,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Karlsruhe",
+      "region": "",
+      "land": "Tyskland",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "ekstern_motor",
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "spolehus",
+  "gripertype": "CB",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Slutten av 1950-årene",
+        "da": "Slutningen af 1950'erne",
+        "sv": "Slutet av 1950-talet",
+        "en": "Late 1950s",
+        "de": "Ende der 1950er-Jahre"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Karlsruhe, Tyskland",
+        "da": "Karlsruhe, Tyskland",
+        "sv": "Karlsruhe, Tyskland",
+        "en": "Karlsruhe, Germany",
+        "de": "Karlsruhe, Deutschland"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight stitch, zigzag and decorative stitches",
+        "de": "Geradstich, Zickzack und Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor. Kan også brukes med tråkking.",
+        "da": "Motor. Kan også bruges med trædedrift.",
+        "sv": "Motor. Kan även användas med trampdrift.",
+        "en": "Motor. Can also be used with a treadle.",
+        "de": "Motor. Auch mit Tretantrieb nutzbar."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Oscillerende CB-griper",
+        "da": "Oscillerende CB-griber",
+        "sv": "Oscillerande CB-gripare",
+        "en": "Oscillating CB hook",
+        "de": "Schwingender CB-Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Rund spole i spolekapsel",
+        "da": "Rund spole i spolekapsel",
+        "sv": "Rund spole i spolkapsel",
+        "en": "Round bobbin in a bobbin case",
+        "de": "Rundspule in einer Spulenkapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "130/705 H (15x1)",
+        "da": "130/705 H (15x1)",
+        "sv": "130/705 H (15x1)",
+        "en": "130/705 H (15x1)",
+        "de": "130/705 H (15x1)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-haid-neu"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Tung zigzagmaskin med tolv pyntesting.",
+    "da": "Tung zigzagmaskine med tolv pyntesting.",
+    "sv": "Tung sicksackmaskin med tolv dekorstygn.",
+    "en": "Heavy zigzag machine with twelve decorative stitches.",
+    "de": "Schwere Zickzackmaschine mit zwölf Zierstichen."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Torpedo Unimatic kom mot slutten av 1950-årene, i den siste tiden Haid & Neu laget symaskiner i Karlsruhe.",
+          "da": "Torpedo Unimatic kom mod slutningen af 1950'erne, i den sidste tid Haid & Neu lavede symaskiner i Karlsruhe.",
+          "sv": "Torpedo Unimatic kom mot slutet av 1950-talet, under den sista tiden då Haid & Neu tillverkade symaskiner i Karlsruhe.",
+          "en": "The Torpedo Unimatic arrived towards the end of the 1950s, in the last years that Haid & Neu made sewing machines in Karlsruhe.",
+          "de": "Die Torpedo Unimatic kam gegen Ende der 1950er-Jahre, in der letzten Zeit des Nähmaschinenbaus von Haid & Neu in Karlsruhe."
+        },
+        "kilder": [
+          "nmv-haid-neu"
+        ]
+      }
+    ],
+    "spesielt": [
+      {
+        "tekst": {
+          "no": "Tolv pyntesting lages med sjabloner. Med motor veier den hele 18 kg.",
+          "da": "Tolv pyntesting laves med skabeloner. Med motor vejer den hele 18 kg.",
+          "sv": "Tolv dekorstygn görs med schabloner. Med motor väger den hela 18 kg.",
+          "en": "Twelve decorative stitches are made with templates. With its motor it weighs a full 18 kg.",
+          "de": "Zwölf Zierstiche entstehen mit Schablonen. Mit Motor wiegt sie stolze 18 kg."
+        },
+        "kilder": [
+          "nmv-haid-neu"
+        ]
+      }
+    ]
+  }
+}

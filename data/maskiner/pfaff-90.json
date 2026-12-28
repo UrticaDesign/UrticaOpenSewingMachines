@@ -21,7 +21,7 @@
     }
   ],
   "samme_plattform_som": [],
-  "klon_av": "",
+  "konstruksjon_fra": "",
   "produksjonstall": [],
   "prisutvikling": [],
   "stingtype": [
@@ -54,7 +54,8 @@
         "no": "1960-årene",
         "da": "1960'erne",
         "sv": "1960-talet",
-        "en": "1960s"
+        "en": "1960s",
+        "de": "1960er-Jahre"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -66,7 +67,8 @@
         "no": "Kaiserslautern, Tyskland",
         "da": "Kaiserslautern, Tyskland",
         "sv": "Kaiserslautern, Tyskland",
-        "en": "Kaiserslautern, Germany"
+        "en": "Kaiserslautern, Germany",
+        "de": "Kaiserslautern, Deutschland"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -78,7 +80,8 @@
         "no": "Rettsøm og zigzagsøm",
         "da": "Ligesøm og zigzagsøm",
         "sv": "Raksöm och sicksacksöm",
-        "en": "Straight and zigzag"
+        "en": "Straight and zigzag",
+        "de": "Geradstich und Zickzack"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -91,7 +94,8 @@
         "no": "Motor eller tråkke",
         "da": "Motor eller trædeværk",
         "sv": "Motor eller trampa",
-        "en": "Motor or treadle"
+        "en": "Motor or treadle",
+        "de": "Motor oder Tretantrieb"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -103,7 +107,8 @@
         "no": "Fotpedal",
         "da": "Fodpedal",
         "sv": "Fotpedal",
-        "en": "Foot control"
+        "en": "Foot control",
+        "de": "Fußanlasser"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -115,7 +120,8 @@
         "no": "Formen på armen er ikke bekreftet",
         "da": "Armens form er ikke bekræftet",
         "sv": "Armens form är inte bekräftad",
-        "en": "Arm type not confirmed"
+        "en": "Arm type not confirmed",
+        "de": "Die Form des Arms ist nicht bestätigt"
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -125,7 +131,8 @@
         "no": "Roterende griper",
         "da": "Roterende griber",
         "sv": "Roterande gripare",
-        "en": "Rotary hook"
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -137,7 +144,8 @@
         "no": "Spole i løst spolehus",
         "da": "Spole i løs spolekapsel",
         "sv": "Spole i lös spolkapsel",
-        "en": "Bobbin in a removable case"
+        "en": "Bobbin in a removable case",
+        "de": "Spule in loser Spulenkapsel"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -149,7 +157,8 @@
         "no": "130 R (130/705 H)",
         "da": "130 R (130/705 H)",
         "sv": "130 R (130/705 H)",
-        "en": "130 R (130/705 H)"
+        "en": "130 R (130/705 H)",
+        "de": "130 R (130/705 H)"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -161,7 +170,8 @@
         "no": "Flat side bakover, lang rille mot deg",
         "da": "Flad side bagud, lang rille mod dig",
         "sv": "Platt sida bakåt, lång ränna mot dig",
-        "en": "Flat side to the back, long groove towards you"
+        "en": "Flat side to the back, long groove towards you",
+        "de": "Flache Seite nach hinten, lange Rille zu dir"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -173,7 +183,8 @@
         "no": "Ingen strøm på tråkkeutgaven. Er det motor på, gjelder motorens merkeplate.",
         "da": "Ingen strøm på trædeudgaven. Er der motor på, gælder motorens mærkeplade.",
         "sv": "Ingen ström på trampmodellen. Sitter det en motor på gäller motorns märkplåt.",
-        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate."
+        "en": "No electricity on the treadle version. If there is a motor, go by the motor plate.",
+        "de": "Kein Strom bei der Tretausführung. Ist ein Motor dran, gilt dessen Typenschild."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -185,7 +196,8 @@
     "no": "Husholdningsmaskin med zigzagsøm og spak for nålestilling.",
     "da": "Husholdningsmaskine med zigzagsøm og greb til nålestilling.",
     "sv": "Hushållsmaskin med sicksacksöm och spak för nålläge.",
-    "en": "Household zigzag machine with a needle-position lever."
+    "en": "Household zigzag machine with a needle-position lever.",
+    "de": "Haushaltsmaschine mit Zickzack und Hebel für die Nadelstellung."
   },
   "omtale": {
     "historie": [
@@ -194,7 +206,8 @@
           "no": "Pfaff 90 er en husholdningsmaskin med zigzagsøm fra 1960-årene.",
           "da": "Pfaff 90 er en husholdningsmaskine med zigzagsøm fra 1960'erne.",
           "sv": "Pfaff 90 är en hushållsmaskin med sicksacksöm från 1960-talet.",
-          "en": "The Pfaff 90 is a household zigzag machine from the 1960s."
+          "en": "The Pfaff 90 is a household zigzag machine from the 1960s.",
+          "de": "Die Pfaff 90 ist eine Haushaltsmaschine mit Zickzack aus den 1960er Jahren."
         },
         "kilder": [
           "wikipedia-pfaff"
@@ -207,7 +220,8 @@
           "no": "Stingplaten kan snus. Den bærbare utgaven har et bord som gjør arbeidsflaten større.",
           "da": "Stingpladen kan vendes. Den bærbare udgave har et bord, der gør arbejdsfladen større.",
           "sv": "Stygnplåten kan vändas. Det bärbara utförandet har ett bord som gör arbetsytan större.",
-          "en": "The needle plate can be turned over. The portable version has an extension table."
+          "en": "The needle plate can be turned over. The portable version has an extension table.",
+          "de": "Die Stichplatte lässt sich umdrehen. Die tragbare Ausführung hat einen Tisch, der die Arbeitsfläche vergrößert."
         },
         "kilder": [
           "pfaff-90-manual-de"

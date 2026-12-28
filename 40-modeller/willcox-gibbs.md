@@ -27,9 +27,9 @@ sources:
     tittel: "Willcox & Gibbs, 1995-584"
     url: "https://collection.sciencemuseumgroup.org.uk/objects/co45168/willcox-and-gibbs-chain-stitch-sewing-machine-c-1890"
     ressurstype: "museum"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "aapen_lisens"
     hva_kilden_skrev: "Kjedesømsmaskin laget 1883–1900. James E. A. Gibbs hadde patentet. Brown & Sharpe laget maskinene på bestilling, med deler som passet om hverandre."
@@ -38,9 +38,9 @@ sources:
     tittel: "Willcox & Gibbs"
     url: "https://www.singersewinginfo.co.uk/other_manufacturers/antiques/makers/willcoxgibbs/"
     ressurstype: "nettside"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Firmaet ble startet i 1857 av James Willcox og James E. A. Gibbs. Brown & Sharpe i Providence laget maskinen helt til 1948. Automatisk trådspenning fra 1875. Håndsveiv, tråkke eller senere motor."
@@ -49,9 +49,9 @@ sources:
     tittel: "Nåler til Willcox & Gibbs"
     url: "http://chainstitchsewingmachines.blogspot.com/2008/07/choosing-correct-needles-and-thread-for.html"
     ressurstype: "blogg"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Den originale nålen lages ikke lenger. Bloggen anbefaler Schmetz nummer WY 502."
@@ -68,6 +68,16 @@ Liten maskin med håndsveiv som syr med bare én tråd.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+James E. A. Gibbs patenterte mekanismen og startet firmaet sammen med James Willcox i 1857. Selve maskinene ble laget på verkstedet til Brown & Sharpe i Providence, helt til 1948. (530)
+
+
+## Dette er spesielt
+
+Delene ble målt så nøyaktig at de kunne byttes mellom maskiner av samme type. (454)
+
 
 ## Opplysninger
 
