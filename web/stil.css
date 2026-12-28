@@ -183,3 +183,4 @@ h1, h2, h3, .knapp, button, label, dt, dd { overflow-wrap: anywhere; hyphens: au
 @media(max-width:700px){.nvflate{height:1080px}.nvnode{width:82px;margin-left:-41px;font-size:12.5px}.pl{--navn:104px}.plrad{font-size:14px}.nvtall{font-size:22px}.nvrad button{padding:4px 10px}.nvnaa{flex-basis:100%;font-size:15px}.plakse span:nth-child(even){display:none}}
 @media(prefers-reduced-motion:no-preference){.nvstrek{transition:opacity .5s,stroke-width .5s}.nvnode{transition:opacity .5s}}
 @media print{.nvstyr{position:static}.nvnode:disabled{display:none}}
+.fortelling{max-width:38em;margin:28px 0}.fostripe{width:100%;table-layout:fixed;hyphens:auto;border-collapse:collapse;margin:20px 0;font-size:15px}.fostripe th,.fostripe td{white-space:normal;padding:8px 10px 8px 0;border-top:1px solid var(--linje);text-align:left;vertical-align:top;overflow-wrap:anywhere}.fostripe th[scope=row]{white-space:nowrap}.fostripe th:first-child{width:5.8em}.fortelling li{margin-bottom:8px}

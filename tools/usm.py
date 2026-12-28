@@ -30,7 +30,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "patentkrigen", "ligner", "utvikling", "zigzag", "casas", "tavaro", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "patentkrigen", "ligner", "utvikling", "zigzag", "casas", "tavaro", "bernina", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
 
 
 class Feil(Exception):
@@ -226,6 +226,7 @@ def kontroller(d):
     feil += kontroller_sommer(d, kilder)
     if "nettverk" in d:
         feil += kontroller_nettverk(d["nettverk"], kilder)
+    feil += kontroller_fortellinger(d, kilder)
     for side in (s for s in TEMASIDER if s in d):
         for y in [y for x in d[side]["deler"] for y in x["avsnitt"]]:
             if not y["kilder"] or not set(y["kilder"]) <= set(kilder):
@@ -266,6 +267,24 @@ def tidslinjemaal(d):
     """Stedene i verktøyet en hendelse kan lenke til."""
     return ({"maskin-" + str(m.get("id")) for m in d["maskiner"]} | {merke_id(str(m.get("merke"))) for m in d["maskiner"]}
             | {"historie-" + x["id"] for x in d["historie"]["deler"]} | {s for s in TEMASIDER if s in d})
+
+
+def kontroller_fortellinger(d, kilder):
+    """Hver fortelling må ha gyldige kilder på alt, lenker til steder som finnes, og de samme lenkene på alle språk."""
+    feil, maal = [], tidslinjemaal(d)
+    for side in (s for s in TEMASIDER if s in d and "fortelling" in d[s]):
+        f = d[side]["fortelling"]
+        for i, x in enumerate(f["avsnitt"] + f["stripe"]):
+            if not x["kilder"] or not set(x["kilder"]) <= set(kilder):
+                feil.append(f"fortelling {side} {i + 1}: mangler gyldig kilde")
+        for i, x in enumerate(f["avsnitt"]):
+            lenker = {s: re.findall(r"\[\[([^|\]]+)\|[^\]]+\]\]", v) for s, v in x["tekst"].items()}
+            if any(v != lenker["no"] for v in lenker.values()) or not set(lenker["no"]) <= maal:
+                feil.append(f"fortelling {side} {i + 1}: ukjent lenke, eller ulike lenker på språkene")
+        for x in f["veier"]:
+            if x["slag"] not in ("samtidig", "for", "etter") or x["til"] not in maal:
+                feil.append(f"fortelling {side}: ukjent vei videre til {x['til']}")
+    return feil
 
 
 def kontroller_nettverk(n, kilder):
@@ -682,6 +701,10 @@ def bare_godkjent(d):
         for x in d[side]["deler"]:
             x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
         d[side]["deler"] = [x for x in d[side]["deler"] if x["avsnitt"]]
+        # En fortelling er hel eller borte.
+        f = d[side].get("fortelling")
+        if f and not all(set(y["kilder"]) <= god for y in f["avsnitt"] + f["stripe"]):
+            del d[side]["fortelling"]
     if "nettverk" in d:
         n = d["nettverk"]
         n["produsenter"] = [{k: v for k, v in p.items() if k != "sen" or set(v["kilder"]) <= god} for p in n["produsenter"] if set(p["kilder"]) <= god]
