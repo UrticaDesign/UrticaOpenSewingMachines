@@ -7,7 +7,7 @@
 
 <p align="center"><a href="https://urticadesign.github.io/UrticaOpenSewingMachines/"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenSewingMachines/main/docs/knapp.svg?sanitize=true" alt="Til generatoren / To the generator" width="640"></a></p>
 
-Et oppslagsverk for gamle symaskiner. Det hjelper deg å finne ut hvilken maskin du har, og hvilken nål og spole den trenger. Du finner også historie, tidslinje, kart, ordliste og sytips.
+Et oppslagsverk for gamle symaskiner. Det hjelper deg å finne ut hvilken maskin du har, hvor gammel den er, og hvilken nål og spole den trenger. Du finner også historie, tidslinje, kart, ordliste og sytips.
 
 - [Etikk](Etikk)
 - [Kilder og godkjenning](Kilder-og-godkjenning)
