@@ -1,0 +1,35 @@
+# Kopierer docs/wiki til wikien når sidene endres på main. Rett sidene i docs/wiki, ikke i wikien.
+name: Oppdater wikien
+on:
+  push:
+    branches: [main]
+    paths: ["docs/wiki/**", ".github/workflows/wiki.yml"]
+permissions:
+  contents: write
+concurrency: wiki
+jobs:
+  wiki:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - run: |
+          set -euo pipefail
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" repo
+          git clone "https://github.com/$GITHUB_REPOSITORY.wiki.git" wiki
+          cd wiki
+          # Stopp hvis noen har rettet direkte i wikien, så rettelsen ikke blir borte.
+          if [ "$(git log -1 --format=%an)" != "github-actions[bot]" ]; then
+            echo "::error::Wikien er endret for hånd. Flytt endringen til docs/wiki først."
+            exit 1
+          fi
+          find . -maxdepth 1 -name '*.md' -delete
+          cp ../repo/docs/wiki/*.md .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Ingen endringer."; exit 0; fi
+          git commit -m "Oppdater wikisidene fra docs/wiki"
+          git push

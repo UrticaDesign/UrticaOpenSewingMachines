@@ -26,7 +26,7 @@ Oppslagsverk for gamle symaskiner som kjører i nettleseren uten nett. Det hjelp
 
 ## Åpne verktøyet
 
-Utkastet er åpent for alle på [urticadesign.github.io/UrticaOpenSewingMachines](https://urticadesign.github.io/UrticaOpenSewingMachines/). Du kan også [bygge det selv](docs/generator.md). Wikisidene ligger i [docs/wiki](docs/wiki/Home.md).
+Utkastet er åpent for alle på [urticadesign.github.io/UrticaOpenSewingMachines](https://urticadesign.github.io/UrticaOpenSewingMachines/). Du kan også [bygge det selv](docs/generator.md). Les mer i [wikien](https://github.com/UrticaDesign/UrticaOpenSewingMachines/wiki). Sidene rettes i `docs/wiki` og kopieres til wikien automatisk.
 
 `data/` og `40-modeller/` viser også kilder som ikke er kontrollert. Feltet `status` på hver kilde sier om den er godkjent (`approved`) eller ikke sjekket (`unchecked`). Avviste kilder ligger i en privat liste, ikke her. Rådene om strøm i `data/` og `40-modeller/` er ikke godkjent av en fagperson. Ikke bruk dem som veiledning.
 
