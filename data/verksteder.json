@@ -1,0 +1,618 @@
+{
+ "tittel": {
+  "no": "Etter kjøpet: verksted og service",
+  "da": "Efter købet: værksted og service",
+  "sv": "Efter köpet: verkstad och service",
+  "en": "After the purchase: workshops and service",
+  "de": "Nach dem Kauf: Werkstatt und Service"
+ },
+ "ingress": {
+  "no": "Den som kjøpte en symaskin til hjemmet, trengte ofte hjelp etterpå: noen som viste hvordan den virket, noen som skaffet nåler og deler, og noen som kunne reparere den. I eksemplene vi har funnet, lå verkstedet i kjelleren, i bakgården eller rett bak butikken. Andre ganger kom mekanikeren hjem til kunden.",
+  "da": "Den, der købte en symaskine til hjemmet, havde ofte brug for hjælp bagefter: nogen, der viste, hvordan den virkede, nogen, der skaffede nåle og dele, og nogen, der kunne reparere den. I de eksempler, vi har fundet, lå værkstedet i kælderen, i baggården eller lige bag butikken. Andre gange kom mekanikeren hjem til kunden.",
+  "sv": "Den som köpte en symaskin till hemmet behövde ofta hjälp efteråt: någon som visade hur den fungerade, någon som skaffade nålar och delar och någon som kunde reparera den. I de exempel vi har hittat låg verkstaden i källaren, på bakgården eller precis bakom butiken. Andra gånger kom mekanikern hem till kunden.",
+  "en": "People who bought a sewing machine for the home often needed help afterwards: someone to show how it worked, someone to supply needles and parts, and someone who could repair it. In the examples we have found, the workshop was in the basement, in the back yard or just behind the shop. At other times the mechanic came to the customer’s home.",
+  "de": "Wer eine Nähmaschine für zu Hause kaufte, brauchte danach oft Hilfe: jemanden, der zeigte, wie sie funktioniert, jemanden, der Nadeln und Teile besorgte, und jemanden, der sie reparieren konnte. In den Beispielen, die wir gefunden haben, lag die Werkstatt im Keller, im Hinterhof oder gleich hinter dem Laden. Manchmal kam der Mechaniker zur Kundschaft nach Hause."
+ },
+ "forbehold": {
+  "no": "Eksemplene viser hvordan det var bestemte steder, ikke overalt. Mye handler om Singer. Vi har ennå ikke funnet noe fra Norge som forteller hvordan et slikt verksted ble drevet.",
+  "da": "Eksemplerne viser, hvordan det var bestemte steder, ikke overalt. Meget handler om Singer. Vi har endnu ikke fundet noget fra Norge, der fortæller, hvordan et sådant værksted blev drevet.",
+  "sv": "Exemplen visar hur det var på vissa platser, inte överallt. Mycket handlar om Singer. Vi har ännu inte hittat något från Norge som berättar hur en sådan verkstad drevs.",
+  "en": "The examples show how things were in particular places, not everywhere. Much of it concerns Singer. We have not yet found anything from Norway describing how such a workshop was run.",
+  "de": "Die Beispiele zeigen, wie es an bestimmten Orten war, nicht überall. Vieles betrifft Singer. Etwas aus Norwegen dazu, wie eine solche Werkstatt geführt wurde, haben wir noch nicht gefunden."
+ },
+ "deler": [
+  {
+   "id": "opplaering",
+   "tittel": {
+    "no": "Først måtte du lære å bruke den",
+    "da": "Først skulle du lære at bruge den",
+    "sv": "Först måste du lära dig använda den",
+    "en": "First you had to learn to use it",
+    "de": "Zuerst musste man sie bedienen lernen"
+   },
+   "avsnitt": [
+    {
+     "id": "levert-hjem",
+     "tittel": {
+      "no": "Levert på gården med hest og vogn",
+      "da": "Leveret på gården med hest og vogn",
+      "sv": "Levererad till gården med häst och vagn",
+      "en": "Delivered to the farm by horse and cart",
+      "de": "Mit Pferd und Wagen auf den Hof geliefert"
+     },
+     "tekst": {
+      "no": "En Singer-selger har fortalt om sitt første salg på landet i Kent i England, trolig i 1880-årene. Kunden betalte fire pund først. Resten skulle betales når maskinen var levert og opplæringen gitt. Selve maskinen lå i en kasse på vogna og ble båret inn samme dag. Stativet med tråkke kom på neste besøk.",
+      "da": "En Singer-sælger har fortalt om sit første salg på landet i Kent i England, formentlig i 1880'erne. Kunden betalte fire pund først. Resten skulle betales, når maskinen var leveret og undervisningen givet. Selve maskinen lå i en kasse på vognen og blev båret ind samme dag. Stativet med fodpedal kom ved næste besøg.",
+      "sv": "En Singerförsäljare har berättat om sin första försäljning på landsbygden i Kent i England, troligen på 1880-talet. Kunden betalade fyra pund först. Resten skulle betalas när maskinen var levererad och undervisningen given. Själva maskinen låg i en låda på vagnen och bars in samma dag. Stativet med trampa kom vid nästa besök.",
+      "en": "A Singer salesman described his first sale in the Kent countryside in England, probably in the 1880s. The customer paid four pounds first. The rest was due once the machine had been delivered and instruction given. The machine itself was in a box on the trap and was brought in the same day. The treadle and stand came on the next visit.",
+      "de": "Ein Singer-Verkäufer erzählte von seinem ersten Verkauf auf dem Land in Kent in England, wahrscheinlich in den 1880er Jahren. Die Kundin zahlte zuerst vier Pfund. Der Rest war fällig, wenn die Maschine geliefert und die Einweisung gegeben war. Die Maschine lag in einer Kiste auf dem Wagen und wurde am selben Tag hereingebracht. Das Gestell mit Tretantrieb kam beim nächsten Besuch."
+     },
+     "kilder": [
+      "ismacs-roberts-1"
+     ]
+    },
+    {
+     "id": "gratis-hjelp",
+     "tittel": {
+      "no": "Gratis hjelp i butikken",
+      "da": "Gratis hjælp i butikken",
+      "sv": "Gratis hjälp i butiken",
+      "en": "Free help in the shop",
+      "de": "Kostenlose Hilfe im Laden"
+     },
+     "tekst": {
+      "no": "Bruksanvisningen til den amerikanske Singer 66-18, sist datert 1941, lovet gratis opplæring i alle Singer-butikker. Eieren var også velkommen til å komme innom når som helst for å få hjelp med noe hun eller han strevde med.",
+      "da": "Brugsanvisningen til den amerikanske Singer 66-18, senest dateret 1941, lovede gratis undervisning i alle Singer-butikker. Ejeren var også velkommen til at komme forbi når som helst for at få hjælp til noget, der drillede.",
+      "sv": "Bruksanvisningen till den amerikanska Singer 66-18, senast daterad 1941, lovade gratis undervisning i alla Singerbutiker. Ägaren var också välkommen att titta in när som helst för att få hjälp med något som krånglade.",
+      "en": "The manual for the American Singer 66-18, last dated 1941, promised free instruction in every Singer shop. Owners were also welcome to drop in at any time for help with whatever they were struggling with.",
+      "de": "Die Anleitung zur amerikanischen Singer 66-18, zuletzt auf 1941 datiert, versprach kostenlosen Unterricht in jedem Singer-Laden. Wer die Maschine besaß, durfte auch jederzeit vorbeikommen, wenn etwas schwierig war."
+     },
+     "kilder": [
+      "singer-66-18-manual"
+     ]
+    },
+    {
+     "id": "wallasey",
+     "tittel": {
+      "no": "En lærer på 15 år",
+      "da": "En lærer på 15 år",
+      "sv": "En lärare på 15 år",
+      "en": "A teacher aged 15",
+      "de": "Eine Lehrerin von 15 Jahren"
+     },
+     "tekst": {
+      "no": "I Wallasey i England begynte en jente på 15 år i Singer-butikken i 1954. Hun satt ved vinduet og sydde, så folk på gata kunne se på. Hun viste også grupper på sju–åtte kvinner hvordan de skulle bruke trykkføtter og annet tilbehør. Lønnen var ett pund og ti shilling i uken.",
+      "da": "I Wallasey i England begyndte en pige på 15 år i Singer-butikken i 1954. Hun sad ved vinduet og syede, så folk på gaden kunne se på. Hun viste også grupper på syv-otte kvinder, hvordan de skulle bruge trykfødder og andet tilbehør. Lønnen var ét pund og ti shilling om ugen.",
+      "sv": "I Wallasey i England började en flicka på 15 år i Singerbutiken 1954. Hon satt vid fönstret och sydde så att folk på gatan kunde titta på. Hon visade också grupper på sju–åtta kvinnor hur de skulle använda pressarfötter och andra tillbehör. Lönen var ett pund och tio shilling i veckan.",
+      "en": "In Wallasey, England, a girl of 15 started work in the Singer shop in 1954. She sat sewing by the window so that people in the street could watch. She also showed groups of seven or eight women how to use presser feet and other attachments. The pay was one pound ten shillings a week.",
+      "de": "In Wallasey in England fing 1954 ein Mädchen von 15 Jahren im Singer-Laden an. Sie saß nähend am Fenster, damit die Leute auf der Straße zusehen konnten. Sie zeigte auch Gruppen von sieben oder acht Frauen, wie man Nähfüße und anderes Zubehör benutzt. Der Lohn betrug ein Pfund und zehn Schilling pro Woche."
+     },
+     "kilder": [
+      "ismacs-jacobs-2005"
+     ]
+    },
+    {
+     "id": "kurs-solgte",
+     "tittel": {
+      "no": "Kursene solgte også maskiner",
+      "da": "Kurserne solgte også maskiner",
+      "sv": "Kurserna sålde också maskiner",
+      "en": "The courses sold machines too",
+      "de": "Die Kurse verkauften auch Maschinen"
+     },
+     "tekst": {
+      "no": "I Sverige holdt Singer gratis sykurs i butikkene og i leide lokaler. «Vi lærer deg å sy på 16 timer», het det i reklamen. To av tre deltakere skal ha kjøpt en maskin etterpå. Opplæringen var altså både hjelp og salg.",
+      "da": "I Sverige holdt Singer gratis sykurser i butikkerne og i lejede lokaler. «Vi lærer dig at sy på 16 timer», hed det i reklamen. To ud af tre deltagere skal have købt en maskine bagefter. Undervisningen var altså både hjælp og salg.",
+      "sv": "I Sverige höll Singer gratis sömnadskurser i butikerna och i hyrda lokaler. ”Vi lär dig sy på 16 timmar”, hette det i reklamen. Två av tre deltagare ska ha köpt en maskin efteråt. Undervisningen var alltså både hjälp och försäljning.",
+      "en": "In Sweden, Singer held free sewing courses in its shops and in rented rooms. “We teach you to sew in 16 hours”, the advertising said. Two out of three participants are said to have bought a machine afterwards. The teaching was both help and sales.",
+      "de": "In Schweden gab Singer kostenlose Nähkurse in den Läden und in gemieteten Räumen. „Wir bringen Ihnen das Nähen in 16 Stunden bei“, hieß es in der Werbung. Zwei von drei Teilnehmenden sollen danach eine Maschine gekauft haben. Der Unterricht war also Hilfe und Verkauf zugleich."
+     },
+     "kilder": [
+      "handelnshistoria-singer"
+     ]
+    },
+    {
+     "id": "kurs-med-kjopet",
+     "tittel": {
+      "no": "Kurs som fulgte med kjøpet",
+      "da": "Kursus, der fulgte med købet",
+      "sv": "Kurs som ingick i köpet",
+      "en": "Lessons that came with the machine",
+      "de": "Kurse, die zum Kauf gehörten"
+     },
+     "tekst": {
+      "no": "I USA i 1957 fikk den som kjøpte en ny Singer, timer med en lærer uten å betale ekstra. Det samme fantes hos andre: Den som kjøpte en Blue Bird hos varehuset Bebarfalds i Sydney, fikk gratis kurs i klessøm.",
+      "da": "I USA i 1957 fik den, der købte en ny Singer, timer med en lærer uden at betale ekstra. Det samme fandtes hos andre: Den, der købte en Blue Bird i stormagasinet Bebarfalds i Sydney, fik gratis kursus i tøjsyning.",
+      "sv": "I USA 1957 fick den som köpte en ny Singer lektioner med en lärare utan att betala extra. Detsamma fanns hos andra: Den som köpte en Blue Bird på varuhuset Bebarfalds i Sydney fick gratis kurs i klädsömnad.",
+      "en": "In the United States in 1957, buyers of a new Singer got lessons with a teacher at no extra charge. Others offered the same: buyers of a Blue Bird from the Bebarfalds department store in Sydney got free dressmaking classes.",
+      "de": "In den USA bekam 1957, wer eine neue Singer kaufte, Unterricht ohne Aufpreis. Das gab es auch bei anderen: Wer im Kaufhaus Bebarfalds in Sydney eine Blue Bird kaufte, erhielt einen kostenlosen Schneiderkurs."
+     },
+     "kilder": [
+      "singer-99-manual-1957",
+      "canadabay-bluebird"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hvor",
+   "tittel": {
+    "no": "Hvor lå verkstedet?",
+    "da": "Hvor lå værkstedet?",
+    "sv": "Var låg verkstaden?",
+    "en": "Where was the workshop?",
+    "de": "Wo lag die Werkstatt?"
+   },
+   "avsnitt": [
+    {
+     "id": "mekaniker-fast",
+     "tittel": {
+      "no": "En mekaniker på hvert sted",
+      "da": "En mekaniker hvert sted",
+      "sv": "En mekaniker på varje ställe",
+      "en": "A mechanic in every office",
+      "de": "Ein Mechaniker an jedem Ort"
+     },
+     "tekst": {
+      "no": "Singer bygde tidlig opp et nett av agenturer i USA. Ifølge en artikkel fra 1958 hadde hvert av dem en agent som solgte, en ung kvinne som viste hvordan maskinen virket, og en mekaniker som vedlikeholdt og reparerte maskinene som var solgt.",
+      "da": "Singer opbyggede tidligt et net af agenturer i USA. Ifølge en artikel fra 1958 havde hvert af dem en agent, der solgte, en ung kvinde, der viste, hvordan maskinen virkede, og en mekaniker, der vedligeholdt og reparerede de solgte maskiner.",
+      "sv": "Singer byggde tidigt upp ett nät av agenturer i USA. Enligt en artikel från 1958 hade var och en av dem en agent som sålde, en ung kvinna som visade hur maskinen fungerade och en mekaniker som skötte om och reparerade de sålda maskinerna.",
+      "en": "Singer built up a network of agencies in the United States early on. According to an article from 1958, each had an agent who sold, a young woman who demonstrated the machine, and a mechanic who serviced and repaired the machines sold.",
+      "de": "Singer baute in den USA früh ein Netz von Agenturen auf. Laut einem Artikel von 1958 hatte jede einen Agenten für den Verkauf, eine junge Frau, die die Maschine vorführte, und einen Mechaniker, der die verkauften Maschinen wartete und reparierte."
+     },
+     "kilder": [
+      "lyon-heritage-1958"
+     ]
+    },
+    {
+     "id": "dublin",
+     "tittel": {
+      "no": "Under butikken",
+      "da": "Under butikken",
+      "sv": "Under butiken",
+      "en": "Beneath the shop",
+      "de": "Unter dem Laden"
+     },
+     "tekst": {
+      "no": "Rundt 1970 hadde Singer en stor butikk i Grafton Street i Dublin. I etasjen under lå et verksted med omtrent åtte mekanikere. I den mindre butikken i Talbot Street var det bare én som reparerte.",
+      "da": "Omkring 1970 havde Singer en stor butik i Grafton Street i Dublin. I etagen nedenunder lå et værksted med omtrent otte mekanikere. I den mindre butik i Talbot Street var der kun én, der reparerede.",
+      "sv": "Omkring 1970 hade Singer en stor butik på Grafton Street i Dublin. I våningen under låg en verkstad med ungefär åtta mekaniker. I den mindre butiken på Talbot Street var det bara en som reparerade.",
+      "en": "Around 1970 Singer had a large shop in Grafton Street, Dublin. On the floor below was a workshop with about eight mechanics. In the smaller shop in Talbot Street only one person did repairs.",
+      "de": "Um 1970 hatte Singer einen großen Laden in der Grafton Street in Dublin. Im Geschoss darunter lag eine Werkstatt mit etwa acht Mechanikern. Im kleineren Laden in der Talbot Street reparierte nur eine Person."
+     },
+     "kilder": [
+      "totallydublin-reparator-2017"
+     ]
+    },
+    {
+     "id": "camden",
+     "tittel": {
+      "no": "Bak butikken",
+      "da": "Bag butikken",
+      "sv": "Bakom butiken",
+      "en": "Behind the shop",
+      "de": "Hinter dem Laden"
+     },
+     "tekst": {
+      "no": "En symaskinbutikk i Camden Town i London, åpnet i 1937, hadde et lite butikklokale og et stort verksted bak. Verkstedet hadde også avtaler om å holde symaskinene på mange av byens skoler i stand.",
+      "da": "En symaskinebutik i Camden Town i London, åbnet i 1937, havde et lille butikslokale og et stort værksted bagved. Værkstedet havde også aftaler om at holde symaskinerne på mange af byens skoler i stand.",
+      "sv": "En symaskinsbutik i Camden Town i London, öppnad 1937, hade en liten butikslokal och en stor verkstad bakom. Verkstaden hade också avtal om att hålla symaskinerna på många av stadens skolor i skick.",
+      "en": "A sewing machine shop in Camden Town, London, opened in 1937, had a small sales area and a large workshop behind it. The workshop also had contracts to service the machines in many of the city’s schools.",
+      "de": "Ein Nähmaschinenladen in Camden Town in London, eröffnet 1937, hatte einen kleinen Verkaufsraum und dahinter eine große Werkstatt. Diese hatte auch Verträge, die Nähmaschinen vieler Londoner Schulen zu warten."
+     },
+     "kilder": [
+      "ismacs-camden-chapman"
+     ]
+    },
+    {
+     "id": "bakgard",
+     "tittel": {
+      "no": "I bakgården",
+      "da": "I baggården",
+      "sv": "På bakgården",
+      "en": "In the back yard",
+      "de": "Im Rückgebäude"
+     },
+     "tekst": {
+      "no": "I Weilheim i Bayern åpnet en Pfaff-butikk i 1917 midt i byen. Verkstedet ligger i bygningen bak. De ansatte viste kundene hvordan maskinen skulle brukes, og reparerte den når det trengtes. Folk kom helt fra München og Mittenwald.",
+      "da": "I Weilheim i Bayern åbnede en Pfaff-butik i 1917 midt i byen. Værkstedet ligger i bygningen bagved. De ansatte viste kunderne, hvordan maskinen skulle bruges, og reparerede den, når det var nødvendigt. Folk kom helt fra München og Mittenwald.",
+      "sv": "I Weilheim i Bayern öppnade en Pfaffbutik 1917 mitt i staden. Verkstaden ligger i byggnaden bakom. De anställda visade kunderna hur maskinen skulle användas och reparerade den när det behövdes. Folk kom ända från München och Mittenwald.",
+      "en": "In Weilheim, Bavaria, a Pfaff shop opened in the town centre in 1917. The workshop is in the building behind. The staff showed customers how to use the machine and repaired it when needed. People came from as far away as Munich and Mittenwald.",
+      "de": "In Weilheim in Bayern öffnete 1917 mitten in der Stadt ein Pfaff-Laden. Die Werkstatt liegt im Rückgebäude. Die Angestellten führten die Kundschaft in die Handhabung ein und reparierten die Maschinen. Die Leute kamen sogar aus München und Mittenwald."
+     },
+     "kilder": [
+      "kreisbote-weilheim-2026"
+     ]
+    },
+    {
+     "id": "sykler",
+     "tittel": {
+      "no": "Symaskiner og sykler under samme tak",
+      "da": "Symaskiner og cykler under samme tag",
+      "sv": "Symaskiner och cyklar under samma tak",
+      "en": "Sewing machines and bicycles under one roof",
+      "de": "Nähmaschinen und Fahrräder unter einem Dach"
+     },
+     "tekst": {
+      "no": "I Halmstad i Sverige åpnet en mann symaskinbutikk med verksted i 1877. Han solgte maskiner, reservedeler og olje og reparerte det som gikk i stykker. Fra rundt 1880 tok han også inn sykler. Etter hvert overtok syklene, og på 1950-tallet lå verkstedet i en kjeller.",
+      "da": "I Halmstad i Sverige åbnede en mand symaskinebutik med værksted i 1877. Han solgte maskiner, reservedele og olie og reparerede det, der gik i stykker. Fra omkring 1880 tog han også cykler ind. Efterhånden overtog cyklerne, og i 1950'erne lå værkstedet i en kælder.",
+      "sv": "I Halmstad öppnade en man symaskinsaffär med verkstad 1877. Han sålde maskiner, reservdelar och olja och reparerade det som gick sönder. Från omkring 1880 tog han också in cyklar. Så småningom tog cyklarna över, och på 1950-talet låg verkstaden i en källare.",
+      "en": "In Halmstad, Sweden, a man opened a sewing machine shop with a workshop in 1877. He sold machines, spare parts and oil and repaired what broke. From about 1880 he also brought in bicycles. In time the bicycles took over, and in the 1950s the workshop was in a basement.",
+      "de": "In Halmstad in Schweden eröffnete ein Mann 1877 einen Nähmaschinenladen mit Werkstatt. Er verkaufte Maschinen, Ersatzteile und Öl und reparierte, was kaputtging. Ab etwa 1880 kamen Fahrräder dazu. Mit der Zeit überwogen die Fahrräder, und in den 1950er Jahren lag die Werkstatt in einem Keller."
+     },
+     "kilder": [
+      "hallandsposten-hejdeman"
+     ]
+    },
+    {
+     "id": "tilbygg",
+     "tittel": {
+      "no": "Bygd på huset",
+      "da": "Bygget til huset",
+      "sv": "Utbyggd på huset",
+      "en": "Added to the house",
+      "de": "Am Haus angebaut"
+     },
+     "tekst": {
+      "no": "En finmekaniker og kona åpnet i 1964 en liten butikk i Bayern med symaskiner til hjemmet, skrivemaskiner og regnemaskiner. To år senere måtte de bygge et verksted på huset fordi så mange kom. Senere gikk firmaet mest over til industrimaskiner.",
+      "da": "En finmekaniker og hans kone åbnede i 1964 en lille butik i Bayern med symaskiner til hjemmet, skrivemaskiner og regnemaskiner. To år senere måtte de bygge et værksted til huset, fordi så mange kom. Senere gik firmaet mest over til industrimaskiner.",
+      "sv": "En finmekaniker och hans fru öppnade 1964 en liten butik i Bayern med symaskiner för hemmet, skrivmaskiner och räknemaskiner. Två år senare fick de bygga ut huset med en verkstad eftersom så många kom. Senare gick företaget mest över till industrimaskiner.",
+      "en": "In 1964 a precision mechanic and his wife opened a small shop in Bavaria selling household sewing machines, typewriters and adding machines. Two years later they had to add a workshop to the house because so many people came. Later the firm moved mostly to industrial machines.",
+      "de": "Ein Feinmechaniker und seine Frau eröffneten 1964 in Bayern einen kleinen Laden für Haushaltsnähmaschinen, Schreibmaschinen und Rechenmaschinen. Zwei Jahre später bauten sie wegen der großen Nachfrage eine Werkstatt an das Haus an. Später ging die Firma vor allem zu Industriemaschinen über."
+     },
+     "kilder": [
+      "bischof-historie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hjemme",
+   "tittel": {
+    "no": "Når mekanikeren kom hjem til deg",
+    "da": "Når mekanikeren kom hjem til dig",
+    "sv": "När mekanikern kom hem till dig",
+    "en": "When the mechanic came to you",
+    "de": "Wenn der Mechaniker nach Hause kam"
+   },
+   "avsnitt": [
+    {
+     "id": "agenten-alt",
+     "tittel": {
+      "no": "Agenten måtte kunne alt",
+      "da": "Agenten skulle kunne det hele",
+      "sv": "Agenten måste kunna allt",
+      "en": "The agent had to do everything",
+      "de": "Der Vertreter musste alles können"
+     },
+     "tekst": {
+      "no": "På landet i Sverige reiste symaskinagentene fra hus til hus, med hest, båt, sykkel og senere bil. En agent skulle ikke bare selge. Han skulle også være mekaniker, lærer, bokholder og den som krevde inn pengene.",
+      "da": "På landet i Sverige rejste symaskineagenterne fra hus til hus med hest, båd, cykel og senere bil. En agent skulle ikke kun sælge. Han skulle også være mekaniker, lærer, bogholder og den, der krævede pengene ind.",
+      "sv": "På landsbygden i Sverige reste symaskinsagenterna från hus till hus med häst, båt, cykel och senare bil. En agent skulle inte bara sälja. Han skulle också vara mekaniker, lärare, bokförare och den som drev in pengarna.",
+      "en": "In the Swedish countryside, sewing machine agents travelled from house to house by horse, boat, bicycle and later car. An agent was not only there to sell. He also had to be a mechanic, teacher, bookkeeper and the one who collected the money.",
+      "de": "Auf dem Land in Schweden reisten die Nähmaschinenvertreter von Haus zu Haus, mit Pferd, Boot, Fahrrad und später Auto. Ein Vertreter sollte nicht nur verkaufen. Er musste auch Mechaniker, Lehrer und Buchhalter sein und das Geld einziehen."
+     },
+     "kilder": [
+      "foretagshistoria-singer-2020"
+     ]
+    },
+    {
+     "id": "servicebil",
+     "tittel": {
+      "no": "Servicebilen med rød S",
+      "da": "Servicebilen med rødt S",
+      "sv": "Servicebilen med rött S",
+      "en": "The service car with the red S",
+      "de": "Der Servicewagen mit dem roten S"
+     },
+     "tekst": {
+      "no": "I USA i 1957 kunne du ringe til Singer og få en mekaniker hjem. Bilen hadde den samme røde S-en som butikken. Du fikk vite hva det ville koste, og måtte si ja før arbeidet begynte. Slik beskrev firmaet det selv i bruksanvisningen.",
+      "da": "I USA i 1957 kunne du ringe til Singer og få en mekaniker hjem. Bilen havde det samme røde S som butikken. Du fik at vide, hvad det ville koste, og skulle sige ja, før arbejdet begyndte. Sådan beskrev firmaet det selv i brugsanvisningen.",
+      "sv": "I USA 1957 kunde du ringa till Singer och få hem en mekaniker. Bilen hade samma röda S som butiken. Du fick veta vad det skulle kosta och fick säga ja innan arbetet började. Så beskrev företaget det självt i bruksanvisningen.",
+      "en": "In the United States in 1957 you could phone Singer and have a mechanic come to your home. The car carried the same red S as the shop. You were told what it would cost and had to agree before work began. That is how the firm itself described it in the manual.",
+      "de": "In den USA konnte man 1957 bei Singer anrufen und einen Mechaniker kommen lassen. Der Wagen trug dasselbe rote S wie der Laden. Man erfuhr, was es kosten würde, und musste zustimmen, bevor die Arbeit begann. So beschrieb es die Firma selbst in der Anleitung."
+     },
+     "kilder": [
+      "singer-99-manual-1957"
+     ]
+    },
+    {
+     "id": "langt-unna",
+     "tittel": {
+      "no": "Langt fra nærmeste verksted",
+      "da": "Langt fra nærmeste værksted",
+      "sv": "Långt från närmaste verkstad",
+      "en": "Far from the nearest workshop",
+      "de": "Weit weg von der nächsten Werkstatt"
+     },
+     "tekst": {
+      "no": "Mange amerikanere kjøpte symaskin fra postordrefirmaet Sears. Gikk den i stykker, måtte de sende den tilbake til firmaet. Det ble enklere da Sears åpnet varehus fra 1924. Da kunne kunden ta med maskinen til det nærmeste.",
+      "da": "Mange amerikanere købte symaskine fra postordrefirmaet Sears. Gik den i stykker, måtte de sende den tilbage til firmaet. Det blev lettere, da Sears åbnede varehuse fra 1924. Så kunne kunden tage maskinen med til det nærmeste.",
+      "sv": "Många amerikaner köpte symaskin från postorderföretaget Sears. Gick den sönder fick de skicka tillbaka den till företaget. Det blev enklare när Sears öppnade varuhus från 1924. Då kunde kunden ta med maskinen till det närmaste.",
+      "en": "Many Americans bought their sewing machine by mail order from Sears. If it broke, they had to ship it back to the company. This became easier when Sears opened department stores from 1924. Customers could then take the machine to the nearest one.",
+      "de": "Viele Menschen in den USA kauften ihre Nähmaschine beim Versandhaus Sears. Ging sie kaputt, mussten sie sie an die Firma schicken. Das wurde einfacher, als Sears ab 1924 Kaufhäuser eröffnete. Dann konnte man die Maschine zum nächsten bringen."
+     },
+     "kilder": [
+      "ismacs-sears"
+     ]
+    },
+    {
+     "id": "bare-mekaniske",
+     "tittel": {
+      "no": "Hjemmebesøk for gamle maskiner",
+      "da": "Hjemmebesøg for gamle maskiner",
+      "sv": "Hembesök för gamla maskiner",
+      "en": "House calls for old machines",
+      "de": "Hausbesuche für alte Maschinen"
+     },
+     "tekst": {
+      "no": "I Herford i Tyskland reiste en 89 år gammel forhandler i 2017 fortsatt hjem til kunder en eller to ganger i måneden. Han tok bare de helt mekaniske maskinene. Verkstedet lå i kjelleren under butikken, og der var sønnen mester i faget.",
+      "da": "I Herford i Tyskland tog en 89-årig forhandler i 2017 stadig hjem til kunder en eller to gange om måneden. Han tog kun de helt mekaniske maskiner. Værkstedet lå i kælderen under butikken, og der var sønnen mester i faget.",
+      "sv": "I Herford i Tyskland åkte en 89-årig återförsäljare 2017 fortfarande hem till kunder en eller två gånger i månaden. Han tog bara de helt mekaniska maskinerna. Verkstaden låg i källaren under butiken, och där var sonen mästare i yrket.",
+      "en": "In Herford, Germany, an 89-year-old dealer was still visiting customers at home once or twice a month in 2017. He only took on the purely mechanical machines. The workshop was in the basement of the shop, run by his son, a master of the trade.",
+      "de": "In Herford fuhr ein 89-jähriger Händler 2017 noch ein- oder zweimal im Monat zur Kundschaft nach Hause. Er übernahm nur die rein mechanischen Maschinen. Die Werkstatt lag im Keller des Ladens und wurde von seinem Sohn, einem Mechanikermeister, geführt."
+     },
+     "kilder": [
+      "westfalenblatt-herford-2017"
+     ]
+    },
+    {
+     "id": "rullende",
+     "tittel": {
+      "no": "Verkstedet på hjul",
+      "da": "Værkstedet på hjul",
+      "sv": "Verkstaden på hjul",
+      "en": "The workshop on wheels",
+      "de": "Die Werkstatt auf Rädern"
+     },
+     "tekst": {
+      "no": "I 2019 innredet en dansk symaskintekniker en varebil som verksted og kjørte ut til kunder i Østjylland. Der reparerte han maskinen på stedet. Han kunne også ta med nye maskiner, så folk fikk prøve dem hjemme. Ideen kom fra Nederland.",
+      "da": "I 2019 indrettede en dansk symaskinetekniker en varebil som værksted og kørte ud til kunder i Østjylland. Der reparerede han maskinen på stedet. Han kunne også tage nye maskiner med, så folk kunne prøve dem hjemme. Ideen kom fra Holland.",
+      "sv": "År 2019 inredde en dansk symaskinstekniker en skåpbil som verkstad och körde ut till kunder på östra Jylland. Där reparerade han maskinen på plats. Han kunde också ta med nya maskiner så att folk fick prova dem hemma. Idén kom från Nederländerna.",
+      "en": "In 2019 a Danish sewing machine technician fitted out a van as a workshop and drove out to customers in East Jutland. He repaired the machine on the spot. He could also bring new machines for people to try at home. The idea came from the Netherlands.",
+      "de": "2019 richtete ein dänischer Nähmaschinentechniker einen Lieferwagen als Werkstatt ein und fuhr zur Kundschaft in Ostjütland. Dort reparierte er die Maschine an Ort und Stelle. Er konnte auch neue Maschinen zum Ausprobieren mitbringen. Die Idee kam aus den Niederlanden."
+     },
+     "kilder": [
+      "fjordavisen-rullende-2019"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "garanti",
+   "tittel": {
+    "no": "Garanti, deler og pris",
+    "da": "Garanti, dele og pris",
+    "sv": "Garanti, delar och pris",
+    "en": "Guarantee, parts and price",
+    "de": "Garantie, Teile und Preis"
+   },
+   "avsnitt": [
+    {
+     "id": "bare-egne",
+     "tittel": {
+      "no": "Bare firmaets egne folk",
+      "da": "Kun firmaets egne folk",
+      "sv": "Bara företagets egna",
+      "en": "Only the firm’s own people",
+      "de": "Nur eigene Leute"
+     },
+     "tekst": {
+      "no": "Singer skrev i bruksanvisningen at bare godkjente Singer-folk burde reparere maskinen. Ekte nåler, olje og deler fikk du bare hos dem. Det ga trygghet, men det sørget også for at pengene ble i firmaet.",
+      "da": "Singer skrev i brugsanvisningen, at kun godkendte Singer-folk burde reparere maskinen. Ægte nåle, olie og dele fik du kun hos dem. Det gav tryghed, men det sørgede også for, at pengene blev i firmaet.",
+      "sv": "Singer skrev i bruksanvisningen att bara godkända Singerombud borde reparera maskinen. Äkta nålar, olja och delar fick du bara hos dem. Det gav trygghet, men det såg också till att pengarna stannade i företaget.",
+      "en": "Singer wrote in the manual that only authorised Singer representatives should repair the machine. Genuine needles, oil and parts came only from them. That gave reassurance, but it also kept the money within the firm.",
+      "de": "Singer schrieb in der Anleitung, nur zugelassene Singer-Leute sollten die Maschine reparieren. Echte Nadeln, Öl und Teile gab es nur bei ihnen. Das gab Sicherheit, sorgte aber auch dafür, dass das Geld in der Firma blieb."
+     },
+     "kilder": [
+      "singer-66-18-manual"
+     ]
+    },
+    {
+     "id": "livstid",
+     "tittel": {
+      "no": "«Livstidsgaranti»: på hva?",
+      "da": "«Livstidsgaranti»: på hvad?",
+      "sv": "”Livstidsgaranti”: på vad?",
+      "en": "“Lifetime guarantee”: of what?",
+      "de": "„Lebenslange Garantie“: worauf?"
+     },
+     "tekst": {
+      "no": "Garanti kunne bety så mangt. Et firma i New York reklamerte med livstidsgaranti på symaskinene uten å si hva den gjaldt. I 1952 bestemte handelstilsynet i USA at firmaet måtte skrive tydelig hva garantien dekket, og hvordan den skulle oppfylles.",
+      "da": "Garanti kunne betyde mange ting. Et firma i New York reklamerede med livstidsgaranti på symaskinerne uden at sige, hvad den gjaldt. I 1952 bestemte handelstilsynet i USA, at firmaet tydeligt skulle skrive, hvad garantien dækkede, og hvordan den skulle opfyldes.",
+      "sv": "Garanti kunde betyda lite av varje. Ett företag i New York gjorde reklam för livstidsgaranti på symaskinerna utan att säga vad den gällde. År 1952 beslutade handelsmyndigheten i USA att företaget tydligt måste skriva vad garantin omfattade och hur den skulle uppfyllas.",
+      "en": "A guarantee could mean many things. A firm in New York advertised a lifetime guarantee on its sewing machines without saying what it covered. In 1952 the US trade commission ordered the firm to state clearly what the guarantee covered and how it would be honoured.",
+      "de": "Garantie konnte vieles bedeuten. Eine Firma in New York warb mit lebenslanger Garantie auf ihre Nähmaschinen, ohne zu sagen, wofür sie galt. 1952 ordnete die US-Handelsaufsicht an, dass die Firma deutlich angeben musste, was die Garantie umfasste und wie sie erfüllt wird."
+     },
+     "kilder": [
+      "ftc-state-sewing-1952"
+     ]
+    },
+    {
+     "id": "ti-ar",
+     "tittel": {
+      "no": "Ti års garanti i Argentina",
+      "da": "Ti års garanti i Argentina",
+      "sv": "Tio års garanti i Argentina",
+      "en": "Ten years’ guarantee in Argentina",
+      "de": "Zehn Jahre Garantie in Argentinien"
+     },
+     "tekst": {
+      "no": "Symaskinene fra Godeco i Argentina ble solgt med ti års garanti. I pakken lå også bruksanvisning, verktøy og olje. Det kan tyde på at eieren skulle ta seg av det daglige stellet selv.",
+      "da": "Symaskinerne fra Godeco i Argentina blev solgt med ti års garanti. I pakken lå også brugsanvisning, værktøj og olie. Det kan tyde på, at ejeren selv skulle klare den daglige pleje.",
+      "sv": "Symaskinerna från Godeco i Argentina såldes med tio års garanti. I paketet låg också bruksanvisning, verktyg och olja. Det kan tyda på att ägaren själv skulle klara den dagliga skötseln.",
+      "en": "Sewing machines from Godeco in Argentina were sold with a ten-year guarantee. The package also held a manual, tools and oil. This may suggest that owners were expected to manage the everyday care themselves.",
+      "de": "Die Nähmaschinen von Godeco in Argentinien wurden mit zehn Jahren Garantie verkauft. Dazu gehörten auch Anleitung, Werkzeug und Öl. Das könnte darauf hindeuten, dass man die alltägliche Pflege selbst übernehmen sollte."
+     },
+     "kilder": [
+      "disur-godeco-2017"
+     ]
+    },
+    {
+     "id": "butikk-borte",
+     "tittel": {
+      "no": "Når butikken er borte",
+      "da": "Når butikken er væk",
+      "sv": "När butiken är borta",
+      "en": "When the shop is gone",
+      "de": "Wenn es den Laden nicht mehr gibt"
+     },
+     "tekst": {
+      "no": "Hva skjer med garantien når butikken legges ned? I Danmark tok teknikeren med det rullende verkstedet over service for kundene til to nedlagte butikker i Randers og Aalborg. Han reparerte også maskiner med garanti som var kjøpt i supermarked.",
+      "da": "Hvad sker der med garantien, når butikken lukker? I Danmark overtog teknikeren med det rullende værksted service for kunderne i to lukkede butikker i Randers og Aalborg. Han reparerede også maskiner med garanti, der var købt i supermarkeder.",
+      "sv": "Vad händer med garantin när butiken läggs ner? I Danmark tog teknikern med den rullande verkstaden över servicen för kunderna till två nedlagda butiker i Randers och Ålborg. Han reparerade också maskiner med garanti som var köpta i stormarknader.",
+      "en": "What happens to the guarantee when the shop closes? In Denmark, the technician with the mobile workshop took over service for customers of two closed shops in Randers and Aalborg. He also did guarantee repairs on machines bought in supermarkets.",
+      "de": "Was passiert mit der Garantie, wenn der Laden schließt? In Dänemark übernahm der Techniker mit der rollenden Werkstatt den Service für die Kundschaft zweier geschlossener Läden in Randers und Aalborg. Er machte auch Garantiereparaturen an Maschinen aus Supermärkten."
+     },
+     "kilder": [
+      "fjordavisen-rullende-2019"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "folkene",
+   "tittel": {
+    "no": "De som reparerte",
+    "da": "Dem, der reparerede",
+    "sv": "De som reparerade",
+    "en": "The people who did the repairs",
+    "de": "Die Menschen, die reparierten"
+   },
+   "avsnitt": [
+    {
+     "id": "to-uker",
+     "tittel": {
+      "no": "To uker, og så alene",
+      "da": "To uger og så alene",
+      "sv": "Två veckor och sedan ensam",
+      "en": "Two weeks, then alone",
+      "de": "Zwei Wochen, dann allein"
+     },
+     "tekst": {
+      "no": "En reparatør i Dublin begynte hos Singer rett etter skolen, rundt 1970. Han fikk omtrent to ukers opplæring i det store verkstedet. Så var han den eneste reparatøren i sin butikk og måtte lære resten underveis. Senere gikk han på Singers kurs i England.",
+      "da": "En reparatør i Dublin begyndte hos Singer lige efter skolen, omkring 1970. Han fik omtrent to ugers oplæring i det store værksted. Så var han den eneste reparatør i sin butik og måtte lære resten undervejs. Senere kom han på Singers kurser i England.",
+      "sv": "En reparatör i Dublin började hos Singer direkt efter skolan, omkring 1970. Han fick ungefär två veckors upplärning i den stora verkstaden. Sedan var han den enda reparatören i sin butik och fick lära sig resten efter hand. Senare gick han Singers kurser i England.",
+      "en": "A repairer in Dublin joined Singer straight from school, around 1970. He had about two weeks’ training in the big workshop. Then he was the only repairer in his shop and had to learn the rest as he went. Later he attended Singer courses in England.",
+      "de": "Ein Mechaniker in Dublin fing um 1970 direkt nach der Schule bei Singer an. Er wurde etwa zwei Wochen in der großen Werkstatt angelernt. Danach war er in seinem Laden der einzige und lernte den Rest bei der Arbeit. Später besuchte er Singer-Kurse in England."
+     },
+     "kilder": [
+      "totallydublin-reparator-2017"
+     ]
+    },
+    {
+     "id": "ascoli-mekanikere",
+     "tittel": {
+      "no": "Faget gikk videre",
+      "da": "Faget gik videre",
+      "sv": "Yrket fördes vidare",
+      "en": "The trade was passed on",
+      "de": "Das Handwerk wurde weitergegeben"
+     },
+     "tekst": {
+      "no": "I Singer-butikken i Ascoli Piceno i Italia satte mekanikerne sammen maskinene som kom i deler fra fabrikken. En av dem som begynte i 1986, lærte faget av de eldre og på kurs i Milano. Han tar også vare på deler fra gamle maskiner.",
+      "da": "I Singer-butikken i Ascoli Piceno i Italien samlede mekanikerne maskinerne, der kom i dele fra fabrikken. En af dem, der begyndte i 1986, lærte faget af de ældre og på kurser i Milano. Han gemmer også dele fra gamle maskiner.",
+      "sv": "I Singerbutiken i Ascoli Piceno i Italien satte mekanikerna ihop maskinerna som kom i delar från fabriken. En av dem, som började 1986, lärde sig yrket av de äldre och på kurser i Milano. Han tar också vara på delar från gamla maskiner.",
+      "en": "In the Singer shop in Ascoli Piceno, Italy, the mechanics assembled machines that came in parts from the factory. One who started in 1986 learned the trade from the older men and on courses in Milan. He also saves parts from old machines.",
+      "de": "Im Singer-Laden in Ascoli Piceno in Italien bauten die Mechaniker die Maschinen zusammen, die zerlegt aus der Fabrik kamen. Einer, der 1986 anfing, lernte das Handwerk von den Älteren und in Kursen in Mailand. Er hebt auch Teile alter Maschinen auf."
+     },
+     "kilder": [
+      "cronachepicene-singer-ascoli"
+     ]
+    },
+    {
+     "id": "selger-og-mekaniker",
+     "tittel": {
+      "no": "Selger og reparatør i én person",
+      "da": "Sælger og reparatør i én person",
+      "sv": "Säljare och reparatör i en person",
+      "en": "Seller and repairer in one",
+      "de": "Verkäufer und Mechaniker in einer Person"
+     },
+     "tekst": {
+      "no": "Tidlig i 1970-årene ble en mann i Finspång i Sverige hentet fra forsikringsbransjen til Husqvarna i Norrköping. Der solgte og reparerte han symaskiner. Femti år senere holdt han fortsatt på. Da han hadde satt i stand en maskin fra 1950-årene, sa han at den ville holde i 50 år til.",
+      "da": "Tidligt i 1970'erne blev en mand i Finspång i Sverige hentet fra forsikringsbranchen til Husqvarna i Norrköping. Der solgte og reparerede han symaskiner. Halvtreds år senere var han stadig i gang. Om en maskine fra 1950'erne sagde han, at nu holder den i 50 år til.",
+      "sv": "I början av 1970-talet värvades en man i Finspång från försäkringsbranschen till Husqvarna i Norrköping. Där sålde och reparerade han symaskiner. Femtio år senare höll han fortfarande på. Om en maskin från 1950-talet sa han att nu håller den i 50 år till.",
+      "en": "In the early 1970s a man in Finspång, Sweden, was recruited from the insurance trade to Husqvarna in Norrköping. There he sold and repaired sewing machines. Fifty years later he was still at it. Of a machine from the 1950s he said that it would now last another 50 years.",
+      "de": "Anfang der 1970er Jahre wurde ein Mann im schwedischen Finspång aus der Versicherungsbranche zu Husqvarna in Norrköping geholt. Dort verkaufte und reparierte er Nähmaschinen. Fünfzig Jahre später machte er es immer noch. Über eine Maschine aus den 1950er Jahren sagte er, sie halte nun weitere 50 Jahre."
+     },
+     "kilder": [
+      "nt-finspang-2021"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faerre",
+   "tittel": {
+    "no": "Da verkstedene ble færre",
+    "da": "Da værkstederne blev færre",
+    "sv": "När verkstäderna blev färre",
+    "en": "When the workshops became fewer",
+    "de": "Als die Werkstätten weniger wurden"
+   },
+   "avsnitt": [
+    {
+     "id": "singer-1986",
+     "tittel": {
+      "no": "Singer slapp taket",
+      "da": "Singer gav slip",
+      "sv": "Singer släppte taget",
+      "en": "Singer let go",
+      "de": "Singer zog sich zurück"
+     },
+     "tekst": {
+      "no": "I 1986 skilte Singer ut symaskinene i et eget firma. De 1600 butikkene og verkstedene Singer eide selv, ble lagt ned eller gjort selvstendige. Firmaets eget nett av verksteder var dermed borte.",
+      "da": "I 1986 skilte Singer symaskinerne ud i et eget firma. De 1600 butikker og værksteder, Singer selv ejede, blev lukket eller gjort selvstændige. Dermed var firmaets eget net af værksteder væk.",
+      "sv": "År 1986 skilde Singer ut symaskinerna i ett eget företag. De 1 600 butiker och verkstäder som Singer själv ägde lades ner eller blev självständiga. Därmed var företagets eget nät av verkstäder borta.",
+      "en": "In 1986 Singer spun off its sewing machines into a separate company. The 1,600 shops and workshops Singer owned itself were closed or made independent. The firm’s own network of workshops was gone.",
+      "de": "1986 gliederte Singer die Nähmaschinen in eine eigene Firma aus. Die 1600 eigenen Läden und Werkstätten wurden geschlossen oder selbstständig. Damit war das eigene Werkstattnetz der Firma verschwunden."
+     },
+     "kilder": [
+      "bicoastal-historie"
+     ]
+    },
+    {
+     "id": "fire-igjen",
+     "tittel": {
+      "no": "Fire igjen i Dublin",
+      "da": "Fire tilbage i Dublin",
+      "sv": "Fyra kvar i Dublin",
+      "en": "Four left in Dublin",
+      "de": "Vier sind in Dublin übrig"
+     },
+     "tekst": {
+      "no": "I 2017 mente reparatøren i Dublin at det kanskje var fire igjen i byen som ham, de fleste rundt 60 år. Kundene kom likevel, blant dem studenter fra kunst- og designskoler.",
+      "da": "I 2017 mente reparatøren i Dublin, at der måske var fire tilbage i byen som ham, de fleste omkring 60 år. Kunderne kom alligevel, blandt dem studerende fra kunst- og designskoler.",
+      "sv": "År 2017 trodde reparatören i Dublin att det kanske fanns fyra kvar i staden som han, de flesta runt 60 år. Kunderna kom ändå, bland dem studenter från konst- och designskolor.",
+      "en": "In 2017 the repairer in Dublin thought there were perhaps four like him left in the city, most of them around 60. Customers still came, among them students from art and design colleges.",
+      "de": "2017 schätzte der Mechaniker in Dublin, dass es in der Stadt vielleicht noch vier wie ihn gab, die meisten um die 60. Die Kundschaft kam trotzdem, darunter Studierende von Kunst- und Designhochschulen."
+     },
+     "kilder": [
+      "totallydublin-reparator-2017"
+     ]
+    },
+    {
+     "id": "verksted-igjen",
+     "tittel": {
+      "no": "Butikken stenger, verkstedet blir",
+      "da": "Butikken lukker, værkstedet bliver",
+      "sv": "Butiken stänger, verkstaden blir kvar",
+      "en": "The shop closes, the workshop stays",
+      "de": "Der Laden schließt, die Werkstatt bleibt"
+     },
+     "tekst": {
+      "no": "Pfaff-butikken i Weilheim skal stenge ved utgangen av 2026, etter nesten 110 år. Eieren forteller om kunder som prøver maskinen i butikken og så kjøper den billigere på nettet. Verkstedet i bakgården fortsetter. Rundt 50 maskiner ventet på reparasjon da avisen var på besøk.",
+      "da": "Pfaff-butikken i Weilheim skal lukke ved udgangen af 2026 efter næsten 110 år. Ejeren fortæller om kunder, der prøver maskinen i butikken og så køber den billigere på nettet. Værkstedet i baggården fortsætter. Omkring 50 maskiner ventede på reparation, da avisen var på besøg.",
+      "sv": "Pfaffbutiken i Weilheim ska stänga i slutet av 2026, efter nästan 110 år. Ägaren berättar om kunder som provar maskinen i butiken och sedan köper den billigare på nätet. Verkstaden på bakgården fortsätter. Omkring 50 maskiner väntade på reparation när tidningen var på besök.",
+      "en": "The Pfaff shop in Weilheim is due to close at the end of 2026, after almost 110 years. The owner tells of customers who try a machine in the shop and then buy it for less online. The workshop at the back carries on. About 50 machines were waiting for repair when the newspaper visited.",
+      "de": "Der Pfaff-Laden in Weilheim soll Ende 2026 nach fast 110 Jahren schließen. Der Inhaber erzählt von Leuten, die Maschinen im Laden testen und dann günstiger im Internet kaufen. Die Werkstatt im Rückgebäude macht weiter. Etwa 50 Maschinen warteten beim Besuch der Zeitung auf die Reparatur."
+     },
+     "kilder": [
+      "kreisbote-weilheim-2026"
+     ]
+    }
+   ]
+  }
+ ]
+}

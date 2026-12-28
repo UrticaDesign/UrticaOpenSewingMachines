@@ -30,7 +30,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "rettssaker", "sammenlign", "singersystemet", "organisering", "patentkrigen", "ligner", "utvikling", "zigzag", "casas", "tavaro", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "patentkrigen", "ligner", "utvikling", "zigzag", "casas", "tavaro", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
 
 
 class Feil(Exception):
@@ -66,7 +66,7 @@ def last():
         "maskiner": [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROT / "data/maskiner").glob("*.json"))],
         "kilder": les("data/kilder.json"), "sikkerhet": les("data/sikkerhet.json"), "sjekkliste": les("data/sjekkliste.json"),
         "raad": les("data/raad.json"), "ordliste": les("data/ordliste.json"), "merker": les("data/merker.json"), "historie": les("data/historie.json"), "sytips": les("data/sytips.json"), # Siden om trygg bruk kan utelates der koden er åpen, til en fagperson har sjekket den.
-        **{s: les(f"data/{s}.json") for s in TEMASIDER if s != "tryggbruk" or (ROT / "data/tryggbruk.json").exists()}, "tilbehor": les("data/tilbehor.json"), "sommer": les("data/sommer.json"), "steder": les("data/steder.json"), "singer_fabrikker": les("data/singer_fabrikker.json"), "virker": les("data/virker.json"),
+        **{s: les(f"data/{s}.json") for s in TEMASIDER if s != "tryggbruk" or (ROT / "data/tryggbruk.json").exists()}, "tilbehor": les("data/tilbehor.json"), "sommer": les("data/sommer.json"), "steder": les("data/steder.json"), "singer_fabrikker": les("data/singer_fabrikker.json"), "fabrikker": les("data/fabrikker.json"), "virker": les("data/virker.json"),
         "tegninger": tegninger(),
     }
 
@@ -215,6 +215,7 @@ def kontroller(d):
     feil += kontroller_tidslinje(d)
     feil += kontroller_steder(d["steder"], kilder)
     feil += kontroller_singer_fabrikker(d, kilder)
+    feil += kontroller_fabrikker(d, kilder)
     for x in sytipsliste(d["sytips"]):
         if not x["kilder"] or not set(x["kilder"]) <= set(kilder):
             feil.append(f"sytips «{x['tittel']['no']}»: mangler gyldig kilde")
@@ -223,6 +224,8 @@ def kontroller(d):
             feil.append(f"virker «{(x.get('tittel') or x['tekst'])['no'][:40]}»: mangler gyldig kilde")
     feil += kontroller_stikkord(les("data/stikkord.json"), kilder)
     feil += kontroller_sommer(d, kilder)
+    if "nettverk" in d:
+        feil += kontroller_nettverk(d["nettverk"], kilder)
     for side in (s for s in TEMASIDER if s in d):
         for y in [y for x in d[side]["deler"] for y in x["avsnitt"]]:
             if not y["kilder"] or not set(y["kilder"]) <= set(kilder):
@@ -263,6 +266,26 @@ def tidslinjemaal(d):
     """Stedene i verktøyet en hendelse kan lenke til."""
     return ({"maskin-" + str(m.get("id")) for m in d["maskiner"]} | {merke_id(str(m.get("merke"))) for m in d["maskiner"]}
             | {"historie-" + x["id"] for x in d["historie"]["deler"]} | {s for s in TEMASIDER if s in d})
+
+
+def kontroller_nettverk(n, kilder):
+    """Forbindelsene må gå mellom kjente firmaer, og årene til produsentene må stå i rekkefølge og ha gyldige kilder."""
+    feil, firmaer = [], {f["id"] for f in n["firmaer"]}
+    for y in [y for x in n["deler"] for y in x["avsnitt"] if "par" in y]:
+        if y["type"] not in ("kjop", "patent", "bygd", "folk") or not {i for p in y["par"] for i in p} | set(y.get("inn", [])) <= firmaer:
+            feil.append(f"nettverk {y['id']}: ukjent type eller firma")
+        if y.get("slutt", y["aar"]) < y["aar"]:
+            feil.append(f"nettverk {y['id']}: slutter før den begynner")
+    sett = set()
+    for p in n["produsenter"]:
+        fra, til, sen = p["sy"][0] or p.get("kjent"), p["sy"][1], p.get("sen", {})
+        ender = [a for a in (til, p.get("sist"), sen.get("til"), sen.get("sist")) if isinstance(a, int)]
+        if p["id"] in sett or not fra or not (ender or til == "naa") or any(a < fra for a in ender) or p.get("firma", [fra])[0] > fra:
+            feil.append(f"produsent {p['id']}: id brukt to ganger, eller årene mangler eller står i feil rekkefølge")
+        if not p["kilder"] or not set(p["kilder"]) | set(sen.get("kilder", [])) <= set(kilder):
+            feil.append(f"produsent {p['id']}: mangler gyldig kilde")
+        sett.add(p["id"])
+    return feil
 
 
 def kontroller_fargerad(n, y, del_):
@@ -311,6 +334,23 @@ def kontroller_steder(s, kilder):
         ukjent = [i for i in p["kilder"] if i not in kilder]
         if ukjent:
             feil.append(f"sted {p['id']}: ukjent kilde {', '.join(ukjent)}")
+    return feil
+
+
+def kontroller_fabrikker(d, kilder):
+    """Hvert årstall må ha kilder og komme i rekkefølge. Er sluttåret ukjent, står «til» tomt (null), og «sist» er de siste årene vi vet at fabrikken laget symaskiner."""
+    feil, sett, steder = [], set(), {p["id"] for p in d["steder"]["steder"]}
+    for p in d["fabrikker"]:
+        n = f"fabrikk {p['id']}"
+        if p["id"] in sett or not re.fullmatch(r"[a-z0-9-]+", p["id"]) or p["sted"] not in steder:
+            feil.append(f"{n}: id-en er ugyldig eller brukt to ganger, eller stedet finnes ikke")
+        sett.add(p["id"])
+        aar = [p["fra"]] + p["sist"] + ([p["til"]] if p["til"] else [])
+        if any(x["slag"] not in ("", "ca", "senest", "tiaar") or not isinstance(x["aar"], int) for x in aar) or [x["aar"] for x in aar] != sorted(x["aar"] for x in aar):
+            feil.append(f"{n}: årene er ugyldige eller står i feil rekkefølge")
+        for x in aar + p["avsnitt"]:
+            if not x["kilder"] or not set(x["kilder"]) <= set(kilder):
+                feil.append(f"{n}: mangler gyldig kilde")
     return feil
 
 
@@ -630,12 +670,23 @@ def bare_godkjent(d):
     d["singer_fabrikker"] = [x for x in d["singer_fabrikker"] if x["avsnitt"] and set(x["avsnitt"][0]["kilder"]) <= god]
     for x in d["singer_fabrikker"]:
         x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
+    # En fabrikk uten godkjent startår vises ikke. Andre år uten godkjent kilde tas ut.
+    d["fabrikker"] = [x for x in d["fabrikker"] if set(x["fra"]["kilder"]) <= god]
+    for x in d["fabrikker"]:
+        x["til"] = x["til"] if x["til"] and set(x["til"]["kilder"]) <= god else None
+        for del_ in ("sist", "avsnitt"):
+            x[del_] = [y for y in x[del_] if set(y["kilder"]) <= god]
     if "tryggbruk" in d and not trygg_bruk_sjekket():
         d = uten_trygg_bruk(d)
     for side in (s for s in TEMASIDER if s in d):
         for x in d[side]["deler"]:
             x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
         d[side]["deler"] = [x for x in d[side]["deler"] if x["avsnitt"]]
+    if "nettverk" in d:
+        n = d["nettverk"]
+        n["produsenter"] = [{k: v for k, v in p.items() if k != "sen" or set(v["kilder"]) <= god} for p in n["produsenter"] if set(p["kilder"]) <= god]
+        brukt = {i for x in n["deler"] for y in x["avsnitt"] for p in y.get("par", []) for i in p}
+        n["firmaer"] = [f for f in n["firmaer"] if f["id"] in brukt]
     for x in d["tilbehor"]["deler"]:
         x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
     for side in ("tilbehor", "monstre", "syom"):

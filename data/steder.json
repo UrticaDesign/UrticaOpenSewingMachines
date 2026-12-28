@@ -227,7 +227,8 @@
         "ssi-206",
         "ssi-306",
         "ssi-bridgeport",
-        "womens-bureau-9-1920"
+        "womens-bureau-9-1920",
+        "cooper-invention"
       ]
     },
     {
@@ -335,7 +336,8 @@
       ],
       "kilder": [
         "jensen-needle-bobbin-strike",
-        "wisconsin-singer-kort"
+        "wisconsin-singer-kort",
+        "cooper-invention"
       ]
     },
     {
@@ -364,7 +366,8 @@
         "case-white-cleveland",
         "jensen-needle-bobbin-strike",
         "smithsonian-white-pult-1888",
-        "ismacs-white-historie"
+        "ismacs-white-historie",
+        "cooper-invention"
       ]
     },
     {
@@ -1229,7 +1232,8 @@
         "vam-ward-1875",
         "hackney-rego-2023",
         "hansard-unigar-1934",
-        "smg-cornely"
+        "smg-cornely",
+        "ismacs-camden-chapman"
       ]
     },
     {
@@ -1439,7 +1443,8 @@
         "us-v-singer-sdny-1962",
         "moma-necchi-bf-1934",
         "moma-mirella-1956",
-        "mv-singer-1859"
+        "mv-singer-1859",
+        "cooper-invention"
       ]
     },
     {
@@ -7259,6 +7264,787 @@
       ],
       "kilder": [
         "oireachtas-japan-deler-1959"
+      ]
+    },
+    {
+      "id": "kolkata",
+      "type": "by",
+      "navn": {
+        "no": "Kolkata",
+        "da": "Kolkata",
+        "sv": "Kolkata",
+        "en": "Kolkata",
+        "de": "Kolkata"
+      },
+      "land": {
+        "no": "India",
+        "da": "Indien",
+        "sv": "Indien",
+        "en": "India",
+        "de": "Indien"
+      },
+      "lat": 22.57,
+      "lon": 88.36,
+      "ord": [
+        "Kolkata"
+      ],
+      "kilder": [
+        "theprint-usha"
+      ]
+    },
+    {
+      "id": "watertown-ct",
+      "type": "by",
+      "navn": {
+        "no": "Watertown, Connecticut",
+        "da": "Watertown, Connecticut",
+        "sv": "Watertown, Connecticut",
+        "en": "Watertown, Connecticut",
+        "de": "Watertown, Connecticut"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 41.61,
+      "lon": -73.12,
+      "ord": [
+        "Watertown, Connecticut"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "watertown-ny",
+      "type": "by",
+      "navn": {
+        "no": "Watertown, New York",
+        "da": "Watertown, New York",
+        "sv": "Watertown, New York",
+        "en": "Watertown, New York",
+        "de": "Watertown, New York"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 43.97,
+      "lon": -75.91,
+      "ord": [
+        "Watertown, New York"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "boston",
+      "type": "by",
+      "navn": {
+        "no": "Boston, Massachusetts",
+        "da": "Boston, Massachusetts",
+        "sv": "Boston, Massachusetts",
+        "en": "Boston, Massachusetts",
+        "de": "Boston, Massachusetts"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.36,
+      "lon": -71.06,
+      "ord": [
+        "Boston, Massachusetts"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "florence-ma",
+      "type": "by",
+      "navn": {
+        "no": "Florence, Massachusetts",
+        "da": "Florence, Massachusetts",
+        "sv": "Florence, Massachusetts",
+        "en": "Florence, Massachusetts",
+        "de": "Florence, Massachusetts"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.34,
+      "lon": -72.67,
+      "ord": [
+        "Florence, Massachusetts"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "hartford",
+      "type": "by",
+      "navn": {
+        "no": "Hartford, Connecticut",
+        "da": "Hartford, Connecticut",
+        "sv": "Hartford, Connecticut",
+        "en": "Hartford, Connecticut",
+        "de": "Hartford, Connecticut"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 41.76,
+      "lon": -72.68,
+      "ord": [
+        "Hartford, Connecticut"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "dayton",
+      "type": "by",
+      "navn": {
+        "no": "Dayton, Ohio",
+        "da": "Dayton, Ohio",
+        "sv": "Dayton, Ohio",
+        "en": "Dayton, Ohio",
+        "de": "Dayton, Ohio"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 39.76,
+      "lon": -84.19,
+      "ord": [
+        "Dayton, Ohio"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "orange-ma",
+      "type": "by",
+      "navn": {
+        "no": "Orange, Massachusetts",
+        "da": "Orange, Massachusetts",
+        "sv": "Orange, Massachusetts",
+        "en": "Orange, Massachusetts",
+        "de": "Orange, Massachusetts"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.59,
+      "lon": -72.31,
+      "ord": [
+        "Orange, Massachusetts"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "norwalk-oh",
+      "type": "by",
+      "navn": {
+        "no": "Norwalk, Ohio",
+        "da": "Norwalk, Ohio",
+        "sv": "Norwalk, Ohio",
+        "en": "Norwalk, Ohio",
+        "de": "Norwalk, Ohio"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 41.24,
+      "lon": -82.62,
+      "ord": [
+        "Norwalk, Ohio"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "belvidere",
+      "type": "by",
+      "navn": {
+        "no": "Belvidere, Illinois",
+        "da": "Belvidere, Illinois",
+        "sv": "Belvidere, Illinois",
+        "en": "Belvidere, Illinois",
+        "de": "Belvidere, Illinois"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.26,
+      "lon": -88.84,
+      "ord": [
+        "Belvidere, Illinois"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "rockford",
+      "type": "by",
+      "navn": {
+        "no": "Rockford, Illinois",
+        "da": "Rockford, Illinois",
+        "sv": "Rockford, Illinois",
+        "en": "Rockford, Illinois",
+        "de": "Rockford, Illinois"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.27,
+      "lon": -89.09,
+      "ord": [
+        "Rockford, Illinois"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "springfield-oh",
+      "type": "by",
+      "navn": {
+        "no": "Springfield, Ohio",
+        "da": "Springfield, Ohio",
+        "sv": "Springfield, Ohio",
+        "en": "Springfield, Ohio",
+        "de": "Springfield, Ohio"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 39.92,
+      "lon": -83.81,
+      "ord": [
+        "Springfield, Ohio"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "milwaukee",
+      "type": "by",
+      "navn": {
+        "no": "Milwaukee, Wisconsin",
+        "da": "Milwaukee, Wisconsin",
+        "sv": "Milwaukee, Wisconsin",
+        "en": "Milwaukee, Wisconsin",
+        "de": "Milwaukee, Wisconsin"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 43.04,
+      "lon": -87.91,
+      "ord": [
+        "Milwaukee, Wisconsin"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "philadelphia",
+      "type": "by",
+      "navn": {
+        "no": "Philadelphia, Pennsylvania",
+        "da": "Philadelphia, Pennsylvania",
+        "sv": "Philadelphia, Pennsylvania",
+        "en": "Philadelphia, Pennsylvania",
+        "de": "Philadelphia, Pennsylvania"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 39.95,
+      "lon": -75.17,
+      "ord": [
+        "Philadelphia, Pennsylvania"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "middletown-ct",
+      "type": "by",
+      "navn": {
+        "no": "Middletown, Connecticut",
+        "da": "Middletown, Connecticut",
+        "sv": "Middletown, Connecticut",
+        "en": "Middletown, Connecticut",
+        "de": "Middletown, Connecticut"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 41.56,
+      "lon": -72.65,
+      "ord": [
+        "Middletown, Connecticut"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "st-louis",
+      "type": "by",
+      "navn": {
+        "no": "St. Louis, Missouri",
+        "da": "St. Louis, Missouri",
+        "sv": "St. Louis, Missouri",
+        "en": "St. Louis, Missouri",
+        "de": "St. Louis, Missouri"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 38.63,
+      "lon": -90.2,
+      "ord": [
+        "St. Louis, Missouri"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "danbury",
+      "type": "by",
+      "navn": {
+        "no": "Danbury, Connecticut",
+        "da": "Danbury, Connecticut",
+        "sv": "Danbury, Connecticut",
+        "en": "Danbury, Connecticut",
+        "de": "Danbury, Connecticut"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 41.39,
+      "lon": -73.45,
+      "ord": [
+        "Danbury, Connecticut"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "biddeford",
+      "type": "by",
+      "navn": {
+        "no": "Biddeford, Maine",
+        "da": "Biddeford, Maine",
+        "sv": "Biddeford, Maine",
+        "en": "Biddeford, Maine",
+        "de": "Biddeford, Maine"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 43.49,
+      "lon": -70.45,
+      "ord": [
+        "Biddeford, Maine"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "paterson",
+      "type": "by",
+      "navn": {
+        "no": "Paterson, New Jersey",
+        "da": "Paterson, New Jersey",
+        "sv": "Paterson, New Jersey",
+        "en": "Paterson, New Jersey",
+        "de": "Paterson, New Jersey"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 40.92,
+      "lon": -74.17,
+      "ord": [
+        "Paterson, New Jersey"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "meriden",
+      "type": "by",
+      "navn": {
+        "no": "Meriden, Connecticut",
+        "da": "Meriden, Connecticut",
+        "sv": "Meriden, Connecticut",
+        "en": "Meriden, Connecticut",
+        "de": "Meriden, Connecticut"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 41.54,
+      "lon": -72.81,
+      "ord": [
+        "Meriden, Connecticut"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "waterbury-ct",
+      "type": "by",
+      "navn": {
+        "no": "Waterbury, Connecticut",
+        "da": "Waterbury, Connecticut",
+        "sv": "Waterbury, Connecticut",
+        "en": "Waterbury, Connecticut",
+        "de": "Waterbury, Connecticut"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 41.56,
+      "lon": -73.05,
+      "ord": [
+        "Waterbury, Connecticut"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "dublin",
+      "type": "by",
+      "navn": {
+        "no": "Dublin",
+        "da": "Dublin",
+        "sv": "Dublin",
+        "en": "Dublin",
+        "de": "Dublin"
+      },
+      "land": {
+        "no": "Irland",
+        "da": "Irland",
+        "sv": "Irland",
+        "en": "Ireland",
+        "de": "Irland"
+      },
+      "lat": 53.35,
+      "lon": -6.26,
+      "ord": [
+        "Dublin"
+      ],
+      "kilder": [
+        "totallydublin-reparator-2017"
+      ]
+    },
+    {
+      "id": "weilheim",
+      "type": "by",
+      "navn": {
+        "no": "Weilheim",
+        "da": "Weilheim",
+        "sv": "Weilheim",
+        "en": "Weilheim",
+        "de": "Weilheim"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 47.84,
+      "lon": 11.14,
+      "ord": [
+        "Weilheim"
+      ],
+      "kilder": [
+        "kreisbote-weilheim-2026"
+      ]
+    },
+    {
+      "id": "herford",
+      "type": "by",
+      "navn": {
+        "no": "Herford",
+        "da": "Herford",
+        "sv": "Herford",
+        "en": "Herford",
+        "de": "Herford"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 52.11,
+      "lon": 8.67,
+      "ord": [
+        "Herford"
+      ],
+      "kilder": [
+        "westfalenblatt-herford-2017"
+      ]
+    },
+    {
+      "id": "halmstad",
+      "type": "by",
+      "navn": {
+        "no": "Halmstad",
+        "da": "Halmstad",
+        "sv": "Halmstad",
+        "en": "Halmstad",
+        "de": "Halmstad"
+      },
+      "land": {
+        "no": "Sverige",
+        "da": "Sverige",
+        "sv": "Sverige",
+        "en": "Sweden",
+        "de": "Schweden"
+      },
+      "lat": 56.67,
+      "lon": 12.86,
+      "ord": [
+        "Halmstad"
+      ],
+      "kilder": [
+        "hallandsposten-hejdeman"
+      ]
+    },
+    {
+      "id": "stockholm",
+      "type": "by",
+      "navn": {
+        "no": "Stockholm",
+        "da": "Stockholm",
+        "sv": "Stockholm",
+        "en": "Stockholm",
+        "de": "Stockholm"
+      },
+      "land": {
+        "no": "Sverige",
+        "da": "Sverige",
+        "sv": "Sverige",
+        "en": "Sweden",
+        "de": "Schweden"
+      },
+      "lat": 59.33,
+      "lon": 18.07,
+      "ord": [
+        "Stockholm"
+      ],
+      "kilder": [
+        "foretagshistoria-singer-2020",
+        "handelnshistoria-singer"
+      ]
+    },
+    {
+      "id": "norrkoping",
+      "type": "by",
+      "navn": {
+        "no": "Norrköping",
+        "da": "Norrköping",
+        "sv": "Norrköping",
+        "en": "Norrköping",
+        "de": "Norrköping"
+      },
+      "land": {
+        "no": "Sverige",
+        "da": "Sverige",
+        "sv": "Sverige",
+        "en": "Sweden",
+        "de": "Schweden"
+      },
+      "lat": 58.59,
+      "lon": 16.19,
+      "ord": [
+        "Norrköping"
+      ],
+      "kilder": [
+        "nt-finspang-2021"
+      ]
+    },
+    {
+      "id": "canterbury",
+      "type": "by",
+      "navn": {
+        "no": "Canterbury",
+        "da": "Canterbury",
+        "sv": "Canterbury",
+        "en": "Canterbury",
+        "de": "Canterbury"
+      },
+      "land": {
+        "no": "Storbritannia",
+        "da": "Storbritannien",
+        "sv": "Storbritannien",
+        "en": "United Kingdom",
+        "de": "Großbritannien"
+      },
+      "lat": 51.28,
+      "lon": 1.08,
+      "ord": [
+        "Canterbury"
+      ],
+      "kilder": [
+        "ismacs-roberts-1"
+      ]
+    },
+    {
+      "id": "wallasey",
+      "type": "by",
+      "navn": {
+        "no": "Wallasey",
+        "da": "Wallasey",
+        "sv": "Wallasey",
+        "en": "Wallasey",
+        "de": "Wallasey"
+      },
+      "land": {
+        "no": "Storbritannia",
+        "da": "Storbritannien",
+        "sv": "Storbritannien",
+        "en": "United Kingdom",
+        "de": "Großbritannien"
+      },
+      "lat": 53.42,
+      "lon": -3.05,
+      "ord": [
+        "Wallasey"
+      ],
+      "kilder": [
+        "ismacs-jacobs-2005"
+      ]
+    },
+    {
+      "id": "hadsund",
+      "type": "by",
+      "navn": {
+        "no": "Hadsund",
+        "da": "Hadsund",
+        "sv": "Hadsund",
+        "en": "Hadsund",
+        "de": "Hadsund"
+      },
+      "land": {
+        "no": "Danmark",
+        "da": "Danmark",
+        "sv": "Danmark",
+        "en": "Denmark",
+        "de": "Dänemark"
+      },
+      "lat": 56.72,
+      "lon": 10.12,
+      "ord": [
+        "Hadsund"
+      ],
+      "kilder": [
+        "fjordavisen-rullende-2019"
       ]
     }
   ]
