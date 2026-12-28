@@ -1,5 +1,12 @@
 # Endringslogg
 
+## 0.23.0 – 2026-12-28
+
+- Ny side: De store merkene side om side. Du velger selv hvilke merker du vil sammenligne.
+- Ny side: Slik fungerte Singer.
+- Ny side: Slik var fabrikkene organisert.
+- Ny side: Hvorfor kjøpe en ny symaskin?
+
 ## 0.22.0 – 2026-12-28
 
 - Ny side: Delene gjennom tiden.

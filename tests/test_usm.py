@@ -84,6 +84,16 @@ class Data(unittest.TestCase):
             self.d[side]["deler"][0]["avsnitt"][0]["kilder"] = ["finnes-ikke"]
             self.assertTrue(any(side in x for x in usm.kontroller(self.d)))
 
+    def test_sammenligningen_har_kjente_merker_og_kolonner(self):
+        s = self.d["sammenlign"]
+        for x in [x for x in s["deler"] if "tabell" in x]:
+            kol = {k["id"] for k in x["tabell"]}
+            for y in x["avsnitt"]:
+                self.assertIn(y["merke"], s["merker"])
+                self.assertEqual(kol, set(y["celler"])) if "celler" in y else self.assertIn(y["kol"], kol)
+        ider = [y["id"] for x in s["deler"] for y in x["avsnitt"]]
+        self.assertEqual(len(ider), len(set(ider)))
+
     def test_arbeidstid_er_pris_delt_paa_lonn(self):
         rad = next(y["maal"]["rader"][0] for x in self.d["arbeidstid"]["deler"] for y in x["avsnitt"] if "maal" in y)
         rad["antall"] += 1
