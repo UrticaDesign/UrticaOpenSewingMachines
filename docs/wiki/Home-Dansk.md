@@ -7,7 +7,7 @@
 
 <p align="center"><a href="https://urticadesign.github.io/UrticaOpenSewingMachines/"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenSewingMachines/main/docs/knapp.svg?sanitize=true" alt="Til generatoren" width="640"></a></p>
 
-Et opslagsværk om gamle symaskiner. Det hjælper dig med at finde ud af, hvilken maskine du har, og hvilken nål og spole den skal bruge. Du finder også historie, tidslinje, kort, ordliste og sytips.
+Et opslagsværk om gamle symaskiner. Det hjælper dig med at finde ud af, hvilken maskine du har, hvor gammel den er, og hvilken nål og spole den skal bruge. Du finder også historie, tidslinje, kort, ordliste og sytips.
 
 Vælg Dansk øverst i generatoren. Oversættelserne er lavet med AI og er ikke kontrolleret af et menneske.
 
