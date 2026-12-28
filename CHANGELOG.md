@@ -1,5 +1,9 @@
 # Endringslogg
 
+## 0.17.1 – 2026-12-28
+
+- Siden om zigzagmaskinene har fått fem deler: nyttesømmer, dekorative sømmer, sømvelgere, antall sømmer i reklamen og hva Singer gjorde.
+
 ## 0.17.0 – 2026-12-28
 
 - Tolv nye modeller fra testene i Forbrukerrapporten 1970, 1971 og 1972.
