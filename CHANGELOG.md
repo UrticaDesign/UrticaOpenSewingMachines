@@ -1,5 +1,11 @@
 # Endringslogg
 
+## 0.18.3 – 2026-12-28
+
+- 24 nye kilder om Sveits og Spania i krigsårene og om Hellas og Italia, og nye steder på kartet.
+- 12 nye kilder om Japan og symaskiner etter krigen.
+- Tall for tvangsarbeid i Karlsruhe på historiesiden.
+
 ## 0.18.2 – 2026-12-28
 
 - Ny del på siden «Design og dekor»: slik ble dekalene laget og satt på.
