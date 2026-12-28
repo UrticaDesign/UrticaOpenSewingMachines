@@ -1,5 +1,16 @@
 # Endringslogg
 
+## 0.18.1 – 2026-12-28
+
+- 28 nye kilder om de tyske symaskinfabrikkene under andre verdenskrig, og to nye avsnitt på historiesiden.
+- Åtte nye avsnitt om symaskiner i Afrika på siden «Resten av verden», med åtte nye kilder.
+
+## 0.18.0 – 2026-12-28
+
+- Ny side: Så lenge måtte du jobbe for en symaskin.
+- 41 nye kilder om symaskiner i Sør-Amerika, 18 nye steder på kartet og åtte nye avsnitt på siden «Resten av verden».
+- 82 nye kilder fra Finland, Island, Østerrike, Baltikum, Polen og Russland, og 37 nye steder på kartet.
+
 ## 0.17.2 – 2026-12-28
 
 - 57 nye kilder om symaskiner i Frankrike, Portugal, Brasil, Australia og Canada, og 20 nye steder på kartet.

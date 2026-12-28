@@ -84,6 +84,11 @@ class Data(unittest.TestCase):
             self.d[side]["deler"][0]["avsnitt"][0]["kilder"] = ["finnes-ikke"]
             self.assertTrue(any(side in x for x in usm.kontroller(self.d)))
 
+    def test_arbeidstid_er_pris_delt_paa_lonn(self):
+        rad = next(y["maal"]["rader"][0] for x in self.d["arbeidstid"]["deler"] for y in x["avsnitt"] if "maal" in y)
+        rad["antall"] += 1
+        self.assertTrue(any("pris delt på lønn" in x for x in usm.kontroller(self.d)))
+
     def test_ingen_tekst_bygger_paa_uleste_papirboker(self):
         bok = next(k["id"] for k in self.d["kilder"] if k.get("bok"))
         self.d["krig"]["deler"][0]["avsnitt"][0]["kilder"] = [bok]
