@@ -1,5 +1,25 @@
 # Endringslogg
 
+## 0.22.0 – 2026-12-28
+
+- Ny side: Delene gjennom tiden.
+- Ny tidslinje med farger, merke for merke, på siden «Design og dekor».
+- 46 nye hendelser på tidslinjen, som nå kan lenke til alle temasidene.
+
+## 0.21.0 – 2026-12-28
+
+- Ny side: Maskiner som ligner på hverandre.
+- Ny side: Pfaff og Kaiserslautern.
+- Ny side: Gritzner og Durlach, og to nye hendelser på tidslinjen.
+- Ny side: Tavaro og Genève.
+- Merkesidene for Elna, Pfaff og Gritzner lenker til sidene om fabrikkene.
+- Knappene for enkel og avansert visning er fjernet nederst på sidene. Valget står øverst.
+- Lengre omtaler av 72 nettkilder og 161 papirbøker.
+
+## 0.20.1 – 2026-12-28
+
+- Ny del på siden «Design og dekor»: hvorfor skiftet maskinene farge?
+
 ## 0.20.0 – 2026-12-28
 
 - Ny side: Ramon Casas og Elna.

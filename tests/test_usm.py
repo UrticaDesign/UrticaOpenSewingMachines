@@ -90,7 +90,7 @@ class Data(unittest.TestCase):
         self.assertTrue(any("pris delt på lønn" in x for x in usm.kontroller(self.d)))
 
     def test_ingen_tekst_bygger_paa_uleste_papirboker(self):
-        bok = next(k["id"] for k in self.d["kilder"] if k.get("bok"))
+        bok = next(k["id"] for k in self.d["kilder"] if k.get("bok") and k["tilgang"] == "ikke_lest")
         self.d["krig"]["deler"][0]["avsnitt"][0]["kilder"] = [bok]
         self.assertTrue(any("papirbok" in x for x in usm.kontroller(self.d)))
 
@@ -289,6 +289,13 @@ class Kommandoer(unittest.TestCase):
         r = self.kjor("offentlig")
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertTrue((self.mappe / "dist/SHA256SUMS").exists())
+
+    def test_fargetidslinjen_stopper_feil(self):
+        del_ = next(x for x in usm.les("data/design.json")["deler"] if x["id"] == "fargelinje")
+        rad = next(y for y in del_["avsnitt"] if "spor" in y)
+        self.assertEqual(usm.kontroller_fargerad("rad", rad, del_), [])
+        for feil in ({"spor": "ukjent"}, {"farger": ["red"]}, {"monster": "enten", "farger": ["#ffffff"]}, {"perioder": []}, {"perioder": [{"fra": 1960, "til": 1950}]}, {"perioder": [{"fra": 1960, "til": 2020}]}, {"tekst": {"no": "Svart"}}):
+            self.assertTrue(usm.kontroller_fargerad("rad", {**rad, **feil}, del_), feil)
 
     def test_angret_avgjorelse(self):
         self.assertEqual(self.avgjorelse().returncode, 0)
