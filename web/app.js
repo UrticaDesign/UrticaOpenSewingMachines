@@ -2,6 +2,7 @@
   "use strict";
   var D = JSON.parse(document.getElementById("data").textContent);
   var REDAKTOR = D.utgave === "redaktor";
+  var UTKAST = D.utgave === "utkast"; // åpen for alle, med kilder som ikke er sjekket, men uten strømrådene. Tekstene ligger i web/utkast.json.
   // I en innebygd visning er nedlasting og utskrift stengt. Da vises bare kopiering.
   var INNEBYGD = (function () { try { return window.self !== window.top; } catch (e) { return true; } })();
   var NOKKEL = "urtica-opensewingmachines";
@@ -314,6 +315,7 @@
   function vurdert() { var u = tell(D.kilder, tydelig); return t("os_vurdert", { a: u.approved || 0, r: u.rejected || 0, u: u.unchecked || 0, n: D.kilder.length }); }
   // På mobil, og for maskiner uten motor, vises det farligste i en kort tekst. Resten ligger bak knappen, og skrives alltid ut.
   function stoppregel(m) {
+    if (UTKAST) return h("section", { class: "stopp", "aria-labelledby": "stopp-t" }, h("h2", { id: "stopp-t" }, t("stopp")), D.sikkerhet.stoppregel.map(function (x) { return h("p", {}, o(x)); }));
     var uten = !!m && m.drivverk.length > 0 && !m.drivverk.some(function (x) { return /motor/.test(x); });
     var knapp = h("button", { type: "button", class: "flere", "aria-expanded": "false", onclick: function () {
       var aapen = boks.classList.toggle("apen"); knapp.setAttribute("aria-expanded", String(aapen)); knapp.textContent = t(aapen ? "stopp_faerre" : "stopp_alle");
@@ -366,7 +368,7 @@
   function forside() {
     return [h("section", { class: "toppfelt forside" }, h("div", { class: "bredde" },
       h("div", { class: "tekst" }, h("h1", {}, t("tittel")), h("p", {}, t("ingress")),
-        h("div", { class: "valg" }, ["finn", "trygg", "sok"].map(function (k) { return inn(k, [h("b", {}, t(k)), t(k + "_u")]); }))),
+        h("div", { class: "valg" }, ["finn", "trygg", "sok"].filter(function (k) { return SIDER[k]; }).map(function (k) { return inn(k, [h("b", {}, t(k)), t(k + "_u")]); }))),
       tegning("friarm", ["ekstern_motor"], true))),
     side(h("h2", {}, t("driv_velg")), h("div", { class: "rad", id: "drivvalg" }, ["treadle", "haandsveiv", "motor"].map(function (k) {
       return h("button", { type: "button", onclick: function () { sok = tomtSok(); sok.drivverk = k; sok.vis = true; location.hash = "sok"; } }, t("driv_" + k + "_k") + " (" + D.maskiner.filter(function (m) { return harDriv(m, k); }).length + ")");
@@ -550,7 +552,7 @@
     return side(h("h1", {}, t("raad_t")), stoppregel(),
       h("div", { class: "kolonner" }, r.start.length ? h("div", {}, h("h2", {}, t("start")), punkter(r.start)) : null, r.feil.length ? h("div", {}, h("h2", {}, t("feil")), punkter(r.feil)) : null),
       h("h2", {}, t("olje")), h("div", { class: "kolonner" }, blokk(t("olje_bruk"), r.olje.bruk), blokk(t("olje_unngaa"), r.olje.unngaa), blokk(t("olje_brann"), r.olje.brann)),
-      h("div", { class: "kolonner" }, blokk(t("driv_treadle"), r.driv.treadle), blokk(t("driv_haandsveiv"), r.driv.haandsveiv), h("div", {}, h("h3", {}, t("pedaler")), h("p", {}, o(D.sikkerhet.dsb)), h("p", {}, o(D.sikkerhet.asbest)))),
+      h("div", { class: "kolonner" }, blokk(t("driv_treadle"), r.driv.treadle), blokk(t("driv_haandsveiv"), r.driv.haandsveiv), h("div", {}, h("h3", {}, t("pedaler")), D.sikkerhet.dsb ? h("p", {}, o(D.sikkerhet.dsb)) : null, h("p", {}, o(D.sikkerhet.asbest)))),
       h("p", {}, o(D.sikkerhet.ansvar)));
   }
   function delerside() {
@@ -767,12 +769,13 @@
         h("optgroup", { label: t("salg_modeller") }, ms.map(function (x) { return h("option", { value: x.id, selected: x === m }, navn(x)); })))),
       m ? h("p", {}, t("salg_faa") + " ", m.id === "japansk-ha-1" ? inn("salg", t("salg_alle")) : inn("salg-" + merkeId(m), t("salg_merke", { m: merkeFor(m) })), ".") : null,
       salgslenker(land, m ? salgsord(m) : b ? b.navn : ""),
-      h("div", { class: "resultat" }, h("h2", {}, t("salg_for")), h("ul", {}, t("salg_raad").split("|").map(function (x) { return h("li", {}, x); })), h("p", {}, inn("trygg", t("salg_trygg")))),
+      h("div", { class: "resultat" }, h("h2", {}, t("salg_for")), h("ul", {}, t("salg_raad").split("|").map(function (x) { return h("li", {}, x); })), SIDER.trygg ? h("p", {}, inn("trygg", t("salg_trygg"))) : null),
       h("p", { class: "nivaa" }, t("salg_om")));
   }
 
   // ---------- ramme og ruter ----------
   var SIDER = { merker: merkeside, finn: finnside, trygg: tryggside, sok: sokeside, raad: raadside, deler: delerside, salg: salgside, ordliste: ordlisteside, kilder: kilderside, godkjent: godkjentside, avvist: avvistside, mangler: manglerside, bidra: bidraside, om: omside };
+  if (UTKAST) delete SIDER.trygg; // siden handler mest om strøm
   if (!REDAKTOR) { delete SIDER.godkjent; delete SIDER.avvist; }
   // Disse sidene handler om kilder og finnes bare i avansert visning.
   var KILDESIDER = ["kilder", "godkjent", "avvist", "mangler"].filter(function (k) { return SIDER[k]; });
@@ -783,7 +786,7 @@
     var r = rute(), topp = document.getElementById("topp"), bunn = document.getElementById("bunn");
     document.documentElement.lang = S.spraak; document.getElementById("hopp").textContent = t("hopp");
     topp.textContent = ""; bunn.textContent = "";
-    legg(topp, [REDAKTOR ? h("div", { class: "varsel" }, h("div", { class: "bredde" }, t("varsel"), S.spraak === "no" ? null : " " + t("varsel_ov"))) : null,
+    legg(topp, [REDAKTOR || UTKAST ? h("div", { class: "varsel" }, h("div", { class: "bredde" }, t("varsel"), S.spraak === "no" ? null : " " + t("varsel_ov"))) : null,
       h("div", { class: "toppfelt" }, h("div", { class: "bredde" }, h("nav", { "aria-label": t("meny") }, inn("start", "UrticaOpenSewingMachines", { class: "navn" }),
         Object.keys(SIDER).filter(function (k) { return KILDESIDER.indexOf(k) < (S.teknisk ? 1 : 0); }).map(function (k) { return inn(k, t(k === "finn" || k === "trygg" || k === "sok" ? "m_" + k : k), r === k || k === "merker" && erMerke(r) || k === "salg" && erSalg(r) || k === "kilder" && (KILDESIDER.indexOf(r) >= 0 || /^kilde-\d+$/.test(r) && kildeNr[r.slice(6)]) ? { "aria-current": "page" } : {}); }),
         h("button", { type: "button", id: "visning", onclick: function () { S.teknisk = !S.teknisk; lagre(); tegn("visning"); } }, t(S.teknisk ? "til_enkel" : "til_avansert")),

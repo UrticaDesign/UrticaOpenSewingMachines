@@ -1,16 +1,16 @@
 # UrticaOpenSewingMachines
 
-Oppslagsverk for gamle symaskiner som kjører i nettleseren uten nett. Det hjelper deg å finne ut hvilken maskin du har, om den er trygg å koble til, og hvilken nål og spole den trenger.
+Oppslagsverk for gamle symaskiner som kjører i nettleseren uten nett. Det hjelper deg å finne ut hvilken maskin du har, og hvilken nål og spole den trenger.
 
 > [!WARNING]
-> **Dette er et utkast.** Sikkerhetstekstene er ikke godkjent av en fagperson. Ikke alle kilder og oversettelser er kontrollert. Er du i tvil om en maskin er trygg, la være å koble den til, og spør en fagperson.
+> **Dette er et utkast.** Rådene om strøm er ikke med i generatoren, fordi ingen fagperson har godkjent dem ennå. Ikke alle kilder og oversettelser er kontrollert. Har maskinen motor, lys eller ledning, ikke koble den til strøm før en fagperson har kontrollert den.
 
 > [!WARNING]
-> **This is a draft.** The safety texts have not been approved by a qualified person. Not all sources and translations have been checked. If you doubt that a machine is safe, do not plug it in, and ask a qualified person.
+> **This is a draft.** The advice on electricity is left out of the generator, because no qualified person has approved it yet. Not all sources and translations have been checked. If the machine has a motor, light or cord, do not connect it to power until a qualified person has checked it.
 
-<p align="center"><a href="docs/generator.md"><img src="docs/knapp.svg" alt="Til generatoren / To the generator" width="640"></a></p>
+<p align="center"><a href="https://urticadesign.github.io/UrticaOpenSewingMachines/"><img src="docs/knapp.svg" alt="Til generatoren / To the generator" width="640"></a></p>
 
-*A reference work for old sewing machines that runs in the browser, offline. It helps you find out which machine you have, whether it is safe to plug in, and which needle and bobbin it needs. More in [English](docs/wiki/Home-English.md).*
+*A reference work for old sewing machines that runs in the browser, offline. It helps you find out which machine you have, and which needle and bobbin it needs. More in [English](docs/wiki/Home-English.md).*
 
 ## Etikk
 
@@ -26,9 +26,9 @@ Oppslagsverk for gamle symaskiner som kjører i nettleseren uten nett. Det hjelp
 
 ## Åpne verktøyet
 
-Se [Generatoren](docs/generator.md). Wikisidene ligger i [docs/wiki](docs/wiki/Home.md).
+Utkastet er åpent for alle på [urticadesign.github.io/UrticaOpenSewingMachines](https://urticadesign.github.io/UrticaOpenSewingMachines/). Du kan også [bygge det selv](docs/generator.md). Wikisidene ligger i [docs/wiki](docs/wiki/Home.md).
 
-`data/` og `40-modeller/` viser også kilder som ikke er kontrollert. Feltet `status` på hver kilde sier om den er godkjent (`approved`) eller ikke sjekket (`unchecked`). Avviste kilder ligger i en privat liste, ikke her.
+`data/` og `40-modeller/` viser også kilder som ikke er kontrollert. Feltet `status` på hver kilde sier om den er godkjent (`approved`) eller ikke sjekket (`unchecked`). Avviste kilder ligger i en privat liste, ikke her. Rådene om strøm i `data/` og `40-modeller/` er ikke godkjent av en fagperson. Ikke bruk dem som veiledning.
 
 ## Fra utkast til offentlig utgave
 
@@ -62,6 +62,7 @@ Legg inn en ny kilde uten `nr`, og kjør `python3 tools/usm.py nummer`. Når 199
 ```
 python3 tools/usm.py kontroller     kontrollerer data
 python3 tools/usm.py redaktor       bygger redaktørutgaven
+python3 tools/usm.py utkast         bygger det åpne utkastet i docs/index.html
 python3 tools/usm.py notater        lager Obsidian-notater i 40-modeller/
 python3 tools/usm.py nummer         gir nye kilder nummer
 python3 tools/usm.py lenker         tester lenkene, krever nett

@@ -1,11 +1,11 @@
 # Generatoren / The generator
 
-<!-- Alle knappene går hit. Når generatoren får en offentlig adresse, legges lenken inn bare i denne filen. -->
-
 > [!WARNING]
-> **Dette er et utkast.** Sikkerhetstekstene er ikke godkjent av en fagperson. Ikke alle kilder og oversettelser er kontrollert. Er du i tvil om en maskin er trygg, la være å koble den til, og spør en fagperson.
+> **Dette er et utkast.** Rådene om strøm er ikke med i generatoren, fordi ingen fagperson har godkjent dem ennå. Ikke alle kilder og oversettelser er kontrollert. Har maskinen motor, lys eller ledning, ikke koble den til strøm før en fagperson har kontrollert den.
 
-Generatoren har ingen offentlig nettadresse ennå. Du kan bygge utkastet selv med Python 3.9 eller nyere:
+**[Åpne generatoren](https://urticadesign.github.io/UrticaOpenSewingMachines/)**
+
+Du kan også bygge den selv med Python 3.9 eller nyere:
 
 1. Last ned [kildekoden som zip](https://github.com/UrticaDesign/UrticaOpenSewingMachines/archive/refs/heads/main.zip) og pakk den ut.
 2. Kjør dette i mappen:
@@ -18,9 +18,11 @@ Generatoren har ingen offentlig nettadresse ennå. Du kan bygge utkastet selv me
 ## English
 
 > [!WARNING]
-> **This is a draft.** The safety texts have not been approved by a qualified person. Not all sources and translations have been checked. If you doubt that a machine is safe, do not plug it in, and ask a qualified person.
+> **This is a draft.** The advice on electricity is left out of the generator, because no qualified person has approved it yet. Not all sources and translations have been checked. If the machine has a motor, light or cord, do not connect it to power until a qualified person has checked it.
 
-The generator has no public web address yet. You can build the draft yourself with Python 3.9 or newer:
+**[Open the generator](https://urticadesign.github.io/UrticaOpenSewingMachines/)**
+
+You can also build it yourself with Python 3.9 or newer:
 
 1. Download the [source code as a zip](https://github.com/UrticaDesign/UrticaOpenSewingMachines/archive/refs/heads/main.zip) and unpack it.
 2. Run this in the folder:

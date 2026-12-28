@@ -24,7 +24,9 @@ class Data(unittest.TestCase):
     def test_alle_tekster_finnes_paa_fire_sprak(self):
         self.assertEqual(usm.mangler_sprak(self.d), [])
         self.assertEqual(usm.mangler_sprak(usm.les("data/innsending.json")), [])
-        for k, rad in usm.les("web/ui.json").items():
+        self.assertEqual(usm.mangler_sprak({k: v for k, v in usm.les("web/utkast.json").items() if k != "ui"}), [])
+        self.assertTrue(set(usm.les("web/utkast.json")["ui"]) <= set(usm.les("web/ui.json")))
+        for k, rad in {**usm.les("web/ui.json"), **{"utkast " + k: v for k, v in usm.les("web/utkast.json")["ui"].items()}}.items():
             self.assertTrue(len(rad) == 4 and all(rad), k)
             felt = [sorted(re.findall(r"\{\w+\}", x)) for x in rad]
             self.assertTrue(all(f == felt[0] for f in felt), k)
@@ -33,6 +35,24 @@ class Data(unittest.TestCase):
         ider = {m["id"] for m in self.d["maskiner"]}
         self.assertEqual(len(ider), 52)
         self.assertLessEqual({"elna-1-grasshopper", "singer-201k", "japansk-ha-1", "pfaff-31", "necchi-bu"}, ider)
+
+    def test_utkastet_stopper_ved_avviste_kilder(self):
+        for status, kode in (("rejected", 1), ("unchecked", 0)):
+            with tempfile.TemporaryDirectory() as mappe:
+                for navn in ("data", "schema", "web"):
+                    shutil.copytree(ROT / navn, Path(mappe) / navn)
+                shutil.copy(ROT / "VERSION", mappe)
+                kilder = [k for k in usm.les("data/kilder.json") if k["status"] != "rejected"]
+                if status == "rejected":
+                    kilder[0].update(status=status, avvist_grunn="HEMMELIG GRUNN", kontrollert_dato="2026-12-28")
+                (Path(mappe) / "data/kilder.json").write_text(usm.dumps(kilder), encoding="utf-8")
+                r = subprocess.run([sys.executable, str(ROT / "tools/usm.py"), "utkast"], env={**os.environ, "USM_ROT": mappe}, capture_output=True, text=True)
+                self.assertEqual(r.returncode, kode, r.stderr)
+                self.assertEqual((Path(mappe) / "docs/index.html").exists(), kode == 0)
+                if kode == 0:
+                    tekst = (Path(mappe) / "docs/index.html").read_text(encoding="utf-8")
+                    raad = [x[s] for x in usm.les("data/sikkerhet.json")["stoppregel"] for s in x] + [x for k in ("stopp_kort", "trygg_i") for x in usm.les("web/ui.json")[k]]
+                    self.assertEqual([x for x in raad if x in tekst], [])
 
     def test_tegningene(self):
         t = self.d["tegninger"]

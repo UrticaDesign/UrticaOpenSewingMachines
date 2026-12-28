@@ -1,4 +1,4 @@
-**[Til generatoren / To the generator](https://github.com/UrticaDesign/UrticaOpenSewingMachines/blob/main/docs/generator.md)**
+**[Til generatoren / To the generator](https://urticadesign.github.io/UrticaOpenSewingMachines/)**
 
 - [Forside](Home)
 - [Etikk](Etikk)

@@ -1,5 +1,9 @@
 # Endringslogg
 
+## Ikke utgitt
+
+- Åpent utkast på GitHub Pages, bygd med `usm.py utkast`. Det er tydelig merket, har ikke med rådene om strøm, har ingen knapper for å godkjenne kilder og tar aldri med avviste kilder.
+
 ## 0.6.0 – 2026-12-28
 
 - 11 tråkkemaskiner og hånddrevne maskiner fra Singer, Pfaff, Jones, Frister & Rossmann, Naumann og Willcox & Gibbs.
