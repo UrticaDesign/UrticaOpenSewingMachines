@@ -1154,7 +1154,8 @@
         "wikipedia-gibbs",
         "vam-ward-1875",
         "hackney-rego-2023",
-        "hansard-unigar-1934"
+        "hansard-unigar-1934",
+        "smg-cornely"
       ]
     },
     {
@@ -1359,7 +1360,8 @@
         "us-v-singer-sdny-1964",
         "us-v-singer-sdny-1962",
         "moma-necchi-bf-1934",
-        "moma-mirella-1956"
+        "moma-mirella-1956",
+        "mv-singer-1859"
       ]
     },
     {
@@ -1521,7 +1523,12 @@
       "kilder": [
         "cooper-invention",
         "lamming-picard-mecanique",
-        "persee-moteur-1992"
+        "persee-moteur-1992",
+        "ismacs-hurtu",
+        "sewalot-fransk",
+        "ismacs-thimonnier-1881",
+        "cnam-katalog-1942",
+        "geneawiki-bonnaz"
       ]
     },
     {
@@ -2258,7 +2265,9 @@
         "Ontario"
       ],
       "kilder": [
-        "ontario-sewing-1914"
+        "ontario-sewing-1914",
+        "brent-stitch-in-time-1980",
+        "tpl-raymond-kort"
       ]
     },
     {
@@ -2839,7 +2848,11 @@
         "Saint-Jean-sur-Richelieu"
       ],
       "kilder": [
-        "ssi-stjohns"
+        "ssi-stjohns",
+        "ssi-montreal",
+        "mcfern-saint-jean-2017",
+        "continuite-singer-2010",
+        "urbex-singer-saint-jean"
       ]
     },
     {
@@ -2891,7 +2904,9 @@
         "Bonnières-sur-Seine"
       ],
       "kilder": [
-        "ssi-bonnieres"
+        "ssi-bonnieres",
+        "sewalot-fransk",
+        "inventaire-bonnieres-foto"
       ]
     },
     {
@@ -2944,7 +2959,9 @@
         "Campinas"
       ],
       "kilder": [
-        "ssi-campinas"
+        "ssi-campinas",
+        "santos-singer-campinas-2009",
+        "istoe-singer-2001"
       ]
     },
     {
@@ -3050,7 +3067,8 @@
       ],
       "kilder": [
         "needlebar-australia",
-        "westernweekender-penrith"
+        "westernweekender-penrith",
+        "ssi-penrith"
       ]
     },
     {
@@ -3665,7 +3683,8 @@
         "Saint-Étienne"
       ],
       "kilder": [
-        "lamming-picard-mecanique"
+        "lamming-picard-mecanique",
+        "fourastie-omnia-pris"
       ]
     },
     {
@@ -4273,6 +4292,474 @@
       ]
     },
     {
+      "id": "valentigney",
+      "type": "by",
+      "navn": {
+        "no": "Valentigney",
+        "da": "Valentigney",
+        "sv": "Valentigney",
+        "en": "Valentigney",
+        "de": "Valentigney"
+      },
+      "land": {
+        "no": "Frankrike",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "en": "France",
+        "de": "Frankreich"
+      },
+      "lat": 47.46,
+      "lon": 6.83,
+      "ord": [
+        "Valentigney"
+      ],
+      "kilder": [
+        "inventaire-sous-roches",
+        "aventure-peugeot-symaskiner"
+      ]
+    },
+    {
+      "id": "albert",
+      "type": "by",
+      "navn": {
+        "no": "Albert",
+        "da": "Albert",
+        "sv": "Albert",
+        "en": "Albert",
+        "de": "Albert"
+      },
+      "land": {
+        "no": "Frankrike",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "en": "France",
+        "de": "Frankreich"
+      },
+      "lat": 50.0,
+      "lon": 2.65,
+      "ord": [],
+      "kilder": [
+        "ismacs-hurtu"
+      ]
+    },
+    {
+      "id": "amplepuis",
+      "type": "by",
+      "navn": {
+        "no": "Amplepuis",
+        "da": "Amplepuis",
+        "sv": "Amplepuis",
+        "en": "Amplepuis",
+        "de": "Amplepuis"
+      },
+      "land": {
+        "no": "Frankrike",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "en": "France",
+        "de": "Frankreich"
+      },
+      "lat": 45.97,
+      "lon": 4.33,
+      "ord": [
+        "Amplepuis"
+      ],
+      "kilder": [
+        "museofile-thimonnier",
+        "sewalot-fransk"
+      ]
+    },
+    {
+      "id": "lyon",
+      "type": "by",
+      "navn": {
+        "no": "Lyon",
+        "da": "Lyon",
+        "sv": "Lyon",
+        "en": "Lyon",
+        "de": "Lyon"
+      },
+      "land": {
+        "no": "Frankrike",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "en": "France",
+        "de": "Frankreich"
+      },
+      "lat": 45.76,
+      "lon": 4.84,
+      "ord": [
+        "Lyon"
+      ],
+      "kilder": [
+        "inventaire-hurtu-lyon",
+        "geneawiki-bonnaz"
+      ]
+    },
+    {
+      "id": "villefranche",
+      "type": "by",
+      "navn": {
+        "no": "Villefranche-sur-Saône",
+        "da": "Villefranche-sur-Saône",
+        "sv": "Villefranche-sur-Saône",
+        "en": "Villefranche-sur-Saône",
+        "de": "Villefranche-sur-Saône"
+      },
+      "land": {
+        "no": "Frankrike",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "en": "France",
+        "de": "Frankreich"
+      },
+      "lat": 45.99,
+      "lon": 4.72,
+      "ord": [
+        "Villefranche-sur-Saône"
+      ],
+      "kilder": [
+        "sewalot-fransk",
+        "ismacs-thimonnier-1881"
+      ]
+    },
+    {
+      "id": "sao-joao-da-madeira",
+      "type": "by",
+      "navn": {
+        "no": "São João da Madeira",
+        "da": "São João da Madeira",
+        "sv": "São João da Madeira",
+        "en": "São João da Madeira",
+        "de": "São João da Madeira"
+      },
+      "land": {
+        "no": "Portugal",
+        "da": "Portugal",
+        "sv": "Portugal",
+        "en": "Portugal",
+        "de": "Portugal"
+      },
+      "lat": 40.9,
+      "lon": -8.49,
+      "ord": [
+        "São João da Madeira"
+      ],
+      "kilder": [
+        "tavares-oliva-2011",
+        "turismo-industrial-oliva"
+      ]
+    },
+    {
+      "id": "rio-de-janeiro",
+      "type": "by",
+      "navn": {
+        "no": "Rio de Janeiro",
+        "da": "Rio de Janeiro",
+        "sv": "Rio de Janeiro",
+        "en": "Rio de Janeiro",
+        "de": "Rio de Janeiro"
+      },
+      "land": {
+        "no": "Brasil",
+        "da": "Brasilien",
+        "sv": "Brasilien",
+        "en": "Brazil",
+        "de": "Brasilien"
+      },
+      "lat": -22.91,
+      "lon": -43.17,
+      "ord": [
+        "Rio de Janeiro"
+      ],
+      "kilder": [
+        "guimaraes-abelhas-2024"
+      ]
+    },
+    {
+      "id": "hamilton-ontario",
+      "type": "by",
+      "navn": {
+        "no": "Hamilton",
+        "da": "Hamilton",
+        "sv": "Hamilton",
+        "en": "Hamilton",
+        "de": "Hamilton"
+      },
+      "land": {
+        "no": "Canada",
+        "da": "Canada",
+        "sv": "Kanada",
+        "en": "Canada",
+        "de": "Kanada"
+      },
+      "lat": 43.26,
+      "lon": -79.87,
+      "ord": [],
+      "kilder": [
+        "dcb-wanzer",
+        "brent-stitch-in-time-1980",
+        "workerscity-wanzer",
+        "mccord-wanzer-b",
+        "lac-wanzer-hamilton",
+        "canadiana-wanzer-katalog"
+      ]
+    },
+    {
+      "id": "guelph",
+      "type": "by",
+      "navn": {
+        "no": "Guelph",
+        "da": "Guelph",
+        "sv": "Guelph",
+        "en": "Guelph",
+        "de": "Guelph"
+      },
+      "land": {
+        "no": "Canada",
+        "da": "Canada",
+        "sv": "Kanada",
+        "en": "Canada",
+        "de": "Kanada"
+      },
+      "lat": 43.55,
+      "lon": -80.25,
+      "ord": [
+        "Guelph"
+      ],
+      "kilder": [
+        "dcb-raymond",
+        "brent-stitch-in-time-1980",
+        "ingenium-raymond-1881",
+        "guelph-hallett",
+        "guelph-raymond-origins",
+        "tpl-raymond-kort"
+      ]
+    },
+    {
+      "id": "montreal",
+      "type": "by",
+      "navn": {
+        "no": "Montreal",
+        "da": "Montreal",
+        "sv": "Montreal",
+        "en": "Montreal",
+        "de": "Montreal"
+      },
+      "land": {
+        "no": "Canada",
+        "da": "Canada",
+        "sv": "Kanada",
+        "en": "Canada",
+        "de": "Kanada"
+      },
+      "lat": 45.5,
+      "lon": -73.57,
+      "ord": [
+        "Montreal"
+      ],
+      "kilder": [
+        "dcb-raymond",
+        "ssi-montreal",
+        "ssi-williams",
+        "mcgill-williams-fabrikk",
+        "ingenium-new-williams",
+        "mccord-williams-stikk",
+        "mccord-williams-reklame"
+      ]
+    },
+    {
+      "id": "melbourne",
+      "type": "by",
+      "navn": {
+        "no": "Melbourne",
+        "da": "Melbourne",
+        "sv": "Melbourne",
+        "en": "Melbourne",
+        "de": "Melbourne"
+      },
+      "land": {
+        "no": "Australia",
+        "da": "Australien",
+        "sv": "Australien",
+        "en": "Australia",
+        "de": "Australien"
+      },
+      "lat": -37.81,
+      "lon": 144.96,
+      "ord": [
+        "Melbourne"
+      ],
+      "kilder": [
+        "needlebar-wertheim",
+        "mhnsw-bebarfalds",
+        "adb-wertheim",
+        "moorabbin-wertheim-1880",
+        "nla-wertheim-griffin",
+        "mv-gloweave-591"
+      ]
+    },
+    {
+      "id": "sydney",
+      "type": "by",
+      "navn": {
+        "no": "Sydney",
+        "da": "Sydney",
+        "sv": "Sydney",
+        "en": "Sydney",
+        "de": "Sydney"
+      },
+      "land": {
+        "no": "Australia",
+        "da": "Australien",
+        "sv": "Australien",
+        "en": "Australia",
+        "de": "Australien"
+      },
+      "lat": -33.87,
+      "lon": 151.21,
+      "ord": [
+        "Sydney"
+      ],
+      "kilder": [
+        "mhnsw-bebarfalds",
+        "fairfield-traklemaskin",
+        "needlebar-bebarfald",
+        "canadabay-bluebird",
+        "ssi-pinnock"
+      ]
+    },
+    {
+      "id": "elizabeth-australia",
+      "type": "by",
+      "navn": {
+        "no": "Elizabeth",
+        "da": "Elizabeth",
+        "sv": "Elizabeth",
+        "en": "Elizabeth",
+        "de": "Elizabeth"
+      },
+      "land": {
+        "no": "Australia",
+        "da": "Australien",
+        "sv": "Australien",
+        "en": "Australia",
+        "de": "Australien"
+      },
+      "lat": -34.72,
+      "lon": 138.67,
+      "ord": [],
+      "kilder": [
+        "needlebar-pinnock",
+        "whitehorse-pinnock-1957",
+        "ssi-pinnock"
+      ]
+    },
+    {
+      "id": "saint-chef",
+      "type": "by",
+      "navn": {
+        "no": "Saint-Chef",
+        "da": "Saint-Chef",
+        "sv": "Saint-Chef",
+        "en": "Saint-Chef",
+        "de": "Saint-Chef"
+      },
+      "land": {
+        "no": "Frankrike",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "en": "France",
+        "de": "Frankreich"
+      },
+      "lat": 45.64,
+      "lon": 5.37,
+      "ord": [
+        "Saint-Chef"
+      ],
+      "kilder": [
+        "geneawiki-bonnaz"
+      ]
+    },
+    {
+      "id": "toronto",
+      "type": "by",
+      "navn": {
+        "no": "Toronto",
+        "da": "Toronto",
+        "sv": "Toronto",
+        "en": "Toronto",
+        "de": "Toronto"
+      },
+      "land": {
+        "no": "Canada",
+        "da": "Canada",
+        "sv": "Kanada",
+        "en": "Canada",
+        "de": "Kanada"
+      },
+      "lat": 43.65,
+      "lon": -79.38,
+      "ord": [
+        "Toronto"
+      ],
+      "kilder": [
+        "dao-eaton-seamstress-1919"
+      ]
+    },
+    {
+      "id": "plattsburgh",
+      "type": "by",
+      "navn": {
+        "no": "Plattsburgh",
+        "da": "Plattsburgh",
+        "sv": "Plattsburgh",
+        "en": "Plattsburgh",
+        "de": "Plattsburgh"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 44.7,
+      "lon": -73.45,
+      "ord": [
+        "Plattsburgh"
+      ],
+      "kilder": [
+        "ssi-williams"
+      ]
+    },
+    {
+      "id": "hamburg",
+      "type": "by",
+      "navn": {
+        "no": "Hamburg",
+        "da": "Hamburg",
+        "sv": "Hamburg",
+        "en": "Hamburg",
+        "de": "Hamburg"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 53.55,
+      "lon": 9.99,
+      "ord": [
+        "Hamburg"
+      ],
+      "kilder": [
+        "brasiliana-rollack-schmidt"
+      ]
+    },
+    {
       "id": "romsdal",
       "type": "region",
       "navn": {
@@ -4384,7 +4871,92 @@
       "kilder": [
         "ligorio-maquina-costura",
         "alves-cunha-livro-singer",
-        "ndb-pfaff-karl"
+        "ndb-pfaff-karl",
+        "brasiliana-rollack-schmidt"
+      ]
+    },
+    {
+      "id": "land-frankrike",
+      "type": "land",
+      "navn": {
+        "no": "Frankrike",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "en": "France",
+        "de": "Frankreich"
+      },
+      "land": {
+        "no": "Frankrike",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "en": "France",
+        "de": "Frankreich"
+      },
+      "lat": 46.6,
+      "lon": 2.5,
+      "ord": [
+        "France",
+        "Frankreich",
+        "Frankrig",
+        "Frankrike"
+      ],
+      "kilder": [
+        "ismacs-hurtu-friarm"
+      ]
+    },
+    {
+      "id": "land-portugal",
+      "type": "land",
+      "navn": {
+        "no": "Portugal",
+        "da": "Portugal",
+        "sv": "Portugal",
+        "en": "Portugal",
+        "de": "Portugal"
+      },
+      "land": {
+        "no": "Portugal",
+        "da": "Portugal",
+        "sv": "Portugal",
+        "en": "Portugal",
+        "de": "Portugal"
+      },
+      "lat": 39.6,
+      "lon": -8.0,
+      "ord": [
+        "Portugal"
+      ],
+      "kilder": [
+        "tany-oliva-cl50"
+      ]
+    },
+    {
+      "id": "land-australia",
+      "type": "land",
+      "navn": {
+        "no": "Australia",
+        "da": "Australien",
+        "sv": "Australien",
+        "en": "Australia",
+        "de": "Australien"
+      },
+      "land": {
+        "no": "Australia",
+        "da": "Australien",
+        "sv": "Australien",
+        "en": "Australia",
+        "de": "Australien"
+      },
+      "lat": -25.3,
+      "lon": 133.8,
+      "ord": [
+        "Australia",
+        "Australien"
+      ],
+      "kilder": [
+        "montdelancey-pinnock",
+        "qm-singer-1922",
+        "mv-singer-1859"
       ]
     }
   ]

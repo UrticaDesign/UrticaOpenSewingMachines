@@ -1,5 +1,9 @@
 # Endringslogg
 
+## 0.17.2 – 2026-12-28
+
+- 57 nye kilder om symaskiner i Frankrike, Portugal, Brasil, Australia og Canada, og 20 nye steder på kartet.
+
 ## 0.17.1 – 2026-12-28
 
 - Siden om zigzagmaskinene har fått fem deler: nyttesømmer, dekorative sømmer, sømvelgere, antall sømmer i reklamen og hva Singer gjorde.
