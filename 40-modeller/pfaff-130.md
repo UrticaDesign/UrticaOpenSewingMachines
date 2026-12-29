@@ -35,6 +35,17 @@ sources:
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Oppgir nålesystem 130 R for 130-6 og 130-14, og 130 B med rund kolbe for biseutgavene. Tversstilt roterende griper. Den amerikanske utgaven sier at den flate siden av nålen skal vende bakover."
+  - nr: 404
+    id: "museum-pfaff-130"
+    tittel: "Pfaff 130-6 mit Anbaumotor"
+    url: "https://rlp.museum-digital.de/object/131657"
+    ressurstype: "museum"
+    status: "approved"
+    lenkestatus: "virker"
+    kontrollert_dato: "2026-12-29"
+    sosial_kilde: false
+    rettigheter: "ukjent"
+    hva_kilden_skrev: "Maskin med serienummer 3737071, laget i Kaiserslautern i 1942. Flat seng, zigzagsøm, sying forover og bakover, drevet med tråkke eller påbygd motor. Inventarnummer RKF 3178."
   - nr: 413
     id: "wikipedia-pfaff"
     tittel: "Pfaff-Nähmaschine"
@@ -111,11 +122,11 @@ Du kan lage egne pyntesømmer ved å veksle mellom rettsøm og zigzagsøm i ulik
 
 ## Opplysninger
 
-- **Produsert:** Omtrent 1934–1954 (103, 413, 418, 421, 509)
-- **Laget i:** Kaiserslautern, Tyskland (418, 421)
-- **Sting:** Rettsøm og zigzagsøm, forover og bakover (103, 418, 421)
-- **Drivverk:** Tråkke eller påbygd motor (103, 418, 421)
-- **Arm:** Flat seng (418)
+- **Produsert:** Omtrent 1934–1954 (103, 404, 413, 418, 421, 509)
+- **Laget i:** Kaiserslautern, Tyskland (404, 418, 421)
+- **Sting:** Rettsøm og zigzagsøm, forover og bakover (103, 404, 418, 421)
+- **Drivverk:** Tråkke eller påbygd motor (103, 404, 418, 421)
+- **Arm:** Flat seng (404, 418)
 - **Griper:** Tversstilt roterende griper (103)
 - **Spole:** Spole i løst spolehus. Spoletypen er ikke bekreftet. (103)
 - **Nål:** 130 R på 130-6 og 130-14 (103). Biseutgavene 130-115 og 130-14-115 bruker 130 B med rund kolbe. Se hvilken utgave du har før du kjøper nåler.

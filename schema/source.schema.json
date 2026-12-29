@@ -131,7 +131,7 @@
     },
     "originalsprak": {
       "type": "string",
-      "pattern": "^(no|da|sv|en|de|nl|it|es|sh|fr|ru|ja|fi|pl|cs|hu|ro|tr|pt|zh|ko|is|et|lv|lt|el|ca|und)(, (no|da|sv|en|de|nl|it|es|sh|fr|ru|ja|fi|pl|cs|hu|ro|tr|pt|zh|ko|is|et|lv|lt|el|ca|und))*$"
+      "pattern": "^(no|da|sv|en|de|nl|it|es|sh|fr|ru|ja|fi|pl|cs|hu|ro|tr|pt|zh|ko|is|et|lv|lt|el|ca|sl|und)(, (no|da|sv|en|de|nl|it|es|sh|fr|ru|ja|fi|pl|cs|hu|ro|tr|pt|zh|ko|is|et|lv|lt|el|ca|sl|und))*$"
     },
     "utgitt": {
       "type": "string"
@@ -471,6 +471,32 @@
         }
       },
       "description": "Opplysninger om en trykt bok."
+    },
+    "skaffes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "forfatter",
+        "publisert_i",
+        "doi",
+        "isbn"
+      ],
+      "properties": {
+        "forfatter": {
+          "type": "string"
+        },
+        "publisert_i": {
+          "type": "string"
+        },
+        "doi": {
+          "type": "string",
+          "pattern": "^$|^10\\."
+        },
+        "isbn": {
+          "type": "string"
+        }
+      },
+      "description": "Det brukeren trenger for å skaffe en kilde som koster penger."
     }
   }
 }

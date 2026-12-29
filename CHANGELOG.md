@@ -1,5 +1,11 @@
 # Endringslogg
 
+## 0.28.0 – 2026-12-29
+
+- Ny side: Betalte kilder, med opplysningene som trengs for å låne eller bestille dem.
+- 31 nye kilder fra litteraturlistene i forskning og masteroppgaver.
+- Ny lenke til kilde 4409, og tre avsnitt om patentene på siden om Ramon Casas.
+
 ## 0.27.0 – 2026-12-29
 
 - Redaktøren kan endre tekst rett på siden med en blyant og angre. Teksten går alltid foran og er låst for alle andre.

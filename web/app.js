@@ -835,6 +835,22 @@
         return [h("h2", {}, t("emne_" + e)), vist.filter(function (k) { return k.bok.emne === e; }).map(function (k) { return !REDAKTOR ? kilderad(k) : k.id === sist && tydelig(k) !== "unchecked" ? kvittering(k) : tydelig(k) === "approved" ? kilderad(k) : vurdering(k); })];
       }));
   }
+  // Kilder som koster penger. Avviste og kilder på vent er ikke med.
+  function betalte() { return D.kilder.filter(function (k) { return k.betalingsmur && /^(unchecked|approved)$/.test(tydelig(k)); }); }
+  function betaltpost(k) {
+    var s = k.skaffes || {}, sok = encodeURIComponent(k.tittel), st = tydelig(k);
+    // Søkelenkene er ikke kilder og får derfor ingen status.
+    function sokelenke(u, tekst) { return h("a", { href: u, target: "_blank", rel: "noopener noreferrer", "data-link-type": "external" }, tekst); }
+    return h("article", { class: "resultat", "aria-labelledby": "betalt-" + k.nr }, h("h3", { id: "betalt-" + k.nr }, inn("kilde-" + k.nr, titt(k.tittel)), " ", h("span", { class: "serie" }, "(" + k.nr + ")")), h("p", {}, merkelapper(k)),
+      h("p", {}, [["bok_forfatter", s.forfatter || k.utgiver], ["betalt_pub", s.publisert_i], ["utgitt", k.utgitt], ["bok_isbn", s.isbn]].filter(function (x) { return x[1]; }).map(function (x) { return [h("strong", {}, t(x[0]) + ": "), x[1], h("br", {})]; }), s.doi ? [h("strong", {}, "DOI: "), sokelenke("https://doi.org/" + s.doi, s.doi)] : null),
+      h("p", {}, o(k.hva_kilden_skrev)),
+      h("ul", {}, h("li", {}, ut(k.url, t("betalt_lenke"), st)), h("li", {}, sokelenke("https://scholar.google.com/scholar?q=" + sok, t("betalt_scholar"))), h("li", {}, sokelenke("https://search.worldcat.org/search?q=" + (s.isbn || sok), t("betalt_worldcat")))));
+  }
+  function betaltside() {
+    var ks = betalte().sort(function (a, b) { return a.tittel.localeCompare(b.tittel); }), b = ks.filter(erBok), a = ks.filter(function (k) { return !erBok(k); });
+    return side(faner("betalt"), h("h1", {}, t("betalt_t")), h("p", {}, t("betalt_i")), ks.length ? oppsummering([t("betalt_n", { n: ks.length, a: a.length, b: b.length })]) : h("p", {}, t("betalt_ingen")),
+      a.length ? [h("h2", {}, t("betalt_art")), a.map(betaltpost)] : null, b.length ? [h("h2", {}, t("betalt_bok")), b.map(betaltpost)] : null);
+  }
   function kilderside() {
     var nett = D.kilder.filter(function (k) { return !erBok(k); }), alle = !REDAKTOR ? nett : nett.filter(function (k) { return tydelig(k) === "unchecked" || k.id === sist && !k.ny_lenke; });
     var nye = !REDAKTOR ? [] : nett.filter(function (k) { return nyLenke(k) || k.ny_lenke && k.id === sist && tydelig(k) !== "unchecked"; });
@@ -881,7 +897,7 @@
     return D.maskiner.reduce(function (n, m) { return n + Object.keys(m.belegg).filter(function (k) { return !gyldige(m.belegg[k]).length; }).length; }, 0);
   }
   function faner(her) {
-    var u = tell(D.kilder, tydelig), antall = { kilder: D.kilder.filter(function (k) { return !erBok(k) && (!REDAKTOR || tydelig(k) === "unchecked"); }).length, papirboker: D.kilder.filter(function (k) { return erBok(k) && /^(unchecked|approved)$/.test(tydelig(k)); }).length, venter: u.on_hold || 0, godkjent: u.approved || 0, avvist: u.rejected || 0, mangler: manglerAntall(), stikkord: Object.keys(stikkordtall(godkjente())).length };
+    var u = tell(D.kilder, tydelig), antall = { kilder: D.kilder.filter(function (k) { return !erBok(k) && (!REDAKTOR || tydelig(k) === "unchecked"); }).length, papirboker: D.kilder.filter(function (k) { return erBok(k) && /^(unchecked|approved)$/.test(tydelig(k)); }).length, betalt: betalte().length, venter: u.on_hold || 0, godkjent: u.approved || 0, avvist: u.rejected || 0, mangler: manglerAntall(), stikkord: Object.keys(stikkordtall(godkjente())).length };
     return h("nav", { class: "faner", "aria-label": t("kilder") }, KILDESIDER.map(function (i) { return inn(i, t(i === "kilder" && !REDAKTOR ? "til_alle" : "til_" + i, { n: antall[i] }), i === her ? { "aria-current": "page" } : {}); }));
   }
   // Stikkord og ordskyer. Alt telles på nytt hver gang siden tegnes, og bare godkjente kilder er med.
@@ -2118,14 +2134,14 @@
   }
 
   // ---------- ramme og ruter ----------
-  var SIDER = { merker: merkeside, historie: historieside, tidslinje: tidslinjeside, kart: kartside, fabrikker: fabrikkside, singerfabrikker: singerfabrikkside, finn: finnside, trygg: tryggside, sok: sokeside, raad: raadside, virker: virkerside, sytips: sytipsside, tilbehor: tilbehorside, sommer: sommerside, alder: alderside, reparere: reparereside, avbetaling: avbetalingsside, rettssaker: rettsside, deler: delerside, salg: salgside, museer: museumside, aviser: aviserside, grupper: gruppeside, ordliste: ordlisteside, kilder: kilderside, venter: venterside, papirboker: papirbokside, godkjent: godkjentside, avvist: avvistside, mangler: manglerside, bidra: bidraside, om: omside };
+  var SIDER = { merker: merkeside, historie: historieside, tidslinje: tidslinjeside, kart: kartside, fabrikker: fabrikkside, singerfabrikker: singerfabrikkside, finn: finnside, trygg: tryggside, sok: sokeside, raad: raadside, virker: virkerside, sytips: sytipsside, tilbehor: tilbehorside, sommer: sommerside, alder: alderside, reparere: reparereside, avbetaling: avbetalingsside, rettssaker: rettsside, deler: delerside, salg: salgside, museer: museumside, aviser: aviserside, grupper: gruppeside, ordliste: ordlisteside, kilder: kilderside, venter: venterside, papirboker: papirbokside, betalt: betaltside, godkjent: godkjentside, avvist: avvistside, mangler: manglerside, bidra: bidraside, om: omside };
   Object.keys(TEMALENKER).forEach(function (s1) { if (D[s1]) SIDER[s1] = function () { return temaside(s1); }; });
   if (UTKAST) delete SIDER.trygg; // siden handler mest om strøm
   if (REDAKTOR) { SIDER.mine = mineside; SIDER.mineord = ordside; }
   if (!REDAKTOR) { delete SIDER.venter; delete SIDER.godkjent; delete SIDER.avvist; }
   SIDER.stikkord = stikkordside;
   // Disse sidene handler om kilder og finnes bare i avansert visning.
-  var KILDESIDER = ["kilder", "papirboker", "venter", "godkjent", "avvist", "mangler", "stikkord"].filter(function (k) { return SIDER[k]; });
+  var KILDESIDER = ["kilder", "papirboker", "betalt", "venter", "godkjent", "avvist", "mangler", "stikkord"].filter(function (k) { return SIDER[k]; });
   // Menyen er delt i fire grupper. På små skjermer ligger den bak en knapp.
   var MENY = [["merker", "sammenlign", "finn", "alder", "sok", "andrebehov", "deler", "salg"], ["virker", "trygg", "tryggbruk", "raad", "reparere", "sytips", "tilbehor", "sommer", "syom", "monstre", "ordliste"], ["historie", "tidslinje", "nettverk", "organisering", "singersystemet", "patentkrigen", "ligner", "utvikling", "casas", "tavaro", "bernina", "pfaffbyen", "gritznerbyen", "zigzag", "design", "reklame", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "skolen", "minner", "mellomkrig", "krig", "verden"], ["kart", "fabrikker", "singerfabrikker", "museer", "aviser", "grupper"], ["mine", "mineord", "kilder", "bidra", "om"]], menyAapen = false;
   function rute() { var r = location.hash.slice(1); return { bekreftelser: "kilder", sjekket: "godkjent" }[r] || r; }

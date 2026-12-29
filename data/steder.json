@@ -1143,10 +1143,10 @@
       "ord": [
         "Kristiania"
       ],
-      "tidligere": "Kristiania",
       "kilder": [
         "ssb-syersker-1906"
-      ]
+      ],
+      "tidligere": "Kristiania"
     },
     {
       "id": "kobenhavn",
@@ -1198,12 +1198,12 @@
       "ord": [
         "Leningrad"
       ],
-      "tidligere": "Leningrad",
       "kilder": [
         "fiddlebase-tula",
         "potkina-singer-2006",
         "dp-singer-nevskij-2007"
-      ]
+      ],
+      "tidligere": "Leningrad"
     },
     {
       "id": "london",
@@ -1522,10 +1522,10 @@
       "ord": [
         "Opava"
       ],
-      "tidligere": "Troppau",
       "kilder": [
         "minerva-historie"
-      ]
+      ],
+      "tidligere": "Troppau"
     },
     {
       "id": "orsja",
@@ -2242,7 +2242,9 @@
         "karamursel-ottoman",
         "ssi-istanbul",
         "yilmaz-osmanli-2025",
-        "kasapoglu-singer-kurs-2017"
+        "kasapoglu-singer-kurs-2017",
+        "sarioglu-singer-tyrkia-2011",
+        "yagiz-agir-istanbul"
       ]
     },
     {
@@ -2956,6 +2958,7 @@
         "South Bend"
       ],
       "kilder": [
+        "iupui-south-bend",
         "ssi-southbend"
       ]
     },
@@ -3856,7 +3859,9 @@
       ],
       "kilder": [
         "yilmaz-osmanli-2025",
-        "kasapoglu-singer-kurs-2017"
+        "kasapoglu-singer-kurs-2017",
+        "kurnaz-sahin-boikott-2022",
+        "sarioglu-singer-tyrkia-2011"
       ]
     },
     {
@@ -8045,6 +8050,32 @@
       ],
       "kilder": [
         "fjordavisen-rullende-2019"
+      ]
+    },
+    {
+      "id": "ljubljana",
+      "type": "by",
+      "navn": {
+        "no": "Ljubljana",
+        "da": "Ljubljana",
+        "sv": "Ljubljana",
+        "en": "Ljubljana",
+        "de": "Ljubljana"
+      },
+      "land": {
+        "no": "Slovenia",
+        "da": "Slovenien",
+        "sv": "Slovenien",
+        "en": "Slovenia",
+        "de": "Slowenien"
+      },
+      "lat": 46.06,
+      "lon": 14.51,
+      "ord": [
+        "Ljubljana"
+      ],
+      "kilder": [
+        "henig-miscic-slovenia-2024"
       ]
     }
   ]
