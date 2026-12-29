@@ -1,5 +1,9 @@
 # Endringslogg
 
+## 0.31.0 – 2026-12-29
+
+- 15 nye kilder fra litteraturlistene i forskning, ikke sjekket ennå. Fire av dem koster penger og står på siden Betalte kilder.
+
 ## 0.30.1 – 2026-12-29
 
 - Tre små rettinger i tekstene om Ramon Casas.
