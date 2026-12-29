@@ -1,5 +1,11 @@
 # Endringslogg
 
+## 0.35.0 – 2026-12-29
+
+- Redaktørutgaven har plass til notater om hver artikkel. De er ikke med i kildekoden eller de åpne utgavene.
+- Fakta der kildene er uenige, er merket med det.
+- Rettet: Singers sykurs i Sverige, og hvem butikkene på 1850-tallet var innredet for.
+
 ## 0.34.0 – 2026-12-29
 
 - Ny artikkel om Husqvarna, med oppsummering og figur.
