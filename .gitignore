@@ -7,6 +7,7 @@ __pycache__/
 *.jpeg
 *.png
 !data/bilder/*.png
+!data/bilder/*.jpg
 avgjorelser*.json
 tekster*.json
 data/bilder/privat/

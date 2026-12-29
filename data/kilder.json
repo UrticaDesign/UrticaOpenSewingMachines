@@ -41507,9 +41507,9 @@
     "sosial_kilde": false,
     "originalsprak": "de",
     "utgitt": "2001",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -48224,9 +48224,9 @@
     "sosial_kilde": false,
     "originalsprak": "et",
     "utgitt": "1927",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -56412,14 +56412,14 @@
     "nr": 1739,
     "tittel": "Multinationals and Gender: Singer Sewing Machine and Marketing in Mexico, 1890–1930",
     "utgiver": "Paula A. de la Cruz-Fernández, Business History Review 89 (3), s. 531–549",
-    "url": "https://www.cambridge.org/core/product/9F2D8D1164C33376498A87A036A84F60/core-reader",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9F2D8D1164C33376498A87A036A84F60/S0007680515000756a.pdf/multinationals-and-gender-singer-sewing-machine-and-marketing-in-mexico-1890-1930.pdf",
     "ressurstype": "forskning",
     "sosial_kilde": false,
     "originalsprak": "en",
     "utgitt": "2015-09-28",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -56446,7 +56446,10 @@
       "en": "Research article on Singer in Mexico. In 1905 there were almost 300 shops, about 50 managers, 350 shop and office staff and more than 350 sellers and collectors. Women worked as teachers and sellers. During the revolution many sewing machines were returned because people could not pay.",
       "de": "Forschungsartikel über Singer in Mexiko. 1905 gab es fast 300 Läden, etwa 50 Filialleiter, 350 Laden- und Büroangestellte und über 350 Vertreter und Kassierer. Frauen arbeiteten als Lehrerinnen und Verkäuferinnen. In der Revolution kamen viele Nähmaschinen zurück, weil die Leute nicht zahlen konnten."
     },
-    "tilgang": "deler"
+    "tilgang": "deler",
+    "andre_lenker": [
+      "https://www.cambridge.org/core/product/9F2D8D1164C33376498A87A036A84F60/core-reader"
+    ]
   },
   {
     "id": "godley-fdi-1999",
@@ -57450,9 +57453,9 @@
     "sosial_kilde": false,
     "originalsprak": "en",
     "utgitt": "",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -62310,5 +62313,623 @@
       "de": "US-Patent für Ramon Casas-Robert aus Genf vom 9. September 1952, beantragt am 31. März 1949 und auf die Mefina S.A. in Binningen übertragen. Die Fadenspannung sitzt hinter einer Abdeckung vorn am Arm. Ein Modell wird nicht genannt. Die KI hat den Text gelesen und beide Zeichnungsblätter angesehen."
     },
     "tilgang": "hele"
+  },
+  {
+    "id": "kragelund-navneklude-1977",
+    "nr": 1776,
+    "tittel": "Navneklude: Undervisning i håndarbejde ca. 1750–1900",
+    "utgiver": "Minna Holm Kragelund, Nationalmuseet",
+    "url": "https://slaegtsbibliotek.dk/2024/944101.pdf",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "da",
+    "utgitt": "1977",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Bok om håndarbeid i danske skoler fra omkring 1750 til 1900. Den forteller om navnekluter, stoppekluter og skjorter som prøver på hva jentene kunne, og om timetallet i skoler for rike og fattige. KI har lest et sammendrag av deler av boken.",
+      "da": "Bog om håndarbejde i danske skoler fra omkring 1750 til 1900. Den fortæller om navneklude, stoppeklude og skjorter som prøver på, hvad pigerne kunne, og om timetallet i skoler for rige og fattige. AI har læst et sammendrag af dele af bogen.",
+      "sv": "Bok om handarbete i danska skolor från omkring 1750 till 1900. Den berättar om märkdukar, stoppdukar och skjortor som prov på vad flickorna kunde och om timantalet i skolor för rika och fattiga. AI har läst en sammanfattning av delar av boken.",
+      "en": "A book on needlework in Danish schools from about 1750 to 1900. It describes samplers, darning samplers and shirts as proof of what the girls could do, and the number of lessons in schools for rich and poor. AI has read a summary of parts of the book.",
+      "de": "Buch über Handarbeit an dänischen Schulen von etwa 1750 bis 1900. Es berichtet über Stickmustertücher, Stopftücher und Hemden als Probe des Könnens und über die Stundenzahl an Schulen für Reiche und Arme. Die KI hat eine Zusammenfassung von Teilen des Buches gelesen."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "navneduk-tonsberg-1848",
+    "nr": 4457,
+    "tittel": "Navneduk fra Tønsberg, 1846–1848, OK-12145",
+    "utgiver": "Nasjonalmuseet",
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/OK-12145",
+    "ressurstype": "museum",
+    "sosial_kilde": false,
+    "originalsprak": "no",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "aapen_lisens",
+      "lisens": "CC BY 4.0",
+      "rettighetshaver": "Nasjonalmuseet, foto: Frode Larsen",
+      "land": "Norge",
+      "begrunnelse": {
+        "no": "Nasjonalmuseet oppgir CC BY 4.0 for bildene sine. Selve objektsiden viser ingen lisens.",
+        "da": "Nasjonalmuseet angiver CC BY 4.0 for sine billeder. Selve objektsiden viser ingen licens.",
+        "sv": "Nasjonalmuseet anger CC BY 4.0 för sina bilder. Själva objektsidan visar ingen licens.",
+        "en": "The National Museum of Norway states CC BY 4.0 for its images. The object page itself shows no licence.",
+        "de": "Das norwegische Nationalmuseum gibt für seine Bilder CC BY 4.0 an. Die Objektseite selbst nennt keine Lizenz."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Navneduk fra Tønsberg, sydd med farget silketråd mellom 1846 og 1848. Bildet viser alfabeter, border, fugler og kroner.",
+      "da": "Navneklud fra Tønsberg, syet med farvet silketråd mellem 1846 og 1848. Billedet viser alfabeter, borter, fugle og kroner.",
+      "sv": "Märkduk från Tønsberg, sydd med färgad silkestråd mellan 1846 och 1848. Bilden visar alfabet, bårder, fåglar och kronor.",
+      "en": "Sampler from Tønsberg, sewn in coloured silk thread between 1846 and 1848. The picture shows alphabets, borders, birds and crowns.",
+      "de": "Stickmustertuch aus Tønsberg, zwischen 1846 und 1848 mit farbigem Seidenfaden genäht. Das Bild zeigt Alphabete, Bordüren, Vögel und Kronen."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "navneduk-1844",
+    "nr": 4458,
+    "tittel": "Navneduk fra 1844, OK-15265",
+    "utgiver": "Nasjonalmuseet",
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/OK-15265",
+    "ressurstype": "museum",
+    "sosial_kilde": false,
+    "originalsprak": "no",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "aapen_lisens",
+      "lisens": "CC BY 4.0",
+      "rettighetshaver": "Nasjonalmuseet, foto: Frode Larsen",
+      "land": "Norge",
+      "begrunnelse": {
+        "no": "Nasjonalmuseet oppgir CC BY 4.0 for bildene sine. Selve objektsiden viser ingen lisens.",
+        "da": "Nasjonalmuseet angiver CC BY 4.0 for sine billeder. Selve objektsiden viser ingen licens.",
+        "sv": "Nasjonalmuseet anger CC BY 4.0 för sina bilder. Själva objektsidan visar ingen licens.",
+        "en": "The National Museum of Norway states CC BY 4.0 for its images. The object page itself shows no licence.",
+        "de": "Das norwegische Nationalmuseum gibt für seine Bilder CC BY 4.0 an. Die Objektseite selbst nennt keine Lizenz."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Navneduk fra 1844 med bokstaver og årstall i farget lintråd.",
+      "da": "Navneklud fra 1844 med bogstaver og årstal i farvet hørtråd.",
+      "sv": "Märkduk från 1844 med bokstäver och årtal i färgad lintråd.",
+      "en": "Sampler from 1844 with letters and the year in coloured linen thread.",
+      "de": "Stickmustertuch von 1844 mit Buchstaben und Jahreszahl in farbigem Leinenfaden."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "workwomans-guide-1838",
+    "nr": 4459,
+    "tittel": "The Workwoman's Guide",
+    "utgiver": "Simpkin, Marshall, and Co. (Project Gutenberg)",
+    "url": "https://www.gutenberg.org/ebooks/75494",
+    "ressurstype": "laerebok",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1838",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "fri",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Boken er fra 1838 og falt i det fri.",
+        "da": "Bogen er fra 1838 og fri af ophavsret.",
+        "sv": "Boken är från 1838 och fri från upphovsrätt.",
+        "en": "The book dates from 1838 and is in the public domain.",
+        "de": "Das Buch stammt von 1838 und ist gemeinfrei."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Britisk håndbok i søm fra 1838, skrevet «av en dame». Den forklarer redskaper, sting, merking av lintøy og hvordan skjorter klippes og sys. KI har lest delene om sting, merking og skjorter.",
+      "da": "Britisk håndbog i syning fra 1838, skrevet »af en dame«. Den forklarer redskaber, sting, mærkning af linned og hvordan skjorter klippes og syes. AI har læst delene om sting, mærkning og skjorter.",
+      "sv": "Brittisk handbok i sömnad från 1838, skriven ”av en dam”. Den förklarar redskap, stygn, märkning av linne och hur skjortor klipps och sys. AI har läst delarna om stygn, märkning och skjortor.",
+      "en": "British sewing manual from 1838, written “by a lady”. It explains tools, stitches, the marking of linen and how shirts are cut out and sewn. AI has read the parts on stitches, marking and shirts.",
+      "de": "Britisches Handbuch des Nähens von 1838, verfasst „von einer Dame“. Es erklärt Werkzeuge, Stiche, das Zeichnen der Wäsche und wie Hemden zugeschnitten und genäht werden. Die KI hat die Teile über Stiche, Wäschezeichen und Hemden gelesen."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "schaumburg-forsorgelse-2018",
+    "nr": 1777,
+    "tittel": "Som sædvanligt? Forsørgelsesgrundlaget for kvinder i moderne tid",
+    "utgiver": "Hanne Schaumburg, Arbejderhistorie",
+    "url": "https://sfah.dk/assets/uploads/2018/05/Hanne-Schaumburg.pdf",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "da",
+    "utgitt": "2018",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Artikkel om hva kvinner levde av i Randers, Grenaa og Ebeltoft. Husarbeid var vanligst, og håndarbeid kom etter. Den forklarer også hvilke lover som bestemte hvem som fikk sy for andre. KI har lest et sammendrag av deler av teksten.",
+      "da": "Artikel om, hvad kvinder levede af i Randers, Grenaa og Ebeltoft. Husarbejde var mest almindeligt, og håndarbejde kom efter. Den forklarer også, hvilke love der bestemte, hvem der måtte sy for andre. AI har læst et sammendrag af dele af teksten.",
+      "sv": "Artikel om vad kvinnor levde på i Randers, Grenaa och Ebeltoft. Hushållsarbete var vanligast, och handarbete kom därefter. Den förklarar också vilka lagar som bestämde vem som fick sy åt andra. AI har läst en sammanfattning av delar av texten.",
+      "en": "Article on what women lived on in Randers, Grenaa and Ebeltoft. Domestic work was most common, followed by needlework. It also explains which laws decided who was allowed to sew for others. AI has read a summary of parts of the text.",
+      "de": "Aufsatz darüber, wovon Frauen in Randers, Grenaa und Ebeltoft lebten. Am häufigsten war Hausarbeit, danach kam Handarbeit. Er erklärt auch, welche Gesetze bestimmten, wer für andere nähen durfte. Die KI hat eine Zusammenfassung von Teilen des Textes gelesen."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "tjotta-kristiansand-1865",
+    "nr": 1778,
+    "tittel": "Hun «nyder fattigunderstøttelse»",
+    "utgiver": "Tonje Tjøtta, Vest-Agder-museet",
+    "url": "https://www.vestagdermuseet.no/wp-content/uploads/2016/11/2_tonje-tjoetta.pdf",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "no",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Artikkel om de fattige i Kristiansand i 1865. Mange fattige kvinner arbeidet som sypiker eller med annet håndarbeid, og lønnen var svært lav. KI har lest et sammendrag av deler av teksten.",
+      "da": "Artikel om de fattige i Kristiansand i 1865. Mange fattige kvinder arbejdede som sypiger eller med andet håndarbejde, og lønnen var meget lav. AI har læst et sammendrag af dele af teksten.",
+      "sv": "Artikel om de fattiga i Kristiansand 1865. Många fattiga kvinnor arbetade som sömmerskor eller med annat handarbete, och lönen var mycket låg. AI har läst en sammanfattning av delar av texten.",
+      "en": "Article on the poor in Kristiansand in 1865. Many poor women worked as seamstresses or at other needlework, and the pay was very low. AI has read a summary of parts of the text.",
+      "de": "Aufsatz über die Armen in Kristiansand im Jahr 1865. Viele arme Frauen arbeiteten als Näherinnen oder mit anderer Handarbeit, und der Lohn war sehr niedrig. Die KI hat eine Zusammenfassung von Teilen des Textes gelesen."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "trotzig-markduk-1999",
+    "nr": 1779,
+    "tittel": "Märkduk och aftontoalett",
+    "utgiver": "Eva Trotzig",
+    "url": "https://www.skeptron.uu.se/broady/arkiv/skeptron/p-trotzig-990510.pdf",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "sv",
+    "utgitt": "1999",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Svensk tekst om håndsøm og motesøm. Hos Augusta Lundin i Stockholm var symaskiner i bruk omkring 1880–1920, men håndsømmen kom først. KI har lest et sammendrag.",
+      "da": "Svensk tekst om håndsyning og modesyning. Hos Augusta Lundin i Stockholm var symaskiner i brug omkring 1880–1920, men håndsyningen kom først. AI har læst et sammendrag.",
+      "sv": "Svensk text om handsömnad och modesömnad. Hos Augusta Lundin i Stockholm användes symaskiner omkring 1880–1920, men handsömnaden kom först. AI har läst en sammanfattning.",
+      "en": "Swedish text on hand sewing and dressmaking. At Augusta Lundin in Stockholm, sewing machines were in use around 1880–1920, but hand sewing came first. AI has read a summary.",
+      "de": "Schwedischer Text über Handnähen und Modeschneiderei. Bei Augusta Lundin in Stockholm waren um 1880–1920 Nähmaschinen in Gebrauch, doch das Nähen von Hand stand an erster Stelle. Die KI hat eine Zusammenfassung gelesen."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "kragelund-sommelige-piger",
+    "nr": 1780,
+    "tittel": "Sømmelige piger",
+    "utgiver": "Minna Kragelund, Fortid og Nutid",
+    "url": "https://tidsskrift.dk/fortidognutid/article/download/74392/107340/158866",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "da",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Artikkel om håndarbeid i danske skoler omkring 1880–1910. Jentene skulle sy jevne sting, og for store sting ble sprettet opp. KI har lest et sammendrag av deler av teksten.",
+      "da": "Artikel om håndarbejde i danske skoler omkring 1880–1910. Pigerne skulle sy jævne sting, og for store sting blev sprættet op. AI har læst et sammendrag af dele af teksten.",
+      "sv": "Artikel om handarbete i danska skolor omkring 1880–1910. Flickorna skulle sy jämna stygn, och för stora stygn sprättades upp. AI har läst en sammanfattning av delar av texten.",
+      "en": "Article on needlework in Danish schools around 1880–1910. The girls had to sew even stitches, and stitches that were too large were unpicked. AI has read a summary of parts of the text.",
+      "de": "Aufsatz über Handarbeit an dänischen Schulen um 1880–1910. Die Mädchen sollten gleichmäßige Stiche nähen, zu große Stiche wurden aufgetrennt. Die KI hat eine Zusammenfassung von Teilen des Textes gelesen."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "costume-technology-handsom",
+    "nr": 4460,
+    "tittel": "Hand Stitching",
+    "utgiver": "Jill Van Brussel, i Introduction to Costume Technology",
+    "url": "https://colorado.pressbooks.pub/introcostumetechnology/?p=257",
+    "ressurstype": "laerebok",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "aapen_lisens",
+      "lisens": "CC BY-NC-SA",
+      "rettighetshaver": "Jill Van Brussel",
+      "land": "USA",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Kapittel i en åpen amerikansk lærebok i kostymesøm. Det forklarer når håndsøm fortsatt brukes: til merking, tråkling, falder og knapper. KI har lest et sammendrag.",
+      "da": "Kapitel i en åben amerikansk lærebog i kostumesyning. Det forklarer, hvornår håndsyning stadig bruges: til mærkning, rining, oplægninger og knapper. AI har læst et sammendrag.",
+      "sv": "Kapitel i en öppen amerikansk lärobok i kostymsömnad. Det förklarar när handsömnad fortfarande används: till märkning, tråckling, fållar och knappar. AI har läst en sammanfattning.",
+      "en": "Chapter in an open American textbook on costume making. It explains when hand sewing is still used: for marking, basting, hems and buttons. AI has read a summary.",
+      "de": "Kapitel in einem offenen amerikanischen Lehrbuch zur Kostümschneiderei. Es erklärt, wann noch von Hand genäht wird: beim Markieren, Heften, bei Säumen und Knöpfen. Die KI hat eine Zusammenfassung gelesen."
+    },
+    "tilgang": "sammendrag"
+  },
+  {
+    "id": "lex-udstyr",
+    "nr": 4461,
+    "tittel": "Udstyr",
+    "utgiver": "Hanne Frøsig Dalgaard, Lex",
+    "url": "https://lex.dk/udstyr",
+    "ressurstype": "database",
+    "sosial_kilde": false,
+    "originalsprak": "da",
+    "utgitt": "2024",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Artikkel i det danske leksikonet om utstyret en kvinne hadde med seg inn i ekteskapet: sengetøy, andre tekstiler, klær, servise og bestikk. KI har lest et sammendrag.",
+      "da": "Artikel i det danske leksikon om det udstyr, en kvinde havde med sig ind i ægteskabet: sengetøj, andre tekstiler, tøj, service og bestik. AI har læst et sammendrag.",
+      "sv": "Artikel i det danska uppslagsverket om den utstyrsel en kvinna hade med sig in i äktenskapet: sängkläder, andra textilier, kläder, servis och bestick. AI har läst en sammanfattning.",
+      "en": "Article in the Danish encyclopaedia on the trousseau a woman brought into marriage: bedding, other textiles, clothes, dinnerware and cutlery. AI has read a summary.",
+      "de": "Artikel im dänischen Lexikon über die Aussteuer, die eine Frau in die Ehe mitbrachte: Bettzeug, andere Textilien, Kleidung, Geschirr und Besteck. Die KI hat eine Zusammenfassung gelesen."
+    },
+    "tilgang": "sammendrag"
+  },
+  {
+    "id": "froesig-damask-drejl",
+    "nr": 1781,
+    "tittel": "Damask og drejl i privat eje",
+    "utgiver": "Hanne Frøsig, Folk og Kultur",
+    "url": "https://tidsskrift.dk/folkogkultur/article/download/65650/94580/143680",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "da",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Artikkel om dekketøy i danske hjem. Eierens initialer, nummer, antall og ofte årstall ble sydd på hvert stykke. Året artikkelen kom ut, er ikke oppgitt der KI leste den. KI har lest et sammendrag av deler av teksten.",
+      "da": "Artikel om dækketøj i danske hjem. Ejerens initialer, nummer, antal og ofte årstal blev syet på hvert stykke. Udgivelsesåret er ikke angivet der, hvor AI læste artiklen. AI har læst et sammendrag af dele af teksten.",
+      "sv": "Artikel om bordslinne i danska hem. Ägarens initialer, nummer, antal och ofta årtal syddes på varje stycke. Utgivningsåret anges inte där AI läste artikeln. AI har läst en sammanfattning av delar av texten.",
+      "en": "Article on table linen in Danish homes. The owner's initials, a number, the quantity and often the year were sewn on every piece. The year of publication is not given where AI read it. AI has read a summary of parts of the text.",
+      "de": "Aufsatz über Tischwäsche in dänischen Haushalten. Initialen, Nummer, Anzahl und oft die Jahreszahl wurden auf jedes Stück genäht. Das Erscheinungsjahr ist dort, wo die KI den Aufsatz las, nicht angegeben. Die KI hat eine Zusammenfassung von Teilen des Textes gelesen."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "servett-eo-nordiska",
+    "nr": 4462,
+    "tittel": "Serviett merket EÖ, NM.0333836",
+    "utgiver": "Nordiska museet, DigitaltMuseum",
+    "url": "https://digitaltmuseum.se/021028348577/servett",
+    "ressurstype": "museum",
+    "sosial_kilde": false,
+    "originalsprak": "sv",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "aapen_lisens",
+      "lisens": "CC BY-NC-ND 4.0",
+      "rettighetshaver": "Nordiska museet, foto: Elisabeth Eriksson",
+      "land": "Sverige",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Serviett merket «EÖ», som tilhørte Emelie Östberg, født i 1816 og gift Sehmann. Bildet er ikke brukt.",
+      "da": "Serviet mærket »EÖ«, som tilhørte Emelie Östberg, født i 1816 og gift Sehmann. Billedet er ikke brugt.",
+      "sv": "Servett märkt ”EÖ”, som tillhörde Emelie Östberg, född 1816 och gift Sehmann. Bilden används inte.",
+      "en": "Napkin marked “EÖ”, which belonged to Emelie Östberg, born in 1816 and married Sehmann. The picture is not used.",
+      "de": "Serviette mit dem Zeichen „EÖ“. Sie gehörte Emelie Östberg, geboren 1816, verheiratete Sehmann. Das Bild wird nicht verwendet."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "syskrue-arendal",
+    "nr": 4463,
+    "tittel": "Syskrue fra Arendal, OK-15726",
+    "utgiver": "Nasjonalmuseet",
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/OK-15726",
+    "ressurstype": "museum",
+    "sosial_kilde": false,
+    "originalsprak": "no",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "aapen_lisens",
+      "lisens": "CC BY 4.0",
+      "rettighetshaver": "Nasjonalmuseet, foto: Dag Andre Ivarsøy",
+      "land": "Norge",
+      "begrunnelse": {
+        "no": "Nasjonalmuseet oppgir CC BY 4.0 for bildene sine. Selve objektsiden viser ingen lisens.",
+        "da": "Nasjonalmuseet angiver CC BY 4.0 for sine billeder. Selve objektsiden viser ingen licens.",
+        "sv": "Nasjonalmuseet anger CC BY 4.0 för sina bilder. Själva objektsidan visar ingen licens.",
+        "en": "The National Museum of Norway states CC BY 4.0 for its images. The object page itself shows no licence.",
+        "de": "Das norwegische Nationalmuseum gibt für seine Bilder CC BY 4.0 an. Die Objektseite selbst nennt keine Lizenz."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Syskrue i smidd jern med nålepute av fløyel, laget i Arendal på 1800-tallet.",
+      "da": "Syskrue i smedet jern med nålepude af fløjl, lavet i Arendal i 1800-tallet.",
+      "sv": "Syskruv i smidesjärn med nåldyna av sammet, gjord i Arendal på 1800-talet.",
+      "en": "Wrought-iron sewing clamp with a velvet pincushion, made in Arendal in the 19th century.",
+      "de": "Nähschraube aus Schmiedeeisen mit Nadelkissen aus Samt, im 19. Jahrhundert in Arendal gefertigt."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "snl-kvinners-rettigheter",
+    "nr": 4464,
+    "tittel": "Kvinners rettigheter i Norge fra 1814 til 1913",
+    "utgiver": "Elisabeth Lønnå, Store norske leksikon",
+    "url": "https://snl.no/Kvinners_rettigheter_i_Norge_fra_1814_til_1913",
+    "ressurstype": "database",
+    "sosial_kilde": false,
+    "originalsprak": "no",
+    "utgitt": "2019",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Artikkel om lovene som ga norske kvinner flere rettigheter. Håndverksloven kom i 1839, nye rettigheter i håndverk i 1866, og gifte kvinner ble myndige i 1888. KI har lest et sammendrag av deler av teksten.",
+      "da": "Artikel om de love, der gav norske kvinder flere rettigheder. Håndværksloven kom i 1839, nye rettigheder i håndværk i 1866, og gifte kvinder blev myndige i 1888. AI har læst et sammendrag af dele af teksten.",
+      "sv": "Artikel om de lagar som gav norska kvinnor fler rättigheter. Hantverkslagen kom 1839, nya rättigheter i hantverk 1866, och gifta kvinnor blev myndiga 1888. AI har läst en sammanfattning av delar av texten.",
+      "en": "Article on the laws that gave Norwegian women more rights. The Crafts Act came in 1839, new rights in the crafts in 1866, and married women gained legal capacity in 1888. AI has read a summary of parts of the text.",
+      "de": "Artikel über die Gesetze, die norwegischen Frauen mehr Rechte gaben. Das Handwerksgesetz kam 1839, neue Rechte im Handwerk 1866, und 1888 wurden verheiratete Frauen mündig. Die KI hat eine Zusammenfassung von Teilen des Textes gelesen."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "backer-syende-kvinne-1890",
+    "nr": 4465,
+    "tittel": "Syende kvinne ved lampelys, NG.M.02323",
+    "utgiver": "Harriet Backer, Nasjonalmuseet",
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02323",
+    "ressurstype": "museum",
+    "sosial_kilde": false,
+    "originalsprak": "no",
+    "utgitt": "1890",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "aapen_lisens",
+      "lisens": "CC BY 4.0",
+      "rettighetshaver": "Nasjonalmuseet, foto: Børre Høstland",
+      "land": "Norge",
+      "begrunnelse": {
+        "no": "Nasjonalmuseet oppgir CC BY 4.0 for bildene sine. Selve objektsiden viser ingen lisens.",
+        "da": "Nasjonalmuseet angiver CC BY 4.0 for sine billeder. Selve objektsiden viser ingen licens.",
+        "sv": "Nasjonalmuseet anger CC BY 4.0 för sina bilder. Själva objektsidan visar ingen licens.",
+        "en": "The National Museum of Norway states CC BY 4.0 for its images. The object page itself shows no licence.",
+        "de": "Das norwegische Nationalmuseum gibt für seine Bilder CC BY 4.0 an. Die Objektseite selbst nennt keine Lizenz."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Maleri av Harriet Backer fra 1890. Museet skriver i lydguiden at kvinnen sitter ved et symaskinbord og er i ferd med å tre en nål.",
+      "da": "Maleri af Harriet Backer fra 1890. Museet skriver i lydguiden, at kvinden sidder ved et symaskinebord og er ved at træde en nål.",
+      "sv": "Målning av Harriet Backer från 1890. Museet skriver i ljudguiden att kvinnan sitter vid ett symaskinsbord och håller på att trä en nål.",
+      "en": "Painting by Harriet Backer from 1890. The museum's audio guide says that the woman is sitting by a sewing machine table and is threading a needle.",
+      "de": "Gemälde von Harriet Backer aus dem Jahr 1890. Laut dem Audioguide des Museums sitzt die Frau an einem Nähmaschinentisch und fädelt eine Nadel ein."
+    },
+    "tilgang": "hele",
+    "andre_lenker": [
+      "https://www.nasjonalmuseet.no/en/guide/collection/51/294/"
+    ]
   }
 ]

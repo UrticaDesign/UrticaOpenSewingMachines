@@ -1,5 +1,11 @@
 # Endringslogg
 
+## 0.39.0 – 2026-12-29
+
+- Ny artikkel om håndsøm før symaskinen: «Skjorten til eksamen».
+- Artikler kan ha bilder med bildetekst.
+- Kilde 1739 har fått en bedre lenke.
+
 ## 0.38.0 – 2026-12-29
 
 - Nye sider om personene Barthélemy Thimonnier og Ramon Casas.
