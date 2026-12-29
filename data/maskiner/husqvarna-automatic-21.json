@@ -74,8 +74,16 @@
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
-        "heltborg-husqvarna"
-      ]
+        "heltborg-husqvarna",
+        "ermanarik-21"
+      ],
+      "kildemerknad": {
+        "no": "Kildene er uenige: 21A oppgis både til 1958–61 og 1961–66. En dansk verkstedslogg omtaler en 21A fra 1951.",
+        "da": "Kilderne er uenige: 21A angives både til 1958–61 og 1961–66. En dansk værkstedslog omtaler en 21A fra 1951.",
+        "sv": "Källorna är oense: 21A uppges både till 1958–61 och 1961–66. En dansk verkstadslogg nämner en 21A från 1951.",
+        "en": "The sources disagree: 21A is given as both 1958–61 and 1961–66. A Danish workshop log mentions a 21A from 1951.",
+        "de": "Die Quellen sind uneinig: Die 21A wird mit 1958–61 und mit 1961–66 angegeben. Ein dänisches Werkstattblog erwähnt eine 21A von 1951."
+      }
     },
     "sted": {
       "tekst": {
@@ -87,6 +95,7 @@
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
+        "ermanarik-21",
         "ismacs-husqvarna",
         "fiddlebase-husqvarna"
       ]
@@ -102,6 +111,7 @@
       "nivaa": "kildebelagt_utkast",
       "kilder": [
         "husqvarna-21a-manual",
+        "ermanarik-21",
         "husqvarna-21e-manual-no"
       ]
     },
@@ -142,6 +152,7 @@
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
+        "ermanarik-21",
         "heltborg-husqvarna"
       ]
     },
@@ -166,8 +177,10 @@
         "en": "Rotary hook",
         "de": "Umlaufender Greifer"
       },
-      "nivaa": "trenger_kilde",
-      "kilder": []
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ermanarik-21"
+      ]
     },
     "spole": {
       "tekst": {
@@ -178,16 +191,16 @@
         "de": "Spule in loser Spulenkapsel"
       },
       "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21e-manual-no"
+      ],
       "kildemerknad": {
         "no": "Gjelder 21E. De andre utgavene er ikke kontrollert.",
         "da": "Gælder 21E. De andre udgaver er ikke kontrolleret.",
         "sv": "Gäller 21E. De andra utförandena är inte kontrollerade.",
         "en": "Applies to the 21E. The other versions have not been checked.",
         "de": "Gilt für die 21E. Die anderen Ausführungen sind nicht geprüft."
-      },
-      "kilder": [
-        "husqvarna-21e-manual-no"
-      ]
+      }
     },
     "naal": {
       "tekst": {
@@ -198,16 +211,16 @@
         "de": "15x1 (130/705 H)"
       },
       "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21e-manual-no"
+      ],
       "kildemerknad": {
         "no": "Gjelder 21E. De andre utgavene er ikke kontrollert.",
         "da": "Gælder 21E. De andre udgaver er ikke kontrolleret.",
         "sv": "Gäller 21E. De andra utförandena är inte kontrollerade.",
         "en": "Applies to the 21E. The other versions have not been checked.",
         "de": "Gilt für die 21E. Die anderen Ausführungen sind nicht geprüft."
-      },
-      "kilder": [
-        "husqvarna-21e-manual-no"
-      ]
+      }
     },
     "naalretning": {
       "tekst": {
@@ -218,16 +231,16 @@
         "de": "Flache Seite von dir weg, lange Rille zu dir"
       },
       "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21e-manual-no"
+      ],
       "kildemerknad": {
         "no": "Gjelder 21E. De andre utgavene er ikke kontrollert.",
         "da": "Gælder 21E. De andre udgaver er ikke kontrolleret.",
         "sv": "Gäller 21E. De andra utförandena är inte kontrollerade.",
         "en": "Applies to the 21E. The other versions have not been checked.",
         "de": "Gilt für die 21E. Die anderen Ausführungen sind nicht geprüft."
-      },
-      "kilder": [
-        "husqvarna-21e-manual-no"
-      ]
+      }
     },
     "tilbehor": {
       "tekst": {
