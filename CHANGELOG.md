@@ -1,5 +1,10 @@
 # Endringslogg
 
+## 0.29.0 – 2026-12-29
+
+- Nettverket mellom produsentene: velg ett år eller en periode, og les om samarbeidet i den tiden.
+- Ny side: et nettverk av fortellingene, der du kan begynne hvor som helst.
+
 ## 0.28.0 – 2026-12-29
 
 - Ny side: Betalte kilder, med opplysningene som trengs for å låne eller bestille dem.

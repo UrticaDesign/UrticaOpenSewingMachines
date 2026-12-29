@@ -98,6 +98,11 @@ class Data(unittest.TestCase):
         self.assertNotIn("fortelling", ut["tavaro"])
         self.assertIn("fortelling", ut["bernina"])
 
+    def test_fortellinger_har_aar_nettverket_kan_lese(self):
+        kilder = {k["id"] for k in self.d["kilder"]}
+        self.d["casas"]["fortelling"]["stripe"][0]["aar"] = "ca. 1932"
+        self.assertEqual(len(usm.kontroller_fortellinger(self.d, kilder)), 1)
+
     def test_fortellinger_har_gyldige_lenker(self):
         kilder = {k["id"]: k for k in self.d["kilder"]}
         self.assertEqual(usm.kontroller_fortellinger(self.d, kilder), [])
@@ -115,6 +120,15 @@ class Data(unittest.TestCase):
                 self.assertEqual(kol, set(y["celler"])) if "celler" in y else self.assertIn(y["kol"], kol)
         ider = [y["id"] for x in s["deler"] for y in x["avsnitt"]]
         self.assertEqual(len(ider), len(set(ider)))
+
+    def test_tidsbildene_varsles_og_filtreres(self):
+        n = self.d["nettverk"]
+        n["tidsbilder"][0]["fra"] = n["tidsbilder"][0]["til"] + 1
+        self.assertEqual(1, len(usm.kontroller_nettverk(n, {k["id"]: k for k in self.d["kilder"]})))
+        god = {k["id"] for k in self.d["kilder"] if k["status"] == "approved"}
+        ut = usm.bare_godkjent(self.d)["nettverk"]
+        self.assertTrue(all(set(b["kilder"]) <= god for b in ut["tidsbilder"]))
+        self.assertEqual(len(n["produsenter"]), len(ut["produsenter"]) + ut["venter"])
 
     def test_nettverket_varsler_om_ukjent_firma_og_feil_aar(self):
         self.assertEqual([], usm.kontroller_nettverk(self.d["nettverk"], {k["id"]: k for k in self.d["kilder"]}))
