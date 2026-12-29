@@ -68,11 +68,11 @@
       },
       "farlig_svar": "nei",
       "rad": {
-        "no": "Få det gjort før du bruker maskinen med strøm.",
-        "da": "Få det gjort, før du bruger maskinen med strøm.",
-        "sv": "Få det gjort innan du använder maskinen med ström.",
-        "en": "Have it done before using the machine with power.",
-        "de": "Lass das machen, bevor du die Maschine mit Strom benutzt."
+        "no": "Få det gjort før du bruker symaskinen med strøm.",
+        "da": "Få det gjort, før du bruger symaskinen med strøm.",
+        "sv": "Få det gjort innan du använder symaskinen med ström.",
+        "en": "Have it done before using the sewing machine with power.",
+        "de": "Lass das machen, bevor du die Nähmaschine mit Strom benutzt."
       },
       "strom": true
     },
@@ -106,11 +106,11 @@
       },
       "farlig_svar": "nei",
       "rad": {
-        "no": "Ikke bruk kraft. Maskinen kan sitte fast av størknet olje.",
-        "da": "Brug ikke kræfter. Maskinen kan sidde fast på grund af størknet olie.",
-        "sv": "Använd inte våld. Maskinen kan ha fastnat av stelnad olja.",
-        "en": "Do not force it. The machine may be stuck with dried oil.",
-        "de": "Keine Gewalt. Verharztes Öl kann die Maschine blockieren."
+        "no": "Ikke bruk kraft. Symaskinen kan sitte fast av størknet olje.",
+        "da": "Brug ikke kræfter. Symaskinen kan sidde fast på grund af størknet olie.",
+        "sv": "Använd inte våld. Symaskinen kan ha fastnat av stelnad olja.",
+        "en": "Do not force it. The sewing machine may be stuck with dried oil.",
+        "de": "Keine Gewalt. Verharztes Öl kann die Nähmaschine blockieren."
       },
       "strom": false
     },

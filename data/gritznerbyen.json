@@ -14,11 +14,11 @@
   "de": "In Durlach, heute ein Teil von Karlsruhe, wurden von 1872 bis Ende des 20. Jahrhunderts Nähmaschinen gebaut. Dies ist die Geschichte der Fabrik, der Menschen, die dort arbeiteten, und der Stadt ringsum."
  },
  "forbehold": {
-  "no": "Vi vet mest om fabrikken og byen, og mindre om hverdagen. Vi har ikke funnet arbeidernes egne ord, og lite om hvordan de bodde.",
-  "da": "Vi ved mest om fabrikken og byen og mindre om hverdagen. Vi har ikke fundet arbejdernes egne ord og kun lidt om, hvordan de boede.",
-  "sv": "Vi vet mest om fabriken och staden och mindre om vardagen. Vi har inte hittat arbetarnas egna ord, och bara lite om hur de bodde.",
-  "en": "We know most about the factory and the town, and less about daily life. We have not found the workers' own words, and only a little about how they lived.",
-  "de": "Am meisten wissen wir über Fabrik und Stadt, weniger über den Alltag. Eigene Worte der Arbeiter haben wir nicht gefunden, und nur wenig darüber, wie sie wohnten."
+  "no": "Mest er kjent om fabrikken og byen, mindre om hverdagen. Arbeidernes egne ord er ikke funnet, og lite er kjent om hvordan de bodde.",
+  "da": "Der vides mest om fabrikken og byen og mindre om hverdagen. Arbejdernes egne ord er ikke fundet, og der vides kun lidt om, hvordan de boede.",
+  "sv": "Mest är känt om fabriken och staden, mindre om vardagen. Arbetarnas egna ord har inte hittats, och lite är känt om hur de bodde.",
+  "en": "Most is known about the factory and the town, less about daily life. The workers' own words have not been found, and little is known about how they lived.",
+  "de": "Am meisten ist über Fabrik und Stadt bekannt, weniger über den Alltag. Eigene Worte der Arbeiter wurden nicht gefunden, und über ihr Wohnen ist wenig bekannt."
  },
  "deler": [
   {
@@ -106,18 +106,18 @@
     {
      "id": "millioner",
      "tittel": {
-      "no": "Fra 20 000 til to millioner maskiner",
-      "da": "Fra 20.000 til to millioner maskiner",
-      "sv": "Från 20 000 till två miljoner maskiner",
-      "en": "From 20,000 to two million machines",
-      "de": "Von 20 000 zu zwei Millionen Maschinen"
+      "no": "Fra 20 000 til to millioner symaskiner",
+      "da": "Fra 20.000 til to millioner symaskiner",
+      "sv": "Från 20 000 till två miljoner symaskiner",
+      "en": "From 20,000 to two million sewing machines",
+      "de": "Von 20 000 zu zwei Millionen Nähmaschinen"
      },
      "tekst": {
-      "no": "Et kobberstikk fra 1868 viser en Gritzner-maskin i Paris, så noen maskiner ble trolig laget før fabrikken åpnet. I 1879 fikk Gritzner patent på en ny griper. Da hadde arbeiderne i Durlach bygd omtrent 20 000 maskiner. Nummer én million var ferdig i 1902 og nummer to millioner i 1910.",
-      "da": "Et kobberstik fra 1868 viser en Gritzner-maskine i Paris, så nogle maskiner blev sandsynligvis lavet, før fabrikken åbnede. I 1879 fik Gritzner patent på en ny griber. Da havde arbejderne i Durlach bygget omkring 20.000 maskiner. Nummer en million var færdig i 1902 og nummer to millioner i 1910.",
-      "sv": "Ett kopparstick från 1868 visar en Gritzner-maskin i Paris, så några maskiner tillverkades troligen innan fabriken öppnade. År 1879 fick Gritzner patent på en ny gripare. Då hade arbetarna i Durlach byggt omkring 20 000 maskiner. Nummer en miljon var klar 1902 och nummer två miljoner 1910.",
-      "en": "An engraving from 1868 shows a Gritzner machine in Paris, so some machines were probably made before the factory opened. In 1879 Gritzner patented a new hook. By then the workers in Durlach had built about 20,000 machines. Number one million was finished in 1902 and number two million in 1910.",
-      "de": "Ein Kupferstich von 1868 zeigt eine Gritzner-Maschine in Paris. Einige Maschinen entstanden also wohl schon vor der Fabrik. 1879 erhielt Gritzner ein Patent auf einen neuen Greifer. Bis dahin hatten die Arbeiter in Durlach etwa 20 000 Maschinen gebaut. Die millionste war 1902 fertig, die zweimillionste 1910."
+      "no": "Et kobberstikk fra 1868 viser en Gritzner-symaskin i Paris, så noen symaskiner ble trolig laget før fabrikken åpnet. I 1879 fikk Gritzner patent på en ny griper. Da hadde arbeiderne i Durlach bygd omtrent 20 000 symaskiner. Nummer én million var ferdig i 1902 og nummer to millioner i 1910.",
+      "da": "Et kobberstik fra 1868 viser en Gritzner-symaskine i Paris, så nogle symaskiner blev sandsynligvis lavet, før fabrikken åbnede. I 1879 fik Gritzner patent på en ny griber. Da havde arbejderne i Durlach bygget omkring 20.000 symaskiner. Nummer en million var færdig i 1902 og nummer to millioner i 1910.",
+      "sv": "Ett kopparstick från 1868 visar en Gritzner-symaskin i Paris, så några symaskiner tillverkades troligen innan fabriken öppnade. År 1879 fick Gritzner patent på en ny gripare. Då hade arbetarna i Durlach byggt omkring 20 000 symaskiner. Nummer en miljon var klar 1902 och nummer två miljoner 1910.",
+      "en": "An engraving from 1868 shows a Gritzner sewing machine in Paris, so some sewing machines were probably made before the factory opened. In 1879 Gritzner patented a new hook. By then the workers in Durlach had built about 20,000 sewing machines. Number one million was finished in 1902 and number two million in 1910.",
+      "de": "Ein Kupferstich von 1868 zeigt eine Gritzner-Nähmaschine in Paris. Einige Nähmaschinen entstanden also wohl schon vor der Fabrik. 1879 erhielt Gritzner ein Patent auf einen neuen Greifer. Bis dahin hatten die Arbeiter in Durlach etwa 20 000 Nähmaschinen gebaut. Die millionste war 1902 fertig, die zweimillionste 1910."
      },
      "kilder": [
       "blb-gritzner-firmahistorie"
@@ -153,11 +153,11 @@
       "de": "Mit der Bahn in die Welt"
      },
      "tekst": {
-      "no": "Den gamle stasjonen lå rett ved fabrikken. Det betydde mye, for en stor del av maskinene ble solgt i utlandet. Alt rundt 1900 ble de sendt til over 80 land. I 1911 ble stasjonen for liten og måtte flytte, men fabrikken beholdt det gamle sporet til gods.",
-      "da": "Den gamle station lå lige ved fabrikken. Det betød meget, for en stor del af maskinerne blev solgt i udlandet. Allerede omkring 1900 blev de sendt til over 80 lande. I 1911 blev stationen for lille og måtte flytte, men fabrikken beholdt det gamle spor til gods.",
-      "sv": "Den gamla stationen låg precis vid fabriken. Det betydde mycket, för en stor del av maskinerna såldes utomlands. Redan omkring 1900 skickades de till över 80 länder. År 1911 blev stationen för liten och fick flytta, men fabriken behöll det gamla spåret för gods.",
-      "en": "The old station stood right beside the factory. That mattered, because a large share of the machines were sold abroad. By about 1900 they were being sent to more than 80 countries. In 1911 the station had become too small and had to move, but the factory kept the old track for goods.",
-      "de": "Der alte Bahnhof lag direkt bei der Fabrik. Das war wichtig, denn ein Großteil der Maschinen ging ins Ausland. Schon um 1900 wurden sie in über 80 Länder verschickt. 1911 war der Bahnhof zu klein und musste umziehen, doch die alte Trasse blieb als Gütergleis."
+      "no": "Den gamle stasjonen lå rett ved fabrikken. Det betydde mye, for en stor del av symaskinene ble solgt i utlandet. Alt rundt 1900 ble de sendt til over 80 land. I 1911 ble stasjonen for liten og måtte flytte, men fabrikken beholdt det gamle sporet til gods.",
+      "da": "Den gamle station lå lige ved fabrikken. Det betød meget, for en stor del af symaskinerne blev solgt i udlandet. Allerede omkring 1900 blev de sendt til over 80 lande. I 1911 blev stationen for lille og måtte flytte, men fabrikken beholdt det gamle spor til gods.",
+      "sv": "Den gamla stationen låg precis vid fabriken. Det betydde mycket, för en stor del av symaskinerna såldes utomlands. Redan omkring 1900 skickades de till över 80 länder. År 1911 blev stationen för liten och fick flytta, men fabriken behöll det gamla spåret för gods.",
+      "en": "The old station stood right beside the factory. That mattered, because a large share of the sewing machines were sold abroad. By about 1900 they were being sent to more than 80 countries. In 1911 the station had become too small and had to move, but the factory kept the old track for goods.",
+      "de": "Der alte Bahnhof lag direkt bei der Fabrik. Das war wichtig, denn ein Großteil der Nähmaschinen ging ins Ausland. Schon um 1900 wurden sie in über 80 Länder verschickt. 1911 war der Bahnhof zu klein und musste umziehen, doch die alte Trasse blieb als Gütergleis."
      },
      "kilder": [
       "karlsruhe-togo-gritzner"
@@ -417,11 +417,11 @@
       "de": "Sechs Wohnhäuser"
      },
      "tekst": {
-      "no": "I 1933 eide firmaet seks bolighus i Durlach, ved siden av 29 fabrikkbygninger. Det kan bare ha rommet noen få av de ansatte. Hvem som bodde der, vet vi ikke.",
-      "da": "I 1933 ejede firmaet seks beboelseshuse i Durlach ud over 29 fabriksbygninger. De kan kun have rummet nogle få af de ansatte. Hvem der boede der, ved vi ikke.",
-      "sv": "År 1933 ägde företaget sex bostadshus i Durlach, utöver 29 fabriksbyggnader. De kan bara ha rymt några få av de anställda. Vilka som bodde där vet vi inte.",
-      "en": "In 1933 the company owned six houses in Durlach alongside 29 factory buildings. They can only have held a few of the employees. We do not know who lived there.",
-      "de": "1933 besaß die Firma in Durlach sechs Wohnhäuser neben 29 Fabrikgebäuden. Dort kann nur ein kleiner Teil der Beschäftigten gewohnt haben. Wer es war, wissen wir nicht."
+      "no": "I 1933 eide firmaet seks bolighus i Durlach, ved siden av 29 fabrikkbygninger. Det kan bare ha rommet noen få av de ansatte. Hvem som bodde der, er ikke kjent.",
+      "da": "I 1933 ejede firmaet seks beboelseshuse i Durlach ud over 29 fabriksbygninger. De kan kun have rummet nogle få af de ansatte. Hvem der boede der, vides ikke.",
+      "sv": "År 1933 ägde företaget sex bostadshus i Durlach, utöver 29 fabriksbyggnader. De kan bara ha rymt några få av de anställda. Vilka som bodde där är inte känt.",
+      "en": "In 1933 the company owned six houses in Durlach alongside 29 factory buildings. They can only have held a few of the employees. Who lived there is not known.",
+      "de": "1933 besaß die Firma in Durlach sechs Wohnhäuser neben 29 Fabrikgebäuden. Dort kann nur ein kleiner Teil der Beschäftigten gewohnt haben. Wer dort wohnte, ist nicht bekannt."
      },
      "kilder": [
       "handbuch-ag-gritzner-kayser-1933"
@@ -550,11 +550,11 @@
       "de": "Der Arbeitersport"
      },
      "tekst": {
-      "no": "Turnlaget Turngemeinde Durlach gikk i 1920 inn i arbeidernes idrettsforbund. I 1933 ble det forbudt og oppløst. Etter krigen, 8. september 1945, startet idrettsfolk i byen en ny, felles forening.",
-      "da": "Gymnastikforeningen Turngemeinde Durlach gik i 1920 ind i arbejdernes idrætsforbund. I 1933 blev den forbudt og opløst. Efter krigen, den 8. september 1945, startede idrætsfolk i byen en ny, fælles forening.",
-      "sv": "Gymnastikföreningen Turngemeinde Durlach gick 1920 med i arbetarnas idrottsförbund. År 1933 förbjöds och upplöstes den. Efter kriget, den 8 september 1945, startade idrottsfolk i staden en ny gemensam förening.",
-      "en": "The gymnastics club Turngemeinde Durlach joined the workers' sports federation in 1920. In 1933 it was banned and dissolved. After the war, on 8 September 1945, sportspeople in the town started a new joint club.",
-      "de": "Die Turngemeinde Durlach trat 1920 dem Arbeiter-Turn- und Sportbund bei. 1933 wurde sie verboten und aufgelöst. Nach dem Krieg, am 8. September 1945, gründeten Sportler der Stadt einen neuen, gemeinsamen Verein."
+      "no": "Turnlaget Turngemeinde Durlach gikk i 1920 inn i arbeidernes idrettsforbund. I 1933 ble det forbudt og oppløst. Etter andre verdenskrig, 8. september 1945, startet idrettsfolk i byen en ny, felles forening.",
+      "da": "Gymnastikforeningen Turngemeinde Durlach gik i 1920 ind i arbejdernes idrætsforbund. I 1933 blev den forbudt og opløst. Efter anden verdenskrig, den 8. september 1945, startede idrætsfolk i byen en ny, fælles forening.",
+      "sv": "Gymnastikföreningen Turngemeinde Durlach gick 1920 med i arbetarnas idrottsförbund. År 1933 förbjöds och upplöstes den. Efter andra världskriget, den 8 september 1945, startade idrottsfolk i staden en ny gemensam förening.",
+      "en": "The gymnastics club Turngemeinde Durlach joined the workers' sports federation in 1920. In 1933 it was banned and dissolved. After the Second World War, on 8 September 1945, sportspeople in the town started a new joint club.",
+      "de": "Die Turngemeinde Durlach trat 1920 dem Arbeiter-Turn- und Sportbund bei. 1933 wurde sie verboten und aufgelöst. Nach dem Zweiten Weltkrieg, am 8. September 1945, gründeten Sportler der Stadt einen neuen, gemeinsamen Verein."
      },
      "kilder": [
       "sportarchiv-turnerschaft-durlach"
@@ -595,11 +595,11 @@
     {
      "id": "oppsigelser1924",
      "tittel": {
-      "no": "Færre folk, flere maskiner",
-      "da": "Færre folk, flere maskiner",
-      "sv": "Färre människor, fler maskiner",
-      "en": "Fewer people, more machines",
-      "de": "Weniger Menschen, mehr Maschinen"
+      "no": "Færre folk, flere symaskiner",
+      "da": "Færre folk, flere symaskiner",
+      "sv": "Färre människor, fler symaskiner",
+      "en": "Fewer people, more sewing machines",
+      "de": "Weniger Menschen, mehr Nähmaschinen"
      },
      "tekst": {
       "no": "I mars 1924 arbeidet 5116 mennesker hos Gritzner, Haid & Neu og Junker & Ruh til sammen. Ved slutten av året var det 3376 igjen. Arbeidet ble lagt om for å gå raskere. I 1926 laget hver arbeider i snitt nesten dobbelt så mange symaskiner om dagen som i 1921.",
@@ -715,11 +715,11 @@
       "de": "Die Zwangsarbeiter"
      },
      "tekst": {
-      "no": "I løpet av krigen måtte 1321 mennesker arbeide hos Gritzner-Kayser under tvang. I april 1942 bodde 46 menn fra Polen på et vertshus i nabolandsbyen Aue. I oktober samme år bodde 70 kvinner fra Sovjetunionen inne på fabrikkområdet.",
-      "da": "I løbet af krigen måtte 1321 mennesker arbejde hos Gritzner-Kayser under tvang. I april 1942 boede 46 mænd fra Polen på en kro i nabolandsbyen Aue. I oktober samme år boede 70 kvinder fra Sovjetunionen inde på fabriksområdet.",
-      "sv": "Under kriget tvingades 1 321 människor att arbeta hos Gritzner-Kayser. I april 1942 bodde 46 män från Polen på ett värdshus i grannbyn Aue. I oktober samma år bodde 70 kvinnor från Sovjetunionen inne på fabriksområdet.",
-      "en": "During the war 1,321 people were made to work at Gritzner-Kayser. In April 1942, 46 men from Poland lived at an inn in the neighbouring village of Aue. In October that year, 70 women from the Soviet Union lived on the factory site itself.",
-      "de": "Im Lauf des Krieges mussten 1321 Menschen bei Gritzner-Kayser Zwangsarbeit leisten. Im April 1942 wohnten 46 Männer aus Polen in einem Gasthaus im Nachbarort Aue. Im Oktober desselben Jahres wohnten 70 Frauen aus der Sowjetunion auf dem Werksgelände."
+      "no": "I løpet av andre verdenskrig måtte 1321 mennesker arbeide hos Gritzner-Kayser under tvang. I april 1942 bodde 46 menn fra Polen på et vertshus i nabolandsbyen Aue. I oktober samme år bodde 70 kvinner fra Sovjetunionen inne på fabrikkområdet.",
+      "da": "I løbet af anden verdenskrig måtte 1321 mennesker arbejde hos Gritzner-Kayser under tvang. I april 1942 boede 46 mænd fra Polen på en kro i nabolandsbyen Aue. I oktober samme år boede 70 kvinder fra Sovjetunionen inde på fabriksområdet.",
+      "sv": "Under andra världskriget tvingades 1 321 människor att arbeta hos Gritzner-Kayser. I april 1942 bodde 46 män från Polen på ett värdshus i grannbyn Aue. I oktober samma år bodde 70 kvinnor från Sovjetunionen inne på fabriksområdet.",
+      "en": "During the Second World War 1,321 people were made to work at Gritzner-Kayser. In April 1942, 46 men from Poland lived at an inn in the neighbouring village of Aue. In October that year, 70 women from the Soviet Union lived on the factory site itself.",
+      "de": "Im Lauf des Zweiten Weltkriegs mussten 1321 Menschen bei Gritzner-Kayser Zwangsarbeit leisten. Im April 1942 wohnten 46 Männer aus Polen in einem Gasthaus im Nachbarort Aue. Im Oktober desselben Jahres wohnten 70 Frauen aus der Sowjetunion auf dem Werksgelände."
      },
      "kilder": [
       "bok-schuhladen-kraemer-1997"
@@ -767,11 +767,11 @@
       "de": "Nähmaschinen, Radios und Musikboxen"
      },
      "tekst": {
-      "no": "Etter krigen gikk det godt igjen, særlig med symaskiner i skap. Snekkerne laget også kabinetter til radioer, fjernsyn og jukebokser. Det tok slutt i 1959, og snekkerverkstedet stengte i 1962.",
-      "da": "Efter krigen gik det godt igen, især med symaskiner i skab. Snedkerne lavede også kabinetter til radioer, fjernsyn og jukebokse. Det sluttede i 1959, og snedkerværkstedet lukkede i 1962.",
-      "sv": "Efter kriget gick det bra igen, särskilt med symaskiner i skåp. Snickarna gjorde också höljen till radioapparater, tv-apparater och jukeboxar. Det tog slut 1959, och snickeriet stängde 1962.",
-      "en": "After the war business was good again, above all for sewing machines in cabinets. The joiners also made cases for radios, televisions and jukeboxes. That ended in 1959, and the joinery closed in 1962.",
-      "de": "Nach dem Krieg ging es wieder aufwärts, vor allem mit Nähmaschinenmöbeln. Die Schreiner bauten auch Gehäuse für Radios, Fernseher und Musikboxen. Das endete 1959, und 1962 schloss die Schreinerei."
+      "no": "Etter andre verdenskrig gikk det godt igjen, særlig med symaskiner i skap. Snekkerne laget også kabinetter til radioer, fjernsyn og jukebokser. Det tok slutt i 1959, og snekkerverkstedet stengte i 1962.",
+      "da": "Efter anden verdenskrig gik det godt igen, især med symaskiner i skab. Snedkerne lavede også kabinetter til radioer, fjernsyn og jukebokse. Det sluttede i 1959, og snedkerværkstedet lukkede i 1962.",
+      "sv": "Efter andra världskriget gick det bra igen, särskilt med symaskiner i skåp. Snickarna gjorde också höljen till radioapparater, tv-apparater och jukeboxar. Det tog slut 1959, och snickeriet stängde 1962.",
+      "en": "After the Second World War business was good again, above all for sewing machines in cabinets. The joiners also made cases for radios, televisions and jukeboxes. That ended in 1959, and the joinery closed in 1962.",
+      "de": "Nach dem Zweiten Weltkrieg ging es wieder aufwärts, vor allem mit Nähmaschinenmöbeln. Die Schreiner bauten auch Gehäuse für Radios, Fernseher und Musikboxen. Das endete 1959, und 1962 schloss die Schreinerei."
      },
      "kilder": [
       "stadtlexikon-gritzner"
@@ -807,11 +807,11 @@
       "de": "Aus Gritzner wird Pfaff"
      },
      "tekst": {
-      "no": "I 1957 fikk Pfaff i Kaiserslautern flertallet av aksjene. Fra omtrent 1960 sto navnet Pfaff på det som ble laget. I Durlach arbeidet de videre med symaskiner til hjemmet, mens maskinene til industrien ble laget i Kaiserslautern.",
-      "da": "I 1957 fik Pfaff i Kaiserslautern flertallet af aktierne. Fra omkring 1960 stod navnet Pfaff på det, der blev lavet. I Durlach arbejdede de videre med symaskiner til hjemmet, mens maskinerne til industrien blev lavet i Kaiserslautern.",
-      "sv": "År 1957 fick Pfaff i Kaiserslautern majoriteten av aktierna. Från omkring 1960 stod namnet Pfaff på det som tillverkades. I Durlach fortsatte man med symaskiner för hemmet, medan industrimaskinerna tillverkades i Kaiserslautern.",
-      "en": "In 1957 Pfaff in Kaiserslautern took a majority of the shares. From about 1960 the products carried the name Pfaff. Durlach went on making sewing machines for the home, while industrial machines were made in Kaiserslautern.",
-      "de": "1957 übernahm Pfaff in Kaiserslautern die Aktienmehrheit. Ab etwa 1960 trugen die Produkte den Namen Pfaff. In Durlach entstanden weiter Haushaltsnähmaschinen, die Industriemaschinen kamen aus Kaiserslautern."
+      "no": "I 1957 fikk Pfaff i Kaiserslautern flertallet av aksjene. Fra omtrent 1960 sto navnet Pfaff på det som ble laget. I Durlach arbeidet de videre med symaskiner til hjemmet, mens symaskinene til industrien ble laget i Kaiserslautern.",
+      "da": "I 1957 fik Pfaff i Kaiserslautern flertallet af aktierne. Fra omkring 1960 stod navnet Pfaff på det, der blev lavet. I Durlach arbejdede de videre med symaskiner til hjemmet, mens symaskinerne til industrien blev lavet i Kaiserslautern.",
+      "sv": "År 1957 fick Pfaff i Kaiserslautern majoriteten av aktierna. Från omkring 1960 stod namnet Pfaff på det som tillverkades. I Durlach fortsatte man med symaskiner för hemmet, medan industrisymaskinerna tillverkades i Kaiserslautern.",
+      "en": "In 1957 Pfaff in Kaiserslautern took a majority of the shares. From about 1960 the products carried the name Pfaff. Durlach went on making sewing machines for the home, while industrial sewing machines were made in Kaiserslautern.",
+      "de": "1957 übernahm Pfaff in Kaiserslautern die Aktienmehrheit. Ab etwa 1960 trugen die Produkte den Namen Pfaff. In Durlach entstanden weiter Haushaltsnähmaschinen, die Industrienähmaschinen kamen aus Kaiserslautern."
      },
      "kilder": [
       "stadtlexikon-gritzner"
@@ -827,10 +827,10 @@
       "de": "Die Stadt protestiert"
      },
      "tekst": {
-      "no": "I 1990-årene ville Pfaff samle arbeidet i Kaiserslautern, og mange i Durlach mistet jobben. Folk i byen holdt vakt og demonstrerte. I 1999 gikk Pfaff konkurs. I 2000 kjøpte svenske Husqvarna Viking avdelingen for hjemmemaskiner, og produksjonen i Durlach tok slutt. Noen oppgir at fabrikken stengte alt i 1996.",
-      "da": "I 1990'erne ville Pfaff samle arbejdet i Kaiserslautern, og mange i Durlach mistede jobbet. Folk i byen holdt vagt og demonstrerede. I 1999 gik Pfaff konkurs. I 2000 købte svenske Husqvarna Viking afdelingen for hjemmemaskiner, og produktionen i Durlach sluttede. Nogle oplyser, at fabrikken lukkede allerede i 1996.",
+      "no": "I 1990-årene ville Pfaff samle arbeidet i Kaiserslautern, og mange i Durlach mistet jobben. Folk i byen holdt vakt og demonstrerte. I 1999 gikk Pfaff konkurs. I 2000 kjøpte svenske Husqvarna Viking avdelingen for hjemmesymaskiner, og produksjonen i Durlach tok slutt. Noen oppgir at fabrikken stengte alt i 1996.",
+      "da": "I 1990'erne ville Pfaff samle arbejdet i Kaiserslautern, og mange i Durlach mistede jobbet. Folk i byen holdt vagt og demonstrerede. I 1999 gik Pfaff konkurs. I 2000 købte svenske Husqvarna Viking afdelingen for hjemmesymaskiner, og produktionen i Durlach sluttede. Nogle oplyser, at fabrikken lukkede allerede i 1996.",
       "sv": "På 1990-talet ville Pfaff samla arbetet i Kaiserslautern, och många i Durlach förlorade jobbet. Folk i staden höll vakt och demonstrerade. År 1999 gick Pfaff i konkurs. År 2000 köpte svenska Husqvarna Viking avdelningen för hemmamaskiner, och tillverkningen i Durlach upphörde. Några uppger att fabriken stängde redan 1996.",
-      "en": "In the 1990s Pfaff wanted to bring the work together in Kaiserslautern, and many people in Durlach lost their jobs. Townspeople held vigils and demonstrated. In 1999 Pfaff went bankrupt. In 2000 the Swedish company Husqvarna Viking bought the household machine division, and production in Durlach ended. Some say the factory closed as early as 1996.",
+      "en": "In the 1990s Pfaff wanted to bring the work together in Kaiserslautern, and many people in Durlach lost their jobs. Townspeople held vigils and demonstrated. In 1999 Pfaff went bankrupt. In 2000 the Swedish company Husqvarna Viking bought the household sewing machine division, and production in Durlach ended. Some say the factory closed as early as 1996.",
       "de": "In den 1990er Jahren wollte Pfaff die Arbeit in Kaiserslautern zusammenlegen, und viele in Durlach verloren ihre Stelle. Bürger hielten Mahnwachen und demonstrierten. 1999 ging Pfaff in Konkurs. 2000 kaufte die schwedische Husqvarna Viking die Haushaltssparte, und die Produktion in Durlach endete. Manche nennen schon 1996 als Jahr der Schließung."
      },
      "kilder": [

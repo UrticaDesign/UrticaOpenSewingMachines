@@ -45,7 +45,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
-    hva_kilden_skrev: "Svingskyttel som løftes ut med en utløser. Nål 15x1 med flat side mot høyre. Viser tråkking, stramming av rem, remskifter, og hvor maskin og stativ skal ha olje."
+    hva_kilden_skrev: "Svingskyttel som løftes ut med en utløser. Nål 15x1 med flat side mot høyre. Viser tråkking, stramming av rem, remskifter, og hvor symaskin og stativ skal ha olje."
   - nr: 448
     id: "wikipedia-singer-27"
     tittel: "Singer Model 27 and 127"
@@ -66,14 +66,14 @@ Vanlig Singer med svingskyttel, ofte i tråkkebord.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Mekanismen ble konstruert av Robert Whitehill og kom i 1880-årene. Maskinene ble produsert på Singers fabrikker i Skottland, Canada og USA. 27 fikk en etterfølger i 127 rundt 1910. (448)
+Mekanismen ble konstruert av Robert Whitehill og kom i 1880-årene. Symaskinene ble produsert på Singers fabrikker i Skottland, Canada og USA. 27 fikk en etterfølger i 127 rundt 1910. (448)
 
 
 ## Dette er spesielt
@@ -102,4 +102,4 @@ Skyttelen er formet som en liten båt og svinger fram og tilbake under stoffet. 
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

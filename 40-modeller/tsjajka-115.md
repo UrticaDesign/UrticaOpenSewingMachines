@@ -56,7 +56,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Den første maskinen ble laget i 1905. Etter andre verdenskrig fikk fabrikken utstyr fra Wittenberge."
+    hva_kilden_skrev: "Den første symaskinen ble laget i 1905. Etter andre verdenskrig fikk fabrikken utstyr fra Wittenberge."
 ---
 
 # Tsjajka 115-1
@@ -66,7 +66,7 @@ Sovjetisk zigzagmaskin i skap på hjul, også skrevet Chayka og Чайка («m�
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -75,7 +75,7 @@ Sovjetisk zigzagmaskin i skap på hjul, også skrevet Chayka og Чайка («m�
 
 Fabrikken i Podolsk ble bygd opp av firmaet Singer rundt 1900. Senere tok staten over, og fra slutten av 1945 ble det laget symaskiner der igjen. (438)
 
-Etter krigen fikk fabrikken utstyr fra Singers tidligere fabrikk i Wittenberge. (439)
+Etter andre verdenskrig fikk fabrikken utstyr fra Singers tidligere fabrikk i Wittenberge. (439)
 
 
 ## Dette er spesielt
@@ -94,8 +94,8 @@ Rettsømmen kan flyttes til høyre eller venstre. Transportøren kan kobles ut n
 - **Spole:** Spole i løst spolehus (139)
 - **Nål:** Nålesystemet er ikke bekreftet (mangler kilde)
 - **Slik vender nålen:** Flat side bakover, lang rille mot deg (139)
-- **Spenning:** Maskinen drives med føttene. Lampen er for 220 V. (139)
+- **Spenning:** Symaskinen drives med føttene. Lampen er for 220 V. (139)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

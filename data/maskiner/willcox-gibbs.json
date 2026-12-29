@@ -102,11 +102,11 @@
     },
     "spole": {
       "tekst": {
-        "no": "Ingen spole. Maskinen bruker bare overtråd.",
-        "da": "Ingen spole. Maskinen bruger kun overtråd.",
-        "sv": "Ingen spole. Maskinen använder bara övertråd.",
-        "en": "No bobbin. The machine uses only the top thread.",
-        "de": "Keine Spule. Die Maschine näht nur mit Oberfaden."
+        "no": "Ingen spole. Symaskinen bruker bare overtråd.",
+        "da": "Ingen spole. Symaskinen bruger kun overtråd.",
+        "sv": "Ingen spole. Symaskinen använder bara övertråd.",
+        "en": "No bobbin. The sewing machine uses only the top thread.",
+        "de": "Keine Spule. Die Nähmaschine näht nur mit Oberfaden."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -152,21 +152,21 @@
     }
   },
   "kjennetegn": {
-    "no": "Liten maskin med håndsveiv som syr med bare én tråd.",
-    "da": "Lille maskine med håndsving, der syr med kun én tråd.",
-    "sv": "Liten maskin med handvev som syr med bara en tråd.",
-    "en": "Small hand-crank machine that sews with a single thread.",
-    "de": "Kleine Maschine mit Handkurbel, die mit nur einem Faden näht."
+    "no": "Liten symaskin med håndsveiv som syr med bare én tråd.",
+    "da": "Lille symaskine med håndsving, der syr med kun én tråd.",
+    "sv": "Liten symaskin med handvev som syr med bara en tråd.",
+    "en": "Small hand-crank sewing machine that sews with a single thread.",
+    "de": "Kleine Nähmaschine mit Handkurbel, die mit nur einem Faden näht."
   },
   "omtale": {
     "historie": [
       {
         "tekst": {
-          "no": "James E. A. Gibbs patenterte mekanismen og startet firmaet sammen med James Willcox i 1857. Selve maskinene ble laget på verkstedet til Brown & Sharpe i Providence, helt til 1948.",
-          "da": "James E. A. Gibbs patenterede mekanismen og startede firmaet sammen med James Willcox i 1857. Selve maskinerne blev lavet på værkstedet hos Brown & Sharpe i Providence helt til 1948.",
-          "sv": "James E. A. Gibbs patenterade mekanismen och startade företaget tillsammans med James Willcox 1857. Själva maskinerna tillverkades i verkstaden hos Brown & Sharpe i Providence, ända till 1948.",
-          "en": "James E. A. Gibbs patented the mechanism and started the company with James Willcox in 1857. The machines themselves were made in the Brown & Sharpe works in Providence, right up to 1948.",
-          "de": "James E. A. Gibbs patentierte den Mechanismus und gründete 1857 mit James Willcox die Firma. Gebaut wurden die Maschinen in der Werkstatt von Brown & Sharpe in Providence, bis 1948."
+          "no": "James E. A. Gibbs patenterte mekanismen og startet firmaet sammen med James Willcox i 1857. Selve symaskinene ble laget på verkstedet til Brown & Sharpe i Providence, helt til 1948.",
+          "da": "James E. A. Gibbs patenterede mekanismen og startede firmaet sammen med James Willcox i 1857. Selve symaskinerne blev lavet på værkstedet hos Brown & Sharpe i Providence helt til 1948.",
+          "sv": "James E. A. Gibbs patenterade mekanismen och startade företaget tillsammans med James Willcox 1857. Själva symaskinerna tillverkades i verkstaden hos Brown & Sharpe i Providence, ända till 1948.",
+          "en": "James E. A. Gibbs patented the mechanism and started the company with James Willcox in 1857. The sewing machines themselves were made in the Brown & Sharpe works in Providence, right up to 1948.",
+          "de": "James E. A. Gibbs patentierte den Mechanismus und gründete 1857 mit James Willcox die Firma. Gebaut wurden die Nähmaschinen in der Werkstatt von Brown & Sharpe in Providence, bis 1948."
         },
         "kilder": [
           "ssi-willcox"
@@ -176,11 +176,11 @@
     "spesielt": [
       {
         "tekst": {
-          "no": "Delene ble målt så nøyaktig at de kunne byttes mellom maskiner av samme type.",
-          "da": "Delene blev målt så nøjagtigt, at de kunne byttes mellem maskiner af samme type.",
-          "sv": "Delarna mättes så noggrant att de kunde bytas mellan maskiner av samma typ.",
-          "en": "Parts were gauged so accurately that they could be swapped between machines of the same type.",
-          "de": "Die Teile waren so genau gemessen, dass sie zwischen Maschinen desselben Typs getauscht werden konnten."
+          "no": "Delene ble målt så nøyaktig at de kunne byttes mellom symaskiner av samme type.",
+          "da": "Delene blev målt så nøjagtigt, at de kunne byttes mellem symaskiner af samme type.",
+          "sv": "Delarna mättes så noggrant att de kunde bytas mellan symaskiner av samma typ.",
+          "en": "Parts were gauged so accurately that they could be swapped between sewing machines of the same type.",
+          "de": "Die Teile waren so genau gemessen, dass sie zwischen Nähmaschinen desselben Typs getauscht werden konnten."
         },
         "kilder": [
           "sciencemuseum-willcox"

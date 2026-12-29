@@ -153,11 +153,11 @@
         "de": "Übliche 130/705-Nadeln sind hier falsch. Die RZ Automatic nimmt dagegen 705."
       },
       "kildemerknad": {
-        "no": "Kildene er uenige: 287 på tysk, 16x87 på engelsk. En forumtråd skriver at de siste maskinene tar 705/130. Kontroller hva som står på din maskin.",
-        "da": "Kilderne er uenige: 287 på tysk, 16x87 på engelsk. En forumtråd skriver, at de sidste maskiner bruger 705/130. Kontrollér, hvad der står på din maskine.",
-        "sv": "Källorna är oense: 287 på tyska, 16x87 på engelska. En forumtråd skriver att de sista maskinerna tar 705/130. Kontrollera vad som står på din maskin.",
-        "en": "The sources disagree: 287 in German, 16x87 in English. A forum thread says the last machines take 705/130. Check what your machine says.",
-        "de": "Die Quellen sind uneinig: 287 auf Deutsch, 16x87 auf Englisch. Ein Forumsbeitrag schreibt, die letzten Maschinen nähmen 705/130. Prüfe, was auf deiner Maschine steht."
+        "no": "Kildene er uenige: 287 på tysk, 16x87 på engelsk. En forumtråd skriver at de siste symaskinene tar 705/130. Kontroller hva som står på din symaskin.",
+        "da": "Kilderne er uenige: 287 på tysk, 16x87 på engelsk. En forumtråd skriver, at de sidste symaskiner bruger 705/130. Kontrollér, hvad der står på din symaskine.",
+        "sv": "Källorna är oense: 287 på tyska, 16x87 på engelska. En forumtråd skriver att de sista symaskinerna tar 705/130. Kontrollera vad som står på din symaskin.",
+        "en": "The sources disagree: 287 in German, 16x87 in English. A forum thread says the last sewing machines take 705/130. Check what your sewing machine says.",
+        "de": "Die Quellen sind uneinig: 287 auf Deutsch, 16x87 auf Englisch. Ein Forumsbeitrag schreibt, die letzten Nähmaschinen nähmen 705/130. Prüfe, was auf deiner Nähmaschine steht."
       }
     },
     "naalretning": {
@@ -175,22 +175,22 @@
     },
     "spenning": {
       "tekst": {
-        "no": "Varierer. Les av merkeplaten på din maskin.",
-        "da": "Varierer. Aflæs mærkepladen på din maskine.",
-        "sv": "Varierar. Läs av märkplåten på din maskin.",
-        "en": "Varies. Read the rating plate on your machine.",
-        "de": "Unterschiedlich. Lies das Typenschild deiner Maschine."
+        "no": "Varierer. Les av merkeplaten på din symaskin.",
+        "da": "Varierer. Aflæs mærkepladen på din symaskine.",
+        "sv": "Varierar. Läs av märkplåten på din symaskin.",
+        "en": "Varies. Read the rating plate on your sewing machine.",
+        "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine."
       },
       "nivaa": "trenger_kilde",
       "kilder": []
     }
   },
   "kjennetegn": {
-    "no": "Syr zigzagsøm og bruker en annen nål enn de fleste husholdningsmaskiner.",
-    "da": "Syr zigzagsøm og bruger en anden nål end de fleste husholdningsmaskiner.",
-    "sv": "Syr sicksacksöm och använder en annan nål än de flesta hushållsmaskiner.",
-    "en": "Zigzag machine that takes a different needle from most household machines.",
-    "de": "Näht Zickzack und nimmt eine andere Nadel als die meisten Haushaltsmaschinen."
+    "no": "Syr zigzagsøm og bruker en annen nål enn de fleste husholdningssymaskiner.",
+    "da": "Syr zigzagsøm og bruger en anden nål end de fleste husholdningssymaskiner.",
+    "sv": "Syr sicksacksöm och använder en annan nål än de flesta hushållssymaskiner.",
+    "en": "Zigzag sewing machine that takes a different needle from most household sewing machines.",
+    "de": "Näht Zickzack und nimmt eine andere Nadel als die meisten Haushaltsnähmaschinen."
   },
   "omtale": {
     "historie": [

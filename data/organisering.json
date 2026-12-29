@@ -14,11 +14,11 @@
   "de": "Eine Nähmaschine ging durch viele Hände. Hier sehen Sie, welche Abteilungen sie durchlief, wer das Sagen hatte, wer was tat und was die Fabriken von anderen kauften."
  },
  "forbehold": {
-  "no": "Vi har ikke funnet et fullstendig organisasjonskart for noen fabrikk. Vi vet mest om Singer og lite om Husqvarna etter 1900, Bernina og de japanske fabrikkene innenfra. Eksemplene er fra ulike år og kan ikke sammenlignes direkte.",
-  "da": "Vi har ikke fundet et fuldstændigt organisationsdiagram for nogen fabrik. Vi ved mest om Singer og kun lidt om Husqvarna efter 1900, Bernina og de japanske fabrikker indefra. Eksemplerne er fra forskellige år og kan ikke sammenlignes direkte.",
-  "sv": "Vi har inte hittat något fullständigt organisationsschema för någon fabrik. Vi vet mest om Singer och lite om Husqvarna efter 1900, Bernina och de japanska fabrikerna inifrån. Exemplen är från olika år och kan inte jämföras direkt.",
-  "en": "We have not found a complete organisation chart for any factory. We know most about Singer, and little about Husqvarna after 1900, Bernina or the Japanese factories from the inside. The examples are from different years and cannot be compared directly.",
-  "de": "Ein vollständiges Organigramm haben wir für keine Fabrik gefunden. Am meisten wissen wir über Singer, wenig über Husqvarna nach 1900, Bernina und das Innenleben der japanischen Fabriken. Die Beispiele stammen aus verschiedenen Jahren und sind nicht direkt vergleichbar."
+  "no": "Et fullstendig organisasjonskart er ikke funnet for noen fabrikk. Mest er kjent om Singer, og lite om Husqvarna etter 1900, Bernina og de japanske fabrikkene innenfra. Eksemplene er fra ulike år og kan ikke sammenlignes direkte.",
+  "da": "Der er ikke fundet et fuldstændigt organisationskort for nogen fabrik. Der vides mest om Singer og kun lidt om Husqvarna efter 1900, Bernina og de japanske fabrikker indefra. Eksemplerne er fra forskellige år og kan ikke sammenlignes direkte.",
+  "sv": "Inget fullständigt organisationsschema har hittats för någon fabrik. Mest är känt om Singer och lite om Husqvarna efter 1900, Bernina och de japanska fabrikerna inifrån. Exemplen är från olika år och kan inte jämföras direkt.",
+  "en": "No complete organisation chart has been found for any factory. Most is known about Singer, and little about Husqvarna after 1900, Bernina and the Japanese factories from the inside. The examples are from different years and cannot be compared directly.",
+  "de": "Ein vollständiges Organigramm wurde für keine Fabrik gefunden. Am meisten ist über Singer bekannt, wenig über das Innere von Husqvarna nach 1900, Bernina und den japanischen Fabriken. Die Beispiele stammen aus verschiedenen Jahren und sind nicht direkt vergleichbar."
  },
  "deler": [
   {
@@ -34,17 +34,17 @@
     {
      "id": "stoperiet",
      "tittel": {
-      "no": "Støperiet: her begynte maskinen",
-      "da": "Støberiet: her begyndte maskinen",
-      "sv": "Gjuteriet: här började maskinen",
-      "en": "The foundry: where the machine began",
-      "de": "Die Gießerei: Hier begann die Maschine"
+      "no": "Støperiet: her begynte symaskinen",
+      "da": "Støberiet: her begyndte symaskinen",
+      "sv": "Gjuteriet: här började symaskinen",
+      "en": "The foundry: where the sewing machine began",
+      "de": "Die Gießerei: Hier begann die Nähmaschine"
      },
      "tekst": {
-      "no": "Singers egen bok fra 1880 tar oss med gjennom fabrikken i Elizabethport i USA. Den roser firmaet, men viser rekkefølgen godt. I støperiet arbeidet 400 menn. Om formiddagen laget de former av sand. Om ettermiddagen fylte de dem med smeltet jern til armer, bunnplater, bein og hjul.",
-      "da": "Singers egen bog fra 1880 tager os med gennem fabrikken i Elizabethport i USA. Den roser firmaet, men viser rækkefølgen godt. I støberiet arbejdede 400 mænd. Om formiddagen lavede de forme af sand. Om eftermiddagen fyldte de dem med smeltet jern til arme, bundplader, ben og hjul.",
-      "sv": "Singers egen bok från 1880 tar oss med genom fabriken i Elizabethport i USA. Den berömmer företaget men visar ordningen väl. I gjuteriet arbetade 400 män. På förmiddagen gjorde de formar av sand. På eftermiddagen fyllde de dem med smält järn till armar, bottenplattor, ben och hjul.",
-      "en": "Singer's own book from 1880 takes us through the factory at Elizabethport in the USA. It praises the company, but shows the sequence well. The foundry employed 400 men. In the morning they made moulds from sand. In the afternoon they filled them with molten iron for arms, beds, legs and wheels.",
+      "no": "Singers egen bok fra 1880 går gjennom fabrikken i Elizabethport i USA. Den roser firmaet, men viser rekkefølgen godt. I støperiet arbeidet 400 menn. Om formiddagen laget de former av sand. Om ettermiddagen fylte de dem med smeltet jern til armer, bunnplater, bein og hjul.",
+      "da": "Singers egen bog fra 1880 gennemgår fabrikken i Elizabethport i USA. Den roser firmaet, men viser rækkefølgen godt. I støberiet arbejdede 400 mænd. Om formiddagen lavede de forme af sand. Om eftermiddagen fyldte de dem med smeltet jern til arme, bundplader, ben og hjul.",
+      "sv": "Singers egen bok från 1880 går igenom fabriken i Elizabethport i USA. Den berömmer företaget men visar ordningen väl. I gjuteriet arbetade 400 män. På förmiddagen gjorde de formar av sand. På eftermiddagen fyllde de dem med smält järn till armar, bottenplattor, ben och hjul.",
+      "en": "Singer's own book from 1880 walks through the factory in Elizabethport in the USA. It praises the company, but shows the sequence well. The foundry employed 400 men. In the morning they made moulds from sand. In the afternoon they filled them with molten iron for arms, beds, legs and wheels.",
       "de": "Singers eigenes Buch von 1880 führt durch die Fabrik in Elizabethport in den USA. Es lobt die Firma, zeigt die Reihenfolge aber gut. In der Gießerei arbeiteten 400 Männer. Vormittags stellten sie Formen aus Sand her. Nachmittags füllten sie diese mit flüssigem Eisen für Arme, Grundplatten, Beine und Räder."
      },
      "kilder": [
@@ -101,11 +101,11 @@
       "de": "Prüfung, Montage und Probenähen"
      },
      "tekst": {
-      "no": "Hver del ble målt før den kom på lager. Derfra gikk delene til montering. Den ferdige maskinen ble kjørt i høy fart med dampkraft, justert og kontrollert igjen. Til slutt prøvesydde over femti unge kvinner. Så ble maskinen satt på bord og pakket.",
-      "da": "Hver del blev målt, før den kom på lager. Derfra gik delene til montering. Den færdige maskine blev kørt ved høj fart med dampkraft, justeret og kontrolleret igen. Til sidst prøvesyede over halvtreds unge kvinder. Så blev maskinen sat på bord og pakket.",
-      "sv": "Varje del mättes innan den kom till lagret. Därifrån gick delarna till montering. Den färdiga maskinen kördes i hög fart med ångkraft, justerades och kontrollerades igen. Till sist provsydde över femtio unga kvinnor. Sedan sattes maskinen på bord och packades.",
-      "en": "Every part was measured before it went into stock. From there the parts went to assembly. The finished machine was run at high speed by steam, adjusted and inspected again. Finally, more than fifty young women test-sewed. Then the machine was fixed to its table and packed.",
-      "de": "Jedes Teil wurde gemessen, bevor es ins Lager kam. Von dort gingen die Teile in die Montage. Die fertige Maschine lief mit Dampfkraft auf hohem Tempo, wurde eingestellt und erneut geprüft. Zuletzt nähten über fünfzig junge Frauen zur Probe. Dann kam die Maschine auf den Tisch und wurde verpackt."
+      "no": "Hver del ble målt før den kom på lager. Derfra gikk delene til montering. Den ferdige symaskinen ble kjørt i høy fart med dampkraft, justert og kontrollert igjen. Til slutt prøvesydde over femti unge kvinner. Så ble symaskinen satt på bord og pakket.",
+      "da": "Hver del blev målt, før den kom på lager. Derfra gik delene til montering. Den færdige symaskine blev kørt ved høj fart med dampkraft, justeret og kontrolleret igen. Til sidst prøvesyede over halvtreds unge kvinder. Så blev symaskinen sat på bord og pakket.",
+      "sv": "Varje del mättes innan den kom till lagret. Därifrån gick delarna till montering. Den färdiga symaskinen kördes i hög fart med ångkraft, justerades och kontrollerades igen. Till sist provsydde över femtio unga kvinnor. Sedan sattes symaskinen på bord och packades.",
+      "en": "Every part was measured before it went into stock. From there the parts went to assembly. The finished sewing machine was run at high speed by steam, adjusted and inspected again. Finally, more than fifty young women test-sewed. Then the sewing machine was fixed to its table and packed.",
+      "de": "Jedes Teil wurde gemessen, bevor es ins Lager kam. Von dort gingen die Teile in die Montage. Die fertige Nähmaschine lief mit Dampfkraft auf hohem Tempo, wurde eingestellt und erneut geprüft. Zuletzt nähten über fünfzig junge Frauen zur Probe. Dann kam die Nähmaschine auf den Tisch und wurde verpackt."
      },
      "kilder": [
       "gutenberg-genius-rewarded-1880"
@@ -153,11 +153,11 @@
       "de": "Necchi: vier Hauptbereiche"
      },
      "tekst": {
-      "no": "Rundt 1947 var Necchi i Pavia delt i fire: støperi, industrimaskiner, husholdningsmaskiner og snekkerverksted. Snekkerne laget møblene som maskinene sto i. Da arbeidet omtrent 1200 mennesker der.",
-      "da": "Omkring 1947 var Necchi i Pavia delt i fire: støberi, industrimaskiner, husholdningsmaskiner og snedkerværksted. Snedkerne lavede møblerne, som maskinerne stod i. Dengang arbejdede omkring 1200 mennesker der.",
-      "sv": "Omkring 1947 var Necchi i Pavia uppdelat i fyra: gjuteri, industrimaskiner, hushållsmaskiner och snickeri. Snickarna gjorde möblerna som maskinerna stod i. Då arbetade omkring 1 200 människor där.",
-      "en": "Around 1947, Necchi in Pavia was divided into four: foundry, industrial machines, household machines and cabinetmaking. The cabinetmakers built the furniture that held the machines. About 1,200 people worked there at the time.",
-      "de": "Um 1947 war Necchi in Pavia viergeteilt: Gießerei, Industriemaschinen, Haushaltsmaschinen und Tischlerei. Die Tischler bauten die Möbel, in denen die Maschinen standen. Damals arbeiteten dort etwa 1200 Menschen."
+      "no": "Rundt 1947 var Necchi i Pavia delt i fire: støperi, industrisymaskiner, husholdningssymaskiner og snekkerverksted. Snekkerne laget møblene som symaskinene sto i. Da arbeidet omtrent 1200 mennesker der.",
+      "da": "Omkring 1947 var Necchi i Pavia delt i fire: støberi, industrisymaskiner, husholdningssymaskiner og snedkerværksted. Snedkerne lavede møblerne, som symaskinerne stod i. Dengang arbejdede omkring 1200 mennesker der.",
+      "sv": "Omkring 1947 var Necchi i Pavia uppdelat i fyra: gjuteri, industrisymaskiner, hushållssymaskiner och snickeri. Snickarna gjorde möblerna som symaskinerna stod i. Då arbetade omkring 1 200 människor där.",
+      "en": "Around 1947, Necchi in Pavia was divided into four: foundry, industrial sewing machines, household sewing machines and cabinetmaking. The cabinetmakers built the furniture that held the sewing machines. About 1,200 people worked there at the time.",
+      "de": "Um 1947 war Necchi in Pavia viergeteilt: Gießerei, Industrienähmaschinen, Haushaltsnähmaschinen und Tischlerei. Die Tischler bauten die Möbel, in denen die Nähmaschinen standen. Damals arbeiteten dort etwa 1200 Menschen."
      },
      "kilder": [
       "treccani-necchi"
@@ -173,11 +173,11 @@
       "de": "Huskvarna: von Werkbank zu Werkbank"
      },
      "tekst": {
-      "no": "Huskvarna laget mye mer enn symaskiner. I 1880 lå symaskinverkstedet i en øvre etasje, mens våpen og støpegods ble laget andre steder på fabrikken. Delene gikk fra benk til benk. Slik kunne maskinen bli billig nok, het det i en reportasje. Lærlinger lærte lakkering og gravering av mestere fra Tyskland og Belgia.",
-      "da": "Huskvarna lavede meget mere end symaskiner. I 1880 lå symaskineværkstedet på en øvre etage, mens våben og støbegods blev lavet andre steder på fabrikken. Delene gik fra bænk til bænk. Sådan kunne maskinen blive billig nok, hed det i en reportage. Lærlinge lærte lakering og gravering af mestre fra Tyskland og Belgien.",
-      "sv": "Huskvarna tillverkade mycket mer än symaskiner. År 1880 låg symaskinsverkstaden på en övre våning, medan vapen och gjutgods gjordes på andra håll i fabriken. Delarna gick från bänk till bänk. Så kunde maskinen bli billig nog, hette det i ett reportage. Lärlingar lärde sig lackering och gravyr av mästare från Tyskland och Belgien.",
-      "en": "Huskvarna made much more than sewing machines. In 1880 the sewing machine workshop was on an upper floor, while guns and castings were made elsewhere in the works. Parts passed from bench to bench. That was how the machine could be made cheaply enough, said a magazine report. Apprentices learned lacquering and engraving from masters from Germany and Belgium.",
-      "de": "In Huskvarna entstand viel mehr als Nähmaschinen. 1880 lag die Nähmaschinenwerkstatt in einem oberen Stockwerk, Waffen und Gusswaren wurden anderswo im Werk gefertigt. Die Teile gingen von Werkbank zu Werkbank. Nur so werde die Maschine billig genug, hieß es in einer Reportage. Lehrlinge lernten Lackieren und Gravieren bei Meistern aus Deutschland und Belgien."
+      "no": "Huskvarna laget mye mer enn symaskiner. I 1880 lå symaskinverkstedet i en øvre etasje, mens våpen og støpegods ble laget andre steder på fabrikken. Delene gikk fra benk til benk. Slik kunne symaskinen bli billig nok, het det i en reportasje. Lærlinger lærte lakkering og gravering av mestere fra Tyskland og Belgia.",
+      "da": "Huskvarna lavede meget mere end symaskiner. I 1880 lå symaskineværkstedet på en øvre etage, mens våben og støbegods blev lavet andre steder på fabrikken. Delene gik fra bænk til bænk. Sådan kunne symaskinen blive billig nok, hed det i en reportage. Lærlinge lærte lakering og gravering af mestre fra Tyskland og Belgien.",
+      "sv": "Huskvarna tillverkade mycket mer än symaskiner. År 1880 låg symaskinsverkstaden på en övre våning, medan vapen och gjutgods gjordes på andra håll i fabriken. Delarna gick från bänk till bänk. Så kunde symaskinen bli billig nog, hette det i ett reportage. Lärlingar lärde sig lackering och gravyr av mästare från Tyskland och Belgien.",
+      "en": "Huskvarna made much more than sewing machines. In 1880 the sewing machine workshop was on an upper floor, while guns and castings were made elsewhere in the works. Parts passed from bench to bench. That was how the sewing machine could be made cheaply enough, said a magazine report. Apprentices learned lacquering and engraving from masters from Germany and Belgium.",
+      "de": "In Huskvarna entstand viel mehr als Nähmaschinen. 1880 lag die Nähmaschinenwerkstatt in einem oberen Stockwerk, Waffen und Gusswaren wurden anderswo im Werk gefertigt. Die Teile gingen von Werkbank zu Werkbank. Nur so werde die Nähmaschine billig genug, hieß es in einer Reportage. Lehrlinge lernten Lackieren und Gravieren bei Meistern aus Deutschland und Belgien."
      },
      "kilder": [
       "runeberg-familj-journalen-husqvarna-339"
@@ -451,11 +451,11 @@
       "de": "Tavaro: keine Gewerkschaft"
      },
      "tekst": {
-      "no": "En kvinne som arbeidet hos Tavaro i Genève under krigen, har fortalt at det ikke var noen fagforening der. En overordnet tok tiden på henne. Dette er én persons minne, og det gjelder krigsårene, da fabrikken laget ammunisjon.",
-      "da": "En kvinde, der arbejdede hos Tavaro i Genève under krigen, har fortalt, at der ikke var nogen fagforening der. En overordnet tog tid på hende. Det er én persons minde, og det gælder krigsårene, hvor fabrikken lavede ammunition.",
-      "sv": "En kvinna som arbetade hos Tavaro i Genève under kriget har berättat att det inte fanns någon fackförening där. En överordnad tog tid på henne. Detta är en persons minne, och det gäller krigsåren, då fabriken tillverkade ammunition.",
-      "en": "A woman who worked at Tavaro in Geneva during the war said that there was no union there. A superior timed her work. This is one person's memory, from the war years, when the factory made ammunition.",
-      "de": "Eine Frau, die im Krieg bei Tavaro in Genf arbeitete, erzählte, dass es dort keine Gewerkschaft gab. Ein Vorgesetzter stoppte ihre Zeit. Das ist die Erinnerung einer einzelnen Person aus den Kriegsjahren, als die Fabrik Munition herstellte."
+      "no": "En kvinne som arbeidet hos Tavaro i Genève under andre verdenskrig, har fortalt at det ikke var noen fagforening der. En overordnet tok tiden på henne. Dette er én persons minne, og det gjelder krigsårene, da fabrikken laget ammunisjon.",
+      "da": "En kvinde, der arbejdede hos Tavaro i Genève under anden verdenskrig, har fortalt, at der ikke var nogen fagforening der. En overordnet tog tid på hende. Det er én persons minde, og det gælder krigsårene, hvor fabrikken lavede ammunition.",
+      "sv": "En kvinna som arbetade hos Tavaro i Genève under andra världskriget har berättat att det inte fanns någon fackförening där. En överordnad tog tid på henne. Detta är en persons minne, och det gäller krigsåren, då fabriken tillverkade ammunition.",
+      "en": "A woman who worked at Tavaro in Geneva during the Second World War said that there was no union there. A superior timed her work. This is one person's memory, from the war years, when the factory made ammunition.",
+      "de": "Eine Frau, die im Zweiten Weltkrieg bei Tavaro in Genf arbeitete, erzählte, dass es dort keine Gewerkschaft gab. Ein Vorgesetzter stoppte ihre Zeit. Das ist die Erinnerung einer einzelnen Person aus den Kriegsjahren, als die Fabrik Munition herstellte."
      },
      "kilder": [
       "cdt-tavaro-intervju"
@@ -563,11 +563,11 @@
       "de": "Japan: zwei Wege nebeneinander"
      },
      "tekst": {
-      "no": "I 1950 hadde Japan omtrent 140 firmaer som laget deler selv, og omtrent 2000 som satte sammen maskiner av kjøpte deler. I en undersøkelse fra Osaka hadde et firma av den første typen 388 arbeidere, og et av den andre 96. Kvaliteten ble regnet som omtrent like god.",
-      "da": "I 1950 havde Japan omkring 140 firmaer, der selv lavede dele, og omkring 2000, der samlede maskiner af købte dele. I en undersøgelse fra Osaka havde et firma af den første type 388 arbejdere og et af den anden 96. Kvaliteten blev regnet for omtrent lige god.",
-      "sv": "År 1950 hade Japan omkring 140 företag som gjorde delar själva och omkring 2 000 som satte ihop maskiner av köpta delar. I en undersökning från Osaka hade ett företag av den första typen 388 arbetare och ett av den andra 96. Kvaliteten bedömdes som ungefär lika god.",
-      "en": "In 1950 Japan had about 140 companies that made parts themselves, and about 2,000 that assembled machines from bought parts. In a study from Osaka, one company of the first type had 388 workers and one of the second had 96. The quality was judged to be about equally good.",
-      "de": "1950 gab es in Japan etwa 140 Firmen, die Teile selbst fertigten, und etwa 2000, die Maschinen aus gekauften Teilen montierten. In einer Untersuchung aus Osaka hatte eine Firma der ersten Art 388 Arbeiter, eine der zweiten 96. Die Qualität galt als ungefähr gleich gut."
+      "no": "I 1950 hadde Japan omtrent 140 firmaer som laget deler selv, og omtrent 2000 som satte sammen symaskiner av kjøpte deler. I en undersøkelse fra Osaka hadde et firma av den første typen 388 arbeidere, og et av den andre 96. Kvaliteten ble regnet som omtrent like god.",
+      "da": "I 1950 havde Japan omkring 140 firmaer, der selv lavede dele, og omkring 2000, der samlede symaskiner af købte dele. I en undersøgelse fra Osaka havde et firma af den første type 388 arbejdere og et af den anden 96. Kvaliteten blev regnet for omtrent lige god.",
+      "sv": "År 1950 hade Japan omkring 140 företag som gjorde delar själva och omkring 2 000 som satte ihop symaskiner av köpta delar. I en undersökning från Osaka hade ett företag av den första typen 388 arbetare och ett av den andra 96. Kvaliteten bedömdes som ungefär lika god.",
+      "en": "In 1950 Japan had about 140 companies that made parts themselves, and about 2,000 that assembled sewing machines from bought parts. In a study from Osaka, one company of the first type had 388 workers and one of the second had 96. The quality was judged to be about equally good.",
+      "de": "1950 gab es in Japan etwa 140 Firmen, die Teile selbst fertigten, und etwa 2000, die Nähmaschinen aus gekauften Teilen montierten. In einer Untersuchung aus Osaka hatte eine Firma der ersten Art 388 Arbeiter, eine der zweiten 96. Die Qualität galt als ungefähr gleich gut."
      },
      "kilder": [
       "tanaka-osaka-2017"
@@ -635,11 +635,11 @@
       "de": "Das Fließband kam zu verschiedenen Zeiten"
      },
      "tekst": {
-      "no": "Pfaff satte sammen maskiner på samlebånd alt i 1926. Necchi fikk sitt første rundt 1949. Da flyttet produksjonen fra et bygg med flere etasjer til en stor hall, slik at arbeidet kunne gå i én strøm fra råvare til ferdig maskin.",
-      "da": "Pfaff samlede maskiner på samlebånd allerede i 1926. Necchi fik sit første omkring 1949. Da flyttede produktionen fra en bygning med flere etager til en stor hal, så arbejdet kunne gå i én strøm fra råvare til færdig maskine.",
-      "sv": "Pfaff satte ihop maskiner på löpande band redan 1926. Necchi fick sitt första omkring 1949. Då flyttade tillverkningen från en byggnad med flera våningar till en stor hall, så att arbetet kunde gå i ett flöde från råvara till färdig maskin.",
-      "en": "Pfaff was already assembling machines on an assembly line in 1926. Necchi got its first around 1949. Production then moved from a building with several floors to one large hall, so that work could flow in one line from raw material to finished machine.",
-      "de": "Pfaff montierte schon 1926 am Fließband. Necchi bekam sein erstes um 1949. Damals zog die Fertigung aus einem mehrstöckigen Gebäude in eine große Halle, damit die Arbeit in einem Fluss vom Rohstoff bis zur fertigen Maschine laufen konnte."
+      "no": "Pfaff satte sammen symaskiner på samlebånd alt i 1926. Necchi fikk sitt første rundt 1949. Da flyttet produksjonen fra et bygg med flere etasjer til en stor hall, slik at arbeidet kunne gå i én strøm fra råvare til ferdig symaskin.",
+      "da": "Pfaff samlede symaskiner på samlebånd allerede i 1926. Necchi fik sit første omkring 1949. Da flyttede produktionen fra en bygning med flere etager til en stor hal, så arbejdet kunne gå i én strøm fra råvare til færdig symaskine.",
+      "sv": "Pfaff satte ihop symaskiner på löpande band redan 1926. Necchi fick sitt första omkring 1949. Då flyttade tillverkningen från en byggnad med flera våningar till en stor hall, så att arbetet kunde gå i ett flöde från råvara till färdig symaskin.",
+      "en": "Pfaff was already assembling sewing machines on an assembly line in 1926. Necchi got its first around 1949. Production then moved from a building with several floors to one large hall, so that work could flow in one line from raw material to finished sewing machine.",
+      "de": "Pfaff montierte schon 1926 am Fließband. Necchi bekam sein erstes um 1949. Damals zog die Fertigung aus einem mehrstöckigen Gebäude in eine große Halle, damit die Arbeit in einem Fluss vom Rohstoff bis zur fertigen Nähmaschine laufen konnte."
      },
      "kilder": [
       "wikipedia-pfaff-firma",

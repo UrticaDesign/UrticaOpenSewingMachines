@@ -56,7 +56,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk maskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 maskiner i året fra 1951. Kjøpt av Electrolux i 1977."
+    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk symaskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 symaskiner i året fra 1951. Kjøpt av Electrolux i 1977."
   - nr: 519
     id: "gamlesymaskiner-cbn"
     tittel: "Husqvarna CB-N klasse 12"
@@ -78,7 +78,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "En eier viser en CB-n i klasse 12 som trolig var tråkkemaskin og har fått motor senere. Oppgir over en million maskiner mellom 1934 og 1955."
+    hva_kilden_skrev: "En eier viser en CB-n i klasse 12 som trolig var tråkkemaskin og har fått motor senere. Oppgir over en million symaskiner mellom 1934 og 1955."
 ---
 
 # Husqvarna 12 CB-N
@@ -88,7 +88,7 @@ Svart eller grønn rettsømsmaskin, en av de mest utbredte fra Husqvarna.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -118,4 +118,4 @@ Den finnes i svart, i mørkegrønn hammerlakk og i blank grønn. Fargen kan hjel
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

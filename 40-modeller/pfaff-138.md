@@ -66,7 +66,7 @@ Rask profesjonell zigzagmaskin i svart lakk.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -83,17 +83,17 @@ Den er laget for rask zigzagsøm i arbeidslivet, ikke for hjemmebruk. Likevel bl
 
 ## Opplysninger
 
-- **Produsert:** En kjent maskin er fra 1950. Hele perioden er ikke kjent. (430)
+- **Produsert:** En kjent symaskin er fra 1950. Hele perioden er ikke kjent. (430)
 - **Laget i:** Kaiserslautern, Tyskland (430)
 - **Sting:** Rettsøm og zigzagsøm (430)
 - **Drivverk:** Tråkke eller motor (131, 430)
 - **Arm:** Flat plate (429)
 - **Griper:** Roterende griper (429)
-- **Nål:** Avhenger av underklassen: 438 KK, 1308 eller 134 EK (131). Vanlige husholdningsnåler er ikke oppgitt for denne. Finn underklassen på maskinen før du kjøper nåler.
+- **Nål:** Avhenger av underklassen: 438 KK, 1308 eller 134 EK (131). Vanlige husholdningsnåler er ikke oppgitt for denne. Finn underklassen på symaskinen før du kjøper nåler.
 - **Slik vender nålen:** Lang rille framover (131)
 - **Spenning:** Ingen strøm på tråkkeutgaven. Er det motor på, gjelder motorens merkeplate. (131)
 - **Spole:** Spoletypen er ikke bekreftet (mangler kilde)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

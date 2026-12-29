@@ -131,11 +131,11 @@
     },
     "naalretning": {
       "tekst": {
-        "no": "Nåløyet vender mot deg når du sitter foran maskinen",
-        "da": "Nåleøjet vender mod dig, når du sidder foran maskinen",
-        "sv": "Nålsögat vetter mot dig när du sitter framför maskinen",
-        "en": "The needle's eye faces you when you sit in front of the machine",
-        "de": "Das Nadelöhr zeigt zu dir, wenn du vor der Maschine sitzt"
+        "no": "Nåløyet vender mot deg når du sitter foran symaskinen",
+        "da": "Nåleøjet vender mod dig, når du sidder foran symaskinen",
+        "sv": "Nålsögat vetter mot dig när du sitter framför symaskinen",
+        "en": "The needle's eye faces you when you sit in front of the sewing machine",
+        "de": "Das Nadelöhr zeigt zu dir, wenn du vor der Nähmaschine sitzt"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -144,10 +144,10 @@
     },
     "spenning": {
       "tekst": {
-        "no": "Sammenlign voltallet på maskinens merkeplate med strømnettet",
-        "da": "Sammenlign spændingen på maskinens mærkeplade med elnettet",
-        "sv": "Jämför spänningen på maskinens märkplåt med elnätet",
-        "en": "Compare the voltage on the machine's plate with the mains",
+        "no": "Sammenlign voltallet på symaskinens merkeplate med strømnettet",
+        "da": "Sammenlign spændingen på symaskinens mærkeplade med elnettet",
+        "sv": "Jämför spänningen på symaskinens märkplåt med elnätet",
+        "en": "Compare the voltage on the sewing machine's plate with the mains",
         "de": "Vergleiche die Spannung auf dem Typenschild mit dem Stromnetz"
       },
       "nivaa": "trenger_kilde",
@@ -210,11 +210,11 @@
     "spesielt": [
       {
         "tekst": {
-          "no": "Maskinen har gir, og griperen er laget for ikke å sette seg fast.",
-          "da": "Maskinen har gear, og griberen er lavet, så den ikke sætter sig fast.",
-          "sv": "Maskinen har växel, och griparen är gjord för att inte fastna.",
-          "en": "The machine has a gearshift, and the hook is designed not to jam.",
-          "de": "Die Maschine hat ein Getriebe, und der Greifer ist so gebaut, dass er nicht blockiert."
+          "no": "Symaskinen har gir, og griperen er laget for ikke å sette seg fast.",
+          "da": "Symaskinen har gear, og griberen er lavet, så den ikke sætter sig fast.",
+          "sv": "Symaskinen har växel, och griparen är gjord för att inte fastna.",
+          "en": "The sewing machine has a gearshift, and the hook is designed not to jam.",
+          "de": "Die Nähmaschine hat ein Getriebe, und der Greifer ist so gebaut, dass er nicht blockiert."
         },
         "kilder": [
           "singer-husqvarna-historie"

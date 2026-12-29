@@ -54,14 +54,14 @@ Italiensk zigzagmaskin med prisbelønt form.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Fratelli Borletti laget maskinen, og Marco Zanuso ga den formen. I 1956 fikk den designprisen Compasso d'Oro. (482)
+Fratelli Borletti laget symaskinen, og Marco Zanuso ga den formen. I 1956 fikk den designprisen Compasso d'Oro. (482)
 
 
 ## Dette er spesielt
@@ -83,4 +83,4 @@ Pyntesting lages med mønsterskiver. Nålen kan stå til venstre, i midten eller
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

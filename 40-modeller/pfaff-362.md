@@ -67,7 +67,7 @@ Friarmsmaskin med nåletreder og en arbeidsplate som kan felles ned.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -79,7 +79,7 @@ Pfaff 362 er friarmsutgaven av Pfaff 260. (413)
 
 ## Dette er spesielt
 
-362 Automatic har innebygd nåletreder. Stopmatic stopper maskinen med nålen oppe, så stoffet er lett å ta ut. (127)
+362 Automatic har innebygd nåletreder. Stopmatic stopper symaskinen med nålen oppe, så stoffet er lett å ta ut. (127)
 
 Transportøren kan senkes når du vil stoppe eller brodere. (127)
 
@@ -95,7 +95,7 @@ Transportøren kan senkes når du vil stoppe eller brodere. (127)
 - **Spole:** Spole i løst spolehus (127)
 - **Nål:** 130 R (130/705 H) (127)
 - **Slik vender nålen:** Flat side bakover, lang rille mot deg (127)
-- **Spenning:** Sammenlign voltallet på maskinens merkeplate med strømnettet (mangler kilde)
+- **Spenning:** Sammenlign voltallet på symaskinens merkeplate med strømnettet (mangler kilde)
 - **Drivverk:** Elektrisk motor (127). Hvor motoren sitter, er ikke bekreftet.
 
 ## Beslektede maskiner
@@ -105,4 +105,4 @@ Transportøren kan senkes når du vil stoppe eller brodere. (127)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

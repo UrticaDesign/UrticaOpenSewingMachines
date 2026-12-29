@@ -1,10 +1,10 @@
 {
  "tittel": {
-  "no": "Maskiner som ligner på hverandre",
-  "da": "Maskiner, der ligner hinanden",
-  "sv": "Maskiner som liknar varandra",
-  "en": "Machines that look alike",
-  "de": "Maschinen, die sich ähneln"
+  "no": "Symaskiner som ligner på hverandre",
+  "da": "Symaskiner, der ligner hinanden",
+  "sv": "Symaskiner som liknar varandra",
+  "en": "Sewing machines that look alike",
+  "de": "Nähmaschinen, die sich ähneln"
  },
  "ingress": {
   "no": "Mange gamle symaskiner ligner så mye på hverandre at de kan se ut til å komme fra samme fabrikk. Noen ganger gjør de det. Andre ganger hadde fabrikken lisens, eller patentene var utløpt, så alle kunne bruke konstruksjonen.",
@@ -14,11 +14,11 @@
   "de": "Viele alte Nähmaschinen ähneln sich so sehr, dass sie aus derselben Fabrik zu stammen scheinen. Manchmal ist das so. In anderen Fällen hatte die Fabrik eine Lizenz, oder die Patente waren abgelaufen und jeder durfte die Konstruktion nutzen."
  },
  "forbehold": {
-  "no": "At to maskiner ligner, viser ikke alene hvorfor. Vi skriver bare at noe var lisens eller bygd for et annet merke når det er dokumentert.",
-  "da": "At to maskiner ligner hinanden, viser ikke alene hvorfor. Vi skriver kun, at noget var licens eller bygget for et andet mærke, når det er dokumenteret.",
-  "sv": "Att två maskiner liknar varandra visar inte i sig varför. Vi skriver bara att något var licens eller byggt för ett annat märke när det är dokumenterat.",
-  "en": "The fact that two machines look alike does not in itself show why. We only say that something was licensed or built for another brand when it is documented.",
-  "de": "Dass sich zwei Maschinen ähneln, zeigt allein noch nicht, warum. Von Lizenz oder Bau für eine andere Marke schreiben wir nur, wenn es belegt ist."
+  "no": "At to symaskiner ligner, viser ikke alene hvorfor. Lisens, eller bygging for et annet merke, nevnes bare når det er dokumentert.",
+  "da": "At to symaskiner ligner hinanden, viser ikke alene hvorfor. Licens, eller bygning for et andet mærke, nævnes kun, når det er dokumenteret.",
+  "sv": "Att två symaskiner liknar varandra visar inte i sig varför. Licens, eller tillverkning för ett annat märke, nämns bara när det är dokumenterat.",
+  "en": "The fact that two sewing machines look alike does not in itself show why. A licence, or building for another brand, is mentioned only when it is documented.",
+  "de": "Dass sich zwei Nähmaschinen ähneln, zeigt allein noch nicht, warum. Lizenzen oder der Bau für eine andere Marke werden nur genannt, wenn sie belegt sind."
  },
  "deler": [
   {
@@ -34,18 +34,18 @@
     {
      "id": "pfaff-howe",
      "tittel": {
-      "no": "Pfaff begynte med Howes maskin som forbilde",
-      "da": "Pfaff begyndte med Howes maskine som forbillede",
-      "sv": "Pfaff började med Howes maskin som förebild",
-      "en": "Pfaff began with Howe’s machine as a model",
+      "no": "Pfaff begynte med Howes symaskin som forbilde",
+      "da": "Pfaff begyndte med Howes symaskine som forbillede",
+      "sv": "Pfaff började med Howes symaskin som förebild",
+      "en": "Pfaff began with Howe’s sewing machine as a model",
       "de": "Pfaff begann nach dem Vorbild von Howe"
      },
      "tekst": {
-      "no": "Georg Pfaff i Kaiserslautern bygde sin første symaskin i 1862. Forbildet var en maskin fra det amerikanske firmaet Howe, ifølge Deutsches Historisches Museum.",
-      "da": "Georg Pfaff i Kaiserslautern byggede sin første symaskine i 1862. Forbilledet var en maskine fra det amerikanske firma Howe, ifølge Deutsches Historisches Museum.",
-      "sv": "Georg Pfaff i Kaiserslautern byggde sin första symaskin 1862. Förebilden var en maskin från det amerikanska företaget Howe, enligt Deutsches Historisches Museum.",
-      "en": "Georg Pfaff in Kaiserslautern built his first sewing machine in 1862. It was modelled on a machine from the American firm Howe, according to the Deutsches Historisches Museum.",
-      "de": "Georg Pfaff in Kaiserslautern baute 1862 seine erste Nähmaschine. Vorbild war laut Deutschem Historischem Museum eine Maschine der amerikanischen Firma Howe."
+      "no": "Georg Pfaff i Kaiserslautern bygde sin første symaskin i 1862. Forbildet var en symaskin fra det amerikanske firmaet Howe, ifølge Deutsches Historisches Museum.",
+      "da": "Georg Pfaff i Kaiserslautern byggede sin første symaskine i 1862. Forbilledet var en symaskine fra det amerikanske firma Howe, ifølge Deutsches Historisches Museum.",
+      "sv": "Georg Pfaff i Kaiserslautern byggde sin första symaskin 1862. Förebilden var en symaskin från det amerikanska företaget Howe, enligt Deutsches Historisches Museum.",
+      "en": "Georg Pfaff in Kaiserslautern built his first sewing machine in 1862. It was modelled on a sewing machine from the American firm Howe, according to the Deutsches Historisches Museum.",
+      "de": "Georg Pfaff in Kaiserslautern baute 1862 seine erste Nähmaschine. Vorbild war laut Deutschem Historischem Museum eine Nähmaschine der amerikanischen Firma Howe."
      },
      "kilder": [
       "dhm-pfaff"
@@ -85,11 +85,11 @@
       "de": "Husqvarna baute nach dem Singer-System"
      },
      "tekst": {
-      "no": "Tekniska museet i Stockholm har en hånddrevet Husqvarna fra 1878–1882 som er bygd etter Singers system. Et svensk blad skrev i 1880 at fabrikken da bare laget maskiner av dette systemet.",
-      "da": "Tekniska museet i Stockholm har en hånddrevet Husqvarna fra 1878–1882, som er bygget efter Singers system. Et svensk blad skrev i 1880, at fabrikken da kun lavede maskiner af dette system.",
-      "sv": "Tekniska museet i Stockholm har en handdriven Husqvarna från 1878–1882 som är byggd enligt Singers system. En svensk tidning skrev 1880 att fabriken då bara tillverkade maskiner av detta system.",
-      "en": "Tekniska museet in Stockholm has a hand-driven Husqvarna from 1878–1882 built on the Singer system. A Swedish magazine wrote in 1880 that the factory then made only machines of this system.",
-      "de": "Das Tekniska museet in Stockholm besitzt eine handbetriebene Husqvarna von 1878–1882, die nach dem Singer-System gebaut ist. Eine schwedische Zeitschrift schrieb 1880, die Fabrik baue nur noch Maschinen dieses Systems."
+      "no": "Tekniska museet i Stockholm har en hånddrevet Husqvarna fra 1878–1882 som er bygd etter Singers system. Et svensk blad skrev i 1880 at fabrikken da bare laget symaskiner av dette systemet.",
+      "da": "Tekniska museet i Stockholm har en hånddrevet Husqvarna fra 1878–1882, som er bygget efter Singers system. Et svensk blad skrev i 1880, at fabrikken da kun lavede symaskiner af dette system.",
+      "sv": "Tekniska museet i Stockholm har en handdriven Husqvarna från 1878–1882 som är byggd enligt Singers system. En svensk tidning skrev 1880 att fabriken då bara tillverkade symaskiner av detta system.",
+      "en": "Tekniska museet in Stockholm has a hand-driven Husqvarna from 1878–1882 built on the Singer system. A Swedish magazine wrote in 1880 that the factory then made only sewing machines of this system.",
+      "de": "Das Tekniska museet in Stockholm besitzt eine handbetriebene Husqvarna von 1878–1882, die nach dem Singer-System gebaut ist. Eine schwedische Zeitschrift schrieb 1880, die Fabrik baue nur noch Nähmaschinen dieses Systems."
      },
      "kilder": [
       "tekniska-husqvarna-handdriven",
@@ -108,11 +108,11 @@
       "de": "Husqvarna-Modelle in Lizenz"
      },
      "tekst": {
-      "no": "En dansk samlers modelliste sier at flere tidlige Husqvarna-modeller ble bygd på lisens. Singer Salon står med lisens fra 1877, Triumf med lisens fra White fra 1885 og en liten kjedestingsmaskin kalt Grover & Baker fra 1889. Vi har ikke funnet selve avtalene.",
-      "da": "En dansk samlers modelliste siger, at flere tidlige Husqvarna-modeller blev bygget på licens. Singer Salon står med licens fra 1877, Triumf med licens fra White fra 1885 og en lille kædestingsmaskine kaldet Grover & Baker fra 1889. Vi har ikke fundet selve aftalerne.",
-      "sv": "En dansk samlares modellista säger att flera tidiga Husqvarnamodeller byggdes på licens. Singer Salon anges med licens från 1877, Triumf med licens från White från 1885 och en liten kedjestygnsmaskin kallad Grover & Baker från 1889. Vi har inte hittat själva avtalen.",
-      "en": "A Danish collector’s model list says that several early Husqvarna models were built under licence. It lists the Singer Salon as licensed from 1877, the Triumf under licence from White from 1885, and a small chain stitch machine called Grover & Baker from 1889. We have not found the agreements themselves.",
-      "de": "Laut der Modellliste eines dänischen Sammlers wurden mehrere frühe Husqvarna-Modelle in Lizenz gebaut. Genannt werden Singer Salon ab 1877, Triumf in Lizenz von White ab 1885 und eine kleine Kettenstichmaschine namens Grover & Baker ab 1889. Die Verträge selbst haben wir nicht gefunden."
+      "no": "En dansk samlers modelliste sier at flere tidlige Husqvarna-modeller ble bygd på lisens. Singer Salon står med lisens fra 1877, Triumf med lisens fra White fra 1885 og en liten kjedestingsmaskin kalt Grover & Baker fra 1889. Selve avtalene er ikke funnet.",
+      "da": "En dansk samlers modelliste siger, at flere tidlige Husqvarna-modeller blev bygget på licens. Singer Salon står med licens fra 1877, Triumf med licens fra White fra 1885 og en lille kædestingsmaskine kaldet Grover & Baker fra 1889. Selve aftalerne er ikke fundet.",
+      "sv": "En dansk samlares modellista säger att flera tidiga Husqvarnamodeller byggdes på licens. Singer Salon anges med licens från 1877, Triumf med licens från White från 1885 och en liten kedjestygnsmaskin kallad Grover & Baker från 1889. Själva avtalen har inte hittats.",
+      "en": "A Danish collector’s model list says that several early Husqvarna models were built under licence. It lists the Singer Salon as licensed from 1877, the Triumf under licence from White from 1885, and a small chain stitch machine called Grover & Baker from 1889. The agreements themselves have not been found.",
+      "de": "Laut der Modellliste eines dänischen Sammlers wurden mehrere frühe Husqvarna-Modelle in Lizenz gebaut. Genannt werden Singer Salon ab 1877, Triumf in Lizenz von White ab 1885 und eine kleine Kettenstichmaschine namens Grover & Baker ab 1889. Die Verträge selbst wurden nicht gefunden."
      },
      "kilder": [
       "heltborg-husqvarna"
@@ -142,11 +142,11 @@
       "de": "Gleiche Form wie Singer, nach Ablauf der Patente erlaubt"
      },
      "tekst": {
-      "no": "Firmaet June i USA laget maskiner med nøyaktig samme form som Singers modell New Family. USAs høyesterett sa i 1896 at det var lov, fordi patentene var utløpt. Men June måtte vise tydelig hvem som hadde laget maskinen, og det hadde firmaet ikke gjort.",
-      "da": "Firmaet June i USA lavede maskiner med nøjagtig samme form som Singers model New Family. USA's højesteret sagde i 1896, at det var tilladt, fordi patenterne var udløbet. Men June skulle vise tydeligt, hvem der havde lavet maskinen, og det havde firmaet ikke gjort.",
-      "sv": "Företaget June i USA tillverkade maskiner med exakt samma form som Singers modell New Family. USA:s högsta domstol sade 1896 att det var tillåtet, eftersom patenten hade gått ut. Men June måste tydligt visa vem som hade tillverkat maskinen, och det hade företaget inte gjort.",
-      "en": "The June company in the United States made machines in exactly the same shape as Singer’s New Family model. The US Supreme Court said in 1896 that this was allowed, because the patents had expired. But June had to show clearly who had made the machine, and had not done so.",
-      "de": "Die Firma June in den USA baute Maschinen in genau derselben Form wie Singers Modell New Family. Der Oberste Gerichtshof der USA erklärte das 1896 für erlaubt, weil die Patente abgelaufen waren. June musste aber deutlich zeigen, wer die Maschine gebaut hatte, und hatte das nicht getan."
+      "no": "Firmaet June i USA laget symaskiner med nøyaktig samme form som Singers modell New Family. USAs høyesterett sa i 1896 at det var lov, fordi patentene var utløpt. Men June måtte vise tydelig hvem som hadde laget symaskinen, og det hadde firmaet ikke gjort.",
+      "da": "Firmaet June i USA lavede symaskiner med nøjagtig samme form som Singers model New Family. USA's højesteret sagde i 1896, at det var tilladt, fordi patenterne var udløbet. Men June skulle vise tydeligt, hvem der havde lavet symaskinen, og det havde firmaet ikke gjort.",
+      "sv": "Företaget June i USA tillverkade symaskiner med exakt samma form som Singers modell New Family. USA:s högsta domstol sade 1896 att det var tillåtet, eftersom patenten hade gått ut. Men June måste tydligt visa vem som hade tillverkat symaskinen, och det hade företaget inte gjort.",
+      "en": "The June company in the United States made sewing machines in exactly the same shape as Singer’s New Family model. The US Supreme Court said in 1896 that this was allowed, because the patents had expired. But June had to show clearly who had made the sewing machine, and had not done so.",
+      "de": "Die Firma June in den USA baute Nähmaschinen in genau derselben Form wie Singers Modell New Family. Der Oberste Gerichtshof der USA erklärte das 1896 für erlaubt, weil die Patente abgelaufen waren. June musste aber deutlich zeigen, wer die Nähmaschine gebaut hatte, und hatte das nicht getan."
      },
      "kilder": [
       "singer-june-1896"
@@ -163,18 +163,18 @@
     {
      "id": "loog",
      "tittel": {
-      "no": "Tyske maskiner av «Singers system»",
-      "da": "Tyske maskiner af »Singers system«",
-      "sv": "Tyska maskiner av ”Singers system”",
-      "en": "German machines on the “Singer system”",
-      "de": "Deutsche Maschinen nach „Singer-System“"
+      "no": "Tyske symaskiner av «Singers system»",
+      "da": "Tyske symaskiner af »Singers system«",
+      "sv": "Tyska symaskiner av ”Singers system”",
+      "en": "German sewing machines on the “Singer system”",
+      "de": "Deutsche Nähmaschinen nach „Singer-System“"
      },
      "tekst": {
-      "no": "En forhandler i Storbritannia solgte tyske maskiner fra Frister & Rossmann og skrev at de brukte Singers system. Singer ville forby det. I 1882 sa Overhuset nei, fordi papirene tydelig viste hvem som hadde laget maskinene.",
-      "da": "En forhandler i Storbritannien solgte tyske maskiner fra Frister & Rossmann og skrev, at de brugte Singers system. Singer ville forbyde det. I 1882 sagde Overhuset nej, fordi papirerne tydeligt viste, hvem der havde lavet maskinerne.",
-      "sv": "En återförsäljare i Storbritannien sålde tyska maskiner från Frister & Rossmann och skrev att de använde Singers system. Singer ville förbjuda det. 1882 sade överhuset nej, eftersom papperen tydligt visade vem som hade tillverkat maskinerna.",
-      "en": "A dealer in Britain sold German machines from Frister & Rossmann and wrote that they used the Singer system. Singer wanted this banned. In 1882 the House of Lords refused, because the paperwork clearly showed who had made the machines.",
-      "de": "Ein Händler in Großbritannien verkaufte deutsche Maschinen von Frister & Rossmann und schrieb, sie arbeiteten nach dem Singer-System. Singer wollte das verbieten lassen. Das House of Lords lehnte 1882 ab, weil aus den Papieren klar hervorging, wer die Maschinen gebaut hatte."
+      "no": "En forhandler i Storbritannia solgte tyske symaskiner fra Frister & Rossmann og skrev at de brukte Singers system. Singer ville forby det. I 1882 sa Overhuset nei, fordi papirene tydelig viste hvem som hadde laget symaskinene.",
+      "da": "En forhandler i Storbritannien solgte tyske symaskiner fra Frister & Rossmann og skrev, at de brugte Singers system. Singer ville forbyde det. I 1882 sagde Overhuset nej, fordi papirerne tydeligt viste, hvem der havde lavet symaskinerne.",
+      "sv": "En återförsäljare i Storbritannien sålde tyska symaskiner från Frister & Rossmann och skrev att de använde Singers system. Singer ville förbjuda det. 1882 sade överhuset nej, eftersom papperen tydligt visade vem som hade tillverkat symaskinerna.",
+      "en": "A dealer in Britain sold German sewing machines from Frister & Rossmann and wrote that they used the Singer system. Singer wanted this banned. In 1882 the House of Lords refused, because the paperwork clearly showed who had made the sewing machines.",
+      "de": "Ein Händler in Großbritannien verkaufte deutsche Nähmaschinen von Frister & Rossmann und schrieb, sie arbeiteten nach dem Singer-System. Singer wollte das verbieten lassen. Das House of Lords lehnte 1882 ab, weil aus den Papieren klar hervorging, wer die Nähmaschinen gebaut hatte."
      },
      "kilder": [
       "singer-loog-1882"
@@ -225,11 +225,11 @@
       "de": "In Japan frei zu bauen"
      },
      "tekst": {
-      "no": "I Japan var konstruksjonen alminnelig kjent og i bruk da landet sluttet seg til den internasjonale patentavtalen, skriver Janome i sin historie. Derfor kunne japanske firmaer fritt bygge maskiner av samme type. Pine, senere Janome, hadde sin klar i 1929, og Yasui, senere Brother, fulgte i 1932.",
-      "da": "I Japan var konstruktionen almindeligt kendt og i brug, da landet tilsluttede sig den internationale patentaftale, skriver Janome i sin historie. Derfor kunne japanske firmaer frit bygge maskiner af samme type. Pine, senere Janome, havde sin klar i 1929, og Yasui, senere Brother, fulgte i 1932.",
-      "sv": "I Japan var konstruktionen allmänt känd och i bruk när landet anslöt sig till det internationella patentavtalet, skriver Janome i sin historik. Därför kunde japanska företag fritt bygga maskiner av samma typ. Pine, senare Janome, hade sin klar 1929, och Yasui, senare Brother, följde 1932.",
-      "en": "In Japan the design was already well known and in use when the country joined the international patent convention, Janome writes in its history. Japanese firms were therefore free to build machines of the same type. Pine, later Janome, had its machine ready in 1929, and Yasui, later Brother, followed in 1932.",
-      "de": "In Japan war die Konstruktion schon allgemein bekannt und in Gebrauch, als das Land dem internationalen Patentabkommen beitrat, schreibt Janome in seiner Firmengeschichte. Japanische Firmen durften deshalb Maschinen desselben Typs frei bauen. Pine, später Janome, hatte seine Maschine 1929 fertig, Yasui, später Brother, folgte 1932."
+      "no": "I Japan var konstruksjonen alminnelig kjent og i bruk da landet sluttet seg til den internasjonale patentavtalen, skriver Janome i sin historie. Derfor kunne japanske firmaer fritt bygge symaskiner av samme type. Pine, senere Janome, hadde sin klar i 1929, og Yasui, senere Brother, fulgte i 1932.",
+      "da": "I Japan var konstruktionen almindeligt kendt og i brug, da landet tilsluttede sig den internationale patentaftale, skriver Janome i sin historie. Derfor kunne japanske firmaer frit bygge symaskiner af samme type. Pine, senere Janome, havde sin klar i 1929, og Yasui, senere Brother, fulgte i 1932.",
+      "sv": "I Japan var konstruktionen allmänt känd och i bruk när landet anslöt sig till det internationella patentavtalet, skriver Janome i sin historik. Därför kunde japanska företag fritt bygga symaskiner av samma typ. Pine, senare Janome, hade sin klar 1929, och Yasui, senare Brother, följde 1932.",
+      "en": "In Japan the design was already well known and in use when the country joined the international patent convention, Janome writes in its history. Japanese firms were therefore free to build sewing machines of the same type. Pine, later Janome, had its machine ready in 1929, and Yasui, later Brother, followed in 1932.",
+      "de": "In Japan war die Konstruktion schon allgemein bekannt und in Gebrauch, als das Land dem internationalen Patentabkommen beitrat, schreibt Janome in seiner Firmengeschichte. Japanische Firmen durften deshalb Nähmaschinen desselben Typs frei bauen. Pine, später Janome, hatte seine Nähmaschine 1929 fertig, Yasui, später Brother, folgte 1932."
      },
      "kilder": [
       "janome-100-years",
@@ -248,11 +248,11 @@
       "de": "Gemeinsame Zeichnungen und der Name HA-1"
      },
      "tekst": {
-      "no": "Etter krigen ble det forbudt i Japan å bruke navnene på amerikanske modeller. I 1947 laget de japanske firmaene felles tegninger for den japanske klasse 15-maskinen, som fikk navnet HA-1. Også den første Toyota-symaskinen var en HA-1.",
-      "da": "Efter krigen blev det forbudt i Japan at bruge navnene på amerikanske modeller. I 1947 lavede de japanske firmaer fælles tegninger til den japanske klasse 15-maskine, som fik navnet HA-1. Også den første Toyota-symaskine var en HA-1.",
-      "sv": "Efter kriget blev det förbjudet i Japan att använda namnen på amerikanska modeller. 1947 tog de japanska företagen fram gemensamma ritningar för den japanska klass 15-maskinen, som fick namnet HA-1. Även den första Toyotasymaskinen var en HA-1.",
-      "en": "After the war it was forbidden in Japan to use the names of American models. In 1947 the Japanese firms made shared drawings for the Japanese class 15 machine, which was named HA-1. The first Toyota sewing machine was also an HA-1.",
-      "de": "Nach dem Krieg war es in Japan verboten, die Namen amerikanischer Modelle zu verwenden. 1947 erstellten die japanischen Firmen gemeinsame Zeichnungen für die japanische Klasse-15-Maschine, die den Namen HA-1 erhielt. Auch die erste Nähmaschine von Toyota war eine HA-1."
+      "no": "Etter andre verdenskrig ble det forbudt i Japan å bruke navnene på amerikanske modeller. I 1947 laget de japanske firmaene felles tegninger for den japanske klasse 15-maskinen, som fikk navnet HA-1. Også den første Toyota-symaskinen var en HA-1.",
+      "da": "Efter anden verdenskrig blev det forbudt i Japan at bruge navnene på amerikanske modeller. I 1947 lavede de japanske firmaer fælles tegninger til den japanske klasse 15-maskine, som fik navnet HA-1. Også den første Toyota-symaskine var en HA-1.",
+      "sv": "Efter andra världskriget blev det förbjudet i Japan att använda namnen på amerikanska modeller. 1947 tog de japanska företagen fram gemensamma ritningar för den japanska klass 15-maskinen, som fick namnet HA-1. Även den första Toyotasymaskinen var en HA-1.",
+      "en": "After the Second World War it was forbidden in Japan to use the names of American models. In 1947 the Japanese firms made shared drawings for the Japanese class 15 machine, which was named HA-1. The first Toyota sewing machine was also an HA-1.",
+      "de": "Nach dem Zweiten Weltkrieg war es in Japan verboten, die Namen amerikanischer Modelle zu verwenden. 1947 erstellten die japanischen Firmen gemeinsame Zeichnungen für die japanische Klasse-15-Maschine, die den Namen HA-1 erhielt. Auch die erste Nähmaschine von Toyota war eine HA-1."
      },
      "kilder": [
       "kahaku-ha1-2023",
@@ -271,11 +271,11 @@
       "de": "Ein Maschinentyp, Hunderte Namen"
      },
      "tekst": {
-      "no": "HA-1 har samme mekaniske konstruksjon som eldre Singer 15 og ble solgt med hundrevis av ulike navneskilt. Forhandlere kunne få sitt eget navn på maskinen. Derfor kan to maskiner med hvert sitt navn være av samme type.",
-      "da": "HA-1 har samme mekaniske konstruktion som ældre Singer 15 og blev solgt med hundredvis af forskellige navneskilte. Forhandlere kunne få deres eget navn på maskinen. Derfor kan to maskiner med hvert sit navn være af samme type.",
-      "sv": "HA-1 har samma mekaniska konstruktion som äldre Singer 15 och såldes med hundratals olika namnskyltar. Återförsäljare kunde få sitt eget namn på maskinen. Därför kan två maskiner med olika namn vara av samma typ.",
-      "en": "The HA-1 has the same mechanical design as older Singer 15 machines and was sold under hundreds of different name badges. Dealers could have their own name put on the machine. Two machines with different names can therefore be the same type.",
-      "de": "Die HA-1 hat dieselbe mechanische Konstruktion wie ältere Singer 15 und wurde mit Hunderten verschiedener Namensschilder verkauft. Händler konnten ihren eigenen Namen anbringen lassen. Zwei Maschinen mit verschiedenen Namen können deshalb vom selben Typ sein."
+      "no": "HA-1 har samme mekaniske konstruksjon som eldre Singer 15 og ble solgt med hundrevis av ulike navneskilt. Forhandlere kunne få sitt eget navn på symaskinen. Derfor kan to symaskiner med hvert sitt navn være av samme type.",
+      "da": "HA-1 har samme mekaniske konstruktion som ældre Singer 15 og blev solgt med hundredvis af forskellige navneskilte. Forhandlere kunne få deres eget navn på symaskinen. Derfor kan to symaskiner med hvert sit navn være af samme type.",
+      "sv": "HA-1 har samma mekaniska konstruktion som äldre Singer 15 och såldes med hundratals olika namnskyltar. Återförsäljare kunde få sitt eget namn på symaskinen. Därför kan två symaskiner med olika namn vara av samma typ.",
+      "en": "The HA-1 has the same mechanical design as older Singer 15 sewing machines and was sold under hundreds of different name badges. Dealers could have their own name put on the sewing machine. Two sewing machines with different names can therefore be the same type.",
+      "de": "Die HA-1 hat dieselbe mechanische Konstruktion wie ältere Singer 15 und wurde mit Hunderten verschiedener Namensschilder verkauft. Händler konnten ihren eigenen Namen anbringen lassen. Zwei Nähmaschinen mit verschiedenen Namen können deshalb vom selben Typ sein."
      },
      "kilder": [
       "ha1-manual",
@@ -328,11 +328,11 @@
       "de": "Bei Bernina für Husqvarna gebaut?"
      },
      "tekst": {
-      "no": "Husqvarna klasse 14, kalt Zig-Zag, ble laget fra 1947 til 1954. En dansk samlers modelliste sier at den ble bygd hos Bernina i Sveits. Stemmer det, er den ikke en etterligning, men en Bernina-bygd maskin med Husqvarnas navn. Men listen oppgir ikke hvor opplysningen kommer fra, og Tekniska museet i Stockholm skriver at deres maskin fra 1952 ble laget i Huskvarna.",
-      "da": "Husqvarna klasse 14, kaldet Zig-Zag, blev lavet fra 1947 til 1954. En dansk samlers modelliste siger, at den blev bygget hos Bernina i Schweiz. Passer det, er den ikke en efterligning, men en Bernina-bygget maskine med Husqvarnas navn. Men listen oplyser ikke, hvor oplysningen kommer fra, og Tekniska museet i Stockholm skriver, at deres maskine fra 1952 blev lavet i Huskvarna.",
-      "sv": "Husqvarna klass 14, kallad Zig-Zag, tillverkades från 1947 till 1954. En dansk samlares modellista säger att den byggdes hos Bernina i Schweiz. Stämmer det är den ingen efterbildning, utan en Berninabyggd maskin med Husqvarnas namn. Men listan anger inte varifrån uppgiften kommer, och Tekniska museet i Stockholm skriver att deras maskin från 1952 tillverkades i Huskvarna.",
-      "en": "The Husqvarna class 14, called Zig-Zag, was made from 1947 to 1954. A Danish collector’s model list says it was built by Bernina in Switzerland. If so, it is not an imitation but a Bernina-built machine with Husqvarna’s name on it. But the list does not say where the information comes from, and Tekniska museet in Stockholm says its machine from 1952 was made in Huskvarna.",
-      "de": "Die Husqvarna Klasse 14, Zig-Zag genannt, wurde von 1947 bis 1954 hergestellt. Laut der Modellliste eines dänischen Sammlers wurde sie bei Bernina in der Schweiz gebaut. Stimmt das, ist sie keine Nachahmung, sondern eine von Bernina gebaute Maschine mit dem Namen Husqvarna. Woher die Angabe stammt, sagt die Liste aber nicht, und das Tekniska museet in Stockholm nennt für seine Maschine von 1952 Huskvarna als Herstellungsort."
+      "no": "Husqvarna klasse 14, kalt Zig-Zag, ble laget fra 1947 til 1954. En dansk samlers modelliste sier at den ble bygd hos Bernina i Sveits. Stemmer det, er den ikke en etterligning, men en Bernina-bygd symaskin med Husqvarnas navn. Men listen oppgir ikke hvor opplysningen kommer fra, og Tekniska museet i Stockholm skriver at deres symaskin fra 1952 ble laget i Huskvarna.",
+      "da": "Husqvarna klasse 14, kaldet Zig-Zag, blev lavet fra 1947 til 1954. En dansk samlers modelliste siger, at den blev bygget hos Bernina i Schweiz. Passer det, er den ikke en efterligning, men en Bernina-bygget symaskine med Husqvarnas navn. Men listen oplyser ikke, hvor oplysningen kommer fra, og Tekniska museet i Stockholm skriver, at deres symaskine fra 1952 blev lavet i Huskvarna.",
+      "sv": "Husqvarna klass 14, kallad Zig-Zag, tillverkades från 1947 till 1954. En dansk samlares modellista säger att den byggdes hos Bernina i Schweiz. Stämmer det är den ingen efterbildning, utan en Berninabyggd symaskin med Husqvarnas namn. Men listan anger inte varifrån uppgiften kommer, och Tekniska museet i Stockholm skriver att deras symaskin från 1952 tillverkades i Huskvarna.",
+      "en": "The Husqvarna class 14, called Zig-Zag, was made from 1947 to 1954. A Danish collector’s model list says it was built by Bernina in Switzerland. If so, it is not an imitation but a Bernina-built sewing machine with Husqvarna’s name on it. But the list does not say where the information comes from, and Tekniska museet in Stockholm says its sewing machine from 1952 was made in Huskvarna.",
+      "de": "Die Husqvarna Klasse 14, Zig-Zag genannt, wurde von 1947 bis 1954 hergestellt. Laut der Modellliste eines dänischen Sammlers wurde sie bei Bernina in der Schweiz gebaut. Stimmt das, ist sie keine Nachahmung, sondern eine von Bernina gebaute Nähmaschine mit dem Namen Husqvarna. Woher die Angabe stammt, sagt die Liste aber nicht, und das Tekniska museet in Stockholm nennt für seine Nähmaschine von 1952 Huskvarna als Herstellungsort."
      },
      "kilder": [
       "heltborg-husqvarna",
@@ -350,9 +350,9 @@
       "de": "Fast nur die Farbe unterscheidet sie"
      },
      "tekst": {
-      "no": "En samler skriver at Husqvarna-maskinen skal være lik Bernina 125 bortsett fra fargen, men har ikke selv en 125 å sammenligne med. En deltaker på et symaskinforum sier det samme: Husqvarna er grønn, og Bernina er oftest kremhvit. Deltakeren gjetter på samarbeid eller lisens.",
-      "da": "En samler skriver, at Husqvarna-maskinen skal være magen til Bernina 125 bortset fra farven, men har ikke selv en 125 at sammenligne med. En deltager på et symaskineforum siger det samme: Husqvarna er grøn, og Bernina er oftest cremehvid. Deltageren gætter på samarbejde eller licens.",
-      "sv": "En samlare skriver att Husqvarnamaskinen ska vara likadan som Bernina 125 bortsett från färgen, men har själv ingen 125 att jämföra med. En deltagare på ett symaskinsforum säger samma sak: Husqvarna är grön och Bernina är oftast krämvit. Deltagaren gissar på samarbete eller licens.",
+      "no": "En samler skriver at Husqvarna-symaskinen skal være lik Bernina 125 bortsett fra fargen, men har ikke selv en 125 å sammenligne med. En deltaker på et symaskinforum sier det samme: Husqvarna er grønn, og Bernina er oftest kremhvit. Deltakeren gjetter på samarbeid eller lisens.",
+      "da": "En samler skriver, at Husqvarna-symaskinen skal være magen til Bernina 125 bortset fra farven, men har ikke selv en 125 at sammenligne med. En deltager på et symaskineforum siger det samme: Husqvarna er grøn, og Bernina er oftest cremehvid. Deltageren gætter på samarbejde eller licens.",
+      "sv": "En samlare skriver att Husqvarna-symaskinen ska vara likadan som Bernina 125 bortsett från färgen, men har själv ingen 125 att jämföra med. En deltagare på ett symaskinsforum säger samma sak: Husqvarna är grön och Bernina är oftast krämvit. Deltagaren gissar på samarbete eller licens.",
       "en": "A collector writes that the Husqvarna is said to be identical to the Bernina 125 apart from the colour, but has no 125 to compare it with. A member of a sewing machine forum says the same: the Husqvarna is green and the Bernina usually cream. The member guesses at collaboration or a licence.",
       "de": "Ein Sammlerbeitrag nennt die Husqvarna bis auf die Farbe baugleich mit der Bernina 125, allerdings nur vom Hörensagen, ohne eigene 125 zum Vergleich. Ein Mitglied eines Nähmaschinenforums sagt dasselbe: Die Husqvarna ist grün, die Bernina meist cremeweiß. Das Mitglied vermutet eine Zusammenarbeit oder Lizenz."
      },
@@ -371,11 +371,11 @@
       "de": "Das Museum nennt Huskvarna als Herstellungsort"
      },
      "tekst": {
-      "no": "Tekniska museet i Stockholm har en grønn Husqvarna Zig-Zag fra 1952, med friarm, innebygd motor og knespak. Museet oppgir at den ble laget av Husqvarna i Huskvarna, og nevner ikke Bernina. Vi har ikke funnet noen avtale, patentsak eller opplysning fra firmaene som viser hvordan de to maskinene henger sammen.",
-      "da": "Tekniska museet i Stockholm har en grøn Husqvarna Zig-Zag fra 1952 med friarm, indbygget motor og knæstyring. Museet oplyser, at den blev lavet af Husqvarna i Huskvarna, og nævner ikke Bernina. Vi har ikke fundet nogen aftale, patentsag eller oplysning fra firmaerne, der viser, hvordan de to maskiner hænger sammen.",
-      "sv": "Tekniska museet i Stockholm har en grön Husqvarna Zig-Zag från 1952, med friarm, inbyggd motor och knäreglage. Museet uppger att den tillverkades av Husqvarna i Huskvarna och nämner inte Bernina. Vi har inte hittat något avtal, patentmål eller någon uppgift från företagen som visar hur de två maskinerna hänger ihop.",
-      "en": "Tekniska museet in Stockholm has a green Husqvarna Zig-Zag from 1952, with a free arm, built-in motor and knee control. The museum says it was made by Husqvarna in Huskvarna and does not mention Bernina. We have found no agreement, patent case or statement from the companies showing how the two machines are connected.",
-      "de": "Das Tekniska museet in Stockholm besitzt eine grüne Husqvarna Zig-Zag von 1952 mit Freiarm, eingebautem Motor und Kniehebel. Laut Museum wurde sie von Husqvarna in Huskvarna gebaut, Bernina wird nicht erwähnt. Wir haben keinen Vertrag, keinen Patentstreit und keine Angabe der Firmen gefunden, die zeigen, wie die beiden Maschinen zusammenhängen."
+      "no": "Tekniska museet i Stockholm har en grønn Husqvarna Zig-Zag fra 1952, med friarm, innebygd motor og knespak. Museet oppgir at den ble laget av Husqvarna i Huskvarna, og nevner ikke Bernina. Ingen avtale, patentsak eller opplysning fra firmaene som viser hvordan de to symaskinene henger sammen, er funnet.",
+      "da": "Tekniska museet i Stockholm har en grøn Husqvarna Zig-Zag fra 1952 med friarm, indbygget motor og knæstyring. Museet oplyser, at den blev lavet af Husqvarna i Huskvarna, og nævner ikke Bernina. Der er ikke fundet nogen aftale, patentsag eller oplysning fra firmaerne, der viser, hvordan de to symaskiner hænger sammen.",
+      "sv": "Tekniska museet i Stockholm har en grön Husqvarna Zig-Zag från 1952, med friarm, inbyggd motor och knäreglage. Museet uppger att den tillverkades av Husqvarna i Huskvarna och nämner inte Bernina. Inget avtal, inget patentmål och ingen uppgift från företagen som visar hur de två symaskinerna hänger ihop har hittats.",
+      "en": "Tekniska museet in Stockholm has a green Husqvarna Zig-Zag from 1952, with a free arm, built-in motor and knee control. The museum says it was made by Husqvarna in Huskvarna and does not mention Bernina. No agreement, patent case or statement from the companies showing how the two sewing machines are connected has been found.",
+      "de": "Das Tekniska museet in Stockholm besitzt eine grüne Husqvarna Zig-Zag von 1952 mit Freiarm, eingebautem Motor und Kniehebel. Laut Museum wurde sie von Husqvarna in Huskvarna gebaut, Bernina wird nicht erwähnt. Ein Vertrag, ein Patentverfahren oder eine Angabe der Firmen, die den Zusammenhang der beiden Nähmaschinen zeigt, wurde nicht gefunden."
      },
      "kilder": [
       "tekniska-husqvarna-zigzag-1952"
@@ -427,11 +427,11 @@
       "de": "Bagat in Zadar und Necchi"
      },
      "tekst": {
-      "no": "Fabrikken Bagat i Zadar i Kroatia begynte serieproduksjonen sommeren 1958 med lisens fra det italienske firmaet Necchi. I 1969 var over 100 000 maskiner laget.",
-      "da": "Fabrikken Bagat i Zadar i Kroatien begyndte serieproduktionen i sommeren 1958 med licens fra det italienske firma Necchi. I 1969 var over 100.000 maskiner lavet.",
-      "sv": "Fabriken Bagat i Zadar i Kroatien började serietillverkningen sommaren 1958 med licens från det italienska företaget Necchi. 1969 hade över 100 000 maskiner tillverkats.",
-      "en": "The Bagat factory in Zadar, Croatia, began series production in the summer of 1958 under licence from the Italian firm Necchi. By 1969 more than 100,000 machines had been made.",
-      "de": "Die Fabrik Bagat in Zadar in Kroatien begann im Sommer 1958 mit der Serienfertigung in Lizenz der italienischen Firma Necchi. Bis 1969 waren über 100.000 Maschinen gebaut."
+      "no": "Fabrikken Bagat i Zadar i Kroatia begynte serieproduksjonen sommeren 1958 med lisens fra det italienske firmaet Necchi. I 1969 var over 100 000 symaskiner laget.",
+      "da": "Fabrikken Bagat i Zadar i Kroatien begyndte serieproduktionen i sommeren 1958 med licens fra det italienske firma Necchi. I 1969 var over 100.000 symaskiner lavet.",
+      "sv": "Fabriken Bagat i Zadar i Kroatien började serietillverkningen sommaren 1958 med licens från det italienska företaget Necchi. 1969 hade över 100 000 symaskiner tillverkats.",
+      "en": "The Bagat factory in Zadar, Croatia, began series production in the summer of 1958 under licence from the Italian firm Necchi. By 1969 more than 100,000 sewing machines had been made.",
+      "de": "Die Fabrik Bagat in Zadar in Kroatien begann im Sommer 1958 mit der Serienfertigung in Lizenz der italienischen Firma Necchi. Bis 1969 waren über 100.000 Nähmaschinen gebaut."
      },
      "kilder": [
       "tportal-bagat-2010"

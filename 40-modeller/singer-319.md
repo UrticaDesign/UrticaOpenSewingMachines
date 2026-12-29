@@ -43,14 +43,14 @@ Zigzagmaskin med taster på toppen for mønstrene.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-319K ble laget i Kilbowie fra 1956 til 1961. 320K er samme maskin med friarm og kom i 1958. (468)
+319K ble laget i Kilbowie fra 1956 til 1961. 320K er samme symaskin med friarm og kom i 1958. (468)
 
 
 ## Dette er spesielt
@@ -66,7 +66,7 @@ Mønstrene velges med taster som på et lite piano. I tillegg fulgte det med 25 
 - **Drivverk:** Påbygd motor (468)
 - **Arm:** 319K har flat plate, 320K har friarm (468)
 - **Spole:** Stor spole (20U) i spolekapsel (468)
-- **Nål:** 206x13. Bruk aldri 15x1, det kan skade maskinen. (468)
+- **Nål:** 206x13. Bruk aldri 15x1, det kan skade symaskinen. (468)
 - **Slik vender nålen:** Flat side bak, lang rille mot deg (468)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
 
@@ -76,4 +76,4 @@ Mønstrene velges med taster som på et lite piano. I tillegg fulgte det med 25 
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

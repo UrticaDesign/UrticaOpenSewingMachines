@@ -66,10 +66,10 @@
         "de": "Sie lässt Stiche aus"
       },
       "tekst": {
-        "no": "Bytt nål. Kontroller system, retning og at den er skjøvet helt opp. Tre maskinen på nytt.",
-        "da": "Skift nål. Kontrollér system, retning og at den er skubbet helt op. Tråd maskinen igen.",
-        "sv": "Byt nål. Kontrollera system, riktning och att den är helt uppskjuten. Trä maskinen på nytt.",
-        "en": "Change the needle. Check the system, the direction and that it is pushed all the way up. Rethread the machine.",
+        "no": "Bytt nål. Kontroller system, retning og at den er skjøvet helt opp. Tre symaskinen på nytt.",
+        "da": "Skift nål. Kontrollér system, retning og at den er skubbet helt op. Tråd symaskinen igen.",
+        "sv": "Byt nål. Kontrollera system, riktning och att den är helt uppskjuten. Trä symaskinen på nytt.",
+        "en": "Change the needle. Check the system, the direction and that it is pushed all the way up. Rethread the sewing machine.",
         "de": "Nadel wechseln. System, Richtung und Sitz bis zum Anschlag prüfen. Neu einfädeln."
       },
       "kilder": [
@@ -108,11 +108,11 @@
         "de": "Die Nadel bricht"
       },
       "tekst": {
-        "no": "La maskinen mate stoffet selv. Ikke dra i det. Kontroller at spolehuset er klikket på plass.",
-        "da": "Lad maskinen selv føre stoffet frem. Træk ikke i det. Kontrollér, at spolekapslen er klikket på plads.",
-        "sv": "Låt maskinen mata tyget själv. Dra inte i det. Kontrollera att spolkapseln har klickat på plats.",
-        "en": "Let the machine feed the fabric. Do not pull it. Check that the bobbin case has clicked into place.",
-        "de": "Lass die Maschine den Stoff selbst transportieren. Nicht ziehen. Prüfe, ob die Spulenkapsel eingerastet ist."
+        "no": "La symaskinen mate stoffet selv. Ikke dra i det. Kontroller at spolehuset er klikket på plass.",
+        "da": "Lad symaskinen selv føre stoffet frem. Træk ikke i det. Kontrollér, at spolekapslen er klikket på plads.",
+        "sv": "Låt symaskinen mata tyget själv. Dra inte i det. Kontrollera att spolkapseln har klickat på plats.",
+        "en": "Let the sewing machine feed the fabric. Do not pull it. Check that the bobbin case has clicked into place.",
+        "de": "Lass die Nähmaschine den Stoff selbst transportieren. Nicht ziehen. Prüfe, ob die Spulenkapsel eingerastet ist."
       },
       "kilder": [
         "pfaff-230-manual-de",
@@ -168,11 +168,11 @@
     "bruk": [
       {
         "tekst": {
-          "no": "Ren symaskinolje, få dråper. En maskin trenger lite, og for mye flekker stoffet.",
-          "da": "Ren symaskineolie, få dråber. En maskine skal kun have lidt, og for meget pletter stoffet.",
-          "sv": "Ren symaskinsolja, några få droppar. En maskin behöver lite, och för mycket fläckar tyget.",
-          "en": "Pure sewing machine oil, a few drops. A machine needs little, and too much stains the fabric.",
-          "de": "Reines Nähmaschinenöl, wenige Tropfen. Eine Maschine braucht wenig, zu viel macht Flecken im Stoff."
+          "no": "Ren symaskinolje, få dråper. En symaskin trenger lite, og for mye flekker stoffet.",
+          "da": "Ren symaskineolie, få dråber. En symaskine skal kun have lidt, og for meget pletter stoffet.",
+          "sv": "Ren symaskinsolja, några få droppar. En symaskin behöver lite, och för mycket fläckar tyget.",
+          "en": "Pure sewing machine oil, a few drops. A sewing machine needs little, and too much stains the fabric.",
+          "de": "Reines Nähmaschinenöl, wenige Tropfen. Eine Nähmaschine braucht wenig, zu viel macht Flecken im Stoff."
         },
         "kilder": [
           "bernina-730-manual",
@@ -298,11 +298,11 @@
       },
       {
         "tekst": {
-          "no": "Start med å dreie håndhjulet mot deg, så går maskinen riktig vei.",
-          "da": "Begynd med at dreje håndhjulet mod dig, så går maskinen den rigtige vej.",
-          "sv": "Börja med att vrida handhjulet mot dig, så går maskinen åt rätt håll.",
-          "en": "Start by turning the handwheel towards you, so the machine runs the right way.",
-          "de": "Drehe zuerst das Handrad zu dir hin, dann läuft die Maschine richtig herum."
+          "no": "Start med å dreie håndhjulet mot deg, så går symaskinen riktig vei.",
+          "da": "Begynd med at dreje håndhjulet mod dig, så går symaskinen den rigtige vej.",
+          "sv": "Börja med att vrida handhjulet mot dig, så går symaskinen åt rätt håll.",
+          "en": "Start by turning the handwheel towards you, so the sewing machine runs the right way.",
+          "de": "Drehe zuerst das Handrad zu dir hin, dann läuft die Nähmaschine richtig herum."
         },
         "kilder": [
           "singer-66-1-manual",
@@ -312,11 +312,11 @@
       },
       {
         "tekst": {
-          "no": "Remmen skal være så stram at den ikke glir, men ikke strammere. Er den for stram, går maskinen tungt.",
-          "da": "Remmen skal være så stram, at den ikke glider, men ikke strammere. Er den for stram, går maskinen tungt.",
-          "sv": "Remmen ska vara så spänd att den inte slirar, men inte hårdare. Är den för hårt spänd går maskinen tungt.",
-          "en": "The belt should be tight enough not to slip, but no tighter. If it is too tight, the machine runs heavily.",
-          "de": "Der Riemen soll so straff sein, dass er nicht rutscht, aber nicht straffer. Ist er zu straff, läuft die Maschine schwer."
+          "no": "Remmen skal være så stram at den ikke glir, men ikke strammere. Er den for stram, går symaskinen tungt.",
+          "da": "Remmen skal være så stram, at den ikke glider, men ikke strammere. Er den for stram, går symaskinen tungt.",
+          "sv": "Remmen ska vara så spänd att den inte slirar, men inte hårdare. Är den för hårt spänd går symaskinen tungt.",
+          "en": "The belt should be tight enough not to slip, but no tighter. If it is too tight, the sewing machine runs heavily.",
+          "de": "Der Riemen soll so straff sein, dass er nicht rutscht, aber nicht straffer. Ist er zu straff, läuft die Nähmaschine schwer."
         },
         "kilder": [
           "singer-27-4-manual",
@@ -340,11 +340,11 @@
       },
       {
         "tekst": {
-          "no": "Ta av remmen før du vipper maskinen bakover. Gi også stativet en dråpe olje der pedalen, stangen og hjulet beveger seg.",
-          "da": "Tag remmen af, før du vipper maskinen bagover. Giv også stativet en dråbe olie der, hvor pedalen, stangen og hjulet bevæger sig.",
-          "sv": "Ta av remmen innan du fäller maskinen bakåt. Ge även stativet en droppe olja där pedalen, stången och hjulet rör sig.",
-          "en": "Take the belt off before you tip the machine back. Also give the stand a drop of oil where the treadle, rod and wheel move.",
-          "de": "Nimm den Riemen ab, bevor du die Maschine nach hinten kippst. Gib auch dem Gestell einen Tropfen Öl, wo sich Pedal, Stange und Rad bewegen."
+          "no": "Ta av remmen før du vipper symaskinen bakover. Gi også stativet en dråpe olje der pedalen, stangen og hjulet beveger seg.",
+          "da": "Tag remmen af, før du vipper symaskinen bagover. Giv også stativet en dråbe olie der, hvor pedalen, stangen og hjulet bevæger sig.",
+          "sv": "Ta av remmen innan du fäller symaskinen bakåt. Ge även stativet en droppe olja där pedalen, stången och hjulet rör sig.",
+          "en": "Take the belt off before you tip the sewing machine back. Also give the stand a drop of oil where the treadle, rod and wheel move.",
+          "de": "Nimm den Riemen ab, bevor du die Nähmaschine nach hinten kippst. Gib auch dem Gestell einen Tropfen Öl, wo sich Pedal, Stange und Rad bewegen."
         },
         "kilder": [
           "singer-127-128-manual"
@@ -392,11 +392,11 @@
       },
       {
         "tekst": {
-          "no": "Har maskinen både sveiv og tråkke, må sveiven kobles helt fra hjulet før du tråkker. Ellers kan sveiven brekke.",
-          "da": "Har maskinen både håndsving og trædeværk, skal håndsvinget kobles helt fra hjulet, før du træder. Ellers kan håndsvinget knække.",
-          "sv": "Har maskinen både vev och trampa måste veven kopplas loss helt från hjulet innan du trampar. Annars kan veven gå sönder.",
-          "en": "If the machine has both a crank and a treadle, disengage the crank from the wheel completely before you treadle. Otherwise the crank can break.",
-          "de": "Hat die Maschine Kurbel und Tretantrieb, muss die Kurbel vor dem Treten ganz vom Rad gelöst werden. Sonst kann sie brechen."
+          "no": "Har symaskinen både sveiv og tråkke, må sveiven kobles helt fra hjulet før du tråkker. Ellers kan sveiven brekke.",
+          "da": "Har symaskinen både håndsving og trædeværk, skal håndsvinget kobles helt fra hjulet, før du træder. Ellers kan håndsvinget knække.",
+          "sv": "Har symaskinen både vev och trampa måste veven kopplas loss helt från hjulet innan du trampar. Annars kan veven gå sönder.",
+          "en": "If the sewing machine has both a crank and a treadle, disengage the crank from the wheel completely before you treadle. Otherwise the crank can break.",
+          "de": "Hat die Nähmaschine Kurbel und Tretantrieb, muss die Kurbel vor dem Treten ganz vom Rad gelöst werden. Sonst kann sie brechen."
         },
         "kilder": [
           "pfaff-k-l-manual"

@@ -42,14 +42,14 @@ Japansk zigzagmaskin med automatisk knapphull, solgt under mange navn.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Universal er bare navnet som står på maskinen. Like maskiner ble solgt under mange andre navn. (181)
+Universal er bare navnet som står på symaskinen. Like symaskiner ble solgt under mange andre navn. (181)
 
 
 ## Dette er spesielt
@@ -60,7 +60,7 @@ En egen bryter styrer knapphull og stopping. Du kan sy knapphullet i den lengden
 ## Opplysninger
 
 - **Produsert:** Årstallet er ikke bekreftet (181)
-- **Laget i:** Fabrikken er ikke bekreftet. Maskinen er laget i Japan. (181)
+- **Laget i:** Fabrikken er ikke bekreftet. Symaskinen er laget i Japan. (181)
 - **Sting:** Rettsøm og zigzagsøm (181)
 - **Spole:** Løst spolehus med rund spole (181)
 - **Slik vender nålen:** Flat side mot høyre (181)
@@ -74,4 +74,4 @@ En egen bryter styrer knapphull og stopping. Du kan sy knapphullet i den lengden
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

@@ -66,7 +66,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Firmaet ble grunnlagt av Carl Schmidt i Bielefeld i 1876. Ankermerket kom i 1894 og maskin nummer én million i 1913. Slått sammen med Phoenix 1958–59. Symaskinene tok slutt i 1969 og firmaet gikk konkurs i 1976."
+    hva_kilden_skrev: "Firmaet ble grunnlagt av Carl Schmidt i Bielefeld i 1876. Ankermerket kom i 1894 og symaskin nummer én million i 1913. Slått sammen med Phoenix 1958–59. Symaskinene tok slutt i 1969 og firmaet gikk konkurs i 1976."
   - nr: 514
     id: "hobbyschneiderin-anker-rz"
     tittel: "Anker RZ, nåler med rund kolbe (forumtråd)"
@@ -77,7 +77,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: true
     rettigheter: "vernet"
-    hva_kilden_skrev: "Forumsvar, ikke kontrollerte opplysninger. RZ bruker nål 287 eller 1738 med rund kolbe, mens de siste i grønt og hvitt tar 705/130. Maskinen i tråden var en tråkkemaskin med motor satt på senere, anslått til 1954–57."
+    hva_kilden_skrev: "Forumsvar, ikke kontrollerte opplysninger. RZ bruker nål 287 eller 1738 med rund kolbe, mens de siste i grønt og hvitt tar 705/130. Symaskinen i tråden var en tråkkemaskin med motor satt på senere, anslått til 1954–57."
   - nr: 515
     id: "naehfabrik-anker-rz"
     tittel: "Anker RZ Automatic (forumtråd)"
@@ -88,17 +88,17 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: true
     rettigheter: "vernet"
-    hva_kilden_skrev: "Forumsvar, ikke kontrollerte opplysninger. Automatic-utgaven har utskiftbare mønsterskiver som settes inn ovenfra. Maskinen står i skap og har motor."
+    hva_kilden_skrev: "Forumsvar, ikke kontrollerte opplysninger. Automatic-utgaven har utskiftbare mønsterskiver som settes inn ovenfra. Symaskinen står i skap og har motor."
 ---
 
 # Anker RZ
 
-Syr zigzagsøm og bruker en annen nål enn de fleste husholdningsmaskiner.
+Syr zigzagsøm og bruker en annen nål enn de fleste husholdningssymaskiner.
 
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -127,8 +127,8 @@ Den bruker nålsystem 287, ikke den vanlige typen 130/705. Kontroller nålen fø
 - **Spole:** Spole i løst spolehus (123, 125)
 - **Nål:** System 287 (123, 125, 415, 514). Vanlige 130/705-nåler er feil her. RZ Automatic bruker derimot 705.
 - **Slik vender nålen:** Lang rille mot deg (123)
-- **Spenning:** Varierer. Les av merkeplaten på din maskin. (mangler kilde)
+- **Spenning:** Varierer. Les av merkeplaten på din symaskin. (mangler kilde)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

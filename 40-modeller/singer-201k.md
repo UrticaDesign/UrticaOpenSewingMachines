@@ -100,16 +100,16 @@ Stor rettsømsmaskin med spole ovenfra og flat side av nålen mot venstre.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-201K ble laget i Kilbowie i Skottland fra 1935 til 1962. Den var Singers dyreste husholdningsmaskin og toppen av utvalget. (406)
+201K ble laget i Kilbowie i Skottland fra 1935 til 1962. Den var Singers dyreste husholdningssymaskin og toppen av utvalget. (406)
 
-De tidlige maskinene har kropp av støpejern. I 1950-årene kom en ny utgave i aluminium, som er omtrent tre kilo lettere. (406)
+De tidlige symaskinene har kropp av støpejern. I 1950-årene kom en ny utgave i aluminium, som er omtrent tre kilo lettere. (406)
 
 
 ## Dette er spesielt
@@ -139,4 +139,4 @@ Tallet etter navnet viser drivverket: 201K1 har tråkke, 201K2 har innebygd moto
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

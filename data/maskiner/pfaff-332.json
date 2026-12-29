@@ -56,11 +56,11 @@
   "belegg": {
     "aar": {
       "tekst": {
-        "no": "Omtrent 1955–1965. En kjent maskin er fra omtrent 1958.",
-        "da": "Cirka 1955–1965. En kendt maskine er fra cirka 1958.",
-        "sv": "Ungefär 1955–1965. En känd maskin är från ungefär 1958.",
-        "en": "About 1955–1965. One known machine is from about 1958.",
-        "de": "Etwa 1955–1965. Eine bekannte Maschine stammt von etwa 1958."
+        "no": "Omtrent 1955–1965. En kjent symaskin er fra omtrent 1958.",
+        "da": "Cirka 1955–1965. En kendt symaskine er fra cirka 1958.",
+        "sv": "Ungefär 1955–1965. En känd symaskin är från ungefär 1958.",
+        "en": "About 1955–1965. One known sewing machine is from about 1958.",
+        "de": "Etwa 1955–1965. Eine bekannte Nähmaschine stammt von etwa 1958."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -147,10 +147,10 @@
     },
     "spenning": {
       "tekst": {
-        "no": "Sammenlign voltallet på maskinens merkeplate med strømnettet",
-        "da": "Sammenlign spændingen på maskinens mærkeplade med elnettet",
-        "sv": "Jämför spänningen på maskinens märkplåt med elnätet",
-        "en": "Compare the voltage on the machine's plate with the mains",
+        "no": "Sammenlign voltallet på symaskinens merkeplate med strømnettet",
+        "da": "Sammenlign spændingen på symaskinens mærkeplade med elnettet",
+        "sv": "Jämför spänningen på symaskinens märkplåt med elnätet",
+        "en": "Compare the voltage on the sewing machine's plate with the mains",
         "de": "Vergleiche die Spannung auf dem Typenschild mit dem Stromnetz"
       },
       "nivaa": "trenger_kilde",
@@ -191,11 +191,11 @@
       },
       {
         "tekst": {
-          "no": "En bevart maskin er laget i Kaiserslautern omkring 1958.",
-          "da": "En bevaret maskine er lavet i Kaiserslautern omkring 1958.",
-          "sv": "En bevarad maskin är tillverkad i Kaiserslautern omkring 1958.",
-          "en": "One surviving machine was made in Kaiserslautern around 1958.",
-          "de": "Eine erhaltene Maschine wurde um 1958 in Kaiserslautern gebaut."
+          "no": "En bevart symaskin er laget i Kaiserslautern omkring 1958.",
+          "da": "En bevaret symaskine er lavet i Kaiserslautern omkring 1958.",
+          "sv": "En bevarad symaskin är tillverkad i Kaiserslautern omkring 1958.",
+          "en": "One surviving sewing machine was made in Kaiserslautern around 1958.",
+          "de": "Eine erhaltene Nähmaschine wurde um 1958 in Kaiserslautern gebaut."
         },
         "kilder": [
           "museum-pfaff-332"

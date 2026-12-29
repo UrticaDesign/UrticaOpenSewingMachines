@@ -55,14 +55,14 @@ Friarmsmaskin med zigzagsøm, pyntesøm og røde merker ved smørepunktene.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Maskinen ble produsert på fabrikken til firmaet Fritz Gegauf AG i Steckborn i Sveits, av de mange som arbeidet der. Firmaet har navn etter en person, men det var ikke én person som laget maskinen. Det begynte med maskiner for hullsøm, og gikk over til symaskiner da færre ville ha dem. (405)
+Symaskinen ble produsert på fabrikken til firmaet Fritz Gegauf AG i Steckborn i Sveits, av de mange som arbeidet der. Firmaet har navn etter en person, men det var ikke én person som laget symaskinen. Det begynte med symaskiner for hullsøm, og gikk over til symaskiner da færre ville ha dem. (405)
 
 Record-serien startet med modell 530 i 1954. Record 730 er datert til omtrent 1967–1970, og i 1971 kom 830 med en mer moderne form. (405)
 
@@ -79,7 +79,7 @@ Et løst bord kan skyves på friarmen når du trenger større plass. (105)
 - **Produsert:** Omtrent 1967–1970 (405)
 - **Laget i:** Steckborn, Sveits (105)
 - **Sting:** Rettsøm, zigzagsøm, pyntesøm og automatisk knapphull (105, 405)
-- **Drivverk:** Motor bak på maskinen (105)
+- **Drivverk:** Motor bak på symaskinen (105)
 - **Betjening:** Knespak eller pedal, etter utgave (105)
 - **Arm:** Friarm (105, 405)
 - **Spole:** Spole i løst spolehus bak luken foran på friarmen. Spoletypen er ikke bekreftet. (105)
@@ -89,4 +89,4 @@ Et løst bord kan skyves på friarmen når du trenger større plass. (105)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

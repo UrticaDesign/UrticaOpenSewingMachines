@@ -76,11 +76,11 @@
     },
     "drivverk": {
       "tekst": {
-        "no": "Elektrisk maskin. Motortypen er ikke bekreftet.",
-        "da": "Elektrisk maskine. Motortypen er ikke bekræftet.",
-        "sv": "Elektrisk maskin. Motortypen är inte bekräftad.",
-        "en": "Electric machine. The type of motor is not confirmed.",
-        "de": "Elektrische Maschine. Der Motortyp ist nicht bestätigt."
+        "no": "Elektrisk symaskin. Motortypen er ikke bekreftet.",
+        "da": "Elektrisk symaskine. Motortypen er ikke bekræftet.",
+        "sv": "Elektrisk symaskin. Motortypen är inte bekräftad.",
+        "en": "Electric sewing machine. The type of motor is not confirmed.",
+        "de": "Elektrische Nähmaschine. Der Motortyp ist nicht bestätigt."
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -109,11 +109,11 @@
     },
     "spenning": {
       "tekst": {
-        "no": "Voltallet står på maskinens merkeplate. Det er ikke bekreftet for denne modellen.",
-        "da": "Spændingen står på maskinens mærkeplade. Den er ikke bekræftet for denne model.",
-        "sv": "Spänningen står på maskinens märkplåt. Den är inte bekräftad för den här modellen.",
-        "en": "The voltage is on the machine's rating plate. It is not confirmed for this model.",
-        "de": "Die Spannung steht auf dem Typenschild der Maschine. Für dieses Modell ist sie nicht bestätigt."
+        "no": "Voltallet står på symaskinens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på symaskinens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på symaskinens märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the sewing machine's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild der Nähmaschine. Für dieses Modell ist sie nicht bestätigt."
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -152,11 +152,11 @@
     "historie": [
       {
         "tekst": {
-          "no": "Husqvarna 6030 ble solgt som ny i 1972. Det norske Forbrukerrådet testet den sammen med andre maskiner, fem i alt. Den ble laget i Sverige og kostet 2590 kroner i Norge.",
-          "da": "Husqvarna 6030 blev solgt som ny i 1972. Forbrukerrådet i Norge testede den sammen med andre maskiner, fem i alt. Den blev lavet i Sverige og kostede 2590 norske kroner.",
-          "sv": "Husqvarna 6030 såldes som ny 1972. Forbrukerrådet i Norge testade den tillsammans med andra maskiner, fem totalt. Den tillverkades i Sverige och kostade 2590 norska kronor.",
+          "no": "Husqvarna 6030 ble solgt som ny i 1972. Det norske Forbrukerrådet testet den sammen med andre symaskiner, fem i alt. Den ble laget i Sverige og kostet 2590 kroner i Norge.",
+          "da": "Husqvarna 6030 blev solgt som ny i 1972. Forbrukerrådet i Norge testede den sammen med andre symaskiner, fem i alt. Den blev lavet i Sverige og kostede 2590 norske kroner.",
+          "sv": "Husqvarna 6030 såldes som ny 1972. Forbrukerrådet i Norge testade den tillsammans med andra symaskiner, fem totalt. Den tillverkades i Sverige och kostade 2590 norska kronor.",
           "en": "The Husqvarna 6030 was sold new in 1972. The Norwegian Consumer Council tested it along with other machines, five in all. It was made in Sweden and cost 2,590 Norwegian kroner.",
-          "de": "Die Husqvarna 6030 wurde 1972 neu verkauft. Der norwegische Verbraucherrat prüfte sie zusammen mit anderen Maschinen, insgesamt fünf. Sie wurde in Schweden gebaut und kostete 2590 norwegische Kronen."
+          "de": "Die Husqvarna 6030 wurde 1972 neu verkauft. Der norwegische Verbraucherrat prüfte sie zusammen mit anderen Nähmaschinen, insgesamt fünf. Sie wurde in Schweden gebaut und kostete 2590 norwegische Kronen."
         },
         "kilder": [
           "forbrukerrapporten-1972-7"
@@ -178,11 +178,11 @@
       },
       {
         "tekst": {
-          "no": "Bladet syntes at den var den mest oversiktlige å betjene i testen. Dette er en test fra 1972 av nye maskiner, to av hvert merke. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene.",
-          "da": "Bladet fandt, at den var den mest overskuelige at betjene i testen. Dette er en test fra 1972 af nye maskiner, to af hvert mærke. En brugt maskine i dag kan være anderledes. Bladet advarer mod at lægge karaktererne sammen.",
-          "sv": "Tidningen tyckte att den var mest överskådlig att använda i testet. Det här är ett test från 1972 av nya maskiner, två av varje märke. En begagnad maskin i dag kan vara annorlunda. Tidningen varnar för att lägga ihop betygen.",
-          "en": "The magazine found it the clearest to operate in the test. This is a 1972 test of new machines, two of each brand. A used machine today may be different. The magazine warns against adding up the grades.",
-          "de": "Die Zeitschrift fand sie im Test am übersichtlichsten zu bedienen. Dies ist ein Test neuer Maschinen von 1972, zwei je Marke. Eine gebrauchte Maschine kann heute anders sein. Die Zeitschrift warnt davor, die Noten zusammenzuzählen."
+          "no": "Bladet syntes at den var den mest oversiktlige å betjene i testen. Dette er en test fra 1972 av nye symaskiner, to av hvert merke. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene.",
+          "da": "Bladet fandt, at den var den mest overskuelige at betjene i testen. Dette er en test fra 1972 af nye symaskiner, to af hvert mærke. En brugt symaskine i dag kan være anderledes. Bladet advarer mod at lægge karaktererne sammen.",
+          "sv": "Tidningen tyckte att den var mest överskådlig att använda i testet. Det här är ett test från 1972 av nya symaskiner, två av varje märke. En begagnad symaskin i dag kan vara annorlunda. Tidningen varnar för att lägga ihop betygen.",
+          "en": "The magazine found it the clearest to operate in the test. This is a 1972 test of new sewing machines, two of each brand. A used sewing machine today may be different. The magazine warns against adding up the grades.",
+          "de": "Die Zeitschrift fand sie im Test am übersichtlichsten zu bedienen. Dies ist ein Test neuer Nähmaschinen von 1972, zwei je Marke. Eine gebrauchte Nähmaschine kann heute anders sein. Die Zeitschrift warnt davor, die Noten zusammenzuzählen."
         },
         "kilder": [
           "forbrukerrapporten-1972-7"

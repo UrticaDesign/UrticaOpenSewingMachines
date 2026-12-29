@@ -14,11 +14,11 @@
   "de": "Hier kannst du neun bekannte Nähmaschinenmarken vergleichen: woher sie kamen, was sie konnten, wie groß sie waren und was aus ihnen wurde."
  },
  "forbehold": {
-  "no": "Merkene står i alfabetisk rekkefølge, ikke etter hvor gode de er. «Mangler» betyr at vi ikke har et kontrollert svar, ikke at svaret er nei.",
-  "da": "Mærkerne står i alfabetisk rækkefølge, ikke efter hvor gode de er. «Mangler» betyder, at vi ikke har et kontrolleret svar, ikke at svaret er nej.",
-  "sv": "Märkena står i alfabetisk ordning, inte efter hur bra de är. ”Saknas” betyder att vi inte har ett kontrollerat svar, inte att svaret är nej.",
-  "en": "The brands are listed alphabetically, not by how good they are. “Missing” means we have no checked answer, not that the answer is no.",
-  "de": "Die Marken stehen alphabetisch, nicht nach Qualität. „Fehlt“ heißt, dass wir keine geprüfte Antwort haben, nicht dass die Antwort Nein ist."
+  "no": "Merkene står i alfabetisk rekkefølge, ikke etter hvor gode de er. «Mangler» betyr at et kontrollert svar mangler, ikke at svaret er nei.",
+  "da": "Mærkerne står i alfabetisk rækkefølge, ikke efter hvor gode de er. «Mangler» betyder, at et kontrolleret svar mangler, ikke at svaret er nej.",
+  "sv": "Märkena står i alfabetisk ordning, inte efter hur bra de är. ”Saknas” betyder att ett kontrollerat svar saknas, inte att svaret är nej.",
+  "en": "The brands are listed alphabetically, not by how good they are. “Missing” means that a checked answer is missing, not that the answer is no.",
+  "de": "Die Marken stehen alphabetisch, nicht nach Qualität. „Fehlt“ bedeutet, dass eine geprüfte Antwort fehlt, nicht dass die Antwort Nein ist."
  },
  "merker": [
   "Bernina",
@@ -52,11 +52,11 @@
       "de": "Wer war am größten?"
      },
      "tekst": {
-      "no": "I 1913 sendte Singers fabrikk i Clydebank alene ut over 1,3 millioner maskiner. Vi har ikke funnet tilsvarende tall for noe annet merke her fra den tiden. I 1957 laget fabrikkene i Japan til sammen flere symaskiner enn Singer.",
-      "da": "I 1913 sendte Singers fabrik i Clydebank alene over 1,3 millioner maskiner ud. Vi har ikke fundet tilsvarende tal for noget andet mærke her fra den tid. I 1957 lavede fabrikkerne i Japan tilsammen flere symaskiner end Singer.",
-      "sv": "År 1913 skickade Singers fabrik i Clydebank ensam ut över 1,3 miljoner maskiner. Vi har inte hittat motsvarande siffror för något annat märke här från den tiden. År 1957 tillverkade fabrikerna i Japan tillsammans fler symaskiner än Singer.",
-      "en": "In 1913 Singer’s Clydebank factory alone sent out over 1.3 million machines. We have found no comparable figure for any other brand here from that time. In 1957 the factories in Japan together made more sewing machines than Singer.",
-      "de": "1913 lieferte allein Singers Fabrik in Clydebank über 1,3 Millionen Maschinen aus. Für keine andere Marke hier haben wir vergleichbare Zahlen aus dieser Zeit gefunden. 1957 stellten die Fabriken in Japan zusammen mehr Nähmaschinen her als Singer."
+      "no": "I 1913 sendte Singers fabrikk i Clydebank alene ut over 1,3 millioner symaskiner. Tilsvarende tall fra den tiden er ikke funnet for noe annet merke her. I 1957 laget fabrikkene i Japan til sammen flere symaskiner enn Singer.",
+      "da": "I 1913 sendte Singers fabrik i Clydebank alene over 1,3 millioner symaskiner ud. Der er ikke fundet tilsvarende tal fra den tid for noget andet mærke her. I 1957 lavede fabrikkerne i Japan tilsammen flere symaskiner end Singer.",
+      "sv": "År 1913 skickade Singers fabrik i Clydebank ensam ut över 1,3 miljoner symaskiner. Motsvarande siffror från den tiden har inte hittats för något annat märke här. År 1957 tillverkade fabrikerna i Japan tillsammans fler symaskiner än Singer.",
+      "en": "In 1913 Singer’s Clydebank factory alone sent out over 1.3 million sewing machines. No matching figures from that time have been found for any other brand here. In 1957 the factories in Japan together made more sewing machines than Singer.",
+      "de": "1913 lieferte allein Singers Fabrik in Clydebank über 1,3 Millionen Nähmaschinen aus. Vergleichbare Zahlen aus jener Zeit wurden für keine andere Marke hier gefunden. 1957 stellten die Fabriken in Japan zusammen mehr Nähmaschinen her als Singer."
      },
      "kilder": [
       "wdc-singer-fabrikken",
@@ -232,10 +232,10 @@
      "merke": "Bernina",
      "kol": "start",
      "tekst": {
-      "no": "1893: maskin for hullsøm. 1932: symaskin til hjemmet.",
-      "da": "1893: maskine til hulsøm. 1932: symaskine til hjemmet.",
-      "sv": "1893: maskin för hålsöm. 1932: symaskin för hemmet.",
-      "en": "1893: hemstitching machine. 1932: home sewing machine.",
+      "no": "1893: symaskin for hullsøm. 1932: symaskin til hjemmet.",
+      "da": "1893: symaskine til hulsøm. 1932: symaskine til hjemmet.",
+      "sv": "1893: symaskin för hålsöm. 1932: symaskin för hemmet.",
+      "en": "1893: hemstitching sewing machine. 1932: home sewing machine.",
       "de": "1893: Hohlsaummaschine. 1932: Haushaltsnähmaschine."
      },
      "kilder": [
@@ -248,11 +248,11 @@
      "merke": "Bernina",
      "kol": "folk",
      "tekst": {
-      "no": "Karl Friedrich Gegauf startet verkstedet. Sønnen Fritz Gegauf og Wilhelm Brütsch utviklet maskinen fra 1932.",
-      "da": "Karl Friedrich Gegauf startede værkstedet. Sønnen Fritz Gegauf og Wilhelm Brütsch udviklede maskinen fra 1932.",
-      "sv": "Karl Friedrich Gegauf startade verkstaden. Sonen Fritz Gegauf och Wilhelm Brütsch utvecklade maskinen från 1932.",
-      "en": "Karl Friedrich Gegauf started the workshop. His son Fritz Gegauf and Wilhelm Brütsch developed the 1932 machine.",
-      "de": "Karl Friedrich Gegauf gründete die Werkstatt. Sein Sohn Fritz Gegauf und Wilhelm Brütsch entwickelten die Maschine von 1932."
+      "no": "Karl Friedrich Gegauf startet verkstedet. Sønnen Fritz Gegauf og Wilhelm Brütsch utviklet symaskinen fra 1932.",
+      "da": "Karl Friedrich Gegauf startede værkstedet. Sønnen Fritz Gegauf og Wilhelm Brütsch udviklede symaskinen fra 1932.",
+      "sv": "Karl Friedrich Gegauf startade verkstaden. Sonen Fritz Gegauf och Wilhelm Brütsch utvecklade symaskinen från 1932.",
+      "en": "Karl Friedrich Gegauf started the workshop. His son Fritz Gegauf and Wilhelm Brütsch developed the 1932 sewing machine.",
+      "de": "Karl Friedrich Gegauf gründete die Werkstatt. Sein Sohn Fritz Gegauf und Wilhelm Brütsch entwickelten die Nähmaschine von 1932."
      },
      "kilder": [
       "hls-bernina",
@@ -280,11 +280,11 @@
      "merke": "Brother",
      "kol": "start",
      "tekst": {
-      "no": "1928: maskin for stråhatter. 1932: symaskin av samme type som Singer 15.",
-      "da": "1928: maskine til stråhatte. 1932: symaskine af samme type som Singer 15.",
-      "sv": "1928: maskin för stråhattar. 1932: symaskin av samma typ som Singer 15.",
-      "en": "1928: machine for straw hats. 1932: sewing machine of the same type as the Singer 15.",
-      "de": "1928: Maschine für Strohhüte. 1932: Nähmaschine vom gleichen Typ wie die Singer 15."
+      "no": "1928: symaskin for stråhatter. 1932: symaskin av samme type som Singer 15.",
+      "da": "1928: symaskine til stråhatte. 1932: symaskine af samme type som Singer 15.",
+      "sv": "1928: symaskin för stråhattar. 1932: symaskin av samma typ som Singer 15.",
+      "en": "1928: sewing machine for straw hats. 1932: sewing machine of the same type as the Singer 15.",
+      "de": "1928: Nähmaschine für Strohhüte. 1932: Nähmaschine vom gleichen Typ wie die Singer 15."
      },
      "kilder": [
       "wikipedia-brother",
@@ -342,11 +342,11 @@
      "merke": "Elna",
      "kol": "folk",
      "tekst": {
-      "no": "Ramón Casas Robert konstruerte maskinen. Tavaro produserte den.",
-      "da": "Ramón Casas Robert konstruerede maskinen. Tavaro producerede den.",
-      "sv": "Ramón Casas Robert konstruerade maskinen. Tavaro tillverkade den.",
-      "en": "Ramón Casas Robert designed the machine. Tavaro manufactured it.",
-      "de": "Ramón Casas Robert konstruierte die Maschine. Tavaro stellte sie her."
+      "no": "Ramón Casas Robert konstruerte symaskinen. Tavaro produserte den.",
+      "da": "Ramón Casas Robert konstruerede symaskinen. Tavaro producerede den.",
+      "sv": "Ramón Casas Robert konstruerade symaskinen. Tavaro tillverkade den.",
+      "en": "Ramón Casas Robert designed the sewing machine. Tavaro manufactured it.",
+      "de": "Ramón Casas Robert konstruierte die Nähmaschine. Tavaro stellte sie her."
      },
      "kilder": [
       "needlebar-elna"
@@ -511,10 +511,10 @@
      "merke": "Necchi",
      "kol": "folk",
      "tekst": {
-      "no": "Vittorio Necchi startet firmaet. Emilio Cerri konstruerte maskinen med zigzagsøm.",
-      "da": "Vittorio Necchi startede firmaet. Emilio Cerri konstruerede maskinen med zigzagsøm.",
-      "sv": "Vittorio Necchi startade företaget. Emilio Cerri konstruerade maskinen med sicksacksöm.",
-      "en": "Vittorio Necchi started the firm. Emilio Cerri designed the zigzag machine.",
+      "no": "Vittorio Necchi startet firmaet. Emilio Cerri konstruerte symaskinen med zigzagsøm.",
+      "da": "Vittorio Necchi startede firmaet. Emilio Cerri konstruerede symaskinen med zigzagsøm.",
+      "sv": "Vittorio Necchi startade företaget. Emilio Cerri konstruerade symaskinen med sicksacksöm.",
+      "en": "Vittorio Necchi started the firm. Emilio Cerri designed the zigzag sewing machine.",
       "de": "Vittorio Necchi gründete die Firma. Emilio Cerri konstruierte die Zickzackmaschine."
      },
      "kilder": [
@@ -590,11 +590,11 @@
      "merke": "Singer",
      "kol": "start",
      "tekst": {
-      "no": "1851: firmaet og patentet på den første maskinen.",
-      "da": "1851: firmaet og patentet på den første maskine.",
-      "sv": "1851: företaget och patentet på den första maskinen.",
-      "en": "1851: the firm and the patent on the first machine.",
-      "de": "1851: die Firma und das Patent auf die erste Maschine."
+      "no": "1851: firmaet og patentet på den første symaskinen.",
+      "da": "1851: firmaet og patentet på den første symaskine.",
+      "sv": "1851: företaget och patentet på den första symaskinen.",
+      "en": "1851: the firm and the patent on the first sewing machine.",
+      "de": "1851: die Firma und das Patent auf die erste Nähmaschine."
      },
      "kilder": [
       "wikipedia-singer",
@@ -628,11 +628,11 @@
     "de": "Wann Zickzack und Freiarm kamen"
    },
    "forbehold": {
-    "no": "Tabellen viser den eldste maskinen til hjemmet vi har funnet. Det kan finnes eldre.",
-    "da": "Tabellen viser den ældste maskine til hjemmet, vi har fundet. Der kan findes ældre.",
-    "sv": "Tabellen visar den äldsta maskinen för hemmet som vi har hittat. Det kan finnas äldre.",
-    "en": "The table shows the earliest home machine we have found. There may be earlier ones.",
-    "de": "Die Tabelle zeigt die älteste Haushaltsmaschine, die wir gefunden haben. Es kann ältere geben."
+    "no": "Tabellen viser den eldste symaskinen til hjemmet som er funnet. Det kan finnes eldre.",
+    "da": "Tabellen viser den ældste symaskine til hjemmet, der er fundet. Der kan findes ældre.",
+    "sv": "Tabellen visar den äldsta symaskinen för hemmet som har hittats. Det kan finnas äldre.",
+    "en": "The table shows the oldest sewing machine for the home that has been found. There may be earlier ones.",
+    "de": "Die Tabelle zeigt die älteste gefundene Nähmaschine für den Haushalt. Es kann ältere geben."
    },
    "tabell": [
     {
@@ -755,11 +755,11 @@
      "merke": "Husqvarna",
      "kol": "friarm",
      "tekst": {
-      "no": "1947, på samme maskin",
-      "da": "1947, på samme maskine",
-      "sv": "1947, på samma maskin",
-      "en": "1947, on the same machine",
-      "de": "1947, an derselben Maschine"
+      "no": "1947, på samme symaskin",
+      "da": "1947, på samme symaskine",
+      "sv": "1947, på samma symaskin",
+      "en": "1947, on the same sewing machine",
+      "de": "1947, an derselben Nähmaschine"
      },
      "kilder": [
       "ismacs-husqvarna",
@@ -1137,11 +1137,11 @@
     "de": "Derselbe Test 1971"
    },
    "forbehold": {
-    "no": "Forbrukerrapporten i Norge testet to nye maskiner av hver modell. Resultatet gjelder disse modellene, ikke hele merket. En brukt maskin i dag kan være annerledes. Brother, Janome og Juki var ikke med. Skalaen går fra dårlig til særdeles god.",
-    "da": "Forbrukerrapporten i Norge testede to nye maskiner af hver model. Resultatet gælder disse modeller, ikke hele mærket. En brugt maskine i dag kan være anderledes. Brother, Janome og Juki var ikke med. Skalaen går fra dårlig til særdeles god.",
-    "sv": "Forbrukerrapporten i Norge testade två nya maskiner av varje modell. Resultatet gäller dessa modeller, inte hela märket. En begagnad maskin i dag kan vara annorlunda. Brother, Janome och Juki var inte med. Skalan går från dålig till särskilt bra.",
-    "en": "The Norwegian magazine Forbrukerrapporten tested two new machines of each model. The results apply to these models, not the whole brand. A used machine today may be different. Brother, Janome and Juki were not included. The scale runs from poor to exceptionally good.",
-    "de": "Die norwegische Zeitschrift Forbrukerrapporten prüfte zwei neue Maschinen je Modell. Das Ergebnis gilt für diese Modelle, nicht für die ganze Marke. Eine gebrauchte Maschine kann heute anders sein. Brother, Janome und Juki waren nicht dabei. Die Skala reicht von schlecht bis besonders gut."
+    "no": "Forbrukerrapporten i Norge testet to nye symaskiner av hver modell. Resultatet gjelder disse modellene, ikke hele merket. En brukt symaskin i dag kan være annerledes. Brother, Janome og Juki var ikke med. Skalaen går fra dårlig til særdeles god.",
+    "da": "Forbrukerrapporten i Norge testede to nye symaskiner af hver model. Resultatet gælder disse modeller, ikke hele mærket. En brugt symaskine i dag kan være anderledes. Brother, Janome og Juki var ikke med. Skalaen går fra dårlig til særdeles god.",
+    "sv": "Forbrukerrapporten i Norge testade två nya symaskiner av varje modell. Resultatet gäller dessa modeller, inte hela märket. En begagnad symaskin i dag kan vara annorlunda. Brother, Janome och Juki var inte med. Skalan går från dålig till särskilt bra.",
+    "en": "The Norwegian magazine Forbrukerrapporten tested two new sewing machines of each model. The results apply to these models, not the whole brand. A used sewing machine today may be different. Brother, Janome and Juki were not included. The scale runs from poor to exceptionally good.",
+    "de": "Die norwegische Zeitschrift Forbrukerrapporten prüfte zwei neue Nähmaschinen je Modell. Das Ergebnis gilt für diese Modelle, nicht für die ganze Marke. Eine gebrauchte Nähmaschine kann heute anders sein. Brother, Janome und Juki waren nicht dabei. Die Skala reicht von schlecht bis besonders gut."
    },
    "tabell": [
     {
@@ -1741,11 +1741,11 @@
      "merke": "Juki",
      "kol": "senere",
      "tekst": {
-      "no": "Begynte å eksportere industrimaskiner i 1957. Selger fortsatt symaskiner til hjemmet også.",
-      "da": "Begyndte at eksportere industrimaskiner i 1957. Sælger stadig også symaskiner til hjemmet.",
-      "sv": "Började exportera industrimaskiner 1957. Säljer fortfarande även symaskiner för hemmet.",
-      "en": "Began exporting industrial machines in 1957. Still sells home sewing machines too.",
-      "de": "Exportiert seit 1957 Industriemaschinen. Verkauft weiterhin auch Haushaltsnähmaschinen."
+      "no": "Begynte å eksportere industrisymaskiner i 1957. Selger fortsatt symaskiner til hjemmet også.",
+      "da": "Begyndte at eksportere industrisymaskiner i 1957. Sælger stadig også symaskiner til hjemmet.",
+      "sv": "Började exportera industrisymaskiner 1957. Säljer fortfarande även symaskiner för hemmet.",
+      "en": "Began exporting industrial sewing machines in 1957. Still sells home sewing machines too.",
+      "de": "Exportiert seit 1957 Industrienähmaschinen. Verkauft weiterhin auch Haushaltsnähmaschinen."
      },
      "kilder": [
       "juki-investorer"
@@ -1756,11 +1756,11 @@
      "merke": "Necchi",
      "kol": "senere",
      "tekst": {
-      "no": "Fabrikkene i Pavia ble stengt. I dag er det mest maskiner som er satt sammen i andre land.",
-      "da": "Fabrikkerne i Pavia blev lukket. I dag er det mest maskiner, som er samlet i andre lande.",
-      "sv": "Fabrikerna i Pavia stängdes. I dag är det mest maskiner som satts ihop i andra länder.",
-      "en": "The factories in Pavia were closed. Today it is mostly machines assembled in other countries.",
-      "de": "Die Fabriken in Pavia wurden geschlossen. Heute sind es meist Maschinen, die in anderen Ländern montiert werden."
+      "no": "Fabrikkene i Pavia ble stengt. I dag er det mest symaskiner som er satt sammen i andre land.",
+      "da": "Fabrikkerne i Pavia blev lukket. I dag er det mest symaskiner, som er samlet i andre lande.",
+      "sv": "Fabrikerna i Pavia stängdes. I dag är det mest symaskiner som satts ihop i andra länder.",
+      "en": "The factories in Pavia were closed. Today it is mostly sewing machines assembled in other countries.",
+      "de": "Die Fabriken in Pavia wurden geschlossen. Heute sind es meist Nähmaschinen, die in anderen Ländern montiert werden."
      },
      "kilder": [
       "wikipedia-necchi"

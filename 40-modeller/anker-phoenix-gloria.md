@@ -57,17 +57,17 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Firmaet ble grunnlagt av Carl Schmidt i Bielefeld i 1876. Ankermerket kom i 1894 og maskin nummer én million i 1913. Slått sammen med Phoenix 1958–59. Symaskinene tok slutt i 1969 og firmaet gikk konkurs i 1976."
+    hva_kilden_skrev: "Firmaet ble grunnlagt av Carl Schmidt i Bielefeld i 1876. Ankermerket kom i 1894 og symaskin nummer én million i 1913. Slått sammen med Phoenix 1958–59. Symaskinene tok slutt i 1969 og firmaet gikk konkurs i 1976."
 ---
 
 # Anker-Phoenix Gloria
 
-Lett maskin i aluminium, i utgavene Automatic og ZZ.
+Lett symaskin i aluminium, i utgavene Automatic og ZZ.
 
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -98,4 +98,4 @@ Automatic med friarm har ti skiver til mønstersøm. (432)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

@@ -46,7 +46,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Produsentens egen historie. Firmaet Pfaff ble grunnlagt i 1862, passerte én million maskiner i 1910 og lanserte Pfaff 130 i 1932."
+    hva_kilden_skrev: "Produsentens egen historie. Firmaet Pfaff ble grunnlagt i 1862, passerte én million symaskiner i 1910 og lanserte Pfaff 130 i 1932."
   - nr: 2460
     id: "forbrukerrapporten-1972-7"
     tittel: "Forbrukerrapporten 1972, nr. 7"
@@ -62,12 +62,12 @@ sources:
 
 # Pfaff 1221 og 1222
 
-Maskinen som mater stoffet både ovenfra og nedenfra.
+Symaskinen som mater stoffet både ovenfra og nedenfra.
 
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -85,11 +85,11 @@ Matingen ovenfra kan slås av når du ikke trenger den. (209)
 
 Forbrukerrådet testet to nye 1222 i 1972. De fikk beste karakter for å sy rett fram, både før og etter langtidsprøven. Prisen var 2390 kroner. (2460)
 
-Nålen hadde mest kraft av de fem maskinene i testen, 7,5 til 7,7 kp. Det sier noe om hvor godt maskinen syr i tykt og tett stoff. (2460)
+Nålen hadde mest kraft av de fem symaskinene i testen, 7,5 til 7,7 kp. Det sier noe om hvor godt symaskinen syr i tykt og tett stoff. (2460)
 
 I testen sydde den 41 mønstersømmer, og sju av dem var nyttesømmer. Alle mønsterkammene var innebygd. Den kunne også sy sakte, ned til 60 sting i minuttet. (2460)
 
-Knapphullene fikk karakteren god, lavere enn på Elna, Husqvarna og Singer. Maskinen har innebygd nåltræder. Dette er en test fra 1972 av nye maskiner, to av hvert merke. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (2460)
+Knapphullene fikk karakteren god, lavere enn på Elna, Husqvarna og Singer. Symaskinen har innebygd nåltræder. Dette er en test fra 1972 av nye symaskiner, to av hvert merke. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (2460)
 
 
 ## Opplysninger
@@ -112,4 +112,4 @@ Knapphullene fikk karakteren god, lavere enn på Elna, Husqvarna og Singer. Mask
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

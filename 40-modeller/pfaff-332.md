@@ -76,7 +76,7 @@ Bærbar friarmsmaskin i beige aluminium med et bord som kan felles ned.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -85,7 +85,7 @@ Bærbar friarmsmaskin i beige aluminium med et bord som kan felles ned.
 
 Pfaff 332 er friarmsutgaven av Pfaff 230. Den ble laget både med og uten automatisk mønstersøm. (413)
 
-En bevart maskin er laget i Kaiserslautern omkring 1958. (428)
+En bevart symaskin er laget i Kaiserslautern omkring 1958. (428)
 
 
 ## Dette er spesielt
@@ -97,14 +97,14 @@ Et bord på siden felles ned og gjør arbeidsflaten større når du ikke trenger
 
 ## Opplysninger
 
-- **Produsert:** Omtrent 1955–1965. En kjent maskin er fra omtrent 1958. (428, 506)
+- **Produsert:** Omtrent 1955–1965. En kjent symaskin er fra omtrent 1958. (428, 506)
 - **Laget i:** Kaiserslautern, Tyskland (428)
 - **Sting:** Rettsøm og zigzagsøm. 332-260 har også mønstersøm. (126)
 - **Drivverk:** Innebygd motor med reim (428)
 - **Arm:** Friarm (413, 428)
 - **Materiale:** Kropp i aluminium (428)
 - **Nål:** Nålesystemet er ikke bekreftet (mangler kilde)
-- **Spenning:** Sammenlign voltallet på maskinens merkeplate med strømnettet (mangler kilde)
+- **Spenning:** Sammenlign voltallet på symaskinens merkeplate med strømnettet (mangler kilde)
 - **Spole:** Spoletypen er ikke bekreftet (mangler kilde)
 
 ## Beslektede maskiner
@@ -113,4 +113,4 @@ Et bord på siden felles ned og gjør arbeidsflaten større når du ikke trenger
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

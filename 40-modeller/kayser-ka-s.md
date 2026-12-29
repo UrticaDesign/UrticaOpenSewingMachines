@@ -56,7 +56,7 @@ Automatisk mønstersøm med doble skiver.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -83,8 +83,8 @@ Fem doble skiver gir ti ulike mønstre. (135)
 - **Spole:** Spole i løst spolehus (135)
 - **Nål:** 705 (130/705 H) (135, 431)
 - **Slik vender nålen:** Flat side bakover (135)
-- **Spenning:** Sammenlign voltallet på maskinens merkeplate med strømnettet (135)
+- **Spenning:** Sammenlign voltallet på symaskinens merkeplate med strømnettet (135)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

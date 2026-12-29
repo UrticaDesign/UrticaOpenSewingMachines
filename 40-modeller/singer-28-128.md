@@ -34,7 +34,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
-    hva_kilden_skrev: "Svingskyttel som løftes ut med en utløser. Nål 15x1 med flat side mot høyre. Viser tråkking, stramming av rem, remskifter, og hvor maskin og stativ skal ha olje."
+    hva_kilden_skrev: "Svingskyttel som løftes ut med en utløser. Nål 15x1 med flat side mot høyre. Viser tråkking, stramming av rem, remskifter, og hvor symaskin og stativ skal ha olje."
   - nr: 448
     id: "wikipedia-singer-27"
     tittel: "Singer Model 27 and 127"
@@ -66,7 +66,7 @@ Liten utgave av 27 og 127, ofte med håndsveiv og trelokk.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -102,4 +102,4 @@ Et norsk museum har en 128K som var i bruk fra 1913. (449)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

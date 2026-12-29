@@ -54,7 +54,7 @@ Enkel og solid zigzagmaskin fra Italia.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -74,7 +74,7 @@ Den er nesten helt i metall, også innvendig, og er derfor tung. (533)
 - **Produsert:** Fra midten av 1960-årene. En bruksanvisning er fra 1965. (159, 533)
 - **Laget i:** Monza, Italia (533)
 - **Sting:** Rettsøm og zigzagsøm (159)
-- **Drivverk:** Motor bak på maskinen (159)
+- **Drivverk:** Motor bak på symaskinen (159)
 - **Spole:** Rund spole i spolekapsel (159)
 - **Nål:** 15x1 (130/705 H) (159, 533)
 - **Slik vender nålen:** Flat side mot høyre (159)
@@ -83,4 +83,4 @@ Den er nesten helt i metall, også innvendig, og er derfor tung. (533)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

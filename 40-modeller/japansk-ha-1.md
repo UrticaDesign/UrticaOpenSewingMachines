@@ -46,7 +46,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Forklarer at forhandlere fikk sitt eget navn på maskinene. HA-1 har vertikal griper, nål 15x1, lav trykkfotskaft, senkbar transportør og bakoversøm. Motor og kasse ble ofte montert i mottakerlandet."
+    hva_kilden_skrev: "Forklarer at forhandlere fikk sitt eget navn på symaskinene. HA-1 har vertikal griper, nål 15x1, lav trykkfotskaft, senkbar transportør og bakoversøm. Motor og kasse ble ofte montert i mottakerlandet."
   - nr: 710
     id: "takeuchi-export"
     tittel: "Quality Improvement of Japanese Sewing Machine and Export Inspection Law"
@@ -57,7 +57,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "I 1949 ble husholdningsmaskiner og deler standardisert i Japan. Japansk produksjon gikk forbi Singer i antall i 1957. Eksporten var under offentlig kvalitetskontroll til 1974."
+    hva_kilden_skrev: "I 1949 ble husholdningssymaskiner og deler standardisert i Japan. Japansk produksjon gikk forbi Singer i antall i 1957. Eksporten var under offentlig kvalitetskontroll til 1974."
 ---
 
 # Flere merker Japansk HA-1 (klasse 15)
@@ -67,27 +67,27 @@ Ligner en Singer 15, men har et annet navn og flat side av nålen mot høyre.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Japanske fabrikker laget maskinene for forhandlere i mange land, og forhandleren valgte navnet. Derfor kan like maskiner hete Crown, Liberty, Queen eller Victor. (411)
+Japanske fabrikker laget symaskinene for forhandlere i mange land, og forhandleren valgte navnet. Derfor kan like symaskiner hete Crown, Liberty, Queen eller Victor. (411)
 
-Ofte ble bare selve maskinhodet sendt ut av Japan. Motor, kasse og pedal ble satt på i landet der maskinen ble solgt. (411)
+Ofte ble bare selve maskinhodet sendt ut av Japan. Motor, kasse og pedal ble satt på i landet der symaskinen ble solgt. (411)
 
 På slutten av 1950-tallet laget 125 japanske firmaer symaskiner. I 1969 var det 25 igjen, men da sto Japan for over halvparten av salget i USA. (411)
 
-Fra 1949 hadde Japan felles mål for symaskiner og deler. Derfor passet deler fra ulike fabrikker sammen. Maskiner som skulle ut av landet, ble kontrollert av det offentlige til 1974. (710)
+Fra 1949 hadde Japan felles mål for symaskiner og deler. Derfor passet deler fra ulike fabrikker sammen. Symaskiner som skulle ut av landet, ble kontrollert av det offentlige til 1974. (710)
 
 
 ## Dette er spesielt
 
-Den ligner Singer 15, men er ikke helt lik. På en maskin solgt som Piedmont er lampen bygd inn, dekkplaten er hengslet, og ringen rundt griperen løsnes med klips. (411)
+Den ligner Singer 15, men er ikke helt lik. På en symaskin solgt som Piedmont er lampen bygd inn, dekkplaten er hengslet, og ringen rundt griperen løsnes med klips. (411)
 
-Den samme maskinen har en knapp som senker transportøren til to høyder. Detaljene kan være annerledes på din. (411)
+Den samme symaskinen har en knapp som senker transportøren til to høyder. Detaljene kan være annerledes på din. (411)
 
 
 ## Opplysninger
@@ -101,7 +101,7 @@ Den samme maskinen har en knapp som senker transportøren til to høyder. Detalj
 - **Nål:** 15x1, 705 eller HAx1 (112)
 - **Slik vender nålen:** Flat side mot høyre (112)
 - **Trykkfot:** Lavt skaft (411)
-- **Slekt:** Samme konstruksjon som eldre Singer 15, solgt under hundrevis av navn (112). Navnet på maskinen sier derfor lite om hvem som laget den.
+- **Slekt:** Samme konstruksjon som eldre Singer 15, solgt under hundrevis av navn (112). Navnet på symaskinen sier derfor lite om hvem som laget den.
 - **Spenning:** Kan være laget for 100 V eller 110 V. Les av motorskiltet. (mangler kilde)
 
 ## Beslektede maskiner
@@ -110,4 +110,4 @@ Den samme maskinen har en knapp som senker transportøren til to høyder. Detalj
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

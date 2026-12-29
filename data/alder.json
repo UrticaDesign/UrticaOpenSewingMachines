@@ -1,24 +1,24 @@
 {
  "tittel": {
-  "no": "Finn alderen på maskinen",
-  "da": "Find maskinens alder",
-  "sv": "Ta reda på maskinens ålder",
-  "en": "How old is your machine?",
-  "de": "Wie alt ist deine Maschine?"
+  "no": "Finn alderen på symaskinen",
+  "da": "Find symaskinens alder",
+  "sv": "Ta reda på symaskinens ålder",
+  "en": "How old is your sewing machine?",
+  "de": "Wie alt ist deine Nähmaschine?"
  },
  "ingress": {
-  "no": "Serienummeret, navnet og små merker på maskinen kan fortelle omtrent når den ble laget. Svaret blir ofte et tidsrom og ikke ett sikkert år.",
-  "da": "Serienummeret, navnet og små mærker på maskinen kan fortælle, omtrent hvornår den blev lavet. Svaret bliver ofte et tidsrum og ikke ét sikkert år.",
-  "sv": "Serienumret, namnet och små märken på maskinen kan berätta ungefär när den tillverkades. Svaret blir ofta en period och inte ett säkert år.",
-  "en": "The serial number, the name and small marks on the machine can tell you roughly when it was made. The answer is often a period, not one certain year.",
-  "de": "Seriennummer, Name und kleine Zeichen an der Maschine können verraten, wann sie ungefähr gebaut wurde. Oft ergibt sich ein Zeitraum und kein sicheres Jahr."
+  "no": "Serienummeret, navnet og små merker på symaskinen kan fortelle omtrent når den ble laget. Svaret blir ofte et tidsrom og ikke ett sikkert år.",
+  "da": "Serienummeret, navnet og små mærker på symaskinen kan fortælle, omtrent hvornår den blev lavet. Svaret bliver ofte et tidsrum og ikke ét sikkert år.",
+  "sv": "Serienumret, namnet och små märken på symaskinen kan berätta ungefär när den tillverkades. Svaret blir ofta en period och inte ett säkert år.",
+  "en": "The serial number, the name and small marks on the sewing machine can tell you roughly when it was made. The answer is often a period, not one certain year.",
+  "de": "Seriennummer, Name und kleine Zeichen an der Nähmaschine können verraten, wann sie ungefähr gebaut wurde. Oft ergibt sich ein Zeitraum und kein sicheres Jahr."
  },
  "trygghet": {
-  "no": "Trekk ut støpselet før du snur maskinen for å se under den. Den kan være tung, så legg den på et teppe og hold godt fast.",
-  "da": "Træk stikket ud, før du vender maskinen for at se under den. Den kan være tung, så læg den på et tæppe, og hold godt fast.",
-  "sv": "Dra ut kontakten innan du vänder på maskinen för att titta under den. Den kan vara tung, så lägg den på en filt och håll i den ordentligt.",
-  "en": "Unplug the machine before turning it to look underneath. It can be heavy, so lay it on a blanket and keep a firm grip.",
-  "de": "Zieh den Stecker, bevor du die Maschine kippst, um darunter zu schauen. Sie kann schwer sein, also leg sie auf eine Decke und halte sie gut fest."
+  "no": "Trekk ut støpselet før du snur symaskinen for å se under den. Den kan være tung, så legg den på et teppe og hold godt fast.",
+  "da": "Træk stikket ud, før du vender symaskinen for at se under den. Den kan være tung, så læg den på et tæppe, og hold godt fast.",
+  "sv": "Dra ut kontakten innan du vänder på symaskinen för att titta under den. Den kan vara tung, så lägg den på en filt och håll i den ordentligt.",
+  "en": "Unplug the sewing machine before turning it to look underneath. It can be heavy, so lay it on a blanket and keep a firm grip.",
+  "de": "Zieh den Stecker, bevor du die Nähmaschine kippst, um darunter zu schauen. Sie kann schwer sein, also leg sie auf eine Decke und halte sie gut fest."
  },
  "steg": [
   {
@@ -33,11 +33,11 @@
   },
   {
    "tekst": {
-    "no": "Let etter serienummeret på platen du syr på, og under maskinen. Ta et bilde av det.",
-    "da": "Led efter serienummeret på den plade, du syr på, og under maskinen. Tag et billede af det.",
-    "sv": "Leta efter serienumret på plattan du syr på och under maskinen. Ta en bild av det.",
-    "en": "Look for the serial number on the bed you sew on, and underneath the machine. Take a photo of it.",
-    "de": "Suche die Seriennummer auf der Platte, auf der du nähst, und unter der Maschine. Mach ein Foto davon."
+    "no": "Let etter serienummeret på platen du syr på, og under symaskinen. Ta et bilde av det.",
+    "da": "Led efter serienummeret på den plade, du syr på, og under symaskinen. Tag et billede af det.",
+    "sv": "Leta efter serienumret på plattan du syr på och under symaskinen. Ta en bild av det.",
+    "en": "Look for the serial number on the bed you sew on, and underneath the sewing machine. Take a photo of it.",
+    "de": "Suche die Seriennummer auf der Platte, auf der du nähst, und unter der Nähmaschine. Mach ein Foto davon."
    }
   },
   {
@@ -97,11 +97,11 @@
       "de": "Wo die Nummer steht"
      },
      "tekst": {
-      "no": "På de fleste Singer-maskiner fra før 1950-årene står det oppe på platen, foran til høyre. På senere modeller står det på en liten forhøyning under platen, nær kanten.",
-      "da": "På de fleste Singer-maskiner fra før 1950'erne står det oven på pladen, foran til højre. På senere modeller står det på en lille forhøjning under pladen, nær kanten.",
-      "sv": "På de flesta Singer-maskiner från före 1950-talet sitter det ovanpå plattan, längst fram till höger. På senare modeller sitter det på en liten upphöjning under plattan, nära kanten.",
-      "en": "On most Singer machines from before the 1950s it is on top of the bed, at the front right. On later models it is on a small raised pad under the bed, near the edge.",
-      "de": "Bei den meisten Singer-Maschinen aus der Zeit vor den 1950er-Jahren steht sie oben auf der Platte, vorne rechts. Bei späteren Modellen steht sie auf einer kleinen Erhöhung unter der Platte, nahe am Rand."
+      "no": "På de fleste Singer-symaskiner fra før 1950-årene står det oppe på platen, foran til høyre. På senere modeller står det på en liten forhøyning under platen, nær kanten.",
+      "da": "På de fleste Singer-symaskiner fra før 1950'erne står det oven på pladen, foran til højre. På senere modeller står det på en lille forhøjning under pladen, nær kanten.",
+      "sv": "På de flesta Singer-symaskiner från före 1950-talet sitter det ovanpå plattan, längst fram till höger. På senare modeller sitter det på en liten upphöjning under plattan, nära kanten.",
+      "en": "On most Singer sewing machines from before the 1950s it is on top of the bed, at the front right. On later models it is on a small raised pad under the bed, near the edge.",
+      "de": "Bei den meisten Singer-Nähmaschinen aus der Zeit vor den 1950er-Jahren steht sie oben auf der Platte, vorne rechts. Bei späteren Modellen steht sie auf einer kleinen Erhöhung unter der Platte, nahe am Rand."
      },
      "kilder": [
       "ssi-serienumre"
@@ -117,11 +117,11 @@
       "de": "Der Motor hat eine eigene Nummer"
      },
      "tekst": {
-      "no": "Nummeret på en Singer-motor gjelder bare motoren. Bruk nummeret på selve maskinen.",
-      "da": "Nummeret på en Singer-motor gælder kun motoren. Brug nummeret på selve maskinen.",
-      "sv": "Numret på en Singer-motor gäller bara motorn. Använd numret på själva maskinen.",
-      "en": "The number on a Singer motor belongs to the motor only. Use the number on the machine itself.",
-      "de": "Die Nummer auf einem Singer-Motor gilt nur für den Motor. Nimm die Nummer an der Maschine selbst."
+      "no": "Nummeret på en Singer-motor gjelder bare motoren. Bruk nummeret på selve symaskinen.",
+      "da": "Nummeret på en Singer-motor gælder kun motoren. Brug nummeret på selve symaskinen.",
+      "sv": "Numret på en Singer-motor gäller bara motorn. Använd numret på själva symaskinen.",
+      "en": "The number on a Singer motor belongs to the motor only. Use the number on the sewing machine itself.",
+      "de": "Die Nummer auf einem Singer-Motor gilt nur für den Motor. Nimm die Nummer an der Nähmaschine selbst."
      },
      "kilder": [
       "ssi-serienumre"
@@ -137,11 +137,11 @@
       "de": "Das Jahr kann etwas danebenliegen"
      },
      "tekst": {
-      "no": "Datoen i en Singer-liste er dagen da en rekke nummer ble satt av til fabrikken. Maskinen kunne bli laget et år eller mer etterpå. En av listene sier at noen nummer aldri ble brukt.",
-      "da": "Datoen i en Singer-liste er dagen, hvor en række numre blev afsat til fabrikken. Maskinen kunne blive lavet et år eller mere senere. En af listerne siger, at nogle numre aldrig blev brugt.",
-      "sv": "Datumet i en Singer-lista är dagen då en serie nummer avsattes åt fabriken. Maskinen kunde tillverkas ett år eller mer senare. En av listorna säger att vissa nummer aldrig användes.",
-      "en": "The date in a Singer list is the day a run of numbers was set aside for the factory. The machine could be made a year or more later. One of the lists says some numbers were never used.",
-      "de": "Das Datum in einer Singer-Liste ist der Tag, an dem eine Nummernreihe für das Werk reserviert wurde. Die Maschine konnte ein Jahr oder noch später gebaut werden. Eine der Listen sagt, dass manche Nummern nie benutzt wurden."
+      "no": "Datoen i en Singer-liste er dagen da en rekke nummer ble satt av til fabrikken. Symaskinen kunne bli laget et år eller mer etterpå. En av listene sier at noen nummer aldri ble brukt.",
+      "da": "Datoen i en Singer-liste er dagen, hvor en række numre blev afsat til fabrikken. Symaskinen kunne blive lavet et år eller mere senere. En af listerne siger, at nogle numre aldrig blev brugt.",
+      "sv": "Datumet i en Singer-lista är dagen då en serie nummer avsattes åt fabriken. Symaskinen kunde tillverkas ett år eller mer senare. En av listorna säger att vissa nummer aldrig användes.",
+      "en": "The date in a Singer list is the day a run of numbers was set aside for the factory. The sewing machine could be made a year or more later. One of the lists says some numbers were never used.",
+      "de": "Das Datum in einer Singer-Liste ist der Tag, an dem eine Nummernreihe für das Werk reserviert wurde. Die Nähmaschine konnte ein Jahr oder noch später gebaut werden. Eine der Listen sagt, dass manche Nummern nie benutzt wurden."
      },
      "kilder": [
       "ssi-serienumre",
@@ -214,11 +214,11 @@
       "de": "Singer 221 und 222"
      },
      "tekst": {
-      "no": "Nummeret står under maskinen, nær et hjørne: to bokstaver og seks tall. «221» eller «222K» foran på maskinen er modellen, ikke serienummeret. På de aller første, fra 1933, må du ta av bunnplaten for å se det.",
-      "da": "Nummeret står under maskinen, nær et hjørne: to bogstaver og seks tal. »221« eller »222K« foran på maskinen er modellen, ikke serienummeret. På de allerførste, fra 1933, skal du tage bundpladen af for at se det.",
-      "sv": "Numret sitter under maskinen, nära ett hörn: två bokstäver och sex siffror. ”221” eller ”222K” på framsidan är modellen, inte serienumret. På de allra första, från 1933, måste du ta av bottenplattan för att se det.",
+      "no": "Nummeret står under symaskinen, nær et hjørne: to bokstaver og seks tall. «221» eller «222K» foran på symaskinen er modellen, ikke serienummeret. På de aller første, fra 1933, må du ta av bunnplaten for å se det.",
+      "da": "Nummeret står under symaskinen, nær et hjørne: to bogstaver og seks tal. »221« eller »222K« foran på symaskinen er modellen, ikke serienummeret. På de allerførste, fra 1933, skal du tage bundpladen af for at se det.",
+      "sv": "Numret sitter under symaskinen, nära ett hörn: två bokstäver och sex siffror. ”221” eller ”222K” på framsidan är modellen, inte serienumret. På de allra första, från 1933, måste du ta av bottenplattan för att se det.",
       "en": "The number is underneath, near a corner: two letters and six digits. “221” or “222K” on the front is the model, not the serial number. On the very first ones, from 1933, you have to remove the bottom tray to see it.",
-      "de": "Die Nummer steht unten, nahe einer Ecke: zwei Buchstaben und sechs Ziffern. „221“ oder „222K“ vorne an der Maschine ist das Modell, nicht die Seriennummer. Bei den allerersten von 1933 musst du die Bodenwanne abnehmen, um sie zu sehen."
+      "de": "Die Nummer steht unten, nahe einer Ecke: zwei Buchstaben und sechs Ziffern. „221“ oder „222K“ vorne an der Nähmaschine ist das Modell, nicht die Seriennummer. Bei den allerersten von 1933 musst du die Bodenwanne abnehmen, um sie zu sehen."
      },
      "kilder": [
       "featherweight-datering"
@@ -251,18 +251,18 @@
     {
      "id": "pfaff-provd",
      "tittel": {
-      "no": "Vi prøvde Pfaff-listen",
-      "da": "Vi prøvede Pfaff-listen",
-      "sv": "Vi provade Pfaff-listan",
-      "en": "We tested the Pfaff list",
-      "de": "Wir haben die Pfaff-Liste geprüft"
+      "no": "Pfaff-listen er prøvd",
+      "da": "Pfaff-listen er afprøvet",
+      "sv": "Pfafflistan har prövats",
+      "en": "The Pfaff list has been tested",
+      "de": "Die Pfaff-Liste im Test"
      },
      "tekst": {
-      "no": "Vi sammenlignet listen med fire maskiner som et tysk museum har datert. Leser du tallene som årets første nummer, stemmer tre av dem: 1948, 1950 og 1951. Den fjerde er fra 1942 ifølge museet, men listen gir 1941. Regn derfor med at svaret kan bomme med et år.",
-      "da": "Vi sammenlignede listen med fire maskiner, som et tysk museum har dateret. Læser du tallene som årets første nummer, passer tre af dem: 1948, 1950 og 1951. Den fjerde er fra 1942 ifølge museet, men listen giver 1941. Regn derfor med, at svaret kan være et år forkert.",
-      "sv": "Vi jämförde listan med fyra maskiner som ett tyskt museum har daterat. Om du läser talen som årets första nummer stämmer tre av dem: 1948, 1950 och 1951. Den fjärde är från 1942 enligt museet, men listan ger 1941. Räkna därför med att svaret kan slå fel på ett år.",
-      "en": "We compared the list with four machines dated by a German museum. If you read each number as the first of its year, three of them match: 1948, 1950 and 1951. The fourth is from 1942 according to the museum, but the list gives 1941. So expect the answer to be up to a year out.",
-      "de": "Wir haben die Liste mit vier Maschinen verglichen, die ein deutsches Museum datiert hat. Liest man die Zahlen als erste Nummer des Jahres, stimmen drei: 1948, 1950 und 1951. Die vierte ist laut Museum von 1942, die Liste ergibt aber 1941. Rechne also damit, dass die Antwort um ein Jahr danebenliegen kann."
+      "no": "Listen er sammenlignet med fire symaskiner som et tysk museum har datert. Leser du tallene som årets første nummer, stemmer tre av dem: 1948, 1950 og 1951. Den fjerde er fra 1942 ifølge museet, men listen gir 1941. Regn derfor med at svaret kan bomme med et år.",
+      "da": "Listen er sammenlignet med fire symaskiner, som et tysk museum har dateret. Læser du tallene som årets første nummer, passer tre af dem: 1948, 1950 og 1951. Den fjerde er fra 1942 ifølge museet, men listen giver 1941. Regn derfor med, at svaret kan være et år forkert.",
+      "sv": "Listan har jämförts med fyra symaskiner som ett tyskt museum har daterat. Om du läser talen som årets första nummer stämmer tre av dem: 1948, 1950 och 1951. Den fjärde är från 1942 enligt museet, men listan ger 1941. Räkna därför med att svaret kan slå fel på ett år.",
+      "en": "The list has been compared with four sewing machines dated by a German museum. If you read each number as the first of its year, three of them match: 1948, 1950 and 1951. The fourth is from 1942 according to the museum, but the list gives 1941. So expect the answer to be up to a year out.",
+      "de": "Die Liste wurde mit vier Nähmaschinen verglichen, die ein deutsches Museum datiert hat. Liest man die Zahlen als erste Nummer des Jahres, stimmen drei: 1948, 1950 und 1951. Die vierte ist laut Museum von 1942, die Liste ergibt aber 1941. Rechne also damit, dass die Antwort um ein Jahr danebenliegen kann."
      },
      "kilder": [
       "ismacs-pfaff-datoer",
@@ -304,11 +304,11 @@
       "de": "Husqvarna"
      },
      "tekst": {
-      "no": "Vi har ikke funnet noen åpen liste som knytter serienummer til år. Bruk modellen i stedet. En maskin med både friarm og zigzagsøm kan for eksempel ikke være eldre enn 1947.",
-      "da": "Vi har ikke fundet nogen åben liste, der knytter serienummer til år. Brug modellen i stedet. En maskine med både friarm og zigzagsøm kan for eksempel ikke være ældre end 1947.",
-      "sv": "Vi har inte hittat någon öppen lista som kopplar serienummer till år. Använd modellen i stället. En maskin med både friarm och sicksacksöm kan till exempel inte vara äldre än 1947.",
-      "en": "We have not found any open list linking serial numbers to years. Use the model instead. A machine with both a free arm and zigzag, for example, cannot be older than 1947.",
-      "de": "Wir haben keine frei zugängliche Liste gefunden, die Seriennummern mit Jahren verknüpft. Nimm stattdessen das Modell. Eine Maschine mit Freiarm und Zickzackstich kann zum Beispiel nicht älter als 1947 sein."
+      "no": "Ingen åpen liste som knytter serienummer til år, er funnet. Bruk modellen i stedet. En symaskin med både friarm og zigzagsøm kan for eksempel ikke være eldre enn 1947.",
+      "da": "Der er ikke fundet nogen åben liste, der knytter serienumre til år. Brug modellen i stedet. En symaskine med både friarm og zigzagsøm kan for eksempel ikke være ældre end 1947.",
+      "sv": "Ingen öppen lista som kopplar serienummer till år har hittats. Använd modellen i stället. En symaskin med både friarm och sicksacksöm kan till exempel inte vara äldre än 1947.",
+      "en": "No open list linking serial numbers to years has been found. Use the model instead. A sewing machine with both a free arm and zigzag, for example, cannot be older than 1947.",
+      "de": "Eine frei zugängliche Liste, die Seriennummern mit Jahren verbindet, wurde nicht gefunden. Nimm stattdessen das Modell. Eine Nähmaschine mit Freiarm und Zickzackstich kann zum Beispiel nicht älter als 1947 sein."
      },
      "kilder": [
       "ismacs-husqvarna"
@@ -325,11 +325,11 @@
       "de": "Bernina"
      },
      "tekst": {
-      "no": "Vi har ikke funnet noen pålitelig liste over serienummer. På nettet står det at de to første tallene er året, men det bygger på hva noen har hørt om en langt nyere maskin. Bruk årene for modellen i stedet.",
-      "da": "Vi har ikke fundet nogen pålidelig liste over serienumre. På nettet står der, at de to første tal er året, men det bygger på, hvad nogen har hørt om en langt nyere maskine. Brug årene for modellen i stedet.",
-      "sv": "Vi har inte hittat någon tillförlitlig lista över serienummer. På nätet står det att de två första siffrorna är året, men det bygger på vad någon har hört om en mycket nyare maskin. Använd åren för modellen i stället.",
-      "en": "We have not found a reliable list of serial numbers. Online you may read that the first two digits are the year, but that rests on what someone was told about a much newer machine. Use the years for the model instead.",
-      "de": "Wir haben keine verlässliche Liste der Seriennummern gefunden. Im Netz heißt es, die ersten zwei Ziffern seien das Jahr, aber das beruht auf Hörensagen zu einer viel neueren Maschine. Nimm stattdessen die Baujahre des Modells."
+      "no": "Ingen pålitelig liste over serienummer er funnet. På nettet står det at de to første tallene er året, men det bygger på hva noen har hørt om en langt nyere symaskin. Bruk årene for modellen i stedet.",
+      "da": "Der er ikke fundet nogen pålidelig liste over serienumre. På nettet står der, at de to første tal er året, men det bygger på, hvad nogen har hørt om en langt nyere symaskine. Brug årene for modellen i stedet.",
+      "sv": "Ingen tillförlitlig lista över serienummer har hittats. På nätet står det att de två första siffrorna är året, men det bygger på vad någon har hört om en mycket nyare symaskin. Använd åren för modellen i stället.",
+      "en": "No reliable list of serial numbers has been found. Online you may read that the first two digits are the year, but that rests on what someone was told about a much newer sewing machine. Use the years for the model instead.",
+      "de": "Eine verlässliche Liste der Seriennummern wurde nicht gefunden. Im Netz heißt es, die ersten zwei Ziffern seien das Jahr, aber das beruht auf Hörensagen zu einer viel neueren Nähmaschine. Nimm stattdessen die Baujahre des Modells."
      },
      "kilder": [
       "quiltingboard-bernina-aar"
@@ -346,11 +346,11 @@
       "de": "Japanische Nähmaschinen"
      },
      "tekst": {
-      "no": "Navnet foran er ofte butikkens eget og sier lite om alderen. Under maskinen kan det stå en kode som JA eller JC med et tall. Samlere bruker den for å finne produsenten, men de er usikre, og vi har ikke funnet noe som knytter kodene til et år.",
-      "da": "Navnet foran er ofte butikkens eget og siger ikke meget om alderen. Under maskinen kan der stå en kode som JA eller JC med et tal. Samlere bruger den til at finde producenten, men de er usikre, og vi har ikke fundet noget, der knytter koderne til et år.",
-      "sv": "Namnet på framsidan är ofta butikens eget och säger inte mycket om åldern. Under maskinen kan det stå en kod som JA eller JC med en siffra. Samlare använder den för att hitta tillverkaren, men de är osäkra, och vi har inte hittat något som kopplar koderna till ett år.",
-      "en": "The name on the front is often the shop's own and says little about age. Underneath there may be a code such as JA or JC with a number. Collectors use it to find the maker, but they are unsure, and we have found nothing linking the codes to a year.",
-      "de": "Der Name vorne ist oft der eigene Name des Geschäfts und sagt wenig über das Alter. Unter der Maschine kann ein Code wie JA oder JC mit einer Zahl stehen. Sammler suchen damit den Hersteller, sind aber unsicher, und wir haben nichts gefunden, das die Codes mit einem Jahr verknüpft."
+      "no": "Navnet foran er ofte butikkens eget og sier lite om alderen. Under symaskinen kan det stå en kode som JA eller JC med et tall. Samlere bruker den for å finne produsenten, men de er usikre, og ingenting er funnet som knytter kodene til et år.",
+      "da": "Navnet foran er ofte butikkens eget og siger ikke meget om alderen. Under symaskinen kan der stå en kode som JA eller JC med et tal. Samlere bruger den til at finde producenten, men de er usikre, og der er ikke fundet noget, der knytter koderne til et år.",
+      "sv": "Namnet på framsidan är ofta butikens eget och säger inte mycket om åldern. Under symaskinen kan det stå en kod som JA eller JC med en siffra. Samlare använder den för att hitta tillverkaren, men de är osäkra, och inget har hittats som kopplar koderna till ett år.",
+      "en": "The name on the front is often the shop's own and says little about age. Underneath there may be a code such as JA or JC with a number. Collectors use it to find the maker, but they are unsure, and nothing has been found that links the codes to a year.",
+      "de": "Der Name vorne ist oft der eigene Name des Geschäfts und sagt wenig über das Alter. Unter der Nähmaschine kann ein Code wie JA oder JC mit einer Zahl stehen. Sammler nutzen ihn, um den Hersteller zu finden, sind aber unsicher, und nichts verbindet die Codes nachweislich mit einem Jahr."
      },
      "kilder": [
       "needlebar-badged",
@@ -367,11 +367,11 @@
       "de": "Jones"
      },
      "tekst": {
-      "no": "For Jones Family CS finnes en liste med serienummer og dekor. Den er laget av en samler, årene er omtrentlige, og siden sier selv at den ikke er ferdig. Maskiner med navnet «Queen Alexandra» er fra omtrent 1901 til 1925.",
-      "da": "For Jones Family CS findes en liste med serienumre og dekor. Den er lavet af en samler, årene er omtrentlige, og siden siger selv, at den ikke er færdig. Maskiner med navnet »Queen Alexandra« er fra omtrent 1901 til 1925.",
-      "sv": "För Jones Family CS finns en lista med serienummer och dekor. Den är gjord av en samlare, åren är ungefärliga och sidan säger själv att den inte är färdig. Maskiner med namnet ”Queen Alexandra” är från ungefär 1901 till 1925.",
-      "en": "For the Jones Family CS there is a list of serial numbers and decals. It was made by a collector, the years are approximate, and the page itself says it is not complete. Machines named “Queen Alexandra” are from about 1901 to 1925.",
-      "de": "Für die Jones Family CS gibt es eine Liste mit Seriennummern und Dekoren. Sie stammt aus Sammlerhand, die Jahre sind ungefähr, und die Seite nennt sich selbst unvollständig. Maschinen mit dem Namen „Queen Alexandra“ stammen etwa aus den Jahren 1901 bis 1925."
+      "no": "For Jones Family CS finnes en liste med serienummer og dekor. Den er laget av en samler, årene er omtrentlige, og siden sier selv at den ikke er ferdig. Symaskiner med navnet «Queen Alexandra» er fra omtrent 1901 til 1925.",
+      "da": "For Jones Family CS findes en liste med serienumre og dekor. Den er lavet af en samler, årene er omtrentlige, og siden siger selv, at den ikke er færdig. Symaskiner med navnet »Queen Alexandra« er fra omtrent 1901 til 1925.",
+      "sv": "För Jones Family CS finns en lista med serienummer och dekor. Den är gjord av en samlare, åren är ungefärliga och sidan säger själv att den inte är färdig. Symaskiner med namnet ”Queen Alexandra” är från ungefär 1901 till 1925.",
+      "en": "For the Jones Family CS there is a list of serial numbers and decals. It was made by a collector, the years are approximate, and the page itself says it is not complete. Sewing machines named “Queen Alexandra” are from about 1901 to 1925.",
+      "de": "Für die Jones Family CS gibt es eine Liste mit Seriennummern und Dekoren. Sie stammt aus Sammlerhand, die Jahre sind ungefähr, und die Seite nennt sich selbst unvollständig. Nähmaschinen mit dem Namen „Queen Alexandra“ stammen etwa aus den Jahren 1901 bis 1925."
      },
      "kilder": [
       "fiddlebase-jones-cs"
@@ -389,11 +389,11 @@
       "de": "Frister & Rossmann"
      },
      "tekst": {
-      "no": "En samlerside har en liste fra 1864 til 1946, men mange av årene er anslag. På maskiner solgt i Storbritannia kan skiltet hjelpe: Selgeren flyttet flere ganger, så adressen peker mot et tidsrom.",
-      "da": "En samlerside har en liste fra 1864 til 1946, men mange af årene er skøn. På maskiner solgt i Storbritannien kan skiltet hjælpe: Sælgeren flyttede flere gange, så adressen peger mod et tidsrum.",
-      "sv": "En samlarsida har en lista från 1864 till 1946, men många av åren är uppskattningar. På maskiner som såldes i Storbritannien kan skylten hjälpa: Säljaren flyttade flera gånger, så adressen pekar mot en period.",
-      "en": "A collector's site has a list from 1864 to 1946, but many of the years are estimates. On machines sold in Britain the badge can help: the agent and the address changed several times, so the address points to a period.",
-      "de": "Eine Sammlerseite hat eine Liste von 1864 bis 1946, viele Jahre sind aber geschätzt. Bei in Großbritannien verkauften Maschinen kann das Schild helfen: Vertreter und Adresse wechselten mehrmals, daher weist die Adresse auf einen Zeitraum hin."
+      "no": "En samlerside har en liste fra 1864 til 1946, men mange av årene er anslag. På symaskiner solgt i Storbritannia kan skiltet hjelpe: Selgeren flyttet flere ganger, så adressen peker mot et tidsrom.",
+      "da": "En samlerside har en liste fra 1864 til 1946, men mange af årene er skøn. På symaskiner solgt i Storbritannien kan skiltet hjælpe: Sælgeren flyttede flere gange, så adressen peger mod et tidsrum.",
+      "sv": "En samlarsida har en lista från 1864 till 1946, men många av åren är uppskattningar. På symaskiner som såldes i Storbritannien kan skylten hjälpa: Säljaren flyttade flera gånger, så adressen pekar mot en period.",
+      "en": "A collector's site has a list from 1864 to 1946, but many of the years are estimates. On sewing machines sold in Britain the badge can help: the agent and the address changed several times, so the address points to a period.",
+      "de": "Eine Sammlerseite hat eine Liste von 1864 bis 1946, viele Jahre sind aber geschätzt. Bei in Großbritannien verkauften Nähmaschinen kann das Schild helfen: Vertreter und Adresse wechselten mehrmals, daher weist die Adresse auf einen Zeitraum hin."
      },
      "kilder": [
       "fiddlebase-frister-datering"
@@ -423,11 +423,11 @@
       "de": "D.R.P. und D.R.G.M."
      },
      "tekst": {
-      "no": "Disse tyske merkene gjelder beskyttelse av en oppfinnelse eller en utforming. D.R.P. ble brukt fra 1877 til 1945 og D.R.G.M. fra 1891 til 1944. Nummeret viser når noe ble registrert. Maskinen kan være laget mer enn ti år etterpå.",
-      "da": "Disse tyske mærker gælder beskyttelse af en opfindelse eller en udformning. D.R.P. blev brugt fra 1877 til 1945 og D.R.G.M. fra 1891 til 1944. Nummeret viser, hvornår noget blev registreret. Maskinen kan være lavet mere end ti år senere.",
-      "sv": "De här tyska märkena gäller skydd av en uppfinning eller en utformning. D.R.P. användes från 1877 till 1945 och D.R.G.M. från 1891 till 1944. Numret visar när något registrerades. Maskinen kan vara tillverkad mer än tio år senare.",
-      "en": "These German marks refer to protection of an invention or a design. D.R.P. was used from 1877 to 1945 and D.R.G.M. from 1891 to 1944. The number shows when something was registered. The machine may have been made more than ten years later.",
-      "de": "Diese deutschen Zeichen stehen für den Schutz einer Erfindung oder Gestaltung. D.R.P. wurde von 1877 bis 1945 verwendet, D.R.G.M. von 1891 bis 1944. Die Nummer zeigt, wann etwas eingetragen wurde. Die Maschine kann mehr als zehn Jahre später gebaut worden sein."
+      "no": "Disse tyske merkene gjelder beskyttelse av en oppfinnelse eller en utforming. D.R.P. ble brukt fra 1877 til 1945 og D.R.G.M. fra 1891 til 1944. Nummeret viser når noe ble registrert. Symaskinen kan være laget mer enn ti år etterpå.",
+      "da": "Disse tyske mærker gælder beskyttelse af en opfindelse eller en udformning. D.R.P. blev brugt fra 1877 til 1945 og D.R.G.M. fra 1891 til 1944. Nummeret viser, hvornår noget blev registreret. Symaskinen kan være lavet mere end ti år senere.",
+      "sv": "De här tyska märkena gäller skydd av en uppfinning eller en utformning. D.R.P. användes från 1877 till 1945 och D.R.G.M. från 1891 till 1944. Numret visar när något registrerades. Symaskinen kan vara tillverkad mer än tio år senare.",
+      "en": "These German marks refer to protection of an invention or a design. D.R.P. was used from 1877 to 1945 and D.R.G.M. from 1891 to 1944. The number shows when something was registered. The sewing machine may have been made more than ten years later.",
+      "de": "Diese deutschen Zeichen stehen für den Schutz einer Erfindung oder Gestaltung. D.R.P. wurde von 1877 bis 1945 verwendet, D.R.G.M. von 1891 bis 1944. Die Nummer zeigt, wann etwas eingetragen wurde. Die Nähmaschine kann mehr als zehn Jahre später gebaut worden sein."
      },
      "kilder": [
       "porcelainmarks-drp"
@@ -444,11 +444,11 @@
       "de": "„Made in Occupied Japan“"
      },
      "tekst": {
-      "no": "Merket peker mot årene like etter krigen. Det er uenighet om grensene. Én sier at merkingen var påbudt fra februar 1947 til desember 1949. En annen sier 1946 og 1947, og at noen fabrikker brukte den til omtrent 1955.",
-      "da": "Mærket peger mod årene lige efter krigen. Der er uenighed om grænserne. Én siger, at mærkningen var påbudt fra februar 1947 til december 1949. En anden siger 1946 og 1947, og at nogle fabrikker brugte den til omkring 1955.",
-      "sv": "Märket pekar mot åren strax efter kriget. Det råder oenighet om gränserna. En säger att märkningen var obligatorisk från februari 1947 till december 1949. En annan säger 1946 och 1947, och att vissa fabriker använde den till omkring 1955.",
-      "en": "The mark points to the years just after the war. Accounts differ on the limits. One says the marking was required from February 1947 to December 1949. Another says 1946 and 1947, and that some factories used it until about 1955.",
-      "de": "Die Aufschrift deutet auf die Jahre kurz nach dem Krieg. Über die Grenzen gehen die Angaben auseinander. Eine sagt, die Kennzeichnung sei von Februar 1947 bis Dezember 1949 Pflicht gewesen. Eine andere nennt 1946 und 1947 und sagt, manche Fabriken hätten sie bis etwa 1955 verwendet."
+      "no": "Merket peker mot årene like etter andre verdenskrig. Det er uenighet om grensene. Én sier at merkingen var påbudt fra februar 1947 til desember 1949. En annen sier 1946 og 1947, og at noen fabrikker brukte den til omtrent 1955.",
+      "da": "Mærket peger mod årene lige efter anden verdenskrig. Der er uenighed om grænserne. Én siger, at mærkningen var påbudt fra februar 1947 til december 1949. En anden siger 1946 og 1947, og at nogle fabrikker brugte den til omkring 1955.",
+      "sv": "Märket pekar mot åren strax efter andra världskriget. Det råder oenighet om gränserna. En säger att märkningen var obligatorisk från februari 1947 till december 1949. En annan säger 1946 och 1947, och att vissa fabriker använde den till omkring 1955.",
+      "en": "The mark points to the years just after the Second World War. Accounts differ on the limits. One says the marking was required from February 1947 to December 1949. Another says 1946 and 1947, and that some factories used it until about 1955.",
+      "de": "Die Aufschrift deutet auf die Jahre kurz nach dem Zweiten Weltkrieg. Über die Grenzen gehen die Angaben auseinander. Eine sagt, die Kennzeichnung sei von Februar 1947 bis Dezember 1949 Pflicht gewesen. Eine andere nennt 1946 und 1947 und sagt, manche Fabriken hätten sie bis etwa 1955 verwendet."
      },
      "kilder": [
       "sliderule-occupied-japan",
@@ -465,11 +465,11 @@
       "de": "Singers Jubiläumsplakette"
      },
      "tekst": {
-      "no": "Singer satte et eget merke på maskiner til hundreårsjubileet i 1951. Salget økte, og eldre maskiner ble hentet fram. Noen fra 1947 har også merket, så det beviser ikke året alene.",
-      "da": "Singer satte et særligt mærke på maskiner til hundredårsjubilæet i 1951. Salget steg, og ældre maskiner blev hentet frem. Nogle fra 1947 har også mærket, så det beviser ikke året alene.",
-      "sv": "Singer satte ett särskilt märke på maskiner till hundraårsjubileet 1951. Försäljningen ökade och äldre maskiner togs fram. Några från 1947 har också märket, så det bevisar inte året på egen hand.",
-      "en": "Singer put a special badge on machines for its centennial in 1951. Sales rose and older machines were brought out. A few from 1947 also have the badge, so it does not prove the year on its own.",
-      "de": "Singer brachte zum hundertjährigen Jubiläum 1951 eine besondere Plakette an Maschinen an. Der Absatz stieg, und ältere Maschinen wurden hervorgeholt. Auch einige von 1947 tragen sie, sie beweist das Jahr also nicht allein."
+      "no": "Singer satte et eget merke på symaskiner til hundreårsjubileet i 1951. Salget økte, og eldre symaskiner ble hentet fram. Noen fra 1947 har også merket, så det beviser ikke året alene.",
+      "da": "Singer satte et særligt mærke på symaskiner til hundredårsjubilæet i 1951. Salget steg, og ældre symaskiner blev hentet frem. Nogle fra 1947 har også mærket, så det beviser ikke året alene.",
+      "sv": "Singer satte ett särskilt märke på symaskiner till hundraårsjubileet 1951. Försäljningen ökade och äldre symaskiner togs fram. Några från 1947 har också märket, så det bevisar inte året på egen hand.",
+      "en": "Singer put a special badge on sewing machines for its centennial in 1951. Sales rose and older sewing machines were brought out. A few from 1947 also have the badge, so it does not prove the year on its own.",
+      "de": "Singer brachte zum hundertjährigen Jubiläum 1951 eine besondere Plakette an Nähmaschinen an. Der Absatz stieg, und ältere Nähmaschinen wurden hervorgeholt. Auch einige von 1947 tragen sie, sie beweist das Jahr also nicht allein."
      },
      "kilder": [
       "ismacs-singer-jubileum"
@@ -485,11 +485,11 @@
       "de": "Quittung und Papiere"
      },
      "tekst": {
-      "no": "En kvittering viser når maskinen ble solgt, ikke når den ble laget. Et museum har en Pfaff 30 fra 1948 med kvittering fra 1949. Ta vare på papirene, for de kan også fortelle hvem som kjøpte den og hva den kostet.",
-      "da": "En kvittering viser, hvornår maskinen blev solgt, ikke hvornår den blev lavet. Et museum har en Pfaff 30 fra 1948 med kvittering fra 1949. Gem papirerne, for de kan også fortælle, hvem der købte den, og hvad den kostede.",
-      "sv": "Ett kvitto visar när maskinen såldes, inte när den tillverkades. Ett museum har en Pfaff 30 från 1948 med kvitto från 1949. Spara papperen, för de kan också berätta vem som köpte den och vad den kostade.",
-      "en": "A receipt shows when the machine was sold, not when it was made. One museum has a Pfaff 30 from 1948 with a receipt from 1949. Keep the papers, because they may also tell you who bought it and what it cost.",
-      "de": "Eine Quittung zeigt, wann die Maschine verkauft wurde, nicht wann sie gebaut wurde. Ein Museum besitzt eine Pfaff 30 von 1948 mit einer Quittung von 1949. Bewahre die Papiere auf, denn sie können auch verraten, wer sie gekauft hat und was sie gekostet hat."
+      "no": "En kvittering viser når symaskinen ble solgt, ikke når den ble laget. Et museum har en Pfaff 30 fra 1948 med kvittering fra 1949. Ta vare på papirene, for de kan også fortelle hvem som kjøpte den og hva den kostet.",
+      "da": "En kvittering viser, hvornår symaskinen blev solgt, ikke hvornår den blev lavet. Et museum har en Pfaff 30 fra 1948 med kvittering fra 1949. Gem papirerne, for de kan også fortælle, hvem der købte den, og hvad den kostede.",
+      "sv": "Ett kvitto visar när symaskinen såldes, inte när den tillverkades. Ett museum har en Pfaff 30 från 1948 med kvitto från 1949. Spara papperen, för de kan också berätta vem som köpte den och vad den kostade.",
+      "en": "A receipt shows when the sewing machine was sold, not when it was made. One museum has a Pfaff 30 from 1948 with a receipt from 1949. Keep the papers, because they may also tell you who bought it and what it cost.",
+      "de": "Eine Quittung zeigt, wann die Nähmaschine verkauft wurde, nicht wann sie gebaut wurde. Ein Museum besitzt eine Pfaff 30 von 1948 mit einer Quittung von 1949. Bewahre die Papiere auf, denn sie können auch verraten, wer sie gekauft hat und was sie gekostet hat."
      },
      "kilder": [
       "museum-pfaff-30-1948"
@@ -506,9 +506,9 @@
   "de": "Kein Jahr gefunden?"
  },
  "videre_tekst": {
-  "no": "Spør i en gruppe for gamle symaskiner, eller se om et museum har en lik maskin. Legger du ut et bilde, så dekk til navn og adresse på papirene.",
-  "da": "Spørg i en gruppe for gamle symaskiner, eller se, om et museum har en tilsvarende maskine. Lægger du et billede ud, så dæk navn og adresse på papirerne til.",
-  "sv": "Fråga i en grupp för gamla symaskiner eller se om ett museum har en likadan maskin. Om du lägger ut en bild, täck över namn och adress på papperen.",
+  "no": "Spør i en gruppe for gamle symaskiner, eller se om et museum har en lik symaskin. Legger du ut et bilde, så dekk til navn og adresse på papirene.",
+  "da": "Spørg i en gruppe for gamle symaskiner, eller se, om et museum har en tilsvarende symaskine. Lægger du et billede ud, så dæk navn og adresse på papirerne til.",
+  "sv": "Fråga i en grupp för gamla symaskiner eller se om ett museum har en likadan symaskin. Om du lägger ut en bild, täck över namn och adress på papperen.",
   "en": "Ask in a group for old sewing machines, or see whether a museum has a similar one. If you post a photo, cover any names and addresses on the papers.",
   "de": "Frag in einer Gruppe für alte Nähmaschinen oder schau, ob ein Museum eine ähnliche hat. Wenn du ein Foto veröffentlichst, verdecke Namen und Adressen auf den Papieren."
  }
