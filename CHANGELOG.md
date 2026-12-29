@@ -1,5 +1,12 @@
 # Endringslogg
 
+## 0.34.0 – 2026-12-29
+
+- Ny artikkel om Husqvarna, med oppsummering og figur.
+- Ny side om Husqvarna Zig-Zag fra 1947, med artikkel.
+- Artikkel om Husqvarna 12 CB-N.
+- Steder har dagens navn først, og navnet fra kilden i parentes.
+
 ## 0.33.0 – 2026-12-29
 
 - Omtalte symaskinmodeller er lenker til siden sin i artiklene og på historie-, tema- og merkesidene.

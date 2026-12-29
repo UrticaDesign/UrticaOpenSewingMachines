@@ -95,12 +95,51 @@ Svart eller grønn rettsømsmaskin, en av de mest utbredte fra Husqvarna.
 
 ## Historien
 
-Klasse 12 CB-N ble laget fra 1934 til 1955, i over en million eksemplarer. Den var også den første fra Husqvarna med elektrisk motor. (503)
+Klasse 12 CB-N ble laget fra 1934 til 1955, i over en million eksemplarer. Den regnes ofte som den første fra Husqvarna med elektrisk motor. (503)
 
 
 ## Dette er spesielt
 
 Den finnes i svart, i mørkegrønn hammerlakk og i blank grønn. Fargen kan hjelpe deg å anslå alderen. (503)
+
+
+## Symaskinen mellom tråkke og strøm
+
+Hva var den første elektriske symaskinen fra Husqvarna?
+
+Det vanlige svaret er Husqvarna 12 CB-N, som kom i 1934. Men den kunne også kjøpes uten motor. Den som ville, kunne fortsatt sy med føttene. (511, 503, 520)
+
+Tekniska museet i Stockholm har to symaskiner som viser hvor forskjellig den kunne stå i et hjem. Den ene er svart, fra 1939–1941, og står i et skap av lyst tre. Skapet er laget for både tråkke og strøm. Museet viser til en bruksanvisning for CB-N, så den er trolig av denne modellen. Den andre er grønn, fra 1940–1948, og er merket klasse 12. Den har motoren på utsiden og ligger i en hvit koffert av papp. Den ble brukt i Luleå, langt nord i Sverige. (4449, 4448)
+
+Hvorfor laget fabrikken begge deler? Kanskje fordi strømmen ikke hadde nådd alle. I 1938 hadde omtrent 65 prosent av hjemmene på landsbygda i Sverige fått strøm. Omtrent ett av tre hjem der måtte altså klare seg uten. For dem var en symaskin med tråkke ikke gammeldags. Det var den de kunne bruke. Og kom strømmen senere, kunne en motor settes på. Slik gikk det trolig med en 12 CB-N som en svensk blogger kjøpte for én krone. Hjulet med eiker tyder på at den først ble tråkket, og motoren er av et annet merke, Sytrix. (3597, 520)
+
+Under lakken var mye kjent fra før. 12 CB-N tok over etter Husqvarna CB, som hadde vært i produksjon siden 1903. CB står for «Central Bobbin», en rund spole til undertråden. Den gamle Husqvarna Freja hadde i stedet en lang spole i en skyttel. 12 CB-N beholdt den runde spolen, og den syr bare rettsøm. Formen ble derimot strammere. I 1930-årene skulle ting være enkle og praktiske, og den rike pynten fra eldre symaskiner forsvant. (503, 3588, 440, 511)
+
+Men var den virkelig den første med motor? Her motsier opplysningene hverandre. Allerede i 1928, seks år før 12 CB-N, reklamerte Husqvarna for «de nye, moderne elektriske modellene». Annonsen sier ikke hvilke modeller det var. Kanskje var det eldre symaskiner som hadde fått motor. Da kan 12 CB-N ha vært den første som ble laget med tanke på motor fra starten. Det er en gjetning. Hva modellene fra 1928 het, er ikke funnet. (309)
+
+Det ble laget over en million av den, skriver en dansk samler. Er tallet riktig, må det i snitt ha blitt laget omtrent 45 000 i året. Like før andre verdenskrig laget fabrikken 40 000 symaskiner i året, alle modeller regnet med. I 1946 var tallet 73 000, og i 1951 passerte det 100 000. De fleste 12 CB-N er derfor trolig laget etter 1939. De som arbeidet i fabrikken, var nesten bare menn, ifølge en svensk forsker. (503, 511, 744)
+
+Samtidig kom det symaskiner som kunne mer. I 1947 kom Husqvarna Zig-Zag, ifølge firmaet selv den første med friarm og zigzagsøm, og i 1955 kom Husqvarna Automatic 21, som også kunne sy mønstre. Likevel kunne kundene i 1954 og 1955 fortsatt velge mellom tråkke og strøm, og mellom rettsøm og zigzagsøm. Den enkle symaskinen hadde ennå en plass. (508, 503, 744)
+
+Når det tok slutt, er ikke sikkert. Noen oppgir 1955. En annen opplysning er at den ble laget til 1958, og at rettighetene da ble solgt til Egypt. I Egypt ble det laget en grønn symaskin som het Nefertiti, trolig fra omkring 1958 til 1971. Den hadde en Husqvarna som forbilde, ifølge en artikkel fra museet M+ i Hongkong, men hvilken modell er ikke oppgitt. Den kunne drives med hånd, fot eller motor. Om Nefertiti og 12 CB-N henger sammen, er ikke avklart. (503, 519, 511, 4400)
+
+### Slik kjenner du den igjen
+
+- Den kan være svart, mørkegrønn med hamret lakk eller blank grønn. (503)
+
+- Motoren sitter utenpå. Den kan også mangle, eller være av et annet merke. (4448, 520)
+
+- Et hjul med eiker kan tyde på at symaskinen først ble tråkket. (520)
+
+- Den syr bare rettsøm og har rund spole. (440)
+
+Hvilken nål den skal ha, er ikke bekreftet. Se i bruksanvisningen før du kjøper nåler. Har symaskinen gammel motor og ledning, bør en fagperson se på dem før den kobles til strøm.
+
+### Kort oppsummert
+
+Hva var den første elektriske symaskinen fra Husqvarna? Husqvarna 12 CB-N fra 1934 regnes ofte som den første. Men en annonse viser at firmaet solgte elektriske modeller allerede i 1928. Hva de het, er ikke funnet. (511, 503, 309)
+
+12 CB-N tok over etter Husqvarna CB fra 1903. Den kunne kjøpes med eller uten motor, og passet derfor både i hjem som hadde fått strøm, og i hjem som fortsatt ventet. Den sydde bare rettsøm, og det skal være laget over en million av den. Produksjonen tok slutt i 1955 eller 1958. Før det hadde Husqvarna fått symaskiner som sydde zigzag og mønstre, blant dem Husqvarna Automatic 21 fra 1955. (503, 3588, 520, 440, 511)
 
 
 ## Opplysninger
