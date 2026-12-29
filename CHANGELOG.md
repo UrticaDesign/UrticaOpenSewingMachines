@@ -1,5 +1,11 @@
 # Endringslogg
 
+## 0.26.1 – 2026-12-29
+
+- «Lenken virker ikke» er en egen knapp som setter kilden på vent. Den avviser ikke lenger kilden.
+- Kvitteringen viser om avgjørelsen er lagret.
+- Avgjørelser som ikke er sendt ennå, går ikke tapt når siden får ny versjon, og siste avgjørelse samme dag gjelder.
+
 ## 0.26.0 – 2026-12-28
 
 - Ny side: Bernina og Steckborn.

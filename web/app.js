@@ -66,7 +66,7 @@
         snap.docs.forEach(function (d) { Object.assign(ny, godeAvgj([d.data()])); });
         if (lager === "venter") {
           // Første svar: det som ble sjekket før felles lagring fantes, sendes inn hvis databasen ikke har en like ny avgjørelse.
-          Object.keys(ko).forEach(function (i) { if (ny[i] && ny[i].dato >= ko[i].dato) delete ko[i]; });
+          Object.keys(ko).forEach(function (i) { if (ny[i] && !nyere(ko[i], ny[i])) delete ko[i]; });
           lager = "paa";
         }
         Object.keys(ko).forEach(function (i) { ny[i] = ko[i]; });
@@ -77,20 +77,28 @@
       }, lagerAv);
     }, lagerAv);
   }
+  // Samme dag kan ha flere avgjørelser om én kilde. Da avgjør klokkeslettet.
+  function nyere(a, b) { return a.dato !== b.dato ? a.dato > b.dato : (a.tid || 0) > (b.tid || 0); }
   function sortert(x) { var r = {}; Object.keys(x).sort().forEach(function (i) { r[i] = x[i]; }); return r; }
   function lagerAv() { if (lager === "av") return; lager = "av"; lagre(); tegn(document.activeElement && document.activeElement.id); }
   function sendKo() {
     var i = Object.keys(ko)[0];
     if (sender || lager !== "paa" || !i) return;
-    var a = ko[i]; sender = true;
+    var a = ko[i], ferdig = false; sender = true;
+    // Kommer det ikke noe svar, regnes det som en feil, så køen ikke stopper uten at det synes.
+    var frist = setTimeout(feil, 20000);
+    function feil() {
+      if (ferdig) return; ferdig = true; clearTimeout(frist);
+      sender = false; feilet = true; lagre(); visLager(); setTimeout(sendKo, 10000);
+    }
     samling.doc(i).set(a).then(function () {
+      if (ferdig) return; ferdig = true; clearTimeout(frist);
       sender = false; feilet = false; if (ko[i] === a) delete ko[i];
       lagre(); visLager(); sendKo();
-    }, function () {
-      sender = false; feilet = true; lagre(); visLager(); setTimeout(sendKo, 10000);
-    });
+    }, feil);
   }
   function avgjoer(a) {
+    a.tid = Date.now();
     S.avgj[a.id] = a; S.avgj = sortert(S.avgj);
     if (lager !== "av") ko[a.id] = a;
     lagre(); sendKo();
@@ -99,7 +107,7 @@
     var n = Object.keys(ko).length;
     return lager === "av" ? t("lager_av") : feilet ? t("lager_feil", { n: n }) : lager === "venter" ? t("lager_venter") : n ? t("lager_sender", { n: n }) : t("lager_ok");
   }
-  function visLager() { var e = document.getElementById("lager"); if (e) e.textContent = lagerTekst(); }
+  function visLager() { ["lager", "sist-lager"].forEach(function (i) { var e = document.getElementById(i); if (e) e.textContent = lagerTekst(); }); }
   function lagerlinje() { return h("p", { id: "lager", role: "status", class: "nivaa" }, lagerTekst()); }
 
   // ---------- små hjelpere ----------
@@ -757,12 +765,13 @@
       var sj = {}; KRYSS.forEach(function (x) { sj[x] = !!(a.sjekket && a.sjekket[x] === true); });
       if (a.status === "approved" && !KRYSS.every(function (x) { return sj[x]; }) || a.status === "rejected" && !(a.grunn || "").trim()) throw new Error("post");
       r[a.id] = { id: a.id, status: a.status, navn: a.navn, dato: a.dato, grunn: a.grunn || "", sjekket: sj };
+      if (typeof a.tid === "number" && isFinite(a.tid)) r[a.id].tid = a.tid;
     });
     return r;
   }
   // Kvittering der kilden sto, så det synes at trykket virket.
   function kvittering(k) {
-    return h("div", { class: "kvittering", id: "sist", tabindex: "-1" }, h("p", {}, "(" + k.nr + ") " + t({ approved: "kv_ok", on_hold: "kv_vent" }[tydelig(k)] || "kv_nei")), angreknapp(k));
+    return h("div", { class: "kvittering", id: "sist", tabindex: "-1" }, h("p", {}, "(" + k.nr + ") " + t({ approved: "kv_ok", on_hold: "kv_vent" }[tydelig(k)] || "kv_nei") + (S.avgj[k.id] && S.avgj[k.id].grunn ? " " + S.avgj[k.id].grunn + "." : "")), h("p", { class: "nivaa", id: "sist-lager" }, lagerTekst()), angreknapp(k));
   }
   function angreknapp(k, navn1) {
     return h("button", { type: "button", id: "k-" + k.id + "-angre", onclick: function () {
@@ -790,8 +799,10 @@
       h("label", { class: "felt", for: n + "-navn" }, h("span", {}, t("ditt_navn")), felt), feil,
       h("div", { class: "rad" }, h("button", { type: "button", class: "hoved", id: n + "-ja", onclick: function () { avgjor("approved", ""); } }, t("godkjenn")),
         h("button", { type: "button", id: n + "-nei", "aria-expanded": String(u.avvis), onclick: function () { u.avvis = !u.avvis; aapne[k.id] = true; tegn(n + "-nei"); } }, t("avvis")),
-        st === "on_hold" ? angreknapp(k, "tilbake") : h("button", { type: "button", id: n + "-vent", onclick: function () { avgjor("on_hold", ""); } }, t("vent"))),
-      u.avvis ? h("fieldset", { class: "avvis" }, h("legend", {}, t("hvorfor")), h("div", { class: "rad" }, ["fakta", "modell", "farlig", "rettigheter", "lenke"].map(function (g) {
+        st === "on_hold" ? angreknapp(k, "tilbake") : h("button", { type: "button", id: n + "-vent", onclick: function () { avgjor("on_hold", ""); } }, t("vent")),
+        // En lenke som ikke virker, er en melding, ikke en avvisning. Kilden settes på vent til den får en ny lenke.
+        h("button", { type: "button", id: n + "-lenke", onclick: function () { avgjor("on_hold", t("av_lenke")); } }, t("av_lenke"))),
+      u.avvis ? h("fieldset", { class: "avvis" }, h("legend", {}, t("hvorfor")), h("div", { class: "rad" }, ["fakta", "modell", "farlig", "rettigheter"].map(function (g) {
         return h("button", { type: "button", onclick: function () { avgjor("rejected", t("av_" + g)); } }, t("av_" + g));
       })), h("label", { class: "felt", for: n + "-grunn" }, h("span", {}, t("annen_grunn")), h("input", { type: "text", id: n + "-grunn", maxlength: 500, value: u.grunn, oninput: function (e) { u.grunn = e.target.value; feil.textContent = ""; } })),
         h("button", { type: "button", id: n + "-send", onclick: function () { avgjor("rejected", u.grunn.trim()); } }, t("avvis_send"))) : null];
@@ -1925,8 +1936,9 @@
   });
   // Når siden får ny versjon mens den er åpen, tas visningen og det som er fylt ut, med videre.
   var hot = window.claude && window.claude.hot;
-  if (hot && hot.snapshot) hot.snapshot(function () { return { spraak: S.spraak, teknisk: S.teknisk, navn: S.navn, utkast: utkast, aapne: aapne, finn: finnSvar, trygg: trygg, sok: sok }; });
+  if (hot && hot.snapshot) hot.snapshot(function () { return { spraak: S.spraak, teknisk: S.teknisk, navn: S.navn, ko: Object.keys(ko).map(function (i) { return ko[i]; }), utkast: utkast, aapne: aapne, finn: finnSvar, trygg: trygg, sok: sok }; });
   function start(d) {
+    if (d && d.ko) S.avgj = sortert(Object.assign({}, S.avgj, godeAvgj(d.ko)));
     if (d && d.utkast) { S.spraak = d.spraak; S.teknisk = d.teknisk; S.navn = d.navn; utkast = d.utkast; aapne = d.aapne; finnSvar = d.finn; trygg = d.trygg; sok = d.sok; }
     nySide(); tegn(); visKilde(); if (erHistorie(rute())) visHistorie(rute().slice(9)); visOrd(rute()); visSypunkt(rute());
   }
