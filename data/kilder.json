@@ -369,6 +369,51 @@
     "tilgang": "ikke_notert"
   },
   {
+    "id": "museum-pfaff-130",
+    "nr": 404,
+    "tittel": "Pfaff 130-6 mit Anbaumotor",
+    "utgiver": "Freilichtmuseum Roscheider Hof, museum-digital",
+    "url": "https://rlp.museum-digital.de/object/131657",
+    "ressurstype": "museum",
+    "sosial_kilde": false,
+    "originalsprak": "de",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-28",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "Freilichtmuseum Roscheider Hof",
+      "land": "",
+      "begrunnelse": {
+        "no": "Lisensen vises ikke på arket. Bare fakta er brukt.",
+        "da": "Licensen vises ikke på arket. Kun fakta er brugt.",
+        "sv": "Licensen visas inte på bladet. Bara fakta har använts.",
+        "en": "The licence is not shown on the sheet. Only facts are used.",
+        "de": "Auf dem Blatt ist keine Lizenz angegeben. Nur Fakten wurden verwendet."
+      },
+      "vurdert_dato": "2026-12-28"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Maskin med serienummer 3737071, laget i Kaiserslautern i 1942. Flat seng, zigzagsøm, sying forover og bakover, drevet med tråkke eller påbygd motor. Inventarnummer RKF 3178.",
+      "da": "Maskine med serienummer 3737071, lavet i Kaiserslautern i 1942. Flad syplade, zigzagsøm, syning frem og tilbage, drevet med trædeværk eller påbygget motor. Inventarnummer RKF 3178.",
+      "sv": "Maskin med serienummer 3737071, tillverkad i Kaiserslautern 1942. Plan sybädd, sicksacksöm, sömnad framåt och bakåt, driven med trampa eller påbyggd motor. Inventarienummer RKF 3178.",
+      "en": "Machine with serial number 3737071, made in Kaiserslautern in 1942. Flat bed, zigzag, forward and reverse, driven by treadle or attached motor. Inventory number RKF 3178.",
+      "de": "Maschine mit der Seriennummer 3737071, 1942 in Kaiserslautern gebaut. Flachbett, Zickzack, vorwärts und rückwärts, Tretantrieb oder angebauter Motor. Inventarnummer RKF 3178."
+    },
+    "tilgang": "ikke_notert",
+    "andre_lenker": [
+      "https://rlp.museum-digital.de/pdf/object/131657.pdf?lang=de"
+    ],
+    "ny_lenke": "2026-12-29T02:26:00Z"
+  },
+  {
     "id": "pfaff-130-manual",
     "nr": 103,
     "tittel": "Pfaff 130, bruksanvisninger",
@@ -5208,7 +5253,7 @@
       "en": "Doctoral thesis on how the sewing machine was developed.",
       "de": "Dissertation über die Entwicklung der Nähmaschine."
     },
-    "tilgang": "sammendrag",
+    "tilgang": "deler",
     "betalingsmur": false,
     "sammendrag": {
       "tittel": {
@@ -5234,7 +5279,10 @@
           "de": "Die Form der zu nähenden Dinge beeinflusste den Bau der Maschinen. Als Beispiele dienen Herrenhemden und Damenschuhe. Die Autorin untersuchte Singers Industriemaschinen und Unterlagen aus den USA und Schottland."
         }
       ]
-    }
+    },
+    "andre_lenker": [
+      "https://theses.gla.ac.uk/72467/1/2019GardnerPhD.pdf"
+    ]
   },
   {
     "id": "cruz-fernandez-atlantic",
@@ -5350,7 +5398,6 @@
       "de": "Das Werk in Podolsk öffnete 1902. 1914 hatte es 4154 Arbeiter und 567 Angestellte. Ab 1915 wurde dort auch Munition hergestellt."
     },
     "tilgang": "deler",
-    "betalingsmur": true,
     "oppforing": "https://doi.org/10.1017/eso.2015.71",
     "sammendrag": {
       "tittel": {
@@ -5390,7 +5437,10 @@
           "de": "Der Autor führt den Verdacht auf Singers Geschäftsweise zurück: Ratenverkauf, Vertreter bis aufs Land und viele Informationen über die Kundschaft. Nach der Revolution von 1917 übernahm der neue Sowjetstaat das Eigentum."
         }
       ]
-    }
+    },
+    "andre_lenker": [
+      "https://www.cambridge.org/core/journals/enterprise-and-society/article/manufacturing-germans-singer-manufacturing-company-and-american-capitalism-in-the-russian-imagination-during-world-war-i/9CF1D8B56E8CA2BA26E6D01EB06BB922"
+    ]
   },
   {
     "id": "treccani-necchi",
@@ -5636,7 +5686,9 @@
       "de": "Japan baute 134 000 Nähmaschinen im Jahr 1947, über eine Million 1951 und 4,3 Millionen im Spitzenjahr 1969."
     },
     "tilgang": "deler",
-    "betalingsmur": true
+    "andre_lenker": [
+      "https://cambridge.org/core/services/aop-cambridge-core/content/view/A7FB28FB6B4994BA2036F82DB0E5A73F/S0021911816000607a.pdf/cold-war-sewing-machines-production-and-consumption-in-1950s-china-and-japan.pdf"
+    ]
   },
   {
     "id": "himsl-singer-russland",
@@ -9655,7 +9707,13 @@
       "de": "Forschungsartikel dazu, warum der Turm abgerissen wurde. Er verbindet den Abriss mit dem Rückgang der Industrie und mit Entscheidungen des Denkmalschutzes nach dem Gesetz der Stadt von 1965. Nur der Auszug wurde gelesen."
     },
     "tilgang": "sammendrag",
-    "betalingsmur": true
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Eric J. Sandeen",
+      "publisert_i": "Prospects 30",
+      "doi": "10.1017/S0361233300002192",
+      "isbn": ""
+    }
   },
   {
     "id": "thomson-foundations-1909",
@@ -9697,7 +9755,13 @@
       "de": "Fachartikel über die Fundamente. Die Firma The Foundation Company bekam den Auftrag im August 1906 und sollte in 110 Tagen fertig sein. Nur die Zusammenfassung wurde gelesen."
     },
     "tilgang": "sammendrag",
-    "betalingsmur": true
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "T. Kennard Thomson",
+      "publisert_i": "Transactions of the ASCE 63",
+      "doi": "10.1061/TACEAT.0002091",
+      "isbn": ""
+    }
   },
   {
     "id": "nypap-singer",
@@ -10313,6 +10377,51 @@
       "de": "In Japan gebaut und unter vielen Namen verkauft. Automatisches Knopfloch, lose Spulenkapsel, flache Nadelseite nach rechts."
     },
     "tilgang": "ikke_notert"
+  },
+  {
+    "id": "brother-usa-historie",
+    "nr": 546,
+    "tittel": "Brother, firmaets egen historie",
+    "utgiver": "Brother International Corporation",
+    "url": "https://www.brother-usa.com/about-us/history",
+    "ressurstype": "nettside",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-28",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Brother International Corporation",
+      "land": "",
+      "begrunnelse": {
+        "no": "Egen tekst uten oppgitt lisens. Bare enkeltfakta er brukt.",
+        "da": "Egen tekst uden angivet licens. Kun enkelte fakta er brugt.",
+        "sv": "Egen text utan angiven licens. Bara enstaka fakta har använts.",
+        "en": "Own text with no stated licence. Only single facts are used.",
+        "de": "Eigener Text ohne Lizenzangabe. Nur einzelne Fakten wurden verwendet."
+      },
+      "vurdert_dato": "2026-12-28"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Kanekichi Yasui startet et verksted i Nagoya i 1908. Sønnene laget en japansk kjedestingsmaskin i 1928 og tok navnet Brother.",
+      "da": "Kanekichi Yasui startede et værksted i Nagoya i 1908. Sønnerne lavede en japansk kædestingsmaskine i 1928 og tog navnet Brother.",
+      "sv": "Kanekichi Yasui startade en verkstad i Nagoya 1908. Sönerna tillverkade en japansk kedjestygnsmaskin 1928 och tog namnet Brother.",
+      "en": "Kanekichi Yasui started a workshop in Nagoya in 1908. His sons made a Japanese chain stitch machine in 1928 and took the name Brother.",
+      "de": "Kanekichi Yasui eröffnete 1908 eine Werkstatt in Nagoya. Seine Söhne bauten 1928 eine japanische Kettenstichmaschine und nahmen den Namen Brother an."
+    },
+    "tilgang": "ikke_notert",
+    "andre_lenker": [
+      "https://www.brother-usa.com/home/sewing-embroidery/History"
+    ],
+    "ny_lenke": "2026-12-29T02:26:00Z"
   },
   {
     "id": "brother-museum",
@@ -12292,7 +12401,13 @@
       "de": "Singer verbreitete die Nähmaschine vor 1920 fast allein in der ganzen Welt. Der Autor erklärt das mit der Nachfrage, der Verkaufsorganisation und dem Kundendienst, nicht mit viel Werbung."
     },
     "tilgang": "sammendrag",
-    "betalingsmur": true
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Andrew Godley",
+      "publisert_i": "Enterprise & Society 7(2), s. 266–314",
+      "doi": "10.1093/es/khj037",
+      "isbn": ""
+    }
   },
   {
     "id": "gordon-bamboo",
@@ -12379,7 +12494,9 @@
       "de": "Singer nutzte sein amerikanisches Verkaufssystem in Japan mit wenigen Änderungen. In den 1930er Jahren verlor die Firma dadurch, weil sie sich nicht so auf Angestellte und Kunden einstellte wie die japanische Konkurrenz."
     },
     "tilgang": "sammendrag",
-    "betalingsmur": true
+    "andre_lenker": [
+      "https://dash.harvard.edu/entities/publication/73120378-7df3-6bd4-e053-0100007fdf3b"
+    ]
   },
   {
     "id": "gordon-fabricating",
@@ -12421,7 +12538,13 @@
       "de": "Ein Buch darüber, wie die Nähmaschine nach Japan kam und was sie für Kleidung, Alltag, Klasse und die Rollen der Frauen bedeutete."
     },
     "tilgang": "sammendrag",
-    "betalingsmur": true
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Andrew Gordon",
+      "publisert_i": "University of California Press",
+      "doi": "",
+      "isbn": ""
+    }
   },
   {
     "id": "cesare-sewing-the-self",
@@ -12547,7 +12670,13 @@
       "de": "Die Nähmaschine setzte sich in Indien durch, weil örtliche Handwerker und Händler sie auf ihre Weise nutzten. Das war die Grundlage dafür, dass Indien um 1950 eigene Nähmaschinen baute."
     },
     "tilgang": "sammendrag",
-    "betalingsmur": true
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "David Arnold",
+      "publisert_i": "Journal of Global History 6(3), s. 407–429",
+      "doi": "",
+      "isbn": ""
+    }
   },
   {
     "id": "karamursel-ottoman",
@@ -12921,6 +13050,51 @@
     },
     "oppforing": "https://www.sil.si.edu/DigitalCollections/Trade-Literature/Sewing-Machines/introduction/",
     "tilgang": "ikke_notert"
+  },
+  {
+    "id": "moah-20th-century",
+    "nr": 1433,
+    "tittel": "Stitches in Time: 100 Years of Machines and Sewing",
+    "utgiver": "Museum of American Heritage",
+    "url": "https://www.moah.org/archivedexhibits/stitches-in-time-100-years-of-sewing",
+    "ressurstype": "museum",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-28",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Museum of American Heritage",
+      "land": "",
+      "begrunnelse": {
+        "no": "Egen tekst uten oppgitt fri lisens. Bare enkeltfakta er brukt.",
+        "da": "Egen tekst uden angivet fri licens. Kun enkelte fakta er brugt.",
+        "sv": "Egen text utan angiven fri licens. Bara enstaka fakta har använts.",
+        "en": "Own text with no free licence stated. Only single facts are used.",
+        "de": "Eigener Text ohne Angabe einer freien Lizenz. Nur einzelne Fakten wurden verwendet."
+      },
+      "vurdert_dato": "2026-12-28"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Necchi fra Italia brakte zigzagmaskinen inn i amerikanske hjem fra 1947. Import fra Europa og Japan gjorde etter hvert slutt på produksjonen i USA.",
+      "da": "Necchi fra Italien bragte zigzagmaskinen ind i amerikanske hjem fra 1947. Import fra Europa og Japan gjorde efterhånden en ende på produktionen i USA.",
+      "sv": "Necchi från Italien förde in zigzagmaskinen i amerikanska hem från 1947. Import från Europa och Japan gjorde så småningom slut på tillverkningen i USA.",
+      "en": "Necchi from Italy brought the zigzag machine into American homes from 1947. Imports from Europe and Japan eventually ended production in the USA.",
+      "de": "Necchi aus Italien brachte die Zickzackmaschine ab 1947 in amerikanische Haushalte. Importe aus Europa und Japan beendeten nach und nach die Produktion in den USA."
+    },
+    "tilgang": "ikke_notert",
+    "andre_lenker": [
+      "https://www.moah.org/stitches/"
+    ],
+    "ny_lenke": "2026-12-29T02:26:00Z"
   },
   {
     "id": "nwhm-home-sewing",
@@ -13867,7 +14041,13 @@
       "de": "Der Autor empfiehlt fünf Maschinen. Die Bernina 217 wird als Industriemaschine mit Geradstich und Zickzack für schwere Stoffe beschrieben. Auch Janome Memory Craft 10000 und Bernina 830 Record sind dabei. Der Rest liegt hinter einer Bezahlschranke und ist nicht gelesen."
     },
     "tilgang": "deler",
-    "betalingsmur": true
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Cale Schoenberg",
+      "publisert_i": "The Sewing Machine Newsletter (nyhetsbrev)",
+      "doi": "",
+      "isbn": ""
+    }
   },
   {
     "id": "mermaidsden-best-vintage",
@@ -21497,6 +21677,51 @@
     "tilgang": "deler"
   },
   {
+    "id": "iupui-south-bend",
+    "nr": 1503,
+    "tittel": "Singer Sewing Machine Factory, South Bend",
+    "utgiver": "Discover Indiana, Indiana University",
+    "url": "https://discoverindianahistory.org/items/show/443",
+    "ressurstype": "nettside",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-28",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Discover Indiana",
+      "land": "",
+      "begrunnelse": {
+        "no": "Vernet tekst. Bare enkeltfakta er brukt.",
+        "da": "Beskyttet tekst. Kun enkelte fakta er brugt.",
+        "sv": "Skyddad text. Bara enstaka fakta har använts.",
+        "en": "Protected text. Only single facts are used.",
+        "de": "Geschützter Text. Nur einzelne Fakten wurden verwendet."
+      },
+      "vurdert_dato": "2026-12-28"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Kabinettfabrikken i South Bend startet i 1868 med 168 arbeidere og stengte i mars 1955. Under krigen laget den også kasser til militæret.",
+      "da": "Kabinetfabrikken i South Bend startede i 1868 med 168 arbejdere og lukkede i marts 1955. Under krigen lavede den også kasser til militæret.",
+      "sv": "Skåpfabriken i South Bend startade 1868 med 168 arbetare och stängdes i mars 1955. Under kriget tillverkade den också lådor till militären.",
+      "en": "The cabinet factory in South Bend began in 1868 with 168 workers and closed in March 1955. During the war it also made crates for the military.",
+      "de": "Die Schrankfabrik in South Bend begann 1868 mit 168 Beschäftigten und schloss im März 1955. Im Krieg baute sie auch Kisten für das Militär."
+    },
+    "tilgang": "deler",
+    "andre_lenker": [
+      "https://publichistory.iupui.edu/items/show/443"
+    ],
+    "ny_lenke": "2026-12-29T02:26:00Z"
+  },
+  {
     "id": "ilgiorno-singer-monza",
     "nr": 1504,
     "tittel": "Singer i Monza",
@@ -28141,13 +28366,16 @@
     "lenkestatus": "virker",
     "lenke_testet": "2026-12-28",
     "hva_kilden_skrev": {
-      "no": "Bacheloroppgave i historie fra Karlsuniversitetet i Praha, 2023. Bare sammendraget er lest. Den følger symaskinen fra oppfinnelsen til den kom til Tsjekkia på andre halvdel av 1800-tallet. Oppgaven ser på reklamen, særlig på verdensutstillingene, og på hvordan folk tok imot maskinen. Den spør også hva maskinen betydde for kvinners stilling, siden søm for hånd hadde krevd så mye arbeid.",
-      "da": "Bacheloropgave i historie fra Karlsuniversitetet i Prag, 2023. Kun resuméet er læst. Den følger symaskinen fra opfindelsen, til den kom til Tjekkiet i anden halvdel af 1800-tallet. Opgaven ser på reklamen, især på verdensudstillingerne, og på hvordan folk tog imod maskinen. Den spørger også, hvad maskinen betød for kvinders stilling, da syning i hånden havde krævet så meget arbejde.",
-      "sv": "Kandidatuppsats i historia från Karlsuniversitetet i Prag, 2023. Bara sammanfattningen är läst. Den följer symaskinen från uppfinningen tills den kom till Tjeckien under andra halvan av 1800-talet. Uppsatsen ser på reklamen, särskilt på världsutställningarna, och på hur folk tog emot maskinen. Den frågar också vad maskinen betydde för kvinnors ställning, eftersom handsömnad hade krävt så mycket arbete.",
-      "en": "Bachelor's thesis in history from Charles University in Prague, 2023. Only the abstract has been read. It follows the sewing machine from its invention until it reached the Czech lands in the second half of the 19th century. The thesis looks at how it was promoted, especially at world's fairs, and how people received it. It also asks what the machine meant for the position of women, since hand sewing had taken so much work.",
-      "de": "Bachelorarbeit in Geschichte von der Karls-Universität Prag, 2023. Nur die Zusammenfassung wurde gelesen. Sie verfolgt die Nähmaschine von der Erfindung bis zu ihrer Ankunft in Tschechien in der zweiten Hälfte des 19. Jahrhunderts. Es geht um die Werbung, besonders auf Weltausstellungen, und darum, wie die Menschen die Maschine aufnahmen. Gefragt wird auch, was sie für die Stellung der Frauen bedeutete, denn das Nähen von Hand war sehr aufwendig."
+      "no": "Bacheloroppgave i historie fra Karlsuniversitetet i Praha, 2023. Vojta Náprstek kjøpte en Wheeler & Wilson i London i 1862 og viste den fram i Praha. Ludmila Křížková åpnet symaskinbutikk der i 1863. Singer solgte senere på avbetaling, med 1 gylden i uken i byene og 4 i måneden på landet.",
+      "da": "Bacheloropgave i historie fra Karlsuniversitetet i Prag, 2023. Vojta Náprstek købte en Wheeler & Wilson i London i 1862 og viste den frem i Prag. Ludmila Křížková åbnede symaskinebutik der i 1863. Singer solgte senere på afbetaling, med 1 gylden om ugen i byerne og 4 om måneden på landet.",
+      "sv": "Kandidatuppsats i historia från Karlsuniversitetet i Prag, 2023. Vojta Náprstek köpte en Wheeler & Wilson i London 1862 och visade upp den i Prag. Ludmila Křížková öppnade symaskinsbutik där 1863. Singer sålde senare på avbetalning, med 1 gulden i veckan i städerna och 4 i månaden på landet.",
+      "en": "Bachelor's thesis in history from Charles University in Prague, 2023. Vojta Náprstek bought a Wheeler & Wilson in London in 1862 and demonstrated it in Prague. Ludmila Křížková opened a sewing machine shop there in 1863. Singer later sold on instalments, at 1 gulden a week in towns and 4 a month in the countryside.",
+      "de": "Bachelorarbeit in Geschichte der Karls-Universität in Prag, 2023. Vojta Náprstek kaufte 1862 in London eine Wheeler & Wilson und führte sie in Prag vor. Ludmila Křížková eröffnete dort 1863 ein Nähmaschinengeschäft. Singer verkaufte später auf Raten, 1 Gulden pro Woche in den Städten und 4 im Monat auf dem Land."
     },
-    "tilgang": "sammendrag"
+    "tilgang": "deler",
+    "andre_lenker": [
+      "https://dspace.cuni.cz/bitstream/20.500.11956/179765/1/130350905.pdf"
+    ]
   },
   {
     "id": "yilmaz-osmanli-2025",
@@ -28892,7 +29120,14 @@
       "en": "Research article by Paula de la Cruz-Fernández from 2014. Only the abstract has been read; the rest is behind a paywall. In the early 1890s Singer set up an embroidery department with people in many countries, who arranged exhibitions and advertising. By showing machine embroidery as art, the company set sewing at home apart from poorly paid factory work. The article looks mainly at Spain and the USA, where women sewed the embroideries for Singer.",
       "de": "Forschungsartikel von Paula de la Cruz-Fernández von 2014. Nur die Zusammenfassung wurde gelesen, der Rest liegt hinter einer Bezahlschranke. Anfang der 1890er Jahre richtete Singer eine Stickereiabteilung mit Leuten in vielen Ländern ein, die Ausstellungen und Werbung organisierten. Indem die Firma Maschinenstickerei als Kunst zeigte, grenzte sie das Nähen zu Hause von schlecht bezahlter Fabrikarbeit ab. Im Mittelpunkt stehen Spanien und die USA, wo Frauen die Stickereien für Singer nähten."
     },
-    "tilgang": "sammendrag"
+    "tilgang": "sammendrag",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Paula A. de la Cruz-Fernández",
+      "publisert_i": "Enterprise & Society 15(3), s. 442–471",
+      "doi": "",
+      "isbn": ""
+    }
   },
   {
     "id": "ismacs-reklamekort",
@@ -49529,9 +49764,9 @@
     "sosial_kilde": false,
     "originalsprak": "en",
     "utgitt": "",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -52580,9 +52815,9 @@
     "sosial_kilde": false,
     "originalsprak": "ca",
     "utgitt": "2024-12-19",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -54684,9 +54919,9 @@
     "sosial_kilde": false,
     "originalsprak": "en",
     "utgitt": "2002",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -54725,9 +54960,9 @@
     "sosial_kilde": false,
     "originalsprak": "fr",
     "utgitt": "",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -58052,5 +58287,1470 @@
       "de": "Eine Frau in South Carolina schuldete 16 Dollar, als Singers Agent 1931 die Maschine holte. Sie sagte, er sei gegen ihren Willen hereingekommen. Die Jury sprach ihr 644 Dollar zu, doch das oberste Gericht des Staates hob das Urteil auf und verwies den Fall zurück."
     },
     "tilgang": "deler"
+  },
+  {
+    "id": "sarioglu-singer-tyrkia-2011",
+    "nr": 1741,
+    "tittel": "My Faithful Machine: The Role of Technology in Daily Life, the Case of Singer Sewing Machine in Turkey",
+    "utgiver": "Ayşen İşler Sarıoğlu, masteroppgave, Middle East Technical University",
+    "url": "https://etd.lib.metu.edu.tr/upload/12613725/index.pdf",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2011",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Ayşen İşler Sarıoğlu",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Masteroppgave om Singer i Tyrkia, med intervjuer av 14 kvinner. Singer åpnet fabrikk i Istanbul i 1959. I 1974 laget den 65 000 maskiner i året med 650 ansatte, og den ble lagt ned i 2004. Avbetaling, gratis sykurs og dørsalg var viktig for salget.",
+      "da": "Speciale om Singer i Tyrkiet med interviews af 14 kvinder. Singer åbnede en fabrik i Istanbul i 1959. I 1974 lavede den 65.000 maskiner om året med 650 ansatte, og den lukkede i 2004. Afbetaling, gratis sykurser og dørsalg var vigtigt for salget.",
+      "sv": "Masteruppsats om Singer i Turkiet med intervjuer med 14 kvinnor. Singer öppnade en fabrik i Istanbul 1959. År 1974 tillverkade den 65 000 maskiner om året med 650 anställda, och den lades ner 2004. Avbetalning, gratis sykurser och dörrförsäljning var viktigt för försäljningen.",
+      "en": "Master's thesis on Singer in Turkey, with interviews with 14 women. Singer opened a factory in Istanbul in 1959. In 1974 it made 65,000 machines a year with 650 employees, and it closed in 2004. Instalments, free sewing courses and door-to-door sales were important.",
+      "de": "Masterarbeit über Singer in der Türkei mit Interviews mit 14 Frauen. Singer eröffnete 1959 eine Fabrik in Istanbul. 1974 baute sie mit 650 Beschäftigten 65.000 Maschinen im Jahr, 2004 wurde sie geschlossen. Ratenzahlung, kostenlose Nähkurse und Haustürverkauf waren wichtig."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "kurnaz-sahin-boikott-2022",
+    "nr": 1742,
+    "tittel": "İzmir ve Havalisinde Amerikan Singer Manufacturing Company'e Karşı Boykot Hareketi (1910-1911)",
+    "utgiver": "Feyza Kurnaz Şahin, Tarih İncelemeleri Dergisi 37(1), s. 305–331",
+    "url": "https://dergipark.org.tr/tr/download/article-file/2557445",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "tr",
+    "utgitt": "2022",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Feyza Kurnaz Şahin",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Forskningsartikkel om boikotten av Singer i İzmir fra desember 1910 til omtrent juni 1911. De fleste ansatte der var grekere, og boikottforeningen krevde at de ble sagt opp. Singer nektet, og den amerikanske ambassaden klaget flere ganger. Forfatteren mener at boikotten var rettet mot grekerne, ikke mot USA.",
+      "da": "Forskningsartikel om boykotten af Singer i İzmir fra december 1910 til omtrent juni 1911. De fleste ansatte der var grækere, og boykotforeningen krævede dem afskediget. Singer nægtede, og den amerikanske ambassade klagede flere gange. Forfatteren mener, at boykotten var rettet mod grækerne, ikke mod USA.",
+      "sv": "Forskningsartikel om bojkotten av Singer i İzmir från december 1910 till ungefär juni 1911. De flesta anställda där var greker, och bojkottföreningen krävde att de skulle sägas upp. Singer vägrade, och den amerikanska ambassaden klagade flera gånger. Författaren menar att bojkotten riktades mot grekerna, inte mot USA.",
+      "en": "Research article on the boycott of Singer in İzmir from December 1910 to about June 1911. Most of the staff there were Greek, and the boycott association demanded their dismissal. Singer refused, and the American embassy complained several times. The author concludes that the boycott was aimed at the Greeks, not at the USA.",
+      "de": "Forschungsartikel über den Boykott von Singer in İzmir von Dezember 1910 bis etwa Juni 1911. Die meisten Angestellten dort waren griechisch, und der Boykottverein verlangte ihre Entlassung. Singer lehnte ab, und die amerikanische Botschaft beschwerte sich mehrmals. Laut dem Artikel galt der Boykott den Griechen, nicht den USA."
+    },
+    "tilgang": "deler",
+    "oppforing": "https://dergipark.org.tr/tr/pub/egetid/article/1148756"
+  },
+  {
+    "id": "zhang-kjonn-design-2014",
+    "nr": 1743,
+    "tittel": "Bisexual and Invisible Memory: Gendered Design History of Domestic Sewing Machine, 1850-1950",
+    "utgiver": "Li Zhang, Blucher Design Proceedings 1(5), s. 177–182",
+    "url": "https://pdf.blucher.com.br/designproceedings/icdhs2014/0019.pdf",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2014",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "aapen_lisens",
+      "lisens": "CC BY 4.0",
+      "rettighetshaver": "Li Zhang",
+      "land": "",
+      "begrunnelse": {
+        "no": "Lisensen er oppgitt av utgiveren.",
+        "da": "Licensen er oplyst af udgiveren.",
+        "sv": "Licensen anges av utgivaren.",
+        "en": "The licence is stated by the publisher.",
+        "de": "Die Lizenz wird vom Verlag angegeben."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Konferanseartikkel om hvorfor symaskinen nesten mangler i designhistorien. Forfatteren peker på at historien mest har handlet om oppfinnelser og patenter, og at maskinen ble laget av menn, men mest brukt av kvinner. Singers New Family ble lansert i 1865 og solgt til 1882. Maskinene ble etter hvert mindre, lettere og mer pyntet.",
+      "da": "Konferenceartikel om, hvorfor symaskinen næsten mangler i designhistorien. Forfatteren peger på, at historien mest har handlet om opfindelser og patenter, og at maskinen blev lavet af mænd, men mest brugt af kvinder. Singers New Family kom i 1865 og blev solgt til 1882. Maskinerne blev efterhånden mindre, lettere og mere pyntede.",
+      "sv": "Konferensartikel om varför symaskinen nästan saknas i designhistorien. Författaren pekar på att historien mest har handlat om uppfinningar och patent, och att maskinen gjordes av män men mest användes av kvinnor. Singers New Family lanserades 1865 och såldes till 1882. Maskinerna blev efter hand mindre, lättare och mer utsmyckade.",
+      "en": "Conference paper on why the sewing machine is almost missing from design history. The author points out that the history has mostly been about inventions and patents, and that the machine was made by men but mainly used by women. Singer's New Family was launched in 1865 and sold until 1882. Machines gradually became smaller, lighter and more decorated.",
+      "de": "Konferenzbeitrag darüber, warum die Nähmaschine in der Designgeschichte fast fehlt. Die Geschichte handelte meist von Erfindungen und Patenten, und die Maschine wurde von Männern gebaut, aber vor allem von Frauen benutzt. Singers New Family kam 1865 und wurde bis 1882 verkauft. Die Maschinen wurden nach und nach kleiner, leichter und stärker verziert."
+    },
+    "tilgang": "hele",
+    "oppforing": "https://proceedings.blucher.com.br/article-details/bisexual-and-invisible-memory-gendered-design-history-of-domestic-sewing-machine-1850-1950-13834"
+  },
+  {
+    "id": "henig-miscic-slovenia-2024",
+    "nr": 1744,
+    "tittel": "Vloga šivalnega stroja v socialni in gospodarski zgodovini vsakdanjega življenja v 19. in prvi polovici 20. stoletja",
+    "utgiver": "Nataša Henig Miščič, Prispevki za novejšo zgodovino 64(1)",
+    "url": "https://ojs.inz.si/pnz/article/download/4295/4918/11787",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "sl",
+    "utgitt": "2024",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "aapen_lisens",
+      "lisens": "CC BY 4.0",
+      "rettighetshaver": "Nataša Henig Miščič",
+      "land": "",
+      "begrunnelse": {
+        "no": "Lisensen er oppgitt av utgiveren.",
+        "da": "Licensen er oplyst af udgiveren.",
+        "sv": "Licensen anges av utgivaren.",
+        "en": "The licence is stated by the publisher.",
+        "de": "Die Lizenz wird vom Verlag angegeben."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Forskningsartikkel om symaskinen i Slovenia. Avisene skrev om den første gang i 1863, og annonsene kom rundt 1871. Karolina Rudholzer solgte maskiner i Ljubljana og ga gratis opplæring. Singer hadde firma der fra 1901 til første verdenskrig. Ignacij Vok åpnet butikk i 1913 og solgte Pfaff.",
+      "da": "Forskningsartikel om symaskinen i Slovenien. Aviserne skrev om den første gang i 1863, og annoncerne kom omkring 1871. Karolina Rudholzer solgte maskiner i Ljubljana og gav gratis oplæring. Singer havde firma der fra 1901 til første verdenskrig. Ignacij Vok åbnede butik i 1913 og solgte Pfaff.",
+      "sv": "Forskningsartikel om symaskinen i Slovenien. Tidningarna skrev om den första gången 1863, och annonserna kom omkring 1871. Karolina Rudholzer sålde maskiner i Ljubljana och gav gratis undervisning. Singer hade firma där från 1901 till första världskriget. Ignacij Vok öppnade butik 1913 och sålde Pfaff.",
+      "en": "Research article on the sewing machine in Slovenia. Newspapers first wrote about it in 1863, and advertisements appeared around 1871. Karolina Rudholzer sold machines in Ljubljana and gave free training. Singer had a firm there from 1901 until the First World War. Ignacij Vok opened a shop in 1913 and sold Pfaff.",
+      "de": "Forschungsartikel über die Nähmaschine in Slowenien. Die Zeitungen berichteten 1863 zum ersten Mal darüber, Anzeigen erschienen um 1871. Karolina Rudholzer verkaufte in Ljubljana Maschinen und gab kostenlosen Unterricht. Singer hatte dort von 1901 bis zum Ersten Weltkrieg eine Firma. Ignacij Vok eröffnete 1913 ein Geschäft und verkaufte Pfaff."
+    },
+    "tilgang": "deler",
+    "oppforing": "https://ojs.inz.si/pnz/article/view/4295"
+  },
+  {
+    "id": "hughes-singer-2014",
+    "nr": 1745,
+    "tittel": "Isaac Merritt Singer: a womanizer who liberated women",
+    "utgiver": "Sharon Hughes, masteroppgave, University of Texas at Tyler",
+    "url": "https://scholarworks.uttyler.edu/cgi/viewcontent.cgi?article=1003&context=history_grad",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2014",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Sharon Hughes",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Masteroppgave om Isaac Merritt Singer og kvinnene i livet hans. Oppgaven sier at Singer ikke fant opp symaskinen, men var blant de første som laget en praktisk maskin. Den spør også hvor mye frihet maskinen egentlig ga kvinner. Kapitlet om selve maskinen er ikke lest.",
+      "da": "Speciale om Isaac Merritt Singer og kvinderne i hans liv. Specialet siger, at Singer ikke opfandt symaskinen, men var blandt de første, der lavede en praktisk maskine. Det spørger også, hvor meget frihed maskinen egentlig gav kvinder. Kapitlet om selve maskinen er ikke læst.",
+      "sv": "Masteruppsats om Isaac Merritt Singer och kvinnorna i hans liv. Uppsatsen säger att Singer inte uppfann symaskinen men var bland de första som gjorde en praktisk maskin. Den frågar också hur mycket frihet maskinen egentligen gav kvinnor. Kapitlet om själva maskinen är inte läst.",
+      "en": "Master's thesis on Isaac Merritt Singer and the women in his life. It says that Singer did not invent the sewing machine but was among the first to make a practical one. It also asks how much freedom the machine really gave women. The chapter on the machine itself has not been read.",
+      "de": "Masterarbeit über Isaac Merritt Singer und die Frauen in seinem Leben. Laut der Arbeit erfand Singer die Nähmaschine nicht, baute aber als einer der Ersten eine brauchbare. Sie fragt auch, wie viel Freiheit die Maschine Frauen wirklich brachte. Das Kapitel über die Maschine selbst wurde nicht gelesen."
+    },
+    "tilgang": "deler",
+    "oppforing": "https://scholarworks.uttyler.edu/history_grad/4/"
+  },
+  {
+    "id": "mclean-alberta-2005",
+    "nr": 1746,
+    "tittel": "Home Sewing and the Construction of Feminine Identities in Alberta, 1950-1970",
+    "utgiver": "Marcia Deanne McLean, masteroppgave, University of Alberta",
+    "url": "https://era.library.ualberta.ca/items/baab7ff8-8d6a-46a9-a82f-2a65981143fa/download/e8566815-300b-447f-9e68-6b82f4b090b2",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2005",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Marcia Deanne McLean",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Masteroppgave om hjemmesøm i Alberta i Canada fra 1950 til 1970. Etter krigen økte salget av symaskiner og mønstre, og flere gikk på sykurs. Kvinnene som ble intervjuet, var glade i maskinene også som minner. Oppgaven nevner ingen merker i den delen som er lest.",
+      "da": "Speciale om hjemmesyning i Alberta i Canada fra 1950 til 1970. Efter krigen steg salget af symaskiner og mønstre, og flere gik på sykursus. De interviewede kvinder holdt også af maskinerne som minder. Den læste del nævner ingen mærker.",
+      "sv": "Masteruppsats om hemsömnad i Alberta i Kanada från 1950 till 1970. Efter kriget ökade försäljningen av symaskiner och mönster, och fler gick sykurs. Kvinnorna som intervjuades tyckte om maskinerna också som minnen. Den lästa delen nämner inga märken.",
+      "en": "Master's thesis on home sewing in Alberta, Canada, from 1950 to 1970. After the war, sales of sewing machines and patterns rose and more people took sewing classes. The women interviewed also valued the machines as keepsakes. The part that has been read names no brands.",
+      "de": "Masterarbeit über das Nähen zu Hause in Alberta, Kanada, von 1950 bis 1970. Nach dem Krieg stieg der Absatz von Nähmaschinen und Schnittmustern, und mehr Menschen besuchten Nähkurse. Die befragten Frauen schätzten die Maschinen auch als Erinnerungsstücke. Der gelesene Teil nennt keine Marken."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "demir-bicki-dikis-2016",
+    "nr": 1747,
+    "tittel": "Osmanlı Kadınları Arasında Modanın Yaygınlaşmasında Bir Araç Olarak Biçki-Dikiş",
+    "utgiver": "Mine Demir, Bartın Üniversitesi Edebiyat Fakültesi Dergisi 1(2), s. 71–90",
+    "url": "https://dergipark.org.tr/en/download/article-file/297508",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "tr",
+    "utgitt": "2016",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Mine Demir",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Forskningsartikkel om søm og mote blant osmanske kvinner. Mot slutten av 1800-tallet ble Singer-maskiner solgt i byene og kom inn i mange hjem. Singer åpnet sykurs, tilbød gratis reparasjon og laget små maskiner for jenter. Forfatteren mener at maskinen gjorde det lettere å følge moten billig.",
+      "da": "Forskningsartikel om syning og mode blandt osmanniske kvinder. Mod slutningen af 1800-tallet blev Singer-maskiner solgt i byerne og kom ind i mange hjem. Singer åbnede sykurser, tilbød gratis reparation og lavede små maskiner til piger. Forfatteren mener, at maskinen gjorde det lettere at følge moden billigt.",
+      "sv": "Forskningsartikel om sömnad och mode bland osmanska kvinnor. Mot slutet av 1800-talet såldes Singer-maskiner i städerna och kom in i många hem. Singer öppnade sykurser, erbjöd gratis reparation och gjorde små maskiner för flickor. Författaren menar att maskinen gjorde det lättare att följa modet billigt.",
+      "en": "Research article on sewing and fashion among Ottoman women. By the late 1800s Singer machines were sold in the cities and had entered many homes. Singer opened sewing courses, offered free repairs and made small machines for girls. The author argues that the machine made it easier to follow fashion cheaply.",
+      "de": "Forschungsartikel über Nähen und Mode bei osmanischen Frauen. Ende des 19. Jahrhunderts wurden Singer-Maschinen in den Städten verkauft und kamen in viele Haushalte. Singer eröffnete Nähkurse, bot kostenlose Reparaturen an und baute kleine Maschinen für Mädchen. Laut dem Artikel wurde es damit leichter, der Mode günstig zu folgen."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "yagiz-agir-istanbul",
+    "nr": 1748,
+    "tittel": "XIX. Yüzyıl Sonu İstanbulu'nda Batılı Tüketici Ürünlerinin Dolaşıma Girdikleri Kanallar ve Yarattıkları Hareketlenmeler: Şark Ticaret Yıllıkları Üzerinden Bir Araştırma",
+    "utgiver": "Burcu Yağız og Aygül Ağır, Tasarım + Kuram",
+    "url": "https://tasarimkuram.com/index.php/dtj/article/download/197/184/395",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "tr",
+    "utgitt": "2017",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Burcu Yağız og Aygül Ağır",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Forskningsartikkel om vestlige varer i Istanbul fra 1881 til 1914, blant dem symaskiner. Mange forhandlere solgte europeiske og amerikanske maskiner. Forhandleren Mertzanoff advarte i 1899 mot butikker som tok dobbel pris, og oppga priser for Singer, Jones og Seidel & Naumann.",
+      "da": "Forskningsartikel om vestlige varer i Istanbul fra 1881 til 1914, blandt dem symaskiner. Mange forhandlere solgte europæiske og amerikanske maskiner. Forhandleren Mertzanoff advarede i 1899 mod butikker, der tog dobbelt pris, og oplyste priser for Singer, Jones og Seidel & Naumann.",
+      "sv": "Forskningsartikel om västerländska varor i Istanbul från 1881 till 1914, bland dem symaskiner. Många återförsäljare sålde europeiska och amerikanska maskiner. Återförsäljaren Mertzanoff varnade 1899 för butiker som tog dubbelt pris och angav priser för Singer, Jones och Seidel & Naumann.",
+      "en": "Research article on Western goods in Istanbul from 1881 to 1914, sewing machines among them. Many dealers sold European and American machines. In 1899 the dealer Mertzanoff warned of shops charging double and listed prices for Singer, Jones and Seidel & Naumann.",
+      "de": "Forschungsartikel über westliche Waren in Istanbul von 1881 bis 1914, darunter Nähmaschinen. Viele Händler verkauften europäische und amerikanische Maschinen. Der Händler Mertzanoff warnte 1899 vor Läden, die den doppelten Preis verlangten, und nannte Preise für Singer, Jones und Seidel & Naumann."
+    },
+    "tilgang": "deler",
+    "oppforing": "https://tasarimkuram.com/index.php/dtj/article/view/197"
+  },
+  {
+    "id": "chmielowiec-dynamikk-1993",
+    "nr": 1749,
+    "tittel": "Sewing machine, fabric and thread dynamics",
+    "utgiver": "Ryszard Chmielowiec, doktoravhandling, University of Leeds",
+    "url": "https://etheses.whiterose.ac.uk/id/eprint/4045/",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1993",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Ryszard Chmielowiec",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Teknisk doktoravhandling om kreftene i en symaskin mens den syr. Bare sammendraget er lest. Forfatteren målte trådspenning og trykk fra trykkfoten på en Pfaff 563 og så på hvorfor sømmen rynker seg. Kreftene økte mindre enn ventet da farten gikk opp fra 200 til 5500 omdreininger i minuttet.",
+      "da": "Teknisk ph.d.-afhandling om kræfterne i en symaskine, mens den syr. Kun resuméet er læst. Forfatteren målte trådspænding og tryk fra trykfoden på en Pfaff 563 og så på, hvorfor sømmen rynker. Kræfterne steg mindre end ventet, da farten gik op fra 200 til 5500 omdrejninger i minuttet.",
+      "sv": "Teknisk doktorsavhandling om krafterna i en symaskin när den syr. Bara sammanfattningen är läst. Författaren mätte trådspänning och tryck från pressarfoten på en Pfaff 563 och undersökte varför sömmen rynkar sig. Krafterna ökade mindre än väntat när farten gick upp från 200 till 5500 varv i minuten.",
+      "en": "Technical doctoral thesis on the forces in a sewing machine as it sews. Only the abstract has been read. The author measured thread tension and presser-foot pressure on a Pfaff 563 and looked at why seams pucker. The forces rose less than expected as speed went from 200 to 5500 rpm.",
+      "de": "Technische Dissertation über die Kräfte in einer Nähmaschine beim Nähen. Nur die Zusammenfassung wurde gelesen. Gemessen wurden Fadenspannung und Nähfußdruck an einer Pfaff 563, untersucht wurde auch, warum Nähte sich kräuseln. Die Kräfte stiegen weniger als erwartet, als die Drehzahl von 200 auf 5500 pro Minute erhöht wurde."
+    },
+    "tilgang": "sammendrag"
+  },
+  {
+    "id": "jordan-singer-1946",
+    "nr": 1750,
+    "tittel": "Some aspects of the history of the Singer Manufacturing Company",
+    "utgiver": "Neina Jordan, masteroppgave, Texas State College for Women",
+    "url": "https://twu-ir.tdl.org/items/56d8548f-23fb-4814-943d-81b595c064e7/full",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1946",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Neina Jordan",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Masteroppgave i økonomi fra 1946 om historien til Singer Manufacturing Company. Bare katalogopplysningene er lest. Det er ikke kjent om hele teksten kan lastes ned.",
+      "da": "Speciale i økonomi fra 1946 om Singer Manufacturing Companys historie. Kun katalogoplysningerne er læst. Det vides ikke, om hele teksten kan hentes.",
+      "sv": "Masteruppsats i ekonomi från 1946 om Singer Manufacturing Companys historia. Bara kataloguppgifterna är lästa. Det är inte känt om hela texten kan laddas ner.",
+      "en": "Master's thesis in economics from 1946 on the history of the Singer Manufacturing Company. Only the catalogue details have been read. It is not known whether the full text can be downloaded.",
+      "de": "Masterarbeit in Wirtschaft von 1946 über die Geschichte der Singer Manufacturing Company. Nur die Katalogangaben wurden gelesen. Ob der ganze Text heruntergeladen werden kann, ist nicht bekannt."
+    },
+    "tilgang": "ikke_lest"
+  },
+  {
+    "id": "thomson-brown-sharpe-2010",
+    "nr": 1751,
+    "tittel": "Understanding Machine Tool Development in the United States: Uniting Economic and Business History",
+    "utgiver": "Ross Thomson, Business and Economic History On-Line",
+    "url": "https://thebhc.org/drupal10/web/sites/default/files/thomson_1.pdf",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2010",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Ross Thomson",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Forskningsartikkel om verktøymaskiner i USA. Firmaet Brown & Sharpe begynte med symaskiner sent på 1850-tallet og masseproduserte Willcox & Gibbs. Ifølge forfatteren kom de fleste viktige verktøymaskinene deres ut av arbeidet med symaskiner.",
+      "da": "Forskningsartikel om værktøjsmaskiner i USA. Firmaet Brown & Sharpe begyndte med symaskiner sent i 1850'erne og masseproducerede Willcox & Gibbs. Ifølge forfatteren udsprang de fleste af deres vigtige værktøjsmaskiner af arbejdet med symaskiner.",
+      "sv": "Forskningsartikel om verktygsmaskiner i USA. Firman Brown & Sharpe började med symaskiner i slutet av 1850-talet och massproducerade Willcox & Gibbs. Enligt författaren kom de flesta av deras viktiga verktygsmaskiner ur arbetet med symaskiner.",
+      "en": "Research article on machine tools in the USA. Brown & Sharpe began with sewing machines in the late 1850s and mass-produced the Willcox & Gibbs. According to the author, most of the firm's important machine tools grew out of its sewing machine work.",
+      "de": "Forschungsartikel über Werkzeugmaschinen in den USA. Die Firma Brown & Sharpe begann Ende der 1850er Jahre mit Nähmaschinen und baute die Willcox & Gibbs in Serie. Laut dem Artikel gingen die meisten wichtigen Werkzeugmaschinen der Firma aus der Arbeit an Nähmaschinen hervor."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "huckerby-niche-2023",
+    "nr": 3579,
+    "tittel": "Many A Good Woman: The Sewing Machine as a Tool for Controlling Women's Productive Energies, 1850-1900",
+    "utgiver": "Sam Huckerby, Network in Canadian History & Environment (NiCHE)",
+    "url": "https://niche-canada.org/2023/05/23/many-a-good-woman-the-sewing-machine-as-a-tool-for-controlling-womens-productive-energies-1850-1900/",
+    "ressurstype": "blogg",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2023-05-23",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Sam Huckerby",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Bloggartikkel som bygger på en studentoppgave. Forfatteren mener at symaskinen gjorde arbeidet raskere, men ikke mindre. Arbeidsgiverne trengte færre kvinner og ventet mer av dem som var igjen. Kvinner som sydde for lønn, måtte ofte kjøpe eller leie maskinen selv, mens lønnen forble lav.",
+      "da": "Blogartikel, der bygger på en studenteropgave. Forfatteren mener, at symaskinen gjorde arbejdet hurtigere, men ikke mindre. Arbejdsgiverne behøvede færre kvinder og ventede mere af dem, der var tilbage. Kvinder, der syede for løn, måtte ofte selv købe eller leje maskinen, mens lønnen forblev lav.",
+      "sv": "Bloggartikel som bygger på en studentuppsats. Författaren menar att symaskinen gjorde arbetet snabbare men inte mindre. Arbetsgivarna behövde färre kvinnor och väntade sig mer av dem som var kvar. Kvinnor som sydde för lön fick ofta själva köpa eller hyra maskinen, medan lönen förblev låg.",
+      "en": "Blog article based on a student essay. The author argues that the sewing machine made work faster but not less. Employers needed fewer women and expected more of those who remained. Women who sewed for wages often had to buy or rent the machine themselves, while pay stayed low.",
+      "de": "Blogartikel auf Grundlage einer Studienarbeit. Die Nähmaschine machte die Arbeit laut dem Text schneller, aber nicht weniger. Arbeitgeber brauchten weniger Frauen und erwarteten mehr von den übrigen. Frauen, die für Lohn nähten, mussten die Maschine oft selbst kaufen oder mieten, während der Lohn niedrig blieb."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "kupferschmidt-midtosten-2004",
+    "nr": 1752,
+    "tittel": "The Social History of the Sewing Machine in the Middle East",
+    "utgiver": "Uri M. Kupferschmidt, Die Welt des Islams 44(2), s. 195–213",
+    "url": "https://doi.org/10.1163/1570060042171402",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2004",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Uri M. Kupferschmidt",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "ikke_testet",
+    "lenke_testet": "",
+    "hva_kilden_skrev": {
+      "no": "Artikkel om symaskinens sosialhistorie i Midtøsten. Den er også kapittel 3 i forfatterens bok «The Diffusion of “Small” Western Technologies in the Middle East» fra 2023 (ISBN 9783110777192). Kilden er ikke lest. Den er funnet i litteraturlistene til annen forskning.",
+      "da": "Artikel om symaskinens socialhistorie i Mellemøsten. Den er også kapitel 3 i forfatterens bog »The Diffusion of “Small” Western Technologies in the Middle East« fra 2023 (ISBN 9783110777192). Kilden er ikke læst. Den er fundet i litteraturlisterne til anden forskning.",
+      "sv": "Artikel om symaskinens socialhistoria i Mellanöstern. Den är också kapitel 3 i författarens bok ”The Diffusion of ‘Small’ Western Technologies in the Middle East” från 2023 (ISBN 9783110777192). Källan är inte läst. Den hittades i litteraturlistorna till annan forskning.",
+      "en": "Article on the social history of the sewing machine in the Middle East. It is also chapter 3 in the author's 2023 book “The Diffusion of ‘Small’ Western Technologies in the Middle East” (ISBN 9783110777192). The source has not been read. It was found in the reference lists of other research.",
+      "de": "Artikel über die Sozialgeschichte der Nähmaschine im Nahen Osten. Er ist auch Kapitel 3 im Buch „The Diffusion of ‚Small‘ Western Technologies in the Middle East“ von 2023 (ISBN 9783110777192). Die Quelle wurde nicht gelesen. Sie wurde in den Literaturlisten anderer Forschung gefunden."
+    },
+    "tilgang": "ikke_lest",
+    "andre_lenker": [
+      "https://www.degruyterbrill.com/document/doi/10.1515/9783110777222/html"
+    ],
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Uri M. Kupferschmidt",
+      "publisert_i": "Die Welt des Islams 44(2), s. 195–213",
+      "doi": "10.1163/1570060042171402",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "coffin-kreditt-1994",
+    "nr": 1753,
+    "tittel": "Credit, Consumption, and Images of Women's Desires: Selling the Sewing Machine in Late Nineteenth-Century France",
+    "utgiver": "Judith G. Coffin, French Historical Studies 18(3), s. 749–783",
+    "url": "https://doi.org/10.2307/286691",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1994",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Judith G. Coffin",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "ikke_testet",
+    "lenke_testet": "",
+    "hva_kilden_skrev": {
+      "no": "Artikkel om hvordan symaskiner ble solgt på kreditt i Frankrike sent på 1800-tallet, og om bildene av kvinner i reklamen. Kilden er ikke lest. Den er funnet i litteraturlistene til annen forskning.",
+      "da": "Artikel om, hvordan symaskiner blev solgt på kredit i Frankrig sent i 1800-tallet, og om billederne af kvinder i reklamen. Kilden er ikke læst. Den er fundet i litteraturlisterne til anden forskning.",
+      "sv": "Artikel om hur symaskiner såldes på kredit i Frankrike i slutet av 1800-talet och om bilderna av kvinnor i reklamen. Källan är inte läst. Den hittades i litteraturlistorna till annan forskning.",
+      "en": "Article on how sewing machines were sold on credit in France in the late 1800s, and on the images of women in the advertising. The source has not been read. It was found in the reference lists of other research.",
+      "de": "Artikel über den Verkauf von Nähmaschinen auf Kredit in Frankreich im späten 19. Jahrhundert und über die Bilder von Frauen in der Werbung. Die Quelle wurde nicht gelesen. Sie wurde in den Literaturlisten anderer Forschung gefunden."
+    },
+    "tilgang": "ikke_lest",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Judith G. Coffin",
+      "publisert_i": "French Historical Studies 18(3), s. 749–783",
+      "doi": "10.2307/286691",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "taylor-indonesia-2012",
+    "nr": 1754,
+    "tittel": "The Sewing-Machine in Colonial-Era Photographs: A Record from Dutch Indonesia",
+    "utgiver": "Jean Gelman Taylor, Modern Asian Studies 46(1), s. 71–95",
+    "url": "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/sewingmachine-in-colonialera-photographs-a-record-from-dutch-indonesia/9F26B208CE52F5DF7AC49F71DEE22A5B",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2012",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Jean Gelman Taylor",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Artikkel som bruker fotografier og tidlig film fra Indonesia i kolonitiden til å vise hvordan vanlige folk tok i bruk symaskinen. Lokale skreddere og syersker fikk nye muligheter for arbeid. Bare sammendraget er lest.",
+      "da": "Artikel, der bruger fotografier og tidlig film fra Indonesien i kolonitiden til at vise, hvordan almindelige mennesker tog symaskinen i brug. Lokale skræddere og syersker fik nye muligheder for arbejde. Kun resuméet er læst.",
+      "sv": "Artikel som använder fotografier och tidig film från Indonesien under kolonialtiden för att visa hur vanliga människor började använda symaskinen. Lokala skräddare och sömmerskor fick nya möjligheter till arbete. Bara sammanfattningen är läst.",
+      "en": "Article using photographs and early film from colonial-era Indonesia to show how ordinary people took up the sewing machine. Local tailors and seamstresses gained new chances of work. Only the abstract has been read.",
+      "de": "Artikel, der mit Fotografien und frühen Filmen aus dem kolonialen Indonesien zeigt, wie gewöhnliche Menschen die Nähmaschine nutzten. Örtliche Schneider und Näherinnen bekamen neue Arbeitsmöglichkeiten. Nur die Zusammenfassung wurde gelesen."
+    },
+    "tilgang": "sammendrag",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Jean Gelman Taylor",
+      "publisert_i": "Modern Asian Studies 46(1), s. 71–95",
+      "doi": "10.1017/S0026749X11000576",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "thomson-laering-1987",
+    "nr": 1755,
+    "tittel": "Learning by Selling and Invention: The Case of the Sewing Machine",
+    "utgiver": "Ross Thomson, The Journal of Economic History 47(2), s. 433–445",
+    "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/learning-by-selling-and-invention-the-case-of-the-sewing-machine/EACFA9ED8CCDE7F6BB12F2E6CE62C3E0",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1987",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Ross Thomson",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Artikkel som bruker om lag 3500 patenter til å vise at salget førte til nye oppfinnelser. Der symaskiner ble solgt, begynte flere å ta patent på forbedringer. Bare sammendraget er lest.",
+      "da": "Artikel, der bruger omkring 3500 patenter til at vise, at salget førte til nye opfindelser. Hvor symaskiner blev solgt, begyndte flere at tage patent på forbedringer. Kun resuméet er læst.",
+      "sv": "Artikel som använder omkring 3500 patent för att visa att försäljningen ledde till nya uppfinningar. Där symaskiner såldes började fler ta patent på förbättringar. Bara sammanfattningen är läst.",
+      "en": "Article using about 3,500 patents to show that sales led to new inventions. Where sewing machines were sold, more people began to patent improvements. Only the abstract has been read.",
+      "de": "Artikel, der anhand von etwa 3500 Patenten zeigt, dass der Verkauf zu neuen Erfindungen führte. Wo Nähmaschinen verkauft wurden, meldeten mehr Menschen Verbesserungen zum Patent an. Nur die Zusammenfassung wurde gelesen."
+    },
+    "tilgang": "sammendrag",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Ross Thomson",
+      "publisert_i": "The Journal of Economic History 47(2), s. 433–445",
+      "doi": "10.1017/S0022050700048178",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "casson-godley-2007",
+    "nr": 1756,
+    "tittel": "Revisiting the Emergence of the Modern Business Enterprise: Entrepreneurship and the Singer Global Distribution System",
+    "utgiver": "Mark Casson og Andrew Godley, Journal of Management Studies 44(7), s. 1064–1077",
+    "url": "https://ideas.repec.org/a/bla/jomstd/v44y2007i7p1064-1077.html",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2007",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Mark Casson og Andrew Godley",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Artikkel som bruker Singer som eksempel på hvordan det moderne storselskapet vokste fram. Forfatterne mener at nye ideer fra gründere betydde mer enn rutinemessig ledelse. Bare sammendraget er lest.",
+      "da": "Artikel, der bruger Singer som eksempel på, hvordan den moderne storvirksomhed voksede frem. Forfatterne mener, at nye idéer fra iværksættere betød mere end rutinepræget ledelse. Kun resuméet er læst.",
+      "sv": "Artikel som använder Singer som exempel på hur det moderna storföretaget växte fram. Författarna menar att nya idéer från entreprenörer betydde mer än rutinmässig ledning. Bara sammanfattningen är läst.",
+      "en": "Article using Singer as an example of how the modern large company emerged. The authors argue that new ideas from entrepreneurs mattered more than routine management. Only the abstract has been read.",
+      "de": "Artikel, der Singer als Beispiel für die Entstehung des modernen Großunternehmens nimmt. Neue unternehmerische Ideen zählten demnach mehr als routinemäßige Leitung. Nur die Zusammenfassung wurde gelesen."
+    },
+    "tilgang": "sammendrag",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Mark Casson og Andrew Godley",
+      "publisert_i": "Journal of Management Studies 44(7), s. 1064–1077",
+      "doi": "10.1111/j.1467-6486.2007.00723.x",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "davies-bhr-1969",
+    "nr": 1757,
+    "tittel": "“Peacefully Working to Conquer the World:” The Singer Manufacturing Company in Foreign Markets, 1854–1889",
+    "utgiver": "Robert B. Davies, Business History Review 43(3), s. 299–325",
+    "url": "https://cambridge.org/core/journals/business-history-review/article/peacefully-working-to-conquer-the-world-the-singer-manufacturing-company-in-foreign-markets-18541889/AB824596B633304B1BE2CE0317C5EB08",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1969",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Robert B. Davies",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Artikkel om Singer i utlandet, fra den forsiktige starten i 1854 til firmaet var størst i bransjen i 1889. Dette er en egen artikkel, ikke boken med samme hovedtittel. Bare sammendraget er lest.",
+      "da": "Artikel om Singer i udlandet, fra den forsigtige start i 1854 til firmaet var størst i branchen i 1889. Dette er en selvstændig artikel, ikke bogen med samme hovedtitel. Kun resuméet er læst.",
+      "sv": "Artikel om Singer utomlands, från den försiktiga starten 1854 till att företaget var störst i branschen 1889. Detta är en egen artikel, inte boken med samma huvudtitel. Bara sammanfattningen är läst.",
+      "en": "Article on Singer abroad, from its small start in 1854 until it dominated the industry in 1889. This is a separate article, not the book with the same main title. Only the abstract has been read.",
+      "de": "Artikel über Singer im Ausland, vom kleinen Anfang 1854 bis zur führenden Stellung in der Branche 1889. Dies ist ein eigener Artikel, nicht das Buch mit demselben Haupttitel. Nur die Zusammenfassung wurde gelesen."
+    },
+    "tilgang": "sammendrag",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Robert B. Davies",
+      "publisert_i": "Business History Review 43(3), s. 299–325",
+      "doi": "10.2307/3112385",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "connolly-forsvant-1999",
+    "nr": 1758,
+    "tittel": "The Disappearance of the Domestic Sewing Machine, 1890–1925",
+    "utgiver": "Marguerite Connolly, Winterthur Portfolio 34(1), s. 31–48",
+    "url": "https://doi.org/10.1086/496761",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1999",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Marguerite Connolly",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "ikke_testet",
+    "lenke_testet": "",
+    "hva_kilden_skrev": {
+      "no": "Artikkel om hvordan symaskinen forsvant ut av hjemmene mellom 1890 og 1925, ifølge tittelen. Kilden er ikke lest. Den er funnet i litteraturlistene til annen forskning.",
+      "da": "Artikel om, hvordan symaskinen forsvandt ud af hjemmene mellem 1890 og 1925, ifølge titlen. Kilden er ikke læst. Den er fundet i litteraturlisterne til anden forskning.",
+      "sv": "Artikel om hur symaskinen försvann ur hemmen mellan 1890 och 1925, enligt titeln. Källan är inte läst. Den hittades i litteraturlistorna till annan forskning.",
+      "en": "Article on how the sewing machine disappeared from the home between 1890 and 1925, judging by the title. The source has not been read. It was found in the reference lists of other research.",
+      "de": "Artikel darüber, wie die Nähmaschine zwischen 1890 und 1925 aus den Haushalten verschwand, dem Titel nach. Die Quelle wurde nicht gelesen. Sie wurde in den Literaturlisten anderer Forschung gefunden."
+    },
+    "tilgang": "ikke_lest",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Marguerite Connolly",
+      "publisert_i": "Winterthur Portfolio 34(1), s. 31–48",
+      "doi": "10.1086/496761",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "connolly-avhandling-1994",
+    "nr": 1759,
+    "tittel": "The transformation of home sewing and the sewing machine in America, 1850-1929",
+    "utgiver": "Marguerite A. Connolly, avhandling (utlån gjennom bibliotek)",
+    "url": "https://findit.library.nd.edu/Record/002317767",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1994",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Marguerite A. Connolly",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Avhandling om hvordan hjemmesømmen og symaskinen i USA forandret seg fra 1850 til 1929. Den er funnet i en bibliotekkatalog og må lånes eller bestilles. Kilden er ikke lest. Den er funnet i litteraturlistene til annen forskning.",
+      "da": "Afhandling om, hvordan hjemmesyningen og symaskinen i USA ændrede sig fra 1850 til 1929. Den er fundet i et bibliotekskatalog og skal lånes eller bestilles. Kilden er ikke læst. Den er fundet i litteraturlisterne til anden forskning.",
+      "sv": "Avhandling om hur hemsömnaden och symaskinen i USA förändrades från 1850 till 1929. Den hittades i en bibliotekskatalog och måste lånas eller beställas. Källan är inte läst. Den hittades i litteraturlistorna till annan forskning.",
+      "en": "Thesis on how home sewing and the sewing machine in America changed from 1850 to 1929. It was found in a library catalogue and has to be borrowed or ordered. The source has not been read. It was found in the reference lists of other research.",
+      "de": "Abschlussarbeit darüber, wie sich das Nähen zu Hause und die Nähmaschine in den USA von 1850 bis 1929 veränderten. Sie steht in einem Bibliothekskatalog und muss ausgeliehen oder bestellt werden. Die Quelle wurde nicht gelesen. Sie wurde in den Literaturlisten anderer Forschung gefunden."
+    },
+    "tilgang": "ikke_lest",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Marguerite A. Connolly",
+      "publisert_i": "avhandling (utlån gjennom bibliotek)",
+      "doi": "",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "douglas-parlor-1982",
+    "nr": 1760,
+    "tittel": "The Machine in the Parlor: A Dialectical Analysis of the Sewing Machine",
+    "utgiver": "Diane M. Douglas, The Journal of American Culture 5(1), s. 20–29",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1542-734X.1982.0501_20.x",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1982",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Diane M. Douglas",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "ikke_testet",
+    "lenke_testet": "",
+    "hva_kilden_skrev": {
+      "no": "Artikkel om symaskinen som gjenstand i stuen. Flere senere arbeider om kjønn og symaskiner viser til den. Kilden er ikke lest. Den er funnet i litteraturlistene til annen forskning.",
+      "da": "Artikel om symaskinen som genstand i stuen. Flere senere arbejder om køn og symaskiner henviser til den. Kilden er ikke læst. Den er fundet i litteraturlisterne til anden forskning.",
+      "sv": "Artikel om symaskinen som föremål i vardagsrummet. Flera senare arbeten om kön och symaskiner hänvisar till den. Källan är inte läst. Den hittades i litteraturlistorna till annan forskning.",
+      "en": "Article on the sewing machine as an object in the parlour. Several later works on gender and sewing machines refer to it. The source has not been read. It was found in the reference lists of other research.",
+      "de": "Artikel über die Nähmaschine als Gegenstand in der Wohnstube. Mehrere spätere Arbeiten über Geschlecht und Nähmaschinen verweisen darauf. Die Quelle wurde nicht gelesen. Sie wurde in den Literaturlisten anderer Forschung gefunden."
+    },
+    "tilgang": "ikke_lest",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Diane M. Douglas",
+      "publisert_i": "The Journal of American Culture 5(1), s. 20–29",
+      "doi": "10.1111/j.1542-734X.1982.0501_20.x",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "gregory-superseding-2014",
+    "nr": 1761,
+    "tittel": "Superseding the Seamstress — The Sewing Machine, from Invention to Mass Production in a Generation",
+    "utgiver": "Martin Gregory, The International Journal for the History of Engineering & Technology 84(2), s. 115–134",
+    "url": "https://eld.bl.uk/catalog/100024888062_0x000001",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2014",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Martin Gregory",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Artikkel om veien fra oppfinnelse til masseproduksjon av symaskiner. Bransjen tok i bruk avbetaling og innbytte, og den drev fram bedre verktøymaskiner og deler som kunne byttes. Bare sammendraget er lest.",
+      "da": "Artikel om vejen fra opfindelse til masseproduktion af symaskiner. Branchen tog afbetaling og byttehandel i brug, og den drev bedre værktøjsmaskiner og udskiftelige dele frem. Kun resuméet er læst.",
+      "sv": "Artikel om vägen från uppfinning till massproduktion av symaskiner. Branschen införde avbetalning och inbyte, och den drev fram bättre verktygsmaskiner och utbytbara delar. Bara sammanfattningen är läst.",
+      "en": "Article on the road from invention to mass production of sewing machines. The industry introduced hire purchase and part exchange, and drove forward better machine tools and interchangeable parts. Only the abstract has been read.",
+      "de": "Artikel über den Weg der Nähmaschine von der Erfindung zur Massenproduktion. Die Branche führte Ratenkauf und Inzahlungnahme ein und trieb bessere Werkzeugmaschinen und austauschbare Teile voran. Nur die Zusammenfassung wurde gelesen."
+    },
+    "tilgang": "sammendrag",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Martin Gregory",
+      "publisert_i": "The International Journal for the History of Engineering & Technology 84(2), s. 115–134",
+      "doi": "10.1179/1758120614Z.00000000045",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "godley-global-2001",
+    "nr": 1762,
+    "tittel": "The global diffusion of the sewing machine, 1850–1914",
+    "utgiver": "Andrew Godley, Research in Economic History 20, s. 1–45",
+    "url": "https://emerald.com/insight/content/doi/10.1016/S0363-3268(01)20002-0",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2001",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Andrew Godley",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Artikkel med de første anslagene for hvor mange som tok i bruk symaskinen i 18 land fram til 1914. Rike land kjøpte flest, men målt mot inntekten kjøpte fattigere land forholdsvis mer. Forlaget tok 31 dollar for teksten i desember 2026. Bare sammendraget er lest.",
+      "da": "Artikel med de første skøn over, hvor mange der tog symaskinen i brug i 18 lande frem til 1914. Rige lande købte flest, men målt mod indkomsten købte fattigere lande forholdsvis mere. Forlaget tog 31 dollar for teksten i december 2026. Kun resuméet er læst.",
+      "sv": "Artikel med de första uppskattningarna av hur många som började använda symaskinen i 18 länder fram till 1914. Rika länder köpte flest, men i förhållande till inkomsten köpte fattigare länder mer. Förlaget tog 31 dollar för texten i december 2026. Bara sammanfattningen är läst.",
+      "en": "Article with the first estimates of how widely the sewing machine was adopted in 18 countries up to 1914. Rich countries bought the most, but relative to income poorer countries bought more. The publisher charged 31 dollars for the text in December 2026. Only the abstract has been read.",
+      "de": "Artikel mit den ersten Schätzungen zur Verbreitung der Nähmaschine in 18 Ländern bis 1914. Reiche Länder kauften am meisten, gemessen am Einkommen kauften ärmere Länder jedoch mehr. Der Verlag verlangte im Dezember 2026 31 Dollar für den Text. Nur die Zusammenfassung wurde gelesen."
+    },
+    "tilgang": "sammendrag",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Andrew Godley",
+      "publisert_i": "Research in Economic History 20, s. 1–45",
+      "doi": "10.1016/S0363-3268(01)20002-0",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "domosh-russland-2010",
+    "nr": 1763,
+    "tittel": "Uncovering the Friction of Globalization: American Commercial Embeddedness and Landscape in Revolutionary-Era Russia",
+    "utgiver": "Mona Domosh, Annals of the Association of American Geographers 100(2), s. 427–443",
+    "url": "https://doi.org/10.1080/00045601003638733",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2010",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Mona Domosh",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "ikke_testet",
+    "lenke_testet": "",
+    "hva_kilden_skrev": {
+      "no": "Artikkel som sammenligner hvordan Singer og International Harvester klarte seg i Russland de to første tiårene av 1900-tallet. Det er ikke bekreftet at teksten koster penger, bare at den ikke var merket som åpen. Bare sammendraget er lest.",
+      "da": "Artikel, der sammenligner, hvordan Singer og International Harvester klarede sig i Rusland i de to første årtier af 1900-tallet. Det er ikke bekræftet, at teksten koster penge, kun at den ikke var mærket som åben. Kun resuméet er læst.",
+      "sv": "Artikel som jämför hur Singer och International Harvester klarade sig i Ryssland under 1900-talets två första årtionden. Det är inte bekräftat att texten kostar pengar, bara att den inte var märkt som öppen. Bara sammanfattningen är läst.",
+      "en": "Article comparing how Singer and International Harvester fared in Russia in the first two decades of the 1900s. It is not confirmed that the text costs money, only that it was not marked as open. Only the abstract has been read.",
+      "de": "Artikel, der vergleicht, wie es Singer und International Harvester in den ersten zwei Jahrzehnten des 20. Jahrhunderts in Russland erging. Es ist nicht bestätigt, dass der Text Geld kostet, nur dass er nicht als frei gekennzeichnet war. Nur die Zusammenfassung wurde gelesen."
+    },
+    "tilgang": "sammendrag",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Mona Domosh",
+      "publisert_i": "Annals of the Association of American Geographers 100(2), s. 427–443",
+      "doi": "10.1080/00045601003638733",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "bently-singer-2019",
+    "nr": 1764,
+    "tittel": "Singer Sewing Machine",
+    "utgiver": "Lionel Bently, kapittel 8 i A History of Intellectual Property in 50 Objects, Cambridge University Press, s. 72–79",
+    "url": "https://www.cambridge.org/core/books/abs/history-of-intellectual-property-in-50-objects/singer-sewing-machine/639146D13072581A583E1B9D1499E1AA",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2019",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Lionel Bently",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Bokkapittel om hvordan patenter og varemerker preget symaskinen. Først kom patentstridene, senere striden mellom produsentene om navn og merker. Bare sammendraget er lest.",
+      "da": "Bogkapitel om, hvordan patenter og varemærker prægede symaskinen. Først kom patentstridighederne, senere striden mellem producenterne om navne og mærker. Kun resuméet er læst.",
+      "sv": "Bokkapitel om hur patent och varumärken präglade symaskinen. Först kom patentstriderna, senare striden mellan tillverkarna om namn och märken. Bara sammanfattningen är läst.",
+      "en": "Book chapter on how patents and trademarks shaped the sewing machine. First came the patent disputes, later the fight between makers over names and brands. Only the abstract has been read.",
+      "de": "Buchkapitel darüber, wie Patente und Marken die Nähmaschine prägten. Zuerst kamen die Patentstreitigkeiten, später der Streit der Hersteller um Namen und Marken. Nur die Zusammenfassung wurde gelesen."
+    },
+    "tilgang": "sammendrag",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Lionel Bently",
+      "publisert_i": "kapittel 8 i A History of Intellectual Property in 50 Objects, Cambridge University Press, s. 72–79",
+      "doi": "10.1017/9781108325806.009",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "kramarae-sweatshops",
+    "nr": 1765,
+    "tittel": "Talk of Sewing Circles and Sweatshops",
+    "utgiver": "Cheris Kramarae, kapittel i Technology and Women's Voices, Routledge, s. 135–142",
+    "url": "https://www.taylorfrancis.com/chapters/edit/10.4324/9780203221938-10/talk-sewing-circles-sweatshops-cheris-kramarae",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2004",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Cheris Kramarae",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Bokkapittel om hva amerikanske blader på 1850-tallet ventet av symaskinen. Den skulle gi syersker lettere arbeid og kvinner mer tid, men slik gikk det ikke for dem som sydde lange dager. Det er ikke bekreftet om teksten koster penger. Bare sammendraget er lest.",
+      "da": "Bogkapitel om, hvad amerikanske blade i 1850'erne ventede af symaskinen. Den skulle give syersker lettere arbejde og kvinder mere tid, men sådan gik det ikke for dem, der syede lange dage. Det er ikke bekræftet, om teksten koster penge. Kun resuméet er læst.",
+      "sv": "Bokkapitel om vad amerikanska tidskrifter på 1850-talet väntade sig av symaskinen. Den skulle ge sömmerskor lättare arbete och kvinnor mer tid, men så blev det inte för dem som sydde långa dagar. Det är inte bekräftat om texten kostar pengar. Bara sammanfattningen är läst.",
+      "en": "Book chapter on what American magazines in the 1850s expected of the sewing machine. It was to ease seamstresses' work and give women more time, but that did not happen for those who sewed long hours. Whether the text costs money is not confirmed. Only the abstract has been read.",
+      "de": "Buchkapitel darüber, was amerikanische Zeitschriften in den 1850er Jahren von der Nähmaschine erwarteten. Sie sollte Näherinnen entlasten und Frauen mehr Zeit geben, doch für jene mit langen Arbeitstagen kam es anders. Ob der Text Geld kostet, ist nicht bestätigt. Nur die Zusammenfassung wurde gelesen."
+    },
+    "tilgang": "sammendrag",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Cheris Kramarae",
+      "publisert_i": "kapittel i Technology and Women's Voices, Routledge, s. 135–142",
+      "doi": "10.4324/9780203221938-10",
+      "isbn": ""
+    }
+  },
+  {
+    "id": "bok-burman-1999",
+    "nr": 1865,
+    "tittel": "The Culture of Sewing: Gender, Consumption and Home Dressmaking",
+    "utgiver": "Barbara Burman (red.), Berg",
+    "url": "https://www.adlibris.com/nb/bok/the-culture-of-sewing-9781859732038",
+    "ressurstype": "bok",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1999",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Barbara Burman (red.)",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "ikke_testet",
+    "lenke_testet": "",
+    "hva_kilden_skrev": {
+      "no": "Artikkelsamling om hjemmesøm. Flere kapitler handler om symaskinen, blant annet hvordan den kom inn i hjemmet, og hvordan den ble solgt til familier. Dette er boken som oftest gikk igjen i litteraturlistene. Kilden er ikke lest. Den er funnet i litteraturlistene til annen forskning.",
+      "da": "Artikelsamling om hjemmesyning. Flere kapitler handler om symaskinen, blandt andet hvordan den kom ind i hjemmet, og hvordan den blev solgt til familier. Det er den bog, der oftest gik igen i litteraturlisterne. Kilden er ikke læst. Den er fundet i litteraturlisterne til anden forskning.",
+      "sv": "Artikelsamling om hemsömnad. Flera kapitel handlar om symaskinen, bland annat hur den kom in i hemmet och hur den såldes till familjer. Det är den bok som oftast återkom i litteraturlistorna. Källan är inte läst. Den hittades i litteraturlistorna till annan forskning.",
+      "en": "Collection of articles on home sewing. Several chapters are about the sewing machine, including how it entered the home and how it was sold to families. This is the book that appeared most often in the reference lists. The source has not been read. It was found in the reference lists of other research.",
+      "de": "Aufsatzsammlung über das Nähen zu Hause. Mehrere Kapitel behandeln die Nähmaschine, etwa wie sie ins Haus kam und wie sie an Familien verkauft wurde. Dieses Buch kam in den Literaturlisten am häufigsten vor. Die Quelle wurde nicht gelesen. Sie wurde in den Literaturlisten anderer Forschung gefunden."
+    },
+    "tilgang": "ikke_lest",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Barbara Burman (red.)",
+      "publisert_i": "Berg",
+      "doi": "",
+      "isbn": "9781859732038"
+    },
+    "bok": {
+      "forfatter": "Barbara Burman (red.)",
+      "forlag": "Berg",
+      "sted": "",
+      "isbn": "9781859732038",
+      "emne": "historie",
+      "referanse_fra": "Litteraturlister i forskning på kildelisten",
+      "referanse_type": "litteraturliste",
+      "merknad": ""
+    }
+  },
+  {
+    "id": "bok-carstensen-1984",
+    "nr": 1866,
+    "tittel": "American Enterprise in Foreign Markets: Studies of Singer and International Harvester in Imperial Russia",
+    "utgiver": "Fred V. Carstensen, University of North Carolina Press",
+    "url": "https://www.cambridge.org/core/journals/business-history-review/article/american-enterprise-in-foreign-markets-singer-and-international-harvester-in-imperial-russia-by-fred-v-carstensen-chapel-hill-university-of-north-carolina-press-1984-vii-289-pp-2995/E5878B7FD397734CD13FC96565081DFE",
+    "ressurstype": "bok",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1984",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Fred V. Carstensen",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "ikke_testet",
+    "lenke_testet": "",
+    "hva_kilden_skrev": {
+      "no": "Bok om Singer og International Harvester i Russland i keisertiden. Lenken går til en bokanmeldelse, for boken selv ble ikke funnet åpent på nettet. Kilden er ikke lest. Den er funnet i litteraturlistene til annen forskning.",
+      "da": "Bog om Singer og International Harvester i Rusland i kejsertiden. Linket går til en boganmeldelse, for selve bogen blev ikke fundet åbent på nettet. Kilden er ikke læst. Den er fundet i litteraturlisterne til anden forskning.",
+      "sv": "Bok om Singer och International Harvester i Ryssland under kejsartiden. Länken går till en bokrecension, eftersom själva boken inte hittades öppet på nätet. Källan är inte läst. Den hittades i litteraturlistorna till annan forskning.",
+      "en": "Book on Singer and International Harvester in imperial Russia. The link goes to a book review, as the book itself was not found openly online. The source has not been read. It was found in the reference lists of other research.",
+      "de": "Buch über Singer und International Harvester im kaiserlichen Russland. Der Link führt zu einer Buchbesprechung, denn das Buch selbst wurde nicht frei im Netz gefunden. Die Quelle wurde nicht gelesen. Sie wurde in den Literaturlisten anderer Forschung gefunden."
+    },
+    "tilgang": "ikke_lest",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Fred V. Carstensen",
+      "publisert_i": "University of North Carolina Press",
+      "doi": "",
+      "isbn": ""
+    },
+    "bok": {
+      "forfatter": "Fred V. Carstensen",
+      "forlag": "University of North Carolina Press",
+      "sted": "",
+      "isbn": "",
+      "emne": "historie",
+      "referanse_fra": "Litteraturlister i forskning på kildelisten",
+      "referanse_type": "litteraturliste",
+      "merknad": ""
+    }
+  },
+  {
+    "id": "bok-coffin-1996",
+    "nr": 1867,
+    "tittel": "The Politics of Women's Work: The Paris Garment Trades, 1750-1915",
+    "utgiver": "Judith G. Coffin, Princeton University Press",
+    "url": "https://muse.jhu.edu/book/33789",
+    "ressurstype": "bok",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1996",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Judith G. Coffin",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Bok om sømarbeid i Paris fra 1750 til 1915. Ett kapittel handler om reklamen for symaskiner. Ifølge en bokanmeldelse rettet reklamen seg først mot arbeiderkvinner, senere også mot borgerlige kunder. ISBN-nummeret gjelder e-boken fra 2014. Kilden er ikke lest. Den er funnet i litteraturlistene til annen forskning.",
+      "da": "Bog om syarbejde i Paris fra 1750 til 1915. Et kapitel handler om reklamen for symaskiner. Ifølge en boganmeldelse henvendte reklamen sig først til arbejderkvinder, senere også til borgerlige kunder. ISBN-nummeret gælder e-bogen fra 2014. Kilden er ikke læst. Den er fundet i litteraturlisterne til anden forskning.",
+      "sv": "Bok om sömnadsarbete i Paris från 1750 till 1915. Ett kapitel handlar om reklamen för symaskiner. Enligt en bokrecension riktade sig reklamen först till arbetarkvinnor, senare också till borgerliga kunder. ISBN-numret gäller e-boken från 2014. Källan är inte läst. Den hittades i litteraturlistorna till annan forskning.",
+      "en": "Book on garment work in Paris from 1750 to 1915. One chapter is about sewing machine advertising. According to a book review, the advertising first addressed working women and later middle-class customers too. The ISBN is for the 2014 e-book. The source has not been read. It was found in the reference lists of other research.",
+      "de": "Buch über Näharbeit in Paris von 1750 bis 1915. Ein Kapitel handelt von der Werbung für Nähmaschinen. Laut einer Buchbesprechung richtete sie sich zuerst an Arbeiterinnen, später auch an bürgerliche Kundinnen. Die ISBN gehört zum E-Book von 2014. Die Quelle wurde nicht gelesen. Sie wurde in den Literaturlisten anderer Forschung gefunden."
+    },
+    "tilgang": "ikke_lest",
+    "andre_lenker": [
+      "https://core.ac.uk/download/224276729.pdf"
+    ],
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Judith G. Coffin",
+      "publisert_i": "Princeton University Press",
+      "doi": "",
+      "isbn": "9781400864324"
+    },
+    "bok": {
+      "forfatter": "Judith G. Coffin",
+      "forlag": "Princeton University Press",
+      "sted": "",
+      "isbn": "9781400864324",
+      "emne": "historie",
+      "referanse_fra": "Litteraturlister i forskning på kildelisten",
+      "referanse_type": "litteraturliste",
+      "merknad": ""
+    }
+  },
+  {
+    "id": "bok-wickramasinghe-2014",
+    "nr": 1868,
+    "tittel": "Metallic Modern: Everyday Machines in Colonial Sri Lanka",
+    "utgiver": "Nira Wickramasinghe, Berghahn Books",
+    "url": "https://www.berghahnbooks.com/title/WickramasingheMetallic",
+    "ressurstype": "bok",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2014",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Nira Wickramasinghe",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Bok om maskiner i hverdagen på Sri Lanka i kolonitiden. Forlaget opplyser at Singer-symaskinen er den viktigste maskinen i boken, og at kapittel 1 handler om den. Kilden er ikke lest. Den er funnet i litteraturlistene til annen forskning.",
+      "da": "Bog om maskiner i hverdagen på Sri Lanka i kolonitiden. Forlaget oplyser, at Singer-symaskinen er bogens vigtigste maskine, og at kapitel 1 handler om den. Kilden er ikke læst. Den er fundet i litteraturlisterne til anden forskning.",
+      "sv": "Bok om maskiner i vardagen på Sri Lanka under kolonialtiden. Förlaget uppger att Singer-symaskinen är den viktigaste maskinen i boken och att kapitel 1 handlar om den. Källan är inte läst. Den hittades i litteraturlistorna till annan forskning.",
+      "en": "Book on everyday machines in colonial Sri Lanka. The publisher says that the Singer sewing machine is the main machine in the book and that chapter 1 is about it. The source has not been read. It was found in the reference lists of other research.",
+      "de": "Buch über Maschinen im Alltag des kolonialen Sri Lanka. Laut Verlag ist die Singer-Nähmaschine die wichtigste Maschine im Buch, und Kapitel 1 handelt von ihr. Die Quelle wurde nicht gelesen. Sie wurde in den Literaturlisten anderer Forschung gefunden."
+    },
+    "tilgang": "ikke_lest",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Nira Wickramasinghe",
+      "publisert_i": "Berghahn Books",
+      "doi": "",
+      "isbn": "9781782382423"
+    },
+    "bok": {
+      "forfatter": "Nira Wickramasinghe",
+      "forlag": "Berghahn Books",
+      "sted": "",
+      "isbn": "9781782382423",
+      "emne": "historie",
+      "referanse_fra": "Litteraturlister i forskning på kildelisten",
+      "referanse_type": "litteraturliste",
+      "merknad": ""
+    }
+  },
+  {
+    "id": "bok-gordon-sarah-2009",
+    "nr": 1869,
+    "tittel": "“Make It Yourself”: Home Sewing, Gender, and Culture, 1890–1930",
+    "utgiver": "Sarah A. Gordon, Columbia University Press",
+    "url": "https://fulcrum.org/concern/monographs/pv63g130s?locale=en",
+    "ressurstype": "bok",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2009",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Sarah A. Gordon",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare enkeltfakta og bibliografiske opplysninger er brukt, med egne ord.",
+        "da": "Kun enkelte fakta og bibliografiske oplysninger er brugt, med egne ord.",
+        "sv": "Bara enstaka fakta och bibliografiska uppgifter har använts, med egna ord.",
+        "en": "Only single facts and bibliographic details are used, in our own words.",
+        "de": "Nur einzelne Fakten und bibliografische Angaben werden verwendet, in eigenen Worten."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Bok om hjemmesøm i USA fra 1890 til 1930. Et kapittel handler om dem som tjente penger på hjemmesøm, blant annet på symaskiner og mønstre. Utgaven på nettet ba om innlogging da den ble prøvd. Kilden er ikke lest. Den er funnet i litteraturlistene til annen forskning.",
+      "da": "Bog om hjemmesyning i USA fra 1890 til 1930. Et kapitel handler om dem, der tjente penge på hjemmesyning, blandt andet på symaskiner og mønstre. Netudgaven bad om login, da den blev prøvet. Kilden er ikke læst. Den er fundet i litteraturlisterne til anden forskning.",
+      "sv": "Bok om hemsömnad i USA från 1890 till 1930. Ett kapitel handlar om dem som tjänade pengar på hemsömnad, bland annat på symaskiner och mönster. Nätutgåvan bad om inloggning när den prövades. Källan är inte läst. Den hittades i litteraturlistorna till annan forskning.",
+      "en": "Book on home sewing in the USA from 1890 to 1930. One chapter is about those who made money from home sewing, including from sewing machines and patterns. The online edition asked for a login when it was tried. The source has not been read. It was found in the reference lists of other research.",
+      "de": "Buch über das Nähen zu Hause in den USA von 1890 bis 1930. Ein Kapitel handelt von denen, die daran verdienten, etwa mit Nähmaschinen und Schnittmustern. Die Online-Ausgabe verlangte beim Versuch eine Anmeldung. Die Quelle wurde nicht gelesen. Sie wurde in den Literaturlisten anderer Forschung gefunden."
+    },
+    "tilgang": "ikke_lest",
+    "betalingsmur": true,
+    "skaffes": {
+      "forfatter": "Sarah A. Gordon",
+      "publisert_i": "Columbia University Press",
+      "doi": "",
+      "isbn": "9780231142441"
+    },
+    "bok": {
+      "forfatter": "Sarah A. Gordon",
+      "forlag": "Columbia University Press",
+      "sted": "",
+      "isbn": "9780231142441",
+      "emne": "historie",
+      "referanse_fra": "Litteraturlister i forskning på kildelisten",
+      "referanse_type": "litteraturliste",
+      "merknad": ""
+    }
   }
 ]
