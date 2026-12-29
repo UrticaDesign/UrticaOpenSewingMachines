@@ -1,0 +1,611 @@
+{
+ "tittel": {
+  "no": "Ramon Casas Robert",
+  "da": "Ramon Casas Robert",
+  "sv": "Ramon Casas Robert",
+  "en": "Ramon Casas Robert",
+  "de": "Ramon Casas Robert"
+ },
+ "ingress": {
+  "no": "Katalansk oppfinner, 1905–1993",
+  "da": "Catalansk opfinder, 1905–1993",
+  "sv": "Katalansk uppfinnare, 1905–1993",
+  "en": "Catalan inventor, 1905–1993",
+  "de": "Katalanischer Erfinder, 1905–1993"
+ },
+ "forbehold": {
+  "no": "Nesten alt om livet hans kommer fra én artikkel, skrevet med hjelp fra familien. Lite er kjent om årene etter 1971.",
+  "da": "Næsten alt om hans liv kommer fra én artikel, skrevet med hjælp fra familien. Kun lidt vides om årene efter 1971.",
+  "sv": "Nästan allt om hans liv kommer från en enda artikel, skriven med hjälp av familjen. Lite är känt om åren efter 1971.",
+  "en": "Almost everything about his life comes from one article, written with help from the family. Little is known about the years after 1971.",
+  "de": "Fast alles über sein Leben stammt aus einem einzigen Artikel, der mit Hilfe der Familie entstand. Über die Jahre nach 1971 ist wenig bekannt."
+ },
+ "person": true,
+ "deler": [
+  {
+   "id": "fakta",
+   "tittel": {
+    "no": "Kort om",
+    "da": "Kort om",
+    "sv": "Kort om",
+    "en": "At a glance",
+    "de": "Kurz gefasst"
+   },
+   "avsnitt": [
+    {
+     "id": "fodt",
+     "tittel": {
+      "no": "Født",
+      "da": "Født",
+      "sv": "Född",
+      "en": "Born",
+      "de": "Geboren"
+     },
+     "tekst": {
+      "no": "18. februar 1905 i Barcelona, Spania",
+      "da": "18. februar 1905 i Barcelona, Spanien",
+      "sv": "18 februari 1905 i Barcelona, Spanien",
+      "en": "18 February 1905 in Barcelona, Spain",
+      "de": "18. Februar 1905 in Barcelona, Spanien"
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "dod",
+     "tittel": {
+      "no": "Død",
+      "da": "Død",
+      "sv": "Död",
+      "en": "Died",
+      "de": "Gestorben"
+     },
+     "tekst": {
+      "no": "25. mai 1993 i Genève, Sveits, 88 år gammel",
+      "da": "25. maj 1993 i Genève, Schweiz, 88 år gammel",
+      "sv": "25 maj 1993 i Genève, Schweiz, 88 år gammal",
+      "en": "25 May 1993 in Geneva, Switzerland, aged 88",
+      "de": "25. Mai 1993 in Genf, Schweiz, mit 88 Jahren"
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "yrke",
+     "tittel": {
+      "no": "Yrke",
+      "da": "Erhverv",
+      "sv": "Yrke",
+      "en": "Occupation",
+      "de": "Beruf"
+     },
+     "tekst": {
+      "no": "Oppfinner og teknisk rådgiver",
+      "da": "Opfinder og teknisk rådgiver",
+      "sv": "Uppfinnare och teknisk rådgivare",
+      "en": "Inventor and technical adviser",
+      "de": "Erfinder und technischer Berater"
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "bodde",
+     "tittel": {
+      "no": "Bodde i",
+      "da": "Boede i",
+      "sv": "Bodde i",
+      "en": "Lived in",
+      "de": "Lebte in"
+     },
+     "tekst": {
+      "no": "Barcelona og Genève",
+      "da": "Barcelona og Genève",
+      "sv": "Barcelona och Genève",
+      "en": "Barcelona and Geneva",
+      "de": "Barcelona und Genf"
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "kjent",
+     "tittel": {
+      "no": "Kjent for",
+      "da": "Kendt for",
+      "sv": "Känd för",
+      "en": "Known for",
+      "de": "Bekannt für"
+     },
+     "tekst": {
+      "no": "Symaskinen som ble Elna",
+      "da": "Symaskinen, der blev til Elna",
+      "sv": "Symaskinen som blev Elna",
+      "en": "The sewing machine that became the Elna",
+      "de": "Die Nähmaschine, aus der die Elna wurde"
+     },
+     "kilder": [
+      "fulls-casas-2024",
+      "needlebar-elna"
+     ]
+    },
+    {
+     "id": "symaskiner",
+     "tittel": {
+      "no": "Symaskiner",
+      "da": "Symaskiner",
+      "sv": "Symaskiner",
+      "en": "Sewing machines",
+      "de": "Nähmaschinen"
+     },
+     "tekst": {
+      "no": "Elna 1 «Grasshopper», Elna Supermatic og Elna Junior",
+      "da": "Elna 1 »Grasshopper«, Elna Supermatic og Elna Junior",
+      "sv": "Elna 1 ”Grasshopper”, Elna Supermatic och Elna Junior",
+      "en": "Elna 1 “Grasshopper”, Elna Supermatic and Elna Junior",
+      "de": "Elna 1 „Grasshopper“, Elna Supermatic und Elna Junior"
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inn",
+   "tittel": {
+    "no": "Innledning",
+    "da": "Indledning",
+    "sv": "Inledning",
+    "en": "Introduction",
+    "de": "Einleitung"
+   },
+   "avsnitt": [
+    {
+     "id": "innledning-1",
+     "tekst": {
+      "no": "Ramon Casas Robert konstruerte den bærbare symaskinen med smal arm som ble til Elna 1. Han begynte på den i Barcelona i 1933 og kom til Sveits etter at den spanske borgerkrigen brøt ut i 1936.",
+      "da": "Ramon Casas Robert konstruerede den bærbare symaskine med smal arm, der blev til Elna 1. Han begyndte på den i Barcelona i 1933 og kom til Schweiz, efter at den spanske borgerkrig brød ud i 1936.",
+      "sv": "Ramon Casas Robert konstruerade den bärbara symaskinen med smal arm som blev Elna 1. Han började på den i Barcelona 1933 och kom till Schweiz efter att spanska inbördeskriget brutit ut 1936.",
+      "en": "Ramon Casas Robert designed the portable sewing machine with a narrow arm that became the Elna 1. He began work on it in Barcelona in 1933 and came to Switzerland after the Spanish Civil War broke out in 1936.",
+      "de": "Ramon Casas Robert konstruierte die tragbare Nähmaschine mit schmalem Arm, aus der die Elna 1 wurde. Er begann 1933 in Barcelona damit und kam in die Schweiz, nachdem 1936 der Spanische Bürgerkrieg ausgebrochen war."
+     },
+     "kilder": [
+      "fulls-casas-2024",
+      "needlebar-elna"
+     ]
+    },
+    {
+     "id": "innledning-2",
+     "tekst": {
+      "no": "I Genève var han teknisk rådgiver for firmaet Tavaro til han ble pensjonist. Et katalansk ingeniørblad kalte ham i 2024 «den ukjente oppfinneren». Han er ikke den samme som maleren Ramon Casas.",
+      "da": "I Genève var han teknisk rådgiver for firmaet Tavaro, indtil han gik på pension. Et catalansk ingeniørblad kaldte ham i 2024 »den ukendte opfinder«. Han er ikke den samme som maleren Ramon Casas.",
+      "sv": "I Genève var han teknisk rådgivare åt företaget Tavaro fram till pensionen. En katalansk ingenjörstidning kallade honom 2024 ”den okände uppfinnaren”. Han är inte samma person som målaren Ramon Casas.",
+      "en": "In Geneva he was a technical adviser to the company Tavaro until he retired. In 2024 a Catalan engineering magazine called him “the unknown inventor”. He is not the same person as the painter Ramon Casas.",
+      "de": "In Genf war er bis zum Ruhestand technischer Berater der Firma Tavaro. Eine katalanische Ingenieurzeitschrift nannte ihn 2024 „den unbekannten Erfinder“. Er ist nicht mit dem Maler Ramon Casas zu verwechseln."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "liv",
+   "tittel": {
+    "no": "Liv og bakgrunn",
+    "da": "Liv og baggrund",
+    "sv": "Liv och bakgrund",
+    "en": "Life and background",
+    "de": "Leben und Herkunft"
+   },
+   "avsnitt": [
+    {
+     "id": "familien",
+     "tekst": {
+      "no": "Casas vokste opp i en velstående familie i Barcelona. Moren het Dolors. Morfaren, legen Bartomeu Robert, var borgermester i byen en kort tid i 1899.",
+      "da": "Casas voksede op i en velstående familie i Barcelona. Moren hed Dolors. Morfaren, lægen Bartomeu Robert, var borgmester i byen i en kort periode i 1899.",
+      "sv": "Casas växte upp i en förmögen familj i Barcelona. Modern hette Dolors. Morfadern, läkaren Bartomeu Robert, var borgmästare i staden en kort tid 1899.",
+      "en": "Casas grew up in a wealthy family in Barcelona. His mother was called Dolors. Her father, the physician Bartomeu Robert, was briefly mayor of the city in 1899.",
+      "de": "Casas wuchs in einer wohlhabenden Familie in Barcelona auf. Seine Mutter hieß Dolors. Ihr Vater, der Arzt Bartomeu Robert, war 1899 kurze Zeit Bürgermeister der Stadt."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "utdanning",
+     "tekst": {
+      "no": "Han gikk på en skole for elektrisitet og mekanikk, der undervisningen var praktisk. Tidlig i 1930-årene hadde han ingen lønnet jobb. Ingeniørbladet beskriver ham som usikker på hvilken vei han skulle gå. Han tok likevel patent på flere ting, blant annet et gir til sykler og en dørstopper som ga fra seg parfyme.",
+      "da": "Han gik på en skole for elektricitet og mekanik, hvor undervisningen var praktisk. Tidligt i 1930’erne havde han ikke noget lønnet arbejde. Ingeniørbladet beskriver ham som usikker på, hvilken vej han skulle gå. Han tog alligevel patent på flere ting, blandt andet et gear til cykler og en dørstopper, der afgav parfume.",
+      "sv": "Han gick i en skola för elektricitet och mekanik där undervisningen var praktisk. I början av 1930-talet hade han inget avlönat arbete. Ingenjörstidningen beskriver honom som osäker på vilken väg han skulle ta. Ändå tog han patent på flera saker, bland annat en växel för cyklar och ett dörrstopp som avgav parfym.",
+      "en": "He attended a school of electricity and mechanics where the teaching was practical. In the early 1930s he had no paid job. The engineering magazine describes him as unsure which path to take. Even so, he patented several things, among them a bicycle gear and a doorstop that gave off perfume.",
+      "de": "Er besuchte eine Schule für Elektrizität und Mechanik mit praktischem Unterricht. Anfang der 1930er-Jahre hatte er keine bezahlte Arbeit. Die Ingenieurzeitschrift beschreibt ihn als unschlüssig, welchen Weg er einschlagen sollte. Trotzdem ließ er sich mehrere Dinge patentieren, darunter eine Fahrradschaltung und einen Türstopper, der Parfüm abgab."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arbeidet",
+   "tittel": {
+    "no": "Arbeidet med symaskinen",
+    "da": "Arbejdet med symaskinen",
+    "sv": "Arbetet med symaskinen",
+    "en": "Work on the sewing machine",
+    "de": "Die Arbeit an der Nähmaschine"
+   },
+   "avsnitt": [
+    {
+     "id": "begynnelsen",
+     "tekst": {
+      "no": "I 1933 begynte Casas på en ny symaskin for hjemmet. I oktober 1935 søkte han om det viktigste patentet, på en symaskin som kunne bæres med. Den andre prototypen har en tilegnelse til moren. Hvordan ideen oppsto, og hvordan symaskinen kom i produksjon, står i artikkelen [[casas|Symaskinen som måtte flykte]].",
+      "da": "I 1933 begyndte Casas på en ny symaskine til hjemmet. I oktober 1935 søgte han om det vigtigste patent, på en symaskine, der kunne bæres med. Den anden prototype har en dedikation til moren. Hvordan ideen opstod, og hvordan symaskinen kom i produktion, står i artiklen [[casas|Symaskinen der måtte flygte]].",
+      "sv": "År 1933 började Casas på en ny symaskin för hemmet. I oktober 1935 sökte han det viktigaste patentet, på en symaskin som gick att bära med sig. Den andra prototypen har en dedikation till modern. Hur idén uppstod och hur symaskinen kom i produktion står i artikeln [[casas|Symaskinen som måste fly]].",
+      "en": "In 1933 Casas began work on a new sewing machine for the home. In October 1935 he applied for the most important patent, for a sewing machine that could be carried. The second prototype bears a dedication to his mother. How the idea arose, and how the sewing machine came into production, is told in the article [[casas|The sewing machine that had to flee]].",
+      "de": "1933 begann Casas mit einer neuen Nähmaschine für den Haushalt. Im Oktober 1935 beantragte er das wichtigste Patent, für eine tragbare Nähmaschine. Der zweite Prototyp trägt eine Widmung an seine Mutter. Wie die Idee entstand und wie die Nähmaschine in Produktion ging, steht im Artikel [[casas|Die Nähmaschine, die fliehen musste]]."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "patentene-1936",
+     "tekst": {
+      "no": "I desember 1936 søkte han om to patenter i USA. Det ene gjaldt [[https://patentimages.storage.googleapis.com/e7/c8/a4/3ff7abaeea2512/US2148645.pdf|en bærekasse som blir til et bord]] rundt symaskinen (US 2,148,645). Det andre gjaldt [[https://patents.google.com/patent/US2173286A/en|en kobling til motoren]], så tråden kan spoles uten at symaskinen går (US 2,173,286). Begge oppgir Barcelona som bosted.",
+      "da": "I december 1936 søgte han om to patenter i USA. Det ene gjaldt [[https://patentimages.storage.googleapis.com/e7/c8/a4/3ff7abaeea2512/US2148645.pdf|en bærekasse, der bliver til et bord]] omkring symaskinen (US 2,148,645). Det andet gjaldt [[https://patents.google.com/patent/US2173286A/en|en kobling til motoren]], så tråden kan spoles, uden at symaskinen kører (US 2,173,286). Begge angiver Barcelona som bopæl.",
+      "sv": "I december 1936 sökte han två patent i USA. Det ena gällde [[https://patentimages.storage.googleapis.com/e7/c8/a4/3ff7abaeea2512/US2148645.pdf|en bärlåda som blir till ett bord]] runt symaskinen (US 2,148,645). Det andra gällde [[https://patents.google.com/patent/US2173286A/en|en koppling till motorn]], så att tråden kan spolas utan att symaskinen går (US 2,173,286). Båda anger Barcelona som bostadsort.",
+      "en": "In December 1936 he applied for two patents in the United States. One was for [[https://patentimages.storage.googleapis.com/e7/c8/a4/3ff7abaeea2512/US2148645.pdf|a carrying case that turns into a table]] around the sewing machine (US 2,148,645). The other was for [[https://patents.google.com/patent/US2173286A/en|a coupling for the motor]], so that thread can be wound without the sewing machine running (US 2,173,286). Both give Barcelona as his place of residence.",
+      "de": "Im Dezember 1936 beantragte er zwei Patente in den USA. Das eine betraf [[https://patentimages.storage.googleapis.com/e7/c8/a4/3ff7abaeea2512/US2148645.pdf|einen Tragekasten, der zum Tisch]] um die Nähmaschine wird (US 2,148,645). Das andere betraf [[https://patents.google.com/patent/US2173286A/en|eine Kupplung für den Motor]], mit der sich Garn aufspulen lässt, ohne dass die Nähmaschine läuft (US 2,173,286). Beide nennen Barcelona als Wohnort."
+     },
+     "kilder": [
+      "goodip-casas",
+      "patent-us2173286"
+     ]
+    },
+    {
+     "id": "supermatic",
+     "tekst": {
+      "no": "Etter andre verdenskrig arbeidet han med symaskinen som fulgte etter Elna 1. Fra slutten av 1948 søkte han om omkring seksten patenter. Skiver som kan byttes, styrer pyntesømmene på Elna Supermatic, som kom i 1952.",
+      "da": "Efter anden verdenskrig arbejdede han med den symaskine, der fulgte efter Elna 1. Fra slutningen af 1948 søgte han om omkring seksten patenter. Skiver, der kan skiftes, styrer pyntesømmene på Elna Supermatic, som kom i 1952.",
+      "sv": "Efter andra världskriget arbetade han med symaskinen som följde efter Elna 1. Från slutet av 1948 sökte han omkring sexton patent. Utbytbara skivor styr dekorsömmarna på Elna Supermatic, som kom 1952.",
+      "en": "After the Second World War he worked on the sewing machine that followed the Elna 1. From late 1948 he applied for about sixteen patents. Interchangeable discs control the decorative stitches on the Elna Supermatic, which came out in 1952.",
+      "de": "Nach dem Zweiten Weltkrieg arbeitete er an der Nachfolgerin der Elna 1. Ab Ende 1948 beantragte er rund sechzehn Patente. Auswechselbare Scheiben steuern die Zierstiche der Elna Supermatic, die 1952 herauskam."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "traadspenningen",
+     "tekst": {
+      "no": "Ett av patentene fra disse årene gjelder [[https://patentimages.storage.googleapis.com/d6/df/5d/b898f9e1e81d28/US2609772.pdf|trådspenningen]] (US 2,609,772). Den er flyttet inn bak et deksel foran på armen. Der skulle den ikke få støt, hekte seg i sømmen eller klærne eller stå i veien for øynene til den som sydde. Patentet er søkt 31. mars 1949 av Casas i Genève og overført til Mefina.",
+      "da": "Et af patenterne fra disse år gælder [[https://patentimages.storage.googleapis.com/d6/df/5d/b898f9e1e81d28/US2609772.pdf|trådspændingen]] (US 2,609,772). Den er flyttet ind bag et dæksel foran på armen. Der skulle den ikke få stød, hænge fast i sømmen eller tøjet eller være i vejen for øjnene på den, der syede. Patentet er søgt den 31. marts 1949 af Casas i Genève og overdraget til Mefina.",
+      "sv": "Ett av patenten från de här åren gäller [[https://patentimages.storage.googleapis.com/d6/df/5d/b898f9e1e81d28/US2609772.pdf|trådspänningen]] (US 2,609,772). Den är flyttad in bakom en kåpa framme på armen. Där skulle den inte få stötar, haka i sömmen eller kläderna eller skymma sikten för den som sydde. Patentet söktes den 31 mars 1949 av Casas i Genève och överläts till Mefina.",
+      "en": "One of the patents from these years concerns [[https://patentimages.storage.googleapis.com/d6/df/5d/b898f9e1e81d28/US2609772.pdf|the thread tension]] (US 2,609,772). It was moved behind a cover at the front of the arm. There it would not be knocked, catch on the sewing or clothing, or block the view of the person sewing. Casas, in Geneva, applied for the patent on 31 March 1949, and it was assigned to Mefina.",
+      "de": "Eines der Patente aus diesen Jahren betrifft [[https://patentimages.storage.googleapis.com/d6/df/5d/b898f9e1e81d28/US2609772.pdf|die Fadenspannung]] (US 2,609,772). Sie wurde hinter eine Abdeckung vorn am Arm verlegt. Dort sollte sie keine Stöße abbekommen, nicht am Nähgut oder an der Kleidung hängen bleiben und beim Nähen nicht die Sicht versperren. Casas beantragte das Patent am 31. März 1949 in Genf und übertrug es auf Mefina."
+     },
+     "kilder": [
+      "patent-us2609772"
+     ],
+     "bilde": {
+      "fil": "privat/casas-us2609772-ark1.png",
+      "aapen": false,
+      "alt": {
+       "no": "Teknisk strektegning. En symaskinarm er vist i snitt fra siden, med nålen og festet til trykkfoten nederst. Til venstre, bak dekselet, ligger trådspenningen med to runde skiver og en større skive under. To små tegninger viser detaljer. Delene har nummer.",
+       "da": "Teknisk stregtegning. En symaskinearm er vist i snit fra siden med nålen og holderen til trykfoden nederst. Til venstre, bag dækslet, sidder trådspændingen med to runde skiver og en større skive. To små tegninger viser detaljer. Delene har numre.",
+       "sv": "Teknisk linjeteckning. En symaskinsarm visas i genomskärning från sidan, med nålen och fästet för pressarfoten längst ner. Till vänster, bakom kåpan, sitter trådspänningen med två runda skivor och en större skiva. Två små teckningar visar detaljer. Delarna har nummer.",
+       "en": "Technical line drawing. A sewing machine arm is shown in section from the side, with the needle and the presser foot holder at the bottom. On the left, behind the cover, is the thread tension with two round discs and a larger disc. Two small drawings show details. The parts are numbered.",
+       "de": "Technische Strichzeichnung. Der Arm einer Nähmaschine im Schnitt von der Seite, unten die Nadel und die Halterung des Nähfußes. Links hinter der Abdeckung sitzt die Fadenspannung mit zwei runden Scheiben und einer größeren Scheibe. Zwei kleine Zeichnungen zeigen Einzelheiten. Die Teile sind nummeriert."
+      },
+      "tekst": {
+       "no": "Armen på symaskinen i snitt, med trådspenningen (14–16) bak dekselet (2). Skiven (17) stikker ut nederst og brukes til å stille spenningen. Patentet sier ikke hvilken modell tegningen gjelder. Første tegningsark i US 2,609,772, søkt 31. mars 1949 og gitt 9. september 1952.",
+       "da": "Symaskinens arm i snit med trådspændingen (14–16) bag dækslet (2). Skiven (17) stikker ud nederst og bruges til at indstille spændingen. Patentet siger ikke, hvilken model tegningen gælder. Første tegningsark i US 2,609,772, søgt den 31. marts 1949 og givet den 9. september 1952.",
+       "sv": "Symaskinens arm i genomskärning med trådspänningen (14–16) bakom kåpan (2). Skivan (17) sticker ut längst ner och används för att ställa in spänningen. Patentet säger inte vilken modell teckningen gäller. Första ritningsbladet i US 2,609,772, sökt den 31 mars 1949 och beviljat den 9 september 1952.",
+       "en": "The arm of the sewing machine in section, with the thread tension (14–16) behind the cover (2). The disc (17) projects at the bottom and is used to set the tension. The patent does not say which model the drawing shows. First drawing sheet of US 2,609,772, filed 31 March 1949 and granted 9 September 1952.",
+       "de": "Der Arm der Nähmaschine im Schnitt mit der Fadenspannung (14–16) hinter der Abdeckung (2). Die Scheibe (17) ragt unten heraus und dient zum Einstellen der Spannung. Das Patent sagt nicht, welches Modell die Zeichnung zeigt. Erstes Zeichnungsblatt von US 2,609,772, beantragt am 31. März 1949, erteilt am 9. September 1952."
+      },
+      "kilder": [
+       "patent-us2609772"
+      ]
+     }
+    },
+    {
+     "id": "junior",
+     "tekst": {
+      "no": "Til datteren sin tegnet han en liten symaskin. Tavaro produserte den som leketøy, med navnet Elna Junior.",
+      "da": "Til sin datter tegnede han en lille symaskine. Tavaro producerede den som legetøj med navnet Elna Junior.",
+      "sv": "Till sin dotter ritade han en liten symaskin. Tavaro tillverkade den som leksak under namnet Elna Junior.",
+      "en": "He designed a small sewing machine for his daughter. Tavaro produced it as a toy under the name Elna Junior.",
+      "de": "Für seine Tochter entwarf er eine kleine Nähmaschine. Tavaro stellte sie unter dem Namen Elna Junior als Spielzeug her."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "samarbeid",
+   "tittel": {
+    "no": "Samarbeidet i Barcelona",
+    "da": "Samarbejdet i Barcelona",
+    "sv": "Samarbetet i Barcelona",
+    "en": "The partnership in Barcelona",
+    "de": "Die Zusammenarbeit in Barcelona"
+   },
+   "avsnitt": [
+    {
+     "id": "partnerne",
+     "tekst": {
+      "no": "Casas fikk med seg flere som hadde tro på symaskinen: Julio Capará, som grunnla Hispano-Olivetti, Marc Birkigt, som var med på å grunnlegge Hispano-Suiza, Josep Vilà og Emilio Regard. Joan Giró og sønnene, som grunnla OSSA, betalte for prototyper og patenter. De skulle ha halvparten av et framtidig overskudd.",
+      "da": "Casas fik flere med sig, som troede på symaskinen: Julio Capará, der grundlagde Hispano-Olivetti, Marc Birkigt, der var med til at grundlægge Hispano-Suiza, Josep Vilà og Emilio Regard. Joan Giró og sønnerne, der grundlagde OSSA, betalte for prototyper og patenter. De skulle have halvdelen af et fremtidigt overskud.",
+      "sv": "Casas fick med sig flera som trodde på symaskinen: Julio Capará, som grundade Hispano-Olivetti, Marc Birkigt, som var med och grundade Hispano-Suiza, Josep Vilà och Emilio Regard. Joan Giró och sönerna, som grundade OSSA, betalade för prototyper och patent. De skulle få hälften av en framtida vinst.",
+      "en": "Several people who believed in the sewing machine joined Casas: Julio Capará, who founded Hispano-Olivetti, Marc Birkigt, co-founder of Hispano-Suiza, Josep Vilà and Emilio Regard. Joan Giró and his sons, who founded OSSA, paid for prototypes and patents. They were to have half of any future profit.",
+      "de": "Casas gewann mehrere Menschen, die an die Nähmaschine glaubten: Julio Capará, den Gründer von Hispano-Olivetti, Marc Birkigt, den Mitgründer von Hispano-Suiza, Josep Vilà und Emilio Regard. Joan Giró und seine Söhne, die OSSA gründeten, bezahlten Prototypen und Patente. Dafür sollten sie die Hälfte eines künftigen Gewinns erhalten."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hvorfor",
+   "tittel": {
+    "no": "Hvorfor forlot han Barcelona?",
+    "da": "Hvorfor forlod han Barcelona?",
+    "sv": "Varför lämnade han Barcelona?",
+    "en": "Why did he leave Barcelona?",
+    "de": "Warum verließ er Barcelona?"
+   },
+   "avsnitt": [
+    {
+     "id": "eksil",
+     "tekst": {
+      "no": "Hva som skjedde med Casas selv, er ikke kjent. Det katalanske ingeniørbladet skriver at krigsutbruddet i 1936 førte til eksil for Casas, Capará, Birkigt, Vilà, Regard, Joan Giró og sønnene, de fleste i Sveits. Bladet bruker ordet «eksil» og oppgir ingen nærmere grunn.",
+      "da": "Hvad der skete med Casas selv, vides ikke. Det catalanske ingeniørblad skriver, at krigsudbruddet i 1936 førte til eksil for Casas, Capará, Birkigt, Vilà, Regard, Joan Giró og sønnerne, de fleste i Schweiz. Bladet bruger ordet »eksil« og angiver ingen nærmere grund.",
+      "sv": "Vad som hände med Casas själv är inte känt. Den katalanska ingenjörstidningen skriver att krigsutbrottet 1936 ledde till exil för Casas, Capará, Birkigt, Vilà, Regard, Joan Giró och sönerna, de flesta i Schweiz. Tidningen använder ordet ”exil” och anger inget närmare skäl.",
+      "en": "What happened to Casas himself is not known. The Catalan engineering magazine writes that the outbreak of the civil war in 1936 led to exile for Casas, Capará, Birkigt, Vilà, Regard, Joan Giró and his sons, most of them in Switzerland. It uses the word “exile” and gives no further reason.",
+      "de": "Was mit Casas selbst geschah, ist nicht bekannt. Die katalanische Ingenieurzeitschrift schreibt, der Ausbruch des Bürgerkriegs 1936 habe für Casas, Capará, Birkigt, Vilà, Regard, Joan Giró und dessen Söhne ins Exil geführt, für die meisten in die Schweiz. Sie verwendet das Wort „Exil“ und nennt keinen näheren Grund."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "utvandre",
+     "tekst": {
+      "no": "En samlerforening skriver at borgerkrigen fikk ham til å utvandre til Sveits for å arbeide videre med symaskinen. Det polske nettstedet elna.pl går lenger og sier at han «måtte flykte fra landet». Ingen av dem forteller om han selv var truet.",
+      "da": "En samlerforening skriver, at borgerkrigen fik ham til at udvandre til Schweiz for at arbejde videre med symaskinen. Det polske netsted elna.pl går længere og siger, at han »måtte flygte fra landet«. Ingen af dem fortæller, om han selv var truet.",
+      "sv": "En samlarförening skriver att inbördeskriget fick honom att utvandra till Schweiz för att arbeta vidare med symaskinen. Den polska webbplatsen elna.pl går längre och säger att han ”måste fly från landet”. Ingen av dem berättar om han själv var hotad.",
+      "en": "A collectors’ society writes that the civil war caused him to emigrate to Switzerland to go on working on the sewing machine. The Polish website elna.pl goes further and says that he “had to flee the country”. Neither says whether he himself was under threat.",
+      "de": "Eine Sammlervereinigung schreibt, der Bürgerkrieg habe ihn veranlasst, in die Schweiz auszuwandern, um weiter an der Nähmaschine zu arbeiten. Die polnische Website elna.pl geht weiter und sagt, er habe „aus dem Land fliehen müssen“. Keine von beiden sagt, ob er selbst bedroht war."
+     },
+     "kilder": [
+      "needlebar-elna",
+      "elna-pl-historia"
+     ]
+    },
+    {
+     "id": "byen",
+     "tekst": {
+      "no": "Mer er kjent om byen han forlot. I juli 1936 ble et militæropprør slått ned i Barcelona, og en revolusjon fulgte. Fabrikkeiere, handelsmenn og prester var blant dem som var mest utsatt for drap og bortføringer. Omtrent 15 000 til 20 000 mennesker forlot Catalonia sjøveien fra 1936 til 1938. Regjeringen i Catalonia hjalp mange av dem med pass.",
+      "da": "Mere vides om den by, han forlod. I juli 1936 blev et militæroprør slået ned i Barcelona, og en revolution fulgte. Fabriksejere, handelsmænd og præster var blandt dem, der var mest udsat for drab og bortførelser. Omkring 15.000 til 20.000 mennesker forlod Catalonien ad søvejen fra 1936 til 1938. Regeringen i Catalonien hjalp mange af dem med pas.",
+      "sv": "Mer är känt om staden han lämnade. I juli 1936 slogs ett militäruppror ner i Barcelona och en revolution följde. Fabriksägare, handelsmän och präster hörde till dem som var mest utsatta för mord och bortföranden. Omkring 15 000 till 20 000 människor lämnade Katalonien sjövägen från 1936 till 1938. Kataloniens regering hjälpte många av dem med pass.",
+      "en": "More is known about the city he left. In July 1936 a military uprising was put down in Barcelona, and a revolution followed. Factory owners, merchants and priests were among those most exposed to killings and abductions. About 15,000 to 20,000 people left Catalonia by sea between 1936 and 1938. The government of Catalonia helped many of them with passports.",
+      "de": "Mehr ist über die Stadt bekannt, die er verließ. Im Juli 1936 wurde in Barcelona ein Militäraufstand niedergeschlagen, und eine Revolution folgte. Fabrikbesitzer, Kaufleute und Priester waren besonders von Morden und Entführungen bedroht. Etwa 15.000 bis 20.000 Menschen verließen Katalonien zwischen 1936 und 1938 auf dem Seeweg. Die katalanische Regierung half vielen von ihnen mit Pässen."
+     },
+     "kilder": [
+      "vallesos-eksil-1936",
+      "eltemps-companys-2020"
+     ]
+    },
+    {
+     "id": "hispano-suiza",
+     "tekst": {
+      "no": "Volden rammet også et firma i kretsen rundt symaskinen. Hos Hispano-Suiza, som Birkigt hadde vært med på å grunnlegge, tok en arbeiderkomité over fabrikken. Administratoren, Manuel Lazaleta, ble drept, og flere i styret flyktet til Frankrike.",
+      "da": "Volden ramte også et firma i kredsen omkring symaskinen. Hos Hispano-Suiza, som Birkigt havde været med til at grundlægge, overtog en arbejderkomité fabrikken. Administratoren, Manuel Lazaleta, blev dræbt, og flere i bestyrelsen flygtede til Frankrig.",
+      "sv": "Våldet drabbade också ett företag i kretsen kring symaskinen. Hos Hispano-Suiza, som Birkigt hade varit med och grundat, tog en arbetarkommitté över fabriken. Administratören, Manuel Lazaleta, dödades och flera i styrelsen flydde till Frankrike.",
+      "en": "The violence also struck a company in the circle around the sewing machine. At Hispano-Suiza, which Birkigt had co-founded, a workers’ committee took over the factory. The administrator, Manuel Lazaleta, was killed, and several board members fled to France.",
+      "de": "Die Gewalt traf auch eine Firma aus dem Kreis um die Nähmaschine. Bei Hispano-Suiza, das Birkigt mitgegründet hatte, übernahm ein Arbeiterkomitee die Fabrik. Der Verwalter Manuel Lazaleta wurde getötet, und mehrere Vorstandsmitglieder flohen nach Frankreich."
+     },
+     "kilder": [
+      "cardesign-hispano-suiza"
+     ]
+    },
+    {
+     "id": "mulig-grunn",
+     "tekst": {
+      "no": "Casas kom fra en velstående familie og arbeidet sammen med fabrikkeiere. Det kan ha gjort Barcelona utrygt for ham også, men det er bare en mulig forklaring og er ikke dokumentert.",
+      "da": "Casas kom fra en velstående familie og arbejdede sammen med fabriksejere. Det kan have gjort Barcelona utrygt også for ham, men det er kun en mulig forklaring og er ikke dokumenteret.",
+      "sv": "Casas kom från en förmögen familj och arbetade tillsammans med fabriksägare. Det kan ha gjort Barcelona osäkert även för honom, men det är bara en möjlig förklaring och är inte dokumenterat.",
+      "en": "Casas came from a wealthy family and worked with factory owners. That may have made Barcelona unsafe for him too, but this is only a possible explanation and is not documented.",
+      "de": "Casas stammte aus einer wohlhabenden Familie und arbeitete mit Fabrikbesitzern zusammen. Das könnte Barcelona auch für ihn unsicher gemacht haben, ist aber nur eine mögliche Erklärung und nicht belegt."
+     },
+     "kilder": [
+      "fulls-casas-2024",
+      "vallesos-eksil-1936"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sveits",
+   "tittel": {
+    "no": "Årene i Sveits",
+    "da": "Årene i Schweiz",
+    "sv": "Åren i Schweiz",
+    "en": "The years in Switzerland",
+    "de": "Die Jahre in der Schweiz"
+   },
+   "avsnitt": [
+    {
+     "id": "selskapene",
+     "tekst": {
+      "no": "På slutten av 1936 ble det opprettet to selskaper, Electrina i Monaco og Elna S.A. i Genève. Etter at borgerkrigen var slutt i 1939, reiste de andre hjem til Catalonia. Casas ble igjen. Hvorfor han ikke reiste, er ikke kjent.",
+      "da": "I slutningen af 1936 blev der oprettet to selskaber, Electrina i Monaco og Elna S.A. i Genève. Da borgerkrigen var slut i 1939, rejste de andre hjem til Catalonien. Casas blev tilbage. Hvorfor han ikke rejste, vides ikke.",
+      "sv": "I slutet av 1936 bildades två bolag, Electrina i Monaco och Elna S.A. i Genève. När inbördeskriget var slut 1939 reste de andra hem till Katalonien. Casas stannade kvar. Varför han inte reste är inte känt.",
+      "en": "At the end of 1936 two companies were set up, Electrina in Monaco and Elna S.A. in Geneva. After the civil war ended in 1939, the others went home to Catalonia. Casas stayed. Why he did not go back is not known.",
+      "de": "Ende 1936 wurden zwei Gesellschaften gegründet, Electrina in Monaco und die Elna S.A. in Genf. Nach dem Ende des Bürgerkriegs 1939 kehrten die anderen nach Katalonien zurück. Casas blieb. Warum er nicht heimkehrte, ist nicht bekannt."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "mefina",
+     "tekst": {
+      "no": "Sommeren 1940 kjøpte det sveitsiske firmaet Mefina, som eide Tavaro, både Elna og patentene. Casas fikk fast lønn og en avgift for hver symaskin. Hvem som arbeidet i fabrikken, står på siden [[tavaro|Tavaro og Genève]].",
+      "da": "I sommeren 1940 købte det schweiziske firma Mefina, som ejede Tavaro, både Elna og patenterne. Casas fik fast løn og en afgift for hver symaskine. Hvem der arbejdede på fabrikken, står på siden [[tavaro|Tavaro og Genève]].",
+      "sv": "Sommaren 1940 köpte det schweiziska företaget Mefina, som ägde Tavaro, både Elna och patenten. Casas fick fast lön och en avgift för varje symaskin. Vilka som arbetade i fabriken står på sidan [[tavaro|Tavaro och Genève]].",
+      "en": "In summer 1940 the Swiss company Mefina, which owned Tavaro, bought both the Elna and the patents. Casas received a fixed salary and a royalty on every sewing machine. The page [[tavaro|Tavaro and Geneva]] tells who worked in the factory.",
+      "de": "Im Sommer 1940 kaufte die Schweizer Firma Mefina, der Tavaro gehörte, sowohl die Elna als auch die Patente. Casas erhielt ein festes Gehalt und eine Lizenzgebühr für jede Nähmaschine. Wer in der Fabrik arbeitete, steht auf der Seite [[tavaro|Tavaro und Genf]]."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ettertid",
+   "tittel": {
+    "no": "Senere liv og ettertid",
+    "da": "Senere liv og eftertid",
+    "sv": "Senare liv och eftermäle",
+    "en": "Later life and legacy",
+    "de": "Späteres Leben und Nachwirkung"
+   },
+   "avsnitt": [
+    {
+     "id": "raadgiver",
+     "tekst": {
+      "no": "Casas ønsket aldri noen lederstilling og var teknisk rådgiver hele tiden. Fra tidlig i 1960-årene arbeidet han mest med mindre deler. Det siste patentet, på en trykkfot, ble det søkt om i mai 1971, kort før han ble pensjonist.",
+      "da": "Casas ønskede aldrig en lederstilling og var teknisk rådgiver hele tiden. Fra begyndelsen af 1960’erne arbejdede han mest med mindre dele. Det sidste patent, på en trykfod, blev der søgt om i maj 1971, kort før han gik på pension.",
+      "sv": "Casas ville aldrig ha någon chefstjänst och var teknisk rådgivare hela tiden. Från början av 1960-talet arbetade han mest med mindre delar. Det sista patentet, på en pressarfot, söktes i maj 1971, strax före pensionen.",
+      "en": "Casas never wanted a management post and remained a technical adviser throughout. From the early 1960s he worked mostly on smaller parts. The last patent, for a presser foot, was applied for in May 1971, shortly before he retired.",
+      "de": "Casas wollte nie eine Leitungsposition und blieb die ganze Zeit technischer Berater. Ab den frühen 1960er-Jahren arbeitete er vor allem an kleineren Teilen. Das letzte Patent, für einen Nähfuß, wurde im Mai 1971 beantragt, kurz vor seinem Ruhestand."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "minnet",
+     "tekst": {
+      "no": "Han døde i Genève 25. mai 1993. Skisser og bilder etter ham er bevart i familien, som har latt ingeniørbladet trykke noen av dem.",
+      "da": "Han døde i Genève den 25. maj 1993. Skitser og billeder efter ham er bevaret i familien, som har ladet ingeniørbladet trykke nogle af dem.",
+      "sv": "Han dog i Genève den 25 maj 1993. Skisser och bilder efter honom finns bevarade i familjen, som har låtit ingenjörstidningen trycka några av dem.",
+      "en": "He died in Geneva on 25 May 1993. His sketches and photographs have been kept by the family, who let the engineering magazine print some of them.",
+      "de": "Er starb am 25. Mai 1993 in Genf. Seine Skizzen und Fotos werden von der Familie aufbewahrt, die der Ingenieurzeitschrift erlaubte, einige davon abzudrucken."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usikkert",
+   "tittel": {
+    "no": "Usikkert eller ukjent",
+    "da": "Usikkert eller ukendt",
+    "sv": "Osäkert eller okänt",
+    "en": "Uncertain or unknown",
+    "de": "Ungewiss oder unbekannt"
+   },
+   "avsnitt": [
+    {
+     "id": "opplevde-1936",
+     "tittel": {
+      "no": "Hva opplevde han i 1936?",
+      "da": "Hvad oplevede han i 1936?",
+      "sv": "Vad upplevde han 1936?",
+      "en": "What did he experience in 1936?",
+      "de": "Was erlebte er 1936?"
+     },
+     "tekst": {
+      "no": "Om han var truet, når han forlot Barcelona, og hvilken vei han reiste, er ikke funnet. Nettstedet elna.pl skriver at han var i eksil i Monaco da selskapet Electrina ble startet der. Andre nevner bare Sveits.",
+      "da": "Om han var truet, hvornår han forlod Barcelona, og hvilken vej han rejste, er ikke fundet. Netstedet elna.pl skriver, at han var i eksil i Monaco, da selskabet Electrina blev startet der. Andre nævner kun Schweiz.",
+      "sv": "Om han var hotad, när han lämnade Barcelona och vilken väg han reste har inte gått att finna. Webbplatsen elna.pl skriver att han var i exil i Monaco när bolaget Electrina startades där. Andra nämner bara Schweiz.",
+      "en": "Whether he was under threat, when he left Barcelona and which way he travelled has not been found. The website elna.pl writes that he was in exile in Monaco when the company Electrina was started there. Others mention only Switzerland.",
+      "de": "Ob er bedroht war, wann er Barcelona verließ und auf welchem Weg er reiste, ist nicht bekannt. Die Website elna.pl schreibt, er sei im Exil in Monaco gewesen, als dort die Gesellschaft Electrina gegründet wurde. Andere nennen nur die Schweiz."
+     },
+     "kilder": [
+      "elna-pl-historia",
+      "needlebar-elna",
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "hvem-var-med",
+     "tittel": {
+      "no": "Hvem var med?",
+      "da": "Hvem var med?",
+      "sv": "Vilka var med?",
+      "en": "Who took part?",
+      "de": "Wer war dabei?"
+     },
+     "tekst": {
+      "no": "Navnene på sønnene til Joan Giró er ikke oppgitt. Det er heller ikke sagt hva Josep Vilà og Emilio Regard gjorde. Det kan ha vært flere med enn dem som er nevnt.",
+      "da": "Navnene på Joan Girós sønner er ikke angivet. Det er heller ikke sagt, hvad Josep Vilà og Emilio Regard lavede. Der kan have været flere med end dem, der er nævnt.",
+      "sv": "Namnen på Joan Girós söner anges inte. Det sägs inte heller vad Josep Vilà och Emilio Regard gjorde. Det kan ha varit fler med än de som nämns.",
+      "en": "The names of Joan Giró’s sons are not given. Nor is it said what Josep Vilà and Emilio Regard did. There may have been more people involved than those mentioned.",
+      "de": "Die Namen der Söhne von Joan Giró werden nicht genannt. Auch was Josep Vilà und Emilio Regard taten, ist nicht überliefert. Es können mehr Menschen beteiligt gewesen sein als die genannten."
+     },
+     "kilder": [
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "utdanning-hvilken",
+     "tittel": {
+      "no": "Hvilken utdanning hadde han?",
+      "da": "Hvilken uddannelse havde han?",
+      "sv": "Vilken utbildning hade han?",
+      "en": "What training did he have?",
+      "de": "Welche Ausbildung hatte er?"
+     },
+     "tekst": {
+      "no": "Noen kaller ham ingeniør. Det katalanske ingeniørbladet nevner bare den praktiske skolen.",
+      "da": "Nogle kalder ham ingeniør. Det catalanske ingeniørblad nævner kun den praktiske skole.",
+      "sv": "Några kallar honom ingenjör. Den katalanska ingenjörstidningen nämner bara den praktiska skolan.",
+      "en": "Some call him an engineer. The Catalan engineering magazine mentions only the practical school.",
+      "de": "Manche nennen ihn Ingenieur. Die katalanische Ingenieurzeitschrift erwähnt nur die praktische Schule."
+     },
+     "kilder": [
+      "needlebar-elna",
+      "fulls-casas-2024"
+     ]
+    },
+    {
+     "id": "luftfilter",
+     "tittel": {
+      "no": "Fant han opp et luftfilter?",
+      "da": "Opfandt han et luftfilter?",
+      "sv": "Uppfann han ett luftfilter?",
+      "en": "Did he invent an air filter?",
+      "de": "Erfand er einen Luftfilter?"
+     },
+     "tekst": {
+      "no": "I 1979 ble det søkt om [[https://patents.google.com/patent/US4289508|patent på et luftfilter]] til motorer i navnet Ramon C. Robert. Det kan være samme mann, da 74 år gammel, men det er ikke bekreftet.",
+      "da": "I 1979 blev der søgt om [[https://patents.google.com/patent/US4289508|patent på et luftfilter]] til motorer i navnet Ramon C. Robert. Det kan være den samme mand, dengang 74 år gammel, men det er ikke bekræftet.",
+      "sv": "År 1979 söktes [[https://patents.google.com/patent/US4289508|patent på ett luftfilter]] för motorer i namnet Ramon C. Robert. Det kan vara samma man, då 74 år gammal, men det är inte bekräftat.",
+      "en": "In 1979 [[https://patents.google.com/patent/US4289508|a patent for an air filter]] for engines was applied for in the name of Ramon C. Robert. It may be the same man, then aged 74, but this has not been confirmed.",
+      "de": "1979 wurde unter dem Namen Ramon C. Robert [[https://patents.google.com/patent/US4289508|ein Patent auf einen Luftfilter]] für Motoren beantragt. Es könnte derselbe Mann sein, damals 74 Jahre alt, bestätigt ist das aber nicht."
+     },
+     "kilder": [
+      "patent-us4289508"
+     ]
+    }
+   ]
+  }
+ ]
+}

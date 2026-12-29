@@ -58,7 +58,7 @@ class Data(unittest.TestCase):
         i_menyen = [k for g in meny for k in g]
         self.assertEqual(len(i_menyen), len(set(i_menyen)))
         sider = set(re.findall(r"(\w+): \w+side\b", re.search(r"var SIDER = \{.*", js).group(0)))
-        sider |= set(re.findall(r'"(\w+)"', re.search(r"var SYSIDER = \[.*?\]", js).group(0))) | set(re.findall(r"\bSIDER\.(\w+) = ", js))
+        sider |= set(re.findall(r'"([\w-]+)"', re.search(r"var SYSIDER = \[.*?\]", js).group(0))) | set(re.findall(r"\bSIDER\.(\w+) = ", js))
         # Kildesidene har faner på siden Kilder.
         sider -= set(re.findall(r'"(\w+)"', re.search(r"var KILDESIDER = \[.*?\]", js).group(0))) - {"kilder"}
         self.assertEqual(sider ^ set(i_menyen), set())
@@ -236,6 +236,21 @@ class Data(unittest.TestCase):
         self.assertTrue(all(set(p["liv"]["kilder"]) <= god for p in ut["personer"] if "liv" in p))
         brukt = {i for x in ut["deler"] for y in x["avsnitt"] for p in y["par"] for i in p}
         self.assertTrue(brukt <= {p["id"] for p in ut["personer"]})
+
+    def test_personsidene_varsler_om_ulike_lenker_og_ukjent_bildekilde(self):
+        kilder = {k["id"]: k for k in self.d["kilder"]}
+        self.assertEqual([], usm.kontroller_personer(self.d, kilder))
+        x = next(y for z in self.d["ramon-casas"]["deler"] for y in z["avsnitt"] if "[[casas|" in y["tekst"]["no"])
+        x["tekst"]["de"] = x["tekst"]["de"].replace("[[casas|", "[[finnes-ikke|")
+        self.d["barthelemy-thimonnier"]["bilde"]["kilder"] = ["finnes-ikke"]
+        self.assertEqual(2, len(usm.kontroller_personer(self.d, kilder)))
+
+    def test_bilder_som_ikke_er_avklart_er_bare_for_redaktoren(self):
+        d = copy.deepcopy(self.d)
+        for utgave in ("utkast", "offentlig"):
+            ut = usm.med_bilder(d, utgave)
+            self.assertIn("data", ut["barthelemy-thimonnier"]["bilde"])
+            self.assertFalse(any("bilde" in y for z in ut["ramon-casas"]["deler"] for y in z["avsnitt"]))
 
     def test_arbeidstid_er_pris_delt_paa_lonn(self):
         rad = next(y["maal"]["rader"][0] for x in self.d["arbeidstid"]["deler"] for y in x["avsnitt"] if "maal" in y)

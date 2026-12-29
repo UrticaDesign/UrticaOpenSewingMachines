@@ -1,0 +1,637 @@
+{
+ "tittel": {
+  "no": "Barthélemy Thimonnier",
+  "da": "Barthélemy Thimonnier",
+  "sv": "Barthélemy Thimonnier",
+  "en": "Barthélemy Thimonnier",
+  "de": "Barthélemy Thimonnier"
+ },
+ "ingress": {
+  "no": "Fransk skredder og oppfinner, 1793–1857",
+  "da": "Fransk skrædder og opfinder, 1793–1857",
+  "sv": "Fransk skräddare och uppfinnare, 1793–1857",
+  "en": "French tailor and inventor, 1793–1857",
+  "de": "Französischer Schneider und Erfinder, 1793–1857"
+ },
+ "forbehold": {
+  "no": "Hvem som betjente symaskinene i Paris, og hva de tjente, er ikke funnet.",
+  "da": "Hvem der betjente symaskinerne i Paris, og hvad de tjente, er ikke fundet.",
+  "sv": "Vilka som skötte symaskinerna i Paris och vad de tjänade har inte gått att finna.",
+  "en": "Who operated the sewing machines in Paris, and what they earned, has not been found.",
+  "de": "Wer die Nähmaschinen in Paris bediente und was diese Menschen verdienten, ist nicht bekannt."
+ },
+ "person": true,
+ "bilde": {
+  "fil": "thimonnier-1880.png",
+  "aapen": true,
+  "alt": {
+   "no": "Gravering av Barthélemy Thimonnier, brystbilde i jakke og halstørkle",
+   "da": "Gravering af Barthélemy Thimonnier, brystbillede i jakke og halstørklæde",
+   "sv": "Gravyr av Barthélemy Thimonnier, bröstbild i jacka och halsduk",
+   "en": "Engraving of Barthélemy Thimonnier, head and shoulders, in a jacket and neckcloth",
+   "de": "Stich von Barthélemy Thimonnier, Brustbild mit Jacke und Halstuch"
+  },
+  "tekst": {
+   "no": "Barthélemy Thimonnier. Gravering trykt i Sewing Machine Advance 15. november 1880, 23 år etter at han døde.",
+   "da": "Barthélemy Thimonnier. Gravering trykt i Sewing Machine Advance den 15. november 1880, 23 år efter hans død.",
+   "sv": "Barthélemy Thimonnier. Gravyr tryckt i Sewing Machine Advance den 15 november 1880, 23 år efter hans död.",
+   "en": "Barthélemy Thimonnier. Engraving printed in Sewing Machine Advance on 15 November 1880, 23 years after his death.",
+   "de": "Barthélemy Thimonnier. Stich aus Sewing Machine Advance vom 15. November 1880, 23 Jahre nach seinem Tod."
+  },
+  "kilder": [
+   "cooper-invention"
+  ]
+ },
+ "deler": [
+  {
+   "id": "fakta",
+   "tittel": {
+    "no": "Kort om",
+    "da": "Kort om",
+    "sv": "Kort om",
+    "en": "At a glance",
+    "de": "Kurz gefasst"
+   },
+   "avsnitt": [
+    {
+     "id": "fodt",
+     "tittel": {
+      "no": "Født",
+      "da": "Født",
+      "sv": "Född",
+      "en": "Born",
+      "de": "Geboren"
+     },
+     "tekst": {
+      "no": "19. august 1793 i L’Arbresle, Frankrike",
+      "da": "19. august 1793 i L’Arbresle, Frankrig",
+      "sv": "19 augusti 1793 i L’Arbresle, Frankrike",
+      "en": "19 August 1793 in L’Arbresle, France",
+      "de": "19. August 1793 in L’Arbresle, Frankreich"
+     },
+     "kilder": [
+      "sewalot-fransk",
+      "lamming-picard-mecanique",
+      "geneawiki-thimonnier"
+     ]
+    },
+    {
+     "id": "dod",
+     "tittel": {
+      "no": "Død",
+      "da": "Død",
+      "sv": "Död",
+      "en": "Died",
+      "de": "Gestorben"
+     },
+     "tekst": {
+      "no": "5. juli 1857 i Amplepuis, Frankrike, 63 år gammel",
+      "da": "5. juli 1857 i Amplepuis, Frankrig, 63 år gammel",
+      "sv": "5 juli 1857 i Amplepuis, Frankrike, 63 år gammal",
+      "en": "5 July 1857 in Amplepuis, France, aged 63",
+      "de": "5. Juli 1857 in Amplepuis, Frankreich, mit 63 Jahren"
+     },
+     "kilder": [
+      "cooper-invention",
+      "geneawiki-thimonnier"
+     ]
+    },
+    {
+     "id": "yrke",
+     "tittel": {
+      "no": "Yrke",
+      "da": "Erhverv",
+      "sv": "Yrke",
+      "en": "Occupation",
+      "de": "Beruf"
+     },
+     "tekst": {
+      "no": "Skredder",
+      "da": "Skrædder",
+      "sv": "Skräddare",
+      "en": "Tailor",
+      "de": "Schneider"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "bodde",
+     "tittel": {
+      "no": "Bodde i",
+      "da": "Boede i",
+      "sv": "Bodde i",
+      "en": "Lived in",
+      "de": "Lebte in"
+     },
+     "tekst": {
+      "no": "L’Arbresle, Amplepuis, Panissières, Saint-Étienne og Paris",
+      "da": "L’Arbresle, Amplepuis, Panissières, Saint-Étienne og Paris",
+      "sv": "L’Arbresle, Amplepuis, Panissières, Saint-Étienne och Paris",
+      "en": "L’Arbresle, Amplepuis, Panissières, Saint-Étienne and Paris",
+      "de": "L’Arbresle, Amplepuis, Panissières, Saint-Étienne und Paris"
+     },
+     "kilder": [
+      "cooper-invention",
+      "sewalot-fransk"
+     ]
+    },
+    {
+     "id": "kjent",
+     "tittel": {
+      "no": "Kjent for",
+      "da": "Kendt for",
+      "sv": "Känd för",
+      "en": "Known for",
+      "de": "Bekannt für"
+     },
+     "tekst": {
+      "no": "Symaskinen han fikk fransk patent på 17. juli 1830",
+      "da": "Symaskinen, som han fik fransk patent på den 17. juli 1830",
+      "sv": "Symaskinen som han fick franskt patent på den 17 juli 1830",
+      "en": "The sewing machine for which he received a French patent on 17 July 1830",
+      "de": "Die Nähmaschine, für die er am 17. Juli 1830 ein französisches Patent erhielt"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "symaskinen",
+     "tittel": {
+      "no": "Symaskinen",
+      "da": "Symaskinen",
+      "sv": "Symaskinen",
+      "en": "The sewing machine",
+      "de": "Die Nähmaschine"
+     },
+     "tekst": {
+      "no": "Sydde kjedesting med en nål med krok",
+      "da": "Syede kædesting med en nål med krog",
+      "sv": "Sydde kedjestygn med en nål med krok",
+      "en": "Sewed chain stitch with a hooked needle",
+      "de": "Nähte Kettenstich mit einer Hakennadel"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inn",
+   "tittel": {
+    "no": "Innledning",
+    "da": "Indledning",
+    "sv": "Inledning",
+    "en": "Introduction",
+    "de": "Einleitung"
+   },
+   "avsnitt": [
+    {
+     "id": "innledning-1",
+     "tekst": {
+      "no": "Barthélemy Thimonnier var en fransk skredder som bygde en symaskin og fikk patent på den i 1830. Den første kjente symaskinen som ble brukt i vanlig produksjon, var hans. I et verksted i Paris ble 80 slike symaskiner satt til å sy uniformer.",
+      "da": "Barthélemy Thimonnier var en fransk skrædder, der byggede en symaskine og fik patent på den i 1830. Den første kendte symaskine, der blev brugt i almindelig produktion, var hans. På et værksted i Paris blev 80 af disse symaskiner sat til at sy uniformer.",
+      "sv": "Barthélemy Thimonnier var en fransk skräddare som byggde en symaskin och fick patent på den 1830. Den första kända symaskinen som användes i vanlig produktion var hans. I en verkstad i Paris sattes 80 sådana symaskiner att sy uniformer.",
+      "en": "Barthélemy Thimonnier was a French tailor who built a sewing machine and patented it in 1830. The first sewing machine known to have been used in regular production was his. In a workshop in Paris, 80 of them were put to sewing uniforms.",
+      "de": "Barthélemy Thimonnier war ein französischer Schneider, der eine Nähmaschine baute und 1830 ein Patent darauf erhielt. Die erste Nähmaschine, von der bekannt ist, dass sie in der regulären Produktion eingesetzt wurde, war seine. In einer Pariser Werkstatt nähten 80 dieser Nähmaschinen Uniformen."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "innledning-2",
+     "tekst": {
+      "no": "I januar 1831 gikk omkring 150 skreddersvenner til verkstedet for å ødelegge symaskinene. Thimonnier fortsatte å forbedre oppfinnelsen i mange år, men tjente aldri godt på den.",
+      "da": "I januar 1831 gik omkring 150 skræddersvende til værkstedet for at ødelægge symaskinerne. Thimonnier blev ved med at forbedre opfindelsen i mange år, men tjente aldrig godt på den.",
+      "sv": "I januari 1831 gick omkring 150 skräddargesäller till verkstaden för att förstöra symaskinerna. Thimonnier fortsatte att förbättra uppfinningen i många år men tjänade aldrig bra på den.",
+      "en": "In January 1831 about 150 journeyman tailors went to the workshop to destroy the sewing machines. Thimonnier went on improving his invention for many years but never made much money from it.",
+      "de": "Im Januar 1831 zogen etwa 150 Schneidergesellen zur Werkstatt, um die Nähmaschinen zu zerstören. Thimonnier verbesserte seine Erfindung noch viele Jahre lang, verdiente aber nie gut daran."
+     },
+     "kilder": [
+      "journal-debats-1831",
+      "cooper-invention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "liv",
+   "tittel": {
+    "no": "Liv og bakgrunn",
+    "da": "Liv og baggrund",
+    "sv": "Liv och bakgrund",
+    "en": "Life and background",
+    "de": "Leben und Herkunft"
+   },
+   "avsnitt": [
+    {
+     "id": "familien",
+     "tekst": {
+      "no": "Thimonnier var den eldste av sju søsken. Faren var tekstilfarger i Lyon, men flyttet derfra med familien i 1793, under den franske revolusjonen. Samme år ble Barthélemy født i L’Arbresle. I 1795 flyttet familien videre til Amplepuis.",
+      "da": "Thimonnier var den ældste af syv søskende. Faren var tekstilfarver i Lyon, men flyttede derfra med familien i 1793, under den franske revolution. Samme år blev Barthélemy født i L’Arbresle. I 1795 flyttede familien videre til Amplepuis.",
+      "sv": "Thimonnier var äldst av sju syskon. Fadern var textilfärgare i Lyon men flyttade därifrån med familjen 1793, under franska revolutionen. Samma år föddes Barthélemy i L’Arbresle. År 1795 flyttade familjen vidare till Amplepuis.",
+      "en": "Thimonnier was the eldest of seven children. His father was a textile dyer in Lyon but left with the family in 1793, during the French Revolution. Barthélemy was born in L’Arbresle that same year. In 1795 the family moved on to Amplepuis.",
+      "de": "Thimonnier war das älteste von sieben Geschwistern. Der Vater war Textilfärber in Lyon, verließ die Stadt aber 1793, während der Französischen Revolution, mit seiner Familie. Im selben Jahr wurde Barthélemy in L’Arbresle geboren. 1795 zog die Familie weiter nach Amplepuis."
+     },
+     "kilder": [
+      "cooper-invention",
+      "geneawiki-thimonnier"
+     ]
+    },
+    {
+     "id": "skredder",
+     "tekst": {
+      "no": "Han begynte på skolen ved presteseminaret Saint-Jean i Lyon, men måtte slutte fordi familien hadde lite penger. Hjemme i Amplepuis lærte han skredderfaget. I 1813 hadde han sitt eget verksted.",
+      "da": "Han begyndte på skolen ved præsteseminariet Saint-Jean i Lyon, men måtte holde op, fordi familien havde få penge. Hjemme i Amplepuis lærte han skrædderfaget. I 1813 havde han sit eget værksted.",
+      "sv": "Han började i skolan vid prästseminariet Saint-Jean i Lyon men fick sluta eftersom familjen hade ont om pengar. Hemma i Amplepuis lärde han sig skräddaryrket. År 1813 hade han en egen verkstad.",
+      "en": "He began his schooling at the Saint-Jean seminary in Lyon but had to leave because the family had little money. Back home in Amplepuis he learned the tailor’s trade. By 1813 he had his own workshop.",
+      "de": "Er begann seine Schulzeit am Priesterseminar Saint-Jean in Lyon, musste sie aber abbrechen, weil die Familie wenig Geld hatte. Zu Hause in Amplepuis lernte er das Schneiderhandwerk. 1813 hatte er eine eigene Werkstatt."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "ekteskap",
+     "tekst": {
+      "no": "Samme år giftet han seg med Jeanne-Marie Bonnassieux. De fikk tre sønner før hun døde i 1820. I januar 1822 giftet han seg i Panissières med Magdeleine Varinier, som var broderer. De fikk fire barn.",
+      "da": "Samme år giftede han sig med Jeanne-Marie Bonnassieux. De fik tre sønner, før hun døde i 1820. I januar 1822 giftede han sig i Panissières med Magdeleine Varinier, som arbejdede med broderi. De fik fire børn.",
+      "sv": "Samma år gifte han sig med Jeanne-Marie Bonnassieux. De fick tre söner innan hon dog 1820. I januari 1822 gifte han sig i Panissières med Magdeleine Varinier, som arbetade med broderi. De fick fyra barn.",
+      "en": "That same year he married Jeanne-Marie Bonnassieux. They had three sons before she died in 1820. In January 1822, in Panissières, he married Magdeleine Varinier, an embroiderer. They had four children.",
+      "de": "Im selben Jahr heiratete er Jeanne-Marie Bonnassieux. Sie bekamen drei Söhne, bevor sie 1820 starb. Im Januar 1822 heiratete er in Panissières die Stickerin Magdeleine Varinier. Sie bekamen vier Kinder."
+     },
+     "kilder": [
+      "geneawiki-thimonnier",
+      "forez-info-thimonnier"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arbeidet",
+   "tittel": {
+    "no": "Arbeidet med symaskinen",
+    "da": "Arbejdet med symaskinen",
+    "sv": "Arbetet med symaskinen",
+    "en": "Work on the sewing machine",
+    "de": "Die Arbeit an der Nähmaschine"
+   },
+   "avsnitt": [
+    {
+     "id": "ideen",
+     "tekst": {
+      "no": "Amplepuis var en by av vevere, og nesten hvert hus hadde en vevstol. Thimonnier la merke til hvor fort stoffet ble vevd, og hvor lang tid det tok å sy det sammen for hånd. I området broderte mange med kjedesting, med en nål som hadde en liten krok. Den nålen ville han få en maskin til å føre.",
+      "da": "Amplepuis var en by af vævere, og næsten hvert hus havde en vævestol. Thimonnier lagde mærke til, hvor hurtigt stoffet blev vævet, og hvor lang tid det tog at sy det sammen i hånden. På egnen broderede mange med kædesting, med en nål, der havde en lille krog. Den nål ville han få en maskine til at føre.",
+      "sv": "Amplepuis var en stad av vävare och nästan varje hus hade en vävstol. Thimonnier lade märke till hur fort tyget vävdes och hur lång tid det tog att sy ihop det för hand. I trakten broderade många med kedjestygn, med en nål som hade en liten krok. Den nålen ville han få en maskin att föra.",
+      "en": "Amplepuis was a town of weavers, and almost every house had a loom. Thimonnier noticed how quickly cloth was woven and how long it took to sew it together by hand. Many people in the area embroidered in chain stitch, using a needle with a small hook. He wanted a machine to work that needle.",
+      "de": "Amplepuis war eine Stadt der Weber, und in fast jedem Haus stand ein Webstuhl. Thimonnier fiel auf, wie schnell der Stoff gewebt war und wie lange es dauerte, ihn von Hand zusammenzunähen. In der Gegend stickten viele mit Kettenstich und einer Nadel, die einen kleinen Haken hatte. Diese Nadel sollte eine Maschine führen."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "saint-etienne",
+     "tekst": {
+      "no": "I Saint-Étienne arbeidet han med oppfinnelsen i fire år, alene og i hemmelighet. Han hadde ingen opplæring i mekanikk. Skredderarbeidet ble forsømt, og naboene syntes han var underlig. I 1829 virket symaskinen.",
+      "da": "I Saint-Étienne arbejdede han på opfindelsen i fire år, alene og i hemmelighed. Han havde ingen oplæring i mekanik. Skrædderarbejdet blev forsømt, og naboerne syntes, han var sær. I 1829 virkede symaskinen.",
+      "sv": "I Saint-Étienne arbetade han med uppfinningen i fyra år, ensam och i hemlighet. Han hade ingen utbildning i mekanik. Skräddararbetet försummades och grannarna tyckte att han var underlig. År 1829 fungerade symaskinen.",
+      "en": "In Saint-Étienne he worked on the invention for four years, alone and in secret. He had no training in mechanics. His tailoring was neglected, and the neighbours thought him odd. In 1829 the sewing machine worked.",
+      "de": "In Saint-Étienne arbeitete er vier Jahre lang allein und heimlich an der Erfindung. Eine Ausbildung in Mechanik hatte er nicht. Die Schneiderei litt darunter, und die Nachbarn hielten ihn für sonderbar. 1829 funktionierte die Nähmaschine."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "virkemaate",
+     "tekst": {
+      "no": "Den som sydde, trådte nålen ned med en pedal, og en fjær løftet den opp igjen. Stoffet måtte flyttes for hånd, i jevn fart, for at stingene skulle bli like lange. En liten fot holdt stoffet nede.",
+      "da": "Den, der syede, trådte nålen ned med en pedal, og en fjeder løftede den op igen. Stoffet skulle flyttes med hånden i jævn fart, for at stingene kunne blive lige lange. En lille fod holdt stoffet nede.",
+      "sv": "Den som sydde trampade ner nålen med en pedal och en fjäder lyfte den igen. Tyget måste flyttas för hand i jämn takt för att stygnen skulle bli lika långa. En liten fot höll ner tyget.",
+      "en": "The person sewing pushed the needle down with a treadle, and a spring lifted it again. The cloth had to be moved by hand at an even pace to keep the stitches the same length. A small foot held the cloth down.",
+      "de": "Beim Nähen wurde die Nadel mit einem Pedal nach unten getreten, und eine Feder hob sie wieder an. Der Stoff musste von Hand gleichmäßig weitergeschoben werden, damit die Stiche gleich lang wurden. Ein kleiner Fuß hielt den Stoff unten."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "patentet",
+     "tekst": {
+      "no": "17. juli 1830 fikk han patent sammen med Auguste Ferrand, som underviste ved gruveskolen i Saint-Étienne og hjalp til med å betale. Også Beaunier ved den samme skolen støttet arbeidet.",
+      "da": "Den 17. juli 1830 fik han patent sammen med Auguste Ferrand, der underviste på mineskolen i Saint-Étienne og hjalp med at betale. Også Beaunier fra den samme skole støttede arbejdet.",
+      "sv": "Den 17 juli 1830 fick han patent tillsammans med Auguste Ferrand, som undervisade vid gruvskolan i Saint-Étienne och hjälpte till att betala. Även Beaunier vid samma skola stödde arbetet.",
+      "en": "On 17 July 1830 he received a patent together with Auguste Ferrand, who taught at the school of mines in Saint-Étienne and helped to pay. Beaunier, of the same school, also supported the work.",
+      "de": "Am 17. Juli 1830 erhielt er das Patent gemeinsam mit Auguste Ferrand, der an der Bergbauschule in Saint-Étienne unterrichtete und sich an den Kosten beteiligte. Auch Beaunier von derselben Schule unterstützte die Arbeit."
+     },
+     "kilder": [
+      "cooper-invention",
+      "wikipedia-thimonnier-en"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paris",
+   "tittel": {
+    "no": "Verkstedet i Paris",
+    "da": "Værkstedet i Paris",
+    "sv": "Verkstaden i Paris",
+    "en": "The workshop in Paris",
+    "de": "Die Werkstatt in Paris"
+   },
+   "avsnitt": [
+    {
+     "id": "rue-de-sevres",
+     "tekst": {
+      "no": "Med patentet i orden ble det åpnet et verksted i Rue de Sèvres i Paris, drevet av firmaet Germain Petit et Cie. Der sydde 80 symaskiner klær til hæren.",
+      "da": "Da patentet var i orden, blev der åbnet et værksted i Rue de Sèvres i Paris, drevet af firmaet Germain Petit et Cie. Der syede 80 symaskiner tøj til hæren.",
+      "sv": "När patentet var klart öppnades en verkstad på Rue de Sèvres i Paris, driven av företaget Germain Petit et Cie. Där sydde 80 symaskiner kläder till armén.",
+      "en": "With the patent in place, a workshop opened in the Rue de Sèvres in Paris, run by the firm Germain Petit et Cie. There, 80 sewing machines made clothing for the army.",
+      "de": "Als das Patent erteilt war, eröffnete in der Rue de Sèvres in Paris eine Werkstatt, die von der Firma Germain Petit et Cie betrieben wurde. Dort nähten 80 Nähmaschinen Kleidung für die Armee."
+     },
+     "kilder": [
+      "lamming-picard-mecanique",
+      "sewalot-fransk",
+      "forez-info-thimonnier"
+     ]
+    },
+    {
+     "id": "angrepet",
+     "tekst": {
+      "no": "En notis i avisen Journal des débats fra januar 1831 forteller hva som skjedde. Omkring 150 skreddersvenner trengte seg inn i Rue de Sèvres 155 «med den hensikt å knuse symaskinene til militærklær». Soldater og nasjonalgarden kom til, og 75 av mennene ble ført til politiet. Avisen nevner verken Thimonnier eller at symaskiner faktisk ble ødelagt.",
+      "da": "En notits i avisen Journal des débats fra januar 1831 fortæller, hvad der skete. Omkring 150 skræddersvende trængte ind i Rue de Sèvres 155 »i den hensigt at smadre symaskinerne til militærtøj«. Soldater og nationalgarden kom til, og 75 af mændene blev ført til politiet. Avisen nævner hverken Thimonnier, eller at symaskiner faktisk blev ødelagt.",
+      "sv": "En notis i tidningen Journal des débats från januari 1831 berättar vad som hände. Omkring 150 skräddargesäller trängde sig in på Rue de Sèvres 155 ”i avsikt att slå sönder symaskinerna för militärkläder”. Soldater och nationalgardet kom dit och 75 av männen fördes till polisen. Tidningen nämner varken Thimonnier eller att några symaskiner faktiskt förstördes.",
+      "en": "A notice in the newspaper Journal des débats from January 1831 tells what happened. About 150 journeyman tailors forced their way into 155 Rue de Sèvres “with the intention of smashing the sewing machines for military clothing”. Soldiers and the National Guard arrived, and 75 of the men were taken to the police. The newspaper mentions neither Thimonnier nor that any sewing machines were actually destroyed.",
+      "de": "Eine Notiz in der Zeitung Journal des débats vom Januar 1831 berichtet, was geschah. Etwa 150 Schneidergesellen drangen in die Rue de Sèvres 155 ein, „in der Absicht, die Nähmaschinen für Militärkleidung zu zerschlagen“. Soldaten und die Nationalgarde kamen hinzu, und 75 der Männer wurden zur Polizei gebracht. Die Zeitung erwähnt weder Thimonnier noch, dass tatsächlich Nähmaschinen zerstört wurden."
+     },
+     "kilder": [
+      "journal-debats-1831"
+     ]
+    },
+    {
+     "id": "rettssaken",
+     "tekst": {
+      "no": "Senere er det fortalt at symaskinene ble knust. Skredderne var redde for å miste arbeidet. I februar 1831 møtte de 75 i retten. En framstilling fra 1909 oppgir at fem fikk en måned i fengsel, 69 fikk åtte dager og én ble frikjent. I retten svarte de at de var kommet av nysgjerrighet, for å se symaskinen.",
+      "da": "Senere er det fortalt, at symaskinerne blev smadret. Skrædderne var bange for at miste arbejdet. I februar 1831 mødte de 75 i retten. En fremstilling fra 1909 oplyser, at fem fik en måneds fængsel, 69 fik otte dage, og én blev frikendt. I retten svarede de, at de var kommet af nysgerrighed for at se symaskinen.",
+      "sv": "Senare har det berättats att symaskinerna slogs sönder. Skräddarna var rädda att förlora arbetet. I februari 1831 stod de 75 inför rätta. En skildring från 1909 uppger att fem fick en månads fängelse, 69 fick åtta dagar och en frikändes. I rätten svarade de att de hade kommit av nyfikenhet, för att se symaskinen.",
+      "en": "Later accounts say that the sewing machines were smashed. The tailors feared losing their work. In February 1831 the 75 appeared in court. An account from 1909 states that five were given a month in prison, 69 were given eight days and one was acquitted. In court they said they had come out of curiosity, to see the sewing machine.",
+      "de": "Später wurde erzählt, die Nähmaschinen seien zerschlagen worden. Die Schneider fürchteten um ihre Arbeit. Im Februar 1831 standen die 75 vor Gericht. Nach einer Darstellung von 1909 erhielten fünf einen Monat Gefängnis und 69 acht Tage, einer wurde freigesprochen. Vor Gericht sagten sie, sie seien aus Neugier gekommen, um die Nähmaschine zu sehen."
+     },
+     "kilder": [
+      "cooper-invention",
+      "bl-hvem-fant-opp",
+      "wikipedia-thimonnier-en"
+     ]
+    },
+    {
+     "id": "hjemreisen",
+     "tekst": {
+      "no": "Thimonnier forlot firmaet i juli 1831 og dro hjem. Han skal ha gått til fots, med symaskinen på ryggen, og vist den fram for penger på veien.",
+      "da": "Thimonnier forlod firmaet i juli 1831 og rejste hjem. Han skal være gået til fods med symaskinen på ryggen og have vist den frem for penge undervejs.",
+      "sv": "Thimonnier lämnade företaget i juli 1831 och for hem. Han ska ha gått till fots med symaskinen på ryggen och visat upp den mot betalning på vägen.",
+      "en": "Thimonnier left the firm in July 1831 and went home. He is said to have travelled on foot with the sewing machine on his back, showing it for money along the way.",
+      "de": "Thimonnier verließ die Firma im Juli 1831 und kehrte heim. Er soll zu Fuß gegangen sein, die Nähmaschine auf dem Rücken, und sie unterwegs gegen Geld vorgeführt haben."
+     },
+     "kilder": [
+      "geneawiki-thimonnier",
+      "bok-lewton-1930"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nye-forsok",
+   "tittel": {
+    "no": "Samarbeid og nye forsøk",
+    "da": "Samarbejde og nye forsøg",
+    "sv": "Samarbete och nya försök",
+    "en": "Partnership and new attempts",
+    "de": "Zusammenarbeit und neue Versuche"
+   },
+   "avsnitt": [
+    {
+     "id": "magnin",
+     "tekst": {
+      "no": "Hjemme arbeidet Thimonnier igjen som skredder og forbedret symaskinen. I 1845 startet han og Jean-Marie Magnin i Villefranche-sur-Saône det første franske symaskinfirmaet. Den nye symaskinen sydde 200 sting i minuttet.",
+      "da": "Hjemme arbejdede Thimonnier igen som skrædder og forbedrede symaskinen. I 1845 startede han og Jean-Marie Magnin i Villefranche-sur-Saône det første franske symaskinefirma. Den nye symaskine syede 200 sting i minuttet.",
+      "sv": "Hemma arbetade Thimonnier åter som skräddare och förbättrade symaskinen. År 1845 startade han och Jean-Marie Magnin i Villefranche-sur-Saône det första franska symaskinsföretaget. Den nya symaskinen sydde 200 stygn i minuten.",
+      "en": "At home Thimonnier worked as a tailor again and improved the sewing machine. In 1845 he and Jean-Marie Magnin of Villefranche-sur-Saône started the first French sewing machine company. The new sewing machine made 200 stitches a minute.",
+      "de": "Zu Hause arbeitete Thimonnier wieder als Schneider und verbesserte die Nähmaschine. 1845 gründete er mit Jean-Marie Magnin aus Villefranche-sur-Saône die erste französische Nähmaschinenfirma. Die neue Nähmaschine schaffte 200 Stiche in der Minute."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "england-usa",
+     "tekst": {
+      "no": "Revolusjonen i 1848 gjorde det vanskelig å produsere og selge. Samme år dro de to til England, der de fikk patent 8. februar. I september 1850 fikk Thimonnier også patent i USA. Da hadde andre alt kommet med symaskiner som var mer praktiske.",
+      "da": "Revolutionen i 1848 gjorde det svært at producere og sælge. Samme år rejste de to til England, hvor de fik patent den 8. februar. I september 1850 fik Thimonnier også patent i USA. Da var andre allerede kommet med symaskiner, der var mere praktiske.",
+      "sv": "Revolutionen 1848 gjorde det svårt att tillverka och sälja. Samma år for de två till England, där de fick patent den 8 februari. I september 1850 fick Thimonnier patent även i USA. Då hade andra redan kommit med symaskiner som var mer praktiska.",
+      "en": "The revolution of 1848 made it hard to produce and sell. That year the two went to England, where they received a patent on 8 February. In September 1850 Thimonnier was granted a patent in the United States as well. By then others had already brought out more practical sewing machines.",
+      "de": "Die Revolution von 1848 erschwerte Herstellung und Verkauf. Im selben Jahr reisten die beiden nach England, wo sie am 8. Februar ein Patent erhielten. Im September 1850 bekam Thimonnier auch in den USA ein Patent. Da hatten andere bereits praktischere Nähmaschinen herausgebracht."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "london-1851",
+     "tekst": {
+      "no": "Magnin sendte en symaskin til verdensutstillingen i London i 1851. Den kom for sent, og juryen vurderte den ikke.",
+      "da": "Magnin sendte en symaskine til verdensudstillingen i London i 1851. Den kom for sent, og juryen bedømte den ikke.",
+      "sv": "Magnin skickade en symaskin till världsutställningen i London 1851. Den kom för sent och juryn bedömde den inte.",
+      "en": "Magnin sent a sewing machine to the Great Exhibition in London in 1851. It arrived too late, and the jury did not consider it.",
+      "de": "Magnin schickte eine Nähmaschine zur Weltausstellung 1851 in London. Sie kam zu spät an und wurde von der Jury nicht bewertet."
+     },
+     "kilder": [
+      "sewalot-fransk",
+      "bok-lewton-1930"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ettertid",
+   "tittel": {
+    "no": "Siste år og ettertid",
+    "da": "Sidste år og eftertid",
+    "sv": "Sista år och eftermäle",
+    "en": "Last years and legacy",
+    "de": "Letzte Jahre und Nachwirkung"
+   },
+   "avsnitt": [
+    {
+     "id": "graven",
+     "tekst": {
+      "no": "Thimonnier døde i fattigdom i Amplepuis 5. juli 1857. Han ble først lagt i en fellesgrav. Enken, Magdeleine Varinier, døde i 1872. Samme år vedtok kommunen å gi ham en egen grav, som den fortsatt tar vare på.",
+      "da": "Thimonnier døde i fattigdom i Amplepuis den 5. juli 1857. Han blev først lagt i en fællesgrav. Enken, Magdeleine Varinier, døde i 1872. Samme år besluttede kommunen at give ham sin egen grav, som den stadig passer.",
+      "sv": "Thimonnier dog i fattigdom i Amplepuis den 5 juli 1857. Han lades först i en gemensam grav. Änkan, Magdeleine Varinier, dog 1872. Samma år beslöt kommunen att ge honom en egen grav, som den fortfarande vårdar.",
+      "en": "Thimonnier died in poverty in Amplepuis on 5 July 1857. He was first laid in a common grave. His widow, Magdeleine Varinier, died in 1872. That same year the municipality decided to give him a grave of his own, which it still looks after.",
+      "de": "Thimonnier starb am 5. Juli 1857 verarmt in Amplepuis. Er wurde zunächst in einem Gemeinschaftsgrab beigesetzt. Seine Witwe Magdeleine Varinier starb 1872. Im selben Jahr beschloss die Gemeinde, ihm ein eigenes Grab zu geben, das sie bis heute pflegt."
+     },
+     "kilder": [
+      "cooper-invention",
+      "geneawiki-thimonnier"
+     ]
+    },
+    {
+     "id": "forbilde",
+     "tekst": {
+      "no": "Ved verdensutstillingen i Paris i 1855 hadde juryen skrevet at symaskinen hans tydelig hadde vært et forbilde for de moderne symaskinene. Sønnen Étienne arbeidet videre med symaskiner og fikk et amerikansk patent i 1883.",
+      "da": "Ved verdensudstillingen i Paris i 1855 havde juryen skrevet, at hans symaskine tydeligt havde været et forbillede for de moderne symaskiner. Sønnen Étienne arbejdede videre med symaskiner og fik et amerikansk patent i 1883.",
+      "sv": "Vid världsutställningen i Paris 1855 hade juryn skrivit att hans symaskin tydligt hade varit en förebild för de moderna symaskinerna. Sonen Étienne arbetade vidare med symaskiner och fick ett amerikanskt patent 1883.",
+      "en": "At the Paris exhibition of 1855 the jury had written that his sewing machine had clearly served as a model for the modern ones. His son Étienne went on working with sewing machines and received an American patent in 1883.",
+      "de": "Bei der Weltausstellung 1855 in Paris hatte die Jury geschrieben, seine Nähmaschine sei eindeutig ein Vorbild für die modernen Nähmaschinen gewesen. Sein Sohn Étienne arbeitete weiter an Nähmaschinen und erhielt 1883 ein amerikanisches Patent."
+     },
+     "kilder": [
+      "forez-info-thimonnier",
+      "sewalot-fransk",
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "museene",
+     "tekst": {
+      "no": "I Amplepuis ligger i dag Musée Barthélemy Thimonnier, et museum for symaskiner og sykler. Musée des arts et métiers i Paris har en modell av symaskinen fra 1830.",
+      "da": "I Amplepuis ligger i dag Musée Barthélemy Thimonnier, et museum for symaskiner og cykler. Musée des arts et métiers i Paris har en model af symaskinen fra 1830.",
+      "sv": "I Amplepuis ligger i dag Musée Barthélemy Thimonnier, ett museum för symaskiner och cyklar. Musée des arts et métiers i Paris har en modell av symaskinen från 1830.",
+      "en": "Amplepuis is now home to the Musée Barthélemy Thimonnier, a museum of sewing machines and bicycles. The Musée des arts et métiers in Paris has a model of the 1830 sewing machine.",
+      "de": "In Amplepuis steht heute das Musée Barthélemy Thimonnier, ein Museum für Nähmaschinen und Fahrräder. Das Musée des arts et métiers in Paris besitzt ein Modell der Nähmaschine von 1830."
+     },
+     "kilder": [
+      "museofile-thimonnier",
+      "lamming-picard-mecanique"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usikkert",
+   "tittel": {
+    "no": "Usikkert eller ukjent",
+    "da": "Usikkert eller ukendt",
+    "sv": "Osäkert eller okänt",
+    "en": "Uncertain or unknown",
+    "de": "Ungewiss oder unbekannt"
+   },
+   "avsnitt": [
+    {
+     "id": "naar-angrepet",
+     "tittel": {
+      "no": "Når ble verkstedet angrepet?",
+      "da": "Hvornår blev værkstedet angrebet?",
+      "sv": "När angreps verkstaden?",
+      "en": "When was the workshop attacked?",
+      "de": "Wann wurde die Werkstatt angegriffen?"
+     },
+     "tekst": {
+      "no": "Grace Rogers Cooper skriver i boken sin at symaskinene var i bruk og ble ødelagt i 1841. Avisen fra 1831 viser at angrepet kom ti år tidligere. Den nøyaktige datoen blir oftest oppgitt som 20. januar 1831.",
+      "da": "Grace Rogers Cooper skriver i sin bog, at symaskinerne var i brug og blev ødelagt i 1841. Avisen fra 1831 viser, at angrebet kom ti år tidligere. Den præcise dato angives oftest som den 20. januar 1831.",
+      "sv": "Grace Rogers Cooper skriver i sin bok att symaskinerna var i bruk och förstördes 1841. Tidningen från 1831 visar att angreppet kom tio år tidigare. Det exakta datumet anges oftast som den 20 januari 1831.",
+      "en": "Grace Rogers Cooper writes in her book that the sewing machines were in use and were destroyed in 1841. The newspaper from 1831 shows that the attack came ten years earlier. The exact date is most often given as 20 January 1831.",
+      "de": "Grace Rogers Cooper schreibt in ihrem Buch, die Nähmaschinen seien 1841 in Betrieb gewesen und zerstört worden. Die Zeitung von 1831 zeigt, dass der Angriff zehn Jahre früher stattfand. Als genaues Datum wird meist der 20. Januar 1831 genannt."
+     },
+     "kilder": [
+      "cooper-invention",
+      "journal-debats-1831",
+      "sewalot-fransk",
+      "forez-info-thimonnier"
+     ]
+    },
+    {
+     "id": "alle-odelagt",
+     "tittel": {
+      "no": "Ble alle symaskinene ødelagt?",
+      "da": "Blev alle symaskinerne ødelagt?",
+      "sv": "Förstördes alla symaskinerna?",
+      "en": "Were all the sewing machines destroyed?",
+      "de": "Wurden alle Nähmaschinen zerstört?"
+     },
+     "tekst": {
+      "no": "Noen skriver alle 80, andre flere titalls. Avisnotisen fra 1831 sier bare at det var hensikten.",
+      "da": "Nogle skriver alle 80, andre adskillige tiere. Avisnotitsen fra 1831 siger kun, at det var hensigten.",
+      "sv": "Några skriver alla 80, andra flera tiotal. Tidningsnotisen från 1831 säger bara att det var avsikten.",
+      "en": "Some say all 80, others several dozen. The newspaper notice from 1831 says only that this was the intention.",
+      "de": "Manche schreiben alle 80, andere mehrere Dutzend. Die Zeitungsnotiz von 1831 sagt nur, dass dies die Absicht war."
+     },
+     "kilder": [
+      "bl-hvem-fant-opp",
+      "forez-info-thimonnier",
+      "journal-debats-1831"
+     ]
+    },
+    {
+     "id": "hvor-mange",
+     "tittel": {
+      "no": "Hvor mange symaskiner var det?",
+      "da": "Hvor mange symaskiner var der?",
+      "sv": "Hur många symaskiner fanns det?",
+      "en": "How many sewing machines were there?",
+      "de": "Wie viele Nähmaschinen waren es?"
+     },
+     "tekst": {
+      "no": "De fleste oppgir 80. Et svensk oppslagsverk fra 1926 skriver omtrent hundre.",
+      "da": "De fleste angiver 80. Et svensk opslagsværk fra 1926 skriver omkring hundrede.",
+      "sv": "De flesta uppger 80. Ett svenskt uppslagsverk från 1926 skriver omkring hundra.",
+      "en": "Most give 80. A Swedish reference work from 1926 says about a hundred.",
+      "de": "Die meisten nennen 80. Ein schwedisches Nachschlagewerk von 1926 schreibt etwa hundert."
+     },
+     "kilder": [
+      "cooper-invention",
+      "lamming-picard-mecanique",
+      "runeberg-uppfinningarna-1926"
+     ]
+    },
+    {
+     "id": "saint-etienne-aar",
+     "tittel": {
+      "no": "Når kom han til Saint-Étienne?",
+      "da": "Hvornår kom han til Saint-Étienne?",
+      "sv": "När kom han till Saint-Étienne?",
+      "en": "When did he come to Saint-Étienne?",
+      "de": "Wann kam er nach Saint-Étienne?"
+     },
+     "tekst": {
+      "no": "Både 1823 og 1825 er oppgitt.",
+      "da": "Både 1823 og 1825 er angivet.",
+      "sv": "Både 1823 och 1825 har angetts.",
+      "en": "Both 1823 and 1825 are given.",
+      "de": "Genannt werden sowohl 1823 als auch 1825."
+     },
+     "kilder": [
+      "forez-info-thimonnier",
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "forst",
+     "tittel": {
+      "no": "Var han den første?",
+      "da": "Var han den første?",
+      "sv": "Var han den förste?",
+      "en": "Was he the first?",
+      "de": "War er der Erste?"
+     },
+     "tekst": {
+      "no": "Thomas Saint fikk engelsk patent på en symaskin for lær alt i 1790. Det er ikke kjent at den ble tatt i bruk. Flere arbeidet med det samme i ulike land.",
+      "da": "Thomas Saint fik engelsk patent på en symaskine til læder allerede i 1790. Det vides ikke, om den blev taget i brug. Flere arbejdede med det samme i forskellige lande.",
+      "sv": "Thomas Saint fick engelskt patent på en symaskin för läder redan 1790. Det är inte känt om den togs i bruk. Flera arbetade med samma sak i olika länder.",
+      "en": "Thomas Saint received an English patent for a sewing machine for leather as early as 1790. It is not known to have been put to use. Several people were working on the same thing in different countries.",
+      "de": "Thomas Saint erhielt schon 1790 ein englisches Patent auf eine Nähmaschine für Leder. Dass sie benutzt wurde, ist nicht bekannt. In verschiedenen Ländern arbeiteten mehrere an derselben Aufgabe."
+     },
+     "kilder": [
+      "bok-lewton-1930",
+      "cooper-invention"
+     ]
+    }
+   ]
+  }
+ ]
+}
