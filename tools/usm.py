@@ -1144,6 +1144,21 @@ def med_bilder(d, utgave):
     return d
 
 
+def omregning(d):
+    """Omregnede priser for tekstene som er med i utgaven. Tekster og kilder som er tatt ut av den, blir ikke med herfra heller."""
+    if not (ROT / "data/omregning.json").exists():
+        return None
+    ids, biter, ko = {k["id"] for k in d["kilder"]}, set(), [v for k, v in d.items() if k != "kilder"]
+    while ko:
+        x = ko.pop()
+        if isinstance(x, str):
+            biter.update(re.split(r"\[\[[^\]]+\]\]", x))
+        elif isinstance(x, (dict, list)):
+            ko.extend(x.values() if isinstance(x, dict) else x)
+    ut = {s: {t: [x for x in l if set(x[2]) <= ids] for t, l in tekster.items() if t in biter} for s, tekster in les("data/omregning.json").items()}
+    return {s: {t: l for t, l in tekster.items() if l} for s, tekster in ut.items()}
+
+
 def html(d, utgave, csp=True):
     d = med_bilder(d, utgave)
     mal, css, js = (ROT / "web/mal.html").read_text("utf-8"), (ROT / "web/stil.css").read_text("utf-8"), (ROT / "web/app.js").read_text("utf-8")
@@ -1162,7 +1177,7 @@ def html(d, utgave, csp=True):
     if utgave == "utkast":
         ui.update(les("web/utkast.json")["ui"])
         ui = {k: v for k, v in ui.items() if not re.match(r"(stopp_|trygg|r_|har_motor|salg_trygg|m_trygg)", k)}
-    d = dict(d, ui=ui, ord=les("web/ord.json"), salg=les("data/salg.json"), grupper=les("data/grupper.json"), museer=les("data/museer.json"), aviser=les("data/aviser.json"), innsending=les("data/innsending.json"), utgave=utgave, bygd=datetime.date.today().isoformat(), versjon=(ROT / "VERSION").read_text().strip(),
+    d = dict(d, ui=ui, ord=les("web/ord.json"), salg=les("data/salg.json"), grupper=les("data/grupper.json"), museer=les("data/museer.json"), aviser=les("data/aviser.json"), innsending=les("data/innsending.json"), omregning=omregning(d), utgave=utgave, bygd=datetime.date.today().isoformat(), versjon=(ROT / "VERSION").read_text().strip(),
              kontakt=les("data/publisering.json")["kontaktadresse"])
     grupper, per = stikkord(d)
     ref = apa.alle(d["kilder"], les("data/apa.json"))
@@ -1176,9 +1191,26 @@ def html(d, utgave, csp=True):
     return re.sub(r"\{\{(CSP|CSS|JS|DATA)\}\}", lambda m: ut[m.group(1)], mal)
 
 
+def kontroller_omregning(o, kilder):
+    """Parentesene med omregnede priser: plassen må være inne i teksten, og alle kildene må finnes."""
+    f = []
+    for s, tekster in o.items():
+        for tekst, l in tekster.items():
+            steder = [x[0] for x in l]
+            if steder != sorted(set(steder)) or not all(0 < x <= len(tekst) for x in steder):
+                f.append(f"omregning {s}: feil plass i «{tekst[:40]}»")
+            if not all(re.fullmatch(r" \(.*\b2025\)", x[1]) and x[2] and set(x[2]) <= kilder for x in l):
+                f.append(f"omregning {s}: feil parentes eller ukjent kilde i «{tekst[:40]}»")
+    return f
+
+
 def kontroller_alt():
     d = last()
     krev_gyldig(d)
+    if (ROT / "data/omregning.json").exists():
+        feil = kontroller_omregning(les("data/omregning.json"), {k["id"] for k in d["kilder"]})
+        if feil:
+            raise Feil("\n".join(feil))
     print("Alt er gyldig.")
     for f in apa.feil(les("data/apa.json"), d["kilder"]):
         print("Varsel: " + f)

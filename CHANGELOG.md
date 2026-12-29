@@ -1,5 +1,12 @@
 # Endringslogg
 
+## 0.40.0 – 2026-12-29
+
+- Ny forside som åpner med en artikkel, ny hver dag. Du kan la én stå fast.
+- «Velg forside»: Artikkelen, Tidsrekken eller en side du velger selv. Valget lagres bare på din egen enhet.
+- Gamle priser kan regnes om til leserens valuta, både det året og i 2025. Omregningen vises når kildene bak er godkjent.
+- Tolv nye kilder om prisindekser og valutakurser.
+
 ## 0.39.0 – 2026-12-29
 
 - Ny artikkel om håndsøm før symaskinen: «Skjorten til eksamen».
