@@ -641,7 +641,7 @@ def stikkord(d):
     for x, m in d["merker"].items():
         for i in {i for del_ in ("kort", "om", "fabrikk") for y in m[del_] for i in y["kilder"]}:
             brukt.setdefault(i, set()).add(x)
-    merker = {x: r["merkeregler"].get(x, re.escape(x)) for x in {*d["merker"], *(m["merke"] for m in d["maskiner"])} - {"Flere merker", "Anker-Phoenix"}}
+    merker = {x: r["merkeregler"].get(x, re.escape(x)) for x in sorted({*d["merker"], *(m["merke"] for m in d["maskiner"])} - {"Flere merker", "Anker-Phoenix"})}
     merker.update({x["navn"]: x.get("finn", re.escape(x["navn"])) for x in r["merker"]})
     for x, regel in merker.items():
         finn = re.compile(rf"(?<!\w)(?:{regel})(?:s?(?!\w)|(?<=\W))")
