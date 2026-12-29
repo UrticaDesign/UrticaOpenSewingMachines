@@ -217,3 +217,8 @@ h1, h2, h3, .knapp, button, label, dt, dd { overflow-wrap: anywhere; hyphens: au
 .pn .skrute{grid-auto-flow:dense}
 /* Det som er skjult i det valgte året, skal være skjult også når en person eller et firma er valgt. */
 .nvstrek.borte.dempet,.nvnode.dempet:disabled{opacity:0}
+/* Personsidene */
+.person{max-width:62em}.person>section>p,.person>section>ul,.person>.personinn{max-width:38em}.person>section>ul{padding-left:22px}.person li{margin:0 0 8px}.person h2{margin-top:1.4em}
+.personboks{float:right;width:320px;margin:0 0 20px 32px;padding:18px;background:var(--flate);border-radius:8px}.personboks dl{margin:0}.personboks dl>div{border-top:1px solid var(--linje);padding:8px 0}.personboks dl>div:first-child{border-top:0}.personboks dt{font-weight:600;font-size:15px}.personboks dd{margin:0;overflow-wrap:anywhere}
+.person figure{margin:0 0 16px}.person figure img{display:block;max-width:100%;height:auto;border-radius:4px}.person section figure{max-width:460px;margin:8px 0 24px}.person section figure img{background:#fff;border:1px solid var(--linje)}
+@media(max-width:760px){.person{display:flex;flex-direction:column}.person>*{order:2}.person>h1,.person>h1+p{order:0}.person>.personinn{order:1}.personboks{float:none;width:auto;margin:0 0 8px}}

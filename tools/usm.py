@@ -35,7 +35,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "casas", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "casas", "barthelemy-thimonnier", "ramon-casas", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
 
 
 class Feil(Exception):
@@ -235,7 +235,7 @@ def kontroller(d):
         feil += kontroller_personnettverk(d["personnettverk"], kilder)
     if "slekt" in d:
         feil += kontroller_slekt(d)
-    feil += kontroller_fortellinger(d, kilder)
+    feil += kontroller_fortellinger(d, kilder) + kontroller_personer(d, kilder)
     for side in (s for s in TEMASIDER if s in d):
         for y in [y for x in d[side]["deler"] for y in x["avsnitt"]]:
             if not y["kilder"] or not set(y["kilder"]) <= set(kilder):
@@ -325,6 +325,23 @@ def kontroller_fortellinger(d, kilder):
         for x in a["veier"]:
             if x["til"] not in maal:
                 feil.append(f"{n}: ukjent vei videre til {x['til']}")
+    return feil
+
+
+def kontroller_personer(d, kilder):
+    """Personsidene: bilder med kilde og alternativ tekst, og de samme lenkene på alle språk."""
+    feil = []
+    for side in (s for s in TEMASIDER if d.get(s, {}).get("person")):
+        for y in [y for x in d[side]["deler"] for y in x["avsnitt"]]:
+            l = [re.findall(r"\[\[([^|\]]+)\|", y["tekst"][s]) for s in SPRAAK]
+            if any(x != l[0] for x in l) or any(not x.startswith("https://") and x not in TEMASIDER for x in l[0]):
+                feil.append(f"{side} {y['id']}: ukjent lenke, eller ulike lenker på språkene")
+    for x in bildesteder(d):
+        b = x["bilde"]
+        if not b["kilder"] or not set(b["kilder"]) <= set(kilder) or not b["alt"]["no"] or not re.fullmatch(r"(privat/)?[a-z0-9-]+\.png", b["fil"]):
+            feil.append(f"bilde {b['fil']}: mangler gyldig kilde, alternativ tekst eller filnavn")
+        elif b["aapen"] and (b["fil"].startswith("privat/") or not (ROT / "data/bilder" / b["fil"]).exists()):
+            feil.append(f"bilde {b['fil']}: et åpent bilde må ligge i data/bilder")
     return feil
 
 
@@ -1018,6 +1035,9 @@ def bare_godkjent(d):
         for x in d[side]["deler"]:
             x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
         d[side]["deler"] = [x for x in d[side]["deler"] if x["avsnitt"]]
+        for x in [d[side]] + [y for z in d[side]["deler"] for y in z["avsnitt"]]:
+            if "bilde" in x and not set(x["bilde"]["kilder"]) <= god:
+                del x["bilde"]
         # En fortelling er hel eller borte.
         f = d[side].get("fortelling")
         if f and not all(set(y["kilder"]) <= god for y in artikkeldeler(f)):
@@ -1101,7 +1121,26 @@ def uten_stromraad(d):
     return d
 
 
+def bildesteder(d):
+    """Alt på personsidene som har et bilde."""
+    return [x for s in TEMASIDER if d.get(s, {}).get("person") for x in [d[s]] + [y for z in d[s]["deler"] for y in z["avsnitt"]] if "bilde" in x]
+
+
+def med_bilder(d, utgave):
+    """Legger bildefilene inn i siden. Bilder som ikke er avklart for åpen utgave (aapen: false), vises bare for redaktøren."""
+    d = copy.deepcopy(d)
+    for x in bildesteder(d):
+        b, fil = x["bilde"], ROT / "data/bilder" / x["bilde"]["fil"]
+        if utgave != "redaktor" and not b["aapen"] or not fil.exists():
+            del x["bilde"]
+            continue
+        b["data"] = "data:image/png;base64," + base64.b64encode(fil.read_bytes()).decode()
+        del b["fil"], b["aapen"]
+    return d
+
+
 def html(d, utgave, csp=True):
+    d = med_bilder(d, utgave)
     mal, css, js = (ROT / "web/mal.html").read_text("utf-8"), (ROT / "web/stil.css").read_text("utf-8"), (ROT / "web/app.js").read_text("utf-8")
     ui = les("web/ui.json")
     if utgave == "redaktor":  # bare redaktøren får blyanten

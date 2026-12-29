@@ -1,5 +1,10 @@
 # Endringslogg
 
+## 0.38.0 – 2026-12-29
+
+- Nye sider om personene Barthélemy Thimonnier og Ramon Casas.
+- Angrepet på verkstedet i Paris står nå som januar 1831, ikke 1841.
+
 ## 0.37.0 – 2026-12-29
 
 - Merket står alltid sammen med modellen, for eksempel «Pfaff 260» og ikke bare «260».
