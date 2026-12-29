@@ -354,7 +354,7 @@
   }
   function nivaa(b) {
     if (!S.teknisk) return niv(b) === "trenger_kilde" ? h("span", { class: "nivaa mangler" }, t("ikke_bekreftet")) : null;
-    return h("span", { class: "nivaa" + (niv(b) === "trenger_kilde" ? " mangler" : "") }, t("n_" + niv(b)));
+    return h("span", { class: "nivaa" + (niv(b) === "trenger_kilde" ? " mangler" : "") }, t(b.uenighet && niv(b) === "bekreftet" ? "n_uenighet" : "n_" + niv(b)));
   }
   function spraakene(k) { return k.originalsprak.split(", ").map(function (x) { return t("spr_" + x); }).join(", ").replace(/, ([^,]*)$/, " " + t("og") + " $1"); }
   function nrLenke(k) { return inn("kilde-" + k.nr, "(" + k.nr + ")", { class: "nr", "aria-label": t("kilde") + " " + k.nr + ": " + titt(k.tittel) }); }
@@ -569,7 +569,7 @@
     var driv = ["treadle", "haandsveiv"].filter(function (k) { return m.drivverk.indexOf(k) >= 0 && D.raad.driv[k].length; });
     return side(h("div", { class: "hode" }, h("div", {}, h("h1", {}, navn(m)), h("p", {}, o(m.kjennetegn), blyant(m))), h("figure", {}, modelltegning(m), h("figcaption", {}, tegningstekst(m)))),
       stoppregel(m),
-      omtale(m), artikkel(m), h("p", {}, t("mange_kort") + " ", inn(merkeId(m), t("mange_les", { m: merkeFor(m) })), "."),
+      omtale(m), artikkel(m), logg("maskin-" + m.id), h("p", {}, t("mange_kort") + " ", inn(merkeId(m), t("mange_les", { m: merkeFor(m) })), "."),
       h("div", { class: "kolonner" }, D.raad.start.length ? h("div", {}, h("h2", {}, t("start")), punkter(D.raad.start)) : null, D.raad.feil.length ? h("div", {}, h("h2", {}, t("feil")), punkter(D.raad.feil)) : null,
         driv.map(function (k) { return h("div", {}, h("h2", {}, t("driv_" + k)), punkter(D.raad.driv[k])); }),
         slekt.length ? h("div", {}, h("h2", {}, t("tilhorer")), h("ul", {}, slekt.map(function (x) { return h("li", {}, x[0] + ": ", inn("maskin-" + x[1], navn(maskin[x[1]]))); }))) : null),
@@ -1979,6 +1979,12 @@
     return s1.split(/(\[\[[^\]]+\]\])/).map(function (x) { var m = /^\[\[([^|]+)\|(.+)\]\]$/.exec(x); return m ? finnesSide(m[1]) ? inn(m[1], m[2]) : m[2] : x; });
   }
   function fortellingsnavn(r) { return r.indexOf("maskin-") === 0 && maskin[r.slice(7)] ? navn(maskin[r.slice(7)]) : D[r] && D[r].fortelling && fortellingsdeler(D[r].fortelling).every(histKlar) ? o(D[r].fortelling.tittel) : D[r] ? o(D[r].tittel) : erHistorie(r) ? o(D.historie.deler.filter(function (x) { return "historie-" + x.id === r; })[0].tittel) : t(r); }
+  // Redaktørens logg nederst i artikkelen. Den nevner kilder, så den vises bare når kildene vises.
+  function logg(side1) {
+    var L = REDAKTOR && S.teknisk && D.logg && D.logg[side1]; if (!L) return null;
+    return h("details", { class: "logg" }, h("summary", {}, t("lg_logg")), h("p", { class: "nivaa" }, t("lg_bare")), h("div", { lang: "no" },
+      ["endret", "uenige", "mangler"].map(function (k) { return L[k].length ? [h("h4", {}, t("lg_" + k)), h("ul", {}, L[k].map(function (x) { return h("li", {}, x.dato ? h("strong", {}, new Date(x.dato + "T12:00").toLocaleDateString("nb-NO", { day: "numeric", month: "long", year: "numeric" }) + ": ") : null, x.tekst || x); }))] : null; })));
+  }
   function fortelling(F) {
     if (!F) return null;
     var l = fortellingsdeler(F);
@@ -2008,7 +2014,7 @@
   }
   function temaside(side1) {
     var Y = D[side1], l = TEMALENKER[side1].concat(Y.videre_lenker || []).filter(function (r) { return SIDER[r]; });
-    return syside(side1, [fortelling(Y.fortelling), Y.merker ? [h("p", {}, h("strong", {}, t("sl_velg"))), slVelger(side1)] : null, Y.forbehold ? h("p", side1 === "tryggbruk" ? { class: "varsel", role: "note", id: "tb-utkast" } : { class: "nivaa" }, o(Y.forbehold)) : null, Y.spor_tittel ? sporoversikt(Y) : null, Y.firmaer ? nettverk(side1) : null], [Y.videre ? [h("h2", {}, o(Y.videre)), h("p", {}, o(Y.videre_tekst))] : null, lenkelinje(l)]);
+    return syside(side1, [fortelling(Y.fortelling), logg(side1), Y.merker ? [h("p", {}, h("strong", {}, t("sl_velg"))), slVelger(side1)] : null, Y.forbehold ? h("p", side1 === "tryggbruk" ? { class: "varsel", role: "note", id: "tb-utkast" } : { class: "nivaa" }, o(Y.forbehold)) : null, Y.spor_tittel ? sporoversikt(Y) : null, Y.firmaer ? nettverk(side1) : null], [Y.videre ? [h("h2", {}, o(Y.videre)), h("p", {}, o(Y.videre_tekst))] : null, lenkelinje(l)]);
   }
   function reparereside() { return syside("reparere", null, lenkelinje(["raad", "sytips", "alder", "verksteder", "nyemaskiner", "salg"])); }
   function avbetalingsside() { return syside("avbetaling", null, lenkelinje(["arbeidstid", "singersystemet", "historie", "tidslinje", "rettssaker"])); }

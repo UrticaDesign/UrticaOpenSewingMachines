@@ -21,6 +21,20 @@ class Data(unittest.TestCase):
     def test_data_er_gyldig(self):
         self.assertEqual(usm.kontroller(self.d), [])
 
+    def test_loggen_er_bare_i_redaktorutgaven(self):
+        fil = ROT / "data/logg.json"
+        if not fil.exists():
+            self.skipTest("loggen er bare hos redaktøren")
+        d, logg = usm.last(), json.loads(fil.read_text("utf-8"))
+        sider = {s for s in usm.TEMASIDER if d.get(s, {}).get("fortelling")} | {"maskin-" + m["id"] for m in d["maskiner"] if m.get("artikkel")}
+        self.assertEqual(set(logg), sider)
+        self.assertNotIn("logg", d)
+        self.assertTrue('"logg":' in usm.html(d, "redaktor"))
+        for utgave in ("utkast", "offentlig"):
+            ut = usm.html(d, utgave)
+            self.assertFalse('"logg":' in ut)
+            self.assertFalse('"lg_logg":' in ut)
+
     def test_utdypning_har_sidetall_og_bygger_paa_lest_kilde(self):
         utdypet = [k for k in self.d["kilder"] if k.get("utdypning")]
         self.assertTrue(utdypet)

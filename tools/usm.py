@@ -1073,9 +1073,11 @@ def html(d, utgave, csp=True):
         d, egne = copy.deepcopy(d), egne_tekster()
         for i, v in egne_steder(d, egne).items():
             v[1]["rid"] = i
+        if (ROT / "data/logg.json").exists():  # bare her, så loggen aldri kan komme med i en åpen utgave
+            d["logg"] = les("data/logg.json")
         d["egne"] = [{"rid": e["rid"], "spraak": e["spraak"], "ttid": e["ttid"], "kontroll": e.get("kontroll"), **({"bestilt": e["tekst"]} if e.get("bestilt") else {}), "foer": {f: x[e["spraak"]] for f, x in e.get("foer_alle", {}).items()}} for e in egne]
     else:
-        ui = {k: v for k, v in ui.items() if not re.match(r"(bl_(?!egen$)|mine$|mineord$|gf_|forst$|til_forst$)", k)}
+        ui = {k: v for k, v in ui.items() if not re.match(r"(bl_(?!egen$)|lg_|mine$|mineord$|gf_|forst$|til_forst$)", k)}
     if utgave == "utkast":
         ui.update(les("web/utkast.json")["ui"])
         ui = {k: v for k, v in ui.items() if not re.match(r"(stopp_|trygg|r_|har_motor|salg_trygg|m_trygg)", k)}
