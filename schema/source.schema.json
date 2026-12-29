@@ -363,6 +363,10 @@
       "pattern": "^https://",
       "description": "Lenke til neste side når kilden går over to nettsider."
     },
+    "ny_lenke": {
+      "type": "string",
+      "description": "Når hovedlenken ble byttet etter melding om at den ikke virket"
+    },
     "andre_lenker": {
       "type": "array",
       "items": {

@@ -6,6 +6,8 @@
   python3 tools/usm.py utkast                bygger docs/index.html (åpent utkast uten avviste kilder og strømråd)
   python3 tools/usm.py offentlig             bygger dist/urtica-opensewingmachines.html (bare godkjent)
   python3 tools/usm.py avgjorelser FIL.json  fører avgjørelser fra redaktørkøen inn i data/kilder.json
+  python3 tools/usm.py rettelser FIL.json    fører redaktørens egne tekster inn i dataene og låser dem
+  python3 tools/usm.py svar FIL.json         fører inn kontroll og oversettelser av redaktørens tekster
   python3 tools/usm.py notater               skriver ett Markdown-notat per maskin til 40-modeller/
   python3 tools/usm.py nummer                gir nye kilder et fast nummer
   python3 tools/usm.py lenker                tester lenkene (krever nett) og oppdaterer bare lenkestatus
@@ -626,10 +628,214 @@ def kontroller_stikkord(r, kilder):
     return feil
 
 
+# ---------- redaktørens egne tekster ----------
+# Det redaktøren skriver med blyanten, går foran alt annet. data/egne_tekster.json er låsen: kontrollen stopper
+# bygget når en låst tekst er endret eller borte. Bare kommandoen «rettelser» skal endre en låst tekst.
+EGNE = "data/egne_tekster.json"
+EGNEFELT = ("tekst", "kjennetegn", "ingress", "forklaring", "tittel", "problem", "forbehold", "merknad", "videre", "videre_tekst")
+EGNESIDER = ("historie", "merker", "sytips", *[s for s in TEMASIDER if s != "tryggbruk"], "tilbehor", "sommer", "singer_fabrikker", "fabrikker", "virker", "ordliste")
+
+
+def egne_tekster():
+    return les(EGNE) if (ROT / EGNE).exists() else []
+
+
+def er_tekst(x):
+    return isinstance(x, dict) and all(isinstance(x.get(k), str) for k in SPRAAK)
+
+
+def tekststeder(d):
+    """Alle steder redaktøren kan endre, som {id: (sted, felt, fil)}. Id-en bygger på den norske teksten der den står i dag."""
+    ut = {}
+
+    def gaa(x, rot, fil):
+        if isinstance(x, list):
+            for y in x:
+                gaa(y, rot, fil)
+        elif isinstance(x, dict):
+            felt = [f for f in EGNEFELT if er_tekst(x.get(f))]
+            if felt:
+                i = grunn = hashlib.sha1(f"{rot}|{x[felt[0]]['no']}".encode("utf-8")).hexdigest()[:10]
+                n = 1
+                while i in ut:
+                    n += 1
+                    i = f"{grunn}-{n}"
+                ut[i] = (x, felt, fil)
+            for k, y in x.items():
+                if k not in felt:
+                    gaa(y, f"{rot}:{k}" if fil == "data/merker.json" or ":" in rot else rot, fil)
+
+    for m in d["maskiner"]:
+        gaa(m, "maskin:" + m["id"], f"data/maskiner/{m['id']}.json")
+    for s in EGNESIDER:
+        if s in d:
+            gaa(d[s], s, f"data/{s}.json")
+    return ut
+
+
+def egne_steder(d, egne):
+    """Som tekststeder, men med den faste id-en for tekster redaktøren har endret."""
+    fast = {e["naa"]: e["rid"] for e in egne}
+    return {fast.get(i, i): (i, *v) for i, v in tekststeder(d).items()}
+
+
+def kontroller_egne(d):
+    egne = egne_tekster()
+    steder, feil = egne_steder(d, egne) if egne else {}, []
+    for e in egne:
+        n = f"{EGNE}: låst tekst {e['rid']} ({e['spraak']})"
+        if e["rid"] not in steder:
+            feil.append(f"{n} er endret eller borte. Redaktøren har skrevet den, og den skal stå: «{next(iter(e['tekst'].values()))[:80]}»")
+            continue
+        x = steder[e["rid"]][1]
+        feil += [f"{n}: «{f}» er endret. Redaktøren har skrevet den, og den skal stå: «{v[:80]}»" for f, v in e["tekst"].items() if x.get(f, {}).get(e["spraak"]) != v]
+    return feil
+
+
+def kan_vises(e):
+    """Åpne utgaver får teksten når den er kontrollert mot kildene eller redaktøren har valgt, og når den er oversatt."""
+    klar = e.get("aapen") or e.get("kontroll", {}).get("status") in ("stemmer", "uten") or e.get("valg") in ("behold", "egen")
+    return bool(klar and (e["spraak"] != "no" or e.get("aapen") or e.get("oversatt") == e["ttid"]))
+
+
+def med_foer(x, e, laast):
+    for f, foer in e["foer_alle"].items():
+        for s in SPRAAK if e["spraak"] == "no" else (e["spraak"],):
+            if s == e["spraak"] or s not in laast:
+                x[f][s] = foer[s]
+
+
+def uten_ventende(d):
+    """Returnerer en kopi der egne tekster som ikke er klare, er byttet med den forrige teksten."""
+    d, egne = copy.deepcopy(d), egne_tekster()
+    steder = egne_steder(d, egne) if egne else {}
+    for e in egne:
+        x = steder[e["rid"]][1]
+        if not kan_vises(e):
+            med_foer(x, e, {y["spraak"] for y in egne if y["rid"] == e["rid"]})
+        elif e.get("valg") == "egen":
+            x["egen"] = True
+    return d
+
+
+def bytt_tekster(sti, ny):
+    """Skriver bare de tekstene som er endret, så resten av filen står som før."""
+    raa = (ROT / sti).read_text("utf-8")
+
+    def ulike(a, b, vei=()):
+        if isinstance(a, dict):
+            return [x for k in a for x in ulike(a[k], b[k], (*vei, k))]
+        if isinstance(a, list):
+            return [x for i in range(len(a)) for x in ulike(a[i], b[i], (*vei, i))]
+        return [(vei, a, b)] if a != b else []
+
+    for vei, a, b in ulike(json.loads(raa), ny):
+        fasit, sted = json.loads(raa), None
+        x = fasit
+        for k in vei[:-1]:
+            x = x[k]
+        x[vei[-1]] = b
+        gammel, neste, fra = json.dumps(a, ensure_ascii=False), json.dumps(b, ensure_ascii=False), 0
+        while (fra := raa.find(gammel, fra)) >= 0:
+            forsok = raa[:fra] + neste + raa[fra + len(gammel):]
+            if json.loads(forsok) == fasit:
+                sted = forsok
+                break
+            fra += 1
+        raa = sted or dumps(fasit)
+    skriv(sti, raa)
+
+
+def lagre_egne(d, egne, filer):
+    # Id-en følger teksten slik den er nå.
+    naa = {id(x): i for i, (x, _, _) in tekststeder(d).items()}
+    for e in egne:
+        e["naa"] = naa[id(e.pop("_x"))]
+    for fil in sorted(filer):
+        navn = Path(fil).stem
+        bytt_tekster(fil, next(m for m in d["maskiner"] if m["id"] == navn) if "/maskiner/" in fil else d[navn])
+    skriv(EGNE, dumps(sorted(egne, key=lambda e: (e["rid"], e["spraak"]))))
+    krev_gyldig(last())
+
+
+def rettelser(fil):
+    """Fører inn det redaktøren har skrevet, fra databasen. Redaktørens tekst går alltid foran."""
+    inn = json.loads(Path(fil).read_text("utf-8"))
+    if inn.get("type") != "usm-tekster" or not isinstance(inn.get("tekster"), list):
+        raise Feil("Dette er ikke en fil med redaktørens tekster.")
+    d, egne, filer, n = last(), egne_tekster(), set(), 0
+    krev_gyldig(d)
+    steder = egne_steder(d, egne)
+    for e in egne:
+        if e["rid"] in steder:
+            e["_x"] = steder[e["rid"]][1]
+    mangler = []
+    for a in inn["tekster"]:
+        e = next((e for e in egne if (e["rid"], e["spraak"]) == (a["rid"], a["spraak"])), None)
+        if a["spraak"] not in SPRAAK or (a.get("angret") and not e):
+            continue
+        if a["rid"] not in steder or any(f not in steder[a["rid"]][2] for f in a["tekst"]):
+            mangler.append(f"{a['rid']} ({a['spraak']}): «{next(iter(a['tekst'].values()))[:80]}»")
+            continue
+        _, x, _, sti = steder[a["rid"]]
+        laast = {y["spraak"] for y in egne if y["rid"] == a["rid"]}
+        if a.get("angret"):
+            med_foer(x, e, laast)
+            egne.remove(e)
+        else:
+            if any(not str(v).strip() for v in a["tekst"].values()):
+                raise Feil(f"{a['rid']}: tom tekst.")
+            if not e:
+                e = {"rid": a["rid"], "spraak": a["spraak"], "foer_alle": {}, "_x": x}
+                egne.append(e)
+            for f, v in a["tekst"].items():
+                e["foer_alle"].setdefault(f, dict(x[f]))
+                x[f][a["spraak"]] = v
+            if e.get("ttid") != a["ttid"]:
+                e.pop("kontroll", None)
+            e.update(tekst=a["tekst"], ttid=a["ttid"], dato=a.get("dato", ""), valg=a.get("valg", ""), ny_kilde=a.get("ny_kilde", ""))
+        filer.add(sti)
+        n += 1
+    if mangler:
+        raise Feil("Fant ikke stedet for disse tekstene. De må føres inn for hånd, ikke hoppes over:\n  " + "\n  ".join(mangler))
+    lagre_egne(d, egne, filer)
+    vent = [e for e in egne if not kan_vises(e)]
+    print(f"Førte inn {n} av redaktørens tekster. {len(vent)} venter på kontroll, oversettelse eller valg.")
+    for e in vent:
+        print(f"  {e['rid']} {e['spraak']} ttid={e['ttid']}")
+
+
+def svar(fil):
+    """Fører inn kontroll mot kildene og oversettelser av redaktørens tekster. Rører aldri en låst tekst."""
+    d, egne, filer = last(), egne_tekster(), set()
+    steder = egne_steder(d, egne)
+    for e in egne:
+        e["_x"] = steder[e["rid"]][1]
+    for a in json.loads(Path(fil).read_text("utf-8")):
+        e = next((e for e in egne if (e["rid"], e["spraak"], e["ttid"]) == (a["rid"], a["spraak"], a["ttid"])), None)
+        if not e:
+            raise Feil(f"{a['rid']} ({a['spraak']}): teksten er endret siden den ble lest, eller finnes ikke.")
+        if "kontroll" in a:
+            if a["kontroll"].get("status") not in ("stemmer", "mangler", "motsier", "uten", "ulest"):
+                raise Feil(f"{a['rid']}: ukjent status.")
+            e["kontroll"] = a["kontroll"]
+        if "oversatt" in a:
+            laast = {y["spraak"] for y in egne if y["rid"] == e["rid"]}
+            for f in e["tekst"]:
+                for s in SPRAAK:
+                    if s not in laast:
+                        e["_x"][f][s] = a["oversatt"][f][s]
+            e["oversatt"] = e["ttid"]
+            filer.add(steder[e["rid"]][3])
+    lagre_egne(d, egne, filer)
+    print("Førte inn svarene.")
+
+
 def krev_gyldig(d):
     salg, grupper, museer = les("data/salg.json"), les("data/grupper.json"), les("data/museer.json")
     aviser = les("data/aviser.json")
     feil = kontroller_grupper(grupper, d["maskiner"]) + mangler_sprak(grupper, "grupper") + kontroller(d) + mangler_sprak(d) + mangler_sprak(salg, "salg") + kontroller_salg(salg, d["maskiner"]) + kontroller_innsending(les("data/innsending.json")) + mangler_sprak(museer, "museer") + kontroller_museer(museer) + mangler_sprak({"tema": [x["navn"] for x in aviser["tema"]], "sok": aviser["sok"]}, "aviser") + kontroller_aviser(aviser)
+    feil += kontroller_egne(d)
     if feil:
         raise Feil("Data har feil:\n  " + "\n  ".join(feil))
 
@@ -773,6 +979,13 @@ def uten_stromraad(d):
 def html(d, utgave, csp=True):
     mal, css, js = (ROT / "web/mal.html").read_text("utf-8"), (ROT / "web/stil.css").read_text("utf-8"), (ROT / "web/app.js").read_text("utf-8")
     ui = les("web/ui.json")
+    if utgave == "redaktor":  # bare redaktøren får blyanten
+        d, egne = copy.deepcopy(d), egne_tekster()
+        for i, v in egne_steder(d, egne).items():
+            v[1]["rid"] = i
+        d["egne"] = [{"rid": e["rid"], "spraak": e["spraak"], "ttid": e["ttid"], "kontroll": e.get("kontroll"), "foer": {f: x[e["spraak"]] for f, x in e["foer_alle"].items()}} for e in egne]
+    else:
+        ui = {k: v for k, v in ui.items() if not re.match(r"(bl_(?!egen$)|mine$|mineord$)", k)}
     if utgave == "utkast":
         ui.update(les("web/utkast.json")["ui"])
         ui = {k: v for k, v in ui.items() if not re.match(r"(stopp_|trygg|r_|har_motor|salg_trygg|m_trygg)", k)}
@@ -813,6 +1026,7 @@ def utkast():
         raise Feil("Utkastet ble ikke bygd: data/kilder.json har avviste kilder. De skal bare ligge i den private listen.")
     if not trygg_bruk_sjekket():
         d = uten_trygg_bruk(d)
+    d = uten_ventende(d)
     for k in d["kilder"]:
         if k["status"] == "on_hold":  # «på vent» er bare for redaktøren
             k.update(status="unchecked", kontrollert_av="", kontrollert_dato="")
@@ -833,7 +1047,7 @@ def offentlig():
             mangler.append(tekst)
     if not p["kontaktadresse"]:
         mangler.append("kontaktadresse for retting og fjerning mangler")
-    ut = bare_godkjent(d)
+    ut = bare_godkjent(uten_ventende(d))
     if not ut["maskiner"]:
         mangler.append("ingen maskiner har godkjente kilder")
     if mangler:
@@ -949,8 +1163,8 @@ def lenker():
 def main(arg):
     kommandoer = {"kontroller": kontroller_alt, "redaktor": redaktor, "utkast": utkast, "offentlig": offentlig, "notater": notater, "nummer": nummer, "lenker": lenker}
     try:
-        if len(arg) == 2 and arg[0] == "avgjorelser":
-            avgjorelser(arg[1])
+        if len(arg) == 2 and arg[0] in ("avgjorelser", "rettelser", "svar"):
+            {"avgjorelser": avgjorelser, "rettelser": rettelser, "svar": svar}[arg[0]](arg[1])
         elif len(arg) == 1 and arg[0] in kommandoer:
             kommandoer[arg[0]]()
         else:

@@ -41,6 +41,15 @@ Utkastet er åpent for alle på [urticadesign.github.io/UrticaOpenSewingMachines
 
 Dataene ligger i `data/`. Hver maskin har én fil i `data/maskiner/`, og hver opplysning under `belegg` peker til sine kilder. Skjemaene ligger i `schema/`.
 
+### Redaktørens egne tekster
+
+Redaktøren kan endre tekst rett på siden med blyanten. Den teksten går alltid foran, og ingen andre skal endre den, heller ikke KI.
+
+- `rettelser FIL.json` fører tekstene inn i dataene og skriver dem i `data/egne_tekster.json`. Den filen er låsen.
+- Kontrollen stopper bygget når en låst tekst er endret eller borte. Sett da tilbake redaktørens tekst. Rediger aldri låsefilen for å komme videre.
+- Mener du at en låst tekst er feil, legg det inn som forslag med `svar FIL.json`. Redaktøren velger.
+- Åpne utgaver viser den forrige teksten til den nye er kontrollert mot kildene, eller redaktøren har valgt å beholde den, og til den er oversatt.
+
 ### Kildenumre
 
 Hver kilde har et fast nummer i feltet `nr`. Hundretallet viser typen:

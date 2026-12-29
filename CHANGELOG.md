@@ -1,5 +1,17 @@
 # Endringslogg
 
+## 0.27.0 – 2026-12-29
+
+- Redaktøren kan endre tekst rett på siden med en blyant og angre. Teksten går alltid foran og er låst for alle andre.
+- Siden sammenligner endringen med kildene og foreslår retting av skrivefeil. Redaktøren velger.
+- Nye redaktørsider: Mine tekster og Mine ord.
+- To kilder til har fått ny lenke.
+
+## 0.26.2 – 2026-12-29
+
+- Fire kilder har fått ny lenke. Den gamle er beholdt som ekstra lenke.
+- Kilder som har fått ny lenke, står øverst på Kilder, så de kan vurderes igjen.
+
 ## 0.26.1 – 2026-12-29
 
 - «Lenken virker ikke» er en egen knapp som setter kilden på vent. Den avviser ikke lenger kilden.
