@@ -411,6 +411,16 @@ class Kommandoer(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         t = json.loads((self.mappe / "data/historie.json").read_text("utf-8"))["deler"][0]["avsnitt"][0]["tekst"]
         self.assertEqual(t, {"no": "Min egen tekst fra 1901.", "da": "Min danske tekst.", "sv": "Min text.", "en": "My text.", "de": "Mein Text."})
+        # En endring redaktøren ber om, bytter bare det ene ordet og tåler at den gamle teksten hentes inn igjen.
+        be = [dict(rid=rid, spraak="no", ttid=50, bytt={"no": [["1901", "1902"]], "de": [["Mein", "Unser"]]}, kontroll={"status": "stemmer"})]
+        (self.mappe / "b.json").write_text(json.dumps(be), encoding="utf-8")
+        r = self.kjor("bestilt", str(self.mappe / "b.json"))
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual(inn().returncode, 0)
+        t = json.loads((self.mappe / "data/historie.json").read_text("utf-8"))["deler"][0]["avsnitt"][0]["tekst"]
+        self.assertEqual((t["no"], t["de"], t["en"]), ("Min egen tekst fra 1902.", "Unser Text.", "My text."))
+        self.assertEqual(inn(ttid=60).returncode, 0)
+        self.assertIn("Min egen tekst fra 1901.", (self.mappe / "data/historie.json").read_text("utf-8"))
         # Angre setter alt tilbake.
         self.assertEqual(inn(spraak="da", angret=True).returncode, 0)
         self.assertEqual(inn(angret=True).returncode, 0)

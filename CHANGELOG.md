@@ -1,5 +1,9 @@
 # Endringslogg
 
+## 0.30.1 – 2026-12-29
+
+- Tre små rettinger i tekstene om Ramon Casas.
+
 ## 0.30.0 – 2026-12-29
 
 - Ny side: Symaskiner i slekt, et nettverk av symaskiner som ligner på hverandre eller etterfulgte hverandre.

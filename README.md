@@ -49,6 +49,7 @@ Redaktøren kan endre tekst rett på siden med blyanten. Den teksten går alltid
 - Kontrollen stopper bygget når en låst tekst er endret eller borte. Sett da tilbake redaktørens tekst. Rediger aldri låsefilen for å komme videre.
 - Mener du at en låst tekst er feil, legg det inn som forslag med `svar FIL.json`. Redaktøren velger.
 - Åpne utgaver viser den forrige teksten til den nye er kontrollert mot kildene, eller redaktøren har valgt å beholde den eller begrunnet den, og til den er oversatt.
+- Ber redaktøren selv om en endring i en låst tekst, gjør `bestilt FIL.json` bare det byttet og oppdaterer låsen.
 - Redaktøren kan begrunne en tekst. Begrunnelsen er skjult til redaktøren velger å vise den, og `rettelser` tar bare med dem som skal vises.
 
 ### Kildenumre
