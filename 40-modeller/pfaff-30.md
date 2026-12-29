@@ -100,9 +100,9 @@ Pfaff 30 kom omkring 1933 og avløste Pfaff 31. Den ble laget fram til omkring 1
 
 ## Dette er spesielt
 
-På Pfaff 30 kan transportøren senkes med et enkelt grep, så du kan stoppe og brodere fritt. Det går ikke på 30/31. (116)
+På Pfaff 30 kan transportøren senkes med et enkelt grep, så du kan stoppe og brodere fritt. Det går ikke på Pfaff 30/31. (116)
 
-Skyttelen på Pfaff 30 kan tas rett ut, og det gjør rengjøringen enklere. Ellers er 30 og 30/31 like. (116)
+Skyttelen på Pfaff 30 kan tas rett ut, og det gjør rengjøringen enklere. Ellers er Pfaff 30 og Pfaff 30/31 like. (116)
 
 
 ## Opplysninger

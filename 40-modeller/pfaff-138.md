@@ -73,7 +73,7 @@ Rask profesjonell zigzagmaskin i svart lakk.
 
 ## Historien
 
-Pfaff 138 ble brukt av skreddere, klesfabrikker og vaskerier. En bevart 138-6 U er fra 1950. (430)
+Pfaff 138 ble brukt av skreddere, klesfabrikker og vaskerier. En bevart Pfaff 138-6 U er fra 1950. (430)
 
 
 ## Dette er spesielt

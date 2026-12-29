@@ -51,7 +51,7 @@ Tung symaskin i støpejern med zigzagsøm, fra før andre verdenskrig.
 
 ## Historien
 
-ZZ 302 kom i 1930-årene og ble laget i Altenburg i Thüringen. Navnet Vesta ble brukt der til andre verdenskrig var over. (472)
+Vesta ZZ 302 kom i 1930-årene og ble laget i Altenburg i Thüringen. Navnet Vesta ble brukt der til andre verdenskrig var over. (472)
 
 
 ## Dette er spesielt

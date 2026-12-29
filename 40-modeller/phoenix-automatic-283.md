@@ -50,7 +50,7 @@ Zigzagmaskin med pyntesting fra sjabloner.
 
 ## Historien
 
-Automatic 283 kom i 1950-årene. 283F er samme symaskin med friarm. (432)
+Phoenix Automatic 283 kom i 1950-årene. Phoenix 283F er samme symaskin med friarm. (432)
 
 
 ## Dette er spesielt
@@ -64,7 +64,7 @@ Pyntestingene styres av sjabloner. Nålen heter 1738, så se etter det nummeret 
 - **Laget i:** Bielefeld, Tyskland (432)
 - **Sting:** Rettsøm, zigzagsøm og pyntesting (432)
 - **Drivverk:** Motor. Plasseringen er ikke bekreftet. (mangler kilde)
-- **Arm:** 283 har flat plate, 283F har friarm (432)
+- **Arm:** Phoenix 283 har flat plate, Phoenix 283F har friarm (432)
 - **Nål:** 1738. Ikke den vanlige 130/705 H. (432)
 - **Slik vender nålen:** Hvilken vei nålen skal vende, er ikke bekreftet (mangler kilde)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)

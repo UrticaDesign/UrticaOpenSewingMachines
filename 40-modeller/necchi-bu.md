@@ -108,7 +108,7 @@ Tidlig husholdningssymaskin med zigzagsøm og reimdrevet motor.
 
 ## Historien
 
-BU kom i 1932, og bokstavene står for en symaskin med zigzagsøm. Senere fulgte BU Nova og BU Mira. De har navneskilt, mens de tidlige symaskinene mangler det. (507)
+BU kom i 1932, og bokstavene står for en symaskin med zigzagsøm. Senere fulgte Necchi BU Nova og Necchi BU Mira. De har navneskilt, mens de tidlige symaskinene mangler det. (507)
 
 
 ## Dette er spesielt
@@ -119,7 +119,7 @@ Stingplaten løftes rett av uten skruer, så det er enkelt å gjøre rent under 
 
 Undertråden kan spoles mens du syr, fordi symaskinen har to snellepinner. (121)
 
-BU Mira kan sy pyntesting automatisk med et løst mønsterhjul, kalt Wonder Wheel. (507)
+Necchi BU Mira kan sy pyntesting automatisk med et løst mønsterhjul, kalt Wonder Wheel. (507)
 
 
 ## Opplysninger

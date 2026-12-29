@@ -63,7 +63,7 @@ Rettsømsmaskin med motor og knespak, fra 1941.
 
 ## Historien
 
-34-6 er kjent fra 1941. I krigsårene ble mange mennesker satt til tvangsarbeid på Pfaff-fabrikken. (429, 522)
+Pfaff 34-6 er kjent fra 1941. I krigsårene ble mange mennesker satt til tvangsarbeid på Pfaff-fabrikken. (429, 522)
 
 
 ## Dette er spesielt

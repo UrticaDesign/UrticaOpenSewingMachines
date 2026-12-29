@@ -87,7 +87,7 @@ Rund friarmsmaskin i lettmetall. Løse mønsterskiver styrer pyntestingene.
 
 ## Historien
 
-Supermatic ble lansert på den sveitsiske industrimessen i Basel 19. april 1952. Den fulgte etter Elna 1, og ble laget i denne formen til 1964. (402)
+Elna Supermatic ble lansert på den sveitsiske industrimessen i Basel 19. april 1952. Den fulgte etter Elna 1, og ble laget i denne formen til 1964. (402)
 
 Fargen gir et hint om alderen. De eldste er grønne. Fra 1956 kom to grønntoner, fra 1958 beige og brunt, og fra 1963 to gråtoner. (402)
 
@@ -96,11 +96,11 @@ Fargen gir et hint om alderen. De eldste er grønne. Fra 1956 kom to grønntoner
 
 Løse skiver styrer mønstrene. Enkle skiver styrer bare bredden på stingene, mens doble skiver også styrer matingen av stoffet. (101, 402)
 
-Navnet er en forkortelse av «super-automatic». Det var betegnelsen på sting der symaskinen selv mater stoffet fram og tilbake. Supermatic regnes som den første som kunne sy dem. (402)
+Navnet er en forkortelse av «super-automatic». Det var betegnelsen på sting der symaskinen selv mater stoffet fram og tilbake. Elna Supermatic regnes som den første som kunne sy dem. (402)
 
 Den syr pyntesting med én eller to nåler, og kofferten blir arbeidsbord. (101)
 
-Forbrukerrådet testet to nye Supermatic i 1972, i den senere, kantede formen. Langtidsprøven gikk uten bemerkninger og ga beste karakter, særdeles god. Prisen var 2490 kroner. (2460)
+Forbrukerrådet testet to nye Elna Supermatic i 1972, i den senere, kantede formen. Langtidsprøven gikk uten bemerkninger og ga beste karakter, særdeles god. Prisen var 2490 kroner. (2460)
 
 I testen sydde den 21 mønstersømmer, og seks av dem var nyttesømmer. Fem mønsterkammer var innebygd, og seks var løse. Testen fant det tungvint å skifte løse mønsterskiver. (2460)
 

@@ -63,9 +63,9 @@ Mindre utgave i samme familie som 66, ofte bærbar med trekasse.
 
 ## Historien
 
-Klasse 99 kom i 1911. Den skulle være lettere å flytte, og trengte ikke et eget bord. Størrelsen er omtrent tre firedeler av klasse 66, med samme mekanisme. (407)
+Singer klasse 99 kom i 1911. Den skulle være lettere å flytte, og trengte ikke et eget bord. Størrelsen er omtrent tre firedeler av Singer klasse 66, med samme mekanisme. (407)
 
-De tidlige symaskinene hadde håndsveiv. Fra 1921 kunne den fås med elektrisk motor. 99K ble laget i Kilbowie i Skottland til omtrent 1958. (407)
+De tidlige symaskinene hadde håndsveiv. Fra 1921 kunne den fås med elektrisk motor. Singer 99K ble laget i Kilbowie i Skottland til omtrent 1958. (407)
 
 
 ## Dette er spesielt
@@ -74,7 +74,7 @@ Den må alltid stå i en sokkel, fordi mekanismen stikker ut under platen. (407)
 
 Kassen forteller noe om alderen. De tidlige har lokk av bøyd og polert finér. Senere kom en koffert som etterligner krokodilleskinn. (407)
 
-Mange deler er de samme som på klasse 66. (407)
+Mange deler er de samme som på Singer klasse 66. (407)
 
 
 ## Opplysninger

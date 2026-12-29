@@ -63,7 +63,7 @@ Lett koffertmaskin med innebygd motor.
 
 ## Historien
 
-Elcona 1A kom omtrent i 1953 og ble laget av Zündapp i München. En eldre symaskin derfra er Zeta, fra 1948. (480)
+Zündapp Elcona 1A kom omtrent i 1953 og ble laget av Zündapp i München. En eldre symaskin derfra er Zeta, fra 1948. (480)
 
 
 ## Dette er spesielt

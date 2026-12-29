@@ -51,7 +51,7 @@ Skotsk Singer med rett skyttelbane og blomsterdekor.
 
 ## Historien
 
-48K ble laget i årene 1900–1913, og bare på Singers fabrikk Kilbowie i Clydebank. (525)
+Singer 48K ble laget i årene 1900–1913, og bare på Singers fabrikk Kilbowie i Clydebank. (525)
 
 
 ## Dette er spesielt
@@ -64,7 +64,7 @@ Alle har samme dekor, kalt Ottoman Carnation. Symaskiner solgt i India har i til
 - **Produsert:** 1900–1913 (525)
 - **Laget i:** Clydebank (Kilbowie), Skottland (525)
 - **Sting:** Rettsøm (525)
-- **Drivverk:** Tråkke eller håndsveiv (525). 48K1 og 48K3 har tråkke. 48K2 og 48K4 har håndsveiv.
+- **Drivverk:** Tråkke eller håndsveiv (525). Singer 48K1 og Singer 48K3 har tråkke. Singer 48K2 og Singer 48K4 har håndsveiv.
 - **Arm:** Flat plate (525)
 - **Griper:** Skyttel som går i rett bane (525)
 - **Spole:** Lang, smal spole i en skyttel (525)

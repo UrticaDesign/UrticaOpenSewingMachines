@@ -62,7 +62,7 @@ Rettsømsmaskin med friarm, først lysegrønn og senere beige.
 
 ## Historien
 
-Transforma kom i 1952, samme år som Supermatic, og ble laget til 1963. (459, 402)
+Elna Transforma kom i 1952, samme år som Elna Supermatic, og ble laget til 1963. (459, 402)
 
 
 ## Dette er spesielt

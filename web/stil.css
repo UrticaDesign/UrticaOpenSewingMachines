@@ -210,3 +210,10 @@ h1, h2, h3, .knapp, button, label, dt, dd { overflow-wrap: anywhere; hyphens: au
 .gfpakke h3 { margin: .6em 0 .3em; }
 .gfpakke ul { margin: 0 0 10px; }
 .utdypning{border:0;background:var(--flate);border-radius:8px;padding:6px 22px;margin:22px 0}.utdypning summary strong{font-size:1.15em}.utdypning summary span{font-weight:400}.utdypning h3{margin:22px 0 6px}.utdypning .inni{max-width:66ch}.utdypning blockquote{margin:12px 0;padding:2px 0 2px 16px;border-left:3px solid var(--lenke)}.utdypning blockquote p{margin:4px 0}@media(max-width:700px){.utdypning{padding:6px 16px}}
+/* Personene over tid */
+.pn-arbeid{--nv:#1b4f9c}.pn-penger{--nv:#d97706}.pn-avtale{--nv:#35a06b}.pn-familie{--nv:#8c1d5b}.pn-strid{--nv:#3a4650}
+.pn .pnbred{grid-column:1/-1}.pn .skkort[hidden]{display:none}.pn .skkort h4{margin:14px 0 4px}.pn .skkort details{margin:8px 0}#pn-spill{min-width:6.5em}
+.pnmerke{position:absolute;top:7px;width:6px;height:18px;margin-left:-3px;border-radius:2px;background:var(--nv);box-shadow:0 0 0 1.5px var(--bg)}
+.pn .skrute{grid-auto-flow:dense}
+/* Det som er skjult i det valgte året, skal være skjult også når en person eller et firma er valgt. */
+.nvstrek.borte.dempet,.nvnode.dempet:disabled{opacity:0}

@@ -51,7 +51,7 @@ Tidlig zigzagmaskin som må ha en egen nål.
 
 ## Historien
 
-Universa 229 kom i 1932 og ble laget i Bielefeld til ut i 1950-årene. (432)
+Phoenix Universa 229 kom i 1932 og ble laget i Bielefeld til ut i 1950-årene. (432)
 
 
 ## Dette er spesielt

@@ -73,19 +73,19 @@ Liten utgave av 27 og 127, ofte med håndsveiv og trelokk.
 
 ## Historien
 
-28 og 128 er trekvart så store som 27 og 127. De ble laget på Singers fabrikker i Skottland og USA, og 128 var i produksjon helt til omtrent 1962. (448)
+Singer 28 og Singer 128 er trekvart så store som 27 og 127. De ble laget på Singers fabrikker i Skottland og USA, og Singer 128 var i produksjon helt til omtrent 1962. (448)
 
 
 ## Dette er spesielt
 
 Én runde med håndsveiven gir tre sting. Det gjør det lett å sy sakte og nøyaktig. (448)
 
-Et norsk museum har en 128K som var i bruk fra 1913. (449)
+Et norsk museum har en Singer 128K som var i bruk fra 1913. (449)
 
 
 ## Opplysninger
 
-- **Produsert:** 28 omtrent 1890–1918, 128 omtrent 1910–1962 (448)
+- **Produsert:** Singer 28 omtrent 1890–1918, Singer 128 omtrent 1910–1962 (448)
 - **Laget i:** Clydebank (Kilbowie), Skottland (448)
 - **Sting:** Rettsøm (448)
 - **Drivverk:** Håndsveiv, tråkke eller påbygd motor (448, 449)

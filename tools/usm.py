@@ -35,7 +35,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "casas", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "casas", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
 
 
 class Feil(Exception):
@@ -231,6 +231,8 @@ def kontroller(d):
     feil += kontroller_sommer(d, kilder)
     if "nettverk" in d:
         feil += kontroller_nettverk(d["nettverk"], kilder)
+    if "personnettverk" in d:
+        feil += kontroller_personnettverk(d["personnettverk"], kilder)
     if "slekt" in d:
         feil += kontroller_slekt(d)
     feil += kontroller_fortellinger(d, kilder)
@@ -270,6 +272,10 @@ def merke_id(merke):
     return "merke-" + re.sub(r"[^a-z0-9]+", "-", x).strip("-")
 
 
+# Adresser til artikler som er avtalt, men ikke ute. En lenke dit vises som vanlig tekst til siden finnes. Se artikkel-lenker/artikler.md.
+PLANLAGTE_ARTIKLER = {"salgogreklame", "omreisende", "agenten", "syerskene", "stuemobel", "singerkortene", "fortjeneste", "lovgivning", "husqvarnaskolene", "huskvarnabyen", "frihet", "verktoy", "elektrisk", "finland", "levetid", "maskin-singer-family-1858"}
+
+
 def tidslinjemaal(d):
     """Stedene i verktøyet en hendelse kan lenke til."""
     return ({"maskin-" + str(m.get("id")) for m in d["maskiner"]} | {merke_id(str(m.get("merke"))) for m in d["maskiner"]}
@@ -288,7 +294,7 @@ def artikkelsum(f):
 
 def kontroller_fortellinger(d, kilder):
     """Hver fortelling må ha gyldige kilder på alt, lenker til steder som finnes, og de samme lenkene på alle språk."""
-    feil, maal = [], tidslinjemaal(d)
+    feil, maal = [], tidslinjemaal(d) | PLANLAGTE_ARTIKLER
     for side in (s for s in TEMASIDER if s in d and "fortelling" in d[s]):
         f = d[side]["fortelling"]
         for a in [f["aar"]] + [x["aar"] for x in f["stripe"]]:
@@ -329,6 +335,23 @@ def kontroller_slekt(d):
         for y in f["avsnitt"]:
             if y["type"] not in ("bygg", "utgave", "etter", "del") or not y["par"] or not {i for p in y["par"] for i in p} <= maskiner & set(f["plass"]):
                 feil.append(f"slekt {y['id']}: ukjent type, eller en maskin som ikke finnes i familien")
+    return feil
+
+
+def kontroller_personnettverk(n, kilder):
+    """Hver kontakt må gå mellom kjente personer i samme gruppe, og ligge innenfor leveårene til begge."""
+    feil, personer = [], {p["id"]: p for p in n["personer"]}
+    for p in n["personer"]:
+        if "liv" in p and (not p["liv"]["kilder"] or not set(p["liv"]["kilder"]) <= set(kilder)):
+            feil.append(f"person {p['id']}: leveårene mangler gyldig kilde")
+    for d, y in [(d, y) for d in n["deler"] for y in d["avsnitt"]]:
+        ider = {i for p in y["par"] for i in p}
+        if y["type"] not in ("arbeid", "penger", "avtale", "familie", "strid") or not ider <= set(personer) & set(d["plass"]) & set(d.get("smal", d["plass"])):
+            feil.append(f"personnettverk {y['id']}: ukjent type eller person")
+            continue
+        liv = [personer[i].get("liv", {}) for i in ider]
+        if y["til"] < y["aar"] or any(y["aar"] < (x.get("fodt") or 0) or y["til"] > (x.get("dod") or 9999) for x in liv):
+            feil.append(f"personnettverk {y['id']}: årene er i feil rekkefølge eller utenfor leveårene")
     return feil
 
 
@@ -1006,6 +1029,18 @@ def bare_godkjent(d):
         n["produsenter"] = [{k: v for k, v in p.items() if k != "sen" or set(v["kilder"]) <= god} for p in n["produsenter"] if set(p["kilder"]) <= god]
         brukt = {i for x in n["deler"] for y in x["avsnitt"] for p in y.get("par", []) for i in p}
         n["firmaer"] = [f for f in n["firmaer"] if f["id"] in brukt]
+    if "personnettverk" in d:
+        # Leveår uten godkjent kilde fjernes. En person blir bare med når noe om vedkommende er godkjent.
+        n = d["personnettverk"]
+        for p in n["personer"]:
+            if "liv" in p and not set(p["liv"]["kilder"]) <= god:
+                del p["liv"]
+        brukt = {i for x in n["deler"] for y in x["avsnitt"] for p in y["par"] for i in p}
+        n["personer"] = [p for p in n["personer"] if p["id"] in brukt or "liv" in p]
+        for x in n["deler"]:
+            for k in ("plass", "smal"):
+                if k in x:
+                    x[k] = {i: v for i, v in x[k].items() if i in brukt}
     for x in d["tilbehor"]["deler"]:
         x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
     for side in ("tilbehor", "monstre", "syom"):
@@ -1075,9 +1110,11 @@ def html(d, utgave, csp=True):
             v[1]["rid"] = i
         if (ROT / "data/logg.json").exists():  # bare her, så loggen aldri kan komme med i en åpen utgave
             d["logg"] = les("data/logg.json")
+        if (ROT / "data/slettet.json").exists():
+            d["slettet"] = les("data/slettet.json")
         d["egne"] = [{"rid": e["rid"], "spraak": e["spraak"], "ttid": e["ttid"], "kontroll": e.get("kontroll"), **({"bestilt": e["tekst"]} if e.get("bestilt") else {}), "foer": {f: x[e["spraak"]] for f, x in e.get("foer_alle", {}).items()}} for e in egne]
     else:
-        ui = {k: v for k, v in ui.items() if not re.match(r"(bl_(?!egen$)|lg_|mine$|mineord$|gf_|forst$|til_forst$)", k)}
+        ui = {k: v for k, v in ui.items() if not re.match(r"(bl_(?!egen$)|lg_|slettet$|mine$|mineord$|gf_|forst$|til_forst$)", k)}
     if utgave == "utkast":
         ui.update(les("web/utkast.json")["ui"])
         ui = {k: v for k, v in ui.items() if not re.match(r"(stopp_|trygg|r_|har_motor|salg_trygg|m_trygg)", k)}

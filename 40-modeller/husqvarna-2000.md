@@ -95,7 +95,7 @@ Friarmsmaskin med automatiske pyntesting, laget i grønt og gull.
 
 ## Historien
 
-Modell 2000 ble laget fra 1961 til 1966. Den vanlige utgaven var grønn, mens utgaven Colormatic var gullfarget. Navnet 2000 ble brukt igjen på hvite symaskiner fra 1966, og de er andre modeller. (503)
+Husqvarna modell 2000 ble laget fra 1961 til 1966. Den vanlige utgaven var grønn, mens utgaven Husqvarna Colormatic var gullfarget. Navnet 2000 ble brukt igjen på hvite symaskiner fra 1966, og de er andre modeller. (503)
 
 
 ## Dette er spesielt

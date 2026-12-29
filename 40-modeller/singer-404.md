@@ -60,7 +60,7 @@ Rettsømsmaskin med skrå nål.
 
 ## Historien
 
-404 ble laget fra 1958 til 1963 og er rettsømsutgaven av 400-serien. (469)
+Singer 404 ble laget fra 1958 til 1963 og er rettsømsutgaven av 400-serien. (469)
 
 
 ## Dette er spesielt

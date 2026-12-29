@@ -256,11 +256,11 @@
       "de": "Passt das Teil zu deiner Nähmaschine?"
      },
      "tekst": {
-      "no": "Singer laget egne stoppe- og broderføtter for klasse 301 og klasse 401. Se etter klassen på esken eller i heftet før du kjøper brukt tilbehør.",
-      "da": "Singer lavede særskilte stoppe- og broderifødder til klasse 301 og klasse 401. Se efter klassen på æsken eller i hæftet, før du køber brugt tilbehør.",
-      "sv": "Singer gjorde egna stopp- och broderfötter för klass 301 och klass 401. Leta efter klassen på asken eller i häftet innan du köper begagnade tillbehör.",
-      "en": "Singer made separate darning and embroidery feet for class 301 and class 401. Look for the class on the box or in the leaflet before you buy used attachments.",
-      "de": "Singer stellte für Klasse 301 und Klasse 401 eigene Stopf- und Stickfüße her. Achte vor dem Kauf gebrauchter Teile auf die Klasse auf Schachtel oder Anleitung."
+      "no": "Singer laget egne stoppe- og broderføtter for Singer klasse 301 og Singer klasse 401. Se etter klassen på esken eller i heftet før du kjøper brukt tilbehør.",
+      "da": "Singer lavede særskilte stoppe- og broderifødder til Singer klasse 301 og Singer klasse 401. Se efter klassen på æsken eller i hæftet, før du køber brugt tilbehør.",
+      "sv": "Singer gjorde egna stopp- och broderfötter för Singer klass 301 och Singer klass 401. Leta efter klassen på asken eller i häftet innan du köper begagnade tillbehör.",
+      "en": "Singer made separate darning and embroidery feet for Singer class 301 and Singer class 401. Look for the class on the box or in the leaflet before you buy used attachments.",
+      "de": "Singer stellte für Singer Klasse 301 und Singer Klasse 401 eigene Stopf- und Stickfüße her. Achte vor dem Kauf gebrauchter Teile auf die Klasse auf Schachtel oder Anleitung."
      },
      "kilder": [
       "singer-darning-301-1953",
@@ -427,12 +427,35 @@
       "de": "Monogramme"
      },
      "tekst": {
-      "no": "Tegn bokstavene på retten og spenn stoffet i en ramme som rommer hele mønsteret. Sy med smal zigzag. Tynt stoff trenger et stivt underlag.",
-      "da": "Tegn bogstaverne på retsiden, og spænd stoffet i en ramme, der rummer hele mønsteret. Sy med smal zigzag. Tyndt stof kræver et stift underlag.",
-      "sv": "Rita bokstäverna på rätsidan och spänn tyget i en båge som rymmer hela mönstret. Sy med smal sicksack. Tunt tyg behöver ett styvt underlägg.",
-      "en": "Draw the letters on the right side and stretch the fabric in a hoop that holds the whole design. Sew with a narrow zigzag. Thin fabric needs a firm backing.",
-      "de": "Zeichne die Buchstaben auf die rechte Seite und spanne den Stoff in einen Rahmen, der das ganze Motiv fasst. Nähe mit schmalem Zickzack. Dünner Stoff braucht eine feste Unterlage."
+      "no": "Tynt stoff trenger et stivt underlag.",
+      "da": "Tyndt stof kræver et stift underlag.",
+      "sv": "Tunt tyg behöver ett styvt underlägg.",
+      "en": "Thin fabric needs a firm backing.",
+      "de": "Dünner Stoff braucht eine feste Unterlage."
      },
+     "steg": [
+      {
+       "no": "Tegn bokstavene på retten av stoffet.",
+       "da": "Tegn bogstaverne på retsiden af stoffet.",
+       "sv": "Rita bokstäverna på tygets rätsida.",
+       "en": "Draw the letters on the right side of the fabric.",
+       "de": "Zeichne die Buchstaben auf die rechte Stoffseite."
+      },
+      {
+       "no": "Spenn stoffet i en ramme som rommer hele mønsteret.",
+       "da": "Spænd stoffet i en ramme, der rummer hele mønsteret.",
+       "sv": "Spänn tyget i en båge som rymmer hela mönstret.",
+       "en": "Stretch the fabric in a hoop that holds the whole design.",
+       "de": "Spanne den Stoff in einen Rahmen, der das ganze Motiv fasst."
+      },
+      {
+       "no": "Sy med smal zigzag.",
+       "da": "Sy med smal zigzag.",
+       "sv": "Sy med smal sicksack.",
+       "en": "Sew with a narrow zigzag.",
+       "de": "Nähe mit schmalem Zickzack."
+      }
+     ],
      "kilder": [
       "singer-650-670-manual-sv"
      ],
@@ -465,12 +488,42 @@
       "de": "Applikation"
      },
      "tekst": {
-      "no": "Tegn figuren på et stoffstykke og sy langs streken med smal zigzag. Klipp bort stoffet utenfor. Sy så over kanten med bredere, tette sting.",
-      "da": "Tegn figuren på et stykke stof, og sy langs stregen med smal zigzag. Klip stoffet udenfor væk. Sy så over kanten med bredere, tætte sting.",
-      "sv": "Rita figuren på en tygbit och sy längs strecket med smal sicksack. Klipp bort tyget utanför. Sy sedan över kanten med bredare, täta stygn.",
-      "en": "Draw the shape on a piece of fabric and sew along the line with a narrow zigzag. Trim away the fabric outside. Then cover the edge with wider, close stitches.",
-      "de": "Zeichne die Figur auf ein Stück Stoff und nähe mit schmalem Zickzack an der Linie entlang. Schneide den Stoff außerhalb weg. Übernähe die Kante dann mit breiteren, dichten Stichen."
+      "no": "Slik syr du fast en figur i et annet stoff:",
+      "da": "Sådan syr du en figur i et andet stof fast:",
+      "sv": "Så syr du fast en figur i ett annat tyg:",
+      "en": "To sew on a shape in another fabric:",
+      "de": "So nähst du eine Figur aus anderem Stoff auf:"
      },
+     "steg": [
+      {
+       "no": "Tegn figuren på et stoffstykke.",
+       "da": "Tegn figuren på et stykke stof.",
+       "sv": "Rita figuren på en tygbit.",
+       "en": "Draw the shape on a piece of fabric.",
+       "de": "Zeichne die Figur auf ein Stück Stoff."
+      },
+      {
+       "no": "Sy langs streken med smal zigzag.",
+       "da": "Sy langs stregen med smal zigzag.",
+       "sv": "Sy längs strecket med smal sicksack.",
+       "en": "Sew along the line with a narrow zigzag.",
+       "de": "Nähe mit schmalem Zickzack an der Linie entlang."
+      },
+      {
+       "no": "Klipp bort stoffet utenfor.",
+       "da": "Klip stoffet udenfor væk.",
+       "sv": "Klipp bort tyget utanför.",
+       "en": "Trim away the fabric outside.",
+       "de": "Schneide den Stoff außerhalb weg."
+      },
+      {
+       "no": "Sy over kanten med bredere, tette sting.",
+       "da": "Sy over kanten med bredere, tætte sting.",
+       "sv": "Sy över kanten med bredare, täta stygn.",
+       "en": "Cover the edge with wider, close stitches.",
+       "de": "Übernähe die Kante mit breiteren, dichten Stichen."
+      }
+     ],
      "kilder": [
       "husqvarna-21e-manual-no",
       "singer-401-manual"
@@ -492,12 +545,35 @@
       "de": "Quilten"
      },
      "tekst": {
-      "no": "Sy den første raden. Still linjalen på ønsket avstand, og la den følge raden du nettopp sydde. Du kan bruke både rettsøm og zigzag.",
-      "da": "Sy den første række. Indstil linealen på den ønskede afstand, og lad den følge den række, du lige har syet. Du kan bruge både ligesøm og zigzag.",
-      "sv": "Sy den första raden. Ställ in linjalen på önskat avstånd och låt den följa raden du just sydde. Du kan använda både raksöm och sicksack.",
-      "en": "Sew the first row. Set the guide to the distance you want and let it follow the row you have just sewn. Both straight stitch and zigzag work.",
-      "de": "Nähe die erste Reihe. Stelle das Lineal auf den gewünschten Abstand und lass es der eben genähten Reihe folgen. Geradstich und Zickzack sind beide möglich."
+      "no": "Du kan bruke både rettsøm og zigzag.",
+      "da": "Du kan bruge både ligesøm og zigzag.",
+      "sv": "Du kan använda både raksöm och sicksack.",
+      "en": "Both straight stitch and zigzag work.",
+      "de": "Geradstich und Zickzack sind beide möglich."
      },
+     "steg": [
+      {
+       "no": "Sy den første raden.",
+       "da": "Sy den første række.",
+       "sv": "Sy den första raden.",
+       "en": "Sew the first row.",
+       "de": "Nähe die erste Reihe."
+      },
+      {
+       "no": "Still linjalen på ønsket avstand.",
+       "da": "Indstil linealen på den ønskede afstand.",
+       "sv": "Ställ in linjalen på önskat avstånd.",
+       "en": "Set the guide to the distance you want.",
+       "de": "Stelle das Lineal auf den gewünschten Abstand."
+      },
+      {
+       "no": "Sy neste rad, og la linjalen følge raden du nettopp sydde.",
+       "da": "Sy næste række, og lad linealen følge den række, du lige har syet.",
+       "sv": "Sy nästa rad och låt linjalen följa raden du just sydde.",
+       "en": "Sew the next row, letting the guide follow the row you have just sewn.",
+       "de": "Nähe die nächste Reihe und lass das Lineal der eben genähten Reihe folgen."
+      }
+     ],
      "kilder": [
       "necchi-bu-manual"
      ],

@@ -51,7 +51,7 @@ Tysk tråkkemaskin som bare syr rettsøm.
 
 ## Historien
 
-Klasse 9 ble laget fra 1930 av firmaet Seidel & Naumann. (453)
+Naumann klasse 9 ble laget fra 1930 av firmaet Seidel & Naumann. (453)
 
 
 ## Dette er spesielt

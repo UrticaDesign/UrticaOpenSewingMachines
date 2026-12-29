@@ -75,12 +75,12 @@ Symaskin med zigzagsøm, flat plate og motor under sengen.
 
 ## Historien
 
-Pfaff 230, 260 og 360 er søsken fra omtrent 1955–1965. De bygger på samme eller lignende konstruksjon, og er laget helt i metall. (506)
+Pfaff 230, Pfaff 260 og Pfaff 360 er søsken fra omtrent 1955–1965. De bygger på samme eller lignende konstruksjon, og er laget helt i metall. (506)
 
 
 ## Dette er spesielt
 
-I denne familien er 260 den med flat plate og motoren gjemt under symaskinen. (506)
+I denne familien er Pfaff 260 den med flat plate og motoren gjemt under symaskinen. (506)
 
 Automatic-utgaven har en skive med 80 grunnmønstre. Hvert mønster kan sys i sju lengder. (118)
 

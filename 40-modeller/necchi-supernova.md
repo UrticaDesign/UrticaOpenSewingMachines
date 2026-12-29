@@ -106,9 +106,9 @@ Italiensk designmaskin med mønsterautomat i armen.
 
 ## Historien
 
-Supernova kom i 1953. (427)
+Necchi Supernova kom i 1953. (427)
 
-Marcello Nizzoli tegnet formen. Selve symaskinene ble produsert av firmaet Necchi. Supernova fikk designprisen Compasso d'Oro i 1954. (437)
+Marcello Nizzoli tegnet formen. Selve symaskinene ble produsert av firmaet Necchi. Necchi Supernova fikk designprisen Compasso d'Oro i 1954. (437)
 
 
 ## Dette er spesielt

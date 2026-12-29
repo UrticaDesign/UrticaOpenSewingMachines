@@ -50,7 +50,7 @@ Tråkkemaskin med buet skyttel, i slekt med 11.
 
 ## Historien
 
-12 er fra omtrent 1916, midt under første verdenskrig. (429)
+Pfaff 12 er fra omtrent 1916, midt under første verdenskrig. (429)
 
 
 ## Dette er spesielt

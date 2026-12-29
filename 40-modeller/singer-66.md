@@ -84,7 +84,7 @@ Stor rettsømsmaskin med spole ovenfra, ofte i tråkkebord.
 
 ## Historien
 
-Den britiske 66K ble laget i Kilbowie i Skottland fra omkring 1907 til 1939. I USA ble modell 66 laget til 1956. Den var populær i over tretti år før andre verdenskrig. (408)
+Den britiske Singer 66K ble laget i Kilbowie i Skottland fra omkring 1907 til 1939. I USA ble Singer modell 66 laget til 1956. Den var populær i over tretti år før andre verdenskrig. (408)
 
 Pynten hjelper deg å kjenne igjen alderen. De eldste fra Kilbowie har lotusblomster, senere kom sfinksen og til slutt en enklere dekor. (408)
 
@@ -97,14 +97,14 @@ Svinghjulet kan kobles fra, så du kan spole undertråd uten at nålen går. (11
 
 Griperen smøres gjennom en liten filtbit. Den ligger til høyre for utløseren. (110)
 
-Modell 66 var tidlig ute med en spole som legges rett ned ovenfra. Det er fortsatt vanlig på symaskiner i dag. (408)
+Singer modell 66 var tidlig ute med en spole som legges rett ned ovenfra. Det er fortsatt vanlig på symaskiner i dag. (408)
 
-66K kan ikke sy bakover, og transportøren kan ikke senkes. Til brodering trengs en dekkplate. (408)
+Singer 66K kan ikke sy bakover, og transportøren kan ikke senkes. Til brodering trengs en dekkplate. (408)
 
 
 ## Opplysninger
 
-- **Produsert:** 66K anslått 1907–1939, amerikansk 66 til 1956 (408, 423, 424)
+- **Produsert:** Singer 66K anslått 1907–1939, amerikansk Singer 66 til 1956 (408, 423, 424)
 - **Laget i:** Kilbowie i Skottland og Elizabethport i USA (408)
 - **Sting:** Rettsøm (110)
 - **Drivverk:** Tråkke, håndsveiv eller påbygd motor (110, 408)
