@@ -71,7 +71,7 @@ Den bruker vanlige nåler av typen 15x1 eller 705. Den flate siden skal vende mo
 ## Opplysninger
 
 - **Produsert:** Bruksanvisningen er oppført med 1965 (188)
-- **Laget i:** Zadar, Jugoslavia (Kroatia) (596)
+- **Laget i:** Zadar, Kroatia (Jugoslavia) (596)
 - **Sting:** Rettsøm, også bakover (188)
 - **Drivverk:** Tråkking eller elektrisk motor (188)
 - **Nål:** 15x1 eller 705 (188)

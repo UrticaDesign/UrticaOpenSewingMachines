@@ -35,7 +35,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "casas", "tavaro", "bernina", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "casas", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
 
 
 class Feil(Exception):
@@ -276,6 +276,16 @@ def tidslinjemaal(d):
             | {"historie-" + x["id"] for x in d["historie"]["deler"]} | {s for s in TEMASIDER if s in d})
 
 
+def artikkeldeler(f):
+    """Alt i en artikkel som må ha godkjente kilder før den vises: avsnitt, tidsstripe, oppsummering og figurer."""
+    return f["avsnitt"] + f["stripe"] + f.get("oppsummering", {}).get("avsnitt", []) + [x["figur"] for x in f["avsnitt"] if "figur" in x]
+
+
+def artikkelsum(f):
+    """Sjekksum av artikkelens tekst uten oppsummeringen. Endrer teksten seg, må noen lese oppsummeringen på nytt og sette ny sum."""
+    return hashlib.sha256(json.dumps([[x["tekst"]["no"], x.get("figur", {}).get("rader")] for x in f["avsnitt"]], ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:12]
+
+
 def kontroller_fortellinger(d, kilder):
     """Hver fortelling må ha gyldige kilder på alt, lenker til steder som finnes, og de samme lenkene på alle språk."""
     feil, maal = [], tidslinjemaal(d)
@@ -284,16 +294,31 @@ def kontroller_fortellinger(d, kilder):
         for a in [f["aar"]] + [x["aar"] for x in f["stripe"]]:
             if not re.fullmatch(r"\d{4}(–\d{4})?", a) or a[:4] > a[-4:]:
                 feil.append(f"fortelling {side}: årstallet {a} må være ÅÅÅÅ eller ÅÅÅÅ–ÅÅÅÅ")
-        for i, x in enumerate(f["avsnitt"] + f["stripe"]):
+        for i, x in enumerate(artikkeldeler(f)):
             if not x["kilder"] or not set(x["kilder"]) <= set(kilder):
                 feil.append(f"fortelling {side} {i + 1}: mangler gyldig kilde")
-        for i, x in enumerate(f["avsnitt"]):
+        if "oppsummering" in f and f["oppsummering"]["sjekksum"] != artikkelsum(f):
+            feil.append(f"fortelling {side}: artikkelen er endret etter at oppsummeringen ble lest. Les den på nytt, og sett sjekksum til {artikkelsum(f)}")
+        for i, x in enumerate(f["avsnitt"] + f.get("oppsummering", {}).get("avsnitt", [])):
             lenker = {s: re.findall(r"\[\[([^|\]]+)\|[^\]]+\]\]", v) for s, v in x["tekst"].items()}
             if any(v != lenker["no"] for v in lenker.values()) or not set(lenker["no"]) <= maal:
                 feil.append(f"fortelling {side} {i + 1}: ukjent lenke, eller ulike lenker på språkene")
         for x in f["veier"]:
             if x["slag"] not in ("samtidig", "for", "etter") or x["til"] not in maal:
                 feil.append(f"fortelling {side}: ukjent vei videre til {x['til']}")
+    for m in (m for m in d["maskiner"] if "artikkel" in m):
+        a, n = m["artikkel"], f"artikkel {m.get('id')}"
+        if not a["avsnitt"] or not a["avsnitt"][0]["kilder"]:
+            feil.append(f"{n}: må begynne med et avsnitt med kilde")
+        for i, x in enumerate(a["avsnitt"]):
+            if not set(x["kilder"]) <= set(kilder) or len(set(x["kilder"])) != len(x["kilder"]):
+                feil.append(f"{n} {i + 1}: ukjent kilde, eller samme kilde to ganger")
+            lenker = {s: re.findall(r"\[\[([^|\]]+)\|[^\]]+\]\]", v) for s, v in x["tekst"].items()}
+            if any(v != lenker["no"] for v in lenker.values()) or not set(lenker["no"]) <= maal:
+                feil.append(f"{n} {i + 1}: ukjent lenke, eller ulike lenker på språkene")
+        for x in a["veier"]:
+            if x["til"] not in maal:
+                feil.append(f"{n}: ukjent vei videre til {x['til']}")
     return feil
 
 
@@ -928,6 +953,9 @@ def bare_godkjent(d):
         if len(m["belegg"]) != antall:
             m.update(kjennetegn={"no": "", "da": "", "sv": "", "en": "", "de": ""}, undermerker=[], samme_plattform_som=[])
         m["omtale"] = {k: [x for x in v if set(x["kilder"]) <= god] for k, v in m["omtale"].items()}
+        # En artikkel er hel eller borte.
+        if "artikkel" in m and not all(set(x["kilder"]) <= god for x in m["artikkel"]["avsnitt"]):
+            del m["artikkel"]
         m["produksjonstall"] = [x for x in m["produksjonstall"] if set(x["kilder"]) & god]
         m["prisutvikling"] = [x for x in m["prisutvikling"] if set(x["kilder"]) & god]
         ut.append(m)
@@ -969,7 +997,7 @@ def bare_godkjent(d):
         d[side]["deler"] = [x for x in d[side]["deler"] if x["avsnitt"]]
         # En fortelling er hel eller borte.
         f = d[side].get("fortelling")
-        if f and not all(set(y["kilder"]) <= god for y in f["avsnitt"] + f["stripe"]):
+        if f and not all(set(y["kilder"]) <= god for y in artikkeldeler(f)):
             del d[side]["fortelling"]
     if "nettverk" in d:
         n = d["nettverk"]
@@ -1167,6 +1195,15 @@ def notat(m, d):
         god = [x for x in avsnitt if all(kilder[i]["status"] == "approved" for i in x["kilder"])]
         if god:
             l += ["", f"## {navn['o_' + del_][0]}", ""] + [f"{x['tekst']['no']} ({', '.join(str(kilder[i]['nr']) for i in x['kilder'])})\n" for x in god]
+    a = m.get("artikkel")
+    if a and all(kilder[i]["status"] == "approved" for x in a["avsnitt"] for i in x["kilder"]):
+        ren = lambda s: re.sub(r"\[\[(?:maskin-)?([^|\]]+)\|([^\]]+)\]\]", r"\2", s)
+        l += ["", f"## {a['tittel']['no']}", "", a["sporsmal"]["no"], ""]
+        for x in a["avsnitt"]:
+            if "mellomtittel" in x:
+                l += [f"### {x['mellomtittel']['no']}", ""]
+            nr = ", ".join(str(kilder[i]["nr"]) for i in x["kilder"])
+            l += [("- " if x.get("punkt") else "") + ren(x["tekst"]["no"]) + (f" ({nr})" if nr else ""), ""]
     l += ["", "## Opplysninger", ""]
     for k, b in m["belegg"].items():
         l.append(f"- **{navn['f_' + k][0]}:** {b['tekst']['no']} ({', '.join(str(n) for n in sorted(kilder[i]['nr'] for i in b['kilder'])) or 'mangler kilde'})" + (f". {b['merknad']['no']}" if b.get("merknad") else ""))

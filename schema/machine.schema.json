@@ -2366,6 +2366,205 @@
           }
         }
       }
+    },
+    "artikkel": {
+      "type": "object",
+      "required": [
+        "tittel",
+        "sporsmal",
+        "avsnitt",
+        "veier"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tittel": {
+          "type": "object",
+          "required": [
+            "no",
+            "da",
+            "sv",
+            "en",
+            "de"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "no": {
+              "type": "string"
+            },
+            "da": {
+              "type": "string"
+            },
+            "sv": {
+              "type": "string"
+            },
+            "en": {
+              "type": "string"
+            },
+            "de": {
+              "type": "string"
+            }
+          }
+        },
+        "sporsmal": {
+          "type": "object",
+          "required": [
+            "no",
+            "da",
+            "sv",
+            "en",
+            "de"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "no": {
+              "type": "string"
+            },
+            "da": {
+              "type": "string"
+            },
+            "sv": {
+              "type": "string"
+            },
+            "en": {
+              "type": "string"
+            },
+            "de": {
+              "type": "string"
+            }
+          }
+        },
+        "avsnitt": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "tekst",
+              "kilder"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "tekst": {
+                "type": "object",
+                "required": [
+                  "no",
+                  "da",
+                  "sv",
+                  "en",
+                  "de"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "no": {
+                    "type": "string"
+                  },
+                  "da": {
+                    "type": "string"
+                  },
+                  "sv": {
+                    "type": "string"
+                  },
+                  "en": {
+                    "type": "string"
+                  },
+                  "de": {
+                    "type": "string"
+                  }
+                }
+              },
+              "mellomtittel": {
+                "type": "object",
+                "required": [
+                  "no",
+                  "da",
+                  "sv",
+                  "en",
+                  "de"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "no": {
+                    "type": "string"
+                  },
+                  "da": {
+                    "type": "string"
+                  },
+                  "sv": {
+                    "type": "string"
+                  },
+                  "en": {
+                    "type": "string"
+                  },
+                  "de": {
+                    "type": "string"
+                  }
+                }
+              },
+              "punkt": {
+                "type": "boolean"
+              },
+              "kilder": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "veier": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "slag",
+              "til",
+              "tekst"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "slag": {
+                "type": "string",
+                "enum": [
+                  "samtidig",
+                  "for",
+                  "etter"
+                ]
+              },
+              "til": {
+                "type": "string"
+              },
+              "tekst": {
+                "type": "object",
+                "required": [
+                  "no",
+                  "da",
+                  "sv",
+                  "en",
+                  "de"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "no": {
+                    "type": "string"
+                  },
+                  "da": {
+                    "type": "string"
+                  },
+                  "sv": {
+                    "type": "string"
+                  },
+                  "en": {
+                    "type": "string"
+                  },
+                  "de": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
     }
   }
 }

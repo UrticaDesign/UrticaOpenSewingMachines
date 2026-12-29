@@ -61,7 +61,7 @@ class Data(unittest.TestCase):
 
     def test_maskinene_er_med(self):
         ider = {m["id"] for m in self.d["maskiner"]}
-        self.assertEqual(len(ider), 135)
+        self.assertEqual(len(ider), 136)
         self.assertLessEqual({"elna-1-grasshopper", "singer-201k", "japansk-ha-1", "pfaff-31", "necchi-bu"}, ider)
 
     def test_historien_viser_bare_godkjente_kilder(self):
@@ -126,10 +126,41 @@ class Data(unittest.TestCase):
         self.assertNotIn("fortelling", ut["tavaro"])
         self.assertIn("fortelling", ut["bernina"])
 
+    def test_artikler_paa_symaskinsider(self):
+        def m(d): return next(x for x in d["maskiner"] if x["id"] == "husqvarna-14")
+        kilder = {k["id"]: k for k in self.d["kilder"]}
+        for k in self.d["kilder"]:
+            k["status"] = "approved"
+        self.assertIn("artikkel", m(usm.bare_godkjent(self.d)))
+        kilder["eyemaozi-husqvarna-sm14"]["status"] = "unchecked"
+        ut = m(usm.bare_godkjent(self.d))
+        self.assertNotIn("artikkel", ut)
+        self.assertTrue(ut["omtale"]["historie"])
+        self.assertEqual(usm.kontroller_fortellinger(self.d, kilder), [])
+        a = m(self.d)["artikkel"]
+        a["avsnitt"][0]["tekst"]["de"] = a["avsnitt"][0]["tekst"]["de"].replace("[[maskin-husqvarna-12-cbn|", "[[maskin-husqvarna-20|")
+        a["avsnitt"][1]["kilder"] = ["finnes-ikke"]
+        a["veier"][0]["til"] = "finnes-ikke"
+        self.assertEqual(len(usm.kontroller_fortellinger(self.d, kilder)), 3)
+
     def test_fortellinger_har_aar_nettverket_kan_lese(self):
         kilder = {k["id"] for k in self.d["kilder"]}
         self.d["casas"]["fortelling"]["stripe"][0]["aar"] = "ca. 1932"
         self.assertEqual(len(usm.kontroller_fortellinger(self.d, kilder)), 1)
+
+    def test_oppsummeringen_maa_leses_paa_nytt_naar_artikkelen_endres(self):
+        kilder = {k["id"]: k for k in self.d["kilder"]}
+        f = self.d["husqvarna"]["fortelling"]
+        f["avsnitt"][0]["tekst"]["no"] += " Nytt innhold."
+        self.assertEqual(len(usm.kontroller_fortellinger(self.d, kilder)), 1)
+        f["oppsummering"]["sjekksum"] = usm.artikkelsum(f)
+        self.assertEqual(usm.kontroller_fortellinger(self.d, kilder), [])
+        for k in self.d["kilder"]:
+            k["status"] = "approved"
+        for sted in (f["oppsummering"]["avsnitt"][0], f["avsnitt"][23]["figur"]):
+            ekte, sted["kilder"] = sted["kilder"], ["finnes-ikke"]
+            self.assertNotIn("fortelling", usm.bare_godkjent(self.d)["husqvarna"])
+            sted["kilder"] = ekte
 
     def test_fortellinger_har_gyldige_lenker(self):
         kilder = {k["id"]: k for k in self.d["kilder"]}

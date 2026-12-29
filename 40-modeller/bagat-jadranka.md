@@ -71,7 +71,7 @@ Den bruker vanlige nåler av typen 15x1 eller 705. Den flate siden skal vende mo
 ## Opplysninger
 
 - **Produsert:** Årstallet er ikke bekreftet (189, 596)
-- **Laget i:** Zadar, Jugoslavia (Kroatia) (189, 596)
+- **Laget i:** Zadar, Kroatia (Jugoslavia) (189, 596)
 - **Sting:** Rettsøm, også bakover (189)
 - **Drivverk:** Tråkking eller elektrisk motor (189)
 - **Nål:** 15x1 eller 705 (189)
