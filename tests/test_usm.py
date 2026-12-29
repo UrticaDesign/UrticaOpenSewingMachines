@@ -427,6 +427,11 @@ class Kommandoer(unittest.TestCase):
         self.assertEqual(json.loads((self.mappe / "data/historie.json").read_text("utf-8")), json.loads(raa))
         self.assertNotEqual(inn(rid="0123456789").returncode, 0)
 
+    def test_numre_og_blyant_staar_ikke_sammen(self):
+        # numre() har alt med blyanten, så blyant() i tillegg gir to.
+        js = (ROT / "web/app.js").read_text("utf-8")
+        self.assertEqual(re.findall(r"numre\((\w+)\)[^\n]{0,60}blyant\(\1\)", js), [])
+
     def test_blyanten_er_bare_for_redaktoren(self):
         self.assertEqual(self.kjor("redaktor").returncode, 0)
         self.assertIn('"rid":"', (self.mappe / "dist/redaktor.html").read_text("utf-8"))
