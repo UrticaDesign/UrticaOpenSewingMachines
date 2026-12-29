@@ -21,6 +21,19 @@ class Data(unittest.TestCase):
     def test_data_er_gyldig(self):
         self.assertEqual(usm.kontroller(self.d), [])
 
+    def test_hver_side_staar_i_en_gruppe_i_menyen(self):
+        js, ui = (ROT / "web/app.js").read_text("utf-8"), usm.les("web/ui.json")
+        meny = json.loads(re.search(r"var MENY = (\[\[.*?\]\])", js).group(1))
+        i_menyen = [k for g in meny for k in g]
+        self.assertEqual(len(i_menyen), len(set(i_menyen)))
+        sider = set(re.findall(r"(\w+): \w+side\b", re.search(r"var SIDER = \{.*", js).group(0)))
+        sider |= set(re.findall(r'"(\w+)"', re.search(r"var SYSIDER = \[.*?\]", js).group(0))) | set(re.findall(r"\bSIDER\.(\w+) = ", js))
+        # Kildesidene har faner på siden Kilder.
+        sider -= set(re.findall(r'"(\w+)"', re.search(r"var KILDESIDER = \[.*?\]", js).group(0))) - {"kilder"}
+        self.assertEqual(sider ^ set(i_menyen), set())
+        for n in range(1, len(meny) + 1):
+            self.assertTrue({"mg_%d" % n, "mg_%d_u" % n} <= set(ui))
+
     def test_alle_tekster_finnes_paa_fire_sprak(self):
         self.assertEqual(usm.mangler_sprak(self.d), [])
         self.assertEqual(usm.mangler_sprak(usm.les("data/innsending.json")), [])
@@ -130,6 +143,12 @@ class Data(unittest.TestCase):
         self.assertTrue(all(set(b["kilder"]) <= god for b in ut["tidsbilder"]))
         self.assertEqual(len(n["produsenter"]), len(ut["produsenter"]) + ut["venter"])
 
+    def test_slektskap_gaar_mellom_kjente_maskiner(self):
+        self.assertEqual([], usm.kontroller_slekt(self.d))
+        self.d["slekt"]["deler"][0]["avsnitt"][0]["par"] = [["singer-66", "finnes-ikke"]]
+        self.d["slekt"]["deler"][1]["avsnitt"][0]["type"] = "kopi"
+        self.assertEqual(2, len(usm.kontroller_slekt(self.d)))
+
     def test_nettverket_varsler_om_ukjent_firma_og_feil_aar(self):
         self.assertEqual([], usm.kontroller_nettverk(self.d["nettverk"], {k["id"]: k for k in self.d["kilder"]}))
         next(y for x in self.d["nettverk"]["deler"] for y in x["avsnitt"] if "par" in y)["par"] = [["singer", "finnes-ikke"]]
@@ -209,6 +228,23 @@ class Data(unittest.TestCase):
             d = copy.deepcopy(self.d)
             d["tegninger"]["modeller"]["pfaff-90"]["svg"] = '<svg xmlns="http://www.w3.org/2000/svg">' + daarlig + "</svg>"
             self.assertTrue(usm.kontroller(d), daarlig)
+
+    def test_referanser_i_apa7(self):
+        regler = usm.les("data/apa.json")
+        ref = {k["nr"]: r for k, r in zip(self.d["kilder"], usm.apa.alle(self.d["kilder"], regler).values())}
+        self.assertTrue(all(r["t"] for r in ref.values()))
+        self.assertEqual(("Casson, M., & Godley, A.", "2007", "44", "7", "1064–1077"), tuple(ref[1756][x] for x in "favhs"))
+        self.assertTrue(ref[1756]["l"].startswith("https://doi.org/10."))
+        self.assertEqual("de la Cruz-Fernández, P. A.", ref[785]["f"])
+        self.assertNotIn("l", ref[803])  # trykte bøker får ingen lenke til en katalog
+        self.assertEqual(["forfatter", "år", "tittel"], usm.apa.mangler(ref[201]))
+
+    def test_referanser_finner_ikke_paa_noe(self):
+        # Årstallet i referansen skal alltid stå i kildens egne data. Unntakene står under «poster» i data/apa.json.
+        poster = usm.les("data/apa.json")["poster"]
+        for k, r in zip(self.d["kilder"], usm.apa.alle(self.d["kilder"], usm.les("data/apa.json")).values()):
+            if r.get("a") and "a" not in poster.get(k["id"], {}):
+                self.assertTrue(set(re.findall(r"\d{4}", r["a"])) <= set(re.findall(r"\d{4}", k["utgitt"] + k["utgiver"] + k["tittel"])) or "–82" in k["utgiver"], k["id"])
 
     def test_nye_kilder_faar_neste_nummer(self):
         self.assertTrue(all(k["nr"] // 100 % 10 == usm.GRUPPE[k["ressurstype"]] for k in self.d["kilder"]))
@@ -350,7 +386,17 @@ class Kommandoer(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         ny = (self.mappe / "data/historie.json").read_text("utf-8")
         self.assertEqual(ny, raa.replace(json.dumps(x["no"], ensure_ascii=False), '"Min egen tekst fra 1901."', 1))
+        self.assertEqual(inn(valg="begrunnet", begrunnelse="Min private grunn.").returncode, 0)
+        laas = (self.mappe / "data/egne_tekster.json").read_text("utf-8")
+        self.assertIn('"begrunnet"', laas)
+        self.assertNotIn("private grunn", laas)
+        self.assertEqual(inn(valg="begrunnet", begrunnelse="Min private grunn.", begrunnelse_vis=False).returncode, 0)
+        self.assertNotIn("private grunn", (self.mappe / "data/egne_tekster.json").read_text("utf-8"))
+        self.assertEqual(inn(valg="begrunnet", begrunnelse="Min åpne grunn.", begrunnelse_vis=True).returncode, 0)
+        self.assertIn("Min åpne grunn.", (self.mappe / "data/egne_tekster.json").read_text("utf-8"))
         self.assertEqual(inn().returncode, 0)
+        self.assertNotIn("grunn.", (self.mappe / "data/egne_tekster.json").read_text("utf-8"))
+        self.assertTrue(usm.kan_vises(dict(spraak="da", ttid=5, valg="begrunnet")))
         # En senere omskriving stopper bygget.
         (self.mappe / "data/historie.json").write_text(ny.replace("Min egen tekst fra 1901.", "Bedre tekst fra 1901."), encoding="utf-8")
         r = self.kjor("kontroller")
@@ -378,6 +424,13 @@ class Kommandoer(unittest.TestCase):
         data = ut[ut.index('id="data"'):]
         for x in ('"rid":"', '"bl_endre":', '"mine":', '"egne":'):
             self.assertNotIn(x, data)
+
+    def test_godkjenn_forst_er_bare_for_redaktoren(self):
+        d = usm.last()
+        ui = lambda utgave: set(json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>', usm.html(d, utgave), re.S).group(1))["ui"])
+        egne = {k for k in usm.les("web/ui.json") if k.startswith("gf_")} | {"forst", "til_forst"}
+        self.assertLessEqual(egne, ui("redaktor"))
+        self.assertFalse(egne & (ui("utkast") | ui("offentlig")))
 
     def test_offentlig_sperres_til_alt_er_klart(self):
         r = self.kjor("offentlig")

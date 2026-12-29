@@ -42,19 +42,19 @@ sources:
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Dette er spesielt
 
-Maskinen syr både nyttesting og pyntesting, og drives likevel med føttene. Den står i skap. (1462)
+Symaskinen syr både nyttesting og pyntesting, og drives likevel med føttene. Den står i skap. (1462)
 
 
 ## Opplysninger
 
-- **Produsert:** Museets maskin er laget i 1961 (1462)
+- **Produsert:** Museets symaskin er laget i 1961 (1462)
 - **Laget i:** Altenburg, DDR (Tyskland) (1462)
 - **Sting:** Rettsøm, zigzagsøm og pyntesting (1462)
 - **Drivverk:** Tråkkemaskin (1462)
@@ -65,4 +65,4 @@ Maskinen syr både nyttesting og pyntesting, og drives likevel med føttene. Den
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

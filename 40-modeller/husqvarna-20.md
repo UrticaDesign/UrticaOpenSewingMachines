@@ -78,7 +78,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk maskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 maskiner i året fra 1951. Kjøpt av Electrolux i 1977."
+    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk symaskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 symaskiner i året fra 1951. Kjøpt av Electrolux i 1977."
   - nr: 516
     id: "hobbyschneiderin-husqvarna"
     tittel: "Husqvarna Viking, leksikon"
@@ -99,7 +99,7 @@ Tidlig Husqvarna med friarm og zigzagsøm.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -111,7 +111,7 @@ Husqvarna 20 ble laget fra 1953 til 1955. Den regnes som Husqvarnas første zigz
 
 ## Dette er spesielt
 
-Maskinen har gir, og griperen er laget for ikke å sette seg fast. (508)
+Symaskinen har gir, og griperen er laget for ikke å sette seg fast. (508)
 
 
 ## Opplysninger
@@ -122,11 +122,11 @@ Maskinen har gir, og griperen er laget for ikke å sette seg fast. (508)
 - **Arm:** Friarm (440, 516)
 - **Materiale:** Kropp i støpejern (508)
 - **Nål:** Nålesystemet er ikke bekreftet (mangler kilde)
-- **Slik vender nålen:** Nåløyet vender mot deg når du sitter foran maskinen (133)
-- **Spenning:** Sammenlign voltallet på maskinens merkeplate med strømnettet (mangler kilde)
+- **Slik vender nålen:** Nåløyet vender mot deg når du sitter foran symaskinen (133)
+- **Spenning:** Sammenlign voltallet på symaskinens merkeplate med strømnettet (mangler kilde)
 - **Spole:** Spoletypen er ikke bekreftet (mangler kilde)
 - **Drivverk:** Innebygd motor (440)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

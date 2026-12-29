@@ -56,7 +56,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "aapen_lisens"
-    hva_kilden_skrev: "Omtaler BU fra 1932 som den første husholdningsmaskinen med patentert zigzagsøm. Supernova kom i 1953 og Mirella i 1956."
+    hva_kilden_skrev: "Omtaler BU fra 1932 som den første husholdningssymaskinen med patentert zigzagsøm. Supernova kom i 1953 og Mirella i 1956."
   - nr: 437
     id: "adi-supernova"
     tittel: "BU Supernova"
@@ -78,7 +78,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "En eier skriver at maskinen tar nål 15x1 og spole i klasse 15, og viser annonser fra 1955 til 1958."
+    hva_kilden_skrev: "En eier skriver at symaskinen tar nål 15x1 og spole i klasse 15, og viser annonser fra 1955 til 1958."
   - nr: 518
     id: "tailororfailure-supernova"
     tittel: "Necchi Supernova (blogg)"
@@ -99,7 +99,7 @@ Italiensk designmaskin med mønsterautomat i armen.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -108,7 +108,7 @@ Italiensk designmaskin med mønsterautomat i armen.
 
 Supernova kom i 1953. (427)
 
-Marcello Nizzoli tegnet formen. Selve maskinene ble produsert av firmaet Necchi. Supernova fikk designprisen Compasso d'Oro i 1954. (437)
+Marcello Nizzoli tegnet formen. Selve symaskinene ble produsert av firmaet Necchi. Supernova fikk designprisen Compasso d'Oro i 1954. (437)
 
 
 ## Dette er spesielt
@@ -127,8 +127,8 @@ Skiver øverst i armen lager mønstrene. Motoren sitter inne i armen og har to h
 - **Spole:** Klasse 15 i løst spolehus (207, 517)
 - **Nål:** 15x1 (130/705 H) (517)
 - **Slik vender nålen:** Hvilken vei den flate siden vender, er ikke bekreftet (mangler kilde)
-- **Spenning:** Sammenlign voltallet på maskinens merkeplate med strømnettet (mangler kilde)
+- **Spenning:** Sammenlign voltallet på symaskinens merkeplate med strømnettet (mangler kilde)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

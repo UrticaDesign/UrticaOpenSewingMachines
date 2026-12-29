@@ -48,7 +48,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Oppgir at Ramón Casas Robert konstruerte maskinen, at Tavaro begynte produksjonen rundt 1940, og at den har spole som legges ned ovenfra og horisontal roterende griper."
+    hva_kilden_skrev: "Oppgir at Ramón Casas Robert konstruerte symaskinen, at Tavaro begynte produksjonen rundt 1940, og at den har spole som legges ned ovenfra og horisontal roterende griper."
   - nr: 412
     id: "ismacs-supermatic"
     tittel: "Elna Supermatic"
@@ -80,7 +80,7 @@ Rund friarmsmaskin i lettmetall. Løse mønsterskiver styrer pyntestingene.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -96,7 +96,7 @@ Fargen gir et hint om alderen. De eldste er grønne. Fra 1956 kom to grønntoner
 
 Løse skiver styrer mønstrene. Enkle skiver styrer bare bredden på stingene, mens doble skiver også styrer matingen av stoffet. (101, 402)
 
-Navnet er en forkortelse av «super-automatic». Det var betegnelsen på sting der maskinen selv mater stoffet fram og tilbake. Supermatic regnes som den første som kunne sy dem. (402)
+Navnet er en forkortelse av «super-automatic». Det var betegnelsen på sting der symaskinen selv mater stoffet fram og tilbake. Supermatic regnes som den første som kunne sy dem. (402)
 
 Den syr pyntesting med én eller to nåler, og kofferten blir arbeidsbord. (101)
 
@@ -104,7 +104,7 @@ Forbrukerrådet testet to nye Supermatic i 1972, i den senere, kantede formen. L
 
 I testen sydde den 21 mønstersømmer, og seks av dem var nyttesømmer. Fem mønsterkammer var innebygd, og seks var løse. Testen fant det tungvint å skifte løse mønsterskiver. (2460)
 
-Den var lett å rense og samlet lite støv. Den fikk beste karakter for begge deler, og for skifte av spole. Dette er en test fra 1972 av nye maskiner, to av hvert merke. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (2460)
+Den var lett å rense og samlet lite støv. Den fikk beste karakter for begge deler, og for skifte av spole. Dette er en test fra 1972 av nye symaskiner, to av hvert merke. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (2460)
 
 
 ## Opplysninger
@@ -121,8 +121,8 @@ Den var lett å rense og samlet lite støv. Den fikk beste karakter for begge de
 - **Nål:** 15x1 (130/705 H) (101)
 - **Slik vender nålen:** Flat side vender bakover (101). Den eldre Elna 1 bruker flat side til venstre.
 - **Tilbehør:** Elna-skiver for mønstersøm. Kofferten blir arbeidsbord. (101)
-- **Spenning:** Varierer. Les av merkeplaten på din maskin. (101)
+- **Spenning:** Varierer. Les av merkeplaten på din symaskin. (101)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

@@ -45,7 +45,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
-    hva_kilden_skrev: "Friarm, nål 705 H og løst spolehus. Spenningen står på et skilt på maskinen. Fabrikken i Huskvarna."
+    hva_kilden_skrev: "Friarm, nål 705 H og løst spolehus. Spenningen står på et skilt på symaskinen. Fabrikken i Huskvarna."
   - nr: 145
     id: "husqvarna-3260-manual-en"
     tittel: "Husqvarna 3260, bruksanvisning"
@@ -77,7 +77,7 @@ Hvit friarmsmaskin med løst sybord, solgt som 3220, 3230, 3240 og 3260.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -103,8 +103,8 @@ Kraftgiret gjør at du kan sy sakte med full kraft. Det er nyttig i tykt stoff o
 - **Spole:** Spole i løst spolehus (143, 144, 145)
 - **Nål:** 705 H (130/705 H) (143, 144, 145)
 - **Slik vender nålen:** Flat side vender bort fra deg (145)
-- **Spenning:** Voltallet står på et skilt bak på maskinen. Sammenlign med strømnettet. (144, 145)
+- **Spenning:** Voltallet står på et skilt bak på symaskinen. Sammenlign med strømnettet. (144, 145)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

@@ -198,32 +198,32 @@
     },
     "spenning": {
       "tekst": {
-        "no": "Varierer. Les av merkeplaten på din maskin.",
-        "da": "Varierer. Aflæs mærkepladen på din maskine.",
-        "sv": "Varierar. Läs av märkplåten på din maskin.",
-        "en": "Varies. Read the rating plate on your machine.",
-        "de": "Unterschiedlich. Lies das Typenschild deiner Maschine."
+        "no": "Varierer. Les av merkeplaten på din symaskin.",
+        "da": "Varierer. Aflæs mærkepladen på din symaskine.",
+        "sv": "Varierar. Läs av märkplåten på din symaskin.",
+        "en": "Varies. Read the rating plate on your sewing machine.",
+        "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine."
       },
       "nivaa": "trenger_kilde",
       "kilder": []
     }
   },
   "kjennetegn": {
-    "no": "Tung maskin med flat seng som syr zigzagsøm, ofte montert i skap eller tråkkebord.",
-    "da": "Tung maskine med flad syplade, som syr zigzagsøm, ofte monteret i skab eller trædebord.",
-    "sv": "Tung maskin med plan sybädd som syr sicksacksöm, ofta monterad i skåp eller trampbord.",
-    "en": "Heavy flat-bed machine that sews zigzag, often mounted in a cabinet or treadle table.",
+    "no": "Tung symaskin med flat seng som syr zigzagsøm, ofte montert i skap eller tråkkebord.",
+    "da": "Tung symaskine med flad syplade, som syr zigzagsøm, ofte monteret i skab eller trædebord.",
+    "sv": "Tung symaskin med plan sybädd som syr sicksacksöm, ofta monterad i skåp eller trampbord.",
+    "en": "Heavy flat-bed sewing machine that sews zigzag, often mounted in a cabinet or treadle table.",
     "de": "Schwere Flachbettmaschine mit Zickzack, oft in Schrank oder Trettisch eingebaut."
   },
   "omtale": {
     "historie": [
       {
         "tekst": {
-          "no": "Pfaff 130 var en husholdningsmaskin med zigzagsøm, laget fra omtrent 1934 til 1954.",
-          "da": "Pfaff 130 var en husholdningsmaskine med zigzagsøm, lavet fra cirka 1934 til 1954.",
-          "sv": "Pfaff 130 var en hushållsmaskin med sicksacksöm, tillverkad från ungefär 1934 till 1954.",
-          "en": "The Pfaff 130 was a household machine with zigzag, made from about 1934 to 1954.",
-          "de": "Die Pfaff 130 war eine Haushaltsmaschine mit Zickzack, gebaut von etwa 1934 bis 1954."
+          "no": "Pfaff 130 var en husholdningssymaskin med zigzagsøm, laget fra omtrent 1934 til 1954.",
+          "da": "Pfaff 130 var en husholdningssymaskine med zigzagsøm, lavet fra cirka 1934 til 1954.",
+          "sv": "Pfaff 130 var en hushållssymaskin med sicksacksöm, tillverkad från ungefär 1934 till 1954.",
+          "en": "The Pfaff 130 was a household sewing machine with zigzag, made from about 1934 to 1954.",
+          "de": "Die Pfaff 130 war eine Haushaltsnähmaschine mit Zickzack, gebaut von etwa 1934 bis 1954."
         },
         "kilder": [
           "wikipedia-pfaff"

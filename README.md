@@ -48,7 +48,8 @@ Redaktøren kan endre tekst rett på siden med blyanten. Den teksten går alltid
 - `rettelser FIL.json` fører tekstene inn i dataene og skriver dem i `data/egne_tekster.json`. Den filen er låsen.
 - Kontrollen stopper bygget når en låst tekst er endret eller borte. Sett da tilbake redaktørens tekst. Rediger aldri låsefilen for å komme videre.
 - Mener du at en låst tekst er feil, legg det inn som forslag med `svar FIL.json`. Redaktøren velger.
-- Åpne utgaver viser den forrige teksten til den nye er kontrollert mot kildene, eller redaktøren har valgt å beholde den, og til den er oversatt.
+- Åpne utgaver viser den forrige teksten til den nye er kontrollert mot kildene, eller redaktøren har valgt å beholde den eller begrunnet den, og til den er oversatt.
+- Redaktøren kan begrunne en tekst. Begrunnelsen er skjult til redaktøren velger å vise den, og `rettelser` tar bare med dem som skal vises.
 
 ### Kildenumre
 
@@ -66,6 +67,16 @@ Hver kilde har et fast nummer i feltet `nr`. Hundretallet viser typen:
 
 Legg inn en ny kilde uten `nr`, og kjør `python3 tools/usm.py nummer`. Når 199 er brukt, fortsetter bruksanvisningene på 1100. Slett aldri en kilde som har fått nummer. Avvis den i stedet, så nummeret ikke brukes om igjen.
 
+### Referanser
+
+Referansen til hver kilde vises i APA 7-stil og lages av dataene når siden bygges. Skriv aldri en referanse for hånd. `tools/apa.py` henter delene, og `web/app.js` setter dem sammen på det valgte språket.
+
+- Nytt personnavn i `utgiver` føres opp under `personer` i `data/apa.json`. Ellers regnes navnet som en organisasjon. Har personen flere etternavn, skrives formen under `navneform`.
+- Nye aviser og tidsskrifter føres under `tidsskrifter`, leksika under `leksika`. Ord i `utgiver` som ikke hører hjemme i referansen, føres under `utelates`.
+- Er tittelen en egen beskrivelse, føres kilden under `beskrivelser`. Da står tittelen i hakeparenteser.
+- Passer ikke reglene, rettes enkeltdeler under `poster`.
+- Finn aldri på forfatter eller år. Mangler de, følger referansen reglene for det (`u.å.`, eller tittelen først). `python3 tools/usm.py referanser` lister kildene det gjelder.
+
 ### Stikkord
 
 Kildene får stikkord av seg selv hver gang siden bygges. Merker, land, steder, tid, type og språk hentes fra dataene, og emnene fra reglene i `data/stikkord.json`, som leser tittelen og den norske omtalen. `kontroller` varsler når en kilde ikke har noe emneord. Legg da til en regel i `finn`, eller skriv kilden inn under `legg_til`. Et feil stikkord tas bort under `fjern`. Ordskyene teller bare godkjente kilder.
@@ -78,6 +89,7 @@ python3 tools/usm.py redaktor       bygger redaktørutgaven
 python3 tools/usm.py utkast         bygger det åpne utkastet i docs/index.html
 python3 tools/usm.py notater        lager Obsidian-notater i 40-modeller/
 python3 tools/usm.py nummer         gir nye kilder nummer
+python3 tools/usm.py referanser     lister referanser som mangler forfatter, år eller tittel
 python3 tools/usm.py lenker         tester lenkene, krever nett
 python3 -m unittest discover -s tests
 ```
@@ -89,3 +101,7 @@ Verktøyet trenger bare Python 3.9 eller nyere.
 Kode: BSD 3-Clause. Egne tekster: CC BY 4.0. Egne strukturerte fakta: CC0. Se `LICENSE`, `LICENSE-CONTENT` og `THIRD_PARTY.md`.
 
 Tekst, data og kode er laget med støtte fra KI.
+
+## Godkjenn disse først
+
+Siden `#forst` finnes bare i redaktørutgaven. `gfTekster` i `web/app.js` samler hver tekst med alle kildene den trenger, og `gfRegn` regner ut hvilke kilder som får fram flest ord per godkjenning. Kilder som er avvist eller på vent, foreslås aldri. Forslag der KI har lest alle kildene helt eller delvis, står først, resten under «Les disse ekstra nøye». Trygg bruk er ikke med før en fagperson har sjekket siden. En ny type side med tekst som venter på kilder, må legges til i `gfTekster`.

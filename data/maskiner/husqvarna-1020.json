@@ -75,11 +75,11 @@
     },
     "drivverk": {
       "tekst": {
-        "no": "Elektrisk maskin. Motortypen er ikke bekreftet.",
-        "da": "Elektrisk maskine. Motortypen er ikke bekræftet.",
-        "sv": "Elektrisk maskin. Motortypen är inte bekräftad.",
-        "en": "Electric machine. The type of motor is not confirmed.",
-        "de": "Elektrische Maschine. Der Motortyp ist nicht bestätigt."
+        "no": "Elektrisk symaskin. Motortypen er ikke bekreftet.",
+        "da": "Elektrisk symaskine. Motortypen er ikke bekræftet.",
+        "sv": "Elektrisk symaskin. Motortypen är inte bekräftad.",
+        "en": "Electric sewing machine. The type of motor is not confirmed.",
+        "de": "Elektrische Nähmaschine. Der Motortyp ist nicht bestätigt."
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -110,11 +110,11 @@
     },
     "spenning": {
       "tekst": {
-        "no": "Voltallet står på maskinens merkeplate. Det er ikke bekreftet for denne modellen.",
-        "da": "Spændingen står på maskinens mærkeplade. Den er ikke bekræftet for denne model.",
-        "sv": "Spänningen står på maskinens märkplåt. Den är inte bekräftad för den här modellen.",
-        "en": "The voltage is on the machine's rating plate. It is not confirmed for this model.",
-        "de": "Die Spannung steht auf dem Typenschild der Maschine. Für dieses Modell ist sie nicht bestätigt."
+        "no": "Voltallet står på symaskinens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på symaskinens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på symaskinens märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the sewing machine's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild der Nähmaschine. Für dieses Modell ist sie nicht bestätigt."
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -153,11 +153,11 @@
     "historie": [
       {
         "tekst": {
-          "no": "Husqvarna 1020 ble solgt som ny i 1970. Det norske Forbrukerrådet testet den sammen med andre maskiner, tolv i alt. Den ble laget i Sverige og kostet 1725 kroner i Norge.",
-          "da": "Husqvarna 1020 blev solgt som ny i 1970. Forbrukerrådet i Norge testede den sammen med andre maskiner, tolv i alt. Den blev lavet i Sverige og kostede 1725 norske kroner.",
-          "sv": "Husqvarna 1020 såldes som ny 1970. Forbrukerrådet i Norge testade den tillsammans med andra maskiner, tolv totalt. Den tillverkades i Sverige och kostade 1725 norska kronor.",
+          "no": "Husqvarna 1020 ble solgt som ny i 1970. Det norske Forbrukerrådet testet den sammen med andre symaskiner, tolv i alt. Den ble laget i Sverige og kostet 1725 kroner i Norge.",
+          "da": "Husqvarna 1020 blev solgt som ny i 1970. Forbrukerrådet i Norge testede den sammen med andre symaskiner, tolv i alt. Den blev lavet i Sverige og kostede 1725 norske kroner.",
+          "sv": "Husqvarna 1020 såldes som ny 1970. Forbrukerrådet i Norge testade den tillsammans med andra symaskiner, tolv totalt. Den tillverkades i Sverige och kostade 1725 norska kronor.",
           "en": "The Husqvarna 1020 was sold new in 1970. The Norwegian Consumer Council tested it along with other machines, twelve in all. It was made in Sweden and cost 1,725 Norwegian kroner.",
-          "de": "Die Husqvarna 1020 wurde 1970 neu verkauft. Der norwegische Verbraucherrat prüfte sie zusammen mit anderen Maschinen, insgesamt zwölf. Sie wurde in Schweden gebaut und kostete 1725 norwegische Kronen."
+          "de": "Die Husqvarna 1020 wurde 1970 neu verkauft. Der norwegische Verbraucherrat prüfte sie zusammen mit anderen Nähmaschinen, insgesamt zwölf. Sie wurde in Schweden gebaut und kostete 1725 norwegische Kronen."
         },
         "kilder": [
           "forbrukerrapporten-1970-7"
@@ -179,11 +179,11 @@
       },
       {
         "tekst": {
-          "no": "Den klarte langtidsprøven uten merknader. Et mekanisk gir gir ekstra langsom søm. Dette er en test fra 1970 av nye maskiner, to av hver modell. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene.",
-          "da": "Den klarede langtidsprøven uden bemærkninger. Et mekanisk gear giver ekstra langsom syning. Dette er en test fra 1970 af nye maskiner, to af hver model. En brugt maskine i dag kan være anderledes. Bladet advarer mod at lægge karaktererne sammen.",
-          "sv": "Den klarade långtidsprovet utan anmärkningar. En mekanisk växel ger extra långsam sömnad. Det här är ett test från 1970 av nya maskiner, två av varje modell. En begagnad maskin i dag kan vara annorlunda. Tidningen varnar för att lägga ihop betygen.",
-          "en": "It passed the long-term test without remarks. A mechanical gear allows extra slow sewing. This is a 1970 test of new machines, two of each model. A used machine today may be different. The magazine warns against adding up the grades.",
-          "de": "Sie bestand den Dauertest ohne Beanstandung. Ein mechanischer Gang erlaubt besonders langsames Nähen. Dies ist ein Test neuer Maschinen von 1970, zwei je Modell. Eine gebrauchte Maschine kann heute anders sein. Die Zeitschrift warnt davor, die Noten zusammenzuzählen."
+          "no": "Den klarte langtidsprøven uten merknader. Et mekanisk gir gir ekstra langsom søm. Dette er en test fra 1970 av nye symaskiner, to av hver modell. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene.",
+          "da": "Den klarede langtidsprøven uden bemærkninger. Et mekanisk gear giver ekstra langsom syning. Dette er en test fra 1970 af nye symaskiner, to af hver model. En brugt symaskine i dag kan være anderledes. Bladet advarer mod at lægge karaktererne sammen.",
+          "sv": "Den klarade långtidsprovet utan anmärkningar. En mekanisk växel ger extra långsam sömnad. Det här är ett test från 1970 av nya symaskiner, två av varje modell. En begagnad symaskin i dag kan vara annorlunda. Tidningen varnar för att lägga ihop betygen.",
+          "en": "It passed the long-term test without remarks. A mechanical gear allows extra slow sewing. This is a 1970 test of new sewing machines, two of each model. A used sewing machine today may be different. The magazine warns against adding up the grades.",
+          "de": "Sie bestand den Dauertest ohne Beanstandung. Ein mechanischer Gang erlaubt besonders langsames Nähen. Dies ist ein Test neuer Nähmaschinen von 1970, zwei je Modell. Eine gebrauchte Nähmaschine kann heute anders sein. Die Zeitschrift warnt davor, die Noten zusammenzuzählen."
         },
         "kilder": [
           "forbrukerrapporten-1970-7"

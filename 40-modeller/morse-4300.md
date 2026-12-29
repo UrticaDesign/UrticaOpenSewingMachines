@@ -43,7 +43,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Laget av Toyota tidlig på 1960-tallet. Tung maskin i metall med innebygd knapphull."
+    hva_kilden_skrev: "Laget av Toyota tidlig på 1960-tallet. Tung symaskin i metall med innebygd knapphull."
 ---
 
 # Toyota Morse 4300 «Fotomatic III»
@@ -53,14 +53,14 @@ Tung zigzagmaskin som viser stinget på en liten skjerm.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Det amerikanske firmaet Morse solgte maskinen, men den ble laget på Toyotas fabrikk i Nagoya. Elektriske deler, kasser og møbler ble laget i USA. (176)
+Det amerikanske firmaet Morse solgte symaskinen, men den ble laget på Toyotas fabrikk i Nagoya. Elektriske deler, kasser og møbler ble laget i USA. (176)
 
 
 ## Dette er spesielt
@@ -87,4 +87,4 @@ Den er laget av metall og er tung. (550)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

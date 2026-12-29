@@ -7,11 +7,11 @@
   "de": "Werbung und Geschlechterrollen"
  },
  "ingress": {
-  "no": "Hvem viste symaskinannonsene, og hva lovet de? Her beskriver vi annonsene med egne ord. Vi viser ikke bildene.",
-  "da": "Hvem viste symaskineannoncerne, og hvad lovede de? Her beskriver vi annoncerne med egne ord. Vi viser ikke billederne.",
-  "sv": "Vilka visade symaskinsannonserna, och vad lovade de? Här beskriver vi annonserna med egna ord. Vi visar inte bilderna.",
-  "en": "Who did sewing machine advertisements show, and what did they promise? Here we describe them in our own words. We do not show the pictures.",
-  "de": "Wen zeigten die Nähmaschinenanzeigen, und was versprachen sie? Hier beschreiben wir sie mit eigenen Worten. Die Bilder zeigen wir nicht."
+  "no": "Hvem viste symaskinannonsene, og hva lovet de? Her beskrives annonsene med egne ord. Bildene vises ikke.",
+  "da": "Hvem viste symaskineannoncerne, og hvad lovede de? Her beskrives annoncerne med andre ord. Billederne vises ikke.",
+  "sv": "Vilka visade symaskinsannonserna, och vad lovade de? Här beskrivs annonserna med egna ord. Bilderna visas inte.",
+  "en": "Who did sewing machine advertisements show, and what did they promise? The advertisements are described here in other words. The pictures are not shown.",
+  "de": "Wen zeigten die Nähmaschinenanzeigen, und was versprachen sie? Hier werden die Anzeigen mit eigenen Worten beschrieben. Die Bilder werden nicht gezeigt."
  },
  "forbehold": {
   "no": "En annonse viser hva et firma ville selge. Den viser ikke hvordan folk levde.",
@@ -74,11 +74,11 @@
     {
      "id": "barn",
      "tittel": {
-      "no": "Barn ved maskinen",
-      "da": "Børn ved maskinen",
-      "sv": "Barn vid maskinen",
-      "en": "Children at the machine",
-      "de": "Kinder an der Maschine"
+      "no": "Barn ved symaskinen",
+      "da": "Børn ved symaskinen",
+      "sv": "Barn vid symaskinen",
+      "en": "Children at the sewing machine",
+      "de": "Kinder an der Nähmaschine"
      },
      "tekst": {
       "no": "Noen kort viste barn som sydde. Det kan leses som et løfte: Er det så lett at et barn klarer det, klarer du det også.",
@@ -101,11 +101,11 @@
       "de": "Die ganze Welt an einer Singer"
      },
      "tekst": {
-      "no": "Til verdensutstillingen i Chicago i 1893 laget Singer en kortserie med mennesker fra mange land i folkedrakt. Budskapet var at maskinen fantes overalt. Tekstene bakpå bygget på datidens rasetenkning, og vi gjengir dem ikke.",
-      "da": "Til verdensudstillingen i Chicago i 1893 lavede Singer en kortserie med mennesker fra mange lande i folkedragt. Budskabet var, at maskinen fandtes overalt. Teksterne på bagsiden byggede på datidens racetænkning, og vi gengiver dem ikke.",
-      "sv": "Till världsutställningen i Chicago 1893 gjorde Singer en kortserie med människor från många länder i folkdräkt. Budskapet var att maskinen fanns överallt. Texterna på baksidan byggde på dåtidens rastänkande, och vi återger dem inte.",
-      "en": "For the 1893 world's fair in Chicago, Singer made a series of cards with people from many countries in traditional dress. The message was that the machine was everywhere. The texts on the back relied on the racial thinking of the time, and we do not repeat them.",
-      "de": "Zur Weltausstellung in Chicago 1893 gab Singer eine Kartenserie mit Menschen aus vielen Ländern in Tracht heraus. Die Botschaft war, dass es die Maschine überall gab. Die Texte auf der Rückseite beruhten auf dem Rassendenken der Zeit, und wir geben sie nicht wieder."
+      "no": "Til verdensutstillingen i Chicago i 1893 laget Singer en kortserie med mennesker fra mange land i folkedrakt. Budskapet var at symaskinen fantes overalt. Tekstene bakpå bygget på datidens rasetenkning og blir ikke gjengitt.",
+      "da": "Til verdensudstillingen i Chicago i 1893 lavede Singer en kortserie med mennesker fra mange lande i folkedragt. Budskabet var, at symaskinen fandtes overalt. Teksterne på bagsiden byggede på datidens racetænkning og gengives ikke.",
+      "sv": "Till världsutställningen i Chicago 1893 gjorde Singer en kortserie med människor från många länder i folkdräkt. Budskapet var att symaskinen fanns överallt. Texterna på baksidan byggde på dåtidens rastänkande och återges inte.",
+      "en": "For the 1893 world's fair in Chicago, Singer made a series of cards with people from many countries in traditional dress. The message was that the sewing machine was everywhere. The texts on the back were based on the racial thinking of the time and are not repeated here.",
+      "de": "Zur Weltausstellung in Chicago 1893 gab Singer eine Kartenserie mit Menschen aus vielen Ländern in Tracht heraus. Die Botschaft war, dass es die Nähmaschine überall gab. Die Texte auf der Rückseite beruhten auf dem Rassendenken der Zeit und werden nicht wiedergegeben."
      },
      "kilder": [
       "wisconsin-singer-kort"
@@ -133,11 +133,11 @@
       "de": "Meist Frauen"
      },
      "tekst": {
-      "no": "Britiske annonser fra 1850- til 1870-tallet viste mest kvinner. Maskinene fikk navn som Princess, Cleopatra og Belgravia, etter en fin bydel i London. Navnene skulle få maskinen til å virke kvinnelig og fornem.",
-      "da": "Britiske annoncer fra 1850'erne til 1870'erne viste mest kvinder. Maskinerne fik navne som Princess, Cleopatra og Belgravia, efter en fin bydel i London. Navnene skulle få maskinen til at virke kvindelig og fornem.",
-      "sv": "Brittiska annonser från 1850- till 1870-talet visade mest kvinnor. Maskinerna fick namn som Princess, Cleopatra och Belgravia, efter en fin stadsdel i London. Namnen skulle få maskinen att verka kvinnlig och förnäm.",
-      "en": "British advertisements from the 1850s to the 1870s mostly showed women. Machines were given names such as Princess, Cleopatra and Belgravia, after a smart district of London. The names were meant to make the machine seem feminine and refined.",
-      "de": "Britische Anzeigen von den 1850er bis zu den 1870er Jahren zeigten meist Frauen. Die Maschinen hießen Princess, Cleopatra oder Belgravia, nach einem vornehmen Viertel in London. Die Namen sollten die Maschine weiblich und vornehm wirken lassen."
+      "no": "Britiske annonser fra 1850- til 1870-tallet viste mest kvinner. Symaskinene fikk navn som Princess, Cleopatra og Belgravia, etter en fin bydel i London. Navnene skulle få symaskinen til å virke kvinnelig og fornem.",
+      "da": "Britiske annoncer fra 1850'erne til 1870'erne viste mest kvinder. Symaskinerne fik navne som Princess, Cleopatra og Belgravia, efter en fin bydel i London. Navnene skulle få symaskinen til at virke kvindelig og fornem.",
+      "sv": "Brittiska annonser från 1850- till 1870-talet visade mest kvinnor. Symaskinerna fick namn som Princess, Cleopatra och Belgravia, efter en fin stadsdel i London. Namnen skulle få symaskinen att verka kvinnlig och förnäm.",
+      "en": "British advertisements from the 1850s to the 1870s mostly showed women. Sewing machines were given names such as Princess, Cleopatra and Belgravia, after a smart district of London. The names were meant to make the sewing machine seem feminine and refined.",
+      "de": "Britische Anzeigen von den 1850er bis zu den 1870er Jahren zeigten meist Frauen. Die Nähmaschinen hießen Princess, Cleopatra oder Belgravia, nach einem vornehmen Viertel in London. Die Namen sollten die Nähmaschine weiblich und vornehm wirken lassen."
      },
      "kilder": [
       "yen-viktoriansk-2014"
@@ -153,11 +153,11 @@
       "de": "Der Mann sollte zahlen"
      },
      "tekst": {
-      "no": "Noen annonser snakket til mannen. I 1868 ble han bedt om å kjøpe en maskin til kona, søsteren eller en venn. En annen annonse samme år antydet at en omtenksom ektemann burde gjøre det.",
-      "da": "Nogle annoncer talte til manden. I 1868 blev han bedt om at købe en maskine til konen, søsteren eller en ven. En anden annonce samme år antydede, at en omsorgsfuld ægtemand burde gøre det.",
-      "sv": "Några annonser talade till mannen. 1868 uppmanades han att köpa en maskin till hustrun, systern eller en vän. En annan annons samma år antydde att en omtänksam make borde göra det.",
-      "en": "Some advertisements spoke to the man. In 1868 he was asked to buy a machine for his wife, his sister or a friend. Another that year hinted that a caring husband ought to do so.",
-      "de": "Manche Anzeigen sprachen den Mann an. 1868 sollte er eine Maschine für seine Frau, seine Schwester oder jemanden aus dem Freundeskreis kaufen. Eine andere Anzeige aus demselben Jahr deutete an, ein fürsorglicher Ehemann müsse das tun."
+      "no": "Noen annonser snakket til mannen. I 1868 ble han bedt om å kjøpe en symaskin til kona, søsteren eller en venn. En annen annonse samme år antydet at en omtenksom ektemann burde gjøre det.",
+      "da": "Nogle annoncer talte til manden. I 1868 blev han bedt om at købe en symaskine til konen, søsteren eller en ven. En anden annonce samme år antydede, at en omsorgsfuld ægtemand burde gøre det.",
+      "sv": "Några annonser talade till mannen. 1868 uppmanades han att köpa en symaskin till hustrun, systern eller en vän. En annan annons samma år antydde att en omtänksam make borde göra det.",
+      "en": "Some advertisements spoke to the man. In 1868 he was asked to buy a sewing machine for his wife, his sister or a friend. Another that year hinted that a caring husband ought to do so.",
+      "de": "Manche Anzeigen sprachen den Mann an. 1868 sollte er eine Nähmaschine für seine Frau, seine Schwester oder jemanden aus dem Freundeskreis kaufen. Eine andere Anzeige aus demselben Jahr deutete an, ein fürsorglicher Ehemann müsse das tun."
      },
      "kilder": [
       "yen-viktoriansk-2014"
@@ -213,11 +213,11 @@
       "de": "Ein Heft aus dem Laden"
      },
      "tekst": {
-      "no": "Rundt 1910 delte en Singer-butikk i den tyske byen Wriezen ut et hefte med ti maskiner. På forsiden sitter en kvinne i langt skjørt og syr.",
-      "da": "Omkring 1910 delte en Singer-butik i den tyske by Wriezen et hæfte med ti maskiner ud. På forsiden sidder en kvinde i lang nederdel og syr.",
-      "sv": "Omkring 1910 delade en Singer-butik i den tyska staden Wriezen ut ett häfte med tio maskiner. På omslaget sitter en kvinna i lång kjol och syr.",
-      "en": "Around 1910 a Singer shop in the German town of Wriezen gave out a booklet with ten machines. On the cover a woman in a long skirt sits sewing.",
-      "de": "Um 1910 verteilte ein Singer-Geschäft in Wriezen ein Heft mit zehn Maschinen. Auf dem Umschlag sitzt eine Frau in langem Rock und näht."
+      "no": "Rundt 1910 delte en Singer-butikk i den tyske byen Wriezen ut et hefte med ti symaskiner. På forsiden sitter en kvinne i langt skjørt og syr.",
+      "da": "Omkring 1910 delte en Singer-butik i den tyske by Wriezen et hæfte med ti symaskiner ud. På forsiden sidder en kvinde i lang nederdel og syr.",
+      "sv": "Omkring 1910 delade en Singer-butik i den tyska staden Wriezen ut ett häfte med tio symaskiner. På omslaget sitter en kvinna i lång kjol och syr.",
+      "en": "Around 1910 a Singer shop in the German town of Wriezen gave out a booklet with ten sewing machines. On the cover a woman in a long skirt sits sewing.",
+      "de": "Um 1910 verteilte ein Singer-Geschäft in Wriezen ein Heft mit zehn Nähmaschinen. Auf dem Umschlag sitzt eine Frau in langem Rock und näht."
      },
      "kilder": [
       "lgv-singer-brosjyre-1910"
@@ -245,11 +245,11 @@
       "de": "Zeit und eine gute Freundin"
      },
      "tekst": {
-      "no": "Annonsene lovet spart tid. På 1860- og 1870-tallet ble maskinen også kalt en venn og en god tjener.",
-      "da": "Annoncerne lovede sparet tid. I 1860'erne og 1870'erne blev maskinen også kaldt en ven og en god tjener.",
-      "sv": "Annonserna lovade sparad tid. På 1860- och 1870-talet kallades maskinen också en vän och en god tjänare.",
-      "en": "The advertisements promised saved time. In the 1860s and 1870s the machine was also called a friend and a good servant.",
-      "de": "Die Anzeigen versprachen Zeitersparnis. In den 1860er und 1870er Jahren hieß die Maschine auch Freundin und gute Dienerin."
+      "no": "Annonsene lovet spart tid. På 1860- og 1870-tallet ble symaskinen også kalt en venn og en god tjener.",
+      "da": "Annoncerne lovede sparet tid. I 1860'erne og 1870'erne blev symaskinen også kaldt en ven og en god tjener.",
+      "sv": "Annonserna lovade sparad tid. På 1860- och 1870-talet kallades symaskinen också en vän och en god tjänare.",
+      "en": "The advertisements promised saved time. In the 1860s and 1870s the sewing machine was also called a friend and a good servant.",
+      "de": "Die Anzeigen versprachen Zeitersparnis. In den 1860er und 1870er Jahren hieß die Nähmaschine auch Freundin und gute Dienerin."
      },
      "kilder": [
       "yen-viktoriansk-2014"
@@ -265,11 +265,11 @@
       "de": "Der Laden als feines Wohnzimmer"
      },
      "tekst": {
-      "no": "Midt på 1850-tallet innredet Singer utstillingslokaler som skulle ligne fine stuer. De hadde utskårne møbler av valnøtt, gullpynt og tepper på gulvet. Unge kvinner viste hvordan maskinen virket. Kvinner fra bedre kår skulle føle seg hjemme der.",
-      "da": "Midt i 1850'erne indrettede Singer udstillingslokaler, der skulle ligne fine stuer. De havde udskårne møbler af valnød, guldpynt og tæpper på gulvet. Unge kvinder viste, hvordan maskinen virkede. Kvinder fra bedre kår skulle føle sig hjemme der.",
-      "sv": "I mitten av 1850-talet inredde Singer utställningslokaler som skulle likna fina salonger. De hade snidade möbler av valnöt, guldornament och mattor på golvet. Unga kvinnor visade hur maskinen fungerade. Kvinnor från bättre förhållanden skulle känna sig hemma där.",
-      "en": "In the mid-1850s Singer furnished showrooms to look like elegant parlours. They had carved walnut furniture, gilded ornaments and carpets on the floor. Young women showed how the machine worked. Well-to-do women were meant to feel at home there.",
-      "de": "Mitte der 1850er Jahre richtete Singer Ausstellungsräume ein, die feinen Wohnzimmern glichen. Sie hatten geschnitzte Nussbaummöbel, vergoldete Verzierungen und Teppiche. Junge Frauen zeigten, wie die Maschine funktionierte. Wohlhabende Frauen sollten sich dort zu Hause fühlen."
+      "no": "Midt på 1850-tallet innredet Singer utstillingslokaler som skulle ligne fine stuer. De hadde utskårne møbler av valnøtt, gullpynt og tepper på gulvet. Unge kvinner viste hvordan symaskinen virket. Kvinner fra bedre kår skulle føle seg hjemme der.",
+      "da": "Midt i 1850'erne indrettede Singer udstillingslokaler, der skulle ligne fine stuer. De havde udskårne møbler af valnød, guldpynt og tæpper på gulvet. Unge kvinder viste, hvordan symaskinen virkede. Kvinder fra bedre kår skulle føle sig hjemme der.",
+      "sv": "I mitten av 1850-talet inredde Singer utställningslokaler som skulle likna fina salonger. De hade snidade möbler av valnöt, guldornament och mattor på golvet. Unga kvinnor visade hur symaskinen fungerade. Kvinnor från bättre förhållanden skulle känna sig hemma där.",
+      "en": "In the mid-1850s Singer furnished showrooms to look like elegant parlours. They had carved walnut furniture, gilded ornaments and carpets on the floor. Young women showed how the sewing machine worked. Well-to-do women were meant to feel at home there.",
+      "de": "Mitte der 1850er Jahre richtete Singer Ausstellungsräume ein, die feinen Wohnzimmern glichen. Sie hatten geschnitzte Nussbaummöbel, vergoldete Verzierungen und Teppiche. Junge Frauen zeigten, wie die Nähmaschine funktionierte. Wohlhabende Frauen sollten sich dort zu Hause fühlen."
      },
      "kilder": [
       "cooper-invention"
@@ -285,11 +285,11 @@
       "de": "Nähen und Kinder hüten"
      },
      "tekst": {
-      "no": "En amerikansk annonse viste hvordan mor kunne sy og passe barn samtidig. En annen viste maskinen som et lite skrivebord, nesten som på et kontor, men hjemme.",
-      "da": "En amerikansk annonce viste, hvordan mor kunne sy og passe børn på samme tid. En anden viste maskinen som et lille skrivebord, næsten som på et kontor, men hjemme.",
-      "sv": "En amerikansk annons visade hur mamma kunde sy och passa barn samtidigt. En annan visade maskinen som ett litet skrivbord, nästan som på ett kontor, men hemma.",
-      "en": "One American advertisement showed how a mother could sew and mind children at the same time. Another showed the machine like a small desk, almost as in an office, but at home.",
-      "de": "Eine amerikanische Anzeige zeigte, wie die Mutter gleichzeitig nähen und Kinder hüten konnte. Eine andere zeigte die Maschine wie einen kleinen Schreibtisch, fast wie im Büro, aber zu Hause."
+      "no": "En amerikansk annonse viste hvordan mor kunne sy og passe barn samtidig. En annen viste symaskinen som et lite skrivebord, nesten som på et kontor, men hjemme.",
+      "da": "En amerikansk annonce viste, hvordan mor kunne sy og passe børn på samme tid. En anden viste symaskinen som et lille skrivebord, næsten som på et kontor, men hjemme.",
+      "sv": "En amerikansk annons visade hur mamma kunde sy och passa barn samtidigt. En annan visade symaskinen som ett litet skrivbord, nästan som på ett kontor, men hemma.",
+      "en": "One American advertisement showed how a mother could sew and mind children at the same time. Another showed the sewing machine like a small desk, almost as in an office, but at home.",
+      "de": "Eine amerikanische Anzeige zeigte, wie die Mutter gleichzeitig nähen und Kinder hüten konnte. Eine andere zeigte die Nähmaschine wie einen kleinen Schreibtisch, fast wie im Büro, aber zu Hause."
      },
      "kilder": [
       "friedrichs-sewing-modernity-2018"
@@ -370,11 +370,11 @@
       "de": "Leicht mitzunehmen"
      },
      "tekst": {
-      "no": "I 1956 bestilte Zündapp et reklamebilde av en kvinne med symaskinkofferten i hånden. Bildet viser maskinen som noe du kan ta med deg.",
-      "da": "I 1956 bestilte Zündapp et reklamebillede af en kvinde med symaskinekufferten i hånden. Billedet viser maskinen som noget, du kan tage med dig.",
-      "sv": "1956 beställde Zündapp en reklambild av en kvinna med symaskinsväskan i handen. Bilden visar maskinen som något du kan ta med dig.",
-      "en": "In 1956 Zündapp commissioned an advertising photo of a woman with the sewing machine case in her hand. It shows the machine as something you can take with you.",
-      "de": "1956 gab Zündapp ein Werbefoto einer Frau mit dem Nähmaschinenkoffer in der Hand in Auftrag. Das Bild zeigt die Maschine als etwas, das man mitnehmen kann."
+      "no": "I 1956 bestilte Zündapp et reklamebilde av en kvinne med symaskinkofferten i hånden. Bildet viser symaskinen som noe du kan ta med deg.",
+      "da": "I 1956 bestilte Zündapp et reklamebillede af en kvinde med symaskinekufferten i hånden. Billedet viser symaskinen som noget, du kan tage med dig.",
+      "sv": "1956 beställde Zündapp en reklambild av en kvinna med symaskinsväskan i handen. Bilden visar symaskinen som något du kan ta med dig.",
+      "en": "In 1956 Zündapp commissioned an advertising photo of a woman with the sewing machine case in her hand. It shows the sewing machine as something you can take with you.",
+      "de": "1956 gab Zündapp ein Werbefoto einer Frau mit dem Nähmaschinenkoffer in der Hand in Auftrag. Das Bild zeigt die Nähmaschine als etwas, das man mitnehmen kann."
      },
      "kilder": [
       "dtm-zuendapp-foto-1956"
@@ -407,11 +407,11 @@
       "de": "Nähen für Geld"
      },
      "tekst": {
-      "no": "Britiske annonser snakket gjerne om fine stuer. Men midt på 1870-tallet gikk minst halvparten av maskinene til hjemmene til fattigere familier, som sydde for å tjene penger.",
-      "da": "Britiske annoncer talte gerne om fine stuer. Men midt i 1870'erne gik mindst halvdelen af maskinerne til hjemmene til fattigere familier, der syede for at tjene penge.",
-      "sv": "Brittiska annonser talade gärna om fina salonger. Men i mitten av 1870-talet gick minst hälften av hemmens maskiner till fattigare familjer, som sydde för att tjäna pengar.",
-      "en": "British advertisements liked to talk about elegant rooms. But by the mid-1870s at least half of the machines sold to homes went to poorer families, who sewed to earn money.",
-      "de": "Britische Anzeigen sprachen gern von feinen Salons. Doch Mitte der 1870er Jahre ging mindestens die Hälfte der Maschinen für Haushalte an ärmere Familien, die nähten, um Geld zu verdienen."
+      "no": "Britiske annonser snakket gjerne om fine stuer. Men midt på 1870-tallet gikk minst halvparten av symaskinene til hjemmene til fattigere familier, som sydde for å tjene penger.",
+      "da": "Britiske annoncer talte gerne om fine stuer. Men midt i 1870'erne gik mindst halvdelen af symaskinerne til hjemmene til fattigere familier, der syede for at tjene penge.",
+      "sv": "Brittiska annonser talade gärna om fina salonger. Men i mitten av 1870-talet gick minst hälften av hemmens symaskiner till fattigare familjer, som sydde för att tjäna pengar.",
+      "en": "British advertisements liked to talk about elegant rooms. But by the mid-1870s at least half of the sewing machines sold to homes went to poorer families, who sewed to earn money.",
+      "de": "Britische Anzeigen sprachen gern von feinen Salons. Doch Mitte der 1870er Jahre ging mindestens die Hälfte der Nähmaschinen für Haushalte an ärmere Familien, die nähten, um Geld zu verdienen."
      },
      "kilder": [
       "yen-viktoriansk-2014"

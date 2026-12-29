@@ -58,7 +58,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Oppgir at Ramón Casas Robert konstruerte maskinen, at Tavaro begynte produksjonen rundt 1940, og at den har spole som legges ned ovenfra og horisontal roterende griper."
+    hva_kilden_skrev: "Oppgir at Ramón Casas Robert konstruerte symaskinen, at Tavaro begynte produksjonen rundt 1940, og at den har spole som legges ned ovenfra og horisontal roterende griper."
   - nr: 456
     id: "ismacs-elna-lotus"
     tittel: "Elna Lotus"
@@ -96,12 +96,12 @@ sources:
 
 # Elna Lotus
 
-Liten, firkantet maskin med klaffer som lukker seg rundt den.
+Liten, firkantet symaskin med klaffer som lukker seg rundt den.
 
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -113,7 +113,7 @@ Lotus ble laget fra 1968 til 1980 i utgavene EC, ZZ, SP og TSP. Formen knyttes t
 
 ## Dette er spesielt
 
-Klaffene beskytter maskinen når de er lukket. De første er av metall. Fra 1977 er de av gjennomsiktig plast og kan tas av. (456)
+Klaffene beskytter symaskinen når de er lukket. De første er av metall. Fra 1977 er de av gjennomsiktig plast og kan tas av. (456)
 
 Tilbehøret ligger under topplokket. (456)
 
@@ -121,9 +121,9 @@ Forbrukerrådet testet to nye Lotus i 1970, sammen med elleve andre modeller. Lo
 
 Den var lettest av alle i testen, 5,7 kg. Den fikk beste karakter for skifte av spole og for å komme til når den skal smøres. (3410)
 
-Nålen hadde minst kraft av maskinene med målt verdi, 1,3 til 1,8 kp. Tykt ulsterstoff ble for mye for den. (3410)
+Nålen hadde minst kraft av symaskinene med målt verdi, 1,3 til 1,8 kp. Tykt ulsterstoff ble for mye for den. (3410)
 
-Pass på overtråden når du lukker lokket på toppen. Testen fant at den lett kan komme i klem. Dette er en test fra 1970 av nye maskiner, to av hver modell. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3410)
+Pass på overtråden når du lukker lokket på toppen. Testen fant at den lett kan komme i klem. Dette er en test fra 1970 av nye symaskiner, to av hver modell. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3410)
 
 
 ## Opplysninger
@@ -143,4 +143,4 @@ Pass på overtråden når du lukker lokket på toppen. Testen fant at den lett k
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

@@ -7,18 +7,18 @@
   "de": "Nähtipps und Übungen"
  },
  "ingress": {
-  "no": "Tips fra gamle symaskinmanualer og lærebøker, skrevet med egne ord. Har du en ny gammel maskin, kan du begynne med øvelsene.",
-  "da": "Tips fra gamle symaskinmanualer og lærebøger, skrevet med egne ord. Har du fået en gammel maskine, kan du begynde med øvelserne.",
-  "sv": "Tips från gamla symaskinsmanualer och läroböcker, skrivna med egna ord. Har du fått en gammal maskin kan du börja med övningarna.",
-  "en": "Tips from old sewing machine manuals and textbooks, in our own words. If an old machine is new to you, start with the exercises.",
-  "de": "Tipps aus alten Nähmaschinenanleitungen und Lehrbüchern, in eigenen Worten. Ist eine alte Maschine neu für dich, beginne mit den Übungen."
+  "no": "Tips fra gamle symaskinmanualer og lærebøker, skrevet med egne ord. Har du en ny gammel symaskin, kan du begynne med øvelsene.",
+  "da": "Tips fra gamle symaskinmanualer og lærebøger, skrevet med egne ord. Har du fået en gammel symaskine, kan du begynde med øvelserne.",
+  "sv": "Tips från gamla symaskinsmanualer och läroböcker, skrivna med egna ord. Har du fått en gammal symaskin kan du börja med övningarna.",
+  "en": "Tips from old sewing machine manuals and textbooks, paraphrased. If an old sewing machine is new to you, start with the exercises.",
+  "de": "Tipps aus alten Nähmaschinenanleitungen und Lehrbüchern, in eigenen Worten. Ist eine alte Nähmaschine neu für dich, beginne mit den Übungen."
  },
  "trygghet": {
-  "no": "Sy bare på en maskin som er kontrollert og trygg å bruke. Hold fingrene unna nålen, og slå av maskinen før du bytter nål eller fot.",
-  "da": "Sy kun på en maskine, der er kontrolleret og sikker at bruge. Hold fingrene væk fra nålen, og sluk maskinen, før du skifter nål eller fod.",
-  "sv": "Sy bara på en maskin som är kontrollerad och säker att använda. Håll fingrarna borta från nålen och stäng av maskinen innan du byter nål eller fot.",
-  "en": "Only sew on a machine that has been checked and is safe to use. Keep your fingers away from the needle, and switch off before changing the needle or foot.",
-  "de": "Nähe nur mit einer Maschine, die geprüft und sicher ist. Halte die Finger von der Nadel fern und schalte die Maschine aus, bevor du Nadel oder Fuß wechselst."
+  "no": "Sy bare på en symaskin som er kontrollert og trygg å bruke. Hold fingrene unna nålen, og slå av symaskinen før du bytter nål eller fot.",
+  "da": "Sy kun på en symaskine, der er kontrolleret og sikker at bruge. Hold fingrene væk fra nålen, og sluk symaskinen, før du skifter nål eller fod.",
+  "sv": "Sy bara på en symaskin som är kontrollerad och säker att använda. Håll fingrarna borta från nålen och stäng av symaskinen innan du byter nål eller fot.",
+  "en": "Only sew on a sewing machine that has been checked and is safe to use. Keep your fingers away from the needle, and switch off before changing the needle or foot.",
+  "de": "Nähe nur mit einer Nähmaschine, die geprüft und sicher ist. Halte die Finger von der Nadel fern und schalte die Nähmaschine aus, bevor du Nadel oder Fuß wechselst."
  },
  "deler": [
   {
@@ -53,11 +53,11 @@
     },
     {
      "tittel": {
-      "no": "La maskinen flytte stoffet",
-      "da": "Lad maskinen flytte stoffet",
-      "sv": "Låt maskinen mata fram tyget",
-      "en": "Let the machine move the fabric",
-      "de": "Die Maschine den Stoff bewegen lassen"
+      "no": "La symaskinen flytte stoffet",
+      "da": "Lad symaskinen flytte stoffet",
+      "sv": "Låt symaskinen mata fram tyget",
+      "en": "Let the sewing machine move the fabric",
+      "de": "Die Nähmaschine den Stoff bewegen lassen"
      },
      "tekst": {
       "no": "Styr stoffet med hendene, men ikke dra i det. Hvis du drar, kan nålen bli bøyd eller brekke.",
@@ -264,11 +264,11 @@
       "de": "Riss im Wollstoff"
      },
      "tekst": {
-      "no": "Legg et stykke tynt, fast stoff under riften. Legg trådene til rette, og sy over med tråd som ligner stoffet. Bruk zigzag med flere små sting hvis maskinen har det.",
-      "da": "Læg et stykke tyndt, fast stof under flængen. Læg trådene på plads, og sy over med tråd, der ligner stoffet. Brug zigzag med flere små sting, hvis maskinen har det.",
-      "sv": "Lägg en bit tunt, fast tyg under revan. Lägg trådarna till rätta och sy över med tråd som liknar tyget. Använd sicksack med flera små stygn om maskinen har det.",
-      "en": "Put a piece of thin, firm fabric under the tear. Lay the threads straight and sew over it with thread that matches. Use a multi-step zigzag if your machine has one.",
-      "de": "Lege ein Stück dünnen, festen Stoff unter den Riss. Ordne die Fäden und nähe mit passendem Garn darüber. Nimm den Mehrfach-Zickzackstich, wenn die Maschine ihn hat."
+      "no": "Legg et stykke tynt, fast stoff under riften. Legg trådene til rette, og sy over med tråd som ligner stoffet. Bruk zigzag med flere små sting hvis symaskinen har det.",
+      "da": "Læg et stykke tyndt, fast stof under flængen. Læg trådene på plads, og sy over med tråd, der ligner stoffet. Brug zigzag med flere små sting, hvis symaskinen har det.",
+      "sv": "Lägg en bit tunt, fast tyg under revan. Lägg trådarna till rätta och sy över med tråd som liknar tyget. Använd sicksack med flera små stygn om symaskinen har det.",
+      "en": "Put a piece of thin, firm fabric under the tear. Lay the threads straight and sew over it with thread that matches. Use a multi-step zigzag if your sewing machine has one.",
+      "de": "Lege ein Stück dünnen, festen Stoff unter den Riss. Ordne die Fäden und nähe mit passendem Garn darüber. Nimm den Mehrfach-Zickzackstich, wenn die Nähmaschine ihn hat."
      },
      "kilder": [
       "husqvarna-21e-manual-no"
@@ -504,11 +504,11 @@
  ],
  "ovelser": {
   "tittel": {
-   "no": "Øvelser: lær å bruke maskinen",
-   "da": "Øvelser: lær at bruge maskinen",
-   "sv": "Övningar: lär dig använda maskinen",
-   "en": "Exercises: learn to use the machine",
-   "de": "Übungen: die Maschine kennenlernen"
+   "no": "Øvelser: lær å bruke symaskinen",
+   "da": "Øvelser: lær at bruge symaskinen",
+   "sv": "Övningar: lär dig använda symaskinen",
+   "en": "Exercises: learn to use the sewing machine",
+   "de": "Übungen: die Nähmaschine kennenlernen"
   },
   "liste": [
    {
@@ -571,11 +571,11 @@
      "de": "Anfahren und Anhalten mit Motor"
     },
     "trenger": {
-     "no": "En maskin med fotpedal eller knestyring. Ingen tråd.",
-     "da": "En maskine med fodpedal eller knæstyring. Ingen tråd.",
-     "sv": "En maskin med fotpedal eller knäreglage. Ingen tråd.",
-     "en": "A machine with a foot pedal or knee lever. No thread.",
-     "de": "Eine Maschine mit Fußpedal oder Kniehebel. Kein Faden."
+     "no": "En symaskin med fotpedal eller knestyring. Ingen tråd.",
+     "da": "En symaskine med fodpedal eller knæstyring. Ingen tråd.",
+     "sv": "En symaskin med fotpedal eller knäreglage. Ingen tråd.",
+     "en": "A sewing machine with a foot pedal or knee lever. No thread.",
+     "de": "Eine Nähmaschine mit Fußpedal oder Kniehebel. Kein Faden."
     },
     "steg": [
      {
@@ -835,10 +835,10 @@
      "de": "Den Zickzackstich kennenlernen"
     },
     "trenger": {
-     "no": "En maskin med zigzagsøm og fast, vevd bomull.",
-     "da": "En maskine med zigzagsøm og fast, vævet bomuld.",
-     "sv": "En maskin med sicksacksöm och fast, vävd bomull.",
-     "en": "A zigzag machine and firm woven cotton.",
+     "no": "En symaskin med zigzagsøm og fast, vevd bomull.",
+     "da": "En symaskine med zigzagsøm og fast, vævet bomuld.",
+     "sv": "En symaskin med sicksacksöm och fast, vävd bomull.",
+     "en": "A zigzag sewing machine and firm woven cotton.",
      "de": "Eine Zickzackmaschine und fester Baumwollstoff."
     },
     "steg": [
@@ -1007,18 +1007,18 @@
    {
     "id": "les-hoyt",
     "tittel": {
-     "no": "Lær maskinen to og to",
-     "da": "Lær maskinen to og to",
-     "sv": "Lär maskinen två och två",
-     "en": "Learn the machine in pairs",
-     "de": "Die Maschine zu zweit lernen"
+     "no": "Lær symaskinen to og to",
+     "da": "Lær symaskinen to og to",
+     "sv": "Lär symaskinen två och två",
+     "en": "Learn the sewing machine in pairs",
+     "de": "Die Nähmaschine zu zweit lernen"
     },
     "trenger": {
-     "no": "Bruksanvisningen til maskinen, og en venn.",
-     "da": "Brugsanvisningen til maskinen og en ven.",
-     "sv": "Maskinens bruksanvisning och en vän.",
-     "en": "The machine's manual and a friend.",
-     "de": "Die Anleitung der Maschine und eine zweite Person."
+     "no": "Bruksanvisningen til symaskinen, og en venn.",
+     "da": "Brugsanvisningen til symaskinen og en ven.",
+     "sv": "Symaskinens bruksanvisning och en vän.",
+     "en": "The sewing machine's manual and a friend.",
+     "de": "Die Anleitung der Nähmaschine und eine zweite Person."
     },
     "steg": [
      {
@@ -1029,11 +1029,11 @@
       "de": "Eine Person liest einen kurzen Abschnitt langsam vor."
      },
      {
-      "no": "Den andre gjør det på maskinen.",
-      "da": "Den anden gør det på maskinen.",
-      "sv": "Den andra gör det på maskinen.",
-      "en": "The other does it on the machine.",
-      "de": "Die andere führt es an der Maschine aus."
+      "no": "Den andre gjør det på symaskinen.",
+      "da": "Den anden gør det på symaskinen.",
+      "sv": "Den andra gör det på symaskinen.",
+      "en": "The other does it on the sewing machine.",
+      "de": "Die andere führt es an der Nähmaschine aus."
      },
      {
       "no": "Bytt plass, og ta samme avsnitt en gang til.",

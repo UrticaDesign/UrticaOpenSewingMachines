@@ -34,7 +34,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
-    hva_kilden_skrev: "Samme maskin ble også solgt som Privileg 5006. Friarm, fotpedal, elastiske sting og flat side på nålen vendt bort fra deg."
+    hva_kilden_skrev: "Samme symaskin ble også solgt som Privileg 5006. Friarm, fotpedal, elastiske sting og flat side på nålen vendt bort fra deg."
   - nr: 549
     id: "toyota-historie-aichi"
     tittel: "Toyotas historie, symaskinene hos Aichi Kogyo"
@@ -45,7 +45,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Etter krigen gikk flyfabrikken Tokai Hikoki over til fredelig produksjon og ble Aichi Kogyo. Den første Toyota-symaskinen var HA-1."
+    hva_kilden_skrev: "Etter andre verdenskrig gikk flyfabrikken Tokai Hikoki over til fredelig produksjon og ble Aichi Kogyo. Den første Toyota-symaskinen var HA-1."
 ---
 
 # Toyota 2260 og 2640
@@ -55,21 +55,21 @@ Friarmsmaskin med elastiske sting, også solgt som Privileg 5006.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Toyotas symaskiner har sin bakgrunn i en flyfabrikk. Etter krigen gikk fabrikken over til fredelige varer, og den første symaskinen het HA-1. (549)
+Toyotas symaskiner har sin bakgrunn i en flyfabrikk. Etter andre verdenskrig gikk fabrikken over til fredelige varer, og den første symaskinen het HA-1. (549)
 
-I Tyskland ble den samme maskinen solgt som Privileg 5006. (178)
+I Tyskland ble den samme symaskinen solgt som Privileg 5006. (178)
 
 
 ## Dette er spesielt
 
-Maskinen har tre lengder rettsøm, fire slags zigzagsøm og flere elastiske sting på én velger. (178)
+Symaskinen har tre lengder rettsøm, fire slags zigzagsøm og flere elastiske sting på én velger. (178)
 
 
 ## Opplysninger
@@ -87,4 +87,4 @@ Maskinen har tre lengder rettsøm, fire slags zigzagsøm og flere elastiske stin
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

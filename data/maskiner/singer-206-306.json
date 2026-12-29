@@ -112,11 +112,11 @@
     },
     "spole": {
       "tekst": {
-        "no": "Stor spole (20U) i spolekapsel. Maskinen må vippes bakover for å bytte den.",
-        "da": "Stor spole (20U) i spolekapsel. Maskinen skal vippes bagover for at skifte den.",
-        "sv": "Stor spole (20U) i spolkapsel. Maskinen måste fällas bakåt för att byta den.",
-        "en": "Large bobbin (20U) in a bobbin case. The machine must be tipped back to change it.",
-        "de": "Große Spule (20U) in einer Spulenkapsel. Zum Wechseln muss die Maschine nach hinten gekippt werden."
+        "no": "Stor spole (20U) i spolekapsel. Symaskinen må vippes bakover for å bytte den.",
+        "da": "Stor spole (20U) i spolekapsel. Symaskinen skal vippes bagover for at skifte den.",
+        "sv": "Stor spole (20U) i spolkapsel. Symaskinen måste fällas bakåt för att byta den.",
+        "en": "Large bobbin (20U) in a bobbin case. The sewing machine must be tipped back to change it.",
+        "de": "Große Spule (20U) in einer Spulenkapsel. Zum Wechseln muss die Nähmaschine nach hinten gekippt werden."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -126,11 +126,11 @@
     },
     "naal": {
       "tekst": {
-        "no": "206x13. Bruk aldri 15x1, det kan skade maskinen.",
-        "da": "206x13. Brug aldrig 15x1, det kan skade maskinen.",
-        "sv": "206x13. Använd aldrig 15x1, det kan skada maskinen.",
-        "en": "206x13. Never use 15x1, it can damage the machine.",
-        "de": "206x13. Nie 15x1 verwenden, das kann die Maschine beschädigen."
+        "no": "206x13. Bruk aldri 15x1, det kan skade symaskinen.",
+        "da": "206x13. Brug aldrig 15x1, det kan skade symaskinen.",
+        "sv": "206x13. Använd aldrig 15x1, det kan skada symaskinen.",
+        "en": "206x13. Never use 15x1, it can damage the sewing machine.",
+        "de": "206x13. Nie 15x1 verwenden, das kann die Nähmaschine beschädigen."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -175,11 +175,11 @@
     "historie": [
       {
         "tekst": {
-          "no": "206 kom i 1936 og omtales som Singers første husholdningsmaskin med zigzagsøm. 306 overtok i 1954, med samme mekanikk i en kropp av aluminium.",
-          "da": "206 kom i 1936 og omtales som Singers første husholdningsmaskine med zigzagsøm. 306 tog over i 1954 med samme mekanik i en krop af aluminium.",
-          "sv": "206 kom 1936 och beskrivs som Singers första hushållsmaskin med sicksacksöm. 306 tog över 1954, med samma mekanik i en kropp av aluminium.",
-          "en": "The 206 arrived in 1936 and is described as Singer's first household machine with zigzag. The 306 took over in 1954, with the same mechanism in an aluminium body.",
-          "de": "Die 206 kam 1936 und gilt als Singers erste Haushaltsmaschine mit Zickzack. Die 306 folgte 1954 mit derselben Mechanik in einem Aluminiumgehäuse."
+          "no": "206 kom i 1936 og omtales som Singers første husholdningssymaskin med zigzagsøm. 306 overtok i 1954, med samme mekanikk i en kropp av aluminium.",
+          "da": "206 kom i 1936 og omtales som Singers første husholdningssymaskine med zigzagsøm. 306 tog over i 1954 med samme mekanik i en krop af aluminium.",
+          "sv": "206 kom 1936 och beskrivs som Singers första hushållssymaskin med sicksacksöm. 306 tog över 1954, med samma mekanik i en kropp av aluminium.",
+          "en": "The 206 arrived in 1936 and is described as Singer's first household sewing machine with zigzag. The 306 took over in 1954, with the same mechanism in an aluminium body.",
+          "de": "Die 206 kam 1936 und gilt als Singers erste Haushaltsnähmaschine mit Zickzack. Die 306 folgte 1954 mit derselben Mechanik in einem Aluminiumgehäuse."
         },
         "kilder": [
           "ssi-206",
@@ -190,11 +190,11 @@
     "spesielt": [
       {
         "tekst": {
-          "no": "Nålen heter 206x13 og har kortere spiss enn vanlige nåler. En vanlig nål kan gi alvorlig skade på maskinen.",
-          "da": "Nålen hedder 206x13 og har kortere spids end almindelige nåle. En almindelig nål kan give alvorlig skade på maskinen.",
-          "sv": "Nålen heter 206x13 och har kortare spets än vanliga nålar. En vanlig nål kan ge allvarliga skador på maskinen.",
-          "en": "The needle is called 206x13 and has a shorter point than ordinary needles. An ordinary needle can seriously damage the machine.",
-          "de": "Die Nadel heißt 206x13 und hat eine kürzere Spitze als übliche Nadeln. Eine normale Nadel kann die Maschine schwer beschädigen."
+          "no": "Nålen heter 206x13 og har kortere spiss enn vanlige nåler. En vanlig nål kan gi alvorlig skade på symaskinen.",
+          "da": "Nålen hedder 206x13 og har kortere spids end almindelige nåle. En almindelig nål kan give alvorlig skade på symaskinen.",
+          "sv": "Nålen heter 206x13 och har kortare spets än vanliga nålar. En vanlig nål kan ge allvarliga skador på symaskinen.",
+          "en": "The needle is called 206x13 and has a shorter point than ordinary needles. An ordinary needle can seriously damage the sewing machine.",
+          "de": "Die Nadel heißt 206x13 und hat eine kürzere Spitze als übliche Nadeln. Eine normale Nadel kann die Nähmaschine schwer beschädigen."
         },
         "kilder": [
           "ssi-306"

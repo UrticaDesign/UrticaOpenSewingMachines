@@ -7,11 +7,11 @@
   "de": "Die Nähmaschine in der Schule"
  },
  "ingress": {
-  "no": "Hvem fikk lære å sy på maskin, og når kom maskinen inn i klasserommet? Det var ulikt fra land til land. Her er det vi har funnet så langt.",
-  "da": "Hvem fik lov at lære at sy på maskine, og hvornår kom maskinen ind i klasseværelset? Det var forskelligt fra land til land. Her er det, vi har fundet indtil nu.",
-  "sv": "Vem fick lära sig att sy på maskin, och när kom maskinen in i klassrummet? Det skilde sig från land till land. Här är det vi har hittat hittills.",
-  "en": "Who was taught to sew on a machine, and when did the machine enter the classroom? It differed from country to country. This is what we have found so far.",
-  "de": "Wer durfte das Nähen mit der Maschine lernen, und wann kam sie ins Klassenzimmer? Das war von Land zu Land verschieden. Hier steht, was wir bisher gefunden haben."
+  "no": "Hvem fikk lære å sy på symaskin, og når kom symaskinen inn i klasserommet? Det var ulikt fra land til land. Her er det som er funnet så langt.",
+  "da": "Hvem fik lov at lære at sy på symaskine, og hvornår kom symaskinen ind i klasseværelset? Det var forskelligt fra land til land. Her er det, der er fundet indtil nu.",
+  "sv": "Vem fick lära sig att sy på symaskin, och när kom symaskinen in i klassrummet? Det skilde sig från land till land. Här är det som har hittats hittills.",
+  "en": "Who was taught to sew on a sewing machine, and when did the sewing machine enter the classroom? It differed from country to country. This is what has been found so far.",
+  "de": "Wer durfte das Nähen mit der Nähmaschine lernen, und wann kam sie ins Klassenzimmer? Das war von Land zu Land verschieden. Hier steht, was bisher gefunden wurde."
  },
  "deler": [
   {
@@ -89,11 +89,11 @@
   {
    "id": "klasserommet",
    "tittel": {
-    "no": "Maskinen kommer inn i klasserommet",
-    "da": "Maskinen kommer ind i klasseværelset",
-    "sv": "Maskinen kommer in i klassrummet",
-    "en": "The machine enters the classroom",
-    "de": "Die Maschine kommt ins Klassenzimmer"
+    "no": "Symaskinen kommer inn i klasserommet",
+    "da": "Symaskinen kommer ind i klasseværelset",
+    "sv": "Symaskinen kommer in i klassrummet",
+    "en": "The sewing machine enters the classroom",
+    "de": "Die Nähmaschine kommt ins Klassenzimmer"
    },
    "avsnitt": [
     {
@@ -218,11 +218,11 @@
       "de": "Eine Berufsschule für Mädchen in New York"
      },
      "tekst": {
-      "no": "En yrkesskole i New York lærte jenter å sy på maskiner drevet med strøm og med fot. I 1903 tjente de som kom rett fra skolen, 3 til 6 dollar i uken som maskinsyersker.",
-      "da": "En fagskole i New York lærte piger at sy på maskiner drevet med strøm og med fod. I 1903 tjente de, der kom direkte fra skolen, 3 til 6 dollar om ugen som maskinsyersker.",
-      "sv": "En yrkesskola i New York lärde flickor att sy på maskiner som drevs med ström och med fot. År 1903 tjänade de som kom direkt från skolan 3 till 6 dollar i veckan som maskinsömmerskor.",
-      "en": "A trade school in New York taught girls to sew on power-driven and foot-driven machines. In 1903, those who came straight from the school earned 3 to 6 dollars a week as machine operators.",
-      "de": "Eine Berufsschule in New York brachte Mädchen das Nähen auf Maschinen mit Strom- und mit Fußantrieb bei. 1903 verdienten die Absolventinnen anfangs 3 bis 6 Dollar pro Woche als Maschinennäherinnen."
+      "no": "En yrkesskole i New York lærte jenter å sy på symaskiner drevet med strøm og med fot. I 1903 tjente de som kom rett fra skolen, 3 til 6 dollar i uken som maskinsyersker.",
+      "da": "En fagskole i New York lærte piger at sy på symaskiner drevet med strøm og med fod. I 1903 tjente de, der kom direkte fra skolen, 3 til 6 dollar om ugen som maskinsyersker.",
+      "sv": "En yrkesskola i New York lärde flickor att sy på symaskiner som drevs med ström och med fot. År 1903 tjänade de som kom direkt från skolan 3 till 6 dollar i veckan som maskinsömmerskor.",
+      "en": "A trade school in New York taught girls to sew on power-driven and foot-driven sewing machines. In 1903, those who came straight from the school earned 3 to 6 dollars a week as sewing machine operators.",
+      "de": "Eine Berufsschule in New York brachte Mädchen das Nähen auf Nähmaschinen mit Strom- und mit Fußantrieb bei. 1903 verdienten die Absolventinnen anfangs 3 bis 6 Dollar pro Woche als Maschinennäherinnen."
      },
      "kilder": [
       "gutenberg-making-of-a-trade-school-1910"
@@ -231,18 +231,18 @@
     {
      "id": "tokyo",
      "tittel": {
-      "no": "Fire elever om hver maskin",
-      "da": "Fire elever om hver maskine",
-      "sv": "Fyra elever per maskin",
-      "en": "Four pupils to a machine",
-      "de": "Vier Schülerinnen an einer Maschine"
+      "no": "Fire elever om hver symaskin",
+      "da": "Fire elever om hver symaskine",
+      "sv": "Fyra elever per symaskin",
+      "en": "Four pupils to a sewing machine",
+      "de": "Vier Schülerinnen an einer Nähmaschine"
      },
      "tekst": {
-      "no": "Singer drev en skole for maskinsøm i Tokyo. I 1907 hadde den 269 elever, og fire delte hver maskin.",
-      "da": "Singer drev en skole for maskinsyning i Tokyo. I 1907 havde den 269 elever, og fire delte hver maskine.",
-      "sv": "Singer drev en skola för maskinsömnad i Tokyo. År 1907 hade den 269 elever, och fyra delade på varje maskin.",
-      "en": "Singer ran a school of machine sewing in Tokyo. In 1907 it had 269 pupils, and four shared each machine.",
-      "de": "Singer betrieb in Tokio eine Schule für Maschinennähen. 1907 hatte sie 269 Lernende, und vier teilten sich eine Maschine."
+      "no": "Singer drev en skole for maskinsøm i Tokyo. I 1907 hadde den 269 elever, og fire delte hver symaskin.",
+      "da": "Singer drev en skole for maskinsyning i Tokyo. I 1907 havde den 269 elever, og fire delte hver symaskine.",
+      "sv": "Singer drev en skola för maskinsömnad i Tokyo. År 1907 hade den 269 elever, och fyra delade på varje symaskin.",
+      "en": "Singer ran a school of machine sewing in Tokyo. In 1907 it had 269 pupils, and four shared each sewing machine.",
+      "de": "Singer betrieb in Tokio eine Schule für Maschinennähen. 1907 hatte sie 269 Lernende, und vier teilten sich eine Nähmaschine."
      },
      "kilder": [
       "ikeda-singer-skole-2015"

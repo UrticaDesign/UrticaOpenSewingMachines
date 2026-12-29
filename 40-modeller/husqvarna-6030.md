@@ -43,21 +43,21 @@ Var med i en norsk forbrukertest i 1972.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Husqvarna 6030 ble solgt som ny i 1972. Det norske Forbrukerrådet testet den sammen med andre maskiner, fem i alt. Den ble laget i Sverige og kostet 2590 kroner i Norge. (2460)
+Husqvarna 6030 ble solgt som ny i 1972. Det norske Forbrukerrådet testet den sammen med andre symaskiner, fem i alt. Den ble laget i Sverige og kostet 2590 kroner i Norge. (2460)
 
 
 ## Dette er spesielt
 
 Testen talte 17 mønstersømmer, 5 av dem nyttesømmer. Den veide 11,3 kg med bord. (2460)
 
-Bladet syntes at den var den mest oversiktlige å betjene i testen. Dette er en test fra 1972 av nye maskiner, to av hvert merke. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (2460)
+Bladet syntes at den var den mest oversiktlige å betjene i testen. Dette er en test fra 1972 av nye symaskiner, to av hvert merke. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (2460)
 
 
 ## Opplysninger
@@ -65,13 +65,13 @@ Bladet syntes at den var den mest oversiktlige å betjene i testen. Dette er en 
 - **Produsert:** I salg som ny i 1972. Byggeårene er ikke bekreftet. (2460)
 - **Laget i:** Sverige (2460)
 - **Sting:** Rettsøm, zigzagsøm og mønstersømmer (2460)
-- **Drivverk:** Elektrisk maskin. Motortypen er ikke bekreftet. (mangler kilde)
+- **Drivverk:** Elektrisk symaskin. Motortypen er ikke bekreftet. (mangler kilde)
 - **Arm:** Ikke bekreftet om den har friarm (mangler kilde)
 - **Slik vender nålen:** Hvilken vei nålen skal vende, er ikke bekreftet (mangler kilde)
-- **Spenning:** Voltallet står på maskinens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
+- **Spenning:** Voltallet står på symaskinens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
 - **Nål:** Nålesystemet er ikke bekreftet (mangler kilde)
 - **Spole:** Spolen er ikke bekreftet (mangler kilde)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

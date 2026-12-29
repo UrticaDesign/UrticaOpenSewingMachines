@@ -33,7 +33,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Maskin datert til 1932, merket «Family C.S» og «Guide Bridge Factory Manchester». William Jones åpnet fabrikken i Guide Bridge i 1869. Brother overtok symaskinene i 1960-årene."
+    hva_kilden_skrev: "Symaskin datert til 1932, merket «Family C.S» og «Guide Bridge Factory Manchester». William Jones åpnet fabrikken i Guide Bridge i 1869. Brother overtok symaskinene i 1960-årene."
   - nr: 526
     id: "fiddlebase-jones-cs"
     tittel: "Jones Family CS, del 1"
@@ -65,14 +65,14 @@ Engelsk symaskin med svingskyttel, ofte med håndsveiv.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Family CS var den første maskinen med svingskyttel fra firmaet Jones. Den kom i 1893 og ble laget på fabrikken i Guide Bridge ved Manchester. (526, 451)
+Family CS var den første symaskinen med svingskyttel fra firmaet Jones. Den kom i 1893 og ble laget på fabrikken i Guide Bridge ved Manchester. (526, 451)
 
 
 ## Dette er spesielt
@@ -94,4 +94,4 @@ Fra 1901 til 1925 het en utgave «Queen Alexandra», etter den britiske dronning
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

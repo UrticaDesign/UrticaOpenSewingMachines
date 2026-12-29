@@ -7,11 +7,11 @@
   "de": "So funktioniert die Nähmaschine"
  },
  "ingress": {
-  "no": "En symaskin syr med to tråder. Den ene kommer ovenfra gjennom nålen, den andre ligger på en spole under stoffet. Maskinen låser dem sammen, sting for sting.",
-  "da": "En symaskine syr med to tråde. Den ene kommer ovenfra gennem nålen, den anden ligger på en spole under stoffet. Maskinen låser dem sammen, sting for sting.",
-  "sv": "En symaskin syr med två trådar. Den ena kommer uppifrån genom nålen, den andra ligger på en spole under tyget. Maskinen låser ihop dem, stygn för stygn.",
-  "en": "A sewing machine sews with two threads. One comes from above through the needle, the other sits on a bobbin under the fabric. The machine locks them together, stitch by stitch.",
-  "de": "Eine Nähmaschine näht mit zwei Fäden. Der eine kommt von oben durch die Nadel, der andere liegt auf einer Spule unter dem Stoff. Die Maschine verschlingt sie, Stich für Stich."
+  "no": "En symaskin syr med to tråder. Den ene kommer ovenfra gjennom nålen, den andre ligger på en spole under stoffet. Symaskinen låser dem sammen, sting for sting.",
+  "da": "En symaskine syr med to tråde. Den ene kommer ovenfra gennem nålen, den anden ligger på en spole under stoffet. Symaskinen låser dem sammen, sting for sting.",
+  "sv": "En symaskin syr med två trådar. Den ena kommer uppifrån genom nålen, den andra ligger på en spole under tyget. Symaskinen låser ihop dem, stygn för stygn.",
+  "en": "A sewing machine sews with two threads. One comes from above through the needle, the other sits on a bobbin under the fabric. The sewing machine locks them together, stitch by stitch.",
+  "de": "Eine Nähmaschine näht mit zwei Fäden. Der eine kommt von oben durch die Nadel, der andere liegt auf einer Spule unter dem Stoff. Die Nähmaschine verschlingt sie, Stich für Stich."
  },
  "steg": [
   {
@@ -173,11 +173,11 @@
    "avsnitt": [
     {
      "tekst": {
-      "no": "Begge trådene bremses litt, så stinget blir fast. Overtråden går mellom små skiver på maskinen. Undertråden går under en fjær på spolehuset. Når de er i balanse, møtes trådene midt i stoffet, og sømmen er lik på begge sider.",
-      "da": "Begge tråde bremses lidt, så stinget bliver fast. Overtråden går mellem små skiver på maskinen. Undertråden går under en fjeder på spolekapslen. Når de er i balance, mødes trådene midt i stoffet, og sømmen er ens på begge sider.",
-      "sv": "Båda trådarna bromsas lite så att stygnet blir fast. Övertråden går mellan små skivor på maskinen. Undertråden går under en fjäder på spolkapseln. När de är i balans möts trådarna mitt i tyget och sömmen ser likadan ut på båda sidor.",
-      "en": "Both threads are held back slightly to make the stitch firm. The upper thread runs between small discs on the machine. The lower thread runs under a spring on the bobbin case. When they are balanced, the threads meet in the middle of the fabric and the seam looks the same on both sides.",
-      "de": "Beide Fäden werden leicht gebremst, damit der Stich fest wird. Der Oberfaden läuft zwischen kleinen Scheiben an der Maschine. Der Unterfaden läuft unter einer Feder an der Spulenkapsel. Sind sie im Gleichgewicht, treffen sich die Fäden in der Mitte des Stoffs, und die Naht sieht auf beiden Seiten gleich aus."
+      "no": "Begge trådene bremses litt, så stinget blir fast. Overtråden går mellom små skiver på symaskinen. Undertråden går under en fjær på spolehuset. Når de er i balanse, møtes trådene midt i stoffet, og sømmen er lik på begge sider.",
+      "da": "Begge tråde bremses lidt, så stinget bliver fast. Overtråden går mellem små skiver på symaskinen. Undertråden går under en fjeder på spolekapslen. Når de er i balance, mødes trådene midt i stoffet, og sømmen er ens på begge sider.",
+      "sv": "Båda trådarna bromsas lite så att stygnet blir fast. Övertråden går mellan små skivor på symaskinen. Undertråden går under en fjäder på spolkapseln. När de är i balans möts trådarna mitt i tyget och sömmen ser likadan ut på båda sidor.",
+      "en": "Both threads are held back slightly to make the stitch firm. The upper thread runs between small discs on the sewing machine. The lower thread runs under a spring on the bobbin case. When they are balanced, the threads meet in the middle of the fabric and the seam looks the same on both sides.",
+      "de": "Beide Fäden werden leicht gebremst, damit der Stich fest wird. Der Oberfaden läuft zwischen kleinen Scheiben an der Nähmaschine. Der Unterfaden läuft unter einer Feder an der Spulenkapsel. Sind sie im Gleichgewicht, treffen sich die Fäden in der Mitte des Stoffs, und die Naht sieht auf beiden Seiten gleich aus."
      },
      "kilder": [
       "pfaff-260-360-service",
@@ -223,11 +223,11 @@
     },
     {
      "tekst": {
-      "no": "Jo lenger transportøren skyver, desto lengre blir stinget. Det er dette du stiller inn med stinglengden. Mange maskiner kan også sy bakover, for å feste sømmen.",
-      "da": "Jo længere transportøren skubber, desto længere bliver stinget. Det er det, du indstiller med stinglængden. Mange maskiner kan også sy baglæns for at hæfte sømmen.",
-      "sv": "Ju längre mataren skjuter, desto längre blir stygnet. Det är det du ställer in med stygnlängden. Många maskiner kan också sy bakåt för att fästa sömmen.",
-      "en": "The further the feed dog pushes, the longer the stitch. This is what you set with the stitch length. Many machines can also sew backwards, to secure the seam.",
-      "de": "Je weiter der Transporteur schiebt, desto länger wird der Stich. Das stellst du mit der Stichlänge ein. Viele Maschinen können auch rückwärts nähen, um die Naht zu sichern."
+      "no": "Jo lenger transportøren skyver, desto lengre blir stinget. Det er dette du stiller inn med stinglengden. Mange symaskiner kan også sy bakover, for å feste sømmen.",
+      "da": "Jo længere transportøren skubber, desto længere bliver stinget. Det er det, du indstiller med stinglængden. Mange symaskiner kan også sy baglæns for at hæfte sømmen.",
+      "sv": "Ju längre mataren skjuter, desto längre blir stygnet. Det är det du ställer in med stygnlängden. Många symaskiner kan också sy bakåt för att fästa sömmen.",
+      "en": "The further the feed dog pushes, the longer the stitch. This is what you set with the stitch length. Many sewing machines can also sew backwards, to secure the seam.",
+      "de": "Je weiter der Transporteur schiebt, desto länger wird der Stich. Das stellst du mit der Stichlänge ein. Viele Nähmaschinen können auch rückwärts nähen, um die Naht zu sichern."
      },
      "kilder": [
       "pfaff-260-360-service",
@@ -249,11 +249,11 @@
    "avsnitt": [
     {
      "tekst": {
-      "no": "Alle fører den ene tråden gjennom løkken i den andre, men på ulike måter. De eldste maskinene hadde en skyttel formet som en liten båt. Senere kom runde skytler som svinger, og til slutt gripere som går helt rundt.",
-      "da": "Alle fører den ene tråd gennem løkken i den anden, men på forskellige måder. De ældste maskiner havde en skyttel formet som en lille båd. Senere kom runde skytler, der svinger, og til sidst gribere, der går helt rundt.",
-      "sv": "Alla för den ena tråden genom öglan i den andra, men på olika sätt. De äldsta maskinerna hade en skyttel formad som en liten båt. Senare kom runda skyttlar som svänger och till sist gripare som går hela varvet runt.",
-      "en": "They all pass one thread through the loop of the other, but in different ways. The earliest machines had a shuttle shaped like a small boat. Later came round shuttles that swing, and finally hooks that turn all the way round.",
-      "de": "Alle führen den einen Faden durch die Schlinge des anderen, aber auf verschiedene Weise. Die ältesten Maschinen hatten ein Schiffchen in Form eines kleinen Boots. Später kamen runde Schiffchen, die schwingen, und schließlich Greifer, die ganz umlaufen."
+      "no": "Alle fører den ene tråden gjennom løkken i den andre, men på ulike måter. De eldste symaskinene hadde en skyttel formet som en liten båt. Senere kom runde skytler som svinger, og til slutt gripere som går helt rundt.",
+      "da": "Alle fører den ene tråd gennem løkken i den anden, men på forskellige måder. De ældste symaskiner havde en skyttel formet som en lille båd. Senere kom runde skytler, der svinger, og til sidst gribere, der går helt rundt.",
+      "sv": "Alla för den ena tråden genom öglan i den andra, men på olika sätt. De äldsta symaskinerna hade en skyttel formad som en liten båt. Senare kom runda skyttlar som svänger och till sist gripare som går hela varvet runt.",
+      "en": "They all pass one thread through the loop of the other, but in different ways. The earliest sewing machines had a shuttle shaped like a small boat. Later came round shuttles that swing, and finally hooks that turn all the way round.",
+      "de": "Alle führen den einen Faden durch die Schlinge des anderen, aber auf verschiedene Weise. Die ältesten Nähmaschinen hatten ein Schiffchen in Form eines kleinen Boots. Später kamen runde Schiffchen, die schwingen, und schließlich Greifer, die ganz umlaufen."
      },
      "kilder": [
       "snl-symaskin",
@@ -363,10 +363,10 @@
    "avsnitt": [
     {
      "tekst": {
-      "no": "I rettsøm går nålen bare opp og ned. I zigzagsøm svinger den også fra side til side. Stingbredden bestemmer hvor langt. Automatiske maskiner kan styre svingen med en mønsterskive, og da blir det pyntesømmer.",
-      "da": "I ligesøm går nålen kun op og ned. I zigzagsøm svinger den også fra side til side. Stingbredden bestemmer hvor langt. Automatiske maskiner kan styre svinget med en mønsterskive, og så bliver det til pyntesømme.",
-      "sv": "I raksöm går nålen bara upp och ner. I sicksacksöm svänger den också från sida till sida. Stygnbredden bestämmer hur långt. Automatiska maskiner kan styra svängen med en mönsterskiva, och då blir det dekorsömmar.",
-      "en": "In a straight stitch the needle only moves up and down. In a zigzag it also swings from side to side. The stitch width decides how far. Automatic machines can control the swing with a pattern cam, which gives decorative stitches.",
+      "no": "I rettsøm går nålen bare opp og ned. I zigzagsøm svinger den også fra side til side. Stingbredden bestemmer hvor langt. Automatiske symaskiner kan styre svingen med en mønsterskive, og da blir det pyntesømmer.",
+      "da": "I ligesøm går nålen kun op og ned. I zigzagsøm svinger den også fra side til side. Stingbredden bestemmer hvor langt. Automatiske symaskiner kan styre svinget med en mønsterskive, og så bliver det til pyntesømme.",
+      "sv": "I raksöm går nålen bara upp och ner. I sicksacksöm svänger den också från sida till sida. Stygnbredden bestämmer hur långt. Automatiska symaskiner kan styra svängen med en mönsterskiva, och då blir det dekorsömmar.",
+      "en": "In a straight stitch the needle only moves up and down. In a zigzag it also swings from side to side. The stitch width decides how far. Automatic sewing machines can control the swing with a pattern cam, which gives decorative stitches.",
       "de": "Beim Geradstich geht die Nadel nur auf und ab. Beim Zickzack schwingt sie auch zur Seite. Die Stichbreite bestimmt, wie weit. Automatikmaschinen können die Bewegung mit einer Musterscheibe steuern, so entstehen Zierstiche."
      },
      "kilder": [
@@ -375,11 +375,11 @@
     },
     {
      "tekst": {
-      "no": "Noen maskiner syr kjedesting med bare én tråd. Da har de ingen spole. Willcox & Gibbs er et kjent eksempel.",
-      "da": "Nogle maskiner syr kædesting med kun én tråd. Så har de ingen spole. Willcox & Gibbs er et kendt eksempel.",
-      "sv": "En del maskiner syr kedjestygn med bara en tråd. Då har de ingen spole. Willcox & Gibbs är ett känt exempel.",
-      "en": "Some machines sew a chain stitch with a single thread and have no bobbin. Willcox & Gibbs is a well-known example.",
-      "de": "Manche Maschinen nähen Kettenstiche mit nur einem Faden. Sie haben keine Spule. Willcox & Gibbs ist ein bekanntes Beispiel."
+      "no": "Noen symaskiner syr kjedesting med bare én tråd. Da har de ingen spole. Willcox & Gibbs er et kjent eksempel.",
+      "da": "Nogle symaskiner syr kædesting med kun én tråd. Så har de ingen spole. Willcox & Gibbs er et kendt eksempel.",
+      "sv": "En del symaskiner syr kedjestygn med bara en tråd. Då har de ingen spole. Willcox & Gibbs är ett känt exempel.",
+      "en": "Some sewing machines sew a chain stitch with a single thread and have no bobbin. Willcox & Gibbs is a well-known example.",
+      "de": "Manche Nähmaschinen nähen Kettenstiche mit nur einem Faden. Sie haben keine Spule. Willcox & Gibbs ist ein bekanntes Beispiel."
      },
      "kilder": [
       "wikipedia-gibbs",
@@ -404,20 +404,20 @@
    "id": "drift",
    "figur": "drift",
    "tittel": {
-    "no": "Hva som driver maskinen",
-    "da": "Hvad der driver maskinen",
-    "sv": "Vad som driver maskinen",
-    "en": "What drives the machine",
-    "de": "Was die Maschine antreibt"
+    "no": "Hva som driver symaskinen",
+    "da": "Hvad der driver symaskinen",
+    "sv": "Vad som driver symaskinen",
+    "en": "What drives the sewing machine",
+    "de": "Was die Nähmaschine antreibt"
    },
    "avsnitt": [
     {
      "tekst": {
-      "no": "Noe må få håndhjulet til å gå rundt. På en tråkkemaskin driver føttene et stort hjul, og en reim fører kraften opp til maskinen. En håndsveiv sitter rett på maskinen. En motor gjør samme jobb. Inni er prinsippet det samme.",
-      "da": "Noget skal få håndhjulet til at dreje rundt. På en trædemaskine driver fødderne et stort hjul, og en rem fører kraften op til maskinen. Et håndsving sidder direkte på maskinen. En motor gør samme arbejde. Indeni er princippet det samme.",
-      "sv": "Något måste få handhjulet att gå runt. På en trampmaskin driver fötterna ett stort hjul, och en rem för kraften upp till maskinen. En handvev sitter direkt på maskinen. En motor gör samma jobb. Inuti är principen densamma.",
-      "en": "Something has to turn the handwheel. On a treadle machine the feet drive a large wheel, and a belt carries the power up to the machine. A hand crank sits on the machine itself. A motor does the same job. Inside, the principle is the same.",
-      "de": "Etwas muss das Handrad drehen. Bei einer Tretmaschine treiben die Füße ein großes Rad an, und ein Riemen bringt die Kraft nach oben zur Maschine. Eine Handkurbel sitzt direkt an der Maschine. Ein Motor macht dieselbe Arbeit. Im Inneren ist das Prinzip dasselbe."
+      "no": "Noe må få håndhjulet til å gå rundt. På en tråkkemaskin driver føttene et stort hjul, og en reim fører kraften opp til symaskinen. En håndsveiv sitter rett på symaskinen. En motor gjør samme jobb. Inni er prinsippet det samme.",
+      "da": "Noget skal få håndhjulet til at dreje rundt. På en trædemaskine driver fødderne et stort hjul, og en rem fører kraften op til symaskinen. Et håndsving sidder direkte på symaskinen. En motor gør samme arbejde. Indeni er princippet det samme.",
+      "sv": "Något måste få handhjulet att gå runt. På en trampmaskin driver fötterna ett stort hjul, och en rem för kraften upp till symaskinen. En handvev sitter direkt på symaskinen. En motor gör samma jobb. Inuti är principen densamma.",
+      "en": "Something has to turn the handwheel. On a treadle machine the feet drive a large wheel, and a belt carries the power up to the sewing machine. A hand crank sits on the sewing machine itself. A motor does the same job. Inside, the principle is the same.",
+      "de": "Etwas muss das Handrad drehen. Bei einer Tretmaschine treiben die Füße ein großes Rad an, und ein Riemen bringt die Kraft nach oben zur Nähmaschine. Eine Handkurbel sitzt direkt an der Nähmaschine. Ein Motor macht dieselbe Arbeit. Im Inneren ist das Prinzip dasselbe."
      },
      "kilder": [
       "wikipedia-singer-27",

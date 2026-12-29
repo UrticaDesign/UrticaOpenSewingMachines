@@ -34,7 +34,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
-    hva_kilden_skrev: "30-10 bruker nål 332 L, mens 30-50 og 30-70 bruker 332 LLG. Trykkfoten kan dreies, så maskinen syr i alle retninger. Fot- eller motordrift. Kontroller spenningen mot motorskiltet."
+    hva_kilden_skrev: "30-10 bruker nål 332 L, mens 30-50 og 30-70 bruker 332 LLG. Trykkfoten kan dreies, så symaskinen syr i alle retninger. Fot- eller motordrift. Kontroller spenningen mot motorskiltet."
   - nr: 435
     id: "nmv-adler"
     tittel: "Adler, oversikt over modeller"
@@ -56,7 +56,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "fri"
-    hva_kilden_skrev: "Bruksanvisning fra 1935 for Adler 30, en maskin for lær og skomakere, fra Kochs Adler i Bielefeld."
+    hva_kilden_skrev: "Bruksanvisning fra 1935 for Adler 30, en symaskin for lær og skomakere, fra Kochs Adler i Bielefeld."
 ---
 
 # Adler 30
@@ -66,7 +66,7 @@ Skomakermaskin med trykkfot som kan dreies.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -80,7 +80,7 @@ Den ble produsert på fabrikken til firmaet Kochs Adler i Bielefeld, for skomake
 
 ## Dette er spesielt
 
-Trykkfoten flytter stoffet og kan dreies. Slik syr maskinen i alle retninger uten at du snur arbeidet. (138)
+Trykkfoten flytter stoffet og kan dreies. Slik syr symaskinen i alle retninger uten at du snur arbeidet. (138)
 
 
 ## Opplysninger
@@ -98,4 +98,4 @@ Trykkfoten flytter stoffet og kan dreies. Slik syr maskinen i alle retninger ute
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

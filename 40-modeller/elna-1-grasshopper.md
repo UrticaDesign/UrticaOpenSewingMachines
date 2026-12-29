@@ -70,7 +70,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Oppgir at Ramón Casas Robert konstruerte maskinen, at Tavaro begynte produksjonen rundt 1940, og at den har spole som legges ned ovenfra og horisontal roterende griper."
+    hva_kilden_skrev: "Oppgir at Ramón Casas Robert konstruerte symaskinen, at Tavaro begynte produksjonen rundt 1940, og at den har spole som legges ned ovenfra og horisontal roterende griper."
   - nr: 416
     id: "tekniska-elna-1"
     tittel: "Elna nr. 1, TEKS0044544"
@@ -92,17 +92,17 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: true
     rettigheter: "vernet"
-    hva_kilden_skrev: "Eieren av en maskin fra 1950 skriver at den bruker nålesystem 15x1 og vanlig Elna-spole."
+    hva_kilden_skrev: "Eieren av en symaskin fra 1950 skriver at den bruker nålesystem 15x1 og vanlig Elna-spole."
 ---
 
 # Elna 1 «Grasshopper»
 
-Liten grønn maskin med friarm og en metallkoffert som blir sybord.
+Liten grønn symaskin med friarm og en metallkoffert som blir sybord.
 
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -111,9 +111,9 @@ Liten grønn maskin med friarm og en metallkoffert som blir sybord.
 
 Ideen kom i 1933. Den spanske ingeniøren Ramón Casas Robert la merke til at mange spesialmaskiner i industrien hadde en smal, rund arm. Han ville lage noe lignende til hjemmet, og skal ha hatt en prototype klar i 1934. (402)
 
-Den spanske borgerkrigen førte ham til Sveits. Der startet han og noen forretningsmenn firmaet Electrina, som maskinen har navnet sitt fra. Firmaet Tavaro i Genève overtok rettighetene og produserte maskinen. Tavaro laget fra før presise tidsmekanismer for våpenindustrien. (402)
+Den spanske borgerkrigen førte ham til Sveits. Der startet han og noen forretningsmenn firmaet Electrina, som symaskinen har navnet sitt fra. Firmaet Tavaro i Genève overtok rettighetene og produserte symaskinen. Tavaro laget fra før presise tidsmekanismer for våpenindustrien. (402)
 
-De første maskinene ble solgt i Sveits i 1940. På grunn av krigen startet ikke eksporten før i 1948. Produksjonen tok slutt i 1952, da Elna Supermatic kom. (402)
+De første symaskinene ble solgt i Sveits i 1940. På grunn av andre verdenskrig startet ikke eksporten før i 1948. Produksjonen tok slutt i 1952, da Elna Supermatic kom. (402)
 
 
 ## Dette er spesielt
@@ -140,9 +140,9 @@ Du starter den med kneet. Jo mer du trykker på spaken, desto fortere går den. 
 - **Spole:** Elna-spole som legges ned ovenfra (402, 502). Ikke bytt med spoler fra klasse 15 eller 66 uten å ha kontrollert målene.
 - **Nål:** 15x1 (130/705 H) (113, 502)
 - **Slik vender nålen:** Flat side til venstre (113). Den nyere Elna Supermatic har flat side bakover.
-- **Spenning:** Varierer. Les av merkeplaten på din maskin. (101, 113)
+- **Spenning:** Varierer. Les av merkeplaten på din symaskin. (101, 113)
 - **Konstruktør:** Ramón Casas Robert (402)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

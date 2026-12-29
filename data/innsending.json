@@ -102,11 +102,11 @@
         "de": "Modell"
       },
       "hjelp": {
-        "no": "Slik den står på maskinen eller i heftet.",
-        "da": "Som den står på maskinen eller i hæftet.",
-        "sv": "Som den står på maskinen eller i häftet.",
-        "en": "As shown on the machine or in the booklet.",
-        "de": "So, wie es auf der Maschine oder im Heft steht."
+        "no": "Slik den står på symaskinen eller i heftet.",
+        "da": "Som den står på symaskinen eller i hæftet.",
+        "sv": "Som den står på symaskinen eller i häftet.",
+        "en": "As shown on the sewing machine or in the booklet.",
+        "de": "So, wie es auf der Nähmaschine oder im Heft steht."
       }
     },
     {
@@ -124,11 +124,11 @@
         "de": "Seriennummer"
       },
       "hjelp": {
-        "no": "Hjelper oss å tidfeste maskinen. Hele nummeret publiseres aldri.",
-        "da": "Hjælper os med at tidsfæste maskinen. Hele nummeret offentliggøres aldrig.",
-        "sv": "Hjälper oss att tidsbestämma maskinen. Hela numret publiceras aldrig.",
-        "en": "Helps us date the machine. The full number is never published.",
-        "de": "Hilft uns, die Maschine zu datieren. Die ganze Nummer wird nie veröffentlicht."
+        "no": "Hjelper med å tidfeste symaskinen. Hele nummeret publiseres aldri.",
+        "da": "Hjælper med at datere symaskinen. Hele nummeret offentliggøres aldrig.",
+        "sv": "Hjälper till att datera symaskinen. Hela numret publiceras aldrig.",
+        "en": "Helps to date the sewing machine. The full number is never published.",
+        "de": "Hilft bei der Datierung der Nähmaschine. Die ganze Nummer wird nie veröffentlicht."
       }
     },
     {
@@ -348,11 +348,11 @@
       ],
       "maa": false,
       "tekst": {
-        "no": "Noe spesielt ved maskinen",
-        "da": "Noget særligt ved maskinen",
-        "sv": "Något speciellt med maskinen",
-        "en": "Anything special about the machine",
-        "de": "Etwas Besonderes an der Maschine"
+        "no": "Noe spesielt ved symaskinen",
+        "da": "Noget særligt ved symaskinen",
+        "sv": "Något speciellt med symaskinen",
+        "en": "Anything special about the sewing machine",
+        "de": "Etwas Besonderes an der Nähmaschine"
       },
       "hjelp": {
         "no": "Ikke skriv navn, adresser eller annet som kan vise hvem noen er.",
@@ -459,11 +459,11 @@
         "de": "Was soll berichtigt oder entfernt werden, und warum?"
       },
       "hjelp": {
-        "no": "Lim gjerne inn navnet på maskinen eller siden.",
-        "da": "Indsæt gerne navnet på maskinen eller siden.",
-        "sv": "Klistra gärna in namnet på maskinen eller sidan.",
-        "en": "Please include the name of the machine or page.",
-        "de": "Füge gern den Namen der Maschine oder der Seite ein."
+        "no": "Lim gjerne inn navnet på symaskinen eller siden.",
+        "da": "Indsæt gerne navnet på symaskinen eller siden.",
+        "sv": "Klistra gärna in namnet på symaskinen eller sidan.",
+        "en": "Please include the name of the sewing machine or page.",
+        "de": "Füge gern den Namen der Nähmaschine oder der Seite ein."
       }
     },
     {
@@ -474,11 +474,11 @@
       ],
       "maa": true,
       "tekst": {
-        "no": "Last opp bilder av maskinen",
-        "da": "Upload billeder af maskinen",
-        "sv": "Ladda upp bilder på maskinen",
-        "en": "Upload photos of the machine",
-        "de": "Bilder der Maschine hochladen"
+        "no": "Last opp bilder av symaskinen",
+        "da": "Upload billeder af symaskinen",
+        "sv": "Ladda upp bilder på symaskinen",
+        "en": "Upload photos of the sewing machine",
+        "de": "Bilder der Nähmaschine hochladen"
       },
       "filer": {
         "typer": [
@@ -545,11 +545,11 @@
         "kilde"
       ],
       "tekst": {
-        "no": "Det jeg skriver om maskinen eller kilden, kan brukes og publiseres på samme måte: tekst med CC BY 4.0 og enkle fakta med CC0.",
-        "da": "Det, jeg skriver om maskinen eller kilden, må bruges og offentliggøres på samme måde: tekst med CC BY 4.0 og enkle fakta med CC0.",
-        "sv": "Det jag skriver om maskinen eller källan får användas och publiceras på samma sätt: text med CC BY 4.0 och enkla fakta med CC0.",
-        "en": "What I write about the machine or source may be used and published the same way: text under CC BY 4.0 and plain facts under CC0.",
-        "de": "Was ich über die Maschine oder Quelle schreibe, darf ebenso genutzt und veröffentlicht werden: Text mit CC BY 4.0 und einfache Fakten mit CC0."
+        "no": "Det jeg skriver om symaskinen eller kilden, kan brukes og publiseres på samme måte: tekst med CC BY 4.0 og enkle fakta med CC0.",
+        "da": "Det, jeg skriver om symaskinen eller kilden, må bruges og offentliggøres på samme måde: tekst med CC BY 4.0 og enkle fakta med CC0.",
+        "sv": "Det jag skriver om symaskinen eller källan får användas och publiceras på samma sätt: text med CC BY 4.0 och enkla fakta med CC0.",
+        "en": "What I write about the sewing machine or source may be used and published the same way: text under CC BY 4.0 and plain facts under CC0.",
+        "de": "Was ich über die Nähmaschine oder Quelle schreibe, darf ebenso genutzt und veröffentlicht werden: Text mit CC BY 4.0 und einfache Fakten mit CC0."
       }
     },
     {

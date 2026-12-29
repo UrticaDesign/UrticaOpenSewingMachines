@@ -56,7 +56,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "aapen_lisens"
-    hva_kilden_skrev: "Singer 66 fra 1908–1909 med oscillerende griper. Maskinen er skåret opp og står over et speil så mekanikken vises."
+    hva_kilden_skrev: "Singer 66 fra 1908–1909 med oscillerende griper. Symaskinen er skåret opp og står over et speil så mekanikken vises."
   - nr: 424
     id: "cnam-66k"
     tittel: "Singer 66K (1929), inv. 22552-0001"
@@ -77,7 +77,7 @@ Stor rettsømsmaskin med spole ovenfra, ofte i tråkkebord.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -113,7 +113,7 @@ Modell 66 var tidlig ute med en spole som legges rett ned ovenfra. Det er fortsa
 - **Nål:** 15x1 (130/705 H) (110, 408)
 - **Slik vender nålen:** Flat side mot høyre (110)
 - **Trykkfot:** Festes bakfra på tidlige modeller og fra siden på senere (408). Se hvilken type du har før du kjøper føtter.
-- **Spenning:** Varierer. Les av merkeplaten på din maskin. (mangler kilde)
+- **Spenning:** Varierer. Les av merkeplaten på din symaskin. (mangler kilde)
 
 ## Beslektede maskiner
 
@@ -121,4 +121,4 @@ Modell 66 var tidlig ute med en spole som legges rett ned ovenfra. Det er fortsa
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

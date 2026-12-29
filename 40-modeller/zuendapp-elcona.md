@@ -46,7 +46,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Snittmodell fra 1950-årene som viser hvordan maskinen er bygd opp innvendig. 6,28 kg."
+    hva_kilden_skrev: "Snittmodell fra 1950-årene som viser hvordan symaskinen er bygd opp innvendig. 6,28 kg."
 ---
 
 # Zündapp Elcona
@@ -56,7 +56,7 @@ Lett koffertmaskin med innebygd motor.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -79,7 +79,7 @@ Den veier bare omtrent 8 kg med innebygd motor. Transportøren kan senkes. (480)
 - **Drivverk:** Innebygd motor på 65 W med tannreim (480)
 - **Arm:** Flat plate (480)
 - **Griper:** Roterende griper som går to ganger rundt per sting (480)
-- **Materiale:** Et museum har en gjennomskåret maskin som viser mekanikken (481)
+- **Materiale:** Et museum har en gjennomskåret symaskin som viser mekanikken (481)
 - **Slik vender nålen:** Hvilken vei nålen skal vende, er ikke bekreftet (mangler kilde)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
 - **Nål:** Nålesystemet er ikke bekreftet (mangler kilde)
@@ -87,4 +87,4 @@ Den veier bare omtrent 8 kg med innebygd motor. Transportøren kan senkes. (480)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

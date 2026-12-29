@@ -44,21 +44,21 @@ Friarm. Var med i en norsk forbrukertest i 1971.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Singer 726 ble solgt som ny i 1971. Det norske Forbrukerrådet testet den sammen med andre maskiner, åtte i alt. Den ble laget i Vest-Tyskland og kostet 2158 kroner i Norge. (3411)
+Singer 726 ble solgt som ny i 1971. Det norske Forbrukerrådet testet den sammen med andre symaskiner, åtte i alt. Den ble laget i Vest-Tyskland og kostet 2158 kroner i Norge. (3411)
 
 
 ## Dette er spesielt
 
 Testen talte 3 mønstersømmer, alle av dem nyttesømmer. Den veide 10,3 kg med bord. (3411)
 
-Nålen står på skrå. Du kan spole tråd mens spolen sitter i maskinen. Den kan også sy kjedesting. Dette er en test fra 1971 av nye maskiner, to av hver modell. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3411)
+Nålen står på skrå. Du kan spole tråd mens spolen sitter i symaskinen. Den kan også sy kjedesting. Dette er en test fra 1971 av nye symaskiner, to av hver modell. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3411)
 
 
 ## Opplysninger
@@ -66,14 +66,14 @@ Nålen står på skrå. Du kan spole tråd mens spolen sitter i maskinen. Den ka
 - **Produsert:** I salg som ny i 1971. Byggeårene er ikke bekreftet. (3411)
 - **Laget i:** Vest-Tyskland (3411)
 - **Sting:** Rettsøm, zigzagsøm og mønstersømmer. Den kan også sy kjedesting. (3411)
-- **Drivverk:** Elektrisk maskin. Motortypen er ikke bekreftet. (mangler kilde)
+- **Drivverk:** Elektrisk symaskin. Motortypen er ikke bekreftet. (mangler kilde)
 - **Arm:** Friarm (3411)
 - **Slik vender nålen:** Nålen kan ikke settes feil vei, ifølge testen (3411)
-- **Spenning:** Voltallet står på maskinens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
+- **Spenning:** Voltallet står på symaskinens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
 - **Nål:** Nålesystemet er ikke bekreftet (mangler kilde)
 - **Spole:** Spolen ligger flatt (3411)
 - **Griper:** Roterende griper (3411)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

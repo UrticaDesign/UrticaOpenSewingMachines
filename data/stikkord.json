@@ -230,7 +230,7 @@
       "en": "Second World War",
       "de": "Zweiter Weltkrieg"
      },
-     "finn": "(under|i) andre verdenskrig|world war ii|ww2|second world war|under krigen|tvangsarbeid|begge verdenskrigene|nazis|nationalsozial|wartime|wwii|fra 1939 til 1945|bombet i 194"
+     "finn": "(under|i) andre verdenskrig|world war ii|ww2|second world war|under (verdens)?krigen|tvangsarbeid|begge verdenskrigene|nazis|nationalsozial|wartime|wwii|fra 1939 til 1945|bombet i 194"
     },
     {
      "id": "etterkrig",
@@ -241,7 +241,7 @@
       "en": "post-war years",
       "de": "Nachkriegszeit"
      },
-     "finn": "etter (andre verdens)?krigen|etterkrig|post-?war|krigserstatning|etter 1945|slutten av 1945|nachkrieg"
+     "finn": "etter (andre )?(verdens)?krig(en)?\\b|etterkrig|post-?war|krigserstatning|etter 1945|slutten av 1945|nachkrieg"
     },
     {
      "id": "vaapen",
@@ -469,11 +469,11 @@
   {
    "id": "maskinen",
    "tittel": {
-    "no": "Maskinen og stingene",
-    "da": "Maskinen og stingene",
-    "sv": "Maskinen och stygnen",
-    "en": "The machine and its stitches",
-    "de": "Die Maschine und ihre Stiche"
+    "no": "Symaskinen og stingene",
+    "da": "Symaskinen og stingene",
+    "sv": "Symaskinen och stygnen",
+    "en": "The sewing machine and its stitches",
+    "de": "Die Nähmaschine und ihre Stiche"
    },
    "ord": [
     {
@@ -688,11 +688,11 @@
     {
      "id": "baerbar",
      "navn": {
-      "no": "bærbare og små maskiner",
-      "da": "bærbare og små maskiner",
-      "sv": "bärbara och små maskiner",
-      "en": "portable and small machines",
-      "de": "tragbare und kleine Maschinen"
+      "no": "bærbare og små symaskiner",
+      "da": "bærbare og små symaskiner",
+      "sv": "bärbara och små symaskiner",
+      "en": "portable and small sewing machines",
+      "de": "tragbare und kleine Nähmaschinen"
      },
      "finn": "bærbar|portable|trekvart størrelse|featherweight"
     },
@@ -710,13 +710,13 @@
     {
      "id": "industri",
      "navn": {
-      "no": "industrimaskiner",
-      "da": "industrimaskiner",
-      "sv": "industrimaskiner",
-      "en": "industrial machines",
+      "no": "industrisymaskiner",
+      "da": "industrisymaskiner",
+      "sv": "industrisymaskiner",
+      "en": "industrial sewing machines",
       "de": "Industrienähmaschinen"
      },
-     "finn": "industrimaskin|konfeksjonsfabrikk|industrial (sewing )?machine|\\bskreddermaskin|zigzagmaskin for skreddere|industrisøm"
+     "finn": "industri(sy)?maskin|konfeksjonsfabrikk|industrial (sewing )?machine|\\bskredder(sy)?maskin|zigzagmaskin for skreddere|industrisøm"
     },
     {
      "id": "laer",
@@ -732,9 +732,9 @@
     {
      "id": "virkemaate",
      "navn": {
-      "no": "slik virker maskinen",
-      "da": "sådan virker maskinen",
-      "sv": "så fungerar maskinen",
+      "no": "slik virker symaskinen",
+      "da": "sådan virker symaskinen",
+      "sv": "så fungerar symaskinen",
       "en": "how it works",
       "de": "Funktionsweise"
      },
@@ -876,11 +876,11 @@
     {
      "id": "kjop",
      "navn": {
-      "no": "råd om kjøp av gammel maskin",
-      "da": "råd om køb af gammel maskine",
-      "sv": "råd om köp av gammal maskin",
-      "en": "advice on buying an old machine",
-      "de": "Rat zum Kauf alter Maschinen"
+      "no": "råd om kjøp av gammel symaskin",
+      "da": "råd om køb af gammel symaskine",
+      "sv": "råd om köp av gammal symaskin",
+      "en": "advice on buying an old sewing machine",
+      "de": "Rat zum Kauf alter Nähmaschinen"
      },
      "finn": "kjøp av brukt|råder kjøpere|to buy|on buying|to assess|anbefal(er|es)[^.]*(maskin|singer)|köpråd|kjøpsråd|einkauf von"
     },
@@ -1005,7 +1005,7 @@
       "en": "instalments and hire",
       "de": "Ratenkauf und Miete"
      },
-     "finn": "avbetaling|install?ment|dollar i uken|leide symaskin|utleide|leie av maskin|leie av symaskin|hire.purchase|på kreditt|ratengeschäft|abzahlung"
+     "finn": "avbetaling|install?ment|dollar i uken|leide symaskin|utleide|leie av (sy)?maskin|hire.purchase|på kreditt|ratengeschäft|abzahlung"
     },
     {
      "id": "reklame",
@@ -1049,7 +1049,7 @@
       "en": "sold under other names",
       "de": "unter anderem Namen verkauft"
      },
-     "finn": "solgt (som|under)|navneskilt|badged|eget navn på maskin|mange navn|andre navn|uten merkenavn"
+     "finn": "solgt (som|under)|navneskilt|badged|eget navn på (sy)?maskin|mange navn|andre navn|uten merkenavn"
     },
     {
      "id": "design",

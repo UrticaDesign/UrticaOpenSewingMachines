@@ -44,14 +44,14 @@ Tråkkemaskin med pyntesting, fra 1960-årene.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Favorit 540 er fra 1960-årene. Selv da fantes det nye maskiner som ble drevet med føttene. (405)
+Favorit 540 er fra 1960-årene. Selv da fantes det nye symaskiner som ble drevet med føttene. (405)
 
 
 ## Dette er spesielt
@@ -74,4 +74,4 @@ Den syr elleve pyntesting og blindsøm uten strøm. (405)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

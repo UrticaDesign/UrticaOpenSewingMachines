@@ -7,11 +7,11 @@
   "de": "Stiche und Nähte"
  },
  "ingress": {
-  "no": "De vanligste sømmene, hva de brukes til, og hvilke maskiner som kan sy dem. Tegningene er forenklet.",
-  "da": "De mest almindelige sømme, hvad de bruges til, og hvilke maskiner der kan sy dem. Tegningerne er forenklede.",
-  "sv": "De vanligaste sömmarna, vad de används till och vilka maskiner som kan sy dem. Teckningarna är förenklade.",
-  "en": "The most common stitches and seams, what they are for and which machines can sew them. The drawings are simplified.",
-  "de": "Die gebräuchlichsten Stiche und Nähte, wofür sie dienen und welche Maschinen sie nähen können. Die Zeichnungen sind vereinfacht."
+  "no": "De vanligste sømmene, hva de brukes til, og hvilke symaskiner som kan sy dem. Tegningene er forenklet.",
+  "da": "De mest almindelige sømme, hvad de bruges til, og hvilke symaskiner der kan sy dem. Tegningerne er forenklede.",
+  "sv": "De vanligaste sömmarna, vad de används till och vilka symaskiner som kan sy dem. Teckningarna är förenklade.",
+  "en": "The most common stitches and seams, what they are for and which sewing machines can sew them. The drawings are simplified.",
+  "de": "Die gebräuchlichsten Stiche und Nähte, wofür sie dienen und welche Nähmaschinen sie nähen können. Die Zeichnungen sind vereinfacht."
  },
  "grupper": [
   {
@@ -286,11 +286,11 @@
       "de": "Zierstich"
      },
      "tekst": {
-      "no": "Pyntesømmer som maskinen lager selv med innebygde eller løse kammer og skiver. Broder- eller stoppegarn gir ofte penest resultat.",
-      "da": "Pyntesømme, som maskinen selv laver med indbyggede eller løse kamme og skiver. Broderi- eller stoppegarn giver ofte det pæneste resultat.",
-      "sv": "Prydnadssömmar som maskinen gör själv med inbyggda eller lösa kammar och skivor. Broder- eller stoppgarn ger ofta snyggast resultat.",
-      "en": "Decorative stitches the machine makes by itself with built-in or loose cams and discs. Embroidery or darning thread often looks best.",
-      "de": "Zierstiche, die die Maschine mit eingebauten oder losen Nocken und Scheiben selbst näht. Stick- oder Stopfgarn sieht oft am schönsten aus."
+      "no": "Pyntesømmer som symaskinen lager selv med innebygde eller løse kammer og skiver. Broder- eller stoppegarn gir ofte penest resultat.",
+      "da": "Pyntesømme, som symaskinen selv laver med indbyggede eller løse kamme og skiver. Broderi- eller stoppegarn giver ofte det pæneste resultat.",
+      "sv": "Prydnadssömmar som symaskinen gör själv med inbyggda eller lösa kammar och skivor. Broder- eller stoppgarn ger ofta snyggast resultat.",
+      "en": "Decorative stitches the sewing machine makes by itself with built-in or loose cams and discs. Embroidery or darning thread often looks best.",
+      "de": "Zierstiche, die die Nähmaschine mit eingebauten oder losen Nocken und Scheiben selbst näht. Stick- oder Stopfgarn sieht oft am schönsten aus."
      },
      "maskiner": {
       "stingtype": "kam_monster"
@@ -374,11 +374,11 @@
       "de": "Verstärkter Geradstich"
      },
      "tekst": {
-      "no": "En tredobbelt rettsøm som både er sterk og kan strekke seg. Den passer til ermer, buksebak og stoff klippet på skrå. Maskinen må kunne mate stoffet fram og tilbake selv.",
-      "da": "En tredobbelt ligesøm, der både er stærk og kan strække sig. Den passer til ærmer, buksebag og stof klippet på skrå. Maskinen skal selv kunne føre stoffet frem og tilbage.",
-      "sv": "En tredubbel raksöm som både är stark och kan töjas. Den passar till ärmar, byxbak och tyg klippt på snedden. Maskinen måste själv kunna mata tyget fram och tillbaka.",
-      "en": "A triple straight stitch that is strong and can stretch. It suits sleeves, trouser seats and fabric cut on the bias. The machine must be able to feed the fabric back and forth by itself.",
-      "de": "Ein dreifacher Geradstich, der fest und zugleich dehnbar ist. Er eignet sich für Ärmel, Hosenboden und schräg geschnittenen Stoff. Die Maschine muss den Stoff selbst vor und zurück bewegen können."
+      "no": "En tredobbelt rettsøm som både er sterk og kan strekke seg. Den passer til ermer, buksebak og stoff klippet på skrå. Symaskinen må kunne mate stoffet fram og tilbake selv.",
+      "da": "En tredobbelt ligesøm, der både er stærk og kan strække sig. Den passer til ærmer, buksebag og stof klippet på skrå. Symaskinen skal selv kunne føre stoffet frem og tilbage.",
+      "sv": "En tredubbel raksöm som både är stark och kan töjas. Den passar till ärmar, byxbak och tyg klippt på snedden. Symaskinen måste själv kunna mata tyget fram och tillbaka.",
+      "en": "A triple straight stitch that is strong and can stretch. It suits sleeves, trouser seats and fabric cut on the bias. The sewing machine must be able to feed the fabric back and forth by itself.",
+      "de": "Ein dreifacher Geradstich, der fest und zugleich dehnbar ist. Er eignet sich für Ärmel, Hosenboden und schräg geschnittenen Stoff. Die Nähmaschine muss den Stoff selbst vor und zurück bewegen können."
      },
      "maskiner": {
       "ider": [

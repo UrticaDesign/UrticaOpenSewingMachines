@@ -1,5 +1,17 @@
 # Endringslogg
 
+## 0.30.0 – 2026-12-29
+
+- Ny side: Symaskiner i slekt, et nettverk av symaskiner som ligner på hverandre eller etterfulgte hverandre.
+- Ny inndeling av menyen og oversikt på forsiden.
+- Kilder: listen «Godkjenn disse først» for redaktøren.
+- Kildene vises med referanse i APA 7-stil på alle fem språk.
+- Alle tekstene sier «symaskin» når det er det de handler om, og hvilken krig det gjelder.
+
+## 0.29.1 – 2026-12-29
+
+- Redaktøren kan begrunne en egen tekst når den ikke stemmer med kildene. Begrunnelsen er skjult for leserne til redaktøren velger å vise den.
+
 ## 0.29.0 – 2026-12-29
 
 - Nettverket mellom produsentene: velg ett år eller en periode, og les om samarbeidet i den tiden.

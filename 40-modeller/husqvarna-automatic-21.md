@@ -48,7 +48,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
-    hva_kilden_skrev: "Nål 705 (15x1), som også står på et skilt bak på maskinen. Flat side vendt bort fra deg, lang rille mot deg. Spole i løst spolehus. Rettsøm, zigzagsøm og automatisk mønstersøm med utskiftbare kamsatser."
+    hva_kilden_skrev: "Nål 705 (15x1), som også står på et skilt bak på symaskinen. Flat side vendt bort fra deg, lang rille mot deg. Spole i løst spolehus. Rettsøm, zigzagsøm og automatisk mønstersøm med utskiftbare kamsatser."
   - nr: 426
     id: "ismacs-husqvarna"
     tittel: "Kort historie om Husqvarna Viking"
@@ -92,7 +92,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk maskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 maskiner i året fra 1951. Kjøpt av Electrolux i 1977."
+    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk symaskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 symaskiner i året fra 1951. Kjøpt av Electrolux i 1977."
 ---
 
 # Husqvarna Automatic 21
@@ -102,7 +102,7 @@ Grønn friarmsmaskin i metall med zigzagsøm og mønstersøm.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -116,7 +116,7 @@ Klasse 21 kom i 1955. De to første utgavene, 21-1 og 21-2, hadde mønstrene byg
 
 21A og 21E har løse mønsterhjul, merket A, B og C. Hvert hjul gir fem ulike sting. (503, 505)
 
-Nesten hele maskinen er av metall. Den er tung, og står derfor støtt. Bare motordekselet er av plast. (505)
+Nesten hele symaskinen er av metall. Den er tung, og står derfor støtt. Bare motordekselet er av plast. (505)
 
 Transportøren kan senkes når du vil styre stoffet selv. (102)
 
@@ -135,8 +135,8 @@ Transportøren kan senkes når du vil styre stoffet selv. (102)
 - **Nål:** 15x1 (130/705 H) (124)
 - **Slik vender nålen:** Flat side vender bort fra deg, lang rille mot deg (124)
 - **Tilbehør:** Mønsterhjul på 21A og 21E. Dessuten nåler, spoler og spesialføtter. (102, 503, 505)
-- **Spenning:** Varierer. Les av merkeplaten på din maskin. (mangler kilde)
+- **Spenning:** Varierer. Les av merkeplaten på din symaskin. (mangler kilde)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

@@ -54,7 +54,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Fabrikker i Tachikawa og Hachioji. Fra 1961 kunne de lage 50 000 maskiner i måneden. Firmaet gikk under i 1984 etter regnskapsjuks."
+    hva_kilden_skrev: "Fabrikker i Tachikawa og Hachioji. Fra 1961 kunne de lage 50 000 symaskiner i måneden. Firmaet gikk under i 1984 etter regnskapsjuks."
 ---
 
 # Riccar 108
@@ -64,14 +64,14 @@ Zigzagmaskin der du lager mønstrene selv med en knapp.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Riccar laget symaskiner i Tachikawa ved Tokyo fra 1948. Firmaet lot folk betale litt hver måned, så flere fikk råd til en maskin. (496, 548)
+Riccar laget symaskiner i Tachikawa ved Tokyo fra 1948. Firmaet lot folk betale litt hver måned, så flere fikk råd til en symaskin. (496, 548)
 
 
 ## Dette er spesielt
@@ -96,4 +96,4 @@ Vri på zigzagknappen mens du syr, så blir det mønstre. Ingen skiver trengs. (
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

@@ -56,7 +56,7 @@ Friarmsmaskin med nyttesting og strekksting.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -83,8 +83,8 @@ Friarmen er særlig nyttig når du skal stoppe hull i smale, rørformede plagg. 
 - **Spole:** Spole i løst spolehus (130)
 - **Nål:** System 130 (130/705 H) (130)
 - **Slik vender nålen:** Flat side bakover, lang rille mot deg (130)
-- **Spenning:** Sammenlign voltallet på maskinens merkeplate med strømnettet (mangler kilde)
+- **Spenning:** Sammenlign voltallet på symaskinens merkeplate med strømnettet (mangler kilde)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

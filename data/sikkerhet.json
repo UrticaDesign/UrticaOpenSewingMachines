@@ -8,11 +8,11 @@
       "de": "Stecke den Stecker nicht ein, wenn das Kabel spröde, rissig oder mit Klebeband geflickt ist oder Originalteile fehlen."
     },
     {
-      "no": "Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.",
-      "da": "Aflæs spændingen på mærkepladen. En maskine til 100 V eller 110 V må aldrig sluttes direkte til 230 V.",
-      "sv": "Läs av spänningen på märkplåten. En maskin för 100 V eller 110 V får aldrig anslutas direkt till 230 V.",
-      "en": "Read the voltage on the rating plate. A 100 V or 110 V machine must never be connected directly to 230 V.",
-      "de": "Lies die Spannung auf dem Typenschild. Eine Maschine für 100 V oder 110 V darf nie direkt an 230 V."
+      "no": "Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.",
+      "da": "Aflæs spændingen på mærkepladen. En symaskine til 100 V eller 110 V må aldrig sluttes direkte til 230 V.",
+      "sv": "Läs av spänningen på märkplåten. En symaskin för 100 V eller 110 V får aldrig anslutas direkt till 230 V.",
+      "en": "Read the voltage on the rating plate. A 100 V or 110 V sewing machine must never be connected directly to 230 V.",
+      "de": "Lies die Spannung auf dem Typenschild. Eine Nähmaschine für 100 V oder 110 V darf nie direkt an 230 V."
     },
     {
       "no": "Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.",
@@ -37,11 +37,11 @@
     }
   ],
   "ansvar": {
-    "no": "Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.",
-    "da": "Arbejde inde i motor, pedal og elektrisk tilslutning er for en fagperson. Andet arbejde på maskinen sker på eget ansvar. Dette erstatter aldrig stopreglen.",
-    "sv": "Arbete inne i motor, pedal och elektrisk koppling är för en fackman. Annat arbete på maskinen sker på eget ansvar. Detta ersätter aldrig stoppregeln.",
-    "en": "Work inside the motor, pedal or electrical connection is for a qualified person. Other work on the machine is at your own risk. This never replaces the stop rule.",
-    "de": "Arbeiten in Motor, Pedal und elektrischem Anschluss sind Sache einer Fachkraft. Andere Arbeiten an der Maschine geschehen auf eigene Verantwortung. Das ersetzt nie die Stoppregel."
+    "no": "Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.",
+    "da": "Arbejde inde i motor, pedal og elektrisk tilslutning er for en fagperson. Andet arbejde på symaskinen sker på eget ansvar. Dette erstatter aldrig stopreglen.",
+    "sv": "Arbete inne i motor, pedal och elektrisk koppling är för en fackman. Annat arbete på symaskinen sker på eget ansvar. Detta ersätter aldrig stoppregeln.",
+    "en": "Work inside the motor, pedal or electrical connection is for a qualified person. Other work on the sewing machine is at your own risk. This never replaces the stop rule.",
+    "de": "Arbeiten in Motor, Pedal und elektrischem Anschluss sind Sache einer Fachkraft. Andere Arbeiten an der Nähmaschine geschehen auf eigene Verantwortung. Das ersetzt nie die Stoppregel."
   },
   "asbest": {
     "no": "Pedaler og motstander kan inneholde asbest. Ikke åpne, børst eller blås i dem hvis du mistenker det.",
@@ -51,10 +51,10 @@
     "de": "Pedale und Widerstände können Asbest enthalten. Bei Verdacht nicht öffnen, bürsten oder ausblasen."
   },
   "dsb": {
-    "no": "Arbeid inne i motor, pedal og elektrisk kobling skal gjøres av en fagperson. Verktøyet gir ingen oppskrift på det. Reglene i Norge krever fagbrev av den som reparerer elektrisk utstyr, og vi har ikke funnet noe unntak for egen maskin.",
-    "da": "Arbejde inde i motor, pedal og elektrisk tilslutning skal udføres af en fagperson. Værktøjet giver ingen opskrift på det. Reglerne i Norge kræver fagbrev af den, der reparerer elektrisk udstyr, og vi har ikke fundet nogen undtagelse for egen maskine. Reglerne i Danmark kan være anderledes.",
-    "sv": "Arbete inne i motor, pedal och elektrisk koppling ska göras av en fackman. Verktyget ger inga instruktioner för det. Reglerna i Norge kräver yrkesbevis av den som reparerar elektrisk utrustning, och vi har inte hittat något undantag för egen maskin. Reglerna i Sverige kan vara annorlunda.",
-    "en": "Work inside the motor, pedal or electrical connection must be done by a qualified person. This tool gives no instructions for it. Norwegian rules require a trade certificate for repairing electrical equipment, and we have found no exemption for your own machine.",
-    "de": "Arbeiten in Motor, Pedal und elektrischem Anschluss muss eine Fachkraft machen. Das Werkzeug gibt dafür keine Anleitung. In Norwegen braucht einen Fachbrief, wer Elektrogeräte repariert, und wir haben keine Ausnahme für die eigene Maschine gefunden. In anderen Ländern können andere Regeln gelten."
+    "no": "Arbeid inne i motor, pedal og elektrisk kobling skal gjøres av en fagperson. Verktøyet gir ingen oppskrift på det. Reglene i Norge krever fagbrev av den som reparerer elektrisk utstyr, og ingen unntak for egen symaskin er funnet.",
+    "da": "Arbejde inde i motor, pedal og elektrisk tilslutning skal udføres af en fagperson. Værktøjet giver ingen opskrift på det. Reglerne i Norge kræver fagbrev af den, der reparerer elektrisk udstyr, og der er ikke fundet nogen undtagelse for egen symaskine. Reglerne i Danmark kan være anderledes.",
+    "sv": "Arbete inne i motor, pedal och elektrisk koppling ska göras av en fackman. Verktyget ger inga instruktioner för det. Reglerna i Norge kräver yrkesbevis av den som reparerar elektrisk utrustning, och inget undantag för den egna symaskinen har hittats. Reglerna i Sverige kan vara annorlunda.",
+    "en": "Work inside the motor, pedal or electrical connection must be done by a qualified person. This tool gives no instructions for it. The rules in Norway require a trade certificate for anyone repairing electrical equipment, and no exception for your own sewing machine has been found.",
+    "de": "Arbeiten in Motor, Pedal und elektrischem Anschluss muss eine Fachkraft machen. Das Werkzeug gibt dafür keine Anleitung. Die Regeln in Norwegen verlangen einen Fachbrief für die Reparatur elektrischer Geräte, und eine Ausnahme für die eigene Nähmaschine wurde nicht gefunden. In anderen Ländern können andere Regeln gelten."
   }
 }

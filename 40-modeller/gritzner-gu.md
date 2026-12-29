@@ -56,14 +56,14 @@ Pyntestingene velges med en viser på en skala, som på en gammel radio.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-GU Zauber-Automatic kom i 1958, som et svar på sveitsiske Bernina Favorit. Den samme maskinen ble også solgt som Kayser KU Automatic. (414)
+GU Zauber-Automatic kom i 1958, som et svar på sveitsiske Bernina Favorit. Den samme symaskinen ble også solgt som Kayser KU Automatic. (414)
 
 Fabrikken i Durlach brant midt på 1950-tallet, og firmaet Pfaff overtok etterpå. (414)
 
@@ -89,8 +89,8 @@ Den er bygd av jern og veier nesten 20 kg med sokkel og motor. Be om hjelp når 
 - **Spole:** Spole i løst spolehus (122)
 - **Nål:** 15x1 (130/705 H) (122). Nummeret 705 står på dekselet over sengeplaten.
 - **Slik vender nålen:** Flat side vender bakover (122)
-- **Spenning:** Varierer. Voltallet på maskinen må stemme med nettet. (122)
+- **Spenning:** Varierer. Voltallet på symaskinen må stemme med nettet. (122)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

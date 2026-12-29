@@ -32,7 +32,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
-    hva_kilden_skrev: "Samme maskin ble solgt som Belvedere Adler 304B og Riccar 330. Nål 15x1 med flat side mot høyre. Mønstre lages med løse skiver."
+    hva_kilden_skrev: "Samme symaskin ble solgt som Belvedere Adler 304B og Riccar 330. Nål 15x1 med flat side mot høyre. Mønstre lages med løse skiver."
   - nr: 548
     id: "shashi-riccar"
     tittel: "Riccar, tidslinje over firmaet"
@@ -43,7 +43,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Fabrikker i Tachikawa og Hachioji. Fra 1961 kunne de lage 50 000 maskiner i måneden. Firmaet gikk under i 1984 etter regnskapsjuks."
+    hva_kilden_skrev: "Fabrikker i Tachikawa og Hachioji. Fra 1961 kunne de lage 50 000 symaskiner i måneden. Firmaet gikk under i 1984 etter regnskapsjuks."
 ---
 
 # Riccar 104B og 330
@@ -53,14 +53,14 @@ Zigzagmaskin med mønsterskiver, solgt under flere navn.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Den samme maskinen ble solgt som Riccar 330 «Grand Duchess» og som Belvedere Adler 304B. Den er japansk, selv om det står Adler. (175)
+Den samme symaskinen ble solgt som Riccar 330 «Grand Duchess» og som Belvedere Adler 304B. Den er japansk, selv om det står Adler. (175)
 
 
 ## Dette er spesielt
@@ -85,4 +85,4 @@ Mønsterskivene er flate og ligger under en luke. En egen knapp syr begge sidene
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

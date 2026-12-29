@@ -45,7 +45,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
-    hva_kilden_skrev: "96 har flat plate og 97 har friarm. Bare nål 130 R. Motoren kan kobles fra når maskinen står på tråkkestativ."
+    hva_kilden_skrev: "96 har flat plate og 97 har friarm. Bare nål 130 R. Motoren kan kobles fra når symaskinen står på tråkkestativ."
   - nr: 3411
     id: "forbrukerrapporten-1971-8"
     tittel: "Forbrukerrapporten 1971, nr. 8"
@@ -61,12 +61,12 @@ sources:
 
 # Pfaff 96 og 97
 
-Samme maskin med flat plate eller friarm.
+Samme symaskin med flat plate eller friarm.
 
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -84,7 +84,7 @@ Forbrukerrådet testet to nye Pfaff 97 i 1971, sammen med sju andre modeller som
 
 97 har fire nyttesømmer: blindsting, 3-stings siksak, husholdningsoverlock og elastisk bindsøm. (3411)
 
-Den fikk nest beste karakter for jevne sting, knapphull og søm i ulike stoffer. I langtidsprøven på 100 timer fikk den middels karakter. Dette er en test fra 1971 av nye maskiner, to av hver modell. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3411)
+Den fikk nest beste karakter for jevne sting, knapphull og søm i ulike stoffer. I langtidsprøven på 100 timer fikk den middels karakter. Dette er en test fra 1971 av nye symaskiner, to av hver modell. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3411)
 
 
 ## Opplysninger
@@ -106,4 +106,4 @@ Den fikk nest beste karakter for jevne sting, knapphull og søm i ulike stoffer.
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

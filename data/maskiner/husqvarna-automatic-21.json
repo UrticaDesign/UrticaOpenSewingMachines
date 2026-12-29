@@ -246,11 +246,11 @@
     },
     "spenning": {
       "tekst": {
-        "no": "Varierer. Les av merkeplaten på din maskin.",
-        "da": "Varierer. Aflæs mærkepladen på din maskine.",
-        "sv": "Varierar. Läs av märkplåten på din maskin.",
-        "en": "Varies. Read the rating plate on your machine.",
-        "de": "Unterschiedlich. Lies das Typenschild deiner Maschine."
+        "no": "Varierer. Les av merkeplaten på din symaskin.",
+        "da": "Varierer. Aflæs mærkepladen på din symaskine.",
+        "sv": "Varierar. Läs av märkplåten på din symaskin.",
+        "en": "Varies. Read the rating plate on your sewing machine.",
+        "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine."
       },
       "nivaa": "trenger_kilde",
       "kilder": []
@@ -294,11 +294,11 @@
       },
       {
         "tekst": {
-          "no": "Nesten hele maskinen er av metall. Den er tung, og står derfor støtt. Bare motordekselet er av plast.",
-          "da": "Næsten hele maskinen er af metal. Den er tung og står derfor stabilt. Kun motordækslet er af plast.",
-          "sv": "Nästan hela maskinen är av metall. Den är tung och står därför stadigt. Bara motorkåpan är av plast.",
-          "en": "Nearly the whole machine is metal. It is heavy and therefore stands firmly. Only the motor housing is plastic.",
-          "de": "Fast die ganze Maschine ist aus Metall. Sie ist schwer und steht daher fest. Nur die Motorabdeckung ist aus Kunststoff."
+          "no": "Nesten hele symaskinen er av metall. Den er tung, og står derfor støtt. Bare motordekselet er av plast.",
+          "da": "Næsten hele symaskinen er af metal. Den er tung og står derfor stabilt. Kun motordækslet er af plast.",
+          "sv": "Nästan hela symaskinen är av metall. Den är tung och står därför stadigt. Bara motorkåpan är av plast.",
+          "en": "Nearly the whole sewing machine is metal. It is heavy and therefore stands firmly. Only the motor housing is plastic.",
+          "de": "Fast die ganze Nähmaschine ist aus Metall. Sie ist schwer und steht daher fest. Nur die Motorabdeckung ist aus Kunststoff."
         },
         "kilder": [
           "kutak-21"

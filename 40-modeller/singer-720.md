@@ -43,21 +43,21 @@ Var med i en norsk forbrukertest i 1972.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Singer 720 ble solgt som ny i 1972. Det norske Forbrukerrådet testet den sammen med andre maskiner, fem i alt. Den ble laget i Vest-Tyskland og kostet 2548 kroner i Norge. (2460)
+Singer 720 ble solgt som ny i 1972. Det norske Forbrukerrådet testet den sammen med andre symaskiner, fem i alt. Den ble laget i Vest-Tyskland og kostet 2548 kroner i Norge. (2460)
 
 
 ## Dette er spesielt
 
 Testen talte 46 mønstersømmer, 6 av dem nyttesømmer. Den veide 9,6 kg med bord. (2460)
 
-Du kan spole tråd mens spolen sitter i maskinen. Den kan også sy kjedesting. Dette er en test fra 1972 av nye maskiner, to av hvert merke. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (2460)
+Du kan spole tråd mens spolen sitter i symaskinen. Den kan også sy kjedesting. Dette er en test fra 1972 av nye symaskiner, to av hvert merke. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (2460)
 
 
 ## Opplysninger
@@ -65,13 +65,13 @@ Du kan spole tråd mens spolen sitter i maskinen. Den kan også sy kjedesting. D
 - **Produsert:** I salg som ny i 1972. Byggeårene er ikke bekreftet. (2460)
 - **Laget i:** Vest-Tyskland (2460)
 - **Sting:** Rettsøm, zigzagsøm og mønstersømmer. Den kan også sy kjedesting. (2460)
-- **Drivverk:** Elektrisk maskin. Motortypen er ikke bekreftet. (mangler kilde)
+- **Drivverk:** Elektrisk symaskin. Motortypen er ikke bekreftet. (mangler kilde)
 - **Arm:** Ikke bekreftet om den har friarm (mangler kilde)
 - **Slik vender nålen:** Nålen kan ikke settes feil vei, ifølge testen (2460)
-- **Spenning:** Voltallet står på maskinens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
+- **Spenning:** Voltallet står på symaskinens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
 - **Nål:** Nålesystemet er ikke bekreftet (mangler kilde)
 - **Spole:** Spolen er ikke bekreftet (mangler kilde)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

@@ -58,7 +58,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "aapen_lisens"
-    hva_kilden_skrev: "Omtaler BU fra 1932 som den første husholdningsmaskinen med patentert zigzagsøm. Supernova kom i 1953 og Mirella i 1956."
+    hva_kilden_skrev: "Omtaler BU fra 1932 som den første husholdningssymaskinen med patentert zigzagsøm. Supernova kom i 1953 og Mirella i 1956."
   - nr: 507
     id: "quilting-necchi"
     tittel: "Necchi BU Sewing Machine"
@@ -80,7 +80,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Produsentens egen historie. Vittorio Necchi startet firmaet i 1919. BU kom i 1932 som den første husholdningsmaskinen med zigzagsøm, og kunne sy pynt, stoppe, sy i knapper og lage knapphull uten ekstrautstyr."
+    hva_kilden_skrev: "Produsentens egen historie. Vittorio Necchi startet firmaet i 1919. BU kom i 1932 som den første husholdningssymaskinen med zigzagsøm, og kunne sy pynt, stoppe, sy i knapper og lage knapphull uten ekstrautstyr."
   - nr: 513
     id: "fiddlebase-necchi"
     tittel: "Necchi"
@@ -91,24 +91,24 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "BD kom i 1924 og BU i 1932. I 1946 laget fabrikken tusen maskiner om dagen."
+    hva_kilden_skrev: "BD kom i 1924 og BU i 1932. I 1946 laget fabrikken tusen symaskiner om dagen."
 ---
 
 # Necchi BU
 
-Tidlig husholdningsmaskin med zigzagsøm og reimdrevet motor.
+Tidlig husholdningssymaskin med zigzagsøm og reimdrevet motor.
 
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-BU kom i 1932, og bokstavene står for en maskin med zigzagsøm. Senere fulgte BU Nova og BU Mira. De har navneskilt, mens de tidlige maskinene mangler det. (507)
+BU kom i 1932, og bokstavene står for en symaskin med zigzagsøm. Senere fulgte BU Nova og BU Mira. De har navneskilt, mens de tidlige symaskinene mangler det. (507)
 
 
 ## Dette er spesielt
@@ -117,7 +117,7 @@ Foten kan stå i en egen stilling for stopping og brodering. Den heter «Ricamo�
 
 Stingplaten løftes rett av uten skruer, så det er enkelt å gjøre rent under den. (121)
 
-Undertråden kan spoles mens du syr, fordi maskinen har to snellepinner. (121)
+Undertråden kan spoles mens du syr, fordi symaskinen har to snellepinner. (121)
 
 BU Mira kan sy pyntesting automatisk med et løst mønsterhjul, kalt Wonder Wheel. (507)
 
@@ -139,4 +139,4 @@ BU Mira kan sy pyntesting automatisk med et løst mønsterhjul, kalt Wonder Whee
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

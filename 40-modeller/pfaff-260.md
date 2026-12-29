@@ -63,12 +63,12 @@ sources:
 
 # Pfaff 260
 
-Maskin med zigzagsøm, flat plate og motor under sengen.
+Symaskin med zigzagsøm, flat plate og motor under sengen.
 
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -80,7 +80,7 @@ Pfaff 230, 260 og 360 er søsken fra omtrent 1955–1965. De bygger på samme el
 
 ## Dette er spesielt
 
-I denne familien er 260 den med flat plate og motoren gjemt under maskinen. (506)
+I denne familien er 260 den med flat plate og motoren gjemt under symaskinen. (506)
 
 Automatic-utgaven har en skive med 80 grunnmønstre. Hvert mønster kan sys i sju lengder. (118)
 
@@ -111,4 +111,4 @@ Den har innebygd nåletreder, og transportøren kan senkes når du skal stoppe e
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

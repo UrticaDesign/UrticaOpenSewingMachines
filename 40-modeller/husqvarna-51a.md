@@ -56,7 +56,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk maskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 maskiner i året fra 1951. Kjøpt av Electrolux i 1977."
+    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk symaskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 symaskiner i året fra 1951. Kjøpt av Electrolux i 1977."
 ---
 
 # Husqvarna 51 A Automatic
@@ -66,7 +66,7 @@ Automatic med flat plate og løse mønsterhjul.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -92,7 +92,7 @@ Pyntesømmene lages av mønstersatser som du bytter selv. Pedalen gir myk start,
 - **Spole:** Spole i løst spolehus (140)
 - **Nål:** 15x1 (130/705 H) (140)
 - **Slik vender nålen:** Den flate siden er omtalt, men retningen er ikke bekreftet (mangler kilde)
-- **Spenning:** Sammenlign voltallet på maskinens merkeplate med strømnettet (mangler kilde)
+- **Spenning:** Sammenlign voltallet på symaskinens merkeplate med strømnettet (mangler kilde)
 
 ## Beslektede maskiner
 
@@ -100,4 +100,4 @@ Pyntesømmene lages av mønstersatser som du bytter selv. Pedalen gir myk start,
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

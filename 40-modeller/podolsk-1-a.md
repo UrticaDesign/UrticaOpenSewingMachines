@@ -32,17 +32,17 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
-    hva_kilden_skrev: "Bruksanvisning for familiemaskinen klasse 1-A. Den fantes med tråkke i lukket bord og i skapet «Ekstra». Flat side av nålen til venstre, lang rille til høyre. Årstall er ikke oppgitt."
+    hva_kilden_skrev: "Bruksanvisning for familiesymaskinen klasse 1-A. Den fantes med tråkke i lukket bord og i skapet «Ekstra». Flat side av nålen til venstre, lang rille til høyre. Årstall er ikke oppgitt."
 ---
 
 # Podolsk 1-A
 
-Sovjetisk familiemaskin i bord eller skap, også merket PMZ.
+Sovjetisk familiesymaskin i bord eller skap, også merket PMZ.
 
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
@@ -69,4 +69,4 @@ Klasse 1-A fantes med tråkke i lukket bord og i skapet «Ekstra». (187)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

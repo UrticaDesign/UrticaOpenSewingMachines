@@ -10,11 +10,14 @@
   python3 tools/usm.py svar FIL.json         fører inn kontroll og oversettelser av redaktørens tekster
   python3 tools/usm.py notater               skriver ett Markdown-notat per maskin til 40-modeller/
   python3 tools/usm.py nummer                gir nye kilder et fast nummer
+  python3 tools/usm.py referanser            lister referanser som mangler forfatter, år eller tittel
   python3 tools/usm.py lenker                tester lenkene (krever nett) og oppdaterer bare lenkestatus
 """
 import base64, copy, datetime, hashlib, json, os, re, sys, unicodedata, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
+
+import apa
 
 ROT = Path(os.environ.get("USM_ROT", Path(__file__).resolve().parent.parent))
 # Hvilke felt som faller bort når opplysningen mangler godkjent kilde.
@@ -32,7 +35,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "patentkrigen", "ligner", "utvikling", "zigzag", "casas", "tavaro", "bernina", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "casas", "tavaro", "bernina", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
 
 
 class Feil(Exception):
@@ -228,6 +231,8 @@ def kontroller(d):
     feil += kontroller_sommer(d, kilder)
     if "nettverk" in d:
         feil += kontroller_nettverk(d["nettverk"], kilder)
+    if "slekt" in d:
+        feil += kontroller_slekt(d)
     feil += kontroller_fortellinger(d, kilder)
     for side in (s for s in TEMASIDER if s in d):
         for y in [y for x in d[side]["deler"] for y in x["avsnitt"]]:
@@ -289,6 +294,16 @@ def kontroller_fortellinger(d, kilder):
         for x in f["veier"]:
             if x["slag"] not in ("samtidig", "for", "etter") or x["til"] not in maal:
                 feil.append(f"fortelling {side}: ukjent vei videre til {x['til']}")
+    return feil
+
+
+def kontroller_slekt(d):
+    """Strekene må gå mellom kjente maskiner som har en plass i familien."""
+    feil, maskiner = [], {m["id"] for m in d["maskiner"]}
+    for f in d["slekt"]["deler"]:
+        for y in f["avsnitt"]:
+            if y["type"] not in ("bygg", "utgave", "etter", "del") or not y["par"] or not {i for p in y["par"] for i in p} <= maskiner & set(f["plass"]):
+                feil.append(f"slekt {y['id']}: ukjent type, eller en maskin som ikke finnes i familien")
     return feil
 
 
@@ -512,7 +527,7 @@ def kontroller_aviser(a):
 
 
 # ---------- stikkord ----------
-AAR = r"(1[789]\d\d)(?![\d.]\d|\d|-tallet| (?:ansatte|arbeidere|sting|maskiner|kroner|patenter|gjenstander|kvinner|kilder|mark|pund|dollar|personer|andre)\b)"
+AAR = r"(1[789]\d\d)(?![\d.]\d|\d|-tallet| (?:ansatte|arbeidere|sting|(?:sy)?maskiner|kroner|patenter|gjenstander|kvinner|kilder|mark|pund|dollar|personer|andre)\b)"
 
 
 def stikkordtekst(k):
@@ -700,7 +715,7 @@ def kontroller_egne(d):
 
 def kan_vises(e):
     """Åpne utgaver får teksten når den er kontrollert mot kildene eller redaktøren har valgt, og når den er oversatt."""
-    klar = e.get("aapen") or e.get("kontroll", {}).get("status") in ("stemmer", "uten") or e.get("valg") in ("behold", "egen")
+    klar = e.get("aapen") or e.get("kontroll", {}).get("status") in ("stemmer", "uten") or e.get("valg") in ("behold", "egen", "begrunnet")
     return bool(klar and (e["spraak"] != "no" or e.get("aapen") or e.get("oversatt") == e["ttid"]))
 
 
@@ -719,8 +734,12 @@ def uten_ventende(d):
         x = steder[e["rid"]][1]
         if not kan_vises(e):
             med_foer(x, e, {y["spraak"] for y in egne if y["rid"] == e["rid"]})
-        elif e.get("valg") == "egen":
-            x["egen"] = True
+        else:
+            if e.get("valg") == "egen":
+                x["egen"] = True
+            for s, v in e.get("grunn", {}).items():
+                if s == e["spraak"] or s not in x.get("egen_grunn", {}):
+                    x.setdefault("egen_grunn", {})[s] = v
     return d
 
 
@@ -799,6 +818,12 @@ def rettelser(fil):
                 x[f][a["spraak"]] = v
             if e.get("ttid") != a["ttid"]:
                 e.pop("kontroll", None)
+            # Begrunnelsen følger bare med når redaktøren har valgt å vise den.
+            grunn = str(a.get("begrunnelse") or "").strip() if a.get("begrunnelse_vis") is True else ""
+            if not grunn:
+                e.pop("grunn", None)
+            elif e.get("grunn", {}).get(a["spraak"]) != grunn:
+                e["grunn"] = {a["spraak"]: grunn}
             e.update(tekst=a["tekst"], ttid=a["ttid"], dato=a.get("dato", ""), valg=a.get("valg", ""), ny_kilde=a.get("ny_kilde", ""))
         filer.add(sti)
         n += 1
@@ -825,6 +850,8 @@ def svar(fil):
             if a["kontroll"].get("status") not in ("stemmer", "mangler", "motsier", "uten", "ulest"):
                 raise Feil(f"{a['rid']}: ukjent status.")
             e["kontroll"] = a["kontroll"]
+        if "grunn" in a and e.get("grunn"):
+            e["grunn"] = {**{s: v for s, v in a["grunn"].items() if s in SPRAAK}, e["spraak"]: e["grunn"][e["spraak"]]}
         if "oversatt" in a:
             laast = {y["spraak"] for y in egne if y["rid"] == e["rid"]}
             for f in e["tekst"]:
@@ -991,16 +1018,17 @@ def html(d, utgave, csp=True):
         d, egne = copy.deepcopy(d), egne_tekster()
         for i, v in egne_steder(d, egne).items():
             v[1]["rid"] = i
-        d["egne"] = [{"rid": e["rid"], "spraak": e["spraak"], "ttid": e["ttid"], "kontroll": e.get("kontroll"), "foer": {f: x[e["spraak"]] for f, x in e["foer_alle"].items()}} for e in egne]
+        d["egne"] = [{"rid": e["rid"], "spraak": e["spraak"], "ttid": e["ttid"], "kontroll": e.get("kontroll"), "foer": {f: x[e["spraak"]] for f, x in e.get("foer_alle", {}).items()}} for e in egne]
     else:
-        ui = {k: v for k, v in ui.items() if not re.match(r"(bl_(?!egen$)|mine$|mineord$)", k)}
+        ui = {k: v for k, v in ui.items() if not re.match(r"(bl_(?!egen$)|mine$|mineord$|gf_|forst$|til_forst$)", k)}
     if utgave == "utkast":
         ui.update(les("web/utkast.json")["ui"])
         ui = {k: v for k, v in ui.items() if not re.match(r"(stopp_|trygg|r_|har_motor|salg_trygg|m_trygg)", k)}
     d = dict(d, ui=ui, ord=les("web/ord.json"), salg=les("data/salg.json"), grupper=les("data/grupper.json"), museer=les("data/museer.json"), aviser=les("data/aviser.json"), innsending=les("data/innsending.json"), utgave=utgave, bygd=datetime.date.today().isoformat(), versjon=(ROT / "VERSION").read_text().strip(),
              kontakt=les("data/publisering.json")["kontaktadresse"])
     grupper, per = stikkord(d)
-    d.update(stikkord=grupper, kilder=[dict(k, stikkord=per[k["id"]]) for k in d["kilder"]])
+    ref = apa.alle(d["kilder"], les("data/apa.json"))
+    d.update(stikkord=grupper, kilder=[dict(k, stikkord=per[k["id"]], apa=apa.kort(k, ref[k["id"]])) for k in d["kilder"]])
     # «<» kodes, så tekst i dataene aldri kan avslutte script-elementet.
     data = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
     sha = lambda s: "'sha256-" + base64.b64encode(hashlib.sha256(s.encode("utf-8")).digest()).decode() + "'"
@@ -1014,6 +1042,8 @@ def kontroller_alt():
     d = last()
     krev_gyldig(d)
     print("Alt er gyldig.")
+    for f in apa.feil(les("data/apa.json"), d["kilder"]):
+        print("Varsel: " + f)
     uten = [k for k in uten_emneord(d) if next(x for x in d["kilder"] if x["id"] == k)["status"] != "rejected"]
     if uten:
         print(f"Varsel: {len(uten)} kilder har ikke noe emneord. Se «Stikkord» i README.\n  " + "\n  ".join(uten))
@@ -1146,6 +1176,16 @@ def nummer():
     skriv("data/kilder.json", dumps(kilder))
 
 
+def referanser():
+    """Lister kildene der referansen i APA 7-stil mangler forfatter, år eller tittel."""
+    kilder = [k for k in les("data/kilder.json") if k["status"] != "rejected"]
+    ref = apa.alle(kilder, les("data/apa.json"))
+    for k in kilder:
+        m = apa.mangler(ref[k["id"]])
+        if m:
+            print(f"{k['nr']}\t{', '.join(m)}\t{k['tittel']}")
+
+
 def lenker():
     kilder, rapport = les("data/kilder.json"), []
     for k in kilder:
@@ -1169,7 +1209,7 @@ def lenker():
 
 
 def main(arg):
-    kommandoer = {"kontroller": kontroller_alt, "redaktor": redaktor, "utkast": utkast, "offentlig": offentlig, "notater": notater, "nummer": nummer, "lenker": lenker}
+    kommandoer = {"kontroller": kontroller_alt, "redaktor": redaktor, "utkast": utkast, "offentlig": offentlig, "notater": notater, "nummer": nummer, "referanser": referanser, "lenker": lenker}
     try:
         if len(arg) == 2 and arg[0] in ("avgjorelser", "rettelser", "svar"):
             {"avgjorelser": avgjorelser, "rettelser": rettelser, "svar": svar}[arg[0]](arg[1])

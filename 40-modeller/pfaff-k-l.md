@@ -55,19 +55,19 @@ Pfaff med svingskyttel, for tråkke, hånd eller begge deler.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Pfaff K er kjent fra omtrent 1901, og en bruksanvisning for K og L er fra omtrent 1908. Maskinene ble produsert på Pfaffs fabrikk i Kaiserslautern. (429, 149)
+Pfaff K er kjent fra omtrent 1901, og en bruksanvisning for K og L er fra omtrent 1908. Symaskinene ble produsert på Pfaffs fabrikk i Kaiserslautern. (429, 149)
 
 
 ## Dette er spesielt
 
-Samme maskin kan drives med både fot og hånd. Du tar av remmen og kobler inn håndsveiven, og da kan maskinen løftes av bordet. (149)
+Samme symaskin kan drives med både fot og hånd. Du tar av remmen og kobler inn håndsveiven, og da kan symaskinen løftes av bordet. (149)
 
 
 ## Opplysninger
@@ -85,4 +85,4 @@ Samme maskin kan drives med både fot og hånd. Du tar av remmen og kobler inn h
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

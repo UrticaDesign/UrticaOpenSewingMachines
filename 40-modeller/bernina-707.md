@@ -54,14 +54,14 @@ Friarmsmaskin med automatiske pyntesting.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Minimatic 707 er en husholdningsmaskin fra Bernina med friarm. (405)
+Minimatic 707 er en husholdningssymaskin fra Bernina med friarm. (405)
 
 
 ## Dette er spesielt
@@ -74,7 +74,7 @@ Den har tre nyttesømmer: blindsting, slangesøm og kamsiksak. Den kan også sy 
 
 Bruksanvisningen og træingen fikk beste karakter. Etter langtidsprøven på 100 timer sydde den fortsatt svært rett. (3411)
 
-Kraften i nålen var svært ulik på de to maskinene, 2,0 og 5,5 kp. Prøv derfor tykt stoff på den maskinen du har. Dette er en test fra 1971 av nye maskiner, to av hver modell. En brukt maskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3411)
+Kraften i nålen var svært ulik på de to symaskinene, 2,0 og 5,5 kp. Prøv derfor tykt stoff på den symaskinen du har. Dette er en test fra 1971 av nye symaskiner, to av hver modell. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3411)
 
 
 ## Opplysninger
@@ -95,4 +95,4 @@ Kraften i nålen var svært ulik på de to maskinene, 2,0 og 5,5 kp. Prøv derfo
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

@@ -53,14 +53,14 @@ Zigzagmaskin fra Janome, solgt med det amerikanske navnet New Home.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-New Home var et gammelt amerikansk symaskinfirma. Janome i Tokyo kjøpte det i 1960, og 532 er en av de første maskinene som ble solgt med New Home-navnet etterpå. (547, 171)
+New Home var et gammelt amerikansk symaskinfirma. Janome i Tokyo kjøpte det i 1960, og 532 er en av de første symaskinene som ble solgt med New Home-navnet etterpå. (547, 171)
 
 
 ## Dette er spesielt
@@ -87,4 +87,4 @@ En stopper hjelper deg med å holde riktig bredde når du syr knapphull. (171)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

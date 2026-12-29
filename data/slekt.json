@@ -1,0 +1,886 @@
+{
+ "tittel": {
+  "no": "Symaskiner i slekt",
+  "da": "Symaskiner i slægt",
+  "sv": "Symaskiner i släkt",
+  "en": "Related sewing machines",
+  "de": "Verwandte Nähmaschinen"
+ },
+ "ingress": {
+  "no": "Noen symaskiner har en lillesøster, en utgave med friarm eller en etterfølger som arvet mekanikken. Her ser du familiene, og når symaskinene ble laget.",
+  "da": "Nogle symaskiner har en lillesøster, en udgave med friarm eller en efterfølger, der arvede mekanikken. Her ser du familierne, og hvornår symaskinerne blev lavet.",
+  "sv": "Vissa symaskiner har en lillasyster, en utgåva med friarm eller en efterföljare som ärvde mekaniken. Här ser du familjerna och när symaskinerna tillverkades.",
+  "en": "Some sewing machines have a little sister, a free-arm version or a successor that inherited the mechanism. Here you can see the families, and when the sewing machines were made.",
+  "de": "Manche Nähmaschinen haben eine kleine Schwester, eine Ausführung mit Freiarm oder eine Nachfolgerin, die die Mechanik geerbt hat. Hier siehst du die Familien und wann die Nähmaschinen gebaut wurden."
+ },
+ "forbehold": {
+  "no": "Bare dokumentert slektskap er med. To symaskiner kan være i slekt selv om de ikke står her.",
+  "da": "Kun dokumenteret slægtskab er med. To symaskiner kan være i slægt, selv om de ikke står her.",
+  "sv": "Bara dokumenterat släktskap är med. Två symaskiner kan vara släkt även om de inte står här.",
+  "en": "Only documented relationships are included. Two sewing machines may be related even if they are not shown here.",
+  "de": "Nur belegte Verwandtschaften sind aufgenommen. Zwei Nähmaschinen können verwandt sein, auch wenn sie hier nicht stehen."
+ },
+ "deler": [
+  {
+   "id": "singer66",
+   "tittel": {
+    "no": "Den store som ble liten",
+    "da": "Den store, der blev lille",
+    "sv": "Den stora som blev liten",
+    "en": "The big one that became small",
+    "de": "Die Große, die klein wurde"
+   },
+   "hoyde": 140,
+   "plass": {
+    "singer-66": [
+     18,
+     50
+    ],
+    "singer-99k": [
+     50,
+     50
+    ],
+    "singer-185k": [
+     82,
+     50
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "s66-99",
+     "par": [
+      [
+       "singer-66",
+       "singer-99k"
+      ]
+     ],
+     "aar": 1911,
+     "type": "utgave",
+     "tekst": {
+      "no": "Klasse 66 var stor og sto ofte i et bord. Klasse 99 skulle være lettere å flytte. Den er omtrent tre firedeler så stor, men har samme mekanisme, og mange deler er de samme.",
+      "da": "Klasse 66 var stor og stod ofte i et bord. Klasse 99 skulle være lettere at flytte. Den er cirka tre fjerdedele så stor, men har samme mekanisme, og mange dele er de samme.",
+      "sv": "Klass 66 var stor och stod ofta i ett bord. Klass 99 skulle vara lättare att flytta. Den är ungefär tre fjärdedelar så stor men har samma mekanism, och många delar är desamma.",
+      "en": "Class 66 was large and often stood in a table. Class 99 was meant to be easier to move. It is about three quarters the size but has the same mechanism, and many parts are the same.",
+      "de": "Die Klasse 66 war groß und stand oft in einem Tisch. Die Klasse 99 sollte leichter zu bewegen sein. Sie ist etwa drei Viertel so groß, hat aber denselben Mechanismus, und viele Teile sind gleich."
+     },
+     "kilder": [
+      "ssi-99"
+     ]
+    },
+    {
+     "id": "s99-185",
+     "par": [
+      [
+       "singer-99k",
+       "singer-185k"
+      ]
+     ],
+     "aar": 1958,
+     "type": "bygg",
+     "tekst": {
+      "no": "I 1958 fikk den gamle symaskinen et nytt, avrundet skall og navnet 185K. Under skallet sitter den samme mekanikken som i 99K.",
+      "da": "I 1958 fik den gamle symaskine en ny, afrundet skal og navnet 185K. Under skallen sidder den samme mekanik som i 99K.",
+      "sv": "År 1958 fick den gamla symaskinen ett nytt, rundat skal och namnet 185K. Under skalet sitter samma mekanik som i 99K.",
+      "en": "In 1958 the old sewing machine was given a new, rounded shell and the name 185K. Under the shell is the same mechanism as in the 99K.",
+      "de": "1958 bekam die alte Nähmaschine eine neue, abgerundete Hülle und den Namen 185K. Darunter sitzt dieselbe Mechanik wie in der 99K."
+     },
+     "kilder": [
+      "ssi-185"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "singer27",
+   "tittel": {
+    "no": "To størrelser med båtskyttel",
+    "da": "To størrelser med bådskytte",
+    "sv": "Två storlekar med båtskyttel",
+    "en": "Two sizes with a boat-shaped shuttle",
+    "de": "Zwei Größen mit Schiffchen"
+   },
+   "hoyde": 120,
+   "plass": {
+    "singer-27-127": [
+     28,
+     50
+    ],
+    "singer-28-128": [
+     72,
+     50
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "s27-28",
+     "par": [
+      [
+       "singer-27-127",
+       "singer-28-128"
+      ]
+     ],
+     "aar": 1891,
+     "type": "utgave",
+     "tekst": {
+      "no": "28 og 128 er de små utgavene av 27 og 127, omtrent trekvart så store. Årstallet er det første som er kjent for begge.",
+      "da": "28 og 128 er de små udgaver af 27 og 127, cirka trekvart så store. Årstallet er det første, der kendes for begge.",
+      "sv": "28 och 128 är de små utgåvorna av 27 och 127, ungefär trekvart så stora. Årtalet är det första som är känt för båda.",
+      "en": "The 28 and 128 are the small versions of the 27 and 127, about three quarters the size. The year is the first known for both.",
+      "de": "28 und 128 sind die kleinen Ausführungen von 27 und 127, etwa drei Viertel so groß. Das Jahr ist das erste, das für beide bekannt ist."
+     },
+     "kilder": [
+      "wikipedia-singer-27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "singer400",
+   "tittel": {
+    "no": "Søstrene med den skrå nålen",
+    "da": "Søstrene med den skrå nål",
+    "sv": "Systrarna med den sneda nålen",
+    "en": "The sisters with the slanted needle",
+    "de": "Die Schwestern mit der schrägen Nadel"
+   },
+   "hoyde": 220,
+   "plass": {
+    "singer-401": [
+     24,
+     50
+    ],
+    "singer-404": [
+     76,
+     22
+    ],
+    "singer-411-431": [
+     76,
+     78
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "s401-404",
+     "par": [
+      [
+       "singer-401",
+       "singer-404"
+      ]
+     ],
+     "aar": 1958,
+     "type": "utgave",
+     "tekst": {
+      "no": "401 har mange mønstre innebygd. Den som bare trengte rettsøm, kunne fra 1958 velge 404, rettsømsutgaven i samme serie.",
+      "da": "401 har mange indbyggede mønstre. Den, der kun havde brug for ligesøm, kunne fra 1958 vælge 404, ligesømsudgaven i samme serie.",
+      "sv": "401 har många inbyggda mönster. Den som bara behövde raksöm kunde från 1958 välja 404, raksömsutgåvan i samma serie.",
+      "en": "The 401 has many built-in patterns. Those who only needed straight stitch could from 1958 choose the 404, the straight-stitch version in the same series.",
+      "de": "Die 401 hat viele eingebaute Muster. Wer nur Geradstich brauchte, konnte ab 1958 die 404 wählen, die Geradstich-Ausführung derselben Serie."
+     },
+     "kilder": [
+      "ismacs-singer-400"
+     ]
+    },
+    {
+     "id": "s401-411",
+     "par": [
+      [
+       "singer-401",
+       "singer-411-431"
+      ]
+     ],
+     "aar": 1959,
+     "type": "bygg",
+     "tekst": {
+      "no": "401 ble laget i Anderson i USA. På Singers fabrikk i Karlsruhe ble det fra 1959 laget symaskiner som bygger på samme idé, 411G og 431G. Den siste har friarm.",
+      "da": "401 blev lavet i Anderson i USA. På Singers fabrik i Karlsruhe blev der fra 1959 lavet symaskiner, som bygger på samme idé, 411G og 431G. Den sidste har friarm.",
+      "sv": "401 tillverkades i Anderson i USA. På Singers fabrik i Karlsruhe tillverkades från 1959 symaskiner som bygger på samma idé, 411G och 431G. Den senare har friarm.",
+      "en": "The 401 was made in Anderson in the USA. From 1959 Singer’s factory in Karlsruhe made sewing machines built on the same idea, the 411G and 431G. The latter has a free arm.",
+      "de": "Die 401 wurde in Anderson in den USA gebaut. In Singers Werk in Karlsruhe entstanden ab 1959 Nähmaschinen nach derselben Idee, die 411G und die 431G. Letztere hat einen Freiarm."
+     },
+     "kilder": [
+      "ssi-411-431",
+      "ismacs-singer-400"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "singer301",
+   "tittel": {
+    "no": "Samme spole i to lette symaskiner",
+    "da": "Samme spole i to lette symaskiner",
+    "sv": "Samma spole i två lätta symaskiner",
+    "en": "The same bobbin in two light sewing machines",
+    "de": "Dieselbe Spule in zwei leichten Nähmaschinen"
+   },
+   "hoyde": 120,
+   "plass": {
+    "singer-221-222": [
+     28,
+     50
+    ],
+    "singer-301": [
+     72,
+     50
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "s221-301",
+     "par": [
+      [
+       "singer-221-222",
+       "singer-301"
+      ]
+     ],
+     "aar": 1951,
+     "type": "del",
+     "tekst": {
+      "no": "301 har full størrelse og skrå nål, men bruker samme spole som den lille 221. Om resten av konstruksjonen er i slekt, er ikke kjent.",
+      "da": "301 har fuld størrelse og skrå nål, men bruger samme spole som den lille 221. Om resten af konstruktionen er i slægt, vides ikke.",
+      "sv": "301 har full storlek och sned nål men använder samma spole som den lilla 221. Om resten av konstruktionen är släkt är inte känt.",
+      "en": "The 301 is full size with a slanted needle, but uses the same bobbin as the little 221. Whether the rest of the design is related is not known.",
+      "de": "Die 301 hat volle Größe und eine schräge Nadel, verwendet aber dieselbe Spule wie die kleine 221. Ob der Rest der Konstruktion verwandt ist, ist nicht bekannt."
+     },
+     "kilder": [
+      "ssi-301",
+      "singer-301-manual"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "klasse15",
+   "tittel": {
+    "no": "Én symaskintype på to kontinenter",
+    "da": "Én symaskinetype på to kontinenter",
+    "sv": "En symaskinstyp på två kontinenter",
+    "en": "One type of sewing machine on two continents",
+    "de": "Ein Nähmaschinentyp auf zwei Kontinenten"
+   },
+   "hoyde": 120,
+   "plass": {
+    "singer-15-88-89": [
+     28,
+     50
+    ],
+    "japansk-ha-1": [
+     72,
+     50
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "s15-ha1",
+     "par": [
+      [
+       "singer-15-88-89",
+       "japansk-ha-1"
+      ]
+     ],
+     "aar": 1947,
+     "type": "bygg",
+     "tekst": {
+      "no": "I 1947 laget japanske firmaer felles tegninger for HA-1. Den har samme mekaniske konstruksjon som eldre Singer 15, men er ikke helt lik. Fabrikkene kunne dermed lage samme symaskintype, og den ble solgt under mange navn.",
+      "da": "I 1947 lavede japanske firmaer fælles tegninger til HA-1. Den har samme mekaniske konstruktion som ældre Singer 15, men er ikke helt ens. Fabrikkerne kunne dermed lave samme symaskinetype, og den blev solgt under mange navne.",
+      "sv": "År 1947 tog japanska företag fram gemensamma ritningar för HA-1. Den har samma mekaniska konstruktion som äldre Singer 15 men är inte helt likadan. Fabrikerna kunde därmed göra samma symaskinstyp, och den såldes under många namn.",
+      "en": "In 1947 Japanese firms drew up shared drawings for the HA-1. It has the same mechanical design as older Singer 15 sewing machines but is not identical. The factories could then make the same type of sewing machine, and it was sold under many names.",
+      "de": "1947 erstellten japanische Firmen gemeinsame Zeichnungen für die HA-1. Sie hat dieselbe mechanische Konstruktion wie ältere Singer 15, ist aber nicht völlig gleich. So konnten die Fabriken denselben Nähmaschinentyp bauen, und er wurde unter vielen Namen verkauft."
+     },
+     "kilder": [
+      "kahaku-ha1-2023",
+      "ha1-manual",
+      "needlebar-badged"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elna1",
+   "tittel": {
+    "no": "Fra den første Elna til mønsterskivene",
+    "da": "Fra den første Elna til mønsterskiverne",
+    "sv": "Från den första Elna till mönsterskivorna",
+    "en": "From the first Elna to the pattern discs",
+    "de": "Von der ersten Elna zu den Musterscheiben"
+   },
+   "hoyde": 120,
+   "plass": {
+    "elna-1-grasshopper": [
+     28,
+     50
+    ],
+    "elna-supermatic": [
+     72,
+     50
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "elna1-super",
+     "par": [
+      [
+       "elna-1-grasshopper",
+       "elna-supermatic"
+      ]
+     ],
+     "aar": 1952,
+     "type": "etter",
+     "tekst": {
+      "no": "Den første Elna ble laget til 1952. Da kom Supermatic og tok over. Den nye hadde løse skiver som styrte pyntestingene.",
+      "da": "Den første Elna blev lavet til 1952. Da kom Supermatic og tog over. Den nye havde løse skiver, som styrede pyntestingene.",
+      "sv": "Den första Elna tillverkades till 1952. Då kom Supermatic och tog över. Den nya hade lösa skivor som styrde prydnadsstygnen.",
+      "en": "The first Elna was made until 1952. Then the Supermatic came and took over. The new one had loose discs that controlled the decorative stitches.",
+      "de": "Die erste Elna wurde bis 1952 gebaut. Dann kam die Supermatic und löste sie ab. Die neue hatte lose Scheiben, die die Zierstiche steuerten."
+     },
+     "kilder": [
+      "needlebar-elna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elnastar",
+   "tittel": {
+    "no": "Eldre symaskiner får ny drakt",
+    "da": "Ældre symaskiner får ny dragt",
+    "sv": "Äldre symaskiner får ny dräkt",
+    "en": "Older sewing machines get a new look",
+    "de": "Ältere Nähmaschinen bekommen ein neues Kleid"
+   },
+   "hoyde": 220,
+   "plass": {
+    "elna-zig-zag": [
+     24,
+     22
+    ],
+    "elna-automatic": [
+     24,
+     78
+    ],
+    "elna-star": [
+     76,
+     50
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "elna-zz-star",
+     "par": [
+      [
+       "elna-zig-zag",
+       "elna-star"
+      ]
+     ],
+     "aar": 1964,
+     "type": "del",
+     "tekst": {
+      "no": "Elna Zig-Zag kom i 1956 med rund kropp. Da Star-serien kom i 1964, fikk også Zig-Zag den samme kantede formen.",
+      "da": "Elna Zig-Zag kom i 1956 med rund krop. Da Star-serien kom i 1964, fik også Zig-Zag den samme kantede form.",
+      "sv": "Elna Zig-Zag kom 1956 med rund kropp. När Star-serien kom 1964 fick även Zig-Zag samma kantiga form.",
+      "en": "The Elna Zig-Zag came in 1956 with a rounded body. When the Star series arrived in 1964, the Zig-Zag was given the same angular shape.",
+      "de": "Die Elna Zig-Zag kam 1956 mit rundem Gehäuse. Als 1964 die Star-Serie erschien, bekam auch die Zig-Zag dieselbe kantige Form."
+     },
+     "kilder": [
+      "ismacs-elna-zz"
+     ]
+    },
+    {
+     "id": "elna-auto-star",
+     "par": [
+      [
+       "elna-automatic",
+       "elna-star"
+      ]
+     ],
+     "aar": 1964,
+     "type": "utgave",
+     "tekst": {
+      "no": "Automatic fra 1959 hadde løse mønsterskiver. Fra 1964 hørte den til Star-serien, og da var sju sting bygd inn i tillegg.",
+      "da": "Automatic fra 1959 havde løse mønsterskiver. Fra 1964 hørte den til Star-serien, og da var syv sting også bygget ind.",
+      "sv": "Automatic från 1959 hade lösa mönsterskivor. Från 1964 hörde den till Star-serien, och då var dessutom sju stygn inbyggda.",
+      "en": "The Automatic from 1959 had loose pattern discs. From 1964 it belonged to the Star series, and by then seven stitches were built in as well.",
+      "de": "Die Automatic von 1959 hatte lose Musterscheiben. Ab 1964 gehörte sie zur Star-Serie, und nun waren zusätzlich sieben Stiche eingebaut."
+     },
+     "kilder": [
+      "ismacs-elna-automatic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bernina125",
+   "tittel": {
+    "no": "Friarmen som lærte zigzag",
+    "da": "Friarmen, der lærte zigzag",
+    "sv": "Friarmen som lärde sig sicksack",
+    "en": "The free arm that learned zigzag",
+    "de": "Der Freiarm, der Zickzack lernte"
+   },
+   "hoyde": 120,
+   "plass": {
+    "bernina-121": [
+     28,
+     50
+    ],
+    "bernina-125": [
+     72,
+     50
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "b121-125",
+     "par": [
+      [
+       "bernina-121",
+       "bernina-125"
+      ]
+     ],
+     "aar": 1945,
+     "type": "etter",
+     "tekst": {
+      "no": "121 fra 1943 hadde friarm, men sydde bare rettsøm. To år senere kom 125, som også sydde zigzagsøm på friarmen.",
+      "da": "121 fra 1943 havde friarm, men syede kun ligesøm. To år senere kom 125, som også syede zigzagsøm på friarmen.",
+      "sv": "121 från 1943 hade friarm men sydde bara raksöm. Två år senare kom 125, som även sydde sicksacksöm på friarmen.",
+      "en": "The 121 from 1943 had a free arm but sewed only straight stitch. Two years later came the 125, which also sewed zigzag on the free arm.",
+      "de": "Die 121 von 1943 hatte einen Freiarm, nähte aber nur Geradstich. Zwei Jahre später kam die 125, die auf dem Freiarm auch Zickzack nähte."
+     },
+     "kilder": [
+      "nmv-bernina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "record",
+   "tittel": {
+    "no": "Record-familien",
+    "da": "Record-familien",
+    "sv": "Record-familjen",
+    "en": "The Record family",
+    "de": "Die Record-Familie"
+   },
+   "hoyde": 220,
+   "plass": {
+    "bernina-530": [
+     18,
+     25
+    ],
+    "bernina-record-730": [
+     50,
+     25
+    ],
+    "bernina-830": [
+     82,
+     25
+    ],
+    "bernina-532": [
+     18,
+     78
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "b530-532",
+     "par": [
+      [
+       "bernina-530",
+       "bernina-532"
+      ]
+     ],
+     "aar": null,
+     "type": "utgave",
+     "tekst": {
+      "no": "532 er den enklere søsteren til 530. De deler bruksanvisning, og 532 syr zigzagsøm, men mangler automatikken for pyntesting. Det er ikke kjent når den kom.",
+      "da": "532 er den enklere søster til 530. De deler brugsanvisning, og 532 syer zigzagsøm, men mangler automatikken til pyntesting. Det vides ikke, hvornår den kom.",
+      "sv": "532 är den enklare systern till 530. De delar bruksanvisning, och 532 syr sicksacksöm men saknar automatiken för prydnadsstygn. Det är inte känt när den kom.",
+      "en": "The 532 is the simpler sister of the 530. They share a manual, and the 532 sews zigzag but lacks the automatic decorative stitches. It is not known when it came.",
+      "de": "Die 532 ist die einfachere Schwester der 530. Sie teilen sich eine Anleitung; die 532 näht Zickzack, hat aber keine Zierstichautomatik. Wann sie kam, ist nicht bekannt."
+     },
+     "kilder": [
+      "bernina-530-532-manual"
+     ]
+    },
+    {
+     "id": "b530-730",
+     "par": [
+      [
+       "bernina-530",
+       "bernina-record-730"
+      ]
+     ],
+     "aar": 1967,
+     "type": "etter",
+     "tekst": {
+      "no": "Record-serien begynte med 530 i 1954. Record 730 hører til den samme serien og er datert til omtrent 1967.",
+      "da": "Record-serien begyndte med 530 i 1954. Record 730 hører til den samme serie og er dateret til cirka 1967.",
+      "sv": "Record-serien började med 530 år 1954. Record 730 hör till samma serie och dateras till ungefär 1967.",
+      "en": "The Record series began with the 530 in 1954. The Record 730 belongs to the same series and is dated to about 1967.",
+      "de": "Die Record-Serie begann 1954 mit der 530. Die Record 730 gehört zur selben Serie und wird auf etwa 1967 datiert."
+     },
+     "kilder": [
+      "nmv-bernina"
+     ]
+    },
+    {
+     "id": "b730-830",
+     "par": [
+      [
+       "bernina-record-730",
+       "bernina-830"
+      ]
+     ],
+     "aar": 1971,
+     "type": "etter",
+     "tekst": {
+      "no": "I 1971 kom 830 med en mer moderne form.",
+      "da": "I 1971 kom 830 med en mere moderne form.",
+      "sv": "År 1971 kom 830 med en modernare form.",
+      "en": "In 1971 the 830 came with a more modern shape.",
+      "de": "1971 kam die 830 mit einer moderneren Form."
+     },
+     "kilder": [
+      "nmv-bernina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "husqvarna21",
+   "tittel": {
+    "no": "Med friarm eller flat plate",
+    "da": "Med friarm eller flad plade",
+    "sv": "Med friarm eller platt bädd",
+    "en": "With a free arm or a flat bed",
+    "de": "Mit Freiarm oder flachem Bett"
+   },
+   "hoyde": 120,
+   "plass": {
+    "husqvarna-automatic-21": [
+     28,
+     50
+    ],
+    "husqvarna-51a": [
+     72,
+     50
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "h21-51",
+     "par": [
+      [
+       "husqvarna-automatic-21",
+       "husqvarna-51a"
+      ]
+     ],
+     "aar": 1960,
+     "type": "utgave",
+     "tekst": {
+      "no": "51 A er i slekt med 21 A. Forskjellen er at 51 A har flat plate i stedet for friarm.",
+      "da": "51 A er i slægt med 21 A. Forskellen er, at 51 A har flad plade i stedet for friarm.",
+      "sv": "51 A är släkt med 21 A. Skillnaden är att 51 A har platt bädd i stället för friarm.",
+      "en": "The 51 A is related to the 21 A. The difference is that the 51 A has a flat bed instead of a free arm.",
+      "de": "Die 51 A ist mit der 21 A verwandt. Der Unterschied: Die 51 A hat ein flaches Bett statt eines Freiarms."
+     },
+     "kilder": [
+      "heltborg-husqvarna"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pfaff30",
+   "tittel": {
+    "no": "Veien fram til Pfaff 30",
+    "da": "Vejen frem til Pfaff 30",
+    "sv": "Vägen fram till Pfaff 30",
+    "en": "The road to the Pfaff 30",
+    "de": "Der Weg zur Pfaff 30"
+   },
+   "hoyde": 220,
+   "plass": {
+    "pfaff-31": [
+     24,
+     22
+    ],
+    "pfaff-103": [
+     24,
+     78
+    ],
+    "pfaff-30": [
+     76,
+     50
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "p31-30",
+     "par": [
+      [
+       "pfaff-31",
+       "pfaff-30"
+      ]
+     ],
+     "aar": 1933,
+     "type": "etter",
+     "tekst": {
+      "no": "31 kom omkring 1916. Omkring 1933 ble den avløst av 30. Begge syr bare rettsøm.",
+      "da": "31 kom omkring 1916. Omkring 1933 blev den afløst af 30. Begge syer kun ligesøm.",
+      "sv": "31 kom omkring 1916. Omkring 1933 avlöstes den av 30. Båda syr bara raksöm.",
+      "en": "The 31 came around 1916. Around 1933 it was replaced by the 30. Both sew only straight stitch.",
+      "de": "Die 31 kam um 1916. Um 1933 wurde sie von der 30 abgelöst. Beide nähen nur Geradstich."
+     },
+     "kilder": [
+      "wikipedia-pfaff"
+     ]
+    },
+    {
+     "id": "p103-30",
+     "par": [
+      [
+       "pfaff-103",
+       "pfaff-30"
+      ]
+     ],
+     "aar": 1933,
+     "type": "etter",
+     "tekst": {
+      "no": "Også 103 kom før 30. Den har rund spole og en griper av typen Wheeler & Wilson.",
+      "da": "Også 103 kom før 30. Den har rund spole og en griber af typen Wheeler & Wilson.",
+      "sv": "Även 103 kom före 30. Den har rund spole och en gripare av typen Wheeler & Wilson.",
+      "en": "The 103 also came before the 30. It has a round bobbin and a hook of the Wheeler & Wilson type.",
+      "de": "Auch die 103 kam vor der 30. Sie hat eine runde Spule und einen Greifer vom Typ Wheeler & Wilson."
+     },
+     "kilder": [
+      "nmv-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pfaff11",
+   "tittel": {
+    "no": "Skytteler som svinger i en bue",
+    "da": "Skytter, der svinger i en bue",
+    "sv": "Skyttlar som svänger i en båge",
+    "en": "Shuttles that swing in an arc",
+    "de": "Schiffchen, die im Bogen schwingen"
+   },
+   "hoyde": 120,
+   "plass": {
+    "pfaff-11": [
+     28,
+     50
+    ],
+    "pfaff-12": [
+     72,
+     50
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "p11-12",
+     "par": [
+      [
+       "pfaff-11",
+       "pfaff-12"
+      ]
+     ],
+     "aar": 1916,
+     "type": "del",
+     "tekst": {
+      "no": "12 fra omtrent 1916 har en skyttel som svinger i en bue, akkurat som på 11.",
+      "da": "12 fra cirka 1916 har en skytte, der svinger i en bue, præcis som på 11.",
+      "sv": "12 från ungefär 1916 har en skyttel som svänger i en båge, precis som på 11.",
+      "en": "The 12 from about 1916 has a shuttle that swings in an arc, just as on the 11.",
+      "de": "Die 12 von etwa 1916 hat ein Schiffchen, das im Bogen schwingt, genau wie bei der 11."
+     },
+     "kilder": [
+      "nmv-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pfaff230",
+   "tittel": {
+    "no": "Fem søsken fra Pfaff",
+    "da": "Fem søskende fra Pfaff",
+    "sv": "Fem syskon från Pfaff",
+    "en": "Five siblings from Pfaff",
+    "de": "Fünf Geschwister von Pfaff"
+   },
+   "hoyde": 300,
+   "plass": {
+    "pfaff-230": [
+     18,
+     15
+    ],
+    "pfaff-260": [
+     18,
+     85
+    ],
+    "pfaff-360": [
+     50,
+     50
+    ],
+    "pfaff-332": [
+     82,
+     15
+    ],
+    "pfaff-362": [
+     82,
+     85
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "p230-260-360",
+     "par": [
+      [
+       "pfaff-230",
+       "pfaff-260"
+      ],
+      [
+       "pfaff-230",
+       "pfaff-360"
+      ],
+      [
+       "pfaff-260",
+       "pfaff-360"
+      ]
+     ],
+     "aar": 1955,
+     "type": "bygg",
+     "tekst": {
+      "no": "Tre symaskiner bygger på samme eller lignende konstruksjon, men er laget for ulike hjem. 230 har motoren utenpå og står i bord eller skap. På 260 er motoren gjemt under en flat plate. 360 er bærbar og har friarm.",
+      "da": "Tre symaskiner bygger på samme eller lignende konstruktion, men er lavet til forskellige hjem. 230 har motoren udenpå og står i bord eller skab. På 260 er motoren gemt under en flad plade. 360 er bærbar og har friarm.",
+      "sv": "Tre symaskiner bygger på samma eller liknande konstruktion men är gjorda för olika hem. 230 har motorn på utsidan och står i bord eller skåp. På 260 är motorn gömd under en platt bädd. 360 är bärbar och har friarm.",
+      "en": "Three sewing machines share the same or a similar design but were made for different homes. The 230 has its motor on the outside and stands in a table or cabinet. On the 260 the motor is hidden under a flat bed. The 360 is portable and has a free arm.",
+      "de": "Drei Nähmaschinen beruhen auf gleicher oder ähnlicher Konstruktion, sind aber für verschiedene Haushalte gemacht. Die 230 hat den Motor außen und steht im Tisch oder Schrank. Bei der 260 ist der Motor unter einem flachen Bett verborgen. Die 360 ist tragbar und hat einen Freiarm."
+     },
+     "kilder": [
+      "kutak-230"
+     ]
+    },
+    {
+     "id": "p332-362",
+     "par": [
+      [
+       "pfaff-230",
+       "pfaff-332"
+      ],
+      [
+       "pfaff-260",
+       "pfaff-362"
+      ]
+     ],
+     "aar": 1955,
+     "type": "utgave",
+     "tekst": {
+      "no": "To av dem fikk også egne utgaver med friarm: 332 er friarmsutgaven av 230, og 362 er friarmsutgaven av 260.",
+      "da": "To af dem fik også egne udgaver med friarm: 332 er friarmsudgaven af 230, og 362 er friarmsudgaven af 260.",
+      "sv": "Två av dem fick också egna utgåvor med friarm: 332 är friarmsutgåvan av 230, och 362 är friarmsutgåvan av 260.",
+      "en": "Two of them also had their own free-arm versions: the 332 is the free-arm version of the 230, and the 362 is the free-arm version of the 260.",
+      "de": "Zwei von ihnen bekamen auch eigene Freiarm-Ausführungen: Die 332 ist die Freiarm-Ausführung der 230, die 362 die der 260."
+     },
+     "kilder": [
+      "wikipedia-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pfaff1222",
+   "tittel": {
+    "no": "Med og uten mating ovenfra",
+    "da": "Med og uden fremføring ovenfra",
+    "sv": "Med och utan matning ovanifrån",
+    "en": "With and without feed from above",
+    "de": "Mit und ohne Transport von oben"
+   },
+   "hoyde": 120,
+   "plass": {
+    "pfaff-1222": [
+     28,
+     50
+    ],
+    "pfaff-1212": [
+     72,
+     50
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "p1222-1212",
+     "par": [
+      [
+       "pfaff-1222",
+       "pfaff-1212"
+      ]
+     ],
+     "aar": null,
+     "type": "bygg",
+     "tekst": {
+      "no": "1222 mater stoffet både ovenfra og nedenfra. 1212 er bygd på samme måte, men mater bare nedenfra. Det er ikke kjent når 1212 kom.",
+      "da": "1222 fører stoffet både ovenfra og nedefra. 1212 er bygget på samme måde, men fører kun nedefra. Det vides ikke, hvornår 1212 kom.",
+      "sv": "1222 matar tyget både ovanifrån och underifrån. 1212 är byggd på samma sätt men matar bara underifrån. Det är inte känt när 1212 kom.",
+      "en": "The 1222 feeds the fabric from both above and below. The 1212 is built the same way but feeds only from below. It is not known when the 1212 came.",
+      "de": "Die 1222 transportiert den Stoff von oben und unten. Die 1212 ist gleich gebaut, transportiert aber nur von unten. Wann die 1212 kam, ist nicht bekannt."
+     },
+     "kilder": [
+      "pfaff-1222-service"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vesta",
+   "tittel": {
+    "no": "Fra Altenburg til Schweinfurt",
+    "da": "Fra Altenburg til Schweinfurt",
+    "sv": "Från Altenburg till Schweinfurt",
+    "en": "From Altenburg to Schweinfurt",
+    "de": "Von Altenburg nach Schweinfurt"
+   },
+   "hoyde": 120,
+   "plass": {
+    "vesta-zz-302": [
+     28,
+     50
+    ],
+    "meister-101": [
+     72,
+     50
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "vesta-meister",
+     "par": [
+      [
+       "vesta-zz-302",
+       "meister-101"
+      ]
+     ],
+     "aar": 1947,
+     "type": "bygg",
+     "tekst": {
+      "no": "Meister 101 ble laget i Schweinfurt fra 1947. Mekanikken bygger på en eldre symaskin fra Vesta i Altenburg. Hvilken modell det var, er ikke oppgitt. ZZ 302 er den eldre Vesta-symaskinen som er med her, så streken er usikker.",
+      "da": "Meister 101 blev lavet i Schweinfurt fra 1947. Mekanikken bygger på en ældre symaskine fra Vesta i Altenburg. Hvilken model det var, er ikke oplyst. ZZ 302 er den ældre Vesta-symaskine, der er med her, så stregen er usikker.",
+      "sv": "Meister 101 tillverkades i Schweinfurt från 1947. Mekaniken bygger på en äldre symaskin från Vesta i Altenburg. Vilken modell det var anges inte. ZZ 302 är den äldre Vesta-symaskin som är med här, så strecket är osäkert.",
+      "en": "The Meister 101 was made in Schweinfurt from 1947. Its mechanism is based on an older sewing machine from Vesta in Altenburg. Which model is not stated. The ZZ 302 is the older Vesta included here, so the line is uncertain.",
+      "de": "Die Meister 101 wurde ab 1947 in Schweinfurt gebaut. Ihre Mechanik beruht auf einer älteren Nähmaschine von Vesta in Altenburg. Welches Modell es war, ist nicht angegeben. Die ZZ 302 ist die ältere Vesta, die hier vorkommt, daher ist die Linie unsicher."
+     },
+     "kilder": [
+      "nmv-meister",
+      "nmv-vesta"
+     ],
+     "usikker": true
+    }
+   ]
+  }
+ ]
+}

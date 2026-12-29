@@ -177,10 +177,10 @@
     },
     "spenning": {
       "tekst": {
-        "no": "Sammenlign voltallet på maskinens merkeplate med strømnettet",
-        "da": "Sammenlign spændingen på maskinens mærkeplade med elnettet",
-        "sv": "Jämför spänningen på maskinens märkplåt med elnätet",
-        "en": "Compare the voltage on the machine's plate with the mains",
+        "no": "Sammenlign voltallet på symaskinens merkeplate med strømnettet",
+        "da": "Sammenlign spændingen på symaskinens mærkeplade med elnettet",
+        "sv": "Jämför spänningen på symaskinens märkplåt med elnätet",
+        "en": "Compare the voltage on the sewing machine's plate with the mains",
         "de": "Vergleiche die Spannung auf dem Typenschild mit dem Stromnetz"
       },
       "nivaa": "trenger_kilde",
@@ -232,11 +232,11 @@
     "spesielt": [
       {
         "tekst": {
-          "no": "362 Automatic har innebygd nåletreder. Stopmatic stopper maskinen med nålen oppe, så stoffet er lett å ta ut.",
-          "da": "362 Automatic har indbygget nåletråder. Stopmatic stopper maskinen med nålen oppe, så stoffet er let at tage ud.",
-          "sv": "362 Automatic har inbyggd nålpåträdare. Stopmatic stannar maskinen med nålen uppe, så att tyget är lätt att ta ut.",
-          "en": "The 362 Automatic has a built-in needle threader. Stopmatic stops the machine with the needle up, so the fabric is easy to remove.",
-          "de": "Die 362 Automatic hat einen eingebauten Nadeleinfädler. Stopmatic hält die Maschine mit hochgestellter Nadel an, so lässt sich der Stoff leicht herausnehmen."
+          "no": "362 Automatic har innebygd nåletreder. Stopmatic stopper symaskinen med nålen oppe, så stoffet er lett å ta ut.",
+          "da": "362 Automatic har indbygget nåletråder. Stopmatic stopper symaskinen med nålen oppe, så stoffet er let at tage ud.",
+          "sv": "362 Automatic har inbyggd nålpåträdare. Stopmatic stannar symaskinen med nålen uppe, så att tyget är lätt att ta ut.",
+          "en": "The 362 Automatic has a built-in needle threader. Stopmatic stops the sewing machine with the needle up, so the fabric is easy to remove.",
+          "de": "Die 362 Automatic hat einen eingebauten Nadeleinfädler. Stopmatic hält die Nähmaschine mit hochgestellter Nadel an, so lässt sich der Stoff leicht herausnehmen."
         },
         "kilder": [
           "pfaff-362-manual-de"

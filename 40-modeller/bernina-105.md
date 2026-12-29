@@ -45,7 +45,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Første husholdningsmaskin i 1932, zigzag i 1938 og bærbar zigzagmaskin i 1945. Trykkfot med klips i 1954. 830 kom i 1971 og solgte best i elleve år."
+    hva_kilden_skrev: "Første husholdningssymaskin i 1932, zigzag i 1938 og bærbar zigzagmaskin i 1945. Trykkfot med klips i 1954. 830 kom i 1971 og solgte best i elleve år."
   - nr: 560
     id: "facebook-bernina-105"
     tittel: "Restoring a 1945 Bernina KL 105 treadle sewing machine"
@@ -56,29 +56,29 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: true
     rettigheter: "vernet"
-    hva_kilden_skrev: "Eier av en Bernina KL 105 som ble solgt i 1945. Maskinen har tråkke, roterende griper og mål i metrisk system. Den syr bakover, og transportøren kan senkes. Innlegget oppgir at modellen kom i 1932."
+    hva_kilden_skrev: "Eier av en Bernina KL 105 som ble solgt i 1945. Symaskinen har tråkke, roterende griper og mål i metrisk system. Den syr bakover, og transportøren kan senkes. Innlegget oppgir at modellen kom i 1932."
 ---
 
 # Bernina 105
 
-Den første husholdningsmaskinen med navnet Bernina.
+Den første husholdningssymaskinen med navnet Bernina.
 
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-105 var den første husholdningsmaskinen som ble solgt som Bernina. Wilhelm Brütsch konstruerte den, og den ble laget på Fritz Gegaufs fabrikk i Steckborn fra 1932. (537, 538)
+105 var den første husholdningssymaskinen som ble solgt som Bernina. Wilhelm Brütsch konstruerte den, og den ble laget på Fritz Gegaufs fabrikk i Steckborn fra 1932. (537, 538)
 
 
 ## Dette er spesielt
 
-Før dette laget fabrikken maskiner for hullsøm. 105 var det første skrittet inn i hjemmene. (538)
+Før dette laget fabrikken symaskiner for hullsøm. 105 var det første skrittet inn i hjemmene. (538)
 
 Den har roterende griper, kan sy bakover, og transportøren kan senkes. Det var uvanlig moderne for en tråkkemaskin. (560)
 
@@ -98,4 +98,4 @@ Den har roterende griper, kan sy bakover, og transportøren kan senkes. Det var 
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

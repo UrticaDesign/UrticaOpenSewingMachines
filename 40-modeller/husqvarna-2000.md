@@ -78,7 +78,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "vernet"
-    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk maskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 maskiner i året fra 1951. Kjøpt av Electrolux i 1977."
+    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk symaskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 symaskiner i året fra 1951. Kjøpt av Electrolux i 1977."
 ---
 
 # Husqvarna 2000 Colormatic
@@ -88,21 +88,21 @@ Friarmsmaskin med automatiske pyntesting, laget i grønt og gull.
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Modell 2000 ble laget fra 1961 til 1966. Den vanlige utgaven var grønn, mens utgaven Colormatic var gullfarget. Navnet 2000 ble brukt igjen på hvite maskiner fra 1966, og de er andre modeller. (503)
+Modell 2000 ble laget fra 1961 til 1966. Den vanlige utgaven var grønn, mens utgaven Colormatic var gullfarget. Navnet 2000 ble brukt igjen på hvite symaskiner fra 1966, og de er andre modeller. (503)
 
 
 ## Dette er spesielt
 
 Innstillingene er fargekodet. Du finner fargen til stinget du vil ha, og stiller inn tre hjul på samme farge. (115)
 
-Mønstrene ligger i løse pakker som settes inn bak på maskinen. Med den rette pakken syr den også en nesten usynlig fald. (115)
+Mønstrene ligger i løse pakker som settes inn bak på symaskinen. Med den rette pakken syr den også en nesten usynlig fald. (115)
 
 Friarmen er praktisk til stopping. Du trekker sokken over armen, så hullet ligger under foten. (115)
 
@@ -116,10 +116,10 @@ Friarmen er praktisk til stopping. Du trekker sokken over armen, så hullet ligg
 - **Betjening:** Fotpedal (115)
 - **Arm:** Friarm (115, 503)
 - **Spole:** Spole i løst spolehus (115)
-- **Nål:** 15x1 (130/705 H) (115). Nålesystemet står på et skilt bak på maskinen.
+- **Nål:** 15x1 (130/705 H) (115). Nålesystemet står på et skilt bak på symaskinen.
 - **Slik vender nålen:** Flat side vender bort fra deg, lang rille mot deg (115)
-- **Spenning:** Varierer. Spenningen står på et skilt bak på maskinen. (115)
+- **Spenning:** Varierer. Spenningen står på et skilt bak på symaskinen. (115)
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.

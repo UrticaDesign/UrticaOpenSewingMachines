@@ -60,26 +60,26 @@ sources:
 
 # Pfaff 38
 
-Kraftig skreddermaskin med stor plass under armen, 295 × 130 mm.
+Kraftig skreddersymaskin med stor plass under armen, 295 × 130 mm.
 
 ## Stoppregel for strøm
 
 1. Ikke sett i støpselet hvis ledningen er sprø, sprukket, reparert med teip eller mangler originaldeler.
-2. Les spenningen på merkeplaten. En maskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
+2. Les spenningen på merkeplaten. En symaskin for 100 V eller 110 V skal aldri kobles rett i 230 V.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
 ## Historien
 
-Pfaff 38 var en maskin for skreddere. (413)
+Pfaff 38 var en symaskin for skreddere. (413)
 
 Den er kjent fra omkring 1936. (429)
 
 
 ## Dette er spesielt
 
-Maskinen fantes i flere spesialutgaver. 38-14 lager hull i blonder, 38-115 syr biser med to nåler, og 38-166 er for luer. (128)
+Symaskinen fantes i flere spesialutgaver. 38-14 lager hull i blonder, 38-115 syr biser med to nåler, og 38-166 er for luer. (128)
 
 
 ## Opplysninger
@@ -96,4 +96,4 @@ Maskinen fantes i flere spesialutgaver. 38-14 lager hull i blonder, 38-115 syr b
 
 ## Ansvar
 
-Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på maskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
+Arbeid inne i motor, pedal og elektrisk kobling er for en fagperson. Annet arbeid på symaskinen skjer på eget ansvar. Dette erstatter aldri stoppregelen.
