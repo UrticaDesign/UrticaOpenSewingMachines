@@ -20,7 +20,7 @@ belegg:
   betjening: "kildebelagt_utkast"
   arm: "kildebelagt_utkast"
   materiale: "kildebelagt_utkast"
-  griper: "trenger_kilde"
+  griper: "kildebelagt_utkast"
   spole: "kildebelagt_utkast"
   naal: "kildebelagt_utkast"
   naalretning: "kildebelagt_utkast"
@@ -71,6 +71,17 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Oppgir klasse 21-1 og 21-2 til 1955–1961 og 21 A og 21 E til 1961–1966. A og E har løse mønsterhjul."
+  - nr: 504
+    id: "ermanarik-21"
+    tittel: "Husqvarna 21 Automatic"
+    url: "https://web.archive.org/web/20240713053310/http://ermanarik.therealviking.com/hva21.htm"
+    ressurstype: "nettside"
+    status: "unchecked"
+    lenkestatus: "virker"
+    kontrollert_dato: ""
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Oppgir tidlig 21 til 1955–58, 21A til 1958–61 og 21E til 1961–66. Friarm, roterende griper, rettsøm, zigzagsøm og mønstersøm. 9 kg uten koffert."
   - nr: 505
     id: "kutak-21"
     tittel: "Husqvarna Automatic 21"
@@ -123,14 +134,14 @@ Transportøren kan senkes når du vil styre stoffet selv. (102)
 
 ## Opplysninger
 
-- **Produsert:** 1955–1966, alle varianter samlet (503)
-- **Laget i:** Sverige (426, 511)
-- **Sting:** Rettsøm, zigzagsøm og mønstersøm (102, 124)
+- **Produsert:** 1955–1966, alle varianter samlet (503, 504)
+- **Laget i:** Sverige (426, 504, 511)
+- **Sting:** Rettsøm, zigzagsøm og mønstersøm (102, 124, 504)
 - **Drivverk:** Elektrisk motor med to kileremmer (505)
 - **Betjening:** Fotpedal (102, 124)
-- **Arm:** Friarm (503)
+- **Arm:** Friarm (503, 504)
 - **Materiale:** Metall, med motordeksel av plast (505)
-- **Griper:** Roterende griper (mangler kilde)
+- **Griper:** Roterende griper (504)
 - **Spole:** Spole i løst spolehus (124)
 - **Nål:** 15x1 (130/705 H) (124)
 - **Slik vender nålen:** Flat side vender bort fra deg, lang rille mot deg (124)

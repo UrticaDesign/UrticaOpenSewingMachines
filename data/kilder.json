@@ -246,6 +246,51 @@
     "tilgang": "ikke_notert"
   },
   {
+    "id": "ermanarik-21",
+    "nr": 504,
+    "tittel": "Husqvarna 21 Automatic",
+    "utgiver": "Ermanarik",
+    "url": "https://web.archive.org/web/20240713053310/http://ermanarik.therealviking.com/hva21.htm",
+    "ressurstype": "nettside",
+    "sosial_kilde": false,
+    "originalsprak": "sv",
+    "utgitt": "",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-28",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Privat nettsted uten oppgitt lisens.",
+        "da": "Privat netsted uden angivet licens.",
+        "sv": "Privat webbplats utan angiven licens.",
+        "en": "Private website with no stated licence.",
+        "de": "Private Webseite ohne Lizenzangabe."
+      },
+      "vurdert_dato": "2026-12-28"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Oppgir tidlig 21 til 1955–58, 21A til 1958–61 og 21E til 1961–66. Friarm, roterende griper, rettsøm, zigzagsøm og mønstersøm. 9 kg uten koffert.",
+      "da": "Angiver tidlig 21 til 1955–58, 21A til 1958–61 og 21E til 1961–66. Friarm, roterende griber, ligesøm, zigzagsøm og mønstersøm. 9 kg uden kuffert.",
+      "sv": "Uppger tidig 21 till 1955–58, 21A till 1958–61 och 21E till 1961–66. Friarm, roterande gripare, raksöm, sicksacksöm och mönstersöm. 9 kg utan väska.",
+      "en": "Gives the early 21 as 1955–58, 21A as 1958–61 and 21E as 1961–66. Free arm, rotary hook, straight, zigzag and pattern stitches. 9 kg without case.",
+      "de": "Datiert die frühe 21 auf 1955–58, 21A auf 1958–61 und 21E auf 1961–66. Freiarm, Umlaufgreifer, Geradstich, Zickzack und Musterstiche. 9 kg ohne Koffer."
+    },
+    "tilgang": "ikke_notert",
+    "andre_lenker": [
+      "https://ermanarik.therealviking.com/hva21.htm"
+    ],
+    "ny_lenke": "2026-12-29T02:34:00Z"
+  },
+  {
     "id": "husqvarna-21a-manual",
     "nr": 102,
     "tittel": "Husqvarna 21 A Automatic, bruksanvisning",
@@ -4718,6 +4763,48 @@
       "de": "1650 Beschäftigte 1913. Im Ersten Weltkrieg hielten vor allem ungelernte Frauen die Produktion in Gang. Von 1939 bis 1945 leisteten 369 französische, 119 italienische und 201 polnische Arbeiter und 44 russische Kriegsgefangene Zwangsarbeit. 9500 Beschäftigte 1967, mit Tochterfirmen."
     },
     "tilgang": "ikke_notert"
+  },
+  {
+    "id": "vvn-kaiserslautern",
+    "nr": 523,
+    "tittel": "Leiren i Kaiserslautern",
+    "utgiver": "VVN-BdA Kaiserslautern",
+    "url": "https://www.vvn-bda-kl.de/spuren/ww/klkz.php",
+    "ressurstype": "nettside",
+    "sosial_kilde": false,
+    "originalsprak": "de",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-28",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "VVN-BdA Kaiserslautern",
+      "land": "",
+      "begrunnelse": {
+        "no": "Egen tekst uten oppgitt lisens. Bare enkeltfakta er brukt.",
+        "da": "Egen tekst uden angivet licens. Kun enkelte fakta er brugt.",
+        "sv": "Egen text utan angiven licens. Bara enstaka fakta har använts.",
+        "en": "Own text with no stated licence. Only single facts are used.",
+        "de": "Eigener Text ohne Lizenzangabe. Nur einzelne Fakten wurden verwendet."
+      },
+      "vurdert_dato": "2026-12-28"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Leir med 3130 mennesker. De fleste ble satt til arbeid i jernbaneverkstedet og hos Pfaff.",
+      "da": "Lejr med 3130 mennesker. De fleste blev sat til arbejde på jernbaneværkstedet og hos Pfaff.",
+      "sv": "Läger med 3130 människor. De flesta sattes i arbete på järnvägsverkstaden och hos Pfaff.",
+      "en": "Camp with 3,130 people. Most were put to work at the railway works and at Pfaff.",
+      "de": "Lager mit 3130 Menschen. Die meisten mussten im Eisenbahnwerk und bei Pfaff arbeiten."
+    },
+    "tilgang": "ikke_notert",
+    "ny_lenke": "2026-12-29T02:34:00Z"
   },
   {
     "id": "zimmermann-ostarbeiter",
@@ -12233,7 +12320,126 @@
       "de": "Stützt sich auf 65 schriftliche Erinnerungen an Singer-Nähmaschinen in finnischen Haushalten, meist aus der Zeit von Ende der 1940er bis in die 1970er Jahre. Elektrische Nähmaschinen wurden in den 1950er und 1960er Jahren üblich, aber viele behielten die Tretmaschine."
     },
     "tilgang": "deler",
-    "betalingsmur": false
+    "betalingsmur": false,
+    "utdypning": {
+      "avsnitt": [
+        {
+          "sider": "42–44",
+          "tittel": {
+            "no": "Lyden av et hjem",
+            "da": "Lyden af et hjem",
+            "sv": "Ljudet av ett hem",
+            "en": "The sound of a home",
+            "de": "Der Klang eines Zuhauses"
+          },
+          "tekst": {
+            "no": "Hva husker folk når de husker en symaskin? Virve Tarkoma samlet 65 skriftlige minner i 2019, etter en oppfordring i det finske bladet Martat. Mange begynner med lyden. For noen var den en vuggesang. Den fortalte at en voksen fortsatt var våken, og at noen var hjemme.",
+            "da": "Hvad husker folk, når de husker en symaskine? Virve Tarkoma samlede 65 skriftlige erindringer i 2019 efter en opfordring i det finske blad Martat. Mange begynder med lyden. For nogle var den en vuggevise. Den fortalte, at en voksen stadig var vågen, og at nogen var hjemme.",
+            "sv": "Vad minns människor när de minns en symaskin? Virve Tarkoma samlade 65 skriftliga minnen 2019, efter ett upprop i den finska tidningen Martat. Många börjar med ljudet. För några var det en vaggvisa. Det berättade att en vuxen fortfarande var vaken och att någon var hemma.",
+            "en": "What do people remember when they remember a sewing machine? Virve Tarkoma collected 65 written memories in 2019, after a call in the Finnish magazine Martat. Many begin with the sound. For some it was a lullaby. It told them that an adult was still awake, and that someone was home.",
+            "de": "Woran erinnern sich Menschen, wenn sie an eine Nähmaschine denken? Virve Tarkoma sammelte 2019 nach einem Aufruf in der finnischen Zeitschrift Martat 65 schriftliche Erinnerungen. Viele beginnen mit dem Geräusch. Für manche war es ein Wiegenlied. Es sagte ihnen, dass ein Erwachsener noch wach und jemand zu Hause war."
+          },
+          "sitat": {
+            "original": "Singerin surina oli lapsuuteni olennainen ääni.",
+            "oversatt": {
+              "no": "Surringen fra Singeren var den viktigste lyden i barndommen min.",
+              "da": "Singerens summen var den vigtigste lyd i min barndom.",
+              "sv": "Singerns surr var det viktigaste ljudet i min barndom.",
+              "en": "The hum of the Singer was the essential sound of my childhood.",
+              "de": "Das Surren der Singer war das prägende Geräusch meiner Kindheit."
+            }
+          }
+        },
+        {
+          "sider": "14, 20–24",
+          "tittel": {
+            "no": "Gamle klær ble nye",
+            "da": "Gammelt tøj blev nyt",
+            "sv": "Gamla kläder blev nya",
+            "en": "Old clothes became new",
+            "de": "Aus alter Kleidung wurde neue"
+          },
+          "tekst": {
+            "no": "Etter andre verdenskrig manglet Finland stoff. Derfor ble sømmene i slitte klær sprettet opp, og plagget ble sydd sammen igjen med vrangen ut. Slik fikk det et nytt liv. Arbeidet kom på toppen av alt annet. En av dem som skrev, forteller at moren sydde om kvelden og natten, når kyrne var stelt og barna sov.",
+            "da": "Efter anden verdenskrig manglede Finland stof. Derfor blev sømmene i slidt tøj sprættet op, og tøjet blev syet sammen igen med vrangen ud. Så fik det et nyt liv. Arbejdet kom oven i alt andet. En af dem, der skrev, fortæller, at moderen syede om aftenen og natten, når køerne var passet og børnene sov.",
+            "sv": "Efter andra världskriget saknade Finland tyg. Därför sprättades sömmarna i slitna kläder upp, och plagget syddes ihop igen med avigsidan ut. Så fick det nytt liv. Arbetet kom ovanpå allt annat. En av dem som skrev berättar att modern sydde på kvällen och natten, när korna var skötta och barnen sov.",
+            "en": "After the Second World War, Finland was short of fabric. So the seams of worn clothes were unpicked, and the garment was sewn together again with the inside out. That gave it a new life. The work came on top of everything else. One of the writers tells how their mother sewed in the evening and at night, once the cows were tended and the children asleep.",
+            "de": "Nach dem Zweiten Weltkrieg fehlte in Finnland Stoff. Deshalb trennte man die Nähte abgetragener Kleidung auf und nähte das Stück mit der Innenseite nach außen wieder zusammen. So bekam es ein neues Leben. Die Arbeit kam zu allem anderen hinzu. In einer Erinnerung näht die Mutter abends und nachts, wenn die Kühe versorgt waren und die Kinder schliefen."
+          },
+          "sitat": {
+            "original": "Sodan jälkeisinä vuosina oli pulaa kankaista.",
+            "oversatt": {
+              "no": "I årene etter krigen var det mangel på stoff.",
+              "da": "I årene efter krigen var der mangel på stof.",
+              "sv": "Under åren efter kriget var det brist på tyg.",
+              "en": "In the years after the war there was a shortage of fabric.",
+              "de": "In den Jahren nach dem Krieg herrschte Mangel an Stoffen."
+            }
+          }
+        },
+        {
+          "sider": "24–38",
+          "tittel": {
+            "no": "Plikt, penger og pusterom",
+            "da": "Pligt, penge og åndehul",
+            "sv": "Plikt, pengar och andrum",
+            "en": "Duty, money and breathing space",
+            "de": "Pflicht, Geld und Atempause"
+          },
+          "tekst": {
+            "no": "Symaskinen ga også noe tilbake. Noen mødre sydde for slekt og naboer og fikk betalt i penger eller i mat. Andre sydde klær etter moten i bladene. Tarkoma viser at det samme arbeidet kunne være både en plikt og en glede. Mange av minnene handler om moren, men de er skrevet av barna, så hva hun selv tenkte, er ikke alltid kjent.",
+            "da": "Symaskinen gav også noget igen. Nogle mødre syede for familie og naboer og fik betaling i penge eller i mad. Andre syede tøj efter moden i bladene. Tarkoma viser, at det samme arbejde kunne være både en pligt og en glæde. Mange af erindringerne handler om moderen, men de er skrevet af børnene, så hvad hun selv tænkte, er ikke altid kendt.",
+            "sv": "Symaskinen gav också något tillbaka. En del mödrar sydde åt släkt och grannar och fick betalt i pengar eller i mat. Andra sydde kläder efter modet i tidningarna. Tarkoma visar att samma arbete kunde vara både plikt och glädje. Många av minnena handlar om modern, men de är skrivna av barnen, så vad hon själv tänkte är inte alltid känt.",
+            "en": "The sewing machine also gave something back. Some mothers sewed for relatives and neighbours and were paid in money or food. Others made clothes after the fashions in the magazines. Tarkoma shows that the same work could be both a duty and a pleasure. Many of the memories are about the mother, but they were written by the children, so what she herself thought is not always known.",
+            "de": "Die Nähmaschine gab auch etwas zurück. Manche Mütter nähten für Verwandte und Nachbarn und wurden mit Geld oder Lebensmitteln bezahlt. Andere nähten nach der Mode in den Zeitschriften. Tarkoma zeigt, dass dieselbe Arbeit Pflicht und Freude sein konnte. Viele Erinnerungen handeln von der Mutter, sind aber von den Kindern geschrieben. Was sie selbst dachte, ist daher nicht immer bekannt."
+          },
+          "sitat": {
+            "original": "Ompelukone oli äidilleni ehkä henkireikä pienviljelijän vaimon arkiaskarten lomassa.",
+            "oversatt": {
+              "no": "Symaskinen var kanskje et pusterom for moren min, midt i hverdagsarbeidet til en småbrukerkone.",
+              "da": "Symaskinen var måske et åndehul for min mor midt i husmandskonens daglige arbejde.",
+              "sv": "Symaskinen var kanske ett andrum för min mor mitt i småbrukarhustruns vardagssysslor.",
+              "en": "For my mother, the sewing machine was perhaps a breathing space amid the daily chores of a smallholder's wife.",
+              "de": "Für meine Mutter war die Nähmaschine vielleicht eine Atempause im Alltag einer Kleinbäuerin."
+            }
+          }
+        },
+        {
+          "sider": "10–14, 45–50",
+          "tittel": {
+            "no": "Et møbel, en hest og en slitesterk hjelper",
+            "da": "Et møbel, en hest og en slidstærk hjælper",
+            "sv": "En möbel, en häst och en slitstark hjälpreda",
+            "en": "A piece of furniture, a horse and a hard-wearing helper",
+            "de": "Ein Möbel, ein Pferd und eine robuste Hilfe"
+          },
+          "tekst": {
+            "no": "Barna tørket støv av beina i støpejern, og noen lekte at symaskinen var en hest. Få menn brukte den, og kvinnene smurte og stelte den selv. Da de elektriske symaskinene kom, beholdt flere familier tråsymaskinen til tungt arbeid, som lær. Ofte sto den med en brodert duk over seg, som et møbel.",
+            "da": "Børnene tørrede støv af benene i støbejern, og nogle legede, at symaskinen var en hest. Få mænd brugte den, og kvinderne smurte og passede den selv. Da de elektriske symaskiner kom, beholdt flere familier trædesymaskinen til tungt arbejde som læder. Ofte stod den med en broderet dug over sig som et møbel.",
+            "sv": "Barnen dammade av benen i gjutjärn, och några lekte att symaskinen var en häst. Få män använde den, och kvinnorna smorde och skötte den själva. När de elektriska symaskinerna kom behöll flera familjer trampsymaskinen för tungt arbete, som läder. Ofta stod den med en broderad duk över sig, som en möbel.",
+            "en": "The children dusted the cast-iron legs, and some played that the sewing machine was a horse. Few men used it, and the women oiled and looked after it themselves. When electric sewing machines came, several families kept the treadle machine for heavy work such as leather. It often stood under an embroidered cloth, like a piece of furniture.",
+            "de": "Die Kinder wischten die gusseisernen Beine ab, und manche spielten, die Nähmaschine sei ein Pferd. Wenige Männer benutzten sie, die Frauen ölten und pflegten sie selbst. Als die elektrischen Nähmaschinen kamen, behielten einige Familien die Tretnähmaschine für schwere Arbeit wie Leder. Oft stand sie unter einer bestickten Decke wie ein Möbelstück."
+          },
+          "sitat": {
+            "original": "Singer on oikea muistojen kone: vanha ja ihana.",
+            "oversatt": {
+              "no": "Singeren er en ekte minnemaskin: gammel og herlig.",
+              "da": "Singeren er en rigtig mindemaskine: gammel og dejlig.",
+              "sv": "Singern är en riktig minnesmaskin: gammal och underbar.",
+              "en": "The Singer is a real machine of memories: old and lovely.",
+              "de": "Die Singer ist eine echte Erinnerungsmaschine: alt und wunderbar."
+            }
+          }
+        }
+      ],
+      "lest": {
+        "no": "Side 1 til 50 av 68 er lest. Konklusjonen er ikke lest.",
+        "da": "Side 1 til 50 af 68 er læst. Konklusionen er ikke læst.",
+        "sv": "Sidorna 1 till 50 av 68 är lästa. Slutsatsen är inte läst.",
+        "en": "Pages 1 to 50 of 68 have been read. The conclusion has not been read.",
+        "de": "Gelesen wurden die Seiten 1 bis 50 von 68. Der Schluss wurde nicht gelesen."
+      }
+    }
   },
   {
     "id": "hausen-sozialgeschichte",
@@ -16418,11 +16624,120 @@
       "en": "Women were a negligible minority at the Huskvarna factory until the 1970s. In the 1950s it had Sweden's longest assembly line. Agents sold the sewing machines in people's homes for a small fixed wage plus commission. The agents came on regular visits and collected the payments (pp. 108 and 110).",
       "de": "Frauen waren in der Fabrik in Huskvarna bis in die 1970er-Jahre eine verschwindende Minderheit. In den 1950ern hatte sie das längste Fließband Schwedens. Vertreter verkauften in den Wohnungen, mit kleinem Festlohn und Provision. Die Vertreter kamen regelmäßig vorbei und holten die Zahlung ab (S. 108 und 110)."
     },
-    "tilgang": "deler",
+    "tilgang": "hele",
     "betalingsmur": false,
     "andre_lenker": [
       "https://www.digitalamodeller.se/arsbocker/daedalus-1989-90/motet-pa-marknaden-mellan-husqvarnas-symaskiner-och-hemmens-sommerskor/"
-    ]
+    ],
+    "utdypning": {
+      "avsnitt": [
+        {
+          "sider": "107–108",
+          "tittel": {
+            "no": "Fra våpen til hjem",
+            "da": "Fra våben til hjem",
+            "sv": "Från vapen till hem",
+            "en": "From weapons to homes",
+            "de": "Von Waffen zum Haushalt"
+          },
+          "tekst": {
+            "no": "Hvordan selger en våpenfabrikk noe til husmødre? Louise Waldén begynner med dette spørsmålet. På 1860-tallet gikk det dårlig for fabrikken i Huskvarna, og den måtte fornye seg eller gå under. I 1872 kom den første symaskinen. Staten hadde kjøpt våpen i store ordrer. Nå var kundene enkeltpersoner som måtte se på prisen, og de fleste var kvinner.",
+            "da": "Hvordan sælger en våbenfabrik noget til husmødre? Louise Waldén begynder med det spørgsmål. I 1860'erne gik det dårligt for fabrikken i Huskvarna, og den måtte forny sig eller gå under. I 1872 kom den første symaskine. Staten havde købt våben i store ordrer. Nu var kunderne enkeltpersoner, der måtte se på prisen, og de fleste var kvinder.",
+            "sv": "Hur säljer en vapenfabrik något till husmödrar? Louise Waldén börjar med den frågan. På 1860-talet gick det dåligt för fabriken i Huskvarna, och den måste förnya sig eller gå under. 1872 kom den första symaskinen. Staten hade köpt vapen i stora order. Nu var kunderna enskilda personer som måste se på priset, och de flesta var kvinnor.",
+            "en": "How does an arms factory sell something to housewives? Louise Waldén starts with that question. In the 1860s the factory in Huskvarna was doing badly, and it had to renew itself or go under. The first sewing machine came in 1872. The state had bought weapons in large orders. Now the customers were individuals who had to look at the price, and most were women.",
+            "de": "Wie verkauft eine Waffenfabrik etwas an Hausfrauen? Mit dieser Frage beginnt Louise Waldén. In den 1860er Jahren ging es der Fabrik in Huskvarna schlecht, sie musste sich erneuern oder untergehen. 1872 kam die erste Nähmaschine. Der Staat hatte Waffen in großen Aufträgen gekauft. Nun waren die Kunden Einzelne, die auf den Preis achten mussten, und die meisten waren Frauen."
+          }
+        },
+        {
+          "sider": "108–110",
+          "tittel": {
+            "no": "Agenten ved kjøkkenbordet",
+            "da": "Agenten ved køkkenbordet",
+            "sv": "Agenten vid köksbordet",
+            "en": "The agent at the kitchen table",
+            "de": "Der Vertreter am Küchentisch"
+          },
+          "tekst": {
+            "no": "Løsningen var å gå hjem til kunden. Agenten kom på besøk, viste symaskinen og hentet avdragene. Han måtte vinne tilliten til kvinnen som skulle sy, og samtidig få ektemannen med på kjøpet. Lønnen var et lite fast beløp og provisjon for hver symaskin. I fabrikken var bildet et annet: Der var kvinnene en liten minoritet helt fram til 1970-tallet.",
+            "da": "Løsningen var at gå hjem til kunden. Agenten kom på besøg, viste symaskinen og hentede afdragene. Han skulle vinde tilliden hos kvinden, der skulle sy, og samtidig få ægtemanden med på købet. Lønnen var et lille fast beløb og provision for hver symaskine. På fabrikken var billedet et andet: Der var kvinderne et lille mindretal helt frem til 1970'erne.",
+            "sv": "Lösningen var att gå hem till kunden. Agenten kom på besök, visade symaskinen och hämtade avbetalningarna. Han måste vinna förtroendet hos kvinnan som skulle sy och samtidigt få med sig maken på köpet. Lönen var ett litet fast belopp och provision för varje symaskin. I fabriken var bilden en annan: där var kvinnorna en liten minoritet ända fram till 1970-talet.",
+            "en": "The answer was to go to the customer's home. The agent visited, showed the sewing machine and collected the instalments. He had to win the trust of the woman who would sew, and at the same time get the husband to agree to the purchase. The pay was a small fixed sum plus commission on each sewing machine. In the factory it was different: women were a small minority there until the 1970s.",
+            "de": "Die Lösung war, zur Kundin nach Hause zu gehen. Der Vertreter kam zu Besuch, zeigte die Nähmaschine und holte die Raten ab. Er musste das Vertrauen der Frau gewinnen, die nähen sollte, und zugleich den Ehemann vom Kauf überzeugen. Der Lohn war ein kleiner fester Betrag plus Provision je Nähmaschine. In der Fabrik sah es anders aus: Dort waren Frauen bis in die 1970er Jahre eine kleine Minderheit."
+          },
+          "sitat": {
+            "original": "en liten fast lön – som pant för lojalitet mot företaget",
+            "oversatt": {
+              "no": "en liten fast lønn – som pant for lojalitet mot firmaet",
+              "da": "en lille fast løn – som pant for loyalitet mod firmaet",
+              "sv": "en liten fast lön – som pant för lojalitet mot företaget",
+              "en": "a small fixed wage – as a pledge of loyalty to the company",
+              "de": "ein kleiner fester Lohn – als Pfand für die Treue zur Firma"
+            }
+          }
+        },
+        {
+          "sider": "110–111",
+          "tittel": {
+            "no": "Husmoren får makt",
+            "da": "Husmoderen får magt",
+            "sv": "Husmodern får makt",
+            "en": "The housewife gains power",
+            "de": "Die Hausfrau bekommt Macht"
+          },
+          "tekst": {
+            "no": "I 1945 og 1946 rykket Husqvarna inn helsides annonser i bladet Husmodern. De snakket til husmoren som en som hadde makt i økonomien. Waldén ser dette sammen med tiden: Husmødrene var organisert, og et eget forskningsinstitutt undersøkte arbeidet i hjemmet. Samtidig sa en av overskriftene hvem firmaet mente laget friheten.",
+            "da": "I 1945 og 1946 indrykkede Husqvarna helsidesannoncer i bladet Husmodern. De talte til husmoderen som en, der havde magt i økonomien. Waldén ser det i sammenhæng med tiden: Husmødrene var organiseret, og et særligt forskningsinstitut undersøgte arbejdet i hjemmet. Samtidig sagde en af overskrifterne, hvem firmaet mente skabte friheden.",
+            "sv": "1945 och 1946 hade Husqvarna helsidesannonser i tidningen Husmodern. De talade till husmodern som någon med makt i ekonomin. Waldén ser det i ljuset av tiden: husmödrarna var organiserade, och ett särskilt forskningsinstitut undersökte arbetet i hemmet. Samtidigt sade en av rubrikerna vem företaget menade skapade friheten.",
+            "en": "In 1945 and 1946 Husqvarna ran full-page adverts in the magazine Husmodern. They addressed the housewife as someone with power in the economy. Waldén connects this with the times: housewives were organised, and a special research institute studied work in the home. Yet one headline also said who the company thought created that freedom.",
+            "de": "1945 und 1946 schaltete Husqvarna ganzseitige Anzeigen in der Zeitschrift Husmodern. Sie sprachen die Hausfrau als jemanden mit wirtschaftlicher Macht an. Waldén sieht das im Zusammenhang der Zeit: Hausfrauen waren organisiert, und ein eigenes Forschungsinstitut untersuchte die Arbeit im Haushalt. Zugleich sagte eine Überschrift, wer nach Ansicht der Firma diese Freiheit schuf."
+          },
+          "sitat": {
+            "original": "Hans arbete ger henne fritid.",
+            "oversatt": {
+              "no": "Hans arbeid gir henne fritid.",
+              "da": "Hans arbejde giver hende fritid.",
+              "sv": "Hans arbete ger henne fritid.",
+              "en": "His work gives her leisure.",
+              "de": "Seine Arbeit schenkt ihr Freizeit."
+            }
+          }
+        },
+        {
+          "sider": "111–116",
+          "tittel": {
+            "no": "Den lille grønne og en ny tid",
+            "da": "Den lille grønne og en ny tid",
+            "sv": "Den lilla gröna och en ny tid",
+            "en": "The little green one and a new age",
+            "de": "Die kleine Grüne und eine neue Zeit"
+          },
+          "tekst": {
+            "no": "I 1954 kom zigzagsymaskinen som ble kalt «lilla gröna», og året etter Husqvarna Automatic med mønstersømmer. Fabrikken hadde på 1950-tallet Sveriges lengste samlebånd. Samme år som den grønne kom, fikk agentene et nytt blad. Det handlet mindre om kvinners psykologi og mer om salg. Symaskinen var blitt en vare som konkurrerte med alle andre. Waldén mener at det nå ble viktigere å være en kunnskapsrik forbruker enn å kunne husholde.",
+            "da": "I 1954 kom zigzagsymaskinen, der blev kaldt »lilla gröna«, og året efter Husqvarna Automatic med mønstersømme. Fabrikken havde i 1950'erne Sveriges længste samlebånd. Samme år som den grønne kom, fik agenterne et nyt blad. Det handlede mindre om kvinders psykologi og mere om salg. Symaskinen var blevet en vare, der konkurrerede med alle andre. Waldén mener, at det nu blev vigtigere at være en kyndig forbruger end at kunne holde hus.",
+            "sv": "1954 kom sicksackmaskinen som kallades ”lilla gröna”, och året därpå Husqvarna Automatic med mönstersömmar. Fabriken hade på 1950-talet Sveriges längsta löpande band. Samma år som den gröna kom fick agenterna en ny tidning. Den handlade mindre om kvinnors psykologi och mer om försäljning. Symaskinen hade blivit en vara som konkurrerade med alla andra. Waldén menar att det nu blev viktigare att vara en kunnig konsument än att kunna hushålla.",
+            "en": "In 1954 came the zigzag sewing machine known as “lilla gröna”, the little green one, and the year after Husqvarna Automatic with pattern stitches. In the 1950s the factory had Sweden's longest assembly line. The same year as the green one, the agents got a new magazine. It was less about women's psychology and more about selling. The sewing machine had become a product competing with every other. Waldén argues that being a skilled consumer now became more important than knowing how to run a thrifty household.",
+            "de": "1954 kam die Zickzack-Nähmaschine, die „lilla gröna“ hieß, die kleine Grüne, und ein Jahr später Husqvarna Automatic mit Musterstichen. Die Fabrik hatte in den 1950er Jahren das längste Fließband Schwedens. Im selben Jahr wie die Grüne bekamen die Vertreter eine neue Zeitschrift. Sie handelte weniger von der Psychologie der Frauen und mehr vom Verkaufen. Die Nähmaschine war eine Ware geworden, die mit allen anderen konkurrierte. Waldén meint, es sei nun wichtiger geworden, sich als Verbraucherin auszukennen, als haushalten zu können."
+          },
+          "sitat": {
+            "original": "Begreppet ’husmor’ börjar bli ett lika historiskt fenomen som ’vapensmeden’.",
+            "oversatt": {
+              "no": "Begrepet «husmor» begynner å bli et like historisk fenomen som «våpensmeden».",
+              "da": "Begrebet »husmor« er ved at blive et lige så historisk fænomen som »våbensmeden«.",
+              "sv": "Begreppet ’husmor’ börjar bli ett lika historiskt fenomen som ’vapensmeden’.",
+              "en": "The term “housewife” is becoming as much a thing of history as the “armourer”.",
+              "de": "Der Begriff „Hausfrau“ wird allmählich ebenso historisch wie der „Waffenschmied“."
+            }
+          }
+        }
+      ],
+      "lest": {
+        "no": "Hele artikkelen, side 107 til 117, er lest gjennom et verktøy som gjengir den.",
+        "da": "Hele artiklen, side 107 til 117, er læst gennem et værktøj, der gengiver den.",
+        "sv": "Hela artikeln, sidorna 107 till 117, är läst genom ett verktyg som återger den.",
+        "en": "The whole article, pages 107 to 117, has been read through a tool that renders it.",
+        "de": "Der ganze Artikel, Seiten 107 bis 117, wurde mit einem Werkzeug gelesen, das ihn wiedergibt."
+      }
+    }
   },
   {
     "id": "daedalus-symaskinen",
@@ -19876,9 +20191,9 @@
     "sosial_kilde": false,
     "originalsprak": "sv",
     "utgitt": "1899",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -20081,9 +20396,9 @@
     "sosial_kilde": false,
     "originalsprak": "sv",
     "utgitt": "1928",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -20372,9 +20687,9 @@
     "sosial_kilde": false,
     "originalsprak": "en",
     "utgitt": "1880",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -20700,9 +21015,9 @@
     "sosial_kilde": false,
     "originalsprak": "en",
     "utgitt": "1916",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -28127,8 +28442,97 @@
       "en": "The sewing machine is mentioned in Buenos Aires in 1854. In 1868 a charity bought sewing machines and lent them to poor seamstresses, who repaid monthly. A shirt took about 14 hours by hand and just over one by machine. Around 1886 more than 20,000 sewing machines were imported in one year.",
       "de": "In Buenos Aires wird die Nähmaschine 1854 erwähnt. 1868 kaufte ein Wohlfahrtsverein Nähmaschinen und lieh sie armen Näherinnen, die monatlich zurückzahlten. Ein Hemd brauchte von Hand etwa 14 Stunden, mit Nähmaschine gut eine. Um 1886 wurden über 20 000 Nähmaschinen in einem Jahr eingeführt."
     },
-    "tilgang": "deler",
-    "betalingsmur": false
+    "tilgang": "hele",
+    "betalingsmur": false,
+    "utdypning": {
+      "avsnitt": [
+        {
+          "sider": "29, 36",
+          "tittel": {
+            "no": "En automat av jern",
+            "da": "En automat af jern",
+            "sv": "En automat av järn",
+            "en": "An automaton of iron",
+            "de": "Ein Automat aus Eisen"
+          },
+          "tekst": {
+            "no": "Hva skjer når fjorten timers arbeid kan gjøres på litt over én? I mai 1854 skrev et tidsskrift i Buenos Aires om symaskinen, en «automat av jern», og ventet høylytte protester fra sydamene. Den kom likevel sakte. Fra 1855 til 1860 er det funnet bare fire salgsannonser i avisen El Nacional. Singers første lokale annonse kom i 1868.",
+            "da": "Hvad sker der, når fjorten timers arbejde kan gøres på lidt over én? I maj 1854 skrev et tidsskrift i Buenos Aires om symaskinen, en »automat af jern«, og ventede højlydte protester fra syerskerne. Den kom dog langsomt. Fra 1855 til 1860 er der kun fundet fire salgsannoncer i avisen El Nacional. Singers første lokale annonce kom i 1868.",
+            "sv": "Vad händer när fjorton timmars arbete kan göras på drygt en? I maj 1854 skrev en tidskrift i Buenos Aires om symaskinen, en ”automat av järn”, och väntade sig högljudda protester från sömmerskorna. Den kom ändå långsamt. Från 1855 till 1860 har bara fyra säljannonser hittats i tidningen El Nacional. Singers första lokala annons kom 1868.",
+            "en": "What happens when fourteen hours of work can be done in just over one? In May 1854 a journal in Buenos Aires wrote about the sewing machine, an “automaton of iron”, and expected loud protests from the seamstresses. Yet it came slowly. Only four adverts for sale have been found in the newspaper El Nacional from 1855 to 1860. Singer's first local advert came in 1868.",
+            "de": "Was geschieht, wenn vierzehn Stunden Arbeit in gut einer zu schaffen sind? Im Mai 1854 schrieb eine Zeitschrift in Buenos Aires über die Nähmaschine, einen „Automaten aus Eisen“, und erwartete lauten Protest der Näherinnen. Doch sie kam langsam. Von 1855 bis 1860 fanden sich nur vier Verkaufsanzeigen in der Zeitung El Nacional. Singers erste örtliche Anzeige erschien 1868."
+          },
+          "sitat": {
+            "original": "La costura a mano de una camisa insumía alrededor de catorce horas de trabajo continuo.",
+            "oversatt": {
+              "no": "Å sy en skjorte for hånd tok omtrent fjorten timer med sammenhengende arbeid.",
+              "da": "At sy en skjorte i hånden tog omkring fjorten timers uafbrudt arbejde.",
+              "sv": "Att sy en skjorta för hand tog omkring fjorton timmars oavbrutet arbete.",
+              "en": "Sewing a shirt by hand took around fourteen hours of continuous work.",
+              "de": "Ein Hemd von Hand zu nähen erforderte rund vierzehn Stunden ununterbrochener Arbeit."
+            }
+          }
+        },
+        {
+          "sider": "40–41",
+          "tittel": {
+            "no": "Femti pesos i måneden",
+            "da": "Halvtreds pesos om måneden",
+            "sv": "Femtio pesos i månaden",
+            "en": "Fifty pesos a month",
+            "de": "Fünfzig Pesos im Monat"
+          },
+          "tekst": {
+            "no": "En symaskin kostet omtrent 1500 pesos i 1868. Det hadde få sydamer råd til. Velferdsforeningen Sociedad de Beneficencia fant en løsning: Den betalte en tredel til importøren, og kvinnen betalte 50 pesos i måneden til gjelden var borte. Gabriela Mitidieri kaller dette en uvanlig ordning, fordi avbetaling først ble vanlig hos Singer på midten av 1870-tallet.",
+            "da": "En symaskine kostede omkring 1500 pesos i 1868. Det havde få syersker råd til. Velgørenhedsforeningen Sociedad de Beneficencia fandt en løsning: Den betalte en tredjedel til importøren, og kvinden betalte 50 pesos om måneden, til gælden var væk. Gabriela Mitidieri kalder det en usædvanlig ordning, fordi afbetaling først blev almindelig hos Singer i midten af 1870'erne.",
+            "sv": "En symaskin kostade omkring 1 500 pesos 1868. Det hade få sömmerskor råd med. Välgörenhetsföreningen Sociedad de Beneficencia hittade en lösning: den betalade en tredjedel till importören, och kvinnan betalade 50 pesos i månaden tills skulden var borta. Gabriela Mitidieri kallar det en ovanlig ordning, eftersom avbetalning blev vanlig hos Singer först i mitten av 1870-talet.",
+            "en": "A sewing machine cost about 1,500 pesos in 1868. Few seamstresses could afford that. The charity Sociedad de Beneficencia found a way: it paid the importer a third, and the woman paid 50 pesos a month until the debt was gone. Gabriela Mitidieri calls this an unusual arrangement, because instalments only became standard at Singer in the mid-1870s.",
+            "de": "Eine Nähmaschine kostete 1868 rund 1500 Pesos. Das konnten sich wenige Näherinnen leisten. Der Wohlfahrtsverein Sociedad de Beneficencia fand einen Weg: Er zahlte dem Importeur ein Drittel, und die Frau zahlte 50 Pesos im Monat, bis die Schuld getilgt war. Gabriela Mitidieri nennt das ungewöhnlich, denn Ratenkauf wurde bei Singer erst Mitte der 1870er Jahre üblich."
+          }
+        },
+        {
+          "sider": "42–44",
+          "tittel": {
+            "no": "Bernardina Mendozas siste avdrag",
+            "da": "Bernardina Mendozas sidste afdrag",
+            "sv": "Bernardina Mendozas sista avbetalning",
+            "en": "Bernardina Mendoza's last instalment",
+            "de": "Bernardina Mendozas letzte Rate"
+          },
+          "tekst": {
+            "no": "Bernardina Mendoza var en av dem som fikk symaskin. I 1871 klarte hun ikke å betale to av månedene. I juli og august betalte hun dobbelt. I mars 1872 kom det siste avdraget, og symaskinen var hennes. Andre fikk symaskin i 1869, som enken Gertrudis Tagle. Hun bodde sammen med datteren, som også sydde. Mitidieri tror at kvinner som bodde sammen, kan ha delt på symaskinen.",
+            "da": "Bernardina Mendoza var en af dem, der fik symaskine. I 1871 kunne hun ikke betale i to af månederne. I juli og august betalte hun dobbelt. I marts 1872 kom det sidste afdrag, og symaskinen var hendes. Andre fik symaskine i 1869, som enken Gertrudis Tagle. Hun boede sammen med datteren, der også syede. Mitidieri tror, at kvinder, der boede sammen, kan have delt symaskinen.",
+            "sv": "Bernardina Mendoza var en av dem som fick symaskin. 1871 kunde hon inte betala två av månaderna. I juli och augusti betalade hon dubbelt. I mars 1872 kom den sista avbetalningen, och symaskinen var hennes. Andra fick symaskin 1869, som änkan Gertrudis Tagle. Hon bodde med sin dotter, som också sydde. Mitidieri tror att kvinnor som bodde ihop kan ha delat på symaskinen.",
+            "en": "Bernardina Mendoza was one of those who got a sewing machine. In 1871 she could not pay for two of the months. In July and August she paid double. In March 1872 came the last instalment, and the sewing machine was hers. Others received one in 1869, such as the widow Gertrudis Tagle. She lived with her daughter, who also sewed. Mitidieri suggests that women who lived together may have shared the machine.",
+            "de": "Bernardina Mendoza war eine von denen, die eine Nähmaschine bekamen. 1871 konnte sie zwei Monate nicht zahlen. Im Juli und August zahlte sie doppelt. Im März 1872 kam die letzte Rate, und die Nähmaschine gehörte ihr. Andere bekamen ihre 1869, etwa die Witwe Gertrudis Tagle. Sie lebte mit ihrer Tochter, die ebenfalls nähte. Mitidieri hält es für möglich, dass zusammenlebende Frauen sich die Nähmaschine teilten."
+          }
+        },
+        {
+          "sider": "38–39, 44–46",
+          "tittel": {
+            "no": "Raskere søm, samme lave lønn",
+            "da": "Hurtigere syning, samme lave løn",
+            "sv": "Snabbare sömnad, samma låga lön",
+            "en": "Faster sewing, the same low pay",
+            "de": "Schneller genäht, gleich niedriger Lohn"
+          },
+          "tekst": {
+            "no": "Gjorde symaskinen livet lettere? Svaret er delt. Noen kvinner fikk jevnt arbeid og klarte å betale ned gjelden. Men lønnen per plagg var lav: I 1870 fikk de omtrent en tidel av det skjorten kostet i butikken. Mennene klippet, og kvinnene sydde. Mitidieri mener at symaskinen ikke skapte denne forskjellen, men forsterket en som fantes fra før. I 1887 var det 12 270 sydamer i byen.",
+            "da": "Gjorde symaskinen livet lettere? Svaret er delt. Nogle kvinder fik jævnt arbejde og kunne betale gælden ned. Men lønnen per stykke var lav: I 1870 fik de omkring en tiendedel af det, skjorten kostede i butikken. Mændene klippede, og kvinderne syede. Mitidieri mener, at symaskinen ikke skabte denne forskel, men forstærkede en, der fandtes i forvejen. I 1887 var der 12.270 syersker i byen.",
+            "sv": "Gjorde symaskinen livet lättare? Svaret är delat. En del kvinnor fick jämnt arbete och kunde betala av skulden. Men lönen per plagg var låg: 1870 fick de omkring en tiondel av vad skjortan kostade i butiken. Männen klippte och kvinnorna sydde. Mitidieri menar att symaskinen inte skapade den skillnaden utan förstärkte en som redan fanns. 1887 fanns det 12 270 sömmerskor i staden.",
+            "en": "Did the sewing machine make life easier? The answer is mixed. Some women got steady work and managed to pay off the debt. But the pay per garment was low: in 1870 they received about a tenth of what the shirt cost in the shop. Men did the cutting and women the sewing. Mitidieri argues that the sewing machine did not create this difference but reinforced one that was already there. In 1887 there were 12,270 seamstresses in the city.",
+            "de": "Machte die Nähmaschine das Leben leichter? Die Antwort ist geteilt. Manche Frauen bekamen regelmäßige Arbeit und konnten die Schuld abzahlen. Doch der Stücklohn war niedrig: 1870 erhielten sie etwa ein Zehntel dessen, was das Hemd im Laden kostete. Männer schnitten zu, Frauen nähten. Mitidieri meint, die Nähmaschine habe diesen Unterschied nicht geschaffen, sondern einen bestehenden verstärkt. 1887 gab es 12 270 Näherinnen in der Stadt."
+          }
+        }
+      ],
+      "lest": {
+        "no": "Hele artikkelen, side 27 til 49, er lest gjennom et verktøy som gjengir den.",
+        "da": "Hele artiklen, side 27 til 49, er læst gennem et værktøj, der gengiver den.",
+        "sv": "Hela artikeln, sidorna 27 till 49, är läst genom ett verktyg som återger den.",
+        "en": "The whole article, pages 27 to 49, has been read through a tool that renders it.",
+        "de": "Der ganze Artikel, Seiten 27 bis 49, wurde mit einem Werkzeug gelesen, das ihn wiedergibt."
+      }
+    }
   },
   {
     "id": "landgrave-mexico-2014",
@@ -44405,14 +44809,14 @@
     "nr": 2510,
     "tittel": "Sewing Machines: Liberation or Drudgery for Women?",
     "utgiver": "Joan Perkin, History Today",
-    "url": "https://www.historytoday.com/print/pdf/node/48631/debug",
+    "url": "https://www.historytoday.com/archive/feature/did-sewing-machine-bring-liberation-or-drudgery",
     "ressurstype": "nettside",
     "sosial_kilde": false,
     "originalsprak": "en",
     "utgitt": "",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -44440,7 +44844,10 @@
       "de": "Ob die Nähmaschine Frauen in den USA und Großbritannien das Leben leichter oder schwerer machte. Singers Ratenkauf ab 1856 begann mit 5 Dollar, etwa einem halben Wochenlohn. 1915 mieteten Näherinnen Nähmaschinen für 1 Shilling und 6 Pence in der Woche."
     },
     "tilgang": "deler",
-    "betalingsmur": false
+    "betalingsmur": false,
+    "andre_lenker": [
+      "https://www.historytoday.com/print/pdf/node/48631/debug"
+    ]
   },
   {
     "id": "espectador-singer-2019",
@@ -46787,11 +47194,11 @@
     "lenkestatus": "virker",
     "lenke_testet": "2026-12-28",
     "hva_kilden_skrev": {
-      "no": "To søstre i Sjundeå vant en pris for historien om familiens Singer, trolig laget i Podolsk i 1927. Den tilhørte oldemoren Hilja Berg ved Parikkala og ble med da bygda ble evakuert under andre verdenskrig. Datteren Elsa ble syerske ved en fabrikk i Hanko.",
-      "da": "To søstre i Sjundeå vandt en pris for historien om familiens Singer, formentlig lavet i Podolsk i 1927. Den tilhørte oldemoren Hilja Berg ved Parikkala og kom med, da landsbyen blev evakueret under anden verdenskrig. Datteren Elsa blev syerske på en fabrik i Hanko.",
-      "sv": "Två systrar i Sjundeå vann ett pris för historien om familjens Singer, troligen tillverkad i Podolsk 1927. Den tillhörde mormorsmor Hilja Berg vid Parikkala och följde med när byn evakuerades under andra världskriget. Dottern Elsa blev sömmerska vid en fabrik i Hangö.",
-      "en": "Two sisters in Sjundeå won a prize for the story of their family's Singer, probably made in Podolsk in 1927. It belonged to their great-grandmother Hilja Berg near Parikkala and came along when the village was evacuated during the Second World War. Her daughter Elsa became a seamstress at a factory in Hanko.",
-      "de": "Zwei Schwestern in Sjundeå gewannen einen Preis für die Geschichte der Singer ihrer Familie, vermutlich 1927 in Podolsk gebaut. Sie gehörte der Urgroßmutter Hilja Berg bei Parikkala und kam mit, als das Dorf im Zweiten Weltkrieg evakuiert wurde. Die Tochter Elsa wurde Näherin in einer Fabrik in Hanko."
+      "no": "To søstre i Sjundeå vant en pris for historien om familiens Singer, trolig laget i Podolsk i 1927. Den tilhørte oldemoren ved Parikkala og ble med da bygda ble evakuert under andre verdenskrig. Datteren hennes ble syerske ved en fabrikk i Hanko.",
+      "da": "To søstre i Sjundeå vandt en pris for historien om familiens Singer, formentlig lavet i Podolsk i 1927. Den tilhørte oldemoren ved Parikkala og kom med, da landsbyen blev evakueret under anden verdenskrig. Hendes datter blev syerske på en fabrik i Hanko.",
+      "sv": "Två systrar i Sjundeå vann ett pris för historien om familjens Singer, troligen tillverkad i Podolsk 1927. Den tillhörde mormorsmor vid Parikkala och följde med när byn evakuerades under andra världskriget. Hennes dotter blev sömmerska vid en fabrik i Hangö.",
+      "en": "Two sisters in Sjundeå won a prize for the story of their family's Singer, probably made in Podolsk in 1927. It belonged to their great-grandmother near Parikkala and came along when the village was evacuated during the Second World War. Her daughter became a seamstress at a factory in Hanko.",
+      "de": "Zwei Schwestern in Sjundeå gewannen einen Preis für die Geschichte der Singer ihrer Familie, vermutlich 1927 in Podolsk gebaut. Sie gehörte der Urgroßmutter bei Parikkala und kam mit, als das Dorf im Zweiten Weltkrieg evakuiert wurde. Ihre Tochter wurde Näherin in einer Fabrik in Hanko."
     },
     "tilgang": "hele",
     "betalingsmur": false
@@ -50892,9 +51299,9 @@
     "sosial_kilde": false,
     "originalsprak": "en",
     "utgitt": "",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -52935,6 +53342,51 @@
     "tilgang": "deler"
   },
   {
+    "id": "goodip-casas",
+    "nr": 4409,
+    "tittel": "US 2,148,645: Portable casing transformable into a table for sewing machines",
+    "utgiver": "United States Patent Office (Google Patents)",
+    "url": "https://patentimages.storage.googleapis.com/e7/c8/a4/3ff7abaeea2512/US2148645.pdf",
+    "ressurstype": "database",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1939-02-28",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-28",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Ramón Casas Robert",
+      "land": "",
+      "begrunnelse": {
+        "no": "Egen tekst uten oppgitt lisens. Bare enkeltfakta er brukt.",
+        "da": "Egen tekst uden angivet licens. Kun enkelte fakta er brugt.",
+        "sv": "Egen text utan angiven licens. Bara enstaka fakta har använts.",
+        "en": "Own text with no stated licence. Only single facts are used.",
+        "de": "Eigener Text ohne Lizenzangabe. Nur einzelne Fakten wurden verwendet."
+      },
+      "vurdert_dato": "2026-12-28"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Amerikansk patent på en bærekasse til symaskinen som kan gjøres om til et bord. Patentet er gitt til Ramón Casas Robert fra Barcelona 28. februar 1939.",
+      "da": "Amerikansk patent på en bærekasse til symaskinen, som kan laves om til et bord. Patentet er givet til Ramón Casas Robert fra Barcelona den 28. februar 1939.",
+      "sv": "Amerikanskt patent på en bärväska till symaskinen som kan göras om till ett bord. Patentet beviljades Ramón Casas Robert från Barcelona den 28 februari 1939.",
+      "en": "American patent for a sewing machine carrying case that turns into a table. It was granted to Ramón Casas Robert of Barcelona on 28 February 1939.",
+      "de": "Amerikanisches Patent auf einen Tragekoffer für die Nähmaschine, der sich in einen Tisch verwandeln lässt. Es wurde Ramón Casas Robert aus Barcelona am 28. Februar 1939 erteilt."
+    },
+    "tilgang": "deler",
+    "ny_lenke": "2026-12-29T02:50:00Z",
+    "andre_lenker": [
+      "https://goodip.io/iq/assignee/casas-robert-ramon"
+    ]
+  },
+  {
     "id": "patent-us2173286",
     "nr": 318,
     "tittel": "US 2,173,286: Automatic coupling for sewing machines",
@@ -54757,9 +55209,9 @@
     "sosial_kilde": false,
     "originalsprak": "en",
     "utgitt": "",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -54841,9 +55293,9 @@
     "sosial_kilde": false,
     "originalsprak": "sv",
     "utgitt": "",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -56203,14 +56655,14 @@
     "nr": 3549,
     "tittel": "Platinum Equity Acquires SVP Worldwide",
     "utgiver": "Platinum Equity",
-    "url": "https://www.platinumequity.com/news/news-articles/2021/platinum-equity-acquires-svp-worldwide",
+    "url": "https://www.prnewswire.com/news-releases/platinum-equity-completes-acquisition-of-global-sewing-machine-manufacturer-svp-worldwide-301345826.html",
     "ressurstype": "nettside",
     "sosial_kilde": false,
     "originalsprak": "en",
     "utgitt": "2021-08-02",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-28",
     "avvist_grunn": "",
@@ -56237,7 +56689,10 @@
       "en": "Press release from the buyer. Platinum Equity took a controlling stake in SVP Worldwide, which owns Singer, Viking and Pfaff. The company is said to account for more than one in three home sewing machines in the world, with 180 shops of its own.",
       "de": "Pressemitteilung des Käufers. Platinum Equity übernahm die Mehrheit an SVP Worldwide mit Singer, Viking und Pfaff. Die Firma soll für mehr als jede dritte Haushaltsnähmaschine weltweit stehen und 180 eigene Läden haben."
     },
-    "tilgang": "hele"
+    "tilgang": "hele",
+    "andre_lenker": [
+      "https://www.platinumequity.com/news/news-articles/2021/platinum-equity-acquires-svp-worldwide"
+    ]
   },
   {
     "id": "smithsonian-palmer-2015",
@@ -58299,14 +58754,14 @@
     "nr": 1741,
     "tittel": "My Faithful Machine: The Role of Technology in Daily Life, the Case of Singer Sewing Machine in Turkey",
     "utgiver": "Ayşen İşler Sarıoğlu, masteroppgave, Middle East Technical University",
-    "url": "https://etd.lib.metu.edu.tr/upload/12613725/index.pdf",
+    "url": "https://open.metu.edu.tr/bitstream/handle/11511/20978/index.pdf",
     "ressurstype": "forskning",
     "sosial_kilde": false,
     "originalsprak": "en",
     "utgitt": "2011",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-29",
     "avvist_grunn": "",
@@ -58333,7 +58788,10 @@
       "en": "Master's thesis on Singer in Turkey, with interviews with 14 women. Singer opened a factory in Istanbul in 1959. In 1974 it made 65,000 sewing machines a year with 650 employees, and it closed in 2004. Instalments, free sewing courses and door-to-door sales were important.",
       "de": "Masterarbeit über Singer in der Türkei mit Interviews mit 14 Frauen. Singer eröffnete 1959 eine Fabrik in Istanbul. 1974 baute sie mit 650 Beschäftigten 65.000 Nähmaschinen im Jahr, 2004 wurde sie geschlossen. Ratenzahlung, kostenlose Nähkurse und Haustürverkauf waren wichtig."
     },
-    "tilgang": "deler"
+    "tilgang": "deler",
+    "andre_lenker": [
+      "https://etd.lib.metu.edu.tr/upload/12613725/index.pdf"
+    ]
   },
   {
     "id": "kurnaz-sahin-boikott-2022",
@@ -58719,9 +59177,9 @@
     "sosial_kilde": false,
     "originalsprak": "en",
     "utgitt": "2010",
-    "status": "unchecked",
-    "kontrollert_av": "",
-    "kontrollert_dato": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
     "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
     "registrert_dato": "2026-12-29",
     "avvist_grunn": "",
@@ -60403,5 +60861,795 @@
       "doi": "",
       "isbn": "1859735282"
     }
+  },
+  {
+    "id": "ntm-freja-10968",
+    "nr": 4444,
+    "tittel": "Håndsymaskin «Freja» fra Husqvarna, NTM 10968",
+    "utgiver": "Norsk Teknisk Museum, DigitaltMuseum",
+    "url": "https://digitaltmuseum.no/011024215877/symaskin",
+    "ressurstype": "museum",
+    "sosial_kilde": false,
+    "originalsprak": "no",
+    "utgitt": "",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "aapen_lisens",
+      "lisens": "CC BY-NC-SA 4.0",
+      "rettighetshaver": "Norsk Teknisk Museum",
+      "land": "",
+      "begrunnelse": {
+        "no": "Merket CC BY-NC-SA 4.0. Bare fakta er brukt.",
+        "da": "Mærket CC BY-NC-SA 4.0. Kun fakta er brugt.",
+        "sv": "Märkt CC BY-NC-SA 4.0. Bara fakta har använts.",
+        "en": "Marked CC BY-NC-SA 4.0. Only facts are used.",
+        "de": "Gekennzeichnet mit CC BY-NC-SA 4.0. Nur Fakten sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Håndsymaskin med to tråder fra Husqvarna, omkring 1900. På den står «Freja Husqvarna» og et navn fra Trondheim. Museet oppgir mål, men ikke hvem som eide den.",
+      "da": "Håndsymaskine med to tråde fra Husqvarna, omkring 1900. På den står «Freja Husqvarna» og et navn fra Trondheim. Museet angiver mål, men ikke hvem der ejede den.",
+      "sv": "Handsymaskin med två trådar från Husqvarna, omkring 1900. På den står ”Freja Husqvarna” och ett namn från Trondheim. Museet anger mått men inte vem som ägde den.",
+      "en": "Two-thread hand sewing machine from Husqvarna, about 1900. It carries the words “Freja Husqvarna” and a name from Trondheim. The museum gives measurements but not who owned it.",
+      "de": "Zweifädige Handnähmaschine von Husqvarna, um 1900. Darauf stehen „Freja Husqvarna“ und ein Name aus Trondheim. Das Museum nennt Maße, aber nicht, wem sie gehörte."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "blogg-freja-tre-generationer",
+    "nr": 3587,
+    "tittel": "Tre generationer",
+    "utgiver": "Om Freja och en hel del annat (blogg)",
+    "url": "http://attsymedfreja.blogspot.com/2013/05/tre-generationer.html",
+    "ressurstype": "blogg",
+    "sosial_kilde": true,
+    "originalsprak": "sv",
+    "utgitt": "2013",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Bloggeren",
+      "land": "",
+      "begrunnelse": {
+        "no": "Egen tekst uten oppgitt fri lisens. Bare fakta er brukt.",
+        "da": "Egen tekst uden angivet fri licens. Kun fakta er brugt.",
+        "sv": "Egen text utan angiven fri licens. Bara fakta har använts.",
+        "en": "Own text with no free licence stated. Only facts are used.",
+        "de": "Eigener Text ohne Angabe einer freien Lizenz. Nur Fakten sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "En svensk blogger forteller om mormorens Freja med tråkke fra 1909. Moren fikk ikke sy på den, av frykt for at nålen skulle knekke. Bloggeren setter den i stand for å sy i tykk jeans.",
+      "da": "En svensk blogger fortæller om mormorens Freja med trædepedal fra 1909. Moren måtte ikke sy på den af frygt for, at nålen skulle knække. Bloggeren sætter den i stand for at sy i tyk denim.",
+      "sv": "En svensk bloggare berättar om mormoderns trampdrivna Freja från 1909. Modern fick inte sy på den, av rädsla för att nålen skulle gå av. Bloggaren sätter den i skick för att sy i tjock jeans.",
+      "en": "A Swedish blogger tells of a grandmother's treadle Freja from 1909. The mother was not allowed to sew on it, for fear of breaking the needle. The blogger is restoring it to sew thick denim.",
+      "de": "Ein schwedischer Blog erzählt von der Freja der Großmutter mit Tretantrieb von 1909. Die Mutter durfte nicht darauf nähen, aus Angst, die Nadel könnte brechen. Nun wird sie hergerichtet, um dicken Jeansstoff zu nähen."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "sverig01en-huskvarna-boliger",
+    "nr": 1870,
+    "tittel": "Sweden. Its People and its Industry, side 1089",
+    "utgiver": "Gustav Sundbärg (red.), Project Runeberg",
+    "url": "https://runeberg.org/sverig01en/1111.html",
+    "ressurstype": "bok",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "1904",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Siden oppgir ingen rettigheter, og det er ikke kjent når forfatteren døde. Bare enkeltfakta er brukt, og ingenting er kopiert.",
+        "da": "Siden angiver ingen rettigheder, og det vides ikke, hvornår forfatteren døde. Kun enkelte fakta er brugt, og intet er kopieret.",
+        "sv": "Sidan anger inga rättigheter, och det är inte känt när författaren dog. Bara enstaka fakta har använts och inget är kopierat.",
+        "en": "The page states no rights, and it is not known when the author died. Only single facts are used and nothing is copied.",
+        "de": "Die Seite nennt keine Rechte, und das Todesjahr der verfassenden Person ist nicht bekannt. Nur einzelne Fakten sind verwendet, nichts ist kopiert."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Firmaet i Huskvarna leide ut boliger og ga tomter og lån så arbeidere kunne bygge selv. 133 hus med 412 boliger var bygd. Fri bolig gjorde arbeiderne mer avhengige, skriver boken.",
+      "da": "Firmaet i Huskvarna udlejede boliger og gav grunde og lån, så arbejdere selv kunne bygge. 133 huse med 412 boliger var bygget. Fri bolig gjorde arbejderne mere afhængige, skriver bogen.",
+      "sv": "Företaget i Huskvarna hyrde ut bostäder och gav tomter och lån så att arbetare kunde bygga själva. 133 hus med 412 bostäder hade byggts. Fri bostad gjorde arbetarna mer beroende, skriver boken.",
+      "en": "The Huskvarna company rented out homes and gave plots and loans so workers could build their own. 133 houses with 412 homes had been built. Free housing made workers more dependent, the book says.",
+      "de": "Die Firma in Huskvarna vermietete Wohnungen und gab Grundstücke und Darlehen, damit Arbeiter selbst bauen konnten. 133 Häuser mit 412 Wohnungen waren gebaut. Freie Wohnung machte die Arbeiter abhängiger, schreibt das Buch."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "prop-1904-92-egnahem",
+    "nr": 695,
+    "tittel": "Kungl. Maj:ts proposition nr 92 år 1904",
+    "utgiver": "Sveriges riksdag",
+    "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/proposition/kung-majts-nad-proposition-no-92_d13092/html/",
+    "ressurstype": "offentlig_veiledning",
+    "sosial_kilde": false,
+    "originalsprak": "sv",
+    "utgitt": "1904",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Forslag om statslån til egne hjem for arbeidere. Lånene kunne gå gjennom foreninger eller arbeidsgivere. Arbeidsgivere som alt hadde gitt slike lån, tapte svært sjelden på det.",
+      "da": "Forslag om statslån til egne hjem for arbejdere. Lånene kunne gå gennem foreninger eller arbejdsgivere. Arbejdsgivere, der allerede havde givet sådanne lån, tabte meget sjældent på det.",
+      "sv": "Förslag om statslån till egna hem för arbetare. Lånen kunde gå genom föreningar eller arbetsgivare. Arbetsgivare som redan hade gett sådana lån förlorade mycket sällan på det.",
+      "en": "A proposal for state loans to help workers own their homes. Loans could pass through associations or employers. Employers who had already given such loans very rarely lost money on them.",
+      "de": "Vorschlag für staatliche Darlehen für Eigenheime von Arbeitern. Die Darlehen konnten über Vereine oder Arbeitgeber laufen. Arbeitgeber, die schon solche Darlehen gegeben hatten, verloren dabei sehr selten Geld."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "harrysson-arbetsgivare-pensioner",
+    "nr": 1774,
+    "tittel": "Arbetsgivare och pensioner: Industriarbetsgivarna och tjänstepensioneringen i Sverige 1900–1948",
+    "utgiver": "Lars Harrysson, Lunds universitet",
+    "url": "https://www.lunduniversity.lu.se/publication/332b3a4d-243d-414e-a565-e8bacb7323ca",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "sv",
+    "utgitt": "2000",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Doktoravhandling. I 1891 hadde 21 industrifirmaer med 11 000 ansatte en pensjonsordning uten innbetaling fra arbeiderne. Arbeiderne fikk i snitt 130 kroner i året.",
+      "da": "Doktorafhandling. I 1891 havde 21 industrifirmaer med 11.000 ansatte en pensionsordning uden indbetaling fra arbejderne. Arbejderne fik i gennemsnit 130 kroner om året.",
+      "sv": "Doktorsavhandling. År 1891 hade 21 industriföretag med 11 000 anställda en pensionsordning utan avgift från arbetarna. Arbetarna fick i snitt 130 kronor om året.",
+      "en": "Doctoral thesis. In 1891, 21 industrial companies with 11,000 employees had a pension scheme without contributions from the workers. Workers received 130 kronor a year on average.",
+      "de": "Doktorarbeit. 1891 hatten 21 Industriefirmen mit 11 000 Beschäftigten eine Rentenregelung ohne Beiträge der Arbeiter. Die Arbeiter bekamen im Schnitt 130 Kronen im Jahr."
+    },
+    "tilgang": "deler",
+    "andre_lenker": [
+      "https://portal.research.lu.se/files/39955656/LH_Avhandling_DIG.pdf",
+      "https://lucris.lub.lu.se/ws/files/39955656/LH_Avhandling_DIG.pdf"
+    ]
+  },
+  {
+    "id": "edebalk-welfare-state-2000",
+    "nr": 1775,
+    "tittel": "Emergence of a Welfare State: Social Insurance in Sweden in the 1910s",
+    "utgiver": "Per Gunnar Edebalk, Journal of Social Policy",
+    "url": "https://lup.lub.lu.se/search/publication/149194",
+    "ressurstype": "forskning",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2000",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Folkepensjonen ble vedtatt i Sverige i 1913 og gjaldt hele befolkningen, men beløpene var lave. Før det var mange henvist til fattighjelp, som ble sett på som nedverdigende.",
+      "da": "Folkepensionen blev vedtaget i Sverige i 1913 og gjaldt hele befolkningen, men beløbene var lave. Før det var mange henvist til fattighjælp, som blev set som nedværdigende.",
+      "sv": "Folkpensionen beslutades i Sverige 1913 och gällde hela befolkningen, men beloppen var låga. Dessförinnan var många hänvisade till fattigvård, som sågs som förnedrande.",
+      "en": "Sweden adopted a general pension in 1913 that covered the whole population, but the amounts were low. Before that many had to rely on poor relief, which was seen as degrading.",
+      "de": "Schweden beschloss 1913 eine Volksrente für die ganze Bevölkerung, aber die Beträge waren niedrig. Davor waren viele auf Armenhilfe angewiesen, die als entwürdigend galt."
+    },
+    "tilgang": "hele",
+    "andre_lenker": [
+      "https://lucris.lub.lu.se/ws/files/4705864/625221.pdf"
+    ]
+  },
+  {
+    "id": "riksdagen-sfu-1972-2",
+    "nr": 696,
+    "tittel": "Socialförsäkringsutskottets betänkande nr 2 år 1972",
+    "utgiver": "Sveriges riksdag",
+    "url": "https://data.riksdagen.se/dokument/FV01SfU2.html",
+    "ressurstype": "offentlig_veiledning",
+    "sosial_kilde": false,
+    "originalsprak": "sv",
+    "utgitt": "1972",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Riksdagskomité om trygd. Sier at enkepensjon kom inn i den svenske folkepensjonen fra 1948.",
+      "da": "Rigsdagsudvalg om socialforsikring. Siger, at enkepension kom ind i den svenske folkepension fra 1948.",
+      "sv": "Riksdagsutskott om socialförsäkring. Säger att änkepension infördes i folkpensioneringen från och med 1948.",
+      "en": "Parliamentary committee on social insurance. It says that widows’ pensions were added to the Swedish national pension from 1948.",
+      "de": "Parlamentsausschuss zur Sozialversicherung. Er schreibt, dass die Witwenrente ab 1948 zur schwedischen Volksrente gehörte."
+    },
+    "tilgang": "deler"
+  },
+  {
+    "id": "boras-museum-husqvarna-cb",
+    "nr": 4445,
+    "tittel": "Symaskin, Husqvarna CB, BM59456",
+    "utgiver": "Borås museum, DigitaltMuseum",
+    "url": "https://digitaltmuseum.se/021029426129/symaskin",
+    "ressurstype": "museum",
+    "sosial_kilde": false,
+    "originalsprak": "sv",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Husqvarna CB fra 1903, svart med gulldekor. Den har tråkke og felles ned under bordet. Undertråden ligger i en ringskyttel.",
+      "da": "Husqvarna CB fra 1903, sort med gulddekoration. Den har fodpedal og foldes ned under bordet. Undertråden ligger i en ringskytte.",
+      "sv": "Husqvarna CB från 1903, svart med gulddekor. Den har trampa och fälls ned under bordet. Undertråden ligger i en ringskyttel.",
+      "en": "Husqvarna CB from 1903, black with gold decoration. It has a treadle and folds down under the table. The lower thread is held in a ring shuttle.",
+      "de": "Husqvarna CB von 1903, schwarz mit Goldverzierung. Sie hat ein Tretgestell und wird unter den Tisch versenkt. Der Unterfaden liegt in einem Ringschiffchen."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "syretro-husqvarna-cb",
+    "nr": 3588,
+    "tittel": "Husqvarna CB",
+    "utgiver": "Sy retro (blogg)",
+    "url": "https://syretro.blogspot.com/2011/10/husqvarna-cb.html",
+    "ressurstype": "blogg",
+    "sosial_kilde": true,
+    "originalsprak": "sv",
+    "utgitt": "2011",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "CB står for Central Bobbin. Symaskinen har en rund undertrådsspole og ble laget fra 1902 eller 1903 til 1934, da CB-N tok over.",
+      "da": "CB står for Central Bobbin. Symaskinen har en rund undertrådsspole og blev lavet fra 1902 eller 1903 til 1934, da CB-N tog over.",
+      "sv": "CB står för Central Bobbin. Symaskinen har en rund undertrådsspole och tillverkades från 1902 eller 1903 till 1934, då CB-N tog över.",
+      "en": "CB stands for Central Bobbin. The sewing machine has a round lower bobbin and was made from 1902 or 1903 to 1934, when the CB-N took over.",
+      "de": "CB steht für Central Bobbin. Die Nähmaschine hat eine runde Unterfadenspule und wurde von 1902 oder 1903 bis 1934 gebaut, dann folgte die CB-N."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "nfag-husqvarna-1884",
+    "nr": 4446,
+    "tittel": "Husqvarna, i Nordisk familjebok, 1800-talsutgåvan, bind 7",
+    "utgiver": "Project Runeberg",
+    "url": "https://runeberg.org/nfag/0062.html",
+    "ressurstype": "database",
+    "sosial_kilde": false,
+    "originalsprak": "sv",
+    "utgitt": "1884",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Siden oppgir ingen rettigheter, og det er ikke kjent når forfatteren døde. Bare enkeltfakta er brukt, og ingenting er kopiert.",
+        "da": "Siden angiver ingen rettigheder, og det vides ikke, hvornår forfatteren døde. Kun enkelte fakta er brugt, og intet er kopieret.",
+        "sv": "Sidan anger inga rättigheter, och det är inte känt när författaren dog. Bara enstaka fakta har använts och inget är kopierat.",
+        "en": "The page states no rights, and it is not known when the author died. Only single facts are used and nothing is copied.",
+        "de": "Die Seite nennt keine Rechte, und das Todesjahr der verfassenden Person ist nicht bekannt. Nur einzelne Fakten sind verwendet, nichts ist kopiert."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Leksikonartikkel. Fabrikken laget 4451 symaskiner i 1880 og hadde omtrent 400 arbeidere i 1883. Teksten er maskinlest.",
+      "da": "Leksikonartikel. Fabrikken lavede 4451 symaskiner i 1880 og havde omkring 400 arbejdere i 1883. Teksten er maskinlæst.",
+      "sv": "Lexikonartikel. Fabriken tillverkade 4451 symaskiner 1880 och hade omkring 400 arbetare 1883. Texten är maskinläst.",
+      "en": "Encyclopedia article. The factory made 4,451 sewing machines in 1880 and had about 400 workers in 1883. The text is machine-read.",
+      "de": "Lexikonartikel. Die Fabrik baute 1880 insgesamt 4451 Nähmaschinen und hatte 1883 etwa 400 Arbeiter. Der Text ist maschinell erfasst."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "snl-husqvarna",
+    "nr": 3589,
+    "tittel": "Husqvarna",
+    "utgiver": "Store norske leksikon",
+    "url": "https://snl.no/Husqvarna",
+    "ressurstype": "nettside",
+    "sosial_kilde": false,
+    "originalsprak": "no",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Leksikonartikkel. Det meste av våpenproduksjonen ble skilt ut i 1969 og overtatt av forsvarets fabrikker. Den siste produksjonen av jaktvåpen stoppet i 1988.",
+      "da": "Leksikonartikel. Det meste af våbenproduktionen blev udskilt i 1969 og overtaget af forsvarets fabrikker. Den sidste produktion af jagtvåben stoppede i 1988.",
+      "sv": "Lexikonartikel. Det mesta av vapentillverkningen avskildes 1969 och togs över av försvarets fabriker. Den sista tillverkningen av jaktvapen upphörde 1988.",
+      "en": "Encyclopedia article. Most weapons production was split off in 1969 and taken over by the armed forces’ factories. The last production of hunting weapons stopped in 1988.",
+      "de": "Lexikonartikel. Der größte Teil der Waffenproduktion wurde 1969 ausgegliedert und von den Fabriken der Streitkräfte übernommen. Die letzte Produktion von Jagdwaffen endete 1988."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "enwiki-vsm-group",
+    "nr": 3590,
+    "tittel": "VSM Group",
+    "utgiver": "Wikipedia (engelsk)",
+    "url": "https://en.wikipedia.org/wiki/VSM_Group",
+    "ressurstype": "nettside",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "VSM Group overtok symaskinene til Pfaff i 1999. I 2006 ble firmaet kjøpt av Kohlberg & Company, som eide Singer fra før.",
+      "da": "VSM Group overtog symaskinerne fra Pfaff i 1999. I 2006 blev firmaet købt af Kohlberg & Company, som ejede Singer i forvejen.",
+      "sv": "VSM Group tog över Pfaffs symaskiner 1999. År 2006 köptes företaget av Kohlberg & Company, som redan ägde Singer.",
+      "en": "VSM Group took over Pfaff sewing machines in 1999. In 2006 it was bought by Kohlberg & Company, which already owned Singer.",
+      "de": "VSM Group übernahm 1999 die Nähmaschinen von Pfaff. 2006 kaufte Kohlberg & Company die Firma, der Singer schon gehörte."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "nyteknik-siste-symaskin-2010",
+    "nr": 3591,
+    "tittel": "De har sytt ihop sin sista maskin",
+    "utgiver": "Ny Teknik",
+    "url": "https://www.nyteknik.se/industri/de-har-sytt-ihop-sin-sista-maskin/130827",
+    "ressurstype": "nettside",
+    "sosial_kilde": false,
+    "originalsprak": "sv",
+    "utgitt": "2010",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Den siste symaskinen i Huskvarna ble satt sammen 18. mai 2010. Produksjonen ble flyttet til Shanghai, og omtrent 150 av 175 arbeidsplasser skulle bort.",
+      "da": "Den sidste symaskine i Huskvarna blev samlet 18. maj 2010. Produktionen blev flyttet til Shanghai, og omkring 150 af 175 arbejdspladser skulle væk.",
+      "sv": "Den sista symaskinen i Huskvarna monterades den 18 maj 2010. Tillverkningen flyttades till Shanghai, och omkring 150 av 175 jobb skulle försvinna.",
+      "en": "The last sewing machine in Huskvarna was assembled on 18 May 2010. Production moved to Shanghai, and about 150 of 175 jobs were to go.",
+      "de": "Die letzte Nähmaschine in Huskvarna wurde am 18. Mai 2010 montiert. Die Produktion zog nach Shanghai, etwa 150 von 175 Stellen sollten wegfallen."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "gp-slutsytt-2010",
+    "nr": 3592,
+    "tittel": "Slutsytt från Husqvarna",
+    "utgiver": "Göteborgs-Posten / TT Spektra",
+    "url": "https://www.gp.se/ekonomi/slutsytt-fran-husqvarna.c4f860ce-be1f-40b5-9815-1f22888b42c8",
+    "ressurstype": "nettside",
+    "sosial_kilde": false,
+    "originalsprak": "sv",
+    "utgitt": "2010",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "VSM Group planla å flytte all produksjon fra Huskvarna til en fabrikk i Shanghai, der eieren alt laget andre symaskiner. 150 til 170 ansatte ble berørt. Firmaet viste til lavere etterspørsel og kostnader.",
+      "da": "VSM Group planlagde at flytte al produktion fra Huskvarna til en fabrik i Shanghai, hvor ejeren allerede lavede andre symaskiner. 150 til 170 ansatte blev berørt. Firmaet henviste til lavere efterspørgsel og omkostninger.",
+      "sv": "VSM Group planerade att flytta all tillverkning från Huskvarna till en fabrik i Shanghai, där ägaren redan tillverkade andra symaskiner. 150 till 170 anställda berördes. Företaget hänvisade till minskad efterfrågan och kostnader.",
+      "en": "VSM Group planned to move all production from Huskvarna to a factory in Shanghai, where its owner already made other sewing machines. 150 to 170 employees were affected. The company cited lower demand and costs.",
+      "de": "VSM Group wollte die gesamte Produktion von Huskvarna in eine Fabrik in Shanghai verlegen, wo der Eigentümer schon andere Nähmaschinen baute. 150 bis 170 Beschäftigte waren betroffen. Die Firma nannte sinkende Nachfrage und Kosten."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "ik-vsm-group",
+    "nr": 3593,
+    "tittel": "VSM Group (SVP Worldwide)",
+    "utgiver": "IK Partners",
+    "url": "https://ikpartners.com/investments/vsm-group/",
+    "ressurstype": "nettside",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Industri Kapital kjøpte VSM Group av Electrolux i 1997 og solgte firmaet til Kohlberg i 2006. Navnet SVP viser til merkene Singer, Viking og Pfaff.",
+      "da": "Industri Kapital købte VSM Group af Electrolux i 1997 og solgte firmaet til Kohlberg i 2006. Navnet SVP henviser til mærkerne Singer, Viking og Pfaff.",
+      "sv": "Industri Kapital köpte VSM Group av Electrolux 1997 och sålde företaget till Kohlberg 2006. Namnet SVP syftar på märkena Singer, Viking och Pfaff.",
+      "en": "Industri Kapital bought VSM Group from Electrolux in 1997 and sold it to Kohlberg in 2006. The name SVP reflects the brands Singer, Viking and Pfaff.",
+      "de": "Industri Kapital kaufte VSM Group 1997 von Electrolux und verkaufte die Firma 2006 an Kohlberg. Der Name SVP steht für die Marken Singer, Viking und Pfaff."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "cision-vsm-2003",
+    "nr": 3594,
+    "tittel": "Market gets tough for the VSM Group",
+    "utgiver": "VSM Group, Cision",
+    "url": "https://news.cision.com/vsm-group/r/market-gets-tough-for-the-vsm-group,e80474",
+    "ressurstype": "nettside",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2003",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Pressemelding. VSM Group het tidligere Viking Sewing Machines AB. Firmaet solgte omtrent 600 000 symaskiner i året under merkene Husqvarna Viking og Pfaff og hadde omtrent 2200 ansatte.",
+      "da": "Pressemeddelelse. VSM Group hed tidligere Viking Sewing Machines AB. Firmaet solgte omkring 600.000 symaskiner om året under mærkerne Husqvarna Viking og Pfaff og havde omkring 2200 ansatte.",
+      "sv": "Pressmeddelande. VSM Group hette tidigare Viking Sewing Machines AB. Företaget sålde omkring 600 000 symaskiner om året under märkena Husqvarna Viking och Pfaff och hade omkring 2 200 anställda.",
+      "en": "Press release. VSM Group was formerly Viking Sewing Machines AB. It sold about 600,000 sewing machines a year under the Husqvarna Viking and Pfaff brands and had about 2,200 employees.",
+      "de": "Pressemitteilung. VSM Group hieß früher Viking Sewing Machines AB. Die Firma verkaufte unter den Marken Husqvarna Viking und Pfaff etwa 600 000 Nähmaschinen im Jahr und hatte etwa 2200 Beschäftigte."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "peprofessional-singer-2021",
+    "nr": 3595,
+    "tittel": "Platinum Sews Up Singer",
+    "utgiver": "PE Professional",
+    "url": "https://peprofessional.com/2021/06/platinum-sews-up-singer/",
+    "ressurstype": "nettside",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "2021",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Kohlberg kjøpte Singer i 2004 og slo det sammen med VSM Group i 2006. SVP Worldwide ble solgt til Ares Management i 2018. Platinum Equity avtalte å kjøpe mesteparten i 2021.",
+      "da": "Kohlberg købte Singer i 2004 og lagde det sammen med VSM Group i 2006. SVP Worldwide blev solgt til Ares Management i 2018. Platinum Equity aftalte at købe størstedelen i 2021.",
+      "sv": "Kohlberg köpte Singer 2004 och slog ihop det med VSM Group 2006. SVP Worldwide såldes till Ares Management 2018. Platinum Equity avtalade att köpa merparten 2021.",
+      "en": "Kohlberg bought Singer in 2004 and combined it with VSM Group in 2006. SVP Worldwide was sold to Ares Management in 2018. Platinum Equity agreed to buy a majority in 2021.",
+      "de": "Kohlberg kaufte Singer 2004 und führte es 2006 mit VSM Group zusammen. SVP Worldwide wurde 2018 an Ares Management verkauft. Platinum Equity vereinbarte 2021 den Kauf der Mehrheit."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "econlittera-pfaff-2026",
+    "nr": 3596,
+    "tittel": "Pfaff: Aufstieg und Zerfall eines deutschen Industriepioniers",
+    "utgiver": "Ralf Keuper, Econlittera",
+    "url": "https://econlittera.bankstil.de/pfaff-aufstieg-und-zerfall-eines-deutschen-industriepioniers",
+    "ressurstype": "blogg",
+    "sosial_kilde": false,
+    "originalsprak": "de",
+    "utgitt": "2026",
+    "status": "approved",
+    "kontrollert_av": "Urtica Design",
+    "kontrollert_dato": "2026-12-29",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-29",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "ukjent",
+      "lisens": "",
+      "rettighetshaver": "",
+      "land": "",
+      "begrunnelse": {
+        "no": "Bare fakta og korte sitater er brukt.",
+        "da": "Kun fakta og korte citater er brugt.",
+        "sv": "Bara fakta och korta citat har använts.",
+        "en": "Only facts and short quotations are used.",
+        "de": "Nur Fakten und kurze Zitate sind verwendet."
+      },
+      "vurdert_dato": "2026-12-29"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Pfaff gikk konkurs i 1999 med stor gjeld. Symaskinene for hjemmet og merkerettighetene til dem gikk til Husqvarna Viking. I 2008 gikk Pfaff konkurs igjen.",
+      "da": "Pfaff gik konkurs i 1999 med stor gæld. Symaskinerne til hjemmet og mærkerettighederne til dem gik til Husqvarna Viking. I 2008 gik Pfaff konkurs igen.",
+      "sv": "Pfaff gick i konkurs 1999 med stora skulder. Symaskinerna för hemmet och varumärkesrättigheterna till dem gick till Husqvarna Viking. År 2008 gick Pfaff i konkurs igen.",
+      "en": "Pfaff became insolvent in 1999 with large debts. Its household sewing machines and their brand rights went to Husqvarna Viking. Pfaff filed for insolvency again in 2008.",
+      "de": "Pfaff wurde 1999 mit hohen Schulden insolvent. Die Haushaltsnähmaschinen und ihre Markenrechte gingen an Husqvarna Viking. 2008 meldete Pfaff erneut Insolvenz an."
+    },
+    "tilgang": "hele"
+  },
+  {
+    "id": "casas-patentsok",
+    "nr": 4447,
+    "tittel": "Ramon Casas Robert: patents",
+    "utgiver": "Google Patents",
+    "url": "https://patents.google.com/?inventor=Ramon+Casas+Robert",
+    "ressurstype": "database",
+    "sosial_kilde": false,
+    "originalsprak": "en",
+    "utgitt": "",
+    "status": "unchecked",
+    "kontrollert_av": "",
+    "kontrollert_dato": "",
+    "registrert_av": "KI (Claude), ikke kontrollert av et menneske",
+    "registrert_dato": "2026-12-28",
+    "avvist_grunn": "",
+    "rettigheter": {
+      "status": "vernet",
+      "lisens": "",
+      "rettighetshaver": "Google Patents",
+      "land": "",
+      "begrunnelse": {
+        "no": "Egen tekst uten oppgitt lisens. Bare enkeltfakta er brukt.",
+        "da": "Egen tekst uden angivet licens. Kun enkelte fakta er brugt.",
+        "sv": "Egen text utan angiven licens. Bara enstaka fakta har använts.",
+        "en": "Own text with no stated licence. Only single facts are used.",
+        "de": "Eigener Text ohne Lizenzangabe. Nur einzelne Fakten wurden verwendet."
+      },
+      "vurdert_dato": "2026-12-28"
+    },
+    "lenkestatus": "virker",
+    "lenke_testet": "2026-12-29",
+    "hva_kilden_skrev": {
+      "no": "Søk hos Google Patents på patentene til Ramon Casas Robert. Opplysningene her er hentet fra et annet register, GoodIP, som viste 34 dokumenter, det første fra 1932: blant annet symaskiner, trådspenning, sylys, koffert som blir bord, sykkelgir og luftfilter. Antallet hos Google Patents er ikke talt.",
+      "da": "Søgning hos Google Patents på Ramon Casas Roberts patenter. Oplysningerne her er hentet fra et andet register, GoodIP, som viste 34 dokumenter, det første fra 1932: blandt andet symaskiner, trådspænding, sylys, kuffert, der bliver til bord, cykelgear og luftfilter. Antallet hos Google Patents er ikke talt.",
+      "sv": "Sökning hos Google Patents på Ramon Casas Roberts patent. Uppgifterna här är hämtade från ett annat register, GoodIP, som visade 34 dokument, det första från 1932: bland annat symaskiner, trådspänning, sylampa, väska som blir bord, cykelväxel och luftfilter. Antalet hos Google Patents är inte räknat.",
+      "en": "Google Patents search for the patents of Ramon Casas Robert. The information here comes from another register, GoodIP, which showed 34 documents, the first from 1932: among them sewing machines, thread tension, a sewing light, a case that becomes a table, a bicycle gear and an air filter. The number at Google Patents has not been counted.",
+      "de": "Google-Patents-Suche nach den Patenten von Ramon Casas Robert. Die Angaben hier stammen aus einem anderen Register, GoodIP, das 34 Dokumente zeigte, das erste von 1932: darunter Nähmaschinen, Fadenspannung, Nählicht, ein Koffer, der zum Tisch wird, eine Fahrradschaltung und ein Luftfilter. Die Zahl bei Google Patents wurde nicht gezählt."
+    },
+    "tilgang": "deler",
+    "ny_lenke": "2026-12-29T02:50:00Z",
+    "andre_lenker": [
+      "https://goodip.io/iq/assignee/casas-robert-ramon"
+    ]
   }
 ]

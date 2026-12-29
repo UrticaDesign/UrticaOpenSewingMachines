@@ -21,6 +21,16 @@ class Data(unittest.TestCase):
     def test_data_er_gyldig(self):
         self.assertEqual(usm.kontroller(self.d), [])
 
+    def test_utdypning_har_sidetall_og_bygger_paa_lest_kilde(self):
+        utdypet = [k for k in self.d["kilder"] if k.get("utdypning")]
+        self.assertTrue(utdypet)
+        for k in utdypet:
+            self.assertIn(k["tilgang"], ("hele", "deler"), k["id"])
+            for x in k["utdypning"]["avsnitt"]:
+                self.assertRegex(x["sider"], r"^\d", k["id"])
+                if "sitat" in x:
+                    self.assertLessEqual(len(x["sitat"]["original"].split()), 25, k["id"])
+
     def test_hver_side_staar_i_en_gruppe_i_menyen(self):
         js, ui = (ROT / "web/app.js").read_text("utf-8"), usm.les("web/ui.json")
         meny = json.loads(re.search(r"var MENY = (\[\[.*?\]\])", js).group(1))
@@ -33,6 +43,11 @@ class Data(unittest.TestCase):
         self.assertEqual(sider ^ set(i_menyen), set())
         for n in range(1, len(meny) + 1):
             self.assertTrue({"mg_%d" % n, "mg_%d_u" % n} <= set(ui))
+
+    def test_hver_symaskin_har_navn_til_lenkene(self):
+        js = (ROT / "web/app.js").read_text("utf-8")
+        navn = json.loads(re.search(r"var MODELLNAVN = (\{.*?\n  \});", js, re.S).group(1))
+        self.assertEqual(set(navn), {m["id"] for m in usm.last()["maskiner"]})
 
     def test_alle_tekster_finnes_paa_fire_sprak(self):
         self.assertEqual(usm.mangler_sprak(self.d), [])

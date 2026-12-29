@@ -497,6 +497,161 @@
         }
       },
       "description": "Det brukeren trenger for å skaffe en kilde som koster penger."
+    },
+    "utdypning": {
+      "type": "object",
+      "description": "Lengre gjengivelse med egne ord for store kilder, bare av det som er lest. Korte sitater med sidetall er tillatt.",
+      "required": [
+        "avsnitt",
+        "lest"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "avsnitt": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "sider",
+              "tittel",
+              "tekst"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "sider": {
+                "type": "string"
+              },
+              "tittel": {
+                "type": "object",
+                "required": [
+                  "no",
+                  "da",
+                  "sv",
+                  "en",
+                  "de"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "no": {
+                    "type": "string"
+                  },
+                  "da": {
+                    "type": "string"
+                  },
+                  "sv": {
+                    "type": "string"
+                  },
+                  "en": {
+                    "type": "string"
+                  },
+                  "de": {
+                    "type": "string"
+                  }
+                }
+              },
+              "tekst": {
+                "type": "object",
+                "required": [
+                  "no",
+                  "da",
+                  "sv",
+                  "en",
+                  "de"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "no": {
+                    "type": "string"
+                  },
+                  "da": {
+                    "type": "string"
+                  },
+                  "sv": {
+                    "type": "string"
+                  },
+                  "en": {
+                    "type": "string"
+                  },
+                  "de": {
+                    "type": "string"
+                  }
+                }
+              },
+              "sitat": {
+                "type": "object",
+                "required": [
+                  "original",
+                  "oversatt"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "original": {
+                    "type": "string"
+                  },
+                  "oversatt": {
+                    "type": "object",
+                    "required": [
+                      "no",
+                      "da",
+                      "sv",
+                      "en",
+                      "de"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "no": {
+                        "type": "string"
+                      },
+                      "da": {
+                        "type": "string"
+                      },
+                      "sv": {
+                        "type": "string"
+                      },
+                      "en": {
+                        "type": "string"
+                      },
+                      "de": {
+                        "type": "string"
+                      }
+                    },
+                    "description": "På originalspråket gjentas sitatet uendret."
+                  }
+                }
+              }
+            }
+          }
+        },
+        "lest": {
+          "type": "object",
+          "required": [
+            "no",
+            "da",
+            "sv",
+            "en",
+            "de"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "no": {
+              "type": "string"
+            },
+            "da": {
+              "type": "string"
+            },
+            "sv": {
+              "type": "string"
+            },
+            "en": {
+              "type": "string"
+            },
+            "de": {
+              "type": "string"
+            }
+          },
+          "description": "Hvilke sider som er lest."
+        }
+      }
     }
   }
 }

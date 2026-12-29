@@ -209,3 +209,4 @@ h1, h2, h3, .knapp, button, label, dt, dd { overflow-wrap: anywhere; hyphens: au
 .gfpakke { border-top: 2px solid var(--linje); padding: 6px 0 14px; margin: 0 0 14px; overflow-wrap: anywhere; }
 .gfpakke h3 { margin: .6em 0 .3em; }
 .gfpakke ul { margin: 0 0 10px; }
+.utdypning{border:0;background:var(--flate);border-radius:8px;padding:6px 22px;margin:22px 0}.utdypning summary strong{font-size:1.15em}.utdypning summary span{font-weight:400}.utdypning h3{margin:22px 0 6px}.utdypning .inni{max-width:66ch}.utdypning blockquote{margin:12px 0;padding:2px 0 2px 16px;border-left:3px solid var(--lenke)}.utdypning blockquote p{margin:4px 0}@media(max-width:700px){.utdypning{padding:6px 16px}}

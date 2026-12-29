@@ -1,5 +1,18 @@
 # Endringslogg
 
+## 0.33.0 – 2026-12-29
+
+- Omtalte symaskinmodeller er lenker til siden sin i artiklene og på historie-, tema- og merkesidene.
+- Fortellingene heter nå artikler.
+- Nye kilder om Husqvarna og Freja, ikke sjekket ennå.
+- Tre store kilder har fått en lengre utdypning med sidetall.
+- Omtalen av én kilde er uten navn på privatpersoner.
+
+## 0.32.0 – 2026-12-29
+
+- «Vis kilder» og «Skjul kilder» i stedet for enkel og avansert visning. Tekst og fakta er de samme i begge.
+- Nye lenker til kildene 1741 og 2510.
+
 ## 0.31.2 – 2026-12-29
 
 - Nye lenker til kildene 744 og 1448.
