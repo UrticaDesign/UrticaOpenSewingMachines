@@ -35,7 +35,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "casas", "barthelemy-thimonnier", "ramon-casas", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "handsom", "casas", "barthelemy-thimonnier", "ramon-casas", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom")
 
 
 class Feil(Exception):
@@ -273,7 +273,7 @@ def merke_id(merke):
 
 
 # Adresser til artikler som er avtalt, men ikke ute. En lenke dit vises som vanlig tekst til siden finnes. Se artikkel-lenker/artikler.md.
-PLANLAGTE_ARTIKLER = {"salgogreklame", "omreisende", "agenten", "syerskene", "stuemobel", "singerkortene", "fortjeneste", "lovgivning", "husqvarnaskolene", "huskvarnabyen", "frihet", "verktoy", "elektrisk", "finland", "levetid", "maskin-singer-family-1858"}
+PLANLAGTE_ARTIKLER = {"salgogreklame", "omreisende", "agenten", "syerskene", "stuemobel", "singerkortene", "fortjeneste", "lovgivning", "husqvarnaskolene", "huskvarnabyen", "frihet", "verktoy", "elektrisk", "finland", "levetid", "maskin-singer-family-1858", "behovet", "opplaering", "encyclopedien"}
 
 
 def tidslinjemaal(d):
@@ -338,7 +338,7 @@ def kontroller_personer(d, kilder):
                 feil.append(f"{side} {y['id']}: ukjent lenke, eller ulike lenker på språkene")
     for x in bildesteder(d):
         b = x["bilde"]
-        if not b["kilder"] or not set(b["kilder"]) <= set(kilder) or not b["alt"]["no"] or not re.fullmatch(r"(privat/)?[a-z0-9-]+\.png", b["fil"]):
+        if not b["kilder"] or not set(b["kilder"]) <= set(kilder) or not b["alt"]["no"] or not re.fullmatch(r"(privat/)?[a-z0-9-]+\.(png|jpg)", b["fil"]):
             feil.append(f"bilde {b['fil']}: mangler gyldig kilde, alternativ tekst eller filnavn")
         elif b["aapen"] and (b["fil"].startswith("privat/") or not (ROT / "data/bilder" / b["fil"]).exists()):
             feil.append(f"bilde {b['fil']}: et åpent bilde må ligge i data/bilder")
@@ -1038,6 +1038,10 @@ def bare_godkjent(d):
         for x in [d[side]] + [y for z in d[side]["deler"] for y in z["avsnitt"]]:
             if "bilde" in x and not set(x["bilde"]["kilder"]) <= god:
                 del x["bilde"]
+        # Et bilde i en artikkel kan mangle uten at artikkelen blir borte.
+        for x in d[side].get("fortelling", {}).get("avsnitt", []):
+            if "bilde" in x and not set(x["bilde"]["kilder"]) <= god:
+                del x["bilde"]
         # En fortelling er hel eller borte.
         f = d[side].get("fortelling")
         if f and not all(set(y["kilder"]) <= god for y in artikkeldeler(f)):
@@ -1122,8 +1126,9 @@ def uten_stromraad(d):
 
 
 def bildesteder(d):
-    """Alt på personsidene som har et bilde."""
-    return [x for s in TEMASIDER if d.get(s, {}).get("person") for x in [d[s]] + [y for z in d[s]["deler"] for y in z["avsnitt"]] if "bilde" in x]
+    """Alt på personsidene og i artiklene som har et bilde."""
+    return ([x for s in TEMASIDER if d.get(s, {}).get("person") for x in [d[s]] + [y for z in d[s]["deler"] for y in z["avsnitt"]] if "bilde" in x]
+            + [x for s in TEMASIDER for x in d.get(s, {}).get("fortelling", {}).get("avsnitt", []) if "bilde" in x])
 
 
 def med_bilder(d, utgave):
@@ -1134,7 +1139,7 @@ def med_bilder(d, utgave):
         if utgave != "redaktor" and not b["aapen"] or not fil.exists():
             del x["bilde"]
             continue
-        b["data"] = "data:image/png;base64," + base64.b64encode(fil.read_bytes()).decode()
+        b["data"] = ("data:image/png;base64," if fil.suffix == ".png" else "data:image/jpeg;base64,") + base64.b64encode(fil.read_bytes()).decode()
         del b["fil"], b["aapen"]
     return d
 
