@@ -2246,6 +2246,8 @@
         snap.docs.forEach(function (x) { var d = x.data(); if (navn1 === "tekster") { d = renTekst(d); if (d) ny[d.rid + "_" + d.spraak] = d; } else if (d && typeof d.ord === "string" && SPRAAK.indexOf(d.spraak) >= 0) ny[x.id] = { ord: kort1(d.ord, 100), spraak: d.spraak, fjernet: d.fjernet === true, tid: d.tid }; });
         // Det som ikke er sendt ennå, gjelder hvis det er nyest.
         Object.keys(tko).forEach(function (i) { var p = i.split("/"); if (p[0] !== navn1) return; if (ny[p[1]] && ny[p[1]].tid > tko[i].tid) delete tko[i]; else ny[p[1]] = tko[i]; });
+        // En endring brukeren ba Claude gjøre, gjelder til brukeren skriver noe nyere.
+        if (navn1 === "tekster") Object.keys(ny).forEach(function (i) { var f = fasit[i]; if (f && f.bestilt && f.ttid > ny[i].tid) ny[i] = Object.assign({}, ny[i], { tekst: Object.assign({}, f.bestilt), ttid: f.ttid }); });
         var foer = JSON.stringify(sortert(navn1 === "tekster" ? egne : ord1)), naa = JSON.stringify(sortert(ny));
         if (navn1 === "tekster") { egne = ny; tpaa = true; } else ord1 = ny;
         if (foer !== naa || navn1 === "tekster" && !spor1) { spor1 = true; brukEgne(); tegn(document.activeElement && document.activeElement.id); }

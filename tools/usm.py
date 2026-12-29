@@ -799,6 +799,8 @@ def rettelser(fil):
         e = next((e for e in egne if (e["rid"], e["spraak"]) == (a["rid"], a["spraak"])), None)
         if a["spraak"] not in SPRAAK or (a.get("angret") and not e):
             continue
+        if e and e.get("bestilt") and e["ttid"] > a.get("tid", a["ttid"]):
+            continue  # endringen redaktøren ba om, er nyere enn det som ble skrevet på siden
         if a["rid"] not in steder or any(f not in steder[a["rid"]][2] for f in a["tekst"]):
             mangler.append(f"{a['rid']} ({a['spraak']}): «{next(iter(a['tekst'].values()))[:80]}»")
             continue
@@ -824,6 +826,7 @@ def rettelser(fil):
                 e.pop("grunn", None)
             elif e.get("grunn", {}).get(a["spraak"]) != grunn:
                 e["grunn"] = {a["spraak"]: grunn}
+            e.pop("bestilt", None)
             e.update(tekst=a["tekst"], ttid=a["ttid"], dato=a.get("dato", ""), valg=a.get("valg", ""), ny_kilde=a.get("ny_kilde", ""))
         filer.add(sti)
         n += 1
@@ -834,6 +837,30 @@ def rettelser(fil):
     print(f"Førte inn {n} av redaktørens tekster. {len(vent)} venter på kontroll, oversettelse eller valg.")
     for e in vent:
         print(f"  {e['rid']} {e['spraak']} ttid={e['ttid']}")
+
+
+def bestilt(fil):
+    """Fører inn en endring redaktøren selv har bedt om i en låst tekst. Bare det nevnte bytte gjøres, og låsen følger med."""
+    d, egne, filer = last(), egne_tekster(), set()
+    steder = egne_steder(d, egne)
+    for e in egne:
+        e["_x"] = steder[e["rid"]][1]
+    for a in json.loads(Path(fil).read_text("utf-8")):
+        e = next((e for e in egne if (e["rid"], e["spraak"]) == (a["rid"], a["spraak"])), None)
+        if not e or a["ttid"] <= e["ttid"]:
+            raise Feil(f"{a['rid']} ({a['spraak']}): teksten finnes ikke, eller redaktøren har skrevet noe nyere.")
+        for s, gammel, ny in [(s, *x) for s, l in a["bytt"].items() for x in l]:
+            treff = [f for f in e["tekst"] if e["_x"][f][s].count(gammel) == 1]
+            if len(treff) != 1:
+                raise Feil(f"{a['rid']} ({s}): fant ikke «{gammel}» nøyaktig én gang.")
+            e["_x"][treff[0]][s] = e["_x"][treff[0]][s].replace(gammel, ny)
+            for y in egne:
+                if (y["rid"], y["spraak"]) == (e["rid"], s):
+                    y["tekst"][treff[0]] = e["_x"][treff[0]][s]
+        e.update(ttid=a["ttid"], oversatt=a["ttid"], kontroll=a["kontroll"], bestilt=True)
+        filer.add(steder[e["rid"]][3])
+    lagre_egne(d, egne, filer)
+    print("Førte inn endringene redaktøren ba om.")
 
 
 def svar(fil):
@@ -1018,7 +1045,7 @@ def html(d, utgave, csp=True):
         d, egne = copy.deepcopy(d), egne_tekster()
         for i, v in egne_steder(d, egne).items():
             v[1]["rid"] = i
-        d["egne"] = [{"rid": e["rid"], "spraak": e["spraak"], "ttid": e["ttid"], "kontroll": e.get("kontroll"), "foer": {f: x[e["spraak"]] for f, x in e.get("foer_alle", {}).items()}} for e in egne]
+        d["egne"] = [{"rid": e["rid"], "spraak": e["spraak"], "ttid": e["ttid"], "kontroll": e.get("kontroll"), **({"bestilt": e["tekst"]} if e.get("bestilt") else {}), "foer": {f: x[e["spraak"]] for f, x in e.get("foer_alle", {}).items()}} for e in egne]
     else:
         ui = {k: v for k, v in ui.items() if not re.match(r"(bl_(?!egen$)|mine$|mineord$|gf_|forst$|til_forst$)", k)}
     if utgave == "utkast":
@@ -1211,8 +1238,8 @@ def lenker():
 def main(arg):
     kommandoer = {"kontroller": kontroller_alt, "redaktor": redaktor, "utkast": utkast, "offentlig": offentlig, "notater": notater, "nummer": nummer, "referanser": referanser, "lenker": lenker}
     try:
-        if len(arg) == 2 and arg[0] in ("avgjorelser", "rettelser", "svar"):
-            {"avgjorelser": avgjorelser, "rettelser": rettelser, "svar": svar}[arg[0]](arg[1])
+        if len(arg) == 2 and arg[0] in ("avgjorelser", "rettelser", "svar", "bestilt"):
+            {"avgjorelser": avgjorelser, "rettelser": rettelser, "svar": svar, "bestilt": bestilt}[arg[0]](arg[1])
         elif len(arg) == 1 and arg[0] in kommandoer:
             kommandoer[arg[0]]()
         else:
