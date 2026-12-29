@@ -1,0 +1,832 @@
+{
+ "tittel": {
+  "no": "Lina Pfaff",
+  "da": "Lina Pfaff",
+  "sv": "Lina Pfaff",
+  "en": "Lina Pfaff",
+  "de": "Lina Pfaff"
+ },
+ "ingress": {
+  "no": "Tysk fabrikkeier, 1854–1929",
+  "da": "Tysk fabriksejer, 1854–1929",
+  "sv": "Tysk fabriksägare, 1854–1929",
+  "en": "German factory owner, 1854–1929",
+  "de": "Deutsche Fabrikantin, 1854–1929"
+ },
+ "forbehold": {
+  "no": "Lite er kjent om livet hennes før 1917. Det finnes bøker om henne på tysk som ikke er lest.",
+  "da": "Kun lidt vides om hendes liv før 1917. Der findes bøger om hende på tysk, som ikke er læst.",
+  "sv": "Lite är känt om hennes liv före 1917. Det finns böcker om henne på tyska som inte har lästs.",
+  "en": "Little is known about her life before 1917. There are books about her in German that have not been read.",
+  "de": "Über ihr Leben vor 1917 ist wenig bekannt. Es gibt deutschsprachige Bücher über sie, die nicht gelesen wurden."
+ },
+ "person": true,
+ "deler": [
+  {
+   "id": "fakta",
+   "tittel": {
+    "no": "Kort om",
+    "da": "Kort om",
+    "sv": "Kort om",
+    "en": "At a glance",
+    "de": "Kurz gefasst"
+   },
+   "avsnitt": [
+    {
+     "id": "fodt",
+     "tittel": {
+      "no": "Født",
+      "da": "Født",
+      "sv": "Född",
+      "en": "Born",
+      "de": "Geboren"
+     },
+     "tekst": {
+      "no": "30. august 1854 i Kaiserslautern, Tyskland",
+      "da": "30. august 1854 i Kaiserslautern, Tyskland",
+      "sv": "30 augusti 1854 i Kaiserslautern, Tyskland",
+      "en": "30 August 1854 in Kaiserslautern, Germany",
+      "de": "30. August 1854 in Kaiserslautern, Deutschland"
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    },
+    {
+     "id": "dod",
+     "tittel": {
+      "no": "Død",
+      "da": "Død",
+      "sv": "Död",
+      "en": "Died",
+      "de": "Gestorben"
+     },
+     "tekst": {
+      "no": "17. juni 1929 i Kaiserslautern, 74 år gammel",
+      "da": "17. juni 1929 i Kaiserslautern, 74 år gammel",
+      "sv": "17 juni 1929 i Kaiserslautern, 74 år gammal",
+      "en": "17 June 1929 in Kaiserslautern, aged 74",
+      "de": "17. Juni 1929 in Kaiserslautern, mit 74 Jahren"
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    },
+    {
+     "id": "dopt",
+     "tittel": {
+      "no": "Døpt",
+      "da": "Døbt",
+      "sv": "Döpt",
+      "en": "Baptised",
+      "de": "Getauft"
+     },
+     "tekst": {
+      "no": "Caroline Pfaff",
+      "da": "Caroline Pfaff",
+      "sv": "Caroline Pfaff",
+      "en": "Caroline Pfaff",
+      "de": "Caroline Pfaff"
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    },
+    {
+     "id": "ledet",
+     "tittel": {
+      "no": "Ledet fabrikken",
+      "da": "Ledede fabrikken",
+      "sv": "Ledde fabriken",
+      "en": "Led the factory",
+      "de": "Leitete die Fabrik"
+     },
+     "tekst": {
+      "no": "1917–1926, som fabrikkeier og øverste leder",
+      "da": "1917–1926, som fabriksejer og øverste leder",
+      "sv": "1917–1926, som fabriksägare och högsta chef",
+      "en": "1917–1926, as factory owner and head of the company",
+      "de": "1917–1926, als Fabrikbesitzerin und oberste Leiterin"
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "wikipedia-pfaff-firma",
+      "pfaff-quartier-historie",
+      "peg-kl-pfaff"
+     ]
+    },
+    {
+     "id": "tilsynsraad",
+     "tittel": {
+      "no": "Fra 1926",
+      "da": "Fra 1926",
+      "sv": "Från 1926",
+      "en": "From 1926",
+      "de": "Ab 1926"
+     },
+     "tekst": {
+      "no": "Leder for tilsynsrådet i aksjeselskapet Pfaff",
+      "da": "Formand for tilsynsrådet i aktieselskabet Pfaff",
+      "sv": "Ordförande i tillsynsrådet för aktiebolaget Pfaff",
+      "en": "Chair of the supervisory board of the Pfaff joint-stock company",
+      "de": "Vorsitzende des Aufsichtsrats der Pfaff AG"
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "peg-kl-pfaff"
+     ]
+    },
+    {
+     "id": "aerestittel",
+     "tittel": {
+      "no": "Ærestittel",
+      "da": "Ærestitel",
+      "sv": "Hederstitel",
+      "en": "Honorary title",
+      "de": "Ehrentitel"
+     },
+     "tekst": {
+      "no": "Kommerzienrat, 23. desember 1924",
+      "da": "Kommerzienrat, 23. december 1924",
+      "sv": "Kommerzienrat, 23 december 1924",
+      "en": "Kommerzienrat, 23 December 1924",
+      "de": "Kommerzienrat, 23. Dezember 1924"
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    },
+    {
+     "id": "kjent",
+     "tittel": {
+      "no": "Kjent for",
+      "da": "Kendt for",
+      "sv": "Känd för",
+      "en": "Known for",
+      "de": "Bekannt für"
+     },
+     "tekst": {
+      "no": "Boligene og badet hun fikk bygd i Kaiserslautern, og for å være den eneste kvinnen i Tyskland med tittelen Kommerzienrat",
+      "da": "Boligerne og badet, hun fik bygget i Kaiserslautern, og for at være den eneste kvinde i Tyskland med titlen Kommerzienrat",
+      "sv": "Bostäderna och badet hon lät bygga i Kaiserslautern, och för att vara den enda kvinnan i Tyskland med titeln Kommerzienrat",
+      "en": "The homes and baths she had built in Kaiserslautern, and for being the only woman in Germany with the title Kommerzienrat",
+      "de": "Die Wohnungen und das Bad, die sie in Kaiserslautern bauen ließ, und als einzige Frau in Deutschland mit dem Titel Kommerzienrat"
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inn",
+   "tittel": {
+    "no": "Innledning",
+    "da": "Indledning",
+    "sv": "Inledning",
+    "en": "Introduction",
+    "de": "Einleitung"
+   },
+   "avsnitt": [
+    {
+     "id": "innledning-1",
+     "tekst": {
+      "no": "Lina Pfaff ledet symaskinfabrikken Pfaff i Kaiserslautern fra 1917 til 1926. Hun var 62 år da hun overtok, midt under første verdenskrig. Da den var slutt, gikk fabrikken tilbake til fredsproduksjon under hennes ledelse.",
+      "da": "Lina Pfaff ledede symaskinefabrikken Pfaff i Kaiserslautern fra 1917 til 1926. Hun var 62 år, da hun overtog, midt under første verdenskrig. Da den var slut, gik fabrikken tilbage til fredsproduktion under hendes ledelse.",
+      "sv": "Lina Pfaff ledde symaskinsfabriken Pfaff i Kaiserslautern från 1917 till 1926. Hon var 62 år när hon tog över, mitt under första världskriget. När det var slut gick fabriken tillbaka till fredsproduktion under hennes ledning.",
+      "en": "Lina Pfaff led the Pfaff sewing machine factory in Kaiserslautern from 1917 to 1926. She was 62 when she took over, in the middle of the First World War. When it ended, the factory returned to peacetime production under her leadership.",
+      "de": "Lina Pfaff leitete die Nähmaschinenfabrik Pfaff in Kaiserslautern von 1917 bis 1926. Sie war 62 Jahre alt, als sie die Leitung mitten im Ersten Weltkrieg übernahm. Nach dessen Ende kehrte die Fabrik unter ihrer Führung zur Friedensproduktion zurück."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "pfaff-quartier-historie"
+     ]
+    },
+    {
+     "id": "innledning-2",
+     "tekst": {
+      "no": "Hun var fabrikkeier og øverste leder. I et brev fra 1924 kalles hun «Alleininhaberin», det vil si eneeier av fabrikken. Ordet direktør er ikke funnet om henne. Da firmaet ble aksjeselskap i 1926, ble hun leder for tilsynsrådet, som kontrollerer dem som driver selskapet.",
+      "da": "Hun var fabriksejer og øverste leder. I et brev fra 1924 kaldes hun »Alleininhaberin«, det vil sige eneejer af fabrikken. Ordet direktør er ikke fundet om hende. Da firmaet blev aktieselskab i 1926, blev hun formand for tilsynsrådet, som kontrollerer dem, der driver selskabet.",
+      "sv": "Hon var fabriksägare och högsta chef. I ett brev från 1924 kallas hon ”Alleininhaberin”, det vill säga ensam ägare till fabriken. Ordet direktör har inte hittats om henne. När företaget blev aktiebolag 1926 blev hon ordförande i tillsynsrådet, som kontrollerar dem som driver bolaget.",
+      "en": "She was the factory owner and head of the company. A letter from 1924 calls her “Alleininhaberin”, the sole owner of the factory. The word director has not been found used about her. When the firm became a joint-stock company in 1926, she became chair of the supervisory board, which oversees those who run the company.",
+      "de": "Sie war Fabrikbesitzerin und oberste Leiterin. In einem Brief von 1924 wird sie „Alleininhaberin“ der Fabrik genannt. Die Bezeichnung Direktorin wurde für sie nicht gefunden. Als die Firma 1926 eine Aktiengesellschaft wurde, übernahm sie den Vorsitz des Aufsichtsrats, der die Geschäftsführung überwacht."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "wikipedia-pfaff-firma",
+      "peg-kl-pfaff"
+     ]
+    },
+    {
+     "id": "innledning-3",
+     "tekst": {
+      "no": "Hun er også kjent for det hun fikk bygd: boliger for de ansatte, et daghjem for små barn og Pfaffbad, et offentlig bad for hele byen. I 1924 ble hun æresborger av Kaiserslautern.",
+      "da": "Hun er også kendt for det, hun fik bygget: boliger til de ansatte, en vuggestue og Pfaffbad, et offentligt bad for hele byen. I 1924 blev hun æresborger i Kaiserslautern.",
+      "sv": "Hon är också känd för det hon lät bygga: bostäder åt de anställda, ett daghem för små barn och Pfaffbad, ett offentligt bad för hela staden. 1924 blev hon hedersborgare i Kaiserslautern.",
+      "en": "She is also known for what she had built: homes for the employees, a day nursery and the Pfaffbad, public baths for the whole town. In 1924 she was made an honorary citizen of Kaiserslautern.",
+      "de": "Bekannt ist sie auch für das, was sie bauen ließ: Wohnungen für die Beschäftigten, eine Kinderkrippe und das Pfaffbad, ein öffentliches Bad für die ganze Stadt. 1924 wurde sie Ehrenbürgerin von Kaiserslautern."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "liv",
+   "tittel": {
+    "no": "Liv og bakgrunn",
+    "da": "Liv og baggrund",
+    "sv": "Liv och bakgrund",
+    "en": "Life and background",
+    "de": "Leben und Herkunft"
+   },
+   "avsnitt": [
+    {
+     "id": "foreldrene",
+     "tekst": {
+      "no": "Lina Pfaff var datter av Johanna Crusius og Georg Michael Pfaff, som grunnla fabrikken. Den første symaskinen ble produsert i 1862, da hun var sju eller åtte år. Moren døde i 1878 og faren i 1893.",
+      "da": "Lina Pfaff var datter af Johanna Crusius og Georg Michael Pfaff, som grundlagde fabrikken. Den første symaskine blev produceret i 1862, da hun var syv eller otte år. Moren døde i 1878 og faren i 1893.",
+      "sv": "Lina Pfaff var dotter till Johanna Crusius och Georg Michael Pfaff, som grundade fabriken. Den första symaskinen tillverkades 1862, när hon var sju eller åtta år. Modern dog 1878 och fadern 1893.",
+      "en": "Lina Pfaff was the daughter of Johanna Crusius and Georg Michael Pfaff, who founded the factory. The first sewing machine was produced in 1862, when she was seven or eight. Her mother died in 1878 and her father in 1893.",
+      "de": "Lina Pfaff war die Tochter von Johanna Crusius und Georg Michael Pfaff, dem Gründer der Fabrik. Die erste Nähmaschine entstand 1862, als sie sieben oder acht Jahre alt war. Die Mutter starb 1878, der Vater 1893."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "pfaff-quartier-historie"
+     ]
+    },
+    {
+     "id": "broren",
+     "tekst": {
+      "no": "Broren Georg studerte maskinbygging, begynte i firmaet i 1871 og bygde det ut. I 1913 arbeidet 1650 mennesker der.",
+      "da": "Broren Georg studerede maskinbygning, begyndte i firmaet i 1871 og udbyggede det. I 1913 arbejdede 1650 mennesker der.",
+      "sv": "Brodern Georg studerade maskinbyggnad, började i företaget 1871 och byggde ut det. 1913 arbetade 1650 människor där.",
+      "en": "Her brother Georg studied mechanical engineering, joined the firm in 1871 and expanded it. In 1913, 1,650 people worked there.",
+      "de": "Ihr Bruder Georg studierte Maschinenbau, trat 1871 in die Firma ein und baute sie aus. 1913 arbeiteten dort 1650 Menschen."
+     },
+     "kilder": [
+      "ndb-pfaff-karl",
+      "pfaff-quartier-historie"
+     ]
+    },
+    {
+     "id": "veldedighet",
+     "tekst": {
+      "no": "Lina Pfaff giftet seg ikke. Før hun ble leder, var hun kjent i byen for veldedighet, med store gaver blant annet til diakonissene og til kvinneforeningen i Røde Kors. Hun var også medeier i firmaet. Hva hun arbeidet med til daglig, er ikke kjent.",
+      "da": "Lina Pfaff giftede sig ikke. Før hun blev leder, var hun kendt i byen for velgørenhed, med store gaver blandt andet til diakonisserne og til kvindeforeningen i Røde Kors. Hun var også medejer af firmaet. Hvad hun arbejdede med til daglig, vides ikke.",
+      "sv": "Lina Pfaff gifte sig inte. Innan hon blev chef var hon känd i staden för välgörenhet, med stora gåvor bland annat till diakonissorna och till Röda Korsets kvinnoförening. Hon var också delägare i företaget. Vad hon arbetade med till vardags är inte känt.",
+      "en": "Lina Pfaff never married. Before she became head of the company she was known in the town for charity, with large gifts to the deaconesses and the women’s association of the Red Cross, among others. She was also a part-owner of the firm. What she did from day to day is not known.",
+      "de": "Lina Pfaff blieb unverheiratet. Schon bevor sie die Leitung übernahm, war sie in der Stadt für ihre Wohltätigkeit bekannt, mit großen Spenden unter anderem an den Diakonissenverein und den Frauenverein vom Roten Kreuz. Sie war auch Teilhaberin der Firma. Womit sie sich im Alltag beschäftigte, ist nicht bekannt."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "peg-kl-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "foerste-verdenskrig",
+   "tittel": {
+    "no": "Fabrikken under første verdenskrig",
+    "da": "Fabrikken under første verdenskrig",
+    "sv": "Fabriken under första världskriget",
+    "en": "The factory during the First World War",
+    "de": "Die Fabrik im Ersten Weltkrieg"
+   },
+   "avsnitt": [
+    {
+     "id": "krigsutstyr",
+     "tekst": {
+      "no": "Da første verdenskrig begynte i 1914, var det Georg Pfaff som ledet fabrikken. Den tyske hæren trengte stadig mer våpen og ammunisjon. Derfor ble fabrikker som til vanlig produserte sykler, skrivemaskiner og symaskiner, satt til å produsere krigsutstyr. Også Pfaff ble pålagt det. Fabrikken skal blant annet ha produsert låser til maskingevær, og det ble produsert færre symaskiner enn før.",
+      "da": "Da første verdenskrig begyndte i 1914, var det Georg Pfaff, der ledede fabrikken. Den tyske hær havde brug for stadig flere våben og mere ammunition. Derfor blev fabrikker, der normalt producerede cykler, skrivemaskiner og symaskiner, sat til at producere krigsudstyr. Også Pfaff blev pålagt det. Fabrikken skal blandt andet have produceret låse til maskingeværer, og der blev produceret færre symaskiner end før.",
+      "sv": "När första världskriget började 1914 var det Georg Pfaff som ledde fabriken. Den tyska armén behövde allt fler vapen och mer ammunition. Därför fick fabriker som annars tillverkade cyklar, skrivmaskiner och symaskiner i stället tillverka krigsmateriel. Även Pfaff ålades detta. Fabriken ska bland annat ha tillverkat slutstycken till kulsprutor, och det tillverkades färre symaskiner än tidigare.",
+      "en": "When the First World War began in 1914, Georg Pfaff was in charge of the factory. The German army needed ever more weapons and ammunition. Factories that normally produced bicycles, typewriters and sewing machines were therefore put to producing war equipment. Pfaff too was ordered to do so. The factory is said to have produced machine gun breech blocks, among other things, and fewer sewing machines were produced than before.",
+      "de": "Als 1914 der Erste Weltkrieg begann, leitete Georg Pfaff die Fabrik. Das deutsche Heer brauchte immer mehr Waffen und Munition. Deshalb mussten Fabriken, die sonst Fahrräder, Schreibmaschinen und Nähmaschinen herstellten, Kriegsgerät produzieren. Auch Pfaff wurde dazu verpflichtet. Die Fabrik soll unter anderem Verschlüsse für Maschinengewehre hergestellt haben, und es entstanden weniger Nähmaschinen als zuvor."
+     },
+     "kilder": [
+      "lemo-industri-1914",
+      "pfaff-quartier-historie",
+      "kuladig-pfaff"
+     ]
+    },
+    {
+     "id": "hvem-arbeidet",
+     "tekst": {
+      "no": "Første verdenskrig forandret også hvem som arbeidet der. Mange av mennene ble innkalt som soldater, og de fleste som var igjen, var kvinner uten fagutdanning.",
+      "da": "Første verdenskrig ændrede også, hvem der arbejdede der. Mange af mændene blev indkaldt som soldater, og de fleste, der var tilbage, var kvinder uden faglig uddannelse.",
+      "sv": "Första världskriget förändrade också vilka som arbetade där. Många av männen kallades in som soldater, och de flesta som var kvar var kvinnor utan yrkesutbildning.",
+      "en": "The First World War also changed who worked there. Many of the men were called up as soldiers, and most of those who remained were women without trade training.",
+      "de": "Der Erste Weltkrieg veränderte auch, wer dort arbeitete. Viele Männer wurden als Soldaten eingezogen, und die meisten, die blieben, waren Frauen ohne Berufsausbildung."
+     },
+     "kilder": [
+      "pfaff-quartier-historie"
+     ]
+    },
+    {
+     "id": "lasarettet",
+     "tekst": {
+      "no": "Firmaet støttet ansatte som var ved fronten, og familiene deres. Det innrettet også et lasarett, det vil si et militærsykehus, med eget jernbanespor så sårede kunne kjøres helt fram. De sårede var trolig soldater. Om lasarettet kom mens Georg Pfaff ledet firmaet, eller etter at Lina Pfaff overtok, er ikke kjent.",
+      "da": "Firmaet støttede ansatte, der var ved fronten, og deres familier. Det indrettede også et lazaret, det vil sige et militærhospital, med eget jernbanespor, så sårede kunne køres helt frem. De sårede var sandsynligvis soldater. Om lazarettet kom, mens Georg Pfaff ledede firmaet, eller efter at Lina Pfaff overtog, vides ikke.",
+      "sv": "Företaget stödde anställda som var vid fronten och deras familjer. Det inrättade också ett lasarett, det vill säga ett militärsjukhus, med eget järnvägsspår så att sårade kunde köras ända fram. De sårade var troligen soldater. Om lasarettet kom medan Georg Pfaff ledde företaget eller efter att Lina Pfaff tog över är inte känt.",
+      "en": "The firm supported employees at the front and their families. It also set up a military hospital with its own railway siding, so that the wounded could be brought right to it. The wounded were probably soldiers. Whether the hospital was set up while Georg Pfaff led the firm or after Lina Pfaff took over is not known.",
+      "de": "Die Firma unterstützte Beschäftigte an der Front und ihre Familien. Sie richtete auch ein Lazarett ein, also ein Militärkrankenhaus, mit eigenem Gleisanschluss, damit Verwundete direkt dorthin gebracht werden konnten. Die Verwundeten waren vermutlich Soldaten. Ob das Lazarett noch unter Georg Pfaff oder erst unter Lina Pfaff entstand, ist nicht bekannt."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "overtar",
+   "tittel": {
+    "no": "Lina Pfaff overtar fabrikken",
+    "da": "Lina Pfaff overtager fabrikken",
+    "sv": "Lina Pfaff tar över fabriken",
+    "en": "Lina Pfaff takes over the factory",
+    "de": "Lina Pfaff übernimmt die Fabrik"
+   },
+   "avsnitt": [
+    {
+     "id": "april-1917",
+     "tekst": {
+      "no": "[[georg-pfaff|Georg Pfaff]] døde 21. april 1917, 63 år gammel, og hadde ingen barn. Da overtok Lina Pfaff ledelsen. Første verdenskrig varte i halvannet år til.",
+      "da": "[[georg-pfaff|Georg Pfaff]] døde 21. april 1917, 63 år gammel, og havde ingen børn. Da overtog Lina Pfaff ledelsen. Første verdenskrig varede i halvandet år endnu.",
+      "sv": "[[georg-pfaff|Georg Pfaff]] dog den 21 april 1917, 63 år gammal, och hade inga barn. Då tog Lina Pfaff över ledningen. Första världskriget varade i ett och ett halvt år till.",
+      "en": "[[georg-pfaff|Georg Pfaff]] died on 21 April 1917, aged 63, and had no children. Lina Pfaff then took over the leadership. The First World War went on for another year and a half.",
+      "de": "[[georg-pfaff|Georg Pfaff]] starb am 21. April 1917 mit 63 Jahren und hatte keine Kinder. Nun übernahm Lina Pfaff die Leitung. Der Erste Weltkrieg dauerte noch eineinhalb Jahre."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "pfaff-quartier-historie",
+      "wikipedia-georg-pfaff"
+     ]
+    },
+    {
+     "id": "himmer-kessler",
+     "tekst": {
+      "no": "I det daglige ble firmaet først ledet av Georg Himmer, som var en venn av Georg Pfaff og hadde arbeidet sammen med ham i mange år. Himmer døde i 1918. Otto Kessler var økonomisk rådgiver for Lina Pfaff til 1929. Samme år som hun overtok, ga hun 150 000 mark til de ansatte til minne om Georg Pfaff.",
+      "da": "I det daglige blev firmaet først ledet af Georg Himmer, som var en ven af Georg Pfaff og havde arbejdet sammen med ham i mange år. Himmer døde i 1918. Otto Kessler var økonomisk rådgiver for Lina Pfaff indtil 1929. Samme år som hun overtog, gav hun 150.000 mark til de ansatte til minde om Georg Pfaff.",
+      "sv": "I det dagliga leddes företaget först av Georg Himmer, som var vän till Georg Pfaff och hade arbetat med honom i många år. Himmer dog 1918. Otto Kessler var Lina Pfaffs ekonomiska rådgivare till 1929. Samma år som hon tog över gav hon 150 000 mark till de anställda till minne av Georg Pfaff.",
+      "en": "Day to day, the firm was at first run by Georg Himmer, a friend of Georg Pfaff who had worked with him for many years. Himmer died in 1918. Otto Kessler was Lina Pfaff’s financial adviser until 1929. In the year she took over, she gave 150,000 marks to the employees in memory of Georg Pfaff.",
+      "de": "Im Alltag führte zunächst Georg Himmer die Geschäfte, ein Freund und langjähriger Mitarbeiter von Georg Pfaff. Himmer starb 1918. Otto Kessler war bis 1929 Lina Pfaffs Finanzberater. Im Jahr der Übernahme stiftete sie zum Andenken an Georg Pfaff 150.000 Mark für die Belegschaft."
+     },
+     "kilder": [
+      "peg-kl-pfaff",
+      "gieseler-pfaff"
+     ]
+    },
+    {
+     "id": "aaret-1917",
+     "tekst": {
+      "no": "1917 var et vanskelig år for fabrikken. Det manglet jern, så understellene til symaskinene ble laget av tre. Et av anleggene ble nesten helt ødelagt av britiske bombefly. Om det skjedde før eller etter at Lina Pfaff overtok, er ikke kjent.",
+      "da": "1917 var et vanskeligt år for fabrikken. Der manglede jern, så symaskinernes understel blev lavet af træ. Et af anlæggene blev næsten helt ødelagt af britiske bombefly. Om det skete før eller efter, at Lina Pfaff overtog, vides ikke.",
+      "sv": "1917 var ett svårt år för fabriken. Det var brist på järn, så symaskinernas underreden gjordes av trä. En av anläggningarna förstördes nästan helt av brittiska bombplan. Om det hände före eller efter att Lina Pfaff tog över är inte känt.",
+      "en": "1917 was a difficult year for the factory. Iron was short, so the sewing machine stands were made of wood. One of the plants was almost completely destroyed by British bombers. Whether this happened before or after Lina Pfaff took over is not known.",
+      "de": "1917 war ein schwieriges Jahr für die Fabrik. Es fehlte an Eisen, deshalb wurden die Gestelle der Nähmaschinen aus Holz gebaut. Eines der Werke wurde von britischen Bombern fast vollständig zerstört. Ob das vor oder nach der Übernahme durch Lina Pfaff geschah, ist nicht bekannt."
+     },
+     "kilder": [
+      "pfaff-quartier-historie",
+      "peg-kl-pfaff",
+      "gieseler-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aarene-som-leder",
+   "tittel": {
+    "no": "Årene som leder",
+    "da": "Årene som leder",
+    "sv": "Åren som chef",
+    "en": "Years as head of the company",
+    "de": "Die Jahre an der Spitze"
+   },
+   "avsnitt": [
+    {
+     "id": "fredsproduksjon",
+     "tekst": {
+      "no": "Etter første verdenskrig måtte fabrikken legges om igjen, fra krigsutstyr til symaskiner. Samtidig var Pfalz okkupert av Frankrike. Hvordan hun løste det i det daglige, er lite beskrevet.",
+      "da": "Efter første verdenskrig måtte fabrikken omstilles igen, fra krigsudstyr til symaskiner. Samtidig var Pfalz besat af Frankrig. Hvordan hun løste det i det daglige, er kun lidt beskrevet.",
+      "sv": "Efter första världskriget måste fabriken ställas om igen, från krigsmateriel till symaskiner. Samtidigt var Pfalz ockuperat av Frankrike. Hur hon löste det i vardagen är föga beskrivet.",
+      "en": "After the First World War the factory had to be converted again, from war equipment to sewing machines. At the same time the Palatinate was occupied by France. How she handled this from day to day is little described.",
+      "de": "Nach dem Ersten Weltkrieg musste die Fabrik erneut umgestellt werden, von Kriegsgerät auf Nähmaschinen. Zugleich war die Pfalz von Frankreich besetzt. Wie sie das im Alltag bewältigte, ist kaum beschrieben."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    },
+    {
+     "id": "samlebaand",
+     "tekst": {
+      "no": "I 1926 arbeidet 2600 mennesker hos Pfaff, og 300 symaskiner gikk ut av fabrikken hver dag. Det året ble symaskinene satt sammen på samlebånd.",
+      "da": "I 1926 arbejdede 2600 mennesker hos Pfaff, og 300 symaskiner forlod fabrikken hver dag. Det år blev symaskinerne samlet på samlebånd.",
+      "sv": "1926 arbetade 2600 människor hos Pfaff, och 300 symaskiner lämnade fabriken varje dag. Det året monterades symaskinerna på löpande band.",
+      "en": "In 1926, 2,600 people worked at Pfaff, and 300 sewing machines left the factory every day. That year the sewing machines were put together on an assembly line.",
+      "de": "1926 arbeiteten 2600 Menschen bei Pfaff, und täglich verließen 300 Nähmaschinen das Werk. In jenem Jahr wurden die Nähmaschinen am Fließband montiert."
+     },
+     "kilder": [
+      "wikipedia-pfaff-firma",
+      "ndb-pfaff-karl"
+     ]
+    },
+    {
+     "id": "aksjeselskap",
+     "tekst": {
+      "no": "Samme år ble firmaet gjort om til aksjeselskap. Lina Pfaff ble leder for tilsynsrådet. Nevøen Karl Pfaff, som hadde arbeidet der som ingeniør siden 1919, overtok den daglige ledelsen. Hun adopterte ham 1. mai 1926.",
+      "da": "Samme år blev firmaet omdannet til aktieselskab. Lina Pfaff blev formand for tilsynsrådet. Nevøen Karl Pfaff, som havde arbejdet der som ingeniør siden 1919, overtog den daglige ledelse. Hun adopterede ham 1. maj 1926.",
+      "sv": "Samma år ombildades företaget till aktiebolag. Lina Pfaff blev ordförande i tillsynsrådet. Brorsonen Karl Pfaff, som hade arbetat där som ingenjör sedan 1919, tog över den dagliga ledningen. Hon adopterade honom den 1 maj 1926.",
+      "en": "The same year the firm was turned into a joint-stock company. Lina Pfaff became chair of the supervisory board. Her nephew Karl Pfaff, who had worked there as an engineer since 1919, took over the daily management. She adopted him on 1 May 1926.",
+      "de": "Im selben Jahr wurde die Firma in eine Aktiengesellschaft umgewandelt. Lina Pfaff wurde Vorsitzende des Aufsichtsrats. Ihr Neffe Karl Pfaff, der dort seit 1919 als Ingenieur arbeitete, übernahm die Geschäftsleitung. Sie adoptierte ihn am 1. Mai 1926."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "wikipedia-pfaff-firma",
+      "ndb-pfaff-karl"
+     ]
+    },
+    {
+     "id": "to-millioner",
+     "tekst": {
+      "no": "18. januar 1927 var symaskin nummer to millioner ferdig. De ansatte overrakte den til Lina Pfaff ved en feiring.",
+      "da": "Den 18. januar 1927 var symaskine nummer to millioner færdig. De ansatte overrakte den til Lina Pfaff ved en fest.",
+      "sv": "Den 18 januari 1927 var symaskin nummer två miljoner färdig. De anställda överlämnade den till Lina Pfaff vid en fest.",
+      "en": "On 18 January 1927 sewing machine number two million was finished. The employees presented it to Lina Pfaff at a celebration.",
+      "de": "Am 18. Januar 1927 war die zweimillionste Nähmaschine fertig. Die Beschäftigten überreichten sie Lina Pfaff bei einer Feier."
+     },
+     "kilder": [
+      "wikipedia-pfaff-firma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boliger-bad",
+   "tittel": {
+    "no": "Boliger, bad og daghjem",
+    "da": "Boliger, bad og vuggestue",
+    "sv": "Bostäder, bad och daghem",
+    "en": "Homes, baths and day nursery",
+    "de": "Wohnungen, Bad und Kinderkrippe"
+   },
+   "avsnitt": [
+    {
+     "id": "boligene",
+     "tekst": {
+      "no": "Under første verdenskrig ble det bygd få boliger i Tyskland, og etterpå var bolignøden stor også i Kaiserslautern. Da bygde firmaet Pfaff for sine egne ansatte. I 1923 sto 70 arbeiderboliger ferdige ovenfor fabrikken, den første Pfaff-Siedlung. De gikk til ansatte som firmaet mente hadde fortjent det. Kanskje ville firmaet også holde på erfarne folk, men det er ikke dokumentert.",
+      "da": "Under første verdenskrig blev der bygget få boliger i Tyskland, og bagefter var bolignøden stor også i Kaiserslautern. Da byggede firmaet Pfaff til sine egne ansatte. I 1923 stod 70 arbejderboliger færdige oven for fabrikken, den første Pfaff-Siedlung. De gik til ansatte, som firmaet mente havde fortjent det. Måske ville firmaet også holde på erfarne folk, men det er ikke dokumenteret.",
+      "sv": "Under första världskriget byggdes få bostäder i Tyskland, och efteråt var bostadsnöden stor även i Kaiserslautern. Då byggde företaget Pfaff åt sina egna anställda. 1923 stod 70 arbetarbostäder färdiga ovanför fabriken, den första Pfaff-Siedlung. De gick till anställda som företaget ansåg hade förtjänat det. Kanske ville företaget också behålla erfaret folk, men det är inte dokumenterat.",
+      "en": "Few homes were built in Germany during the First World War, and afterwards the housing shortage was severe in Kaiserslautern too. The Pfaff firm then built for its own employees. In 1923, 70 workers’ homes were finished above the factory, the first Pfaff-Siedlung. They went to employees the firm felt had earned it. Perhaps the firm also wanted to keep experienced people, but this is not documented.",
+      "de": "Während des Ersten Weltkriegs wurden in Deutschland nur wenige Wohnungen gebaut, danach war die Wohnungsnot auch in Kaiserslautern groß. Da baute die Firma Pfaff für ihre eigenen Beschäftigten. 1923 waren oberhalb des Werks 70 Arbeiterwohnungen fertig, die erste Pfaff-Siedlung. Sie gingen an Beschäftigte, die sich nach Ansicht der Firma verdient gemacht hatten. Vielleicht wollte die Firma auch erfahrene Leute halten, doch belegt ist das nicht."
+     },
+     "kilder": [
+      "bundestag-heimstaetten-2020",
+      "wikipedia-lina-pfaff",
+      "peg-kl-pfaff",
+      "gieseler-pfaff"
+     ]
+    },
+    {
+     "id": "inflasjonen",
+     "tekst": {
+      "no": "1923 var et hardt år. Pengene i Tyskland mistet verdien, sparepenger ble verdiløse, og lønningene klarte ikke å følge prisene.",
+      "da": "1923 var et hårdt år. Pengene i Tyskland mistede deres værdi, opsparinger blev værdiløse, og lønningerne kunne ikke følge med priserne.",
+      "sv": "1923 var ett hårt år. Pengarna i Tyskland förlorade sitt värde, sparpengar blev värdelösa och lönerna hängde inte med priserna.",
+      "en": "1923 was a hard year. Money in Germany lost its value, savings became worthless, and wages could not keep up with prices.",
+      "de": "1923 war ein hartes Jahr. Das Geld in Deutschland verlor seinen Wert, Ersparnisse wurden wertlos, und die Löhne hielten mit den Preisen nicht Schritt."
+     },
+     "kilder": [
+      "lemo-inflasjon-1923"
+     ]
+    },
+    {
+     "id": "folkebad",
+     "tekst": {
+      "no": "Pfaffbad var et folkebad, altså et offentlig badehus der folk i byen kunne komme og vaske seg. Det var ikke bare for dem som arbeidet på fabrikken. Å ha bad hjemme var ikke vanlig. Selv i Berlin hadde bare litt over en fjerdedel av boligene eget bad i 1925. Derfor ble det bygd rimelige, offentlige bad i mange byer.",
+      "da": "Pfaffbad var et folkebad, altså et offentligt badehus, hvor folk i byen kunne komme og vaske sig. Det var ikke kun for dem, der arbejdede på fabrikken. Det var ikke almindeligt at have bad derhjemme. Selv i Berlin havde kun lidt over en fjerdedel af boligerne eget bad i 1925. Derfor blev der bygget billige, offentlige bade i mange byer.",
+      "sv": "Pfaffbad var ett folkbad, alltså ett offentligt badhus dit folk i staden kunde komma och tvätta sig. Det var inte bara för dem som arbetade på fabriken. Att ha bad hemma var inte vanligt. Även i Berlin hade bara drygt en fjärdedel av bostäderna eget bad 1925. Därför byggdes billiga, offentliga bad i många städer.",
+      "en": "The Pfaffbad was a public bathhouse where people in the town could come to wash. It was not only for those who worked at the factory. Having a bath at home was not common. Even in Berlin only just over a quarter of homes had their own bath in 1925. Inexpensive public baths were therefore built in many towns.",
+      "de": "Das Pfaffbad war ein Volksbad, also ein öffentliches Badehaus, in dem sich die Menschen der Stadt waschen konnten. Es war nicht nur für die Beschäftigten der Fabrik da. Ein Bad in der Wohnung war nicht üblich. Selbst in Berlin hatte 1925 nur gut ein Viertel der Wohnungen ein eigenes Bad. Deshalb entstanden in vielen Städten preiswerte öffentliche Bäder."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "mieterverein-bad-2016"
+     ]
+    },
+    {
+     "id": "badet-bygges",
+     "tekst": {
+      "no": "Georg Pfaff fikk ideen til badet i 1910, og byggingen begynte i 1913. I 1916 stanset arbeidet fordi det manglet penger og materialer. Lina Pfaff fikk det gjort ferdig og overlot det til byen. Pfaffbad åpnet 24. mai 1924.",
+      "da": "Georg Pfaff fik ideen til badet i 1910, og byggeriet begyndte i 1913. I 1916 standsede arbejdet, fordi der manglede penge og materialer. Lina Pfaff fik det gjort færdigt og overlod det til byen. Pfaffbad åbnede 24. maj 1924.",
+      "sv": "Georg Pfaff fick idén till badet 1910, och bygget började 1913. 1916 avbröts arbetet eftersom det saknades pengar och material. Lina Pfaff lät göra det färdigt och överlämnade det till staden. Pfaffbad öppnade den 24 maj 1924.",
+      "en": "Georg Pfaff had the idea for the baths in 1910, and building began in 1913. In 1916 work stopped for lack of money and materials. Lina Pfaff had the baths completed and handed them over to the town. The Pfaffbad opened on 24 May 1924.",
+      "de": "Georg Pfaff hatte 1910 die Idee zu dem Bad, 1913 begann der Bau. 1916 ruhte die Arbeit, weil Geld und Material fehlten. Lina Pfaff ließ das Bad fertigstellen und übergab es der Stadt. Am 24. Mai 1924 wurde das Pfaffbad eröffnet."
+     },
+     "kilder": [
+      "peg-kl-pfaff",
+      "gieseler-pfaff",
+      "wikipedia-lina-pfaff"
+     ]
+    },
+    {
+     "id": "badet-inne",
+     "tekst": {
+      "no": "Badet hadde badekar, og den avdelingen hadde egen inngang. Hva som ellers var der inne, er ikke kjent. Bygningen var i jugendstil og ble revet på slutten av 1970-tallet.",
+      "da": "Badet havde badekar, og den afdeling havde egen indgang. Hvad der ellers var derinde, vides ikke. Bygningen var i jugendstil og blev revet ned i slutningen af 1970’erne.",
+      "sv": "Badet hade badkar, och den avdelningen hade egen ingång. Vad som annars fanns där inne är inte känt. Byggnaden var i jugendstil och revs i slutet av 1970-talet.",
+      "en": "The baths had bathtubs, and that section had its own entrance. What else was inside is not known. The building was in the Jugendstil style and was torn down in the late 1970s.",
+      "de": "Das Bad hatte Wannenbäder mit eigenem Eingang. Was es sonst noch gab, ist nicht bekannt. Das Gebäude im Jugendstil wurde Ende der 1970er-Jahre abgerissen."
+     },
+     "kilder": [
+      "stadt-kl-lina-pfaff-2020",
+      "rhein-neckar-pfaffwerke"
+     ]
+    },
+    {
+     "id": "daghjemmet",
+     "tekst": {
+      "no": "Sammen med badet åpnet et daghjem for de minste barna (på tysk «Kinderkrippe»), der de ble passet på dagtid. Hvem som fikk plass der, er ikke kjent. Firmaet fikk også en kasse for etterlatte, som ga støtte til familien når en ansatt døde.",
+      "da": "Sammen med badet åbnede en vuggestue for de mindste børn (på tysk »Kinderkrippe«), hvor de blev passet om dagen. Hvem der fik plads der, vides ikke. Firmaet fik også en kasse for efterladte, som gav støtte til familien, når en ansat døde.",
+      "sv": "Tillsammans med badet öppnade ett daghem för de minsta barnen (på tyska ”Kinderkrippe”), där de togs om hand på dagtid. Vilka som fick plats där är inte känt. Företaget fick också en kassa för efterlevande, som gav stöd till familjen när en anställd dog.",
+      "en": "A day nursery for the youngest children (in German “Kinderkrippe”) opened together with the baths. Who was given a place there is not known. The firm also got a fund for surviving relatives, which supported the family when an employee died.",
+      "de": "Zusammen mit dem Bad öffnete eine Kinderkrippe, in der die Kleinsten tagsüber betreut wurden. Wer dort einen Platz bekam, ist nicht bekannt. Die Firma erhielt außerdem eine Hinterbliebenenkasse, die die Familie unterstützte, wenn ein Beschäftigter starb."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "wikipedia-pfaff-firma"
+     ]
+    },
+    {
+     "id": "arbeidernes-mening",
+     "tekst": {
+      "no": "Om det var streiker eller andre arbeidskonflikter på fabrikken mens Lina Pfaff ledet den, er ikke kjent. Det er ikke funnet opplysninger om det, og heller ikke om hva arbeiderne mente om henne som leder. Det betyr ikke at alt var rolig. Det som er skrevet om henne, handler mest om boligene, badet og gavene. Mer om arbeiderne og byen står på siden [[pfaffbyen|Pfaff og Kaiserslautern]].",
+      "da": "Om der var strejker eller andre arbejdskonflikter på fabrikken, mens Lina Pfaff ledede den, vides ikke. Der er ikke fundet oplysninger om det, og heller ikke om, hvad arbejderne mente om hende som leder. Det betyder ikke, at alt var roligt. Det, der er skrevet om hende, handler mest om boligerne, badet og gaverne. Mere om arbejderne og byen står på siden [[pfaffbyen|Pfaff og Kaiserslautern]].",
+      "sv": "Om det förekom strejker eller andra arbetskonflikter på fabriken medan Lina Pfaff ledde den är inte känt. Inga uppgifter har hittats om det, och inte heller om vad arbetarna tyckte om henne som chef. Det betyder inte att allt var lugnt. Det som har skrivits om henne handlar mest om bostäderna, badet och gåvorna. Mer om arbetarna och staden finns på sidan [[pfaffbyen|Pfaff och Kaiserslautern]].",
+      "en": "Whether there were strikes or other labour disputes at the factory while Lina Pfaff led it is not known. No information about this has been found, nor about what the workers thought of her as head of the company. That does not mean that all was calm. What has been written about her is mostly about the homes, the baths and the gifts. More about the workers and the town is on the page [[pfaffbyen|Pfaff and Kaiserslautern]].",
+      "de": "Ob es in der Fabrik unter Lina Pfaffs Leitung Streiks oder andere Arbeitskonflikte gab, ist nicht bekannt. Dazu wurde nichts gefunden, auch nicht dazu, was die Beschäftigten über sie als Chefin dachten. Das heißt nicht, dass alles ruhig war. Was über sie geschrieben wurde, handelt meist von den Wohnungen, dem Bad und den Spenden. Mehr über die Beschäftigten und die Stadt steht auf der Seite [[pfaffbyen|Pfaff und Kaiserslautern]]."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heder",
+   "tittel": {
+    "no": "Hedersbevisninger",
+    "da": "Hædersbevisninger",
+    "sv": "Hedersbetygelser",
+    "en": "Honours",
+    "de": "Ehrungen"
+   },
+   "avsnitt": [
+    {
+     "id": "kommerzienrat",
+     "tekst": {
+      "no": "Kaiserslautern gjorde henne til æresborger da hun fylte 70 år. 23. desember 1924 fikk hun tittelen Kommerzienrat, som ble gitt til fremtredende næringsdrivende. Det var en ærestittel og ikke en stilling. Mellom 1880 og 1928 fikk 1849 menn i Tyskland tittelen. Hun var den eneste kvinnen.",
+      "da": "Kaiserslautern gjorde hende til æresborger, da hun fyldte 70 år. 23. december 1924 fik hun titlen Kommerzienrat, som blev givet til fremtrædende erhvervsfolk. Det var en ærestitel og ikke en stilling. Mellem 1880 og 1928 fik 1849 mænd i Tyskland titlen. Hun var den eneste kvinde.",
+      "sv": "Kaiserslautern gjorde henne till hedersborgare när hon fyllde 70 år. Den 23 december 1924 fick hon titeln Kommerzienrat, som gavs till framstående företagare. Det var en hederstitel och ingen tjänst. Mellan 1880 och 1928 fick 1849 män i Tyskland titeln. Hon var den enda kvinnan.",
+      "en": "Kaiserslautern made her an honorary citizen when she turned 70. On 23 December 1924 she received the title Kommerzienrat, given to prominent business people. It was an honorary title, not a position. Between 1880 and 1928, 1,849 men in Germany were given the title. She was the only woman.",
+      "de": "Kaiserslautern ernannte sie an ihrem 70. Geburtstag zur Ehrenbürgerin. Am 23. Dezember 1924 erhielt sie den Titel Kommerzienrat, der angesehenen Unternehmern verliehen wurde. Es war ein Ehrentitel und keine Stellung. Zwischen 1880 und 1928 erhielten ihn in Deutschland 1849 Männer. Sie war die einzige Frau."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    },
+    {
+     "id": "ordene",
+     "tekst": {
+      "no": "Georg og Lina Pfaff overtok begge den samlede ledelsen av fabrikken, på tysk «Gesamtleitung». På tysk Wikipedia kalles han likevel symaskinfabrikant («Nähmaschinenfabrikant»), mens hun kalles næringsdrivende og velgjører («Unternehmerin und Wohltäterin»). Dette er nyere omtaler. Hvilke ord de selv brukte, er ikke kjent.",
+      "da": "Georg og Lina Pfaff overtog begge den samlede ledelse af fabrikken, på tysk »Gesamtleitung«. På tysk Wikipedia kaldes han alligevel symaskinefabrikant (»Nähmaschinenfabrikant«), mens hun kaldes erhvervsdrivende og velgører (»Unternehmerin und Wohltäterin«). Det er nyere omtaler. Hvilke ord de selv brugte, vides ikke.",
+      "sv": "Georg och Lina Pfaff tog båda över hela ledningen av fabriken, på tyska ”Gesamtleitung”. På tyska Wikipedia kallas han ändå symaskinsfabrikant (”Nähmaschinenfabrikant”), medan hon kallas företagare och välgörare (”Unternehmerin und Wohltäterin”). Detta är nyare beskrivningar. Vilka ord de själva använde är inte känt.",
+      "en": "Georg and Lina Pfaff both took over the overall management of the factory, “Gesamtleitung” in German. Yet German Wikipedia calls him a sewing machine manufacturer (“Nähmaschinenfabrikant”), while she is called a businesswoman and benefactor (“Unternehmerin und Wohltäterin”). These are recent descriptions. What words they used themselves is not known.",
+      "de": "Georg und Lina Pfaff übernahmen beide die Gesamtleitung der Fabrik. In der deutschsprachigen Wikipedia heißt er dennoch „Nähmaschinenfabrikant“, sie dagegen „Unternehmerin und Wohltäterin“. Das sind neuere Beschreibungen. Welche Wörter sie selbst verwendeten, ist nicht bekannt."
+     },
+     "kilder": [
+      "gieseler-pfaff",
+      "wikipedia-georg-pfaff",
+      "wikipedia-lina-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "På tysk Wikipedia kalles",
+       "I nyere omtaler på tysk kalles"
+      ],
+      "da": [
+       "På tysk Wikipedia kaldes",
+       "I nyere omtaler på tysk kaldes"
+      ],
+      "sv": [
+       "På tyska Wikipedia kallas",
+       "I nyare beskrivningar på tyska kallas"
+      ],
+      "en": [
+       "Yet German Wikipedia calls him",
+       "Yet recent descriptions in German call him"
+      ],
+      "de": [
+       "In der deutschsprachigen Wikipedia",
+       "In neueren deutschen Beschreibungen"
+      ]
+     }
+    },
+    {
+     "id": "familiens-titler",
+     "tekst": {
+      "no": "Faren ble Kommerzienrat i 1888 og Lina Pfaff i 1924. For Georg Pfaff er ingen slik tittel kjent.",
+      "da": "Faren blev Kommerzienrat i 1888 og Lina Pfaff i 1924. For Georg Pfaff kendes ingen sådan titel.",
+      "sv": "Fadern blev Kommerzienrat 1888 och Lina Pfaff 1924. För Georg Pfaff är ingen sådan titel känd.",
+      "en": "Her father became Kommerzienrat in 1888 and Lina Pfaff in 1924. No such title is known for Georg Pfaff.",
+      "de": "Der Vater wurde 1888 Kommerzienrat, Lina Pfaff 1924. Für Georg Pfaff ist kein solcher Titel bekannt."
+     },
+     "kilder": [
+      "peg-kl-pfaff",
+      "wikipedia-lina-pfaff"
+     ]
+    },
+    {
+     "id": "brevet-1924",
+     "tekst": {
+      "no": "I brevet fra 1924 gjengir Bayerns handelsminister, Wilhelm von Meinel, hva borgermesteren i Kaiserslautern mente: Det var grunn til unntaksvis å gi tittelen «også til en kvinne». Borgermesteren begrunnet det med at hun faktisk deltok i ledelsen av fabrikken og var avgjørende der, og med boligene, badet og veldedigheten.",
+      "da": "I brevet fra 1924 gengiver Bayerns handelsminister, Wilhelm von Meinel, hvad borgmesteren i Kaiserslautern mente: Der var grund til undtagelsesvis at give titlen »også til en kvinde«. Borgmesteren begrundede det med, at hun faktisk deltog i ledelsen af fabrikken og var afgørende der, og med boligerne, badet og velgørenheden.",
+      "sv": "I brevet från 1924 återger Bayerns handelsminister, Wilhelm von Meinel, vad borgmästaren i Kaiserslautern ansåg: Det fanns skäl att undantagsvis ge titeln ”även till en kvinna”. Borgmästaren motiverade det med att hon faktiskt deltog i ledningen av fabriken och var avgörande där, och med bostäderna, badet och välgörenheten.",
+      "en": "In the letter from 1924 the Bavarian trade minister, Wilhelm von Meinel, reports the view of the mayor of Kaiserslautern: there was reason, as an exception, to give the title “to a woman as well”. The mayor’s grounds were that she really took part in running the factory and was decisive there, and also the homes, the baths and the charity.",
+      "de": "In dem Brief von 1924 gibt der bayerische Handelsminister Wilhelm von Meinel die Ansicht des Oberbürgermeisters von Kaiserslautern wieder: Es gebe Gründe, „um ausnahmsweise auch einer Frau“ den Titel zu verleihen. Sie sei „bei der Leitung der Fabrik tatsächlich tätig und ausschlaggebend“. Außerdem verwies er auf die Wohnungen, das Bad und die Wohltätigkeit."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ettertid",
+   "tittel": {
+    "no": "Senere liv og ettertid",
+    "da": "Senere liv og eftertid",
+    "sv": "Senare liv och eftermäle",
+    "en": "Later life and legacy",
+    "de": "Spätes Leben und Nachwirkung"
+   },
+   "avsnitt": [
+    {
+     "id": "doed",
+     "tekst": {
+      "no": "Lina Pfaff døde i Kaiserslautern 17. juni 1929 og er gravlagt på Waldfriedhof. I august 2010 fikk en skole i byen navn etter henne. Fra februar til september 2020 viste bymuseet utstillingen «Fräulein Kommerzienrat».",
+      "da": "Lina Pfaff døde i Kaiserslautern 17. juni 1929 og er begravet på Waldfriedhof. I august 2010 fik en skole i byen navn efter hende. Fra februar til september 2020 viste bymuseet udstillingen »Fräulein Kommerzienrat«.",
+      "sv": "Lina Pfaff dog i Kaiserslautern den 17 juni 1929 och är begravd på Waldfriedhof. I augusti 2010 fick en skola i staden namn efter henne. Från februari till september 2020 visade stadsmuseet utställningen ”Fräulein Kommerzienrat”.",
+      "en": "Lina Pfaff died in Kaiserslautern on 17 June 1929 and is buried in the Waldfriedhof cemetery. In August 2010 a school in the town was named after her. From February to September 2020 the town museum showed the exhibition “Fräulein Kommerzienrat”.",
+      "de": "Lina Pfaff starb am 17. Juni 1929 in Kaiserslautern und ist auf dem Waldfriedhof begraben. Im August 2010 wurde eine Schule der Stadt nach ihr benannt. Von Februar bis September 2020 zeigte das Stadtmuseum die Ausstellung „Fräulein Kommerzienrat“."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usikkert",
+   "tittel": {
+    "no": "Usikkert eller ukjent",
+    "da": "Usikkert eller ukendt",
+    "sv": "Osäkert eller okänt",
+    "en": "Uncertain or unknown",
+    "de": "Ungewiss oder unbekannt"
+   },
+   "avsnitt": [
+    {
+     "id": "naar-kommerzienrat",
+     "tittel": {
+      "no": "Når fikk hun tittelen Kommerzienrat?",
+      "da": "Hvornår fik hun titlen Kommerzienrat?",
+      "sv": "När fick hon titeln Kommerzienrat?",
+      "en": "When did she receive the title Kommerzienrat?",
+      "de": "Wann erhielt sie den Titel Kommerzienrat?"
+     },
+     "tekst": {
+      "no": "Wikipedia oppgir 23. desember 1924. Neue Deutsche Biographie oppgir 1926.",
+      "da": "Wikipedia angiver 23. december 1924. Neue Deutsche Biographie angiver 1926.",
+      "sv": "Wikipedia anger 23 december 1924. Neue Deutsche Biographie anger 1926.",
+      "en": "Wikipedia gives 23 December 1924. Neue Deutsche Biographie gives 1926.",
+      "de": "Wikipedia nennt den 23. Dezember 1924, die Neue Deutsche Biographie 1926."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "ndb-pfaff-karl"
+     ],
+     "enkel": {
+      "no": [
+       "Wikipedia oppgir 23. desember 1924. Neue Deutsche Biographie oppgir 1926.",
+       "Både 23. desember 1924 og 1926 er oppgitt."
+      ],
+      "da": [
+       "Wikipedia angiver 23. december 1924. Neue Deutsche Biographie angiver 1926.",
+       "Både 23. december 1924 og 1926 er angivet."
+      ],
+      "sv": [
+       "Wikipedia anger 23 december 1924. Neue Deutsche Biographie anger 1926.",
+       "Både 23 december 1924 och 1926 anges."
+      ],
+      "en": [
+       "Wikipedia gives 23 December 1924. Neue Deutsche Biographie gives 1926.",
+       "Both 23 December 1924 and 1926 are given."
+      ],
+      "de": [
+       "Wikipedia nennt den 23. Dezember 1924, die Neue Deutsche Biographie 1926.",
+       "Sowohl der 23. Dezember 1924 als auch 1926 werden genannt."
+      ]
+     }
+    },
+    {
+     "id": "naar-aksjeselskap",
+     "tittel": {
+      "no": "Når ble firmaet aksjeselskap?",
+      "da": "Hvornår blev firmaet et aktieselskab?",
+      "sv": "När blev företaget aktiebolag?",
+      "en": "When did the firm become a joint-stock company?",
+      "de": "Wann wurde die Firma eine Aktiengesellschaft?"
+     },
+     "tekst": {
+      "no": "De fleste oppgir 1926. Nettstedet om fabrikkområdet oppgir 1919.",
+      "da": "De fleste angiver 1926. Netstedet om fabriksområdet angiver 1919.",
+      "sv": "De flesta anger 1926. Webbplatsen om fabriksområdet anger 1919.",
+      "en": "Most give 1926. The website about the factory site gives 1919.",
+      "de": "Die meisten nennen 1926. Die Website zum Fabrikgelände nennt 1919."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "wikipedia-pfaff-firma",
+      "ndb-pfaff-karl",
+      "pfaff-quartier-historie"
+     ],
+     "enkel": {
+      "no": [
+       "Nettstedet om fabrikkområdet oppgir 1919.",
+       "1919 er også oppgitt."
+      ],
+      "da": [
+       "Netstedet om fabriksområdet angiver 1919.",
+       "1919 er også angivet."
+      ],
+      "sv": [
+       "Webbplatsen om fabriksområdet anger 1919.",
+       "1919 anges också."
+      ],
+      "en": [
+       "The website about the factory site gives 1919.",
+       "1919 is also given."
+      ],
+      "de": [
+       "Die Website zum Fabrikgelände nennt 1919.",
+       "Auch 1919 wird genannt."
+      ]
+     }
+    },
+    {
+     "id": "hva-for-haeren",
+     "tittel": {
+      "no": "Hva produserte Pfaff for hæren?",
+      "da": "Hvad producerede Pfaff til hæren?",
+      "sv": "Vad tillverkade Pfaff för armén?",
+      "en": "What did Pfaff produce for the army?",
+      "de": "Was produzierte Pfaff für das Heer?"
+     },
+     "tekst": {
+      "no": "Låser til maskingevær er oppgitt for første og andre verdenskrig under ett. Andre nevner dem bare for andre verdenskrig, som kom etter at Lina Pfaff var død.",
+      "da": "Låse til maskingeværer er angivet for første og anden verdenskrig under ét. Andre nævner dem kun for anden verdenskrig, som kom, efter at Lina Pfaff var død.",
+      "sv": "Slutstycken till kulsprutor anges för första och andra världskriget tillsammans. Andra nämner dem bara för andra världskriget, som kom efter att Lina Pfaff hade dött.",
+      "en": "Machine gun breech blocks are given for the First and Second World Wars taken together. Others mention them only for the Second World War, which came after Lina Pfaff had died.",
+      "de": "Verschlüsse für Maschinengewehre werden für den Ersten und Zweiten Weltkrieg gemeinsam genannt. Andere erwähnen sie nur für den Zweiten Weltkrieg, der erst nach Lina Pfaffs Tod begann."
+     },
+     "kilder": [
+      "kuladig-pfaff",
+      "pfaff-quartier-historie"
+     ]
+    },
+    {
+     "id": "ikke-kjent",
+     "tittel": {
+      "no": "Hva er ikke kjent?",
+      "da": "Hvad vides ikke?",
+      "sv": "Vad är inte känt?",
+      "en": "What is not known?",
+      "de": "Was ist nicht bekannt?"
+     },
+     "tekst": {
+      "no": "Skolegangen hennes, hva hun gjorde fram til 1917, og hvor mye hun selv styrte i det daglige etterpå. Det finnes bøker om henne på tysk, blant annet av Justina Bayer (2016), som ikke er lest.",
+      "da": "Hendes skolegang, hvad hun lavede frem til 1917, og hvor meget hun selv styrede i det daglige bagefter. Der findes bøger om hende på tysk, blandt andet af Justina Bayer (2016), som ikke er læst.",
+      "sv": "Hennes skolgång, vad hon gjorde fram till 1917 och hur mycket hon själv styrde i vardagen därefter. Det finns böcker om henne på tyska, bland annat av Justina Bayer (2016), som inte har lästs.",
+      "en": "Her schooling, what she did until 1917, and how much she herself ran things day to day afterwards. There are books about her in German, including one by Justina Bayer (2016), which have not been read.",
+      "de": "Ihre Schulzeit, was sie bis 1917 tat und wie viel sie danach im Alltag selbst bestimmte. Es gibt deutschsprachige Bücher über sie, unter anderem von Justina Bayer (2016), die nicht gelesen wurden."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff"
+     ]
+    }
+   ]
+  }
+ ]
+}
