@@ -323,6 +323,48 @@ class Kommandoer(unittest.TestCase):
         f.write_text(json.dumps({"type": "usm-avgjorelser", "avgjorelser": [a]}), encoding="utf-8")
         return self.kjor("avgjorelser", str(f))
 
+    def test_redaktorens_tekst_er_laast(self):
+        raa = (self.mappe / "data/historie.json").read_text("utf-8")
+        x = json.loads(raa)["deler"][0]["avsnitt"][0]["tekst"]
+        rid = usm.hashlib.sha1(("historie|" + x["no"]).encode("utf-8")).hexdigest()[:10]
+
+        def inn(**k):
+            a = dict(rid=rid, spraak="no", ttid=5, dato="2026-12-29", tekst={"tekst": "Min egen tekst fra 1901."}, angret=False, valg="", ny_kilde="")
+            (self.mappe / "t.json").write_text(json.dumps({"type": "usm-tekster", "tekster": [dict(a, **k)]}), encoding="utf-8")
+            return self.kjor("rettelser", str(self.mappe / "t.json"))
+        r = inn()
+        self.assertEqual(r.returncode, 0, r.stderr)
+        ny = (self.mappe / "data/historie.json").read_text("utf-8")
+        self.assertEqual(ny, raa.replace(json.dumps(x["no"], ensure_ascii=False), '"Min egen tekst fra 1901."', 1))
+        self.assertEqual(inn().returncode, 0)
+        # En senere omskriving stopper bygget.
+        (self.mappe / "data/historie.json").write_text(ny.replace("Min egen tekst fra 1901.", "Bedre tekst fra 1901."), encoding="utf-8")
+        r = self.kjor("kontroller")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("Min egen tekst fra 1901.", r.stderr)
+        (self.mappe / "data/historie.json").write_text(ny, encoding="utf-8")
+        # Oversettelsene følger, og en oversettelse redaktøren har rettet, røres ikke.
+        self.assertEqual(inn(spraak="da", ttid=6, tekst={"tekst": "Min danske tekst."}).returncode, 0)
+        sv = [dict(rid=rid, spraak="no", ttid=5, kontroll={"status": "stemmer"}, oversatt={"tekst": {"da": "NEI", "sv": "Min text.", "en": "My text.", "de": "Mein Text."}})]
+        (self.mappe / "s.json").write_text(json.dumps(sv), encoding="utf-8")
+        r = self.kjor("svar", str(self.mappe / "s.json"))
+        self.assertEqual(r.returncode, 0, r.stderr)
+        t = json.loads((self.mappe / "data/historie.json").read_text("utf-8"))["deler"][0]["avsnitt"][0]["tekst"]
+        self.assertEqual(t, {"no": "Min egen tekst fra 1901.", "da": "Min danske tekst.", "sv": "Min text.", "en": "My text.", "de": "Mein Text."})
+        # Angre setter alt tilbake.
+        self.assertEqual(inn(spraak="da", angret=True).returncode, 0)
+        self.assertEqual(inn(angret=True).returncode, 0)
+        self.assertEqual(json.loads((self.mappe / "data/historie.json").read_text("utf-8")), json.loads(raa))
+        self.assertNotEqual(inn(rid="0123456789").returncode, 0)
+
+    def test_blyanten_er_bare_for_redaktoren(self):
+        self.assertEqual(self.kjor("redaktor").returncode, 0)
+        self.assertIn('"rid":"', (self.mappe / "dist/redaktor.html").read_text("utf-8"))
+        ut = usm.html(usm.bare_godkjent(usm.uten_ventende(usm.last())), "offentlig")
+        data = ut[ut.index('id="data"'):]
+        for x in ('"rid":"', '"bl_endre":', '"mine":', '"egne":'):
+            self.assertNotIn(x, data)
+
     def test_offentlig_sperres_til_alt_er_klart(self):
         r = self.kjor("offentlig")
         self.assertEqual(r.returncode, 1)
