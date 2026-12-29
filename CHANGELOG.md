@@ -1,5 +1,9 @@
 # Endringslogg
 
+## 0.31.2 – 2026-12-29
+
+- Nye lenker til kildene 744 og 1448.
+
 ## 0.31.1 – 2026-12-29
 
 - Rettet: Siden «Symaskiner i slekt» viste to blyanter ved hver tekst.
