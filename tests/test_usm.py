@@ -565,6 +565,12 @@ class Kommandoer(unittest.TestCase):
         for feil in ({"spor": "ukjent"}, {"farger": ["red"]}, {"monster": "enten", "farger": ["#ffffff"]}, {"perioder": []}, {"perioder": [{"fra": 1960, "til": 1950}]}, {"perioder": [{"fra": 1960, "til": 2020}]}, {"tekst": {"no": "Svart"}}):
             self.assertTrue(usm.kontroller_fargerad("rad", {**rad, **feil}, del_), feil)
 
+    def test_omregning_av_priser(self):
+        ok = {"no": {"Den kostet 313 mark.": [[19, " (ca. 530 kr i 1949, ca. 14 000 kr i 2025)", ["a"]]]}}
+        self.assertEqual(usm.kontroller_omregning(ok, {"a"}), [])
+        self.assertTrue(usm.kontroller_omregning(ok, {"b"}))
+        self.assertTrue(usm.kontroller_omregning({"no": {"Kort.": [[19, " (ca. 1 kr i 2025)", ["a"]]]}}, {"a"}))
+
     def test_angret_avgjorelse(self):
         self.assertEqual(self.avgjorelse().returncode, 0)
         self.assertEqual(self.avgjorelse(status="unchecked", sjekket={}).returncode, 0)
