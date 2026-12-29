@@ -1,5 +1,10 @@
 # Endringslogg
 
+## 0.41.0 – 2026-12-29
+
+- Ny artikkel om symaskinagenten: «Mannen med symaskinen».
+- Åtte nye kilder.
+
 ## 0.40.0 – 2026-12-29
 
 - Ny forside som åpner med en artikkel, ny hver dag. Du kan la én stå fast.
