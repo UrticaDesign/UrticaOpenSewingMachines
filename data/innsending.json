@@ -492,6 +492,66 @@
       }
     },
     {
+      "id": "kreditt",
+      "type": "ettvalg",
+      "naar": [
+        "bilder"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Hvem skal krediteres for bildet?",
+        "da": "Hvem skal krediteres for billedet?",
+        "sv": "Vem ska krediteras för bilden?",
+        "en": "Who should be credited for the photo?",
+        "de": "Wer soll als Urheber des Bildes genannt werden?"
+      },
+      "hjelp": {
+        "no": "Velger du ingenting, blir du anonym.",
+        "da": "Vælger du ingenting, bliver du anonym.",
+        "sv": "Väljer du inget blir du anonym.",
+        "en": "If you choose nothing, you will be anonymous.",
+        "de": "Wählst du nichts, bleibst du anonym."
+      },
+      "valg": [
+        {
+          "no": "Navnet jeg skriver under",
+          "da": "Navnet, jeg skriver nedenfor",
+          "sv": "Namnet jag skriver nedan",
+          "en": "The name I write below",
+          "de": "Der Name, den ich unten eintrage"
+        },
+        {
+          "no": "Jeg vil være anonym",
+          "da": "Jeg vil være anonym",
+          "sv": "Jag vill vara anonym",
+          "en": "I want to be anonymous",
+          "de": "Ich möchte anonym bleiben"
+        }
+      ]
+    },
+    {
+      "id": "kreditt_navn",
+      "type": "tekst",
+      "naar": [
+        "bilder"
+      ],
+      "maa": false,
+      "tekst": {
+        "no": "Navnet som skal stå ved bildet",
+        "da": "Navnet, der skal stå ved billedet",
+        "sv": "Namnet som ska stå vid bilden",
+        "en": "The name to show with the photo",
+        "de": "Der Name, der beim Bild stehen soll"
+      },
+      "hjelp": {
+        "no": "Navn, kallenavn eller museum. Det du skriver her, vises offentlig ved bildet. E-postadressen din vises aldri. Har en annen tatt bildet, må du ha lov til å dele det og til å oppgi navnet. Står feltet tomt, blir du anonym.",
+        "da": "Navn, kaldenavn eller museum. Det, du skriver her, vises offentligt ved billedet. Din e-mailadresse vises aldrig. Har en anden taget billedet, skal du have lov til at dele det og til at oplyse navnet. Er feltet tomt, bliver du anonym.",
+        "sv": "Namn, smeknamn eller museum. Det du skriver här visas offentligt vid bilden. Din e-postadress visas aldrig. Har någon annan tagit bilden måste du få dela den och få uppge namnet. Är fältet tomt blir du anonym.",
+        "en": "Name, nickname or museum. What you write here is shown publicly with the photo. Your email address is never shown. If someone else took the photo, you must be allowed to share it and to give the name. If the field is empty, you will be anonymous.",
+        "de": "Name, Spitzname oder Museum. Was du hier schreibst, steht öffentlich beim Bild. Deine E-Mail-Adresse wird nie gezeigt. Hat jemand anderes das Bild gemacht, brauchst du die Erlaubnis, es zu teilen und den Namen zu nennen. Bleibt das Feld leer, bleibst du anonym."
+      }
+    },
+    {
       "id": "dokument",
       "type": "fil",
       "naar": [
@@ -531,11 +591,11 @@
         "bilder"
       ],
       "tekst": {
-        "no": "Jeg har tatt bildene selv. De kan publiseres med den åpne lisensen CC BY 4.0, så alle kan bruke, endre og dele dem, også kommersielt. Jeg vil bli kreditert som «Bidragsyter til UrticaOpenSewingMachines», uten navn. Jeg vet at lisensen ikke kan trekkes tilbake for kopier andre alt har tatt.",
-        "da": "Jeg har selv taget billederne. De må offentliggøres med den åbne licens CC BY 4.0, så alle kan bruge, ændre og dele dem, også kommercielt. Jeg vil krediteres som «Bidragyder til UrticaOpenSewingMachines», uden navn. Jeg ved, at licensen ikke kan trækkes tilbage for kopier, som andre allerede har taget.",
-        "sv": "Jag har tagit bilderna själv. De får publiceras med den öppna licensen CC BY 4.0, så att alla kan använda, ändra och dela dem, även kommersiellt. Jag vill krediteras som ”Bidragsgivare till UrticaOpenSewingMachines”, utan namn. Jag vet att licensen inte kan dras tillbaka för kopior som andra redan har tagit.",
-        "en": "I took the photos myself. They may be published under the open licence CC BY 4.0, so anyone may use, change and share them, also commercially. I want to be credited as “Contributor to UrticaOpenSewingMachines”, without my name. I know the licence cannot be withdrawn for copies others have already taken.",
-        "de": "Ich habe die Bilder selbst gemacht. Sie dürfen mit der offenen Lizenz CC BY 4.0 veröffentlicht werden, sodass alle sie nutzen, ändern und teilen können, auch kommerziell. Ich möchte als „Beitragende Person bei UrticaOpenSewingMachines“ genannt werden, ohne Namen. Ich weiß, dass die Lizenz für bereits gemachte Kopien nicht zurückgenommen werden kann."
+        "no": "Jeg har tatt bildene selv, eller har lov av den som tok dem, til å dele dem. De kan publiseres med den åpne lisensen CC BY 4.0, så alle kan bruke, endre og dele dem, også kommersielt. Krediteringen blir slik jeg har valgt. Jeg vet at lisensen ikke kan trekkes tilbake for kopier andre alt har tatt.",
+        "da": "Jeg har selv taget billederne, eller har lov af den, der tog dem, til at dele dem. De må offentliggøres med den åbne licens CC BY 4.0, så alle kan bruge, ændre og dele dem, også kommercielt. Krediteringen bliver, som jeg har valgt. Jeg ved, at licensen ikke kan trækkes tilbage for kopier, som andre allerede har taget.",
+        "sv": "Jag har tagit bilderna själv eller har tillstånd av den som tog dem att dela dem. De får publiceras med den öppna licensen CC BY 4.0, så att alla kan använda, ändra och dela dem, även kommersiellt. Krediteringen blir som jag har valt. Jag vet att licensen inte kan dras tillbaka för kopior som andra redan har tagit.",
+        "en": "I took the photos myself, or the person who took them has allowed me to share them. They may be published under the open licence CC BY 4.0, so anyone may use, change and share them, also commercially. The credit will be as I have chosen. I know the licence cannot be withdrawn for copies others have already taken.",
+        "de": "Ich habe die Bilder selbst gemacht oder darf sie mit Erlaubnis der Person, die sie gemacht hat, teilen. Sie dürfen mit der offenen Lizenz CC BY 4.0 veröffentlicht werden, sodass alle sie nutzen, ändern und teilen können, auch kommerziell. Genannt wird, was ich gewählt habe. Ich weiß, dass die Lizenz für bereits gemachte Kopien nicht zurückgenommen werden kann."
       }
     },
     {
@@ -559,11 +619,11 @@
         "kilde"
       ],
       "tekst": {
-        "no": "Bildene, filene og teksten viser ikke personer, navn, adresser eller andre private opplysninger.",
-        "da": "Billederne, filerne og teksten viser ikke personer, navne, adresser eller andre private oplysninger.",
-        "sv": "Bilderna, filerna och texten visar inte personer, namn, adresser eller andra privata uppgifter.",
-        "en": "The photos, files and text do not show people, names, addresses or other private details.",
-        "de": "Bilder, Dateien und Text zeigen keine Personen, Namen, Adressen oder andere private Angaben."
+        "no": "Bildene, filene og teksten viser ikke personer, navn, adresser eller andre private opplysninger. Navnet jeg har valgt å vise ved bildet, er unntatt.",
+        "da": "Billederne, filerne og teksten viser ikke personer, navne, adresser eller andre private oplysninger. Navnet, jeg har valgt at vise ved billedet, er undtaget.",
+        "sv": "Bilderna, filerna och texten visar inte personer, namn, adresser eller andra privata uppgifter. Namnet jag har valt att visa vid bilden är undantaget.",
+        "en": "The photos, files and text do not show people, names, addresses or other private details. The name I have chosen to show with the photo is the exception.",
+        "de": "Bilder, Dateien und Text zeigen keine Personen, Namen, Adressen oder andere private Angaben. Ausgenommen ist der Name, den ich für das Bild gewählt habe."
       }
     },
     {

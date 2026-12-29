@@ -50,7 +50,7 @@ Zigzagmaskin med taster på toppen for mønstrene.
 
 ## Historien
 
-319K ble laget i Kilbowie fra 1956 til 1961. 320K er samme symaskin med friarm og kom i 1958. (468)
+Singer 319K ble laget i Kilbowie fra 1956 til 1961. Singer 320K er samme symaskin med friarm og kom i 1958. (468)
 
 
 ## Dette er spesielt
@@ -64,7 +64,7 @@ Mønstrene velges med taster som på et lite piano. I tillegg fulgte det med 25 
 - **Laget i:** Clydebank (Kilbowie), Skottland (468)
 - **Sting:** Rettsøm, zigzagsøm og pyntesting (468)
 - **Drivverk:** Påbygd motor (468)
-- **Arm:** 319K har flat plate, 320K har friarm (468)
+- **Arm:** Singer 319K har flat plate, Singer 320K har friarm (468)
 - **Spole:** Stor spole (20U) i spolekapsel (468)
 - **Nål:** 206x13. Bruk aldri 15x1, det kan skade symaskinen. (468)
 - **Slik vender nålen:** Flat side bak, lang rille mot deg (468)

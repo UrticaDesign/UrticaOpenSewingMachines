@@ -73,7 +73,7 @@ Svart rettsømsmaskin med svingende skyttel og lang spole.
 
 ## Historien
 
-Klasse 10, også kalt VS, ble laget helt fra 1914 til 1960. (503)
+Husqvarna klasse 10, også kalt VS, ble laget helt fra 1914 til 1960. (503)
 
 
 ## Dette er spesielt

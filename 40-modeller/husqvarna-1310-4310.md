@@ -49,7 +49,7 @@ sources:
 
 # Husqvarna 1310, 3310 og 4310
 
-Tre søstermodeller med flat plate: 1310, 3310 Combina og 4310 Practica.
+Tre søstermodeller med flat plate: Husqvarna 1310, Husqvarna 3310 Combina og Husqvarna 4310 Practica.
 
 ## Stoppregel for strøm
 
@@ -61,7 +61,7 @@ Tre søstermodeller med flat plate: 1310, 3310 Combina og 4310 Practica.
 
 ## Historien
 
-De tre modellene ble laget fra 1967 til 1972. 3310 het Combina, og 4310 het Practica. Numrene ble brukt om igjen på senere symaskiner. (503)
+De tre modellene ble laget fra 1967 til 1972. Husqvarna 3310 het Combina, og Husqvarna 4310 het Practica. Numrene ble brukt om igjen på senere symaskiner. (503)
 
 
 ## Dette er spesielt

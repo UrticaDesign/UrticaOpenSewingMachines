@@ -62,7 +62,7 @@ Skomakermaskin med lang, smal arm og fot som kan snus.
 
 ## Historien
 
-Klasse 29 ble laget for reparasjon og sying av sko og lær. Den fikk stadig nye utgaver. (450, 148)
+Singer klasse 29 ble laget for reparasjon og sying av sko og lær. Den fikk stadig nye utgaver. (450, 148)
 
 
 ## Dette er spesielt
@@ -72,8 +72,8 @@ Foten flytter arbeidet og kan snus hele veien rundt, så du kan sy i alle retnin
 
 ## Opplysninger
 
-- **Produsert:** Fra omtrent 1887. 29-4 omtrent 1896–1927, 29K51 fra 1922 (450)
-- **Laget i:** 29K ble laget i Skottland. Det er ikke bekreftet. (mangler kilde)
+- **Produsert:** Fra omtrent 1887. Singer 29-4 omtrent 1896–1927, Singer 29K51 fra 1922 (450)
+- **Laget i:** Singer 29K ble laget i Skottland. Det er ikke bekreftet. (mangler kilde)
 - **Sting:** Rettsøm (148)
 - **Drivverk:** Tråkke eller håndsveiv (148, 450)
 - **Arm:** Smal sylinderarm (148)

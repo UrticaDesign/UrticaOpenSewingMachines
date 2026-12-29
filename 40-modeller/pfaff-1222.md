@@ -74,16 +74,16 @@ Symaskinen som mater stoffet både ovenfra og nedenfra.
 
 ## Historien
 
-1222 kom i 1968. Den var den første fra Pfaff som matet stoffet både ovenfra og nedenfra. (509)
+Pfaff 1222 kom i 1968. Den var den første fra Pfaff som matet stoffet både ovenfra og nedenfra. (509)
 
 
 ## Dette er spesielt
 
 Matingen ovenfra kan slås av når du ikke trenger den. (209)
 
-1222 veier omtrent 10 kg. Den har fem nyttesting og fem pyntesting som kan kombineres. (209)
+Pfaff 1222 veier omtrent 10 kg. Den har fem nyttesting og fem pyntesting som kan kombineres. (209)
 
-Forbrukerrådet testet to nye 1222 i 1972. De fikk beste karakter for å sy rett fram, både før og etter langtidsprøven. Prisen var 2390 kroner. (2460)
+Forbrukerrådet testet to nye Pfaff 1222 i 1972. De fikk beste karakter for å sy rett fram, både før og etter langtidsprøven. Prisen var 2390 kroner. (2460)
 
 Nålen hadde mest kraft av de fem symaskinene i testen, 7,5 til 7,7 kp. Det sier noe om hvor godt symaskinen syr i tykt og tett stoff. (2460)
 
@@ -98,7 +98,7 @@ Knapphullene fikk karakteren god, lavere enn på Elna, Husqvarna og Singer. Syma
 - **Laget i:** Fabrikken er ikke bekreftet. Pfaff holdt til i Kaiserslautern. (mangler kilde)
 - **Sting:** Rettsøm, zigzagsøm og pyntesting (209, 2460)
 - **Drivverk:** Innebygd motor med elektronisk fartsstyring (209)
-- **Arm:** 1222 har friarm, 1221 har flat plate (209)
+- **Arm:** Pfaff 1222 har friarm, Pfaff 1221 har flat plate (209)
 - **Griper:** Roterende griper på tvers (209)
 - **Spole:** Rund spole i spolekapsel (209)
 - **Nål:** 130 R (130/705 H) (209)

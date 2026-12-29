@@ -95,7 +95,7 @@ Grønn friarmsmaskin med zigzagsøm, uten automatiske mønstre.
 
 ## Historien
 
-19E ble laget fra 1962 til 1966, samtidig med de mer avanserte 21A og 21E. Den syr zigzagsøm, men har ikke mønsterhjul. (503)
+Husqvarna 19E ble laget fra 1962 til 1966, samtidig med de mer avanserte Husqvarna 21A og Husqvarna 21E. Den syr zigzagsøm, men har ikke mønsterhjul. (503)
 
 
 ## Dette er spesielt

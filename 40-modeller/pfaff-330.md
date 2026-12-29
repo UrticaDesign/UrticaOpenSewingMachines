@@ -61,7 +61,7 @@ Friarmsmaskin med zigzagsøm og bord som kan slås ut.
 
 ## Historien
 
-Pfaff kom med sin første bærbare symaskin med friarm i 1951. 330 er kjent fra året etter. (509, 429)
+Pfaff kom med sin første bærbare symaskin med friarm i 1951. Pfaff 330 er kjent fra året etter. (509, 429)
 
 
 ## Dette er spesielt

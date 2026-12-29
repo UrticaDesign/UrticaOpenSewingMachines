@@ -107,7 +107,7 @@ Stor rettsømsmaskin med spole ovenfra og flat side av nålen mot venstre.
 
 ## Historien
 
-201K ble laget i Kilbowie i Skottland fra 1935 til 1962. Den var Singers dyreste husholdningssymaskin og toppen av utvalget. (406)
+Singer 201K ble laget i Kilbowie i Skottland fra 1935 til 1962. Den var Singers dyreste husholdningssymaskin og toppen av utvalget. (406)
 
 De tidlige symaskinene har kropp av støpejern. I 1950-årene kom en ny utgave i aluminium, som er omtrent tre kilo lettere. (406)
 
@@ -120,7 +120,7 @@ Den norske bruksanvisningen viser både tråkke og håndsveiv. Den forteller ogs
 
 Elektriske utgaver kan styres med foten eller kneet. (106)
 
-Tallet etter navnet viser drivverket: 201K1 har tråkke, 201K2 har innebygd motor med tannhjul, 201K3 har motor med reim og 201K4 har håndsveiv. (406)
+Tallet etter navnet viser drivverket: Singer 201K1 har tråkke, Singer 201K2 har innebygd motor med tannhjul, Singer 201K3 har motor med reim og Singer 201K4 har håndsveiv. (406)
 
 
 ## Opplysninger

@@ -73,19 +73,19 @@ Vanlig Singer med svingskyttel, ofte i tråkkebord.
 
 ## Historien
 
-Mekanismen ble konstruert av Robert Whitehill og kom i 1880-årene. Symaskinene ble produsert på Singers fabrikker i Skottland, Canada og USA. 27 fikk en etterfølger i 127 rundt 1910. (448)
+Mekanismen ble konstruert av Robert Whitehill og kom i 1880-årene. Symaskinene ble produsert på Singers fabrikker i Skottland, Canada og USA. Singer 27 fikk en etterfølger i Singer 127 rundt 1910. (448)
 
 
 ## Dette er spesielt
 
 Skyttelen er formet som en liten båt og svinger fram og tilbake under stoffet. (448)
 
-127 har en knapp som løfter skyttelen ut, og feste for motor. 27 har ingen av delene. (448)
+Singer 127 har en knapp som løfter skyttelen ut, og feste for motor. Singer 27 har ingen av delene. (448)
 
 
 ## Opplysninger
 
-- **Produsert:** 27 omtrent 1891–1913, 127 omtrent 1910–1941 (448)
+- **Produsert:** Singer 27 omtrent 1891–1913, Singer 127 omtrent 1910–1941 (448)
 - **Laget i:** Clydebank (Kilbowie), Skottland (448)
 - **Sting:** Rettsøm (448)
 - **Drivverk:** Tråkke, håndsveiv eller påbygd motor (146, 448)

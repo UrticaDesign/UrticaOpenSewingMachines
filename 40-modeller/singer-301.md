@@ -72,7 +72,7 @@ Lett symaskin i full størrelse med skrå nål.
 
 ## Historien
 
-301 kom i 1951 og ble laget på Singers nye fabrikk i Anderson i Sør-Carolina. Fra 1953 het den 301A. (465, 470)
+Singer 301 kom i 1951 og ble laget på Singers nye fabrikk i Anderson i Sør-Carolina. Fra 1953 het den Singer 301A. (465, 470)
 
 
 ## Dette er spesielt

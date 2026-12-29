@@ -73,16 +73,16 @@ Samme symaskin med flat plate eller friarm.
 
 ## Historien
 
-96 og 97 ble laget i Karlsruhe-Durlach. Den ene har flat plate, den andre friarm. (167, 168)
+Pfaff 96 og Pfaff 97 ble laget i Karlsruhe-Durlach. Den ene har flat plate, den andre friarm. (167, 168)
 
 
 ## Dette er spesielt
 
 Står den på et tråkkestativ, kan du koble fra motoren og bruke føttene. (168)
 
-Forbrukerrådet testet to nye Pfaff 97 i 1971, sammen med sju andre modeller som ble solgt i Norge. Prisen var 1980 kroner. Modell 96 var ikke med. (3411)
+Forbrukerrådet testet to nye Pfaff 97 i 1971, sammen med sju andre modeller som ble solgt i Norge. Prisen var 1980 kroner. Pfaff modell 96 var ikke med. (3411)
 
-97 har fire nyttesømmer: blindsting, 3-stings siksak, husholdningsoverlock og elastisk bindsøm. (3411)
+Pfaff 97 har fire nyttesømmer: blindsting, 3-stings siksak, husholdningsoverlock og elastisk bindsøm. (3411)
 
 Den fikk nest beste karakter for jevne sting, knapphull og søm i ulike stoffer. I langtidsprøven på 100 timer fikk den middels karakter. Dette er en test fra 1971 av nye symaskiner, to av hver modell. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3411)
 
@@ -97,7 +97,7 @@ Den fikk nest beste karakter for jevne sting, knapphull og søm i ulike stoffer.
 - **Spole:** Rund spole i spolekapsel (167)
 - **Nål:** 130 R (130/705 H) (167)
 - **Slik vender nålen:** Flat side bak, lang rille mot deg (167)
-- **Arm:** 96 har flat plate, 97 har friarm (168, 3411)
+- **Arm:** Pfaff 96 har flat plate, Pfaff 97 har friarm (168, 3411)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
 
 ## Beslektede maskiner

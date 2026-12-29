@@ -108,7 +108,7 @@ Liten, firkantet symaskin med klaffer som lukker seg rundt den.
 
 ## Historien
 
-Lotus ble laget fra 1968 til 1980 i utgavene EC, ZZ, SP og TSP. Formen knyttes til designeren Raymond Loewy. (456, 460)
+Elna Lotus ble laget fra 1968 til 1980 i utgavene EC, ZZ, SP og TSP. Formen knyttes til designeren Raymond Loewy. (456, 460)
 
 
 ## Dette er spesielt
@@ -117,7 +117,7 @@ Klaffene beskytter symaskinen når de er lukket. De første er av metall. Fra 19
 
 Tilbehøret ligger under topplokket. (456)
 
-Forbrukerrådet testet to nye Lotus i 1970, sammen med elleve andre modeller. Lotus og Husqvarna 1020 var de eneste som klarte langtidsprøven uten merknader. Prisen var 1190 kroner. (3410)
+Forbrukerrådet testet to nye Elna Lotus i 1970, sammen med elleve andre modeller. Elna Lotus og Husqvarna 1020 var de eneste som klarte langtidsprøven uten merknader. Prisen var 1190 kroner. (3410)
 
 Den var lettest av alle i testen, 5,7 kg. Den fikk beste karakter for skifte av spole og for å komme til når den skal smøres. (3410)
 

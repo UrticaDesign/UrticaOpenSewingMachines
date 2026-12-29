@@ -64,16 +64,16 @@ Tung metallmaskin med zigzagsøm og innebygd nåletreder.
 
 ## Historien
 
-Pfaff 230, 260 og 360 er søsken fra omtrent 1955–1965. De bygger på samme eller lignende konstruksjon, og er laget helt i metall. (506)
+Pfaff 230, Pfaff 260 og Pfaff 360 er søsken fra omtrent 1955–1965. De bygger på samme eller lignende konstruksjon, og er laget helt i metall. (506)
 
 
 ## Dette er spesielt
 
-I denne familien er 230 den med utvendig motor. Den står vanligvis på et bord eller skap. (506)
+I denne familien er Pfaff 230 den med utvendig motor. Den står vanligvis på et bord eller skap. (506)
 
 Den har innebygd nåletreder, som fører tråden gjennom nåløyet. (104)
 
-En 230 som var klargjort for det, kunne bygges om til Automatic hos forhandleren. Da velger du pyntesting på en skive og kan sy hvert mønster i sju lengder. (104)
+En Pfaff 230 som var klargjort for det, kunne bygges om til Automatic hos forhandleren. Da velger du pyntesting på en skive og kan sy hvert mønster i sju lengder. (104)
 
 Den fantes både med elektrisk motor og til tråkkebord. (104)
 

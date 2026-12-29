@@ -63,7 +63,7 @@ Pyntestingene velges med en viser på en skala, som på en gammel radio.
 
 ## Historien
 
-GU Zauber-Automatic kom i 1958, som et svar på sveitsiske Bernina Favorit. Den samme symaskinen ble også solgt som Kayser KU Automatic. (414)
+Gritzner GU Zauber-Automatic kom i 1958, som et svar på sveitsiske Bernina Favorit. Den samme symaskinen ble også solgt som Kayser KU Automatic. (414)
 
 Fabrikken i Durlach brant midt på 1950-tallet, og firmaet Pfaff overtok etterpå. (414)
 

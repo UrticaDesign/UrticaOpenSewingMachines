@@ -90,7 +90,7 @@ En bevart symaskin er laget i Kaiserslautern omkring 1958. (428)
 
 ## Dette er spesielt
 
-332-260 har mønsterautomaten bygd inn i overarmen. Du velger mønster med en skive merket A til D og syv lengder. (126)
+Pfaff 332-260 har mønsterautomaten bygd inn i overarmen. Du velger mønster med en skive merket A til D og syv lengder. (126)
 
 Et bord på siden felles ned og gjør arbeidsflaten større når du ikke trenger friarmen. (428)
 
@@ -99,7 +99,7 @@ Et bord på siden felles ned og gjør arbeidsflaten større når du ikke trenger
 
 - **Produsert:** Omtrent 1955–1965. En kjent symaskin er fra omtrent 1958. (428, 506)
 - **Laget i:** Kaiserslautern, Tyskland (428)
-- **Sting:** Rettsøm og zigzagsøm. 332-260 har også mønstersøm. (126)
+- **Sting:** Rettsøm og zigzagsøm. Pfaff 332-260 har også mønstersøm. (126)
 - **Drivverk:** Innebygd motor med reim (428)
 - **Arm:** Friarm (413, 428)
 - **Materiale:** Kropp i aluminium (428)

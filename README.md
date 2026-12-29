@@ -56,6 +56,10 @@ Redaktøren kan endre tekst rett på siden med blyanten. Den teksten går alltid
 
 Modellnavn i artiklene og på historie- og temasidene blir lenker når siden vises. Navnene står i `MODELLNAVN` i `web/app.js`. En ny symaskin må stå der, og testene stopper hvis den mangler. Teksten i dataene skal være uten slike lenker.
 
+### Kreditering av innsendte bilder
+
+Bidragsyteren velger om det skal stå et navn ved bildet. Kreditlinjen er alltid «Foto: navnet, CC BY 4.0» eller «Foto: anonym bidragsyter, CC BY 4.0». Er ingenting valgt, gjelder anonym. Ta aldri navnet fra e-postadressen.
+
 ### Kildenumre
 
 Hver kilde har et fast nummer i feltet `nr`. Hundretallet viser typen:

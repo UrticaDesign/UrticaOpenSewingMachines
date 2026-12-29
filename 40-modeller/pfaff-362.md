@@ -79,7 +79,7 @@ Pfaff 362 er friarmsutgaven av Pfaff 260. (413)
 
 ## Dette er spesielt
 
-362 Automatic har innebygd nåletreder. Stopmatic stopper symaskinen med nålen oppe, så stoffet er lett å ta ut. (127)
+Pfaff 362 Automatic har innebygd nåletreder. Stopmatic stopper symaskinen med nålen oppe, så stoffet er lett å ta ut. (127)
 
 Transportøren kan senkes når du vil stoppe eller brodere. (127)
 

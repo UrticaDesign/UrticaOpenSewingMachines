@@ -73,7 +73,7 @@ Automatic med flat plate og løse mønsterhjul.
 
 ## Historien
 
-51 A ble laget fra 1960 til 1962. Den er i slekt med 21 A, men har flat plate i stedet for friarm. (503)
+Husqvarna 51 A ble laget fra 1960 til 1962. Den er i slekt med 21 A, men har flat plate i stedet for friarm. (503)
 
 
 ## Dette er spesielt
@@ -83,7 +83,7 @@ Pyntesømmene lages av mønstersatser som du bytter selv. Pedalen gir myk start,
 
 ## Opplysninger
 
-- **Produsert:** 1960–1962. Klasse 51 samlet kom i 1957. (503)
+- **Produsert:** 1960–1962. Husqvarna klasse 51 samlet kom i 1957. (503)
 - **Laget i:** Huskvarna, Sverige (511)
 - **Sting:** Rettsøm, zigzagsøm og mønstersøm (140)
 - **Drivverk:** Innebygd motor (503)

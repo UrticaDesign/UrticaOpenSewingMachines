@@ -120,12 +120,12 @@ Grønn friarmsmaskin i metall med zigzagsøm og mønstersøm.
 
 ## Historien
 
-Klasse 21 kom i 1955. De to første utgavene, 21-1 og 21-2, hadde mønstrene bygd inn. I 1961 tok 21A og 21E over, og de ble laget til 1966. Årene er ikke helt sikre. (503)
+Husqvarna klasse 21 kom i 1955. De to første utgavene, Husqvarna 21-1 og Husqvarna 21-2, hadde mønstrene bygd inn. I 1961 tok Husqvarna 21A og Husqvarna 21E over, og de ble laget til 1966. Årene er ikke helt sikre. (503)
 
 
 ## Dette er spesielt
 
-21A og 21E har løse mønsterhjul, merket A, B og C. Hvert hjul gir fem ulike sting. (503, 505)
+Husqvarna 21A og Husqvarna 21E har løse mønsterhjul, merket A, B og C. Hvert hjul gir fem ulike sting. (503, 505)
 
 Nesten hele symaskinen er av metall. Den er tung, og står derfor støtt. Bare motordekselet er av plast. (505)
 
@@ -145,7 +145,7 @@ Transportøren kan senkes når du vil styre stoffet selv. (102)
 - **Spole:** Spole i løst spolehus (124)
 - **Nål:** 15x1 (130/705 H) (124)
 - **Slik vender nålen:** Flat side vender bort fra deg, lang rille mot deg (124)
-- **Tilbehør:** Mønsterhjul på 21A og 21E. Dessuten nåler, spoler og spesialføtter. (102, 503, 505)
+- **Tilbehør:** Mønsterhjul på Husqvarna 21A og Husqvarna 21E. Dessuten nåler, spoler og spesialføtter. (102, 503, 505)
 - **Spenning:** Varierer. Les av merkeplaten på din symaskin. (mangler kilde)
 
 ## Ansvar

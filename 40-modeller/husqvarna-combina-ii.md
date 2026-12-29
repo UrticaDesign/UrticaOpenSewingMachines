@@ -72,7 +72,7 @@ sources:
 
 # Husqvarna Combina II (3220–3260)
 
-Hvit friarmsmaskin med løst sybord, solgt som 3220, 3230, 3240 og 3260.
+Hvit friarmsmaskin med løst sybord, solgt som Husqvarna 3220, Husqvarna 3230, Husqvarna 3240 og Husqvarna 3260.
 
 ## Stoppregel for strøm
 
@@ -84,7 +84,7 @@ Hvit friarmsmaskin med løst sybord, solgt som 3220, 3230, 3240 og 3260.
 
 ## Historien
 
-Combina II ble laget fra 1969 til 1979, i flere utgaver med numre fra 3220 til 3260. (503)
+Husqvarna Combina II ble laget fra 1969 til 1979, i flere utgaver med numre fra Husqvarna 3220 til Husqvarna 3260. (503)
 
 
 ## Dette er spesielt

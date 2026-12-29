@@ -49,7 +49,7 @@ Sovjetisk familiesymaskin i bord eller skap, også merket PMZ.
 
 ## Dette er spesielt
 
-Klasse 1-A fantes med tråkke i lukket bord og i skapet «Ekstra». (187)
+Podolsk klasse 1-A fantes med tråkke i lukket bord og i skapet «Ekstra». (187)
 
 
 ## Opplysninger

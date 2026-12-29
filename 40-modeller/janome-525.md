@@ -60,7 +60,7 @@ Enkel zigzagmaskin fra Janome, solgt i Europa på 1970-tallet.
 
 ## Historien
 
-525 ble solgt i Storbritannia i 1975 med begge navnene, Janome og New Home. (172)
+Janome 525 ble solgt i Storbritannia i 1975 med begge navnene, Janome og New Home. (172)
 
 
 ## Dette er spesielt

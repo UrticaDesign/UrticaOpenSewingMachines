@@ -52,12 +52,12 @@ Enklere søstre til 1221 og 1222, uten mating ovenfra.
 
 ## Historien
 
-1211 og 1212 er bygd på samme måte som 1221 og 1222, men uten mating ovenfra. (209)
+Pfaff 1211 og Pfaff 1212 er bygd på samme måte som 1221 og 1222, men uten mating ovenfra. (209)
 
 
 ## Dette er spesielt
 
-Fem nyttesting er bygd inn. 1211 veier litt over 8 kg. (209)
+Fem nyttesting er bygd inn. Pfaff 1211 veier litt over 8 kg. (209)
 
 
 ## Opplysninger
@@ -66,7 +66,7 @@ Fem nyttesting er bygd inn. 1211 veier litt over 8 kg. (209)
 - **Laget i:** Fabrikken er ikke bekreftet. Pfaff holdt til i Kaiserslautern. (mangler kilde)
 - **Sting:** Rettsøm, zigzagsøm og nyttesting (209)
 - **Drivverk:** Innebygd motor med elektronisk fartsstyring (209)
-- **Arm:** 1212 har friarm, 1211 har flat plate (209)
+- **Arm:** Pfaff 1212 har friarm, Pfaff 1211 har flat plate (209)
 - **Griper:** Roterende griper på tvers (209)
 - **Spole:** Rund spole i spolekapsel (209)
 - **Nål:** 130 R (130/705 H) (209)

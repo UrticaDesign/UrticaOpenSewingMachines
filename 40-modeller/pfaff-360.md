@@ -86,12 +86,12 @@ Friarmsutgaven av Pfaff 260, med bord som kan felles ut.
 
 ## Historien
 
-Pfaff 230, 260 og 360 er søsken fra omtrent 1955–1965. De bygger på samme eller lignende konstruksjon, og er laget helt i metall. (506)
+Pfaff 230, Pfaff 260 og Pfaff 360 er søsken fra omtrent 1955–1965. De bygger på samme eller lignende konstruksjon, og er laget helt i metall. (506)
 
 
 ## Dette er spesielt
 
-I denne familien er 360 den bærbare med friarm. Motoren er flyttet ned til høyre for å gi plass til armen, og et løst bord i to deler gjør arbeidsflaten større. (506)
+I denne familien er Pfaff 360 den bærbare med friarm. Motoren er flyttet ned til høyre for å gi plass til armen, og et løst bord i to deler gjør arbeidsflaten større. (506)
 
 
 ## Opplysninger

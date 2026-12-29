@@ -113,7 +113,7 @@ Et museum i Tyskland har en fra 1942. Den kunne drives med tråkke eller med en 
 
 ## Dette er spesielt
 
-Den ble laget i flere utgaver. 130-6 er grunnutgaven, 130-14 kan brodere små hull, og 130-115 kan sy biser. (103)
+Den ble laget i flere utgaver. Pfaff 130-6 er grunnutgaven, Pfaff 130-14 kan brodere små hull, og Pfaff 130-115 kan sy biser. (103)
 
 Transportøren kan senkes med en knapp, også mens du syr. Da kan du stoppe og brodere fritt. (103)
 

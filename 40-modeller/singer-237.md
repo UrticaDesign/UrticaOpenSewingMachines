@@ -61,7 +61,7 @@ Enkel og solid zigzagmaskin fra Italia.
 
 ## Historien
 
-237 ble laget på Singers fabrikk i Monza i Italia midt på 1960-tallet. (533)
+Singer 237 ble laget på Singers fabrikk i Monza i Italia midt på 1960-tallet. (533)
 
 
 ## Dette er spesielt

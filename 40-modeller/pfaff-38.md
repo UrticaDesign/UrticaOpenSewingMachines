@@ -79,7 +79,7 @@ Den er kjent fra omkring 1936. (429)
 
 ## Dette er spesielt
 
-Symaskinen fantes i flere spesialutgaver. 38-14 lager hull i blonder, 38-115 syr biser med to nåler, og 38-166 er for luer. (128)
+Symaskinen fantes i flere spesialutgaver. Pfaff 38-14 lager hull i blonder, Pfaff 38-115 syr biser med to nåler, og Pfaff 38-166 er for luer. (128)
 
 
 ## Opplysninger

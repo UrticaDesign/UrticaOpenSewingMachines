@@ -33,7 +33,14 @@ class Data(unittest.TestCase):
         for utgave in ("utkast", "offentlig"):
             ut = usm.html(d, utgave)
             self.assertFalse('"logg":' in ut)
+            self.assertFalse('"slettet":' in ut)
             self.assertFalse('"lg_logg":' in ut)
+
+    def test_bidragsyteren_velger_kreditering_eller_anonym(self):
+        felt = {f["id"]: f for f in usm.les("data/innsending.json")["felt"]}
+        self.assertEqual(len(felt["kreditt"]["valg"]), 2)
+        self.assertFalse(felt["kreditt"]["maa"] or felt["kreditt_navn"]["maa"])
+        self.assertIn("vises offentlig", felt["kreditt_navn"]["hjelp"]["no"])
 
     def test_utdypning_har_sidetall_og_bygger_paa_lest_kilde(self):
         utdypet = [k for k in self.d["kilder"] if k.get("utdypning")]
@@ -214,6 +221,21 @@ class Data(unittest.TestCase):
         next(y for x in self.d["nettverk"]["deler"] for y in x["avsnitt"] if "par" in y)["par"] = [["singer", "finnes-ikke"]]
         self.d["nettverk"]["produsenter"][0]["sy"] = [1900, 1800]
         self.assertEqual(2, len(usm.kontroller_nettverk(self.d["nettverk"], {k["id"]: k for k in self.d["kilder"]})))
+
+    def test_personnettverket_varsler_om_ukjent_person_og_kontakt_etter_doden(self):
+        n, kilder = self.d["personnettverk"], {k["id"]: k for k in self.d["kilder"]}
+        self.assertEqual([], usm.kontroller_personnettverk(n, kilder))
+        a = n["deler"][0]["avsnitt"]
+        a[0]["par"] = [["barthelemy-thimonnier", "finnes-ikke"]]
+        a[2]["til"] = 1900
+        self.assertEqual(2, len(usm.kontroller_personnettverk(n, kilder)))
+
+    def test_aapen_utgave_har_bare_godkjente_leveaar(self):
+        god = {k["id"] for k in self.d["kilder"] if k["status"] == "approved"}
+        ut = usm.bare_godkjent(self.d)["personnettverk"]
+        self.assertTrue(all(set(p["liv"]["kilder"]) <= god for p in ut["personer"] if "liv" in p))
+        brukt = {i for x in ut["deler"] for y in x["avsnitt"] for p in y["par"] for i in p}
+        self.assertTrue(brukt <= {p["id"] for p in ut["personer"]})
 
     def test_arbeidstid_er_pris_delt_paa_lonn(self):
         rad = next(y["maal"]["rader"][0] for x in self.d["arbeidstid"]["deler"] for y in x["avsnitt"] if "maal" in y)

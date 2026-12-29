@@ -1,5 +1,20 @@
 # Endringslogg
 
+## 0.37.0 – 2026-12-29
+
+- Merket står alltid sammen med modellen, for eksempel «Pfaff 260» og ikke bare «260».
+- Ny side: «Personene over tid» viser hvem som levde samtidig, og hvem kildene sier hadde kontakt.
+- Artikkelen om Ramon Casas heter nå «Symaskinen som måtte flykte», og partnerne er nevnt med navn.
+- Trinnvise veiledninger har nummererte trinn.
+- Rådene når noe ikke virker, er skrevet mer flytende.
+- Historiesiden: streiken i Clydebank i 1911 står i riktig rekkefølge, og fabrikkarbeiderne «produserte» symaskiner.
+
+## 0.36.0 – 2026-12-29
+
+- Bidra: den som sender bilder, velger selv navnet som skal krediteres, eller å være anonym. Skjemaet er ikke åpnet ennå.
+- Artiklene lenker til hverandre.
+- En setning i utdypningen av kilde 744 er rettet.
+
 ## 0.35.0 – 2026-12-29
 
 - Redaktørutgaven har plass til notater om hver artikkel. De er ikke med i kildekoden eller de åpne utgavene.

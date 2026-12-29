@@ -80,12 +80,35 @@
       "de": "Eine Ecke sauber nähen"
      },
      "tekst": {
-      "no": "Stopp med nålen nede i hjørnet. Løft trykkfoten, drei stoffet rundt nålen, senk foten og sy videre.",
-      "da": "Stop med nålen nede i hjørnet. Løft trykfoden, drej stoffet om nålen, sænk foden, og sy videre.",
-      "sv": "Stanna med nålen nere i hörnet. Lyft pressarfoten, vrid tyget runt nålen, sänk foten och sy vidare.",
-      "en": "Stop with the needle down in the corner. Lift the presser foot, turn the fabric around the needle, lower the foot and sew on.",
-      "de": "Halte mit der Nadel unten in der Ecke an. Hebe den Nähfuß, drehe den Stoff um die Nadel, senke den Fuß und nähe weiter."
+      "no": "Slik får du et skarpt hjørne:",
+      "da": "Sådan får du et skarpt hjørne:",
+      "sv": "Så får du ett skarpt hörn:",
+      "en": "For a sharp corner:",
+      "de": "So wird die Ecke scharf:"
      },
+     "steg": [
+      {
+       "no": "Stopp med nålen nede i hjørnet.",
+       "da": "Stop med nålen nede i hjørnet.",
+       "sv": "Stanna med nålen nere i hörnet.",
+       "en": "Stop with the needle down in the corner.",
+       "de": "Halte mit der Nadel unten in der Ecke an."
+      },
+      {
+       "no": "Løft trykkfoten, og drei stoffet rundt nålen.",
+       "da": "Løft trykfoden, og drej stoffet om nålen.",
+       "sv": "Lyft pressarfoten och vrid tyget runt nålen.",
+       "en": "Lift the presser foot and turn the fabric around the needle.",
+       "de": "Hebe den Nähfuß und drehe den Stoff um die Nadel."
+      },
+      {
+       "no": "Senk foten, og sy videre.",
+       "da": "Sænk foden, og sy videre.",
+       "sv": "Sänk foten och sy vidare.",
+       "en": "Lower the foot and sew on.",
+       "de": "Senke den Fuß und nähe weiter."
+      }
+     ],
      "kilder": [
       "husqvarna-21e-manual-no"
      ]
@@ -264,12 +287,35 @@
       "de": "Riss im Wollstoff"
      },
      "tekst": {
-      "no": "Legg et stykke tynt, fast stoff under riften. Legg trådene til rette, og sy over med tråd som ligner stoffet. Bruk zigzag med flere små sting hvis symaskinen har det.",
-      "da": "Læg et stykke tyndt, fast stof under flængen. Læg trådene på plads, og sy over med tråd, der ligner stoffet. Brug zigzag med flere små sting, hvis symaskinen har det.",
-      "sv": "Lägg en bit tunt, fast tyg under revan. Lägg trådarna till rätta och sy över med tråd som liknar tyget. Använd sicksack med flera små stygn om symaskinen har det.",
-      "en": "Put a piece of thin, firm fabric under the tear. Lay the threads straight and sew over it with thread that matches. Use a multi-step zigzag if your sewing machine has one.",
-      "de": "Lege ein Stück dünnen, festen Stoff unter den Riss. Ordne die Fäden und nähe mit passendem Garn darüber. Nimm den Mehrfach-Zickzackstich, wenn die Nähmaschine ihn hat."
+      "no": "Bruk zigzag med flere små sting hvis symaskinen din har det.",
+      "da": "Brug zigzag med flere små sting, hvis din symaskine har det.",
+      "sv": "Använd sicksack med flera små stygn om din symaskin har det.",
+      "en": "Use a multi-step zigzag if your sewing machine has one.",
+      "de": "Nimm den Mehrfach-Zickzackstich, wenn deine Nähmaschine ihn hat."
      },
+     "steg": [
+      {
+       "no": "Legg et stykke tynt, fast stoff under riften.",
+       "da": "Læg et stykke tyndt, fast stof under flængen.",
+       "sv": "Lägg en bit tunt, fast tyg under revan.",
+       "en": "Put a piece of thin, firm fabric under the tear.",
+       "de": "Lege ein Stück dünnen, festen Stoff unter den Riss."
+      },
+      {
+       "no": "Legg trådene til rette.",
+       "da": "Læg trådene på plads.",
+       "sv": "Lägg trådarna till rätta.",
+       "en": "Lay the threads straight.",
+       "de": "Ordne die Fäden."
+      },
+      {
+       "no": "Sy over med tråd som ligner stoffet.",
+       "da": "Sy over med tråd, der ligner stoffet.",
+       "sv": "Sy över med tråd som liknar tyget.",
+       "en": "Sew over it with thread that matches the fabric.",
+       "de": "Nähe mit passendem Garn darüber."
+      }
+     ],
      "kilder": [
       "husqvarna-21e-manual-no"
      ]
@@ -283,12 +329,35 @@
       "de": "Flicken auf Trikot"
      },
      "tekst": {
-      "no": "Klipp en lapp av gammelt trikotstoff og fest den over hullet. Sy den på med zigzag, så sømmen kan strekke seg. Klipp bort det slitte stoffet på vrangen til slutt.",
-      "da": "Klip en lap af gammelt trikotstof, og sæt den fast over hullet. Sy den på med zigzag, så sømmen kan strække sig. Klip det slidte stof på vrangen væk til sidst.",
-      "sv": "Klipp en lapp av gammalt trikåtyg och fäst den över hålet. Sy fast den med sicksack så att sömmen kan töjas. Klipp till sist bort det slitna tyget på avigsidan.",
-      "en": "Cut a patch from old knit fabric and fix it over the hole. Sew it on with zigzag so the seam can stretch. Finally, trim away the worn fabric on the wrong side.",
-      "de": "Schneide einen Flicken aus altem Trikot und befestige ihn über dem Loch. Nähe ihn mit Zickzack auf, damit sich die Naht dehnen kann. Schneide zuletzt den verschlissenen Stoff auf der linken Seite weg."
+      "no": "Sømmen må kunne strekke seg sammen med stoffet.",
+      "da": "Sømmen skal kunne strække sig sammen med stoffet.",
+      "sv": "Sömmen måste kunna töjas tillsammans med tyget.",
+      "en": "The seam must be able to stretch with the fabric.",
+      "de": "Die Naht muss sich mit dem Stoff dehnen können."
      },
+     "steg": [
+      {
+       "no": "Klipp en lapp av gammelt trikotstoff, og fest den over hullet.",
+       "da": "Klip en lap af gammelt trikotstof, og sæt den fast over hullet.",
+       "sv": "Klipp en lapp av gammalt trikåtyg och fäst den över hålet.",
+       "en": "Cut a patch from old knit fabric and fix it over the hole.",
+       "de": "Schneide einen Flicken aus altem Trikot und befestige ihn über dem Loch."
+      },
+      {
+       "no": "Sy den på med zigzag.",
+       "da": "Sy den på med zigzag.",
+       "sv": "Sy fast den med sicksack.",
+       "en": "Sew it on with zigzag.",
+       "de": "Nähe ihn mit Zickzack auf."
+      },
+      {
+       "no": "Klipp bort det slitte stoffet på vrangen.",
+       "da": "Klip det slidte stof på vrangen væk.",
+       "sv": "Klipp bort det slitna tyget på avigsidan.",
+       "en": "Trim away the worn fabric on the wrong side.",
+       "de": "Schneide den verschlissenen Stoff auf der linken Seite weg."
+      }
+     ],
      "kilder": [
       "husqvarna-21e-manual-no"
      ]
@@ -321,12 +390,35 @@
       "de": "Durchgescheuerte Falte am Kissenbezug"
      },
      "tekst": {
-      "no": "Sprett opp fallen der den krysser bretten. Sy en ny sidesøm innenfor det slitte stedet, og sy fallen igjen.",
-      "da": "Pil sømmen op, hvor den krydser folden. Sy en ny sidesøm inden for det slidte sted, og sy sømmen igen.",
-      "sv": "Sprätta upp fållen där den korsar vecket. Sy en ny sidsöm innanför det slitna stället och sy igen fållen.",
-      "en": "Unpick the hem where it crosses the fold. Sew a new side seam just inside the worn line, then sew the hem again.",
-      "de": "Trenne den Saum dort auf, wo er die Falte kreuzt. Nähe innerhalb der dünnen Stelle eine neue Seitennaht und schließe den Saum wieder."
+      "no": "Når det er bretten som er slitt, kan du flytte den litt innover.",
+      "da": "Når det er folden, der er slidt, kan du flytte den lidt indad.",
+      "sv": "När det är vecket som är slitet kan du flytta det lite inåt.",
+      "en": "If it is the fold that is worn, you can move it inwards a little.",
+      "de": "Ist die Faltkante verschlissen, kannst du sie etwas nach innen versetzen."
      },
+     "steg": [
+      {
+       "no": "Sprett opp fallen der den krysser bretten.",
+       "da": "Pil sømmen op, hvor den krydser folden.",
+       "sv": "Sprätta upp fållen där den korsar vecket.",
+       "en": "Unpick the hem where it crosses the fold.",
+       "de": "Trenne den Saum dort auf, wo er die Falte kreuzt."
+      },
+      {
+       "no": "Sy en ny sidesøm innenfor det slitte stedet.",
+       "da": "Sy en ny sidesøm inden for det slidte sted.",
+       "sv": "Sy en ny sidsöm innanför det slitna stället.",
+       "en": "Sew a new side seam just inside the worn line.",
+       "de": "Nähe innerhalb der dünnen Stelle eine neue Seitennaht."
+      },
+      {
+       "no": "Sy fallen igjen.",
+       "da": "Sy sømmen igen.",
+       "sv": "Sy igen fållen.",
+       "en": "Sew the hem again.",
+       "de": "Schließe den Saum wieder."
+      }
+     ],
      "kilder": [
       "abc-of-mending"
      ]
@@ -340,12 +432,35 @@
       "de": "Den Hemdkragen wenden"
      },
      "tekst": {
-      "no": "Er kragen slitt på den ene siden, kan du sprette den av, snu den og sy den på igjen.",
-      "da": "Er kraven slidt på den ene side, kan du pille den af, vende den og sy den på igen.",
-      "sv": "Är kragen sliten på ena sidan kan du sprätta av den, vända den och sy på den igen.",
-      "en": "If the collar is worn on one side, unpick it, turn it over and sew it back on.",
-      "de": "Ist der Kragen auf einer Seite verschlissen, trenne ihn ab, wende ihn und nähe ihn wieder an."
+      "no": "Er kragen bare slitt på den ene siden, kan du bruke den andre.",
+      "da": "Er kraven kun slidt på den ene side, kan du bruge den anden.",
+      "sv": "Är kragen bara sliten på ena sidan kan du använda den andra.",
+      "en": "If the collar is worn on one side only, you can use the other.",
+      "de": "Ist der Kragen nur auf einer Seite verschlissen, kannst du die andere nutzen."
      },
+     "steg": [
+      {
+       "no": "Sprett av kragen.",
+       "da": "Pil kraven af.",
+       "sv": "Sprätta av kragen.",
+       "en": "Unpick the collar.",
+       "de": "Trenne den Kragen ab."
+      },
+      {
+       "no": "Snu den.",
+       "da": "Vend den.",
+       "sv": "Vänd den.",
+       "en": "Turn it over.",
+       "de": "Wende ihn."
+      },
+      {
+       "no": "Sy den på igjen.",
+       "da": "Sy den på igen.",
+       "sv": "Sy på den igen.",
+       "en": "Sew it back on.",
+       "de": "Nähe ihn wieder an."
+      }
+     ],
      "kilder": [
       "abc-of-mending"
      ]

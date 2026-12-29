@@ -49,7 +49,7 @@ sources:
 
 ## Historien
 
-8014 ble laget av det statseide symaskinverket i Wittenberge i DDR. (478)
+Veritas 8014 ble laget av det statseide symaskinverket i Wittenberge i DDR. (478)
 
 
 ## Dette er spesielt

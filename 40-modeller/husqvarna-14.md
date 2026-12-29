@@ -94,14 +94,14 @@ Mørkegrønn symaskin med friarm og zigzagsøm.
 
 ## Historien
 
-Husqvarna Zig-Zag, også kalt klasse 14, kom i 1947. Firmaet regner den som sin første symaskin med friarm. (508, 503)
+Husqvarna Zig-Zag, også kalt Husqvarna klasse 14, kom i 1947. Firmaet regner den som sin første symaskin med friarm. (508, 503)
 
 
 ## Den grønne symaskinen med to hjemsteder
 
 Det står Husqvarna på den. Men hvem bygde den?
 
-Husqvarna Zig-Zag kom i 1947. En dansk samler fører den opp som klasse 14, laget fram til 1954, i mørkegrønn lakk med hamret overflate. Den skilte seg fra symaskinen mange kjente fra før, Husqvarna 12 CB-N, som bare sydde rettsøm. (508, 511, 426, 503, 440)
+Husqvarna Zig-Zag kom i 1947. En dansk samler fører den opp som Husqvarna klasse 14, laget fram til 1954, i mørkegrønn lakk med hamret overflate. Den skilte seg fra symaskinen mange kjente fra før, Husqvarna 12 CB-N, som bare sydde rettsøm. (508, 511, 426, 503, 440)
 
 To ting var nye. Nålen kunne gå fra side til side, så symaskinen sydde zigzag. Og armen var fri under, så et erme eller bukseben kunne tres rundt den. For den som sydde klær til en familie, var det nyttig. Med zigzagsøm kan symaskinen sy knapphull som ellers må sys for hånd. Sømmen hindrer også at kanten rakner, og den kan strekke seg i trikotstoff. Slik forklarer Husqvarna det i bruksanvisningen til den senere Husqvarna 21 E. (508, 426, 124)
 
@@ -117,7 +117,7 @@ Hvorfor skulle en fabrikk som hadde laget symaskiner siden 1872, la noen andre b
 
 Det er heller ikke enighet om at dette var Husqvarnas første med zigzag eller friarm. Et tysk leksikon nevner ikke modellen. Der er Husqvarna 33 den første med zigzagsøm, i 1947, og friarmen kommer først med Husqvarna 20 Zig-Zag i 1953. Den danske samleren mener at Husqvarna 33 kom alt i 1939. Den var laget for fabrikker, ikke for hjem. (516, 503, 134)
 
-Den samme samleren kaller Husqvarna 20 den første zigzagsymaskinen for private, enda klasse 14 står i den samme listen, seks år tidligere. Kanskje er det en forglemmelse. Eller kanskje regnes ikke klasse 14 med, nettopp fordi den skal være bygd av Bernina. (503)
+Den samme samleren kaller Husqvarna 20 den første zigzagsymaskinen for private, enda Husqvarna klasse 14 står i den samme listen, seks år tidligere. Kanskje er det en forglemmelse. Eller kanskje regnes ikke Husqvarna klasse 14 med, nettopp fordi den skal være bygd av Bernina. (503)
 
 Med Husqvarna 20 er sporet tydeligere. Den kom i 1953, med kropp av støpejern i ett stykke, gir og en griper som ikke skulle sette seg fast. (508)
 
@@ -135,9 +135,9 @@ I 1955 fulgte Husqvarna Automatic 21, som også hadde mønstre bygd inn. Nå gik
 
 - Håndhjul av brun bakelitt, innebygd motor og spak som styres med kneet. Den er 34 cm lang og veier 7,8 kg. (4422)
 
-- Den kan være merket «SM 14». (3534)
+- Den kan være merket «SM Husqvarna 14». (3534)
 
-Har den gir, er den trolig en Husqvarna 20. Kan du velge ferdige mønstre, er den trolig en Automatic 21. (508, 503)
+Har den gir, er den trolig en Husqvarna 20. Kan du velge ferdige mønstre, er den trolig en Husqvarna Automatic 21. (508, 503)
 
 Hvilken nål den skal ha, er ikke bekreftet. Se i bruksanvisningen før du kjøper nåler. Har symaskinen gammel motor og ledning, bør en fagperson se på dem før den kobles til strøm.
 
