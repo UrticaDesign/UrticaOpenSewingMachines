@@ -276,6 +276,9 @@ def kontroller_fortellinger(d, kilder):
     feil, maal = [], tidslinjemaal(d)
     for side in (s for s in TEMASIDER if s in d and "fortelling" in d[s]):
         f = d[side]["fortelling"]
+        for a in [f["aar"]] + [x["aar"] for x in f["stripe"]]:
+            if not re.fullmatch(r"\d{4}(–\d{4})?", a) or a[:4] > a[-4:]:
+                feil.append(f"fortelling {side}: årstallet {a} må være ÅÅÅÅ eller ÅÅÅÅ–ÅÅÅÅ")
         for i, x in enumerate(f["avsnitt"] + f["stripe"]):
             if not x["kilder"] or not set(x["kilder"]) <= set(kilder):
                 feil.append(f"fortelling {side} {i + 1}: mangler gyldig kilde")
@@ -297,6 +300,9 @@ def kontroller_nettverk(n, kilder):
             feil.append(f"nettverk {y['id']}: ukjent type eller firma")
         if y.get("slutt", y["aar"]) < y["aar"]:
             feil.append(f"nettverk {y['id']}: slutter før den begynner")
+    for b in n.get("tidsbilder", []):
+        if b["fra"] > b["til"] or not set(b["kilder"]) <= set(kilder) or any(not b["tekst"].get(s) for s in SPRAAK):
+            feil.append(f"nettverk {b['id']}: tidsbildet har feil år, ukjent kilde eller mangler et språk")
     sett = set()
     for p in n["produsenter"]:
         fra, til, sen = p["sy"][0] or p.get("kjent"), p["sy"][1], p.get("sen", {})
@@ -913,6 +919,8 @@ def bare_godkjent(d):
             del d[side]["fortelling"]
     if "nettverk" in d:
         n = d["nettverk"]
+        n["venter"] = sum(not set(p["kilder"]) <= god for p in n["produsenter"])
+        n["tidsbilder"] = [b for b in n["tidsbilder"] if set(b["kilder"]) <= god]
         n["produsenter"] = [{k: v for k, v in p.items() if k != "sen" or set(v["kilder"]) <= god} for p in n["produsenter"] if set(p["kilder"]) <= god]
         brukt = {i for x in n["deler"] for y in x["avsnitt"] for p in y.get("par", []) for i in p}
         n["firmaer"] = [f for f in n["firmaer"] if f["id"] in brukt]
