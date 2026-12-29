@@ -1842,7 +1842,7 @@
         legg(k, [h("span", {}, navn(maskin[i]).replace(/ «[^»]*»/, "")), h("small", {}, a ? a.fra + (a.aapen ? "–?" : "–" + a.til) : t("sk_ukjent"))]);
         k.style.left = f.d.plass[i][0] + "%"; k.style.top = f.d.plass[i][1] + "%"; noder[i] = k; flate.appendChild(k);
       });
-      f.l.forEach(function (x) { tekster.push({ x: x, e: h("div", { class: "sksak", id: "sp-slekt-" + x.id, tabindex: "-1" }, h("p", { class: "nivaa" }, h("span", { class: "nvprove sk-" + x.type + (x.usikker ? " usikker" : ""), "aria-hidden": "true" }), (x.aar ? x.aar + ". " : "") + t("sk_" + x.type) + (x.usikker ? ". " + t("nv_usikker") : "")), h("p", {}, o(x.tekst), numre(x), nvMerke(x.kilder), blyant(x))) }); });
+      f.l.forEach(function (x) { tekster.push({ x: x, e: h("div", { class: "sksak", id: "sp-slekt-" + x.id, tabindex: "-1" }, h("p", { class: "nivaa" }, h("span", { class: "nvprove sk-" + x.type + (x.usikker ? " usikker" : ""), "aria-hidden": "true" }), (x.aar ? x.aar + ". " : "") + t("sk_" + x.type) + (x.usikker ? ". " + t("nv_usikker") : "")), h("p", {}, o(x.tekst), numre(x), nvMerke(x.kilder))) }); });
       var alene = h("p", { class: "nivaa" }, t("sk_alene")), e = h("section", { class: "skkort" }, h("h2", { id: "sd-" + f.d.id, tabindex: "-1" }, o(f.d.tittel), blyant(f.d)), flate, tekster.map(function (q) { return q.e; }), alene);
       return { e: e, vis: function () {
         var n = f.ider.filter(med), synlig = function (p) { return med(p[0]) && med(p[1]); };
