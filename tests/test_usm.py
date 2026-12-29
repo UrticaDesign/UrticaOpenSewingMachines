@@ -27,7 +27,8 @@ class Data(unittest.TestCase):
             self.skipTest("loggen er bare hos redaktøren")
         d, logg = usm.last(), json.loads(fil.read_text("utf-8"))
         sider = {s for s in usm.TEMASIDER if d.get(s, {}).get("fortelling")} | {"maskin-" + m["id"] for m in d["maskiner"] if m.get("artikkel")}
-        self.assertEqual(set(logg), sider)
+        personer = {s for s in usm.TEMASIDER if d.get(s, {}).get("person")}
+        self.assertEqual(set(logg) - personer, sider)
         self.assertNotIn("logg", d)
         self.assertTrue('"logg":' in usm.html(d, "redaktor"))
         for utgave in ("utkast", "offentlig"):

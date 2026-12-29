@@ -1,5 +1,11 @@
 # Endringslogg
 
+## 0.42.0 – 2026-12-29
+
+- Ny side om Lina Pfaff, som ledet symaskinfabrikken Pfaff fra 1917 til 1926.
+- Tre avsnitt om streiker på siden om hvordan fabrikkene var organisert.
+- Ni nye kilder.
+
 ## 0.41.0 – 2026-12-29
 
 - Ny artikkel om symaskinagenten: «Mannen med symaskinen».
