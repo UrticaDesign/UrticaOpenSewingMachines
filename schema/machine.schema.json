@@ -2558,6 +2558,9 @@
                 "items": {
                   "type": "string"
                 }
+              },
+              "steg": {
+                "type": "boolean"
               }
             }
           }
@@ -2614,6 +2617,9 @@
               }
             }
           }
+        },
+        "erstatter_omtale": {
+          "type": "boolean"
         }
       }
     }

@@ -3,9 +3,9 @@ id: "bernina-532"
 merke: "Bernina"
 modell: "532"
 klasse: "532"
-aar_fra: null
+aar_fra: 1956
 aar_til: null
-dato_presisjon: "ukjent"
+dato_presisjon: "aar"
 stingtype: ["rettsom", "zigzag"]
 drivverk: ["integrert_motor"]
 betjening: ["knespak", "fotpedal"]
@@ -35,6 +35,17 @@ sources:
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Nål 705 med flat side bakover. Motoren er bygd inn bak, med knespak eller pedal. Transportøren kan senkes. 530 har pyntesting, 532 har zigzagsøm."
+  - nr: 5515
+    id: "bernina-blogg-530-2015"
+    tittel: "Oldtimer: Bernina 530 Record"
+    url: "https://blog.bernina.com/de/2015/06/oldtimer-bernina-530-record/"
+    ressurstype: "blogg"
+    status: "unchecked"
+    lenkestatus: "virker"
+    kontrollert_dato: ""
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Blogginnlegg om Bernina 530 Record med farger, tilbehør og vekt. En eier oppgir datoen 13. juni 1956 for sin Bernina 532-1."
 ---
 
 # Bernina 532
@@ -61,7 +72,7 @@ Den har zigzagsøm og knapphull, men ikke automatikk for pyntesting. (163)
 
 ## Opplysninger
 
-- **Produsert:** Årstallet er ikke bekreftet (163)
+- **Produsert:** I salg i 1956 (5515)
 - **Laget i:** Steckborn, Sveits (163)
 - **Sting:** Rettsøm, zigzagsøm og knapphull (163)
 - **Drivverk:** Innebygd motor bak (163)

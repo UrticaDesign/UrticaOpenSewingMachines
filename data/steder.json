@@ -338,7 +338,8 @@
         "jensen-needle-bobbin-strike",
         "wisconsin-singer-kort",
         "cooper-invention",
-        "chicago-tribune-symaskintyveri-1862"
+        "chicago-tribune-symaskintyveri-1862",
+        "wards-urr-260-manual"
       ]
     },
     {
@@ -430,7 +431,8 @@
         "watson-clydebank-1984",
         "hansard-singer-1930-juli-8",
         "kalavryta-singer-1913",
-        "ushmm-singer-15-pepeni"
+        "ushmm-singer-15-pepeni",
+        "maclean-justice-1911"
       ]
     },
     {
@@ -635,7 +637,8 @@
         "wikipedia-featherweight",
         "ingenium-singer-27-1906",
         "sciencemuseum-singer-20",
-        "newhaven-singer-deler-1905"
+        "newhaven-singer-deler-1905",
+        "gutenberg-genius-rewarded-1880"
       ]
     },
     {
@@ -1236,7 +1239,8 @@
         "hackney-rego-2023",
         "hansard-unigar-1934",
         "smg-cornely",
-        "ismacs-camden-chapman"
+        "ismacs-camden-chapman",
+        "cooper-invention"
       ]
     },
     {
@@ -1618,7 +1622,8 @@
         "sewalot-fransk",
         "ismacs-thimonnier-1881",
         "cnam-katalog-1942",
-        "geneawiki-bonnaz"
+        "geneawiki-bonnaz",
+        "journal-debats-1831"
       ]
     },
     {
@@ -2126,7 +2131,9 @@
         "filmarchiv-naehmaschinen-wien",
         "hobby24-rast-gasser-zz500",
         "austria-forum-naehmaschine",
-        "tirol-madersperger-2012"
+        "tirol-madersperger-2012",
+        "cooper-invention",
+        "tuwien-bitumen-lys-2021"
       ]
     },
     {
@@ -2439,7 +2446,8 @@
         "Virginia"
       ],
       "kilder": [
-        "wikipedia-gibbs"
+        "wikipedia-gibbs",
+        "cooper-invention"
       ]
     },
     {
@@ -3092,7 +3100,9 @@
       ],
       "kilder": [
         "ssi-utsunomiya",
-        "wikipedia-singer-nikko-ja"
+        "wikipedia-singer-nikko-ja",
+        "ebata-kahaku-2022",
+        "lrcrafts-singer-fabrikker"
       ]
     },
     {
@@ -4464,7 +4474,8 @@
         "Los Angeles"
       ],
       "kilder": [
-        "wikipedia-la-1933"
+        "wikipedia-la-1933",
+        "new-home-532-manual"
       ]
     },
     {
@@ -4592,7 +4603,8 @@
       "lat": 45.99,
       "lon": 4.72,
       "ord": [
-        "Villefranche-sur-Saône"
+        "Villefranche-sur-Saône",
+        "Villefranche"
       ],
       "kilder": [
         "sewalot-fransk",
@@ -6280,7 +6292,8 @@
       "lat": 50.11,
       "lon": 8.68,
       "ord": [
-        "Frankfurt am Main"
+        "Frankfurt am Main",
+        "Frankfurt"
       ],
       "kilder": [
         "fiddlebase-wertheim"
@@ -6600,7 +6613,8 @@
       "lat": 43.37,
       "lon": -8.4,
       "ord": [
-        "A Coruña"
+        "A Coruña",
+        "Coruña"
       ],
       "kilder": [
         "prada-rodriguez-2022"
@@ -7316,7 +7330,8 @@
       "lat": 22.57,
       "lon": 88.36,
       "ord": [
-        "Kolkata"
+        "Kolkata",
+        "Calcutta"
       ],
       "kilder": [
         "theprint-usha"
@@ -7342,7 +7357,8 @@
       "lat": 41.61,
       "lon": -73.12,
       "ord": [
-        "Watertown, Connecticut"
+        "Watertown, Connecticut",
+        "Watertown"
       ],
       "kilder": [
         "cooper-invention"
@@ -7394,7 +7410,8 @@
       "lat": 42.36,
       "lon": -71.06,
       "ord": [
-        "Boston, Massachusetts"
+        "Boston, Massachusetts",
+        "Boston"
       ],
       "kilder": [
         "cooper-invention"
@@ -7446,7 +7463,8 @@
       "lat": 41.76,
       "lon": -72.68,
       "ord": [
-        "Hartford, Connecticut"
+        "Hartford, Connecticut",
+        "Hartford"
       ],
       "kilder": [
         "cooper-invention"
@@ -7628,7 +7646,8 @@
       "lat": 43.04,
       "lon": -87.91,
       "ord": [
-        "Milwaukee, Wisconsin"
+        "Milwaukee, Wisconsin",
+        "Milwaukee"
       ],
       "kilder": [
         "cooper-invention"
@@ -7654,7 +7673,8 @@
       "lat": 39.95,
       "lon": -75.17,
       "ord": [
-        "Philadelphia, Pennsylvania"
+        "Philadelphia, Pennsylvania",
+        "Philadelphia"
       ],
       "kilder": [
         "cooper-invention"
@@ -7706,7 +7726,8 @@
       "lat": 38.63,
       "lon": -90.2,
       "ord": [
-        "St. Louis, Missouri"
+        "St. Louis, Missouri",
+        "St. Louis"
       ],
       "kilder": [
         "cooper-invention"
@@ -8285,7 +8306,8 @@
       "lat": 31.5,
       "lon": 34.47,
       "ord": [
-        "Gaza"
+        "Gaza",
+        "Gazastripen"
       ],
       "kilder": [
         "laststory-gaza-2023",
@@ -9061,6 +9083,3392 @@
       "kilder": [
         "jirasatitporn-thai-2018",
         "rmutk-symaskinmuseum-2017"
+      ]
+    },
+    {
+      "id": "waco",
+      "type": "by",
+      "navn": {
+        "no": "Waco",
+        "da": "Waco",
+        "sv": "Waco",
+        "en": "Waco",
+        "de": "Waco"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 31.55,
+      "lon": -97.15,
+      "ord": [
+        "Waco"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "washington",
+      "type": "by",
+      "navn": {
+        "no": "Washington",
+        "da": "Washington",
+        "sv": "Washington",
+        "en": "Washington",
+        "de": "Washington"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 38.9,
+      "lon": -77.04,
+      "ord": [
+        "Washington"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "new-haven",
+      "type": "by",
+      "navn": {
+        "no": "New Haven",
+        "da": "New Haven",
+        "sv": "New Haven",
+        "en": "New Haven",
+        "de": "New Haven"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 41.31,
+      "lon": -72.92,
+      "ord": [
+        "New Haven"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "alabama",
+      "type": "region",
+      "navn": {
+        "no": "Alabama",
+        "da": "Alabama",
+        "sv": "Alabama",
+        "en": "Alabama",
+        "de": "Alabama"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 32.8,
+      "lon": -86.8,
+      "ord": [
+        "Alabama"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "ohio",
+      "type": "region",
+      "navn": {
+        "no": "Ohio",
+        "da": "Ohio",
+        "sv": "Ohio",
+        "en": "Ohio",
+        "de": "Ohio"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 40.4,
+      "lon": -82.8,
+      "ord": [
+        "Ohio"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "florida",
+      "type": "region",
+      "navn": {
+        "no": "Florida",
+        "da": "Florida",
+        "sv": "Florida",
+        "en": "Florida",
+        "de": "Florida"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 28.1,
+      "lon": -81.6,
+      "ord": [
+        "Florida"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "north-carolina",
+      "type": "region",
+      "navn": {
+        "no": "North Carolina",
+        "da": "North Carolina",
+        "sv": "North Carolina",
+        "en": "North Carolina",
+        "de": "North Carolina"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 35.5,
+      "lon": -79.4,
+      "ord": [
+        "North Carolina"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "sor-carolina",
+      "type": "region",
+      "navn": {
+        "no": "Sør-Carolina",
+        "da": "South Carolina",
+        "sv": "South Carolina",
+        "en": "South Carolina",
+        "de": "South Carolina"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 33.9,
+      "lon": -80.9,
+      "ord": [
+        "Sør-Carolina",
+        "South Carolina"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "atlanta",
+      "type": "by",
+      "navn": {
+        "no": "Atlanta",
+        "da": "Atlanta",
+        "sv": "Atlanta",
+        "en": "Atlanta",
+        "de": "Atlanta"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 33.75,
+      "lon": -84.39,
+      "ord": [
+        "Atlanta"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "pennsylvania",
+      "type": "region",
+      "navn": {
+        "no": "Pennsylvania",
+        "da": "Pennsylvania",
+        "sv": "Pennsylvania",
+        "en": "Pennsylvania",
+        "de": "Pennsylvania"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 40.9,
+      "lon": -77.8,
+      "ord": [
+        "Pennsylvania"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "louisiana",
+      "type": "region",
+      "navn": {
+        "no": "Louisiana",
+        "da": "Louisiana",
+        "sv": "Louisiana",
+        "en": "Louisiana",
+        "de": "Louisiana"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 31.0,
+      "lon": -92.0,
+      "ord": [
+        "Louisiana"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "arkansas",
+      "type": "region",
+      "navn": {
+        "no": "Arkansas",
+        "da": "Arkansas",
+        "sv": "Arkansas",
+        "en": "Arkansas",
+        "de": "Arkansas"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 34.8,
+      "lon": -92.4,
+      "ord": [
+        "Arkansas"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "trumann",
+      "type": "by",
+      "navn": {
+        "no": "Trumann",
+        "da": "Trumann",
+        "sv": "Trumann",
+        "en": "Trumann",
+        "de": "Trumann"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 35.67,
+      "lon": -90.51,
+      "ord": [
+        "Trumann"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "illinois",
+      "type": "region",
+      "navn": {
+        "no": "Illinois",
+        "da": "Illinois",
+        "sv": "Illinois",
+        "en": "Illinois",
+        "de": "Illinois"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 40.0,
+      "lon": -89.2,
+      "ord": [
+        "Illinois"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "albany",
+      "type": "by",
+      "navn": {
+        "no": "Albany",
+        "da": "Albany",
+        "sv": "Albany",
+        "en": "Albany",
+        "de": "Albany"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.65,
+      "lon": -73.75,
+      "ord": [
+        "Albany"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "nampa",
+      "type": "by",
+      "navn": {
+        "no": "Nampa",
+        "da": "Nampa",
+        "sv": "Nampa",
+        "en": "Nampa",
+        "de": "Nampa"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 43.54,
+      "lon": -116.56,
+      "ord": [
+        "Nampa"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "iowa",
+      "type": "region",
+      "navn": {
+        "no": "Iowa",
+        "da": "Iowa",
+        "sv": "Iowa",
+        "en": "Iowa",
+        "de": "Iowa"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.0,
+      "lon": -93.5,
+      "ord": [
+        "Iowa"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "newburyport",
+      "type": "by",
+      "navn": {
+        "no": "Newburyport",
+        "da": "Newburyport",
+        "sv": "Newburyport",
+        "en": "Newburyport",
+        "de": "Newburyport"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.81,
+      "lon": -70.88,
+      "ord": [
+        "Newburyport"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "kentucky",
+      "type": "region",
+      "navn": {
+        "no": "Kentucky",
+        "da": "Kentucky",
+        "sv": "Kentucky",
+        "en": "Kentucky",
+        "de": "Kentucky"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 37.5,
+      "lon": -85.3,
+      "ord": [
+        "Kentucky"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "indianapolis",
+      "type": "by",
+      "navn": {
+        "no": "Indianapolis",
+        "da": "Indianapolis",
+        "sv": "Indianapolis",
+        "en": "Indianapolis",
+        "de": "Indianapolis"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 39.77,
+      "lon": -86.16,
+      "ord": [
+        "Indianapolis"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "texas",
+      "type": "region",
+      "navn": {
+        "no": "Texas",
+        "da": "Texas",
+        "sv": "Texas",
+        "en": "Texas",
+        "de": "Texas"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 31.4,
+      "lon": -99.0,
+      "ord": [
+        "Texas"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "new-jersey",
+      "type": "region",
+      "navn": {
+        "no": "New Jersey",
+        "da": "New Jersey",
+        "sv": "New Jersey",
+        "en": "New Jersey",
+        "de": "New Jersey"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 40.2,
+      "lon": -74.6,
+      "ord": [
+        "New Jersey"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "maine",
+      "type": "region",
+      "navn": {
+        "no": "Maine",
+        "da": "Maine",
+        "sv": "Maine",
+        "en": "Maine",
+        "de": "Maine"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 45.3,
+      "lon": -69.2,
+      "ord": [
+        "Maine"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "cambridge-usa",
+      "type": "by",
+      "navn": {
+        "no": "Cambridge (Massachusetts)",
+        "da": "Cambridge (Massachusetts)",
+        "sv": "Cambridge (Massachusetts)",
+        "en": "Cambridge (Massachusetts)",
+        "de": "Cambridge (Massachusetts)"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.37,
+      "lon": -71.11,
+      "ord": [
+        "Cambridge"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "newark",
+      "type": "by",
+      "navn": {
+        "no": "Newark",
+        "da": "Newark",
+        "sv": "Newark",
+        "en": "Newark",
+        "de": "Newark"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 40.74,
+      "lon": -74.17,
+      "ord": [
+        "Newark"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "brooklyn",
+      "type": "by",
+      "navn": {
+        "no": "Brooklyn",
+        "da": "Brooklyn",
+        "sv": "Brooklyn",
+        "en": "Brooklyn",
+        "de": "Brooklyn"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 40.65,
+      "lon": -73.95,
+      "ord": [
+        "Brooklyn"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "williamsburgh",
+      "type": "by",
+      "navn": {
+        "no": "Williamsburg",
+        "da": "Williamsburg",
+        "sv": "Williamsburg",
+        "en": "Williamsburg",
+        "de": "Williamsburg"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 40.71,
+      "lon": -73.95,
+      "ord": [
+        "Williamsburgh",
+        "Williamsburg"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "rhode-island",
+      "type": "region",
+      "navn": {
+        "no": "Rhode Island",
+        "da": "Rhode Island",
+        "sv": "Rhode Island",
+        "en": "Rhode Island",
+        "de": "Rhode Island"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 41.6,
+      "lon": -71.5,
+      "ord": [
+        "Rhode Island"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "lowell",
+      "type": "by",
+      "navn": {
+        "no": "Lowell",
+        "da": "Lowell",
+        "sv": "Lowell",
+        "en": "Lowell",
+        "de": "Lowell"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.63,
+      "lon": -71.32,
+      "ord": [
+        "Lowell"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "spencer",
+      "type": "by",
+      "navn": {
+        "no": "Spencer",
+        "da": "Spencer",
+        "sv": "Spencer",
+        "en": "Spencer",
+        "de": "Spencer"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.24,
+      "lon": -71.99,
+      "ord": [
+        "Spencer"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "portland-maine",
+      "type": "by",
+      "navn": {
+        "no": "Portland",
+        "da": "Portland",
+        "sv": "Portland",
+        "en": "Portland",
+        "de": "Portland"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 43.66,
+      "lon": -70.26,
+      "ord": [
+        "Portland"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "pittstown",
+      "type": "by",
+      "navn": {
+        "no": "Pittstown",
+        "da": "Pittstown",
+        "sv": "Pittstown",
+        "en": "Pittstown",
+        "de": "Pittstown"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.87,
+      "lon": -73.52,
+      "ord": [
+        "Pittstown"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "fredericksburg",
+      "type": "by",
+      "navn": {
+        "no": "Fredericksburg (Ohio)",
+        "da": "Fredericksburg (Ohio)",
+        "sv": "Fredericksburg (Ohio)",
+        "en": "Fredericksburg (Ohio)",
+        "de": "Fredericksburg (Ohio)"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 40.68,
+      "lon": -81.87,
+      "ord": [
+        "Fredericksburg"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "st-augustine",
+      "type": "by",
+      "navn": {
+        "no": "St. Augustine",
+        "da": "St. Augustine",
+        "sv": "St. Augustine",
+        "en": "St. Augustine",
+        "de": "St. Augustine"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 29.9,
+      "lon": -81.31,
+      "ord": [
+        "St. Augustine"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "kent",
+      "type": "region",
+      "navn": {
+        "no": "Kent",
+        "da": "Kent",
+        "sv": "Kent",
+        "en": "Kent",
+        "de": "Kent"
+      },
+      "land": {
+        "no": "England",
+        "da": "England",
+        "sv": "England",
+        "en": "England",
+        "de": "England"
+      },
+      "lat": 51.2,
+      "lon": 0.7,
+      "ord": [
+        "Kent"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "camden-town",
+      "type": "by",
+      "navn": {
+        "no": "Camden Town",
+        "da": "Camden Town",
+        "sv": "Camden Town",
+        "en": "Camden Town",
+        "de": "Camden Town"
+      },
+      "land": {
+        "no": "England",
+        "da": "England",
+        "sv": "England",
+        "en": "England",
+        "de": "England"
+      },
+      "lat": 51.54,
+      "lon": -0.14,
+      "ord": [
+        "Camden Town"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "gloucester",
+      "type": "by",
+      "navn": {
+        "no": "Gloucester",
+        "da": "Gloucester",
+        "sv": "Gloucester",
+        "en": "Gloucester",
+        "de": "Gloucester"
+      },
+      "land": {
+        "no": "England",
+        "da": "England",
+        "sv": "England",
+        "en": "England",
+        "de": "England"
+      },
+      "lat": 51.86,
+      "lon": -2.24,
+      "ord": [
+        "Gloucester"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "shoreditch",
+      "type": "by",
+      "navn": {
+        "no": "Shoreditch",
+        "da": "Shoreditch",
+        "sv": "Shoreditch",
+        "en": "Shoreditch",
+        "de": "Shoreditch"
+      },
+      "land": {
+        "no": "England",
+        "da": "England",
+        "sv": "England",
+        "en": "England",
+        "de": "England"
+      },
+      "lat": 51.53,
+      "lon": -0.08,
+      "ord": [
+        "Shoreditch"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "edmonton-london",
+      "type": "by",
+      "navn": {
+        "no": "Edmonton (London)",
+        "da": "Edmonton (London)",
+        "sv": "Edmonton (London)",
+        "en": "Edmonton (London)",
+        "de": "Edmonton (London)"
+      },
+      "land": {
+        "no": "England",
+        "da": "England",
+        "sv": "England",
+        "en": "England",
+        "de": "England"
+      },
+      "lat": 51.62,
+      "lon": -0.06,
+      "ord": [
+        "Edmonton"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "liverpool",
+      "type": "by",
+      "navn": {
+        "no": "Liverpool",
+        "da": "Liverpool",
+        "sv": "Liverpool",
+        "en": "Liverpool",
+        "de": "Liverpool"
+      },
+      "land": {
+        "no": "England",
+        "da": "England",
+        "sv": "England",
+        "en": "England",
+        "de": "England"
+      },
+      "lat": 53.41,
+      "lon": -2.98,
+      "ord": [
+        "Liverpool"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "paignton",
+      "type": "by",
+      "navn": {
+        "no": "Paignton",
+        "da": "Paignton",
+        "sv": "Paignton",
+        "en": "Paignton",
+        "de": "Paignton"
+      },
+      "land": {
+        "no": "England",
+        "da": "England",
+        "sv": "England",
+        "en": "England",
+        "de": "England"
+      },
+      "lat": 50.44,
+      "lon": -3.56,
+      "ord": [
+        "Paignton"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "whitstable",
+      "type": "by",
+      "navn": {
+        "no": "Whitstable",
+        "da": "Whitstable",
+        "sv": "Whitstable",
+        "en": "Whitstable",
+        "de": "Whitstable"
+      },
+      "land": {
+        "no": "England",
+        "da": "England",
+        "sv": "England",
+        "en": "England",
+        "de": "England"
+      },
+      "lat": 51.36,
+      "lon": 1.03,
+      "ord": [
+        "Whitstable"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "oya-man",
+      "type": "region",
+      "navn": {
+        "no": "Øya Man",
+        "da": "Isle of Man",
+        "sv": "Isle of Man",
+        "en": "Isle of Man",
+        "de": "Isle of Man"
+      },
+      "land": {
+        "no": "Irskesjøen",
+        "da": "Det Irske Hav",
+        "sv": "Irländska sjön",
+        "en": "Irish Sea",
+        "de": "Irische See"
+      },
+      "lat": 54.23,
+      "lon": -4.55,
+      "ord": [
+        "Øya Man",
+        "på Man",
+        "På Man"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "balloch",
+      "type": "by",
+      "navn": {
+        "no": "Balloch",
+        "da": "Balloch",
+        "sv": "Balloch",
+        "en": "Balloch",
+        "de": "Balloch"
+      },
+      "land": {
+        "no": "Skottland",
+        "da": "Skotland",
+        "sv": "Skottland",
+        "en": "Scotland",
+        "de": "Schottland"
+      },
+      "lat": 56.0,
+      "lon": -4.58,
+      "ord": [
+        "Balloch"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "dunbartonshire",
+      "type": "region",
+      "navn": {
+        "no": "Dunbartonshire",
+        "da": "Dunbartonshire",
+        "sv": "Dunbartonshire",
+        "en": "Dunbartonshire",
+        "de": "Dunbartonshire"
+      },
+      "land": {
+        "no": "Skottland",
+        "da": "Skotland",
+        "sv": "Skottland",
+        "en": "Scotland",
+        "de": "Schottland"
+      },
+      "lat": 56.0,
+      "lon": -4.5,
+      "ord": [
+        "Dunbartonshire"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "belfast",
+      "type": "by",
+      "navn": {
+        "no": "Belfast",
+        "da": "Belfast",
+        "sv": "Belfast",
+        "en": "Belfast",
+        "de": "Belfast"
+      },
+      "land": {
+        "no": "Nord-Irland",
+        "da": "Nordirland",
+        "sv": "Nordirland",
+        "en": "Northern Ireland",
+        "de": "Nordirland"
+      },
+      "lat": 54.6,
+      "lon": -5.93,
+      "ord": [
+        "Belfast"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "wriezen",
+      "type": "by",
+      "navn": {
+        "no": "Wriezen",
+        "da": "Wriezen",
+        "sv": "Wriezen",
+        "en": "Wriezen",
+        "de": "Wriezen"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 52.72,
+      "lon": 14.13,
+      "ord": [
+        "Wriezen"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "mayen",
+      "type": "by",
+      "navn": {
+        "no": "Mayen",
+        "da": "Mayen",
+        "sv": "Mayen",
+        "en": "Mayen",
+        "de": "Mayen"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 50.33,
+      "lon": 7.22,
+      "ord": [
+        "Mayen"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "mittenwald",
+      "type": "by",
+      "navn": {
+        "no": "Mittenwald",
+        "da": "Mittenwald",
+        "sv": "Mittenwald",
+        "en": "Mittenwald",
+        "de": "Mittenwald"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 47.44,
+      "lon": 11.26,
+      "ord": [
+        "Mittenwald"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "heidelberg",
+      "type": "by",
+      "navn": {
+        "no": "Heidelberg",
+        "da": "Heidelberg",
+        "sv": "Heidelberg",
+        "en": "Heidelberg",
+        "de": "Heidelberg"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 49.4,
+      "lon": 8.69,
+      "ord": [
+        "Heidelberg"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "laufersweiler",
+      "type": "by",
+      "navn": {
+        "no": "Laufersweiler",
+        "da": "Laufersweiler",
+        "sv": "Laufersweiler",
+        "en": "Laufersweiler",
+        "de": "Laufersweiler"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 49.89,
+      "lon": 7.3,
+      "ord": [
+        "Laufersweiler"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "kastellaun",
+      "type": "by",
+      "navn": {
+        "no": "Kastellaun",
+        "da": "Kastellaun",
+        "sv": "Kastellaun",
+        "en": "Kastellaun",
+        "de": "Kastellaun"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 50.07,
+      "lon": 7.44,
+      "ord": [
+        "Kastellaun"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "mannheim",
+      "type": "by",
+      "navn": {
+        "no": "Mannheim",
+        "da": "Mannheim",
+        "sv": "Mannheim",
+        "en": "Mannheim",
+        "de": "Mannheim"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 49.49,
+      "lon": 8.47,
+      "ord": [
+        "Mannheim"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "ludwigshafen",
+      "type": "by",
+      "navn": {
+        "no": "Ludwigshafen",
+        "da": "Ludwigshafen",
+        "sv": "Ludwigshafen",
+        "en": "Ludwigshafen",
+        "de": "Ludwigshafen"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 49.48,
+      "lon": 8.44,
+      "ord": [
+        "Ludwigshafen"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "ludwigsburg",
+      "type": "by",
+      "navn": {
+        "no": "Ludwigsburg",
+        "da": "Ludwigsburg",
+        "sv": "Ludwigsburg",
+        "en": "Ludwigsburg",
+        "de": "Ludwigsburg"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 48.9,
+      "lon": 9.19,
+      "ord": [
+        "Ludwigsburg"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "speyer",
+      "type": "by",
+      "navn": {
+        "no": "Speyer",
+        "da": "Speyer",
+        "sv": "Speyer",
+        "en": "Speyer",
+        "de": "Speyer"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 49.32,
+      "lon": 8.43,
+      "ord": [
+        "Speyer"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "pfalz",
+      "type": "region",
+      "navn": {
+        "no": "Pfalz",
+        "da": "Pfalz",
+        "sv": "Pfalz",
+        "en": "Palatinate",
+        "de": "Pfalz"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 49.4,
+      "lon": 7.9,
+      "ord": [
+        "Pfalz"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "bayern",
+      "type": "region",
+      "navn": {
+        "no": "Bayern",
+        "da": "Bayern",
+        "sv": "Bayern",
+        "en": "Bavaria",
+        "de": "Bayern"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 48.9,
+      "lon": 11.5,
+      "ord": [
+        "Bayern"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "baden",
+      "type": "region",
+      "navn": {
+        "no": "Baden",
+        "da": "Baden",
+        "sv": "Baden",
+        "en": "Baden",
+        "de": "Baden"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 48.5,
+      "lon": 8.3,
+      "ord": [
+        "Baden"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "thueringen",
+      "type": "region",
+      "navn": {
+        "no": "Thüringen",
+        "da": "Thüringen",
+        "sv": "Thüringen",
+        "en": "Thuringia",
+        "de": "Thüringen"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 50.9,
+      "lon": 11.0,
+      "ord": [
+        "Thüringen"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "rheinland",
+      "type": "region",
+      "navn": {
+        "no": "Rheinland",
+        "da": "Rhinlandet",
+        "sv": "Rhenlandet",
+        "en": "Rhineland",
+        "de": "Rheinland"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 50.6,
+      "lon": 7.0,
+      "ord": [
+        "Rheinland"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "floridsdorf",
+      "type": "by",
+      "navn": {
+        "no": "Floridsdorf",
+        "da": "Floridsdorf",
+        "sv": "Floridsdorf",
+        "en": "Floridsdorf",
+        "de": "Floridsdorf"
+      },
+      "land": {
+        "no": "Østerrike",
+        "da": "Østrig",
+        "sv": "Österrike",
+        "en": "Austria",
+        "de": "Österreich"
+      },
+      "lat": 48.26,
+      "lon": 16.4,
+      "ord": [
+        "Floridsdorf"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "zuerich",
+      "type": "by",
+      "navn": {
+        "no": "Zürich",
+        "da": "Zürich",
+        "sv": "Zürich",
+        "en": "Zurich",
+        "de": "Zürich"
+      },
+      "land": {
+        "no": "Sveits",
+        "da": "Schweiz",
+        "sv": "Schweiz",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "lat": 47.37,
+      "lon": 8.54,
+      "ord": [
+        "Zürich"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "bern",
+      "type": "by",
+      "navn": {
+        "no": "Bern",
+        "da": "Bern",
+        "sv": "Bern",
+        "en": "Bern",
+        "de": "Bern"
+      },
+      "land": {
+        "no": "Sveits",
+        "da": "Schweiz",
+        "sv": "Schweiz",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "lat": 46.95,
+      "lon": 7.45,
+      "ord": [
+        "Bern"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "charmilles",
+      "type": "by",
+      "navn": {
+        "no": "Charmilles",
+        "da": "Charmilles",
+        "sv": "Charmilles",
+        "en": "Charmilles",
+        "de": "Charmilles"
+      },
+      "land": {
+        "no": "Sveits",
+        "da": "Schweiz",
+        "sv": "Schweiz",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "lat": 46.21,
+      "lon": 6.12,
+      "ord": [
+        "Charmilles"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "panissieres",
+      "type": "by",
+      "navn": {
+        "no": "Panissières",
+        "da": "Panissières",
+        "sv": "Panissières",
+        "en": "Panissières",
+        "de": "Panissières"
+      },
+      "land": {
+        "no": "Frankrike",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "en": "France",
+        "de": "Frankreich"
+      },
+      "lat": 45.79,
+      "lon": 4.34,
+      "ord": [
+        "Panissières"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "l-arbresle",
+      "type": "by",
+      "navn": {
+        "no": "L’Arbresle",
+        "da": "L’Arbresle",
+        "sv": "L’Arbresle",
+        "en": "L’Arbresle",
+        "de": "L’Arbresle"
+      },
+      "land": {
+        "no": "Frankrike",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "en": "France",
+        "de": "Frankreich"
+      },
+      "lat": 45.84,
+      "lon": 4.62,
+      "ord": [
+        "L’Arbresle",
+        "L'Arbresle"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "monaco",
+      "type": "by",
+      "navn": {
+        "no": "Monaco",
+        "da": "Monaco",
+        "sv": "Monaco",
+        "en": "Monaco",
+        "de": "Monaco"
+      },
+      "land": null,
+      "lat": 43.73,
+      "lon": 7.42,
+      "ord": [
+        "Monaco"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "ivrea",
+      "type": "by",
+      "navn": {
+        "no": "Ivrea",
+        "da": "Ivrea",
+        "sv": "Ivrea",
+        "en": "Ivrea",
+        "de": "Ivrea"
+      },
+      "land": {
+        "no": "Italia",
+        "da": "Italien",
+        "sv": "Italien",
+        "en": "Italy",
+        "de": "Italien"
+      },
+      "lat": 45.47,
+      "lon": 7.88,
+      "ord": [
+        "Ivrea"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "catalonia",
+      "type": "region",
+      "navn": {
+        "no": "Catalonia",
+        "da": "Catalonien",
+        "sv": "Katalonien",
+        "en": "Catalonia",
+        "de": "Katalonien"
+      },
+      "land": {
+        "no": "Spania",
+        "da": "Spanien",
+        "sv": "Spanien",
+        "en": "Spain",
+        "de": "Spanien"
+      },
+      "lat": 41.8,
+      "lon": 1.6,
+      "ord": [
+        "Catalonia"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "galicia",
+      "type": "region",
+      "navn": {
+        "no": "Galicia",
+        "da": "Galicien",
+        "sv": "Galicien",
+        "en": "Galicia",
+        "de": "Galicien"
+      },
+      "land": {
+        "no": "Spania",
+        "da": "Spanien",
+        "sv": "Spanien",
+        "en": "Spain",
+        "de": "Spanien"
+      },
+      "lat": 42.8,
+      "lon": -8.0,
+      "ord": [
+        "Galicia"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "finspaang",
+      "type": "by",
+      "navn": {
+        "no": "Finspång",
+        "da": "Finspång",
+        "sv": "Finspång",
+        "en": "Finspång",
+        "de": "Finspång"
+      },
+      "land": {
+        "no": "Sverige",
+        "da": "Sverige",
+        "sv": "Sverige",
+        "en": "Sweden",
+        "de": "Schweden"
+      },
+      "lat": 58.71,
+      "lon": 15.77,
+      "ord": [
+        "Finspång"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "sandviken",
+      "type": "by",
+      "navn": {
+        "no": "Sandviken",
+        "da": "Sandviken",
+        "sv": "Sandviken",
+        "en": "Sandviken",
+        "de": "Sandviken"
+      },
+      "land": {
+        "no": "Sverige",
+        "da": "Sverige",
+        "sv": "Sverige",
+        "en": "Sweden",
+        "de": "Schweden"
+      },
+      "lat": 60.62,
+      "lon": 16.78,
+      "ord": [
+        "Sandviken"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "tonsberg",
+      "type": "by",
+      "navn": {
+        "no": "Tønsberg",
+        "da": "Tønsberg",
+        "sv": "Tønsberg",
+        "en": "Tønsberg",
+        "de": "Tønsberg"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 59.27,
+      "lon": 10.41,
+      "ord": [
+        "Tønsberg"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "arendal",
+      "type": "by",
+      "navn": {
+        "no": "Arendal",
+        "da": "Arendal",
+        "sv": "Arendal",
+        "en": "Arendal",
+        "de": "Arendal"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 58.46,
+      "lon": 8.77,
+      "ord": [
+        "Arendal"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "kristiansand",
+      "type": "by",
+      "navn": {
+        "no": "Kristiansand",
+        "da": "Kristiansand",
+        "sv": "Kristiansand",
+        "en": "Kristiansand",
+        "de": "Kristiansand"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 58.15,
+      "lon": 8.0,
+      "ord": [
+        "Kristiansand"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "sor-aurdal",
+      "type": "by",
+      "navn": {
+        "no": "Sør-Aurdal",
+        "da": "Sør-Aurdal",
+        "sv": "Sør-Aurdal",
+        "en": "Sør-Aurdal",
+        "de": "Sør-Aurdal"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 60.68,
+      "lon": 9.65,
+      "ord": [
+        "Sør-Aurdal"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "trondelag",
+      "type": "region",
+      "navn": {
+        "no": "Trøndelag",
+        "da": "Trøndelag",
+        "sv": "Trøndelag",
+        "en": "Trøndelag",
+        "de": "Trøndelag"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 63.8,
+      "lon": 11.0,
+      "ord": [
+        "Trøndelag"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "trondheim",
+      "type": "by",
+      "navn": {
+        "no": "Trondheim",
+        "da": "Trondheim",
+        "sv": "Trondheim",
+        "en": "Trondheim",
+        "de": "Trondheim"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 63.43,
+      "lon": 10.4,
+      "ord": [
+        "Trondheim"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "bakklandet",
+      "type": "by",
+      "navn": {
+        "no": "Bakklandet",
+        "da": "Bakklandet",
+        "sv": "Bakklandet",
+        "en": "Bakklandet",
+        "de": "Bakklandet"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 63.429,
+      "lon": 10.405,
+      "ord": [
+        "Bakklandet"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "helgeland",
+      "type": "region",
+      "navn": {
+        "no": "Helgeland",
+        "da": "Helgeland",
+        "sv": "Helgeland",
+        "en": "Helgeland",
+        "de": "Helgeland"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 66.0,
+      "lon": 13.0,
+      "ord": [
+        "Helgeland"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "tjotta",
+      "type": "by",
+      "navn": {
+        "no": "Tjøtta",
+        "da": "Tjøtta",
+        "sv": "Tjøtta",
+        "en": "Tjøtta",
+        "de": "Tjøtta"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 65.82,
+      "lon": 12.43,
+      "ord": [
+        "Tjøtta"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "nordland",
+      "type": "region",
+      "navn": {
+        "no": "Nordland",
+        "da": "Nordland",
+        "sv": "Nordland",
+        "en": "Nordland",
+        "de": "Nordland"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 67.0,
+      "lon": 14.6,
+      "ord": [
+        "Nordland"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "sorfold",
+      "type": "by",
+      "navn": {
+        "no": "Sørfold",
+        "da": "Sørfold",
+        "sv": "Sørfold",
+        "en": "Sørfold",
+        "de": "Sørfold"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 67.45,
+      "lon": 15.45,
+      "ord": [
+        "Sørfold"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "rogaland",
+      "type": "region",
+      "navn": {
+        "no": "Rogaland",
+        "da": "Rogaland",
+        "sv": "Rogaland",
+        "en": "Rogaland",
+        "de": "Rogaland"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 59.0,
+      "lon": 6.2,
+      "ord": [
+        "Rogaland"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "romerike",
+      "type": "region",
+      "navn": {
+        "no": "Romerike",
+        "da": "Romerike",
+        "sv": "Romerike",
+        "en": "Romerike",
+        "de": "Romerike"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 60.0,
+      "lon": 11.2,
+      "ord": [
+        "Romerike"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "randers",
+      "type": "by",
+      "navn": {
+        "no": "Randers",
+        "da": "Randers",
+        "sv": "Randers",
+        "en": "Randers",
+        "de": "Randers"
+      },
+      "land": {
+        "no": "Danmark",
+        "da": "Danmark",
+        "sv": "Danmark",
+        "en": "Denmark",
+        "de": "Dänemark"
+      },
+      "lat": 56.46,
+      "lon": 10.04,
+      "ord": [
+        "Randers"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "grenaa",
+      "type": "by",
+      "navn": {
+        "no": "Grenaa",
+        "da": "Grenaa",
+        "sv": "Grenaa",
+        "en": "Grenaa",
+        "de": "Grenaa"
+      },
+      "land": {
+        "no": "Danmark",
+        "da": "Danmark",
+        "sv": "Danmark",
+        "en": "Denmark",
+        "de": "Dänemark"
+      },
+      "lat": 56.41,
+      "lon": 10.88,
+      "ord": [
+        "Grenaa"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "aalborg",
+      "type": "by",
+      "navn": {
+        "no": "Aalborg",
+        "da": "Aalborg",
+        "sv": "Ålborg",
+        "en": "Aalborg",
+        "de": "Aalborg"
+      },
+      "land": {
+        "no": "Danmark",
+        "da": "Danmark",
+        "sv": "Danmark",
+        "en": "Denmark",
+        "de": "Dänemark"
+      },
+      "lat": 57.05,
+      "lon": 9.92,
+      "ord": [
+        "Aalborg",
+        "Ålborg"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "ebeltoft",
+      "type": "by",
+      "navn": {
+        "no": "Ebeltoft",
+        "da": "Ebeltoft",
+        "sv": "Ebeltoft",
+        "en": "Ebeltoft",
+        "de": "Ebeltoft"
+      },
+      "land": {
+        "no": "Danmark",
+        "da": "Danmark",
+        "sv": "Danmark",
+        "en": "Denmark",
+        "de": "Dänemark"
+      },
+      "lat": 56.19,
+      "lon": 10.68,
+      "ord": [
+        "Ebeltoft"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "ostjylland",
+      "type": "region",
+      "navn": {
+        "no": "Østjylland",
+        "da": "Østjylland",
+        "sv": "Östra Jylland",
+        "en": "East Jutland",
+        "de": "Ostjütland"
+      },
+      "land": {
+        "no": "Danmark",
+        "da": "Danmark",
+        "sv": "Danmark",
+        "en": "Denmark",
+        "de": "Dänemark"
+      },
+      "lat": 56.2,
+      "lon": 10.0,
+      "ord": [
+        "Østjylland"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "hanko",
+      "type": "by",
+      "navn": {
+        "no": "Hanko",
+        "da": "Hanko",
+        "sv": "Hanko",
+        "en": "Hanko",
+        "de": "Hanko"
+      },
+      "land": {
+        "no": "Finland",
+        "da": "Finland",
+        "sv": "Finland",
+        "en": "Finland",
+        "de": "Finnland"
+      },
+      "lat": 59.82,
+      "lon": 22.97,
+      "ord": [
+        "Hanko"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "parikkala",
+      "type": "by",
+      "navn": {
+        "no": "Parikkala",
+        "da": "Parikkala",
+        "sv": "Parikkala",
+        "en": "Parikkala",
+        "de": "Parikkala"
+      },
+      "land": {
+        "no": "Finland",
+        "da": "Finland",
+        "sv": "Finland",
+        "en": "Finland",
+        "de": "Finnland"
+      },
+      "lat": 61.55,
+      "lon": 29.5,
+      "ord": [
+        "Parikkala"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "koganei",
+      "type": "by",
+      "navn": {
+        "no": "Koganei",
+        "da": "Koganei",
+        "sv": "Koganei",
+        "en": "Koganei",
+        "de": "Koganei"
+      },
+      "land": {
+        "no": "Japan",
+        "da": "Japan",
+        "sv": "Japan",
+        "en": "Japan",
+        "de": "Japan"
+      },
+      "lat": 35.7,
+      "lon": 139.5,
+      "ord": [
+        "Koganei"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "sakai",
+      "type": "by",
+      "navn": {
+        "no": "Sakai",
+        "da": "Sakai",
+        "sv": "Sakai",
+        "en": "Sakai",
+        "de": "Sakai"
+      },
+      "land": {
+        "no": "Japan",
+        "da": "Japan",
+        "sv": "Japan",
+        "en": "Japan",
+        "de": "Japan"
+      },
+      "lat": 34.57,
+      "lon": 135.48,
+      "ord": [
+        "Sakai"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "kobe",
+      "type": "by",
+      "navn": {
+        "no": "Kobe",
+        "da": "Kobe",
+        "sv": "Kobe",
+        "en": "Kobe",
+        "de": "Kobe"
+      },
+      "land": {
+        "no": "Japan",
+        "da": "Japan",
+        "sv": "Japan",
+        "en": "Japan",
+        "de": "Japan"
+      },
+      "lat": 34.69,
+      "lon": 135.2,
+      "ord": [
+        "Kobe"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "hokkaido",
+      "type": "region",
+      "navn": {
+        "no": "Hokkaido",
+        "da": "Hokkaido",
+        "sv": "Hokkaido",
+        "en": "Hokkaido",
+        "de": "Hokkaido"
+      },
+      "land": {
+        "no": "Japan",
+        "da": "Japan",
+        "sv": "Japan",
+        "en": "Japan",
+        "de": "Japan"
+      },
+      "lat": 43.3,
+      "lon": 142.8,
+      "ord": [
+        "Hokkaido"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "sibir",
+      "type": "region",
+      "navn": {
+        "no": "Sibir",
+        "da": "Sibirien",
+        "sv": "Sibirien",
+        "en": "Siberia",
+        "de": "Sibirien"
+      },
+      "land": {
+        "no": "Russland",
+        "da": "Rusland",
+        "sv": "Ryssland",
+        "en": "Russia",
+        "de": "Russland"
+      },
+      "lat": 60.0,
+      "lon": 100.0,
+      "ord": [
+        "Sibir"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "shargorod",
+      "type": "by",
+      "navn": {
+        "no": "Sjarhorod",
+        "da": "Sharhorod",
+        "sv": "Sjarhorod",
+        "en": "Sharhorod",
+        "de": "Scharhorod"
+      },
+      "land": {
+        "no": "Ukraina",
+        "da": "Ukraine",
+        "sv": "Ukraina",
+        "en": "Ukraine",
+        "de": "Ukraine"
+      },
+      "lat": 48.75,
+      "lon": 28.08,
+      "ord": [
+        "Shargorod",
+        "Sjarhorod"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "odesa",
+      "type": "by",
+      "navn": {
+        "no": "Odesa",
+        "da": "Odesa",
+        "sv": "Odesa",
+        "en": "Odesa",
+        "de": "Odesa"
+      },
+      "land": {
+        "no": "Ukraina",
+        "da": "Ukraine",
+        "sv": "Ukraina",
+        "en": "Ukraine",
+        "de": "Ukraine"
+      },
+      "lat": 46.48,
+      "lon": 30.73,
+      "ord": [
+        "Odessa",
+        "Odesa"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "kramatorsk",
+      "type": "by",
+      "navn": {
+        "no": "Kramatorsk",
+        "da": "Kramatorsk",
+        "sv": "Kramatorsk",
+        "en": "Kramatorsk",
+        "de": "Kramatorsk"
+      },
+      "land": {
+        "no": "Ukraina",
+        "da": "Ukraine",
+        "sv": "Ukraina",
+        "en": "Ukraine",
+        "de": "Ukraine"
+      },
+      "lat": 48.72,
+      "lon": 37.56,
+      "ord": [
+        "Kramatorsk"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "pepeni",
+      "type": "by",
+      "navn": {
+        "no": "Pepeni",
+        "da": "Pepeni",
+        "sv": "Pepeni",
+        "en": "Pepeni",
+        "de": "Pepeni"
+      },
+      "land": {
+        "no": "Moldova",
+        "da": "Moldova",
+        "sv": "Moldavien",
+        "en": "Moldova",
+        "de": "Moldau"
+      },
+      "lat": 47.73,
+      "lon": 28.33,
+      "ord": [
+        "Pepeni"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "bialystok",
+      "type": "by",
+      "navn": {
+        "no": "Białystok",
+        "da": "Białystok",
+        "sv": "Białystok",
+        "en": "Białystok",
+        "de": "Białystok"
+      },
+      "land": {
+        "no": "Polen",
+        "da": "Polen",
+        "sv": "Polen",
+        "en": "Poland",
+        "de": "Polen"
+      },
+      "lat": 53.13,
+      "lon": 23.16,
+      "ord": [
+        "Białystok"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "treblinka",
+      "type": "by",
+      "navn": {
+        "no": "Treblinka",
+        "da": "Treblinka",
+        "sv": "Treblinka",
+        "en": "Treblinka",
+        "de": "Treblinka"
+      },
+      "land": {
+        "no": "Polen",
+        "da": "Polen",
+        "sv": "Polen",
+        "en": "Poland",
+        "de": "Polen"
+      },
+      "lat": 52.63,
+      "lon": 22.05,
+      "ord": [
+        "Treblinka"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "suceava",
+      "type": "by",
+      "navn": {
+        "no": "Suceava",
+        "da": "Suceava",
+        "sv": "Suceava",
+        "en": "Suceava",
+        "de": "Suceava"
+      },
+      "land": {
+        "no": "Romania",
+        "da": "Rumænien",
+        "sv": "Rumänien",
+        "en": "Romania",
+        "de": "Rumänien"
+      },
+      "lat": 47.65,
+      "lon": 26.26,
+      "ord": [
+        "Suceava"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "rotterdam",
+      "type": "by",
+      "navn": {
+        "no": "Rotterdam",
+        "da": "Rotterdam",
+        "sv": "Rotterdam",
+        "en": "Rotterdam",
+        "de": "Rotterdam"
+      },
+      "land": {
+        "no": "Nederland",
+        "da": "Nederlandene",
+        "sv": "Nederländerna",
+        "en": "Netherlands",
+        "de": "Niederlande"
+      },
+      "lat": 51.92,
+      "lon": 4.48,
+      "ord": [
+        "Rotterdam"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "kartal",
+      "type": "by",
+      "navn": {
+        "no": "Kartal",
+        "da": "Kartal",
+        "sv": "Kartal",
+        "en": "Kartal",
+        "de": "Kartal"
+      },
+      "land": {
+        "no": "Tyrkia",
+        "da": "Tyrkiet",
+        "sv": "Turkiet",
+        "en": "Turkey",
+        "de": "Türkei"
+      },
+      "lat": 40.9,
+      "lon": 29.19,
+      "ord": [
+        "Kartal"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "edirne",
+      "type": "by",
+      "navn": {
+        "no": "Edirne",
+        "da": "Edirne",
+        "sv": "Edirne",
+        "en": "Edirne",
+        "de": "Edirne"
+      },
+      "land": {
+        "no": "Tyrkia",
+        "da": "Tyrkiet",
+        "sv": "Turkiet",
+        "en": "Turkey",
+        "de": "Türkei"
+      },
+      "lat": 41.68,
+      "lon": 26.56,
+      "ord": [
+        "Edirne"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "erzurum",
+      "type": "by",
+      "navn": {
+        "no": "Erzurum",
+        "da": "Erzurum",
+        "sv": "Erzurum",
+        "en": "Erzurum",
+        "de": "Erzurum"
+      },
+      "land": {
+        "no": "Tyrkia",
+        "da": "Tyrkiet",
+        "sv": "Turkiet",
+        "en": "Turkey",
+        "de": "Türkei"
+      },
+      "lat": 39.9,
+      "lon": 41.27,
+      "ord": [
+        "Erzurum"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "harput",
+      "type": "by",
+      "navn": {
+        "no": "Harput",
+        "da": "Harput",
+        "sv": "Harput",
+        "en": "Harput",
+        "de": "Harput"
+      },
+      "land": {
+        "no": "Tyrkia",
+        "da": "Tyrkiet",
+        "sv": "Turkiet",
+        "en": "Turkey",
+        "de": "Türkei"
+      },
+      "lat": 38.71,
+      "lon": 39.26,
+      "ord": [
+        "Harput"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "anatolia",
+      "type": "region",
+      "navn": {
+        "no": "Anatolia",
+        "da": "Anatolien",
+        "sv": "Anatolien",
+        "en": "Anatolia",
+        "de": "Anatolien"
+      },
+      "land": {
+        "no": "Tyrkia",
+        "da": "Tyrkiet",
+        "sv": "Turkiet",
+        "en": "Turkey",
+        "de": "Türkei"
+      },
+      "lat": 39.0,
+      "lon": 33.0,
+      "ord": [
+        "Anatolia"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "lilleasia",
+      "type": "region",
+      "navn": {
+        "no": "Lilleasia",
+        "da": "Lilleasien",
+        "sv": "Mindre Asien",
+        "en": "Asia Minor",
+        "de": "Kleinasien"
+      },
+      "land": {
+        "no": "Tyrkia",
+        "da": "Tyrkiet",
+        "sv": "Turkiet",
+        "en": "Turkey",
+        "de": "Türkei"
+      },
+      "lat": 38.5,
+      "lon": 29.0,
+      "ord": [
+        "Lilleasia"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "pireus",
+      "type": "by",
+      "navn": {
+        "no": "Pireus",
+        "da": "Piræus",
+        "sv": "Pireus",
+        "en": "Piraeus",
+        "de": "Piräus"
+      },
+      "land": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "lat": 37.94,
+      "lon": 23.65,
+      "ord": [
+        "Pireus"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "rafah",
+      "type": "by",
+      "navn": {
+        "no": "Rafah",
+        "da": "Rafah",
+        "sv": "Rafah",
+        "en": "Rafah",
+        "de": "Rafah"
+      },
+      "land": {
+        "no": "Palestina",
+        "da": "Palæstina",
+        "sv": "Palestina",
+        "en": "Palestine",
+        "de": "Palästina"
+      },
+      "lat": 31.29,
+      "lon": 34.25,
+      "ord": [
+        "Rafah"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "alexandria",
+      "type": "by",
+      "navn": {
+        "no": "Alexandria",
+        "da": "Alexandria",
+        "sv": "Alexandria",
+        "en": "Alexandria",
+        "de": "Alexandria"
+      },
+      "land": {
+        "no": "Egypt",
+        "da": "Egypten",
+        "sv": "Egypten",
+        "en": "Egypt",
+        "de": "Ägypten"
+      },
+      "lat": 31.2,
+      "lon": 29.92,
+      "ord": [
+        "Alexandria"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "san-jose-de-gracia",
+      "type": "by",
+      "navn": {
+        "no": "San José de Gracia",
+        "da": "San José de Gracia",
+        "sv": "San José de Gracia",
+        "en": "San José de Gracia",
+        "de": "San José de Gracia"
+      },
+      "land": {
+        "no": "Mexico",
+        "da": "Mexico",
+        "sv": "Mexiko",
+        "en": "Mexico",
+        "de": "Mexiko"
+      },
+      "lat": 19.99,
+      "lon": -103.02,
+      "ord": [
+        "San José de Gracia"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "atacama",
+      "type": "region",
+      "navn": {
+        "no": "Atacama",
+        "da": "Atacama",
+        "sv": "Atacama",
+        "en": "Atacama",
+        "de": "Atacama"
+      },
+      "land": {
+        "no": "Chile",
+        "da": "Chile",
+        "sv": "Chile",
+        "en": "Chile",
+        "de": "Chile"
+      },
+      "lat": -24.0,
+      "lon": -69.0,
+      "ord": [
+        "Atacama"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "cuzco",
+      "type": "by",
+      "navn": {
+        "no": "Cuzco",
+        "da": "Cuzco",
+        "sv": "Cuzco",
+        "en": "Cuzco",
+        "de": "Cuzco"
+      },
+      "land": {
+        "no": "Peru",
+        "da": "Peru",
+        "sv": "Peru",
+        "en": "Peru",
+        "de": "Peru"
+      },
+      "lat": -13.53,
+      "lon": -71.97,
+      "ord": [
+        "Cuzco",
+        "Cusco"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "san-pablo-peru",
+      "type": "by",
+      "navn": {
+        "no": "San Pablo",
+        "da": "San Pablo",
+        "sv": "San Pablo",
+        "en": "San Pablo",
+        "de": "San Pablo"
+      },
+      "land": {
+        "no": "Peru",
+        "da": "Peru",
+        "sv": "Peru",
+        "en": "Peru",
+        "de": "Peru"
+      },
+      "lat": -14.2,
+      "lon": -71.32,
+      "ord": [
+        "San Pablo"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "medellin",
+      "type": "by",
+      "navn": {
+        "no": "Medellín",
+        "da": "Medellín",
+        "sv": "Medellín",
+        "en": "Medellín",
+        "de": "Medellín"
+      },
+      "land": {
+        "no": "Colombia",
+        "da": "Colombia",
+        "sv": "Colombia",
+        "en": "Colombia",
+        "de": "Kolumbien"
+      },
+      "lat": 6.25,
+      "lon": -75.56,
+      "ord": [
+        "Medellín"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "coro",
+      "type": "by",
+      "navn": {
+        "no": "Coro",
+        "da": "Coro",
+        "sv": "Coro",
+        "en": "Coro",
+        "de": "Coro"
+      },
+      "land": {
+        "no": "Venezuela",
+        "da": "Venezuela",
+        "sv": "Venezuela",
+        "en": "Venezuela",
+        "de": "Venezuela"
+      },
+      "lat": 11.4,
+      "lon": -69.67,
+      "ord": [
+        "Coro"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "conocoto",
+      "type": "by",
+      "navn": {
+        "no": "Conocoto",
+        "da": "Conocoto",
+        "sv": "Conocoto",
+        "en": "Conocoto",
+        "de": "Conocoto"
+      },
+      "land": {
+        "no": "Ecuador",
+        "da": "Ecuador",
+        "sv": "Ecuador",
+        "en": "Ecuador",
+        "de": "Ecuador"
+      },
+      "lat": -0.29,
+      "lon": -78.48,
+      "ord": [
+        "Conocoto"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "goa",
+      "type": "region",
+      "navn": {
+        "no": "Goa",
+        "da": "Goa",
+        "sv": "Goa",
+        "en": "Goa",
+        "de": "Goa"
+      },
+      "land": {
+        "no": "India",
+        "da": "Indien",
+        "sv": "Indien",
+        "en": "India",
+        "de": "Indien"
+      },
+      "lat": 15.4,
+      "lon": 74.0,
+      "ord": [
+        "Goa"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "beijing",
+      "type": "by",
+      "navn": {
+        "no": "Beijing",
+        "da": "Beijing",
+        "sv": "Peking",
+        "en": "Beijing",
+        "de": "Peking"
+      },
+      "land": {
+        "no": "Kina",
+        "da": "Kina",
+        "sv": "Kina",
+        "en": "China",
+        "de": "China"
+      },
+      "lat": 39.9,
+      "lon": 116.4,
+      "ord": [
+        "Beijing",
+        "Peking"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "christchurch",
+      "type": "by",
+      "navn": {
+        "no": "Christchurch",
+        "da": "Christchurch",
+        "sv": "Christchurch",
+        "en": "Christchurch",
+        "de": "Christchurch"
+      },
+      "land": {
+        "no": "New Zealand",
+        "da": "New Zealand",
+        "sv": "Nya Zeeland",
+        "en": "New Zealand",
+        "de": "Neuseeland"
+      },
+      "lat": -43.53,
+      "lon": 172.63,
+      "ord": [
+        "Christchurch"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "wellington",
+      "type": "by",
+      "navn": {
+        "no": "Wellington",
+        "da": "Wellington",
+        "sv": "Wellington",
+        "en": "Wellington",
+        "de": "Wellington"
+      },
+      "land": {
+        "no": "New Zealand",
+        "da": "New Zealand",
+        "sv": "Nya Zeeland",
+        "en": "New Zealand",
+        "de": "Neuseeland"
+      },
+      "lat": -41.29,
+      "lon": 174.78,
+      "ord": [
+        "Wellington"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "dunedin",
+      "type": "by",
+      "navn": {
+        "no": "Dunedin",
+        "da": "Dunedin",
+        "sv": "Dunedin",
+        "en": "Dunedin",
+        "de": "Dunedin"
+      },
+      "land": {
+        "no": "New Zealand",
+        "da": "New Zealand",
+        "sv": "Nya Zeeland",
+        "en": "New Zealand",
+        "de": "Neuseeland"
+      },
+      "lat": -45.87,
+      "lon": 170.5,
+      "ord": [
+        "Dunedin"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "land-venezuela",
+      "type": "land",
+      "navn": {
+        "no": "Venezuela",
+        "da": "Venezuela",
+        "sv": "Venezuela",
+        "en": "Venezuela",
+        "de": "Venezuela"
+      },
+      "land": null,
+      "lat": 7.0,
+      "lon": -66.0,
+      "ord": [
+        "Venezuela"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "san-francisco",
+      "type": "by",
+      "navn": {
+        "no": "San Francisco",
+        "da": "San Francisco",
+        "sv": "San Francisco",
+        "en": "San Francisco",
+        "de": "San Francisco"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 37.77,
+      "lon": -122.42,
+      "ord": [
+        "San Francisco"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "georgia",
+      "type": "region",
+      "navn": {
+        "no": "Georgia",
+        "da": "Georgia",
+        "sv": "Georgia",
+        "en": "Georgia",
+        "de": "Georgia"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 32.7,
+      "lon": -83.4,
+      "ord": [
+        "Georgia"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "madeira",
+      "type": "region",
+      "navn": {
+        "no": "Madeira",
+        "da": "Madeira",
+        "sv": "Madeira",
+        "en": "Madeira",
+        "de": "Madeira"
+      },
+      "land": {
+        "no": "Portugal",
+        "da": "Portugal",
+        "sv": "Portugal",
+        "en": "Portugal",
+        "de": "Portugal"
+      },
+      "lat": 32.75,
+      "lon": -17.0,
+      "ord": [
+        "Madeira"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "baskerland",
+      "type": "region",
+      "navn": {
+        "no": "Baskerland",
+        "da": "Baskerlandet",
+        "sv": "Baskien",
+        "en": "Basque Country",
+        "de": "Baskenland"
+      },
+      "land": {
+        "no": "Spania",
+        "da": "Spanien",
+        "sv": "Spanien",
+        "en": "Spain",
+        "de": "Spanien"
+      },
+      "lat": 43.0,
+      "lon": -2.6,
+      "ord": [
+        "Baskerland"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "colditz",
+      "type": "by",
+      "navn": {
+        "no": "Colditz",
+        "da": "Colditz",
+        "sv": "Colditz",
+        "en": "Colditz",
+        "de": "Colditz"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 51.13,
+      "lon": 12.81,
+      "ord": [
+        "Colditz"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "dachau",
+      "type": "by",
+      "navn": {
+        "no": "Dachau",
+        "da": "Dachau",
+        "sv": "Dachau",
+        "en": "Dachau",
+        "de": "Dachau"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 48.26,
+      "lon": 11.43,
+      "ord": [
+        "Dachau"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "denny",
+      "type": "by",
+      "navn": {
+        "no": "Denny",
+        "da": "Denny",
+        "sv": "Denny",
+        "en": "Denny",
+        "de": "Denny"
+      },
+      "land": {
+        "no": "Skottland",
+        "da": "Skotland",
+        "sv": "Skottland",
+        "en": "Scotland",
+        "de": "Schottland"
+      },
+      "lat": 56.02,
+      "lon": -3.91,
+      "ord": [
+        "Denny"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "bonnybridge",
+      "type": "by",
+      "navn": {
+        "no": "Bonnybridge",
+        "da": "Bonnybridge",
+        "sv": "Bonnybridge",
+        "en": "Bonnybridge",
+        "de": "Bonnybridge"
+      },
+      "land": {
+        "no": "Skottland",
+        "da": "Skotland",
+        "sv": "Skottland",
+        "en": "Scotland",
+        "de": "Schottland"
+      },
+      "lat": 56.0,
+      "lon": -3.89,
+      "ord": [
+        "Bonnybridge"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "zug",
+      "type": "by",
+      "navn": {
+        "no": "Zug",
+        "da": "Zug",
+        "sv": "Zug",
+        "en": "Zug",
+        "de": "Zug"
+      },
+      "land": {
+        "no": "Sveits",
+        "da": "Schweiz",
+        "sv": "Schweiz",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "lat": 47.17,
+      "lon": 8.52,
+      "ord": [
+        "Zug"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "birmingham",
+      "type": "by",
+      "navn": {
+        "no": "Birmingham",
+        "da": "Birmingham",
+        "sv": "Birmingham",
+        "en": "Birmingham",
+        "de": "Birmingham"
+      },
+      "land": {
+        "no": "England",
+        "da": "England",
+        "sv": "England",
+        "en": "England",
+        "de": "England"
+      },
+      "lat": 52.48,
+      "lon": -1.9,
+      "ord": [
+        "Birmingham"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "nebraska",
+      "type": "region",
+      "navn": {
+        "no": "Nebraska",
+        "da": "Nebraska",
+        "sv": "Nebraska",
+        "en": "Nebraska",
+        "de": "Nebraska"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 41.5,
+      "lon": -99.8,
+      "ord": [
+        "Nebraska"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "utah",
+      "type": "region",
+      "navn": {
+        "no": "Utah",
+        "da": "Utah",
+        "sv": "Utah",
+        "en": "Utah",
+        "de": "Utah"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 39.3,
+      "lon": -111.7,
+      "ord": [
+        "Utah"
+      ],
+      "kilder": []
+    },
+    {
+      "id": "stockport",
+      "type": "by",
+      "navn": {
+        "no": "Stockport",
+        "da": "Stockport",
+        "sv": "Stockport",
+        "en": "Stockport",
+        "de": "Stockport"
+      },
+      "land": {
+        "no": "England, Storbritannia",
+        "da": "England, Storbritannien",
+        "sv": "England, Storbritannien",
+        "en": "England, United Kingdom",
+        "de": "England, Vereinigtes Königreich"
+      },
+      "lat": 53.41,
+      "lon": -2.16,
+      "ord": [
+        "Stockport"
+      ],
+      "kilder": [
+        "janome-525-manual"
       ]
     }
   ]

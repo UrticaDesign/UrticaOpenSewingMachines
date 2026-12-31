@@ -403,6 +403,57 @@
   {
    "id": "arnaldo-vigorelli",
    "navn": "Arnaldo Vigorelli"
+  },
+  {
+   "id": "helen-blanchard",
+   "navn": "Helen Blanchard",
+   "liv": {
+    "fodt": 1840,
+    "dod": 1922,
+    "kilder": [
+     "wikipedia-helen-blanchard"
+    ]
+   }
+  },
+  {
+   "id": "philipp-mees",
+   "navn": "Philipp Mees",
+   "liv": {
+    "fodt": 1901,
+    "dod": 1971,
+    "kilder": [
+     "wikipedia-philipp-mees"
+    ]
+   }
+  },
+  {
+   "id": "jane-rae",
+   "navn": "Jane Rae",
+   "liv": {
+    "fodt": 1872,
+    "dod": 1959,
+    "kilder": [
+     "wikipedia-jane-rae"
+    ]
+   }
+  },
+  {
+   "id": "fanny-abbott",
+   "navn": "Fanny Abbott"
+  },
+  {
+   "id": "arthur-macmanus",
+   "navn": "Arthur MacManus",
+   "liv": {
+    "dod": 1927,
+    "kilder": [
+     "wikipedia-arthur-macmanus"
+    ]
+   }
+  },
+  {
+   "id": "tom-bell",
+   "navn": "Tom Bell"
   }
  ],
  "deler": [
@@ -1910,6 +1961,91 @@
      ],
      "form": "senest",
      "usikker": true
+    }
+   ]
+  },
+  {
+   "id": "clydebank",
+   "tittel": {
+    "no": "Streiken i Clydebank",
+    "da": "Strejken i Clydebank",
+    "sv": "Strejken i Clydebank",
+    "en": "The strike in Clydebank",
+    "de": "Der Streik in Clydebank"
+   },
+   "hoyde": 270,
+   "plass": {
+    "jane-rae": [
+     50,
+     10
+    ],
+    "fanny-abbott": [
+     18,
+     36
+    ],
+    "arthur-macmanus": [
+     82,
+     10
+    ],
+    "tom-bell": [
+     82,
+     62
+    ]
+   },
+   "avsnitt": [
+    {
+     "id": "streikeledere",
+     "par": [
+      [
+       "jane-rae",
+       "fanny-abbott"
+      ],
+      [
+       "jane-rae",
+       "arthur-macmanus"
+      ],
+      [
+       "jane-rae",
+       "tom-bell"
+      ]
+     ],
+     "aar": 1911,
+     "til": 1911,
+     "ar": "1911",
+     "type": "arbeid",
+     "tekst": {
+      "no": "Jane Rae, Fanny Abbott, Arthur MacManus og Tom Bell sto fram som ledere i streiken på Singers fabrikk i Clydebank i Skottland. Hvor godt de fire kjente hverandre, er ikke oppgitt.",
+      "da": "Jane Rae, Fanny Abbott, Arthur MacManus og Tom Bell trådte frem som ledere i strejken på Singers fabrik i Clydebank i Skotland. Hvor godt de fire kendte hinanden, er ikke oplyst.",
+      "sv": "Jane Rae, Fanny Abbott, Arthur MacManus och Tom Bell trädde fram som ledare i strejken på Singers fabrik i Clydebank i Skottland. Hur väl de fyra kände varandra anges inte.",
+      "en": "Jane Rae, Fanny Abbott, Arthur MacManus and Tom Bell came forward as leaders of the strike at Singer's factory in Clydebank, Scotland. How well the four knew each other is not stated.",
+      "de": "Jane Rae, Fanny Abbott, Arthur MacManus und Tom Bell traten beim Streik in der Singer-Fabrik in Clydebank in Schottland als Anführer hervor. Wie gut die vier einander kannten, ist nicht angegeben."
+     },
+     "kilder": [
+      "griffin-clydeside"
+     ]
+    },
+    {
+     "id": "bell-macmanus",
+     "par": [
+      [
+       "tom-bell",
+       "arthur-macmanus"
+      ]
+     ],
+     "aar": 1911,
+     "til": 1911,
+     "ar": "1911",
+     "type": "arbeid",
+     "tekst": {
+      "no": "Tom Bell var venn av Arthur MacManus og skrev ned det MacManus fortalte om arbeidet med nålene hos Singer. Når de ble kjent, er ikke oppgitt her.",
+      "da": "Tom Bell var ven med Arthur MacManus og skrev det ned, som MacManus fortalte om arbejdet med nålene hos Singer. Hvornår de lærte hinanden at kende, er ikke oplyst her.",
+      "sv": "Tom Bell var vän till Arthur MacManus och skrev ner det MacManus berättade om arbetet med nålarna hos Singer. När de lärde känna varandra anges inte här.",
+      "en": "Tom Bell was a friend of Arthur MacManus and wrote down what MacManus told him about working on the needles at Singer. When they came to know each other is not stated here.",
+      "de": "Tom Bell war ein Freund von Arthur MacManus und schrieb auf, was MacManus über die Arbeit an den Nadeln bei Singer erzählte. Wann sie sich kennenlernten, ist hier nicht angegeben."
+     },
+     "kilder": [
+      "bell-pioneering-days-1941"
+     ]
     }
    ]
   }

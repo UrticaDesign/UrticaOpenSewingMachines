@@ -6,7 +6,7 @@ klasse: "105"
 aar_fra: 1932
 aar_til: 1945
 dato_presisjon: "intervall"
-stingtype: []
+stingtype: ["rettsom"]
 drivverk: ["treadle"]
 betjening: []
 gripertype: "roterende"
@@ -18,12 +18,24 @@ belegg:
   sting: "kildebelagt_utkast"
   drivverk: "kildebelagt_utkast"
   konstruktor: "kildebelagt_utkast"
-  naalretning: "trenger_kilde"
+  naalretning: "kildebelagt_utkast"
   spenning: "trenger_kilde"
-  naal: "trenger_kilde"
+  naal: "kildebelagt_utkast"
   spole: "trenger_kilde"
   griper: "kildebelagt_utkast"
+  arm: "kildebelagt_utkast"
 sources:
+  - nr: 182
+    id: "bernina-105-manual"
+    tittel: "Bernina 105 (KL 105), bruksanvisning"
+    url: "https://sea4a2b814fcc7358.jimcontent.com/download/version/0/module/13170983399/name/BI_105%20_KL105%20-DE-EN_Manual.pdf"
+    ressurstype: "user_manual"
+    status: "approved"
+    lenkestatus: "virker"
+    kontrollert_dato: "2026-12-28"
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Bruksanvisning for Bernina 105 som PDF, på tysk og engelsk. Den viser nålen med hakk i skaftet, træing fra venstre mot høyre, stinglengde 0 til 4, baklengssøm, stopping, smøring og hva du gjør når tråden sitter fast i griperen."
   - nr: 537
     id: "fiddlebase-bernina"
     tittel: "Bernina, modeller og historie"
@@ -87,14 +99,15 @@ Den har roterende griper, kan sy bakover, og transportøren kan senkes. Det var 
 
 - **Produsert:** 1932–1945 (537, 538)
 - **Laget i:** Steckborn, Sveits (537, 538)
-- **Sting:** Syr forover og bakover. Hvilke andre sting den har, er ikke bekreftet. (560)
+- **Sting:** Rettsøm fram og tilbake (182)
 - **Drivverk:** Tråkkemaskin på et eksemplar fra 1945 (560)
 - **Konstruktør:** Konstruert av Wilhelm Brütsch (537)
-- **Slik vender nålen:** Hvilken vei nålen skal vende, er ikke bekreftet (mangler kilde)
+- **Slik vender nålen:** Hakket i skaftet skal vende mot deg, og tråden går fra venstre mot høyre (182)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
-- **Nål:** Nålesystemet er ikke bekreftet (mangler kilde)
+- **Nål:** Egen type fra 1932, også oppgitt som SY 6620 (182)
 - **Spole:** Spolen er ikke bekreftet (mangler kilde)
 - **Griper:** Roterende griper (560)
+- **Arm:** Flat plate (182)
 
 ## Ansvar
 

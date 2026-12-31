@@ -1,0 +1,246 @@
+{
+  "id": "bernina-644",
+  "merke": "Bernina",
+  "modell": "644",
+  "klasse": "644",
+  "undermerker": [],
+  "aar_fra": 1960,
+  "aar_til": null,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "I salg i 1960",
+        "da": "I handlen i 1960",
+        "sv": "I handeln 1960",
+        "en": "On sale in 1960",
+        "de": "1960 im Verkauf"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "sewalot-bernina"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "sewalot-bernina"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "sewalot-bernina"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Fortsatt bare rett fram",
+      "da": "Stadig kun ligeud",
+      "sv": "Fortfarande bara rakt fram",
+      "en": "Still only straight ahead",
+      "de": "Weiterhin nur geradeaus"
+    },
+    "sporsmal": {
+      "no": "Hvem ville ha en symaskin uten zigzag i 1960?",
+      "da": "Hvem ville have en symaskine uden zigzag i 1960?",
+      "sv": "Vem ville ha en symaskin utan sicksack 1960?",
+      "en": "Who wanted a sewing machine without zigzag in 1960?",
+      "de": "Wer wollte 1960 eine Nähmaschine ohne Zickzack?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "I 1960 hadde Bernina i Steckborn i Sveits solgt zigzagsymaskiner i over tjue år. Likevel sto det en ren rettsømsymaskin i rekken: Bernina 644, med flat plate.",
+          "da": "I 1960 havde Bernina i Steckborn i Schweiz solgt zigzagsymaskiner i over tyve år. Alligevel stod der en ren ligesømssymaskine i rækken: Bernina 644, med flad plade.",
+          "sv": "År 1960 hade Bernina i Steckborn i Schweiz sålt sicksacksymaskiner i över tjugo år. Ändå stod det en ren raksömssymaskin i raden: Bernina 644, med plan platta.",
+          "en": "In 1960 Bernina in Steckborn in Switzerland had been selling zigzag sewing machines for more than twenty years. Even so, there was a pure straight-stitch sewing machine in the range: the Bernina 644, with a flat bed.",
+          "de": "1960 verkaufte Bernina in Steckborn in der Schweiz seit über zwanzig Jahren Zickzacknähmaschinen. Trotzdem stand eine reine Geradstichnähmaschine in der Reihe: die Bernina 644, mit Flachbett."
+        },
+        "kilder": [
+          "sewalot-bernina"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den var den tredje av de flate. Øverst sto [[maskin-bernina-640|Bernina Favorit 640]], så kom [[maskin-bernina-642|Bernina 642]] med zigzag, og til slutt Bernina 644.",
+          "da": "Den var den tredje af de flade. Øverst stod [[maskin-bernina-640|Bernina Favorit 640]], så kom [[maskin-bernina-642|Bernina 642]] med zigzag, og til sidst Bernina 644.",
+          "sv": "Den var den tredje av de plana. Överst stod [[maskin-bernina-640|Bernina Favorit 640]], sedan kom [[maskin-bernina-642|Bernina 642]] med sicksack och sist Bernina 644.",
+          "en": "It was the third of the flat beds. At the top stood the [[maskin-bernina-640|Bernina Favorit 640]], then came the [[maskin-bernina-642|Bernina 642]] with zigzag, and finally the Bernina 644.",
+          "de": "Sie war die dritte der flachen. Oben stand die [[maskin-bernina-640|Bernina Favorit 640]], dann kam die [[maskin-bernina-642|Bernina 642]] mit Zickzack und zuletzt die Bernina 644."
+        },
+        "kilder": [
+          "sewalot-bernina"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "En symaskin uten zigzag har færre bevegelige deler, og den holder nålen helt i ro. Kanskje ble den kjøpt av folk som sydde lange, rette sømmer dagen lang. Omkring 1973 gjorde Bernina det samme igjen, med [[maskin-bernina-809|Bernina 809]] og [[maskin-bernina-819|Bernina 819]].",
+          "da": "En symaskine uden zigzag har færre bevægelige dele, og den holder nålen helt i ro. Måske blev den købt af folk, der syede lange, lige sømme dagen lang. Omkring 1973 gjorde Bernina det samme igen, med [[maskin-bernina-809|Bernina 809]] og [[maskin-bernina-819|Bernina 819]].",
+          "sv": "En symaskin utan sicksack har färre rörliga delar, och den håller nålen helt stilla. Kanske köptes den av folk som sydde långa, raka sömmar dagen lång. Omkring 1973 gjorde Bernina samma sak igen, med [[maskin-bernina-809|Bernina 809]] och [[maskin-bernina-819|Bernina 819]].",
+          "en": "A sewing machine without zigzag has fewer moving parts, and it holds the needle completely still. Perhaps it was bought by people who sewed long, straight seams all day. Around 1973 Bernina did the same again, with the [[maskin-bernina-809|Bernina 809]] and the [[maskin-bernina-819|Bernina 819]].",
+          "de": "Eine Nähmaschine ohne Zickzack hat weniger bewegliche Teile und hält die Nadel ganz ruhig. Vielleicht wurde sie von Leuten gekauft, die den ganzen Tag lange, gerade Nähte nähten. Um 1973 machte Bernina es noch einmal so, mit der [[maskin-bernina-809|Bernina 809]] und der [[maskin-bernina-819|Bernina 819]]."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Ingen manual er funnet. De flate søstrene bruker nål av system 130, men sjekk nålen som sitter i, før du kjøper nye.",
+          "da": "Der er ikke fundet nogen manual. De flade søstre bruger nål af system 130, men se på nålen, der sidder i, før du køber nye.",
+          "sv": "Ingen manual har hittats. De plana systrarna använder nål av system 130, men titta på nålen som sitter i innan du köper nya.",
+          "en": "No manual has been found. Its flat-bed sisters use system 130 needles, but look at the needle in the sewing machine before you buy new ones.",
+          "de": "Eine Anleitung ist nicht gefunden. Die flachen Schwestern verwenden Nadeln von System 130, aber sieh dir die eingesetzte Nadel an, bevor du neue kaufst."
+        },
+        "kilder": [],
+        "mellomtittel": {
+          "no": "Har du en Bernina 644?",
+          "da": "Har du en Bernina 644?",
+          "sv": "Har du en Bernina 644?",
+          "en": "Do you have a Bernina 644?",
+          "de": "Hast du eine Bernina 644?"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "etter",
+        "til": "maskin-bernina-809",
+        "tekst": {
+          "no": "En senere Bernina med bare rettsøm.",
+          "da": "En senere Bernina med kun ligesøm.",
+          "sv": "En senare Bernina med bara raksöm.",
+          "en": "A later Bernina with straight stitch only.",
+          "de": "Eine spätere Bernina nur mit Geradstich."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

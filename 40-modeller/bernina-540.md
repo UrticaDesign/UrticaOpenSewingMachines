@@ -3,15 +3,15 @@ id: "bernina-540"
 merke: "Bernina"
 modell: "Favorit 540"
 klasse: "540"
-aar_fra: 1960
-aar_til: 1969
-dato_presisjon: "intervall"
+aar_fra: 1955
+aar_til: null
+dato_presisjon: "aar"
 stingtype: ["rettsom", "zigzag", "kam_monster"]
-drivverk: ["treadle"]
+drivverk: ["treadle", "ekstern_motor"]
 betjening: []
 gripertype: ""
 spolesystem: ""
-naalesystem: ""
+naalesystem: "130 (15x1)"
 belegg:
   aar: "kildebelagt_utkast"
   sted: "kildebelagt_utkast"
@@ -20,9 +20,9 @@ belegg:
   arm: "kildebelagt_utkast"
   spole: "kildebelagt_utkast"
   materiale: "kildebelagt_utkast"
-  naalretning: "trenger_kilde"
+  naalretning: "kildebelagt_utkast"
   spenning: "trenger_kilde"
-  naal: "trenger_kilde"
+  naal: "kildebelagt_utkast"
 sources:
   - nr: 405
     id: "nmv-bernina"
@@ -35,6 +35,17 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bildetekst daterer Record 730 til omtrent 1967–1970. Friarm, zigzagsøm og pyntesøm."
+  - nr: 1116
+    id: "bernina-manual-540-542"
+    tittel: "Bernina Favorit 540 og 542, bruksanvisning"
+    url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-Favorit-540-and-542-Manual.pdf"
+    ressurstype: "user_manual"
+    status: "unchecked"
+    lenkestatus: "virker"
+    kontrollert_dato: ""
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Felles bruksanvisning for Bernina Favorit 540 og 542, med trykkoden 55/11. Begge har flat plate og nål av system 130, og bare 540 har automatiske pyntesting."
 ---
 
 # Bernina Favorit 540
@@ -61,16 +72,16 @@ Den syr elleve pyntesting og blindsøm uten strøm. (405)
 
 ## Opplysninger
 
-- **Produsert:** 1960-årene (405)
+- **Produsert:** Trolig fra 1955, etter trykkoden på manualen (1116)
 - **Laget i:** Steckborn, Sveits (405)
 - **Sting:** Rettsøm, zigzagsøm, blindsøm og elleve pyntesting (405)
-- **Drivverk:** Tråkking. De fleste påbygde motorer passer ikke. (405)
+- **Drivverk:** Tråkking eller motor (1116)
 - **Arm:** Flat plate (405)
 - **Spole:** Berninas egen spole, som settes inn fra venstre (405)
 - **Materiale:** Tannhjul av plast (405)
-- **Slik vender nålen:** Hvilken vei nålen skal vende, er ikke bekreftet (mangler kilde)
+- **Slik vender nålen:** Flat side bak, lang rille mot deg (1116)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
-- **Nål:** Nålesystemet er ikke bekreftet (mangler kilde)
+- **Nål:** 130, også kalt 15x1 (1116)
 
 ## Ansvar
 

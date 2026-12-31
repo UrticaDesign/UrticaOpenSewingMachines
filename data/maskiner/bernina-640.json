@@ -1,0 +1,352 @@
+{
+  "id": "bernina-640",
+  "merke": "Bernina",
+  "modell": "Favorit 640",
+  "klasse": "640",
+  "undermerker": [
+    "640-2"
+  ],
+  "aar_fra": 1958,
+  "aar_til": null,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-642"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "ekstern_motor",
+    "treadle"
+  ],
+  "betjening": [
+    "knespak",
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "130 (15x1)",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "I salg i 1958 og 1960",
+        "da": "I handlen i 1958 og 1960",
+        "sv": "I handeln 1958 och 1960",
+        "en": "On sale in 1958 and 1960",
+        "de": "1958 und 1960 im Verkauf"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "tailororfailure-bernina-640",
+        "sewalot-bernina"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "130, også kalt 15x1",
+        "da": "130, også kaldt 15x1",
+        "sv": "130, kallas också 15x1",
+        "en": "130, also called 15x1",
+        "de": "130, auch 15x1 genannt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-640-642"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-640-642"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm, tolv pyntesting og automatisk knapphull",
+        "da": "Ligesøm, zigzagsøm, tolv pyntesting og automatisk knaphul",
+        "sv": "Raksöm, sicksacksöm, tolv dekorstygn och automatiskt knapphål",
+        "en": "Straight stitch, zigzag, twelve decorative stitches and automatic buttonhole",
+        "de": "Geradstich, Zickzack, zwölf Zierstiche und automatisches Knopfloch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-640-642",
+        "tailororfailure-bernina-640"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Påbygd motor eller tråkking",
+        "da": "Påbygget motor eller trædning",
+        "sv": "Påbyggd motor eller trampning",
+        "en": "Attached motor or treadle",
+        "de": "Anbaumotor oder Tretantrieb"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "tailororfailure-bernina-640"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Kne eller fot",
+        "da": "Knæ eller fod",
+        "sv": "Knä eller fot",
+        "en": "Knee or foot",
+        "de": "Knie oder Fuß"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-640-642"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Knapphullet som gjorde jobben selv",
+      "da": "Knaphullet, der gjorde arbejdet selv",
+      "sv": "Knapphålet som gjorde jobbet självt",
+      "en": "The buttonhole that did the work itself",
+      "de": "Das Knopfloch, das die Arbeit selbst machte"
+    },
+    "sporsmal": {
+      "no": "Hvorfor sto knapphullet på forsiden?",
+      "da": "Hvorfor stod knaphullet på forsiden?",
+      "sv": "Varför stod knapphålet på framsidan?",
+      "en": "Why was the buttonhole on the front cover?",
+      "de": "Warum stand das Knopfloch auf dem Titelblatt?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Knapphull er det mange gruer seg til. De to kantene skal være like brede og like lange, og endene må holde. På Bernina Favorit 640-2 var det dette fabrikken i Steckborn i Sveits tok tak i: «med automatisk knapphull» står allerede på forsiden av manualen.",
+          "da": "Knaphuller er noget, mange gruer for. De to kanter skal være lige brede og lige lange, og enderne skal holde. På Bernina Favorit 640-2 var det dette, fabrikken i Steckborn i Schweiz tog fat på: «med automatisk knaphul» står allerede på forsiden af manualen.",
+          "sv": "Knapphål är något många drar sig för. De två kanterna ska vara lika breda och lika långa, och ändarna måste hålla. På Bernina Favorit 640-2 var det detta fabriken i Steckborn i Schweiz tog itu med: «med automatiskt knapphål» står redan på manualens framsida.",
+          "en": "Buttonholes are something many people dread. The two edges should be equally wide and equally long, and the ends have to hold. On the Bernina Favorit 640-2 this was what the factory in Steckborn in Switzerland tackled: «with automatic buttonhole» already stands on the front of the manual.",
+          "de": "Vor Knopflöchern scheuen sich viele. Die beiden Raupen sollen gleich breit und gleich lang sein, und die Enden müssen halten. Bei der Bernina Favorit 640-2 nahm sich die Fabrik in Steckborn in der Schweiz genau das vor: «mit automatischem Knopfloch» steht schon auf dem Titelblatt der Anleitung."
+        },
+        "kilder": [
+          "bernina-manual-640-642"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "I 1960 sto den øverst i rekken av flate symaskiner. En britisk oversikt kaller den helautomatisk, og viser en prisliste fra året etter.",
+          "da": "I 1960 stod den øverst i rækken af flade symaskiner. En britisk oversigt kalder den helautomatisk og viser en prisliste fra året efter.",
+          "sv": "År 1960 stod den överst i raden av plana symaskiner. En brittisk översikt kallar den helautomatisk och visar en prislista från året därpå.",
+          "en": "In 1960 it was at the top of the range of flat-bed sewing machines. A British overview calls it fully automatic, and shows a price list from the following year.",
+          "de": "1960 stand sie an der Spitze der flachen Nähmaschinen. Eine britische Übersicht nennt sie vollautomatisch und zeigt eine Preisliste aus dem Jahr darauf."
+        },
+        "kilder": [
+          "sewalot-bernina"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina Favorit 640 bygger på [[maskin-bernina-540|Bernina Favorit 540]]. Begge har tolv pyntesting. Platen har samme mål som på en vanlig Singer, så den passer i mange gamle bord. Den kan drives med påbygd motor eller tråkkes, skriver en blogger som bruker sin fra 1958.",
+          "da": "Bernina Favorit 640 bygger på [[maskin-bernina-540|Bernina Favorit 540]]. Begge har tolv pyntesting. Pladen har samme mål som på en almindelig Singer, så den passer i mange gamle borde. Den kan drives med påbygget motor eller trædes, skriver en blogger, der bruger sin fra 1958.",
+          "sv": "Bernina Favorit 640 bygger på [[maskin-bernina-540|Bernina Favorit 540]]. Båda har tolv dekorstygn. Plattan har samma mått som på en vanlig Singer, så den passar i många gamla bord. Den kan drivas med påbyggd motor eller trampas, skriver en bloggare som använder sin från 1958.",
+          "en": "The Bernina Favorit 640 is based on the [[maskin-bernina-540|Bernina Favorit 540]]. Both have twelve decorative stitches. The bed has the same dimensions as on an ordinary Singer, so it fits many old tables. It can be run with an attached motor or treadled, writes a blogger who uses one from 1958.",
+          "de": "Die Bernina Favorit 640 baut auf der [[maskin-bernina-540|Bernina Favorit 540]] auf. Beide haben zwölf Zierstiche. Die Platte hat dieselben Maße wie bei einer gewöhnlichen Singer und passt deshalb in viele alte Tische. Sie lässt sich mit angebautem Motor oder mit dem Fuß antreiben, steht in einem Blog über eine Nähmaschine von 1958."
+        },
+        "kilder": [
+          "tailororfailure-bernina-640"
+        ],
+        "mellomtittel": {
+          "no": "Noe for den som syr mye",
+          "da": "Noget for den, der syr meget",
+          "sv": "Något för den som syr mycket",
+          "en": "For those who sew a lot",
+          "de": "Für alle, die viel nähen"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Pyntestingene styres av en kamskive. Tannhjulet er av nylon, og det er den delen eieren ville passet best på.",
+          "da": "Pyntestingene styres af en kamskive. Tandhjulet er af nylon, og det er den del, ejeren ville passe bedst på.",
+          "sv": "Dekorstygnen styrs av en kamskiva. Kugghjulet är av nylon, och det är den delen ägaren ville vara mest rädd om.",
+          "en": "The decorative stitches are controlled by a cam. The gear is nylon, and that is the part the owner wanted to take most care of.",
+          "de": "Die Zierstiche werden von einer Kurvenscheibe gesteuert. Das Zahnrad ist aus Nylon, und dieses Teil soll laut dem Blog am meisten geschont werden."
+        },
+        "kilder": [
+          "tailororfailure-bernina-640"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Søsteren [[maskin-bernina-642|Bernina 642]] har det samme knapphullet, men ikke pyntestingene.",
+          "da": "Søsteren [[maskin-bernina-642|Bernina 642]] har det samme knaphul, men ikke pyntestingene.",
+          "sv": "Systern [[maskin-bernina-642|Bernina 642]] har samma knapphål men inte dekorstygnen.",
+          "en": "Its sister, the [[maskin-bernina-642|Bernina 642]], has the same buttonhole but not the decorative stitches.",
+          "de": "Die Schwester [[maskin-bernina-642|Bernina 642]] hat dasselbe Knopfloch, aber nicht die Zierstiche."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Flat plate, stingvelger og en egen innstilling for knapphull. Farten styres med kne eller fot.",
+          "da": "Flad plade, stingvælger og en egen indstilling til knaphul. Farten styres med knæ eller fod.",
+          "sv": "Plan platta, stygnväljare och en egen inställning för knapphål. Farten styrs med knä eller fot.",
+          "en": "Flat bed, stitch selector and a separate setting for buttonholes. The speed is controlled by knee or foot.",
+          "de": "Flachbett, Stichwähler und eine eigene Einstellung für Knopflöcher. Das Tempo wird mit Knie oder Fuß gesteuert."
+        },
+        "kilder": [
+          "bernina-manual-640-642"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Prøv knapphullet på en rest av det samme stoffet først. Er du ferdig med knapphullene, må du huske å stille tilbake til zigzag eller rettsøm, ellers blir neste søm feil.",
+          "da": "Prøv knaphullet på en rest af det samme stof først. Er du færdig med knaphullerne, skal du huske at stille tilbage til zigzag eller ligesøm, ellers bliver næste søm forkert.",
+          "sv": "Prova knapphålet på en rest av samma tyg först. När du är klar med knapphålen måste du komma ihåg att ställa tillbaka till sicksack eller raksöm, annars blir nästa söm fel.",
+          "en": "Try the buttonhole on a scrap of the same fabric first. When you have finished the buttonholes, remember to set it back to zigzag or straight stitch, or the next seam will go wrong.",
+          "de": "Probiere das Knopfloch zuerst auf einem Rest desselben Stoffs. Bist du mit den Knopflöchern fertig, denke daran, wieder auf Zickzack oder Geradstich zu stellen, sonst misslingt die nächste Naht."
+        },
+        "kilder": [
+          "bernina-manual-640-642"
+        ],
+        "mellomtittel": {
+          "no": "Tips når du syr",
+          "da": "Tips, når du syr",
+          "sv": "Tips när du syr",
+          "en": "Tips when you sew",
+          "de": "Tipps beim Nähen"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Bytt bare sting når nålen er oppe av stoffet. Velgeren går av seg selv tilbake når du løser den ut.",
+          "da": "Skift kun sting, når nålen er oppe af stoffet. Vælgeren går af sig selv tilbage, når du løser den ud.",
+          "sv": "Byt bara stygn när nålen är uppe ur tyget. Väljaren går tillbaka av sig själv när du lossar den.",
+          "en": "Change stitch only when the needle is out of the fabric. The selector goes back by itself when you release it.",
+          "de": "Wechsle den Stich nur, wenn die Nadel aus dem Stoff ist. Der Wähler geht von selbst zurück, wenn du ihn löst."
+        },
+        "kilder": [
+          "bernina-manual-640-642"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "for",
+        "til": "maskin-bernina-540",
+        "tekst": {
+          "no": "Favoriten den bygger på.",
+          "da": "Favoritten, den bygger på.",
+          "sv": "Favoriten den bygger på.",
+          "en": "The Favorit it is based on.",
+          "de": "Die Favorit, auf der sie aufbaut."
+        }
+      },
+      {
+        "slag": "etter",
+        "til": "maskin-bernina-740",
+        "tekst": {
+          "no": "Favoriten som viser mønsteret i et vindu.",
+          "da": "Favoritten, der viser mønstret i et vindue.",
+          "sv": "Favoriten som visar mönstret i ett fönster.",
+          "en": "The Favorit that shows the pattern in a window.",
+          "de": "Die Favorit, die das Muster in einem Fenster zeigt."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

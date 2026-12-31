@@ -1,0 +1,519 @@
+{
+  "id": "bernina-807",
+  "merke": "Bernina",
+  "modell": "Minimatic 807",
+  "klasse": "807",
+  "undermerker": [],
+  "aar_fra": 1970,
+  "aar_til": null,
+  "datering_type": "introduksjon",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705 B",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1970",
+        "da": "Fra 1970",
+        "sv": "Från 1970",
+        "en": "From 1970",
+        "de": "Ab 1970"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "sewalot-bernina"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 B",
+        "da": "705 B",
+        "sv": "705 B",
+        "en": "705 B",
+        "de": "705 B"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Sju sømmer, blant annet zigzag, stretchsøm og overlock",
+        "da": "Syv sømme, blandt andet zigzag, stretchsøm og overlock",
+        "sv": "Sju sömmar, bland annat sicksack, stretchsöm och overlock",
+        "en": "Seven stitches, including zigzag, stretch stitch and overlock",
+        "de": "Sieben Stiche, darunter Zickzack, Stretchstich und Overlock"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor på 85 watt",
+        "da": "Motor på 85 watt",
+        "sv": "Motor på 85 watt",
+        "en": "85-watt motor",
+        "de": "Motor mit 85 Watt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med friarm.",
+    "da": "Symaskine fra Bernina med friarm.",
+    "sv": "Symaskin från Bernina med friarm.",
+    "en": "A Bernina sewing machine with a free arm.",
+    "de": "Nähmaschine von Bernina mit Freiarm."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Sju sømmer og en bok du skriver ferdig",
+      "da": "Syv sømme og en bog, du skriver færdig",
+      "sv": "Sju sömmar och en bok du skriver färdig",
+      "en": "Seven stitches and a book you finish yourself",
+      "de": "Sieben Stiche und ein Buch, das du fertig schreibst"
+    },
+    "sporsmal": {
+      "no": "Hva trenger en symaskin å kunne i et vanlig hjem?",
+      "da": "Hvad skal en symaskine kunne i et almindeligt hjem?",
+      "sv": "Vad behöver en symaskin kunna i ett vanligt hem?",
+      "en": "What does a sewing machine need to do in an ordinary home?",
+      "de": "Was muss eine Nähmaschine in einem gewöhnlichen Haushalt können?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "«Bernina: $255» sto det i en annonse i det australske bladet New Idea 29. september 1973. Den viser en hvit symaskin med friarm og en brosjyre med bilde av en kvinne som bærer en koffert. Brosjyren forklarer hvorfor symaskinen er verdt hver cent, lover teksten.",
+          "da": "«Bernina: $255» stod der i en annonce i det australske blad New Idea den 29. september 1973. Den viser en hvid symaskine med friarm og en brochure med et billede af en kvinde, der bærer en kuffert. Brochuren forklarer, hvorfor symaskinen er hver cent værd, lover teksten.",
+          "sv": "«Bernina: $255» stod det i en annons i den australiska tidningen New Idea den 29 september 1973. Den visar en vit symaskin med friarm och en broschyr med en bild av en kvinna som bär en väska. Broschyren förklarar varför symaskinen är värd varenda cent, lovar texten.",
+          "en": "«Bernina: $255» said an advertisement in the Australian magazine New Idea on 29 September 1973. It shows a white sewing machine with a free arm and a brochure with a picture of a woman carrying a case. The brochure explains why the sewing machine is worth every cent, the text promises.",
+          "de": "«Bernina: $255» stand in einer Anzeige in der australischen Zeitschrift New Idea vom 29. September 1973. Sie zeigt eine weiße Nähmaschine mit Freiarm und eine Broschüre mit dem Bild einer Frau, die einen Koffer trägt. Die Broschüre erkläre, warum die Nähmaschine jeden Cent wert sei, verspricht der Text."
+        },
+        "kilder": [
+          "bernina-annonse-new-idea-1973"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Annonsen lover også tretti års garanti og at du ikke betaler for funksjoner du aldri får bruk for. Modellen er ikke lett å lese, men beskrivelsen passer godt på Bernina Minimatic 807, som var kommet tre år før.",
+          "da": "Annoncen lover også tredive års garanti, og at du ikke betaler for funktioner, du aldrig får brug for. Modellen er ikke let at læse, men beskrivelsen passer godt på Bernina Minimatic 807, som var kommet tre år før.",
+          "sv": "Annonsen lovar också trettio års garanti och att du inte betalar för funktioner du aldrig får användning för. Modellen är inte lätt att läsa, men beskrivningen passar bra på Bernina Minimatic 807, som hade kommit tre år tidigare.",
+          "en": "The advertisement also promises a thirty-year guarantee, and that you do not pay for features you will never need. The model is not easy to read, but the description fits the Bernina Minimatic 807, which had come out three years earlier.",
+          "de": "Die Anzeige verspricht auch dreißig Jahre Garantie und dass du nicht für Funktionen bezahlst, die du nie brauchst. Das Modell ist schwer zu lesen, aber die Beschreibung passt gut zur Bernina Minimatic 807, die drei Jahre zuvor herausgekommen war."
+        },
+        "kilder": [
+          "bernina-annonse-new-idea-1973",
+          "sewalot-bernina"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina i Steckborn i Sveits valgte ut sju sømmer: rettsøm, zigzag, blindsting, tråklesting, universalsøm, stretchsøm og overlock. Pyntesting er det ingen av. Flere av sømmene er laget for jersey og andre stoffer som strekker seg.",
+          "da": "Bernina i Steckborn i Schweiz udvalgte syv sømme: ligesøm, zigzag, blindsting, risting, universalsøm, stretchsøm og overlock. Pyntesting er der ingen af. Flere af sømmene er lavet til jersey og andre stoffer, der strækker sig.",
+          "sv": "Bernina i Steckborn i Schweiz valde ut sju sömmar: raksöm, sicksack, blindstygn, tråckelstygn, universalsöm, stretchsöm och overlock. Dekorstygn finns det inga. Flera av sömmarna är gjorda för jersey och andra tyger som töjer sig.",
+          "en": "Bernina in Steckborn in Switzerland chose seven stitches: straight, zigzag, blind stitch, running stitch, universal stitch, stretch stitch and overlock. There are no decorative stitches. Several of the seven are made for jersey and other fabrics that stretch.",
+          "de": "Bernina in Steckborn in der Schweiz wählte sieben Stiche aus: Geradstich, Zickzack, Blindstich, Nähstich, Universalstich, Stretchstich und Overlock. Zierstiche gibt es keine. Mehrere der sieben sind für Jersey und andere dehnbare Stoffe gemacht."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "mellomtittel": {
+          "no": "Sju sømmer",
+          "da": "Syv sømme",
+          "sv": "Sju sömmar",
+          "en": "Seven stitches",
+          "de": "Sieben Stiche"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Den syr omtrent 1100 sting i minuttet. En bryter setter ned farten til det halve når du vil ha bedre kontroll.",
+          "da": "Den syr omkring 1100 sting i minuttet. En kontakt sætter farten ned til det halve, når du vil have bedre kontrol.",
+          "sv": "Den syr ungefär 1100 stygn i minuten. En omkopplare sänker farten till hälften när du vill ha bättre kontroll.",
+          "en": "It sews about 1,100 stitches a minute. A switch halves the speed when you want better control.",
+          "de": "Sie näht etwa 1100 Stiche in der Minute. Ein Schalter halbiert das Tempo, wenn du mehr Kontrolle willst."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Manualen heter «My Bernina Guide». I de røde feltene skulle du lime inn prøvene du sydde da forhandleren lærte deg opp. Det er også satt av plass til forhandlerens notater fra hjemmebesøk.",
+          "da": "Manualen hedder «My Bernina Guide». I de røde felter skulle du lime de prøver ind, du syede, da forhandleren lærte dig op. Der er også sat plads af til forhandlerens noter fra hjemmebesøg.",
+          "sv": "Manualen heter «My Bernina Guide». I de röda fälten skulle du klistra in proverna du sydde när handlaren lärde upp dig. Där finns också plats för handlarens anteckningar från hembesök.",
+          "en": "The manual is called «My Bernina Guide». In the red fields you were to glue the samples you sewed when the dealer taught you. There is also space for the dealer's notes from home visits.",
+          "de": "Die Anleitung heißt «My Bernina Guide». In die roten Felder solltest du die Proben kleben, die du beim Einlernen durch den Händler genäht hast. Es gibt auch Platz für Notizen des Händlers von Hausbesuchen."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "mellomtittel": {
+          "no": "En bok med røde felter",
+          "da": "En bog med røde felter",
+          "sv": "En bok med röda fält",
+          "en": "A book with red fields",
+          "de": "Ein Buch mit roten Feldern"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Rådene er jordnære. Sett deg midt foran nålen, ikke midt foran symaskinen. Hvil albuene på bordet. Og la trådspenningen være i fred, for den trenger sjelden å endres.",
+          "da": "Rådene er jordnære. Sæt dig midt foran nålen, ikke midt foran symaskinen. Hvil albuerne på bordet. Og lad trådspændingen være i fred, for den behøver sjældent at blive ændret.",
+          "sv": "Råden är jordnära. Sätt dig mitt för nålen, inte mitt för symaskinen. Vila armbågarna på bordet. Och låt trådspänningen vara i fred, för den behöver sällan ändras.",
+          "en": "The advice is down to earth. Sit directly in front of the needle, not in front of the middle of the sewing machine. Rest your elbows on the table. And leave the thread tension alone, for it seldom needs changing.",
+          "de": "Die Ratschläge sind bodenständig. Setz dich direkt vor die Nadel, nicht vor die Mitte der Nähmaschine. Stütze die Ellbogen auf den Tisch. Und lass die Fadenspannung in Ruhe, denn sie muss selten geändert werden."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den veier 8,1 kg, og 12,2 kg med koffert. Kofferten har en side som kan felles ned. [[maskin-bernina-810|Bernina 810]] har håndtak og støvtrekk i stedet, og [[maskin-bernina-817|Bernina 817]] er flat.",
+          "da": "Den vejer 8,1 kg, og 12,2 kg med kuffert. Kufferten har en side, der kan klappes ned. [[maskin-bernina-810|Bernina 810]] har håndtag og støvovertræk i stedet, og [[maskin-bernina-817|Bernina 817]] er flad.",
+          "sv": "Den väger 8,1 kg, och 12,2 kg med väska. Väskan har en sida som kan fällas ner. [[maskin-bernina-810|Bernina 810]] har handtag och dammskydd i stället, och [[maskin-bernina-817|Bernina 817]] är plan.",
+          "en": "It weighs 8.1 kg, and 12.2 kg with its case. The case has a side that folds down. The [[maskin-bernina-810|Bernina 810]] has a handle and a dust cover instead, and the [[maskin-bernina-817|Bernina 817]] has a flat bed.",
+          "de": "Sie wiegt 8,1 kg, mit Koffer 12,2 kg. Der Koffer hat eine Seite, die sich herunterklappen lässt. Die [[maskin-bernina-810|Bernina 810]] hat stattdessen einen Griff und eine Staubhülle, und die [[maskin-bernina-817|Bernina 817]] hat ein Flachbett."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Vri hjulet mot deg til nålen står øverst, og løsne skruen.",
+          "da": "Drej hjulet mod dig, til nålen står øverst, og løsn skruen.",
+          "sv": "Vrid hjulet mot dig tills nålen står överst, och lossa skruven.",
+          "en": "Turn the wheel towards you until the needle is at the top, and loosen the screw.",
+          "de": "Drehe das Handrad zu dir, bis die Nadel oben steht, und löse die Schraube."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "mellomtittel": {
+          "no": "Sett inn nålen",
+          "da": "Sæt nålen i",
+          "sv": "Sätt i nålen",
+          "en": "Insert the needle",
+          "de": "Nadel einsetzen"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Bruk nål av system 705 B, med den flate siden bak.",
+          "da": "Brug nål af system 705 B, med den flade side bagtil.",
+          "sv": "Använd nål av system 705 B, med den platta sidan bakåt.",
+          "en": "Use a system 705 B needle, with the flat side at the back.",
+          "de": "Nimm eine Nadel System 705 B, mit der flachen Seite nach hinten."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skyv den helt opp, og stram skruen.",
+          "da": "Skub den helt op, og stram skruen.",
+          "sv": "Skjut upp den helt och dra åt skruven.",
+          "en": "Push it all the way up and tighten the screw.",
+          "de": "Schiebe sie ganz nach oben und ziehe die Schraube fest."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Træ nålen forfra og bakover. Den hvite platen på trykkfoten gjør øyet lettere å se.",
+          "da": "Tråd nålen forfra og bagud. Den hvide plade på trykfoden gør øjet lettere at se.",
+          "sv": "Trä nålen framifrån och bakåt. Den vita plattan på pressarfoten gör ögat lättare att se.",
+          "en": "Thread the needle from front to back. The white plate on the presser foot makes the eye easier to see.",
+          "de": "Fädle die Nadel von vorn nach hinten ein. Die weiße Platte am Nähfuß macht das Öhr besser sichtbar."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett nålen og trykkfoten opp.",
+          "da": "Sæt nålen og trykfoden op.",
+          "sv": "Ställ nålen och pressarfoten uppe.",
+          "en": "Raise the needle and the presser foot.",
+          "de": "Stelle Nadel und Nähfuß nach oben."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "mellomtittel": {
+          "no": "Bytt trykkfot",
+          "da": "Skift trykfod",
+          "sv": "Byt pressarfot",
+          "en": "Change the presser foot",
+          "de": "Nähfuß wechseln"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Løft den lille hendelen foran, så faller foten av.",
+          "da": "Løft det lille håndtag foran, så falder foden af.",
+          "sv": "Lyft den lilla spaken framtill, så faller foten av.",
+          "en": "Lift the small lever at the front, and the foot drops off.",
+          "de": "Hebe den kleinen Hebel vorn an, dann fällt der Fuß ab."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Hold den nye foten under stangen, og trykk hendelen ned igjen.",
+          "da": "Hold den nye fod under stangen, og tryk håndtaget ned igen.",
+          "sv": "Håll den nya foten under stången och tryck ner spaken igen.",
+          "en": "Hold the new foot under the bar and press the lever down again.",
+          "de": "Halte den neuen Fuß unter die Stange und drücke den Hebel wieder hinunter."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Trekk ut støpselet, og sett nålen øverst.",
+          "da": "Træk stikket ud, og sæt nålen øverst.",
+          "sv": "Dra ut stickkontakten och ställ nålen överst.",
+          "en": "Pull out the plug and raise the needle to the top.",
+          "de": "Ziehe den Stecker und stelle die Nadel nach oben."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "mellomtittel": {
+          "no": "Rengjør griperen",
+          "da": "Rengør griberen",
+          "sv": "Rengör griparen",
+          "en": "Clean the hook",
+          "de": "Greifer reinigen"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Åpne luken på friarmen, og ta ut spolehuset.",
+          "da": "Åbn lågen på friarmen, og tag spolehuset ud.",
+          "sv": "Öppna luckan på friarmen och ta ut spolkapseln.",
+          "en": "Open the cover on the free arm and take out the bobbin case.",
+          "de": "Öffne die Klappe am Freiarm und nimm die Spulenkapsel heraus."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Trykk låsen til venstre, så låsebøylen faller ned.",
+          "da": "Tryk låsen til venstre, så låsebøjlen falder ned.",
+          "sv": "Tryck låset åt vänster så att låsbygeln faller ner.",
+          "en": "Press the latch to the left so that the locking bracket drops down.",
+          "de": "Drücke die Sperre nach links, damit der Verschlussbügel herunterklappt."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Ta ut griperen, og børst bort lo og tråd. Bruk ikke noe av metall.",
+          "da": "Tag griberen ud, og børst fnug og tråd væk. Brug ikke noget af metal.",
+          "sv": "Ta ut griparen och borsta bort ludd och tråd. Använd inget av metall.",
+          "en": "Take out the hook and brush away lint and thread. Do not use anything made of metal.",
+          "de": "Nimm den Greifer heraus und bürste Flusen und Faden weg. Nimm nichts aus Metall."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Ha én dråpe olje i sporet, og sett alt tilbake til bøylen klikker.",
+          "da": "Kom én dråbe olie i sporet, og sæt det hele tilbage, til bøjlen klikker.",
+          "sv": "Ha en droppe olja i spåret och sätt tillbaka allt tills bygeln klickar.",
+          "en": "Put one drop of oil in the race, and put everything back until the bracket clicks.",
+          "de": "Gib einen Tropfen Öl in die Laufbahn und setze alles wieder ein, bis der Bügel einrastet."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Har den stått kaldt, trenger oljen omtrent en time i et varmt rom før den flyter igjen. Syr den fortsatt tregt, kan det være tråd i griperen eller en rem som er for stram.",
+          "da": "Har den stået koldt, skal olien have omkring en time i et varmt rum, før den flyder igen. Syr den stadig trægt, kan der være tråd i griberen, eller en rem kan være for stram.",
+          "sv": "Har den stått kallt behöver oljan ungefär en timme i ett varmt rum innan den flyter igen. Syr den fortfarande trögt kan det finnas tråd i griparen, eller en rem som är för stram.",
+          "en": "If it has been kept in the cold, the oil needs about an hour in a warm room before it flows again. If it still sews slowly, there may be thread in the hook or a belt that is too tight.",
+          "de": "Hat sie kalt gestanden, braucht das Öl etwa eine Stunde in einem warmen Raum, bis es wieder fließt. Näht sie weiterhin träge, sitzt vielleicht Faden im Greifer, oder ein Riemen ist zu straff."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "mellomtittel": {
+          "no": "Når den går tregt",
+          "da": "Når den går trægt",
+          "sv": "När den går trögt",
+          "en": "When it runs slowly",
+          "de": "Wenn sie träge läuft"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "for",
+        "til": "maskin-bernina-707",
+        "tekst": {
+          "no": "Den eldre Minimatic, testet i Norge i 1971.",
+          "da": "Den ældre Minimatic, testet i Norge i 1971.",
+          "sv": "Den äldre Minimatic, testad i Norge 1971.",
+          "en": "The older Minimatic, tested in Norway in 1971.",
+          "de": "Die ältere Minimatic, 1971 in Norwegen getestet."
+        }
+      },
+      {
+        "slag": "etter",
+        "til": "maskin-bernina-830",
+        "tekst": {
+          "no": "Storesøsteren med pyntesting kom året etter.",
+          "da": "Storesøsteren med pyntesting kom året efter.",
+          "sv": "Storasystern med dekorstygn kom året därpå.",
+          "en": "The big sister with decorative stitches came the year after.",
+          "de": "Die große Schwester mit Zierstichen kam ein Jahr später."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}
