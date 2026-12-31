@@ -61,16 +61,14 @@
     },
     "sted": {
       "tekst": {
-        "no": "Fabrikken er ikke bekreftet. Symaskinen er laget i Japan.",
-        "da": "Fabrikken er ikke bekræftet. Symaskinen er lavet i Japan.",
-        "sv": "Fabriken är inte bekräftad. Symaskinen är tillverkad i Japan.",
-        "en": "The factory is not confirmed. The sewing machine was made in Japan.",
-        "de": "Das Werk ist nicht bestätigt. Die Nähmaschine wurde in Japan gebaut."
+        "no": "Fabrikken og landet er ikke bekreftet.",
+        "da": "Fabrikken og landet er ikke bekræftet.",
+        "sv": "Fabriken och landet är inte bekräftade.",
+        "en": "The factory and the country are not confirmed.",
+        "de": "Werk und Land sind nicht bestätigt."
       },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "universal-knb-manual"
-      ]
+      "nivaa": "trenger_kilde",
+      "kilder": []
     },
     "sting": {
       "tekst": {
@@ -158,11 +156,11 @@
     "historie": [
       {
         "tekst": {
-          "no": "Universal er bare navnet som står på symaskinen. Like symaskiner ble solgt under mange andre navn.",
-          "da": "Universal er kun det navn, der står på symaskinen. Ens symaskiner blev solgt under mange andre navne.",
-          "sv": "Universal är bara namnet som står på symaskinen. Likadana symaskiner såldes under många andra namn.",
-          "en": "Universal is only the name on the sewing machine. Identical sewing machines were sold under many other names.",
-          "de": "Universal ist nur der Name auf der Nähmaschine. Gleiche Nähmaschinen wurden unter vielen anderen Namen verkauft."
+          "no": "Universal er navnet som står på symaskinen. Manualen oppgir verken land eller produsent.",
+          "da": "Universal er navnet, der står på symaskinen. Manualen oplyser hverken land eller producent.",
+          "sv": "Universal är namnet som står på symaskinen. Manualen anger varken land eller tillverkare.",
+          "en": "Universal is the name on the sewing machine. The manual states neither the country nor the manufacturer.",
+          "de": "Universal ist der Name auf der Nähmaschine. Die Anleitung nennt weder Land noch Hersteller."
         },
         "kilder": [
           "universal-knb-manual"
