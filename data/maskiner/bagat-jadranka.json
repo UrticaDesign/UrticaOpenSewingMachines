@@ -59,8 +59,16 @@
       "nivaa": "kildebelagt_utkast",
       "kilder": [
         "bagat-jadranka-manual",
-        "tportal-bagat-2010"
-      ]
+        "tportal-bagat-2010",
+        "bagat-jadranka-navnet"
+      ],
+      "merknad": {
+        "no": "Navnet brukes også på en symaskin som selges i dag.",
+        "da": "Navnet bruges også på en symaskine, der sælges i dag.",
+        "sv": "Namnet används också på en symaskin som säljs i dag.",
+        "en": "The name is also used for a sewing machine sold today.",
+        "de": "Der Name wird auch für eine heute verkaufte Nähmaschine verwendet."
+      }
     },
     "sted": {
       "tekst": {
@@ -170,6 +178,18 @@
         },
         "kilder": [
           "tportal-bagat-2010"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bagat selger i dag en symaskin med samme navn og forklarer det med Adriaterhavet, Jadransko more på kroatisk. Om det også var grunnen den gangen, er ikke kjent.",
+          "da": "Bagat sælger i dag en symaskine med samme navn og forklarer det med Adriaterhavet, Jadransko more på kroatisk. Om det også var grunden dengang, vides ikke.",
+          "sv": "Bagat säljer i dag en symaskin med samma namn och förklarar det med Adriatiska havet, Jadransko more på kroatiska. Om det också var skälet då är inte känt.",
+          "en": "Bagat today sells a sewing machine with the same name and explains it by the Adriatic Sea, Jadransko more in Croatian. Whether that was also the reason back then is not known.",
+          "de": "Bagat verkauft heute eine Nähmaschine mit demselben Namen und erklärt ihn mit der Adria, auf Kroatisch Jadransko more. Ob das auch damals der Grund war, ist nicht bekannt."
+        },
+        "kilder": [
+          "bagat-jadranka-navnet"
         ]
       }
     ],

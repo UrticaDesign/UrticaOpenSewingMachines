@@ -1,0 +1,272 @@
+{
+  "id": "bernina-741",
+  "merke": "Bernina",
+  "modell": "741",
+  "klasse": "741",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-740"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [
+    "knespak",
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "130 (15x1)",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-740-741-742"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "130, også kalt 15x1",
+        "da": "130, også kaldt 15x1",
+        "sv": "130, kallas också 15x1",
+        "en": "130, also called 15x1",
+        "de": "130, auch 15x1 genannt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-740-741-742"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-740-741-742"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm, fire pyntesting og knapphull",
+        "da": "Ligesøm, zigzagsøm, fire pyntesting og knaphul",
+        "sv": "Raksöm, sicksacksöm, fyra dekorstygn och knapphål",
+        "en": "Straight stitch, zigzag, four decorative stitches and buttonholes",
+        "de": "Geradstich, Zickzack, vier Zierstiche und Knopflöcher"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-740-741-742"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Liggende motor bak med kilerem",
+        "da": "Liggende motor bagtil med kilerem",
+        "sv": "Liggande motor baktill med kilrem",
+        "en": "Horizontal motor at the back with a V-belt",
+        "de": "Liegender Motor hinten mit Keilriemen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-740-741-742"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fot eller kne",
+        "da": "Fod eller knæ",
+        "sv": "Fot eller knä",
+        "en": "Foot or knee",
+        "de": "Fuß oder Knie"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-740-741-742"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Fire mønstre i vinduet",
+      "da": "Fire mønstre i vinduet",
+      "sv": "Fyra mönster i fönstret",
+      "en": "Four patterns in the window",
+      "de": "Vier Muster im Fenster"
+    },
+    "sporsmal": {
+      "no": "Hvem passet den mellomste Favoriten for?",
+      "da": "Hvem passede den mellemste Favorit til?",
+      "sv": "Vem passade den mellersta Favoriten för?",
+      "en": "Whom did the middle Favorit suit?",
+      "de": "Zu wem passte die mittlere Favorit?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Bernina 741 har det samme lille mønstervinduet som [[maskin-bernina-740|Bernina Favorit 740]], men bare fire pyntesting å vise i det. I manualen er de fire merket med en stjerne.",
+          "da": "Bernina 741 har det samme lille mønstervindue som [[maskin-bernina-740|Bernina Favorit 740]], men kun fire pyntesting at vise i det. I manualen er de fire mærket med en stjerne.",
+          "sv": "Bernina 741 har samma lilla mönsterfönster som [[maskin-bernina-740|Bernina Favorit 740]], men bara fyra dekorstygn att visa i det. I manualen är de fyra märkta med en stjärna.",
+          "en": "The Bernina 741 has the same little pattern window as the [[maskin-bernina-740|Bernina Favorit 740]], but only four decorative stitches to show in it. In the manual the four are marked with a star.",
+          "de": "Die Bernina 741 hat dasselbe kleine Musterfenster wie die [[maskin-bernina-740|Bernina Favorit 740]], aber nur vier Zierstiche, die darin zu sehen sind. In der Anleitung sind die vier mit einem Stern gekennzeichnet."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina i Steckborn i Sveits bygde den på samme måte som storesøsteren: flat plate, liggende motor bak og kilerem. I esken lå det færre trykkføtter.",
+          "da": "Bernina i Steckborn i Schweiz byggede den på samme måde som storesøsteren: flad plade, liggende motor bagtil og kilerem. I æsken lå der færre trykfødder.",
+          "sv": "Bernina i Steckborn i Schweiz byggde den på samma sätt som storasystern: plan platta, liggande motor baktill och kilrem. I asken låg det färre pressarfötter.",
+          "en": "Bernina in Steckborn in Switzerland built it in the same way as its big sister: flat bed, horizontal motor at the back and a V-belt. There were fewer presser feet in the box.",
+          "de": "Bernina in Steckborn in der Schweiz baute sie wie die große Schwester: Flachbett, liegender Motor hinten und Keilriemen. Im Kasten lagen weniger Nähfüße."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den som mest sydde klær, men ville ha en bord på en krage eller et forkle av og til, fikk det til med denne.",
+          "da": "Den, der mest syede tøj, men ville have en bort på en krave eller et forklæde af og til, kunne klare det med denne.",
+          "sv": "Den som mest sydde kläder, men ville ha en bård på en krage eller ett förkläde ibland, klarade det med den här.",
+          "en": "Those who mostly sewed clothes, but wanted a border on a collar or an apron now and then, could manage it with this one.",
+          "de": "Wer vor allem Kleidung nähte, aber ab und zu eine Bordüre an einem Kragen oder einer Schürze wollte, kam mit dieser zurecht."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Træing, trådprøven og stell er likt for hele rekken og står på siden om [[maskin-bernina-740|Bernina Favorit 740]].",
+          "da": "Trådning, trådprøven og pleje er ens for hele rækken og står på siden om [[maskin-bernina-740|Bernina Favorit 740]].",
+          "sv": "Trädning, trådprovet och skötsel är lika för hela raden och finns på sidan om [[maskin-bernina-740|Bernina Favorit 740]].",
+          "en": "Threading, the thread test and care are the same for the whole range and are on the page about the [[maskin-bernina-740|Bernina Favorit 740]].",
+          "de": "Einfädeln, Fadenprobe und Pflege sind für die ganze Reihe gleich und stehen auf der Seite über die [[maskin-bernina-740|Bernina Favorit 740]]."
+        },
+        "kilder": [],
+        "mellomtittel": {
+          "no": "Veiledninger",
+          "da": "Vejledninger",
+          "sv": "Instruktioner",
+          "en": "Instructions",
+          "de": "Schritt für Schritt"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-740",
+        "tekst": {
+          "no": "Favoriten med tjue pyntesting, og veiledningene for alle tre.",
+          "da": "Favoritten med tyve pyntesting og vejledningerne for alle tre.",
+          "sv": "Favoriten med tjugo dekorstygn, och instruktionerna för alla tre.",
+          "en": "The Favorit with twenty decorative stitches, and the instructions for all three.",
+          "de": "Die Favorit mit zwanzig Zierstichen und die Schritte für alle drei."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

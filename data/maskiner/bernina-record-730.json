@@ -3,11 +3,7 @@
   "merke": "Bernina",
   "modell": "Record 730",
   "klasse": "730",
-  "undermerker": [
-    "730",
-    "731",
-    "732"
-  ],
+  "undermerker": [],
   "aar_fra": 1967,
   "aar_til": 1970,
   "datering_type": "estimat",
@@ -89,16 +85,15 @@
     },
     "sting": {
       "tekst": {
-        "no": "Rettsøm, zigzagsøm, pyntesøm og automatisk knapphull",
-        "da": "Ligesøm, zigzagsøm, pyntesøm og automatisk knaphul",
-        "sv": "Raksöm, sicksacksöm, dekorsöm och automatiskt knapphål",
-        "en": "Straight, zigzag, decorative stitches and automatic buttonhole",
-        "de": "Geradstich, Zickzack, Zierstich und automatisches Knopfloch"
+        "no": "Rettsøm, zigzagsøm, tjue pyntesting og automatisk knapphull",
+        "da": "Ligesøm, zigzagsøm, tyve pyntesting og automatisk knaphul",
+        "sv": "Raksöm, sicksacksöm, tjugo dekorstygn och automatiskt knapphål",
+        "en": "Straight stitch, zigzag, twenty decorative stitches and automatic buttonhole",
+        "de": "Geradstich, Zickzack, zwanzig Zierstiche und automatisches Knopfloch"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
-        "bernina-730-manual",
-        "nmv-bernina"
+        "bernina-730-manual"
       ]
     },
     "drivverk": {
@@ -261,5 +256,525 @@
         ]
       }
     ]
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Tjue mønstre og to ledige hender",
+      "da": "Tyve mønstre og to frie hænder",
+      "sv": "Tjugo mönster och två lediga händer",
+      "en": "Twenty patterns and two free hands",
+      "de": "Zwanzig Muster und zwei freie Hände"
+    },
+    "sporsmal": {
+      "no": "Hva skulle den som sydde, slippe å tenke på?",
+      "da": "Hvad skulle den, der syede, slippe for at tænke på?",
+      "sv": "Vad skulle den som sydde slippa tänka på?",
+      "en": "What was the person sewing to be spared thinking about?",
+      "de": "Woran sollte beim Nähen niemand mehr denken müssen?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Velg mønsteret, still inn spaken, og tenk så bare på å styre stoffet med begge hendene. Slik beskriver manualen til Bernina Record 730 de tjue pyntestingene. Symaskinen skulle ta seg av det vanskelige, og den som sydde, skulle få ro til resten.",
+          "da": "Vælg mønstret, indstil håndtaget, og tænk så kun på at styre stoffet med begge hænder. Sådan beskriver manualen til Bernina Record 730 de tyve pyntesting. Symaskinen skulle tage sig af det svære, og den, der syede, skulle få ro til resten.",
+          "sv": "Välj mönstret, ställ in spaken och tänk sedan bara på att styra tyget med båda händerna. Så beskriver manualen till Bernina Record 730 de tjugo dekorstygnen. Symaskinen skulle ta hand om det svåra, och den som sydde skulle få ro till resten.",
+          "en": "Choose the pattern, set the lever, and then think only of guiding the fabric with both hands. This is how the manual for the Bernina Record 730 describes the twenty decorative stitches. The sewing machine was to take care of the difficult part, and the person sewing was to have peace for the rest.",
+          "de": "Wähle das Muster, stelle den Hebel ein und denke dann nur noch daran, den Stoff mit beiden Händen zu führen. So beschreibt die Anleitung zur Bernina Record 730 die zwanzig Zierstiche. Die Nähmaschine sollte das Schwierige übernehmen, damit beim Nähen Ruhe für den Rest blieb."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina i Steckborn i Sveits lot den avløse [[maskin-bernina-530|Bernina Record 530]]. En firmahistorie oppgir at den kom i 1963, og en bevart symaskin er datert 1967. En tysk samler daterer sin til omtrent 1967 til 1970.",
+          "da": "Bernina i Steckborn i Schweiz lod den afløse [[maskin-bernina-530|Bernina Record 530]]. En firmahistorie oplyser, at den kom i 1963, og en bevaret symaskine er dateret 1967. En tysk samler daterer sin til omkring 1967 til 1970.",
+          "sv": "Bernina i Steckborn i Schweiz lät den avlösa [[maskin-bernina-530|Bernina Record 530]]. En företagshistorik uppger att den kom 1963, och en bevarad symaskin är daterad 1967. En tysk samlare daterar sin till ungefär 1967 till 1970.",
+          "en": "Bernina in Steckborn in Switzerland let it take over from the [[maskin-bernina-530|Bernina Record 530]]. A company history says it came in 1963, and a surviving sewing machine is dated 1967. A German collector dates his to about 1967 to 1970.",
+          "de": "Bernina in Steckborn in der Schweiz ließ sie die [[maskin-bernina-530|Bernina Record 530]] ablösen. Laut einer Firmengeschichte kam sie 1963, und eine erhaltene Nähmaschine ist auf 1967 datiert. Ein deutscher Sammler datiert seine auf etwa 1967 bis 1970."
+        },
+        "kilder": [
+          "fundinguniverse-bernina",
+          "eyemaozi-bernina",
+          "nmv-bernina"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "I 1963 kom også det Bernina kaller frihåndssystemet: en spak ved kneet som løfter trykkfoten og samtidig senker transportøren. Da kan du snu arbeidet uten å slippe stoffet.",
+          "da": "I 1963 kom også det, Bernina kalder frihåndssystemet: et håndtag ved knæet, der løfter trykfoden og samtidig sænker transportøren. Så kan du vende arbejdet uden at slippe stoffet.",
+          "sv": "År 1963 kom också det Bernina kallar frihandssystemet: en spak vid knät som lyfter pressarfoten och samtidigt sänker mataren. Då kan du vända arbetet utan att släppa tyget.",
+          "en": "In 1963 came also what Bernina calls the free-hand system: a lever at the knee that lifts the presser foot and lowers the feed dog at the same time. You can then turn the work without letting go of the fabric.",
+          "de": "1963 kam auch das, was Bernina Freihandsystem nennt: ein Hebel am Knie, der den Nähfuß hebt und zugleich den Transporteur versenkt. So kannst du die Arbeit drehen, ohne den Stoff loszulassen."
+        },
+        "kilder": [
+          "bernina-historie"
+        ],
+        "mellomtittel": {
+          "no": "Kneet får en ny jobb",
+          "da": "Knæet får et nyt job",
+          "sv": "Knät får ett nytt jobb",
+          "en": "The knee gets a new job",
+          "de": "Das Knie bekommt eine neue Aufgabe"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Tråden er blitt enklere også. Før måtte den træs gjennom øyne, men nå legger du den i et spor på toppen, slik det også er på [[maskin-bernina-700|Bernina 700]].",
+          "da": "Tråden er også blevet lettere. Før skulle den trædes gennem øjne, men nu lægger du den i et spor på toppen, ligesom på [[maskin-bernina-700|Bernina 700]].",
+          "sv": "Tråden har också blivit enklare. Tidigare måste den träs genom öglor, men nu lägger du den i ett spår på ovansidan, precis som på [[maskin-bernina-700|Bernina 700]].",
+          "en": "The thread has become easier too. Before, it had to be passed through eyes, but now you lay it in a slot on top, as on the [[maskin-bernina-700|Bernina 700]].",
+          "de": "Auch der Faden ist einfacher geworden. Früher musste er durch Ösen gefädelt werden, jetzt legst du ihn oben in einen Schlitz, wie bei der [[maskin-bernina-700|Bernina 700]]."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "[[maskin-bernina-731|Bernina 731]] har fire pyntesting, og [[maskin-bernina-732|Bernina 732]] har ingen. Alle tre har automatisk stopp på spoleapparatet og nåler av system 705. Den flate slektningen heter [[maskin-bernina-740|Bernina Favorit 740]].",
+          "da": "[[maskin-bernina-731|Bernina 731]] har fire pyntesting, og [[maskin-bernina-732|Bernina 732]] har ingen. Alle tre har automatisk stop på spoleapparatet og nåle af system 705. Den flade slægtning hedder [[maskin-bernina-740|Bernina Favorit 740]].",
+          "sv": "[[maskin-bernina-731|Bernina 731]] har fyra dekorstygn, och [[maskin-bernina-732|Bernina 732]] har inga. Alla tre har automatiskt stopp på spolapparaten och nålar av system 705. Den plana släktingen heter [[maskin-bernina-740|Bernina Favorit 740]].",
+          "en": "The [[maskin-bernina-731|Bernina 731]] has four decorative stitches, and the [[maskin-bernina-732|Bernina 732]] has none. All three have an automatic stop on the bobbin winder and system 705 needles. Their flat-bed relative is the [[maskin-bernina-740|Bernina Favorit 740]].",
+          "de": "Die [[maskin-bernina-731|Bernina 731]] hat vier Zierstiche, die [[maskin-bernina-732|Bernina 732]] hat keinen. Alle drei haben einen automatischen Stopp am Spulapparat und Nadeln von System 705. Die flache Verwandte heißt [[maskin-bernina-740|Bernina Favorit 740]]."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "mellomtittel": {
+          "no": "Tre søsken i samme hefte",
+          "da": "Tre søskende i samme hæfte",
+          "sv": "Tre syskon i samma häfte",
+          "en": "Three siblings in one booklet",
+          "de": "Drei Geschwister im selben Heft"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Den har friarm, motor bak og spor for tråden på toppen av armen. Til høyre på toppen sitter spaken som skifter mellom zigzag og pyntesting, og ved siden av den er velgeren med tjue symboler. Smørepunktene er merket med rødt.",
+          "da": "Den har friarm, motor bagtil og spor til tråden på toppen af armen. Til højre på toppen sidder håndtaget, der skifter mellem zigzag og pyntesting, og ved siden af det er vælgeren med tyve symboler. Smørepunkterne er mærket med rødt.",
+          "sv": "Den har friarm, motor baktill och spår för tråden på armens ovansida. Till höger på ovansidan sitter spaken som växlar mellan sicksack och dekorstygn, och bredvid den är väljaren med tjugo symboler. Smörjpunkterna är märkta med rött.",
+          "en": "It has a free arm, a motor at the back and a slot for the thread along the top of the arm. On the right of the top is the lever that switches between zigzag and decorative stitches, and beside it the selector with twenty symbols. The oiling points are marked in red.",
+          "de": "Sie hat einen Freiarm, den Motor hinten und oben auf dem Arm einen Schlitz für den Faden. Oben rechts sitzt der Hebel, der zwischen Zickzack und Zierstich umschaltet, und daneben der Wähler mit zwanzig Symbolen. Die Ölstellen sind rot markiert."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Sett nålen og trådgiveren øverst.",
+          "da": "Sæt nålen og trådgiveren øverst.",
+          "sv": "Ställ nålen och trådgivaren överst.",
+          "en": "Raise the needle and the take-up lever to the top.",
+          "de": "Stelle Nadel und Fadenhebel ganz nach oben."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "mellomtittel": {
+          "no": "Træ overtråden",
+          "da": "Tråd overtråden",
+          "sv": "Trä övertråden",
+          "en": "Thread the upper thread",
+          "de": "Oberfaden einfädeln"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett snellen på en av pinnene bak, og før tråden gjennom den lille spenningen der.",
+          "da": "Sæt trådrullen på en af pindene bagtil, og før tråden gennem den lille spænding der.",
+          "sv": "Sätt trådrullen på en av pinnarna baktill och för tråden genom den lilla spänningen där.",
+          "en": "Put the spool on one of the pins at the back, and take the thread through the small tension there.",
+          "de": "Setze die Garnrolle hinten auf einen der Stifte und führe den Faden durch die kleine Spannung dort."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Legg tråden i sporet på toppen og ned i trådspenningen midt på.",
+          "da": "Læg tråden i sporet på toppen og ned i trådspændingen midt på.",
+          "sv": "Lägg tråden i spåret på ovansidan och ner i trådspänningen på mitten.",
+          "en": "Lay the thread in the slot on top and down into the thread tension in the middle.",
+          "de": "Lege den Faden oben in den Schlitz und in der Mitte hinunter in die Fadenspannung."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Før den ned foran til trådregulatoren, og opp gjennom sporet i trådgiveren.",
+          "da": "Før den ned foran til trådregulatoren og op gennem sporet i trådgiveren.",
+          "sv": "För ner den framtill till trådregulatorn och upp genom spåret i trådgivaren.",
+          "en": "Take it down at the front to the thread regulator, and up through the slot in the take-up lever.",
+          "de": "Führe ihn vorn hinunter zum Fadenregler und durch den Schlitz im Fadenhebel nach oben."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Før den ned gjennom føringen på nålholderen, og træ nålen forfra og bakover.",
+          "da": "Før den ned gennem føringen på nåleholderen, og tråd nålen forfra og bagud.",
+          "sv": "För ner den genom trådledaren på nålhållaren och trä nålen framifrån och bakåt.",
+          "en": "Take it down through the guide on the needle holder, and thread the needle from front to back.",
+          "de": "Führe ihn durch die Führung am Nadelhalter hinunter und fädle die Nadel von vorn nach hinten ein."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Vri hjulet til nålen er helt oppe av stoffet.",
+          "da": "Drej hjulet, til nålen er helt oppe af stoffet.",
+          "sv": "Vrid hjulet tills nålen är helt uppe ur tyget.",
+          "en": "Turn the handwheel until the needle is completely out of the fabric.",
+          "de": "Drehe das Handrad, bis die Nadel ganz aus dem Stoff ist."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "mellomtittel": {
+          "no": "Velg et pyntesting",
+          "da": "Vælg et pyntesting",
+          "sv": "Välj ett dekorstygn",
+          "en": "Choose a decorative stitch",
+          "de": "Einen Zierstich wählen"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skyv omstilleren bakover, fra zigzag til pyntesting.",
+          "da": "Skub omstilleren bagud, fra zigzag til pyntesting.",
+          "sv": "Skjut omställaren bakåt, från sicksack till dekorstygn.",
+          "en": "Push the changeover lever back, from zigzag to decorative stitch.",
+          "de": "Schiebe den Umschalter nach hinten, von Zickzack auf Zierstich."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Trekk velgeren til høyre, og før den til den hvite streken står ved symbolet du vil ha. Slipp, så låser den seg.",
+          "da": "Træk vælgeren til højre, og før den, til den hvide streg står ved det symbol, du vil have. Slip, så låser den sig.",
+          "sv": "Dra väljaren åt höger och för den tills det vita strecket står vid symbolen du vill ha. Släpp, så låser den sig.",
+          "en": "Pull the selector to the right, and move it until the white line is at the symbol you want. Let go, and it locks.",
+          "de": "Ziehe den Wähler nach rechts und führe ihn, bis der weiße Strich beim gewünschten Symbol steht. Lass los, dann rastet er ein."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett stingbredden på full bredde og stinglengden nær null.",
+          "da": "Sæt stingbredden på fuld bredde og stinglængden tæt på nul.",
+          "sv": "Ställ stygnbredden på full bredd och stygnlängden nära noll.",
+          "en": "Set the stitch width to full width and the stitch length close to zero.",
+          "de": "Stelle die Stichbreite auf volle Breite und die Stichlänge nahe null."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skal du tilbake til zigzag, trekker du omstilleren fram igjen.",
+          "da": "Skal du tilbage til zigzag, trækker du omstilleren frem igen.",
+          "sv": "Ska du tillbaka till sicksack drar du fram omställaren igen.",
+          "en": "To go back to zigzag, pull the changeover lever forward again.",
+          "de": "Willst du zurück zum Zickzack, ziehst du den Umschalter wieder nach vorn."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett på knapphullfoten. Dra spaken med knapphullmerket mot deg, så opp, og slipp.",
+          "da": "Sæt knaphulsfoden på. Træk håndtaget med knaphulsmærket mod dig, så op, og slip.",
+          "sv": "Sätt på knapphålsfoten. Dra spaken med knapphålsmärket mot dig, sedan uppåt, och släpp.",
+          "en": "Attach the buttonhole foot. Pull the lever with the buttonhole mark towards you, then up, and let go.",
+          "de": "Setze den Knopflochfuß an. Ziehe den Hebel mit der Knopflochmarke zu dir, dann nach oben, und lass los."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "mellomtittel": {
+          "no": "Sy et knapphull",
+          "da": "Sy et knaphul",
+          "sv": "Sy ett knapphål",
+          "en": "Sew a buttonhole",
+          "de": "Ein Knopfloch nähen"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skyv spaken for stinglengde helt opp, og sett zigzagspaken mot stopp I.",
+          "da": "Skub stinglængdehåndtaget helt op, og sæt zigzaghåndtaget mod stop I.",
+          "sv": "Skjut upp stygnlängdsspaken helt och ställ sicksackspaken mot stopp I.",
+          "en": "Push the stitch length lever all the way up, and set the zigzag lever against stop I.",
+          "de": "Schiebe den Stichlängenhebel ganz nach oben und stelle den Zickzackhebel an Anschlag I."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sy den venstre kanten. Den går baklengs. Stopp med nålen oppe.",
+          "da": "Sy den venstre kant. Den går baglæns. Stop med nålen oppe.",
+          "sv": "Sy den vänstra kanten. Den går baklänges. Stanna med nålen uppe.",
+          "en": "Sew the left edge. It runs backwards. Stop with the needle up.",
+          "de": "Nähe die linke Raupe. Sie läuft rückwärts. Halte mit der Nadel oben an."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skyv zigzagspaken til stopp II, og sy noen sting på enden.",
+          "da": "Skub zigzaghåndtaget til stop II, og sy nogle sting på enden.",
+          "sv": "Skjut sicksackspaken till stopp II och sy några stygn på änden.",
+          "en": "Push the zigzag lever to stop II, and sew a few stitches at the end.",
+          "de": "Schiebe den Zickzackhebel an Anschlag II und nähe einige Stiche am Ende."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett den tilbake på stopp I, og sy den høyre kanten. Stopp noen sting før den er like lang.",
+          "da": "Sæt det tilbage på stop I, og sy den højre kant. Stop nogle sting før, den er lige så lang.",
+          "sv": "Ställ tillbaka den på stopp I och sy den högra kanten. Stanna några stygn innan den är lika lång.",
+          "en": "Set it back to stop I, and sew the right edge. Stop a few stitches before it is equally long.",
+          "de": "Stelle ihn zurück an Anschlag I und nähe die rechte Raupe. Halte einige Stiche vorher an, bevor sie gleich lang ist."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sy den andre enden på stopp II.",
+          "da": "Sy den anden ende på stop II.",
+          "sv": "Sy den andra änden på stopp II.",
+          "en": "Sew the other end at stop II.",
+          "de": "Nähe das andere Ende an Anschlag II."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skyv spaken helt til høyre, forbi stopp I, og sy noen festesting.",
+          "da": "Skub håndtaget helt til højre, forbi stop I, og sy nogle hæftesting.",
+          "sv": "Skjut spaken helt åt höger, förbi stopp I, och sy några fäststygn.",
+          "en": "Push the lever all the way to the right, past stop I, and sew a few securing stitches.",
+          "de": "Schiebe den Hebel ganz nach rechts, über Anschlag I hinaus, und nähe einige Befestigungsstiche."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Trekk ut støpselet, og sett nålen øverst.",
+          "da": "Træk stikket ud, og sæt nålen øverst.",
+          "sv": "Dra ur kontakten och ställ nålen överst.",
+          "en": "Pull out the plug, and raise the needle to the top.",
+          "de": "Zieh den Stecker und stelle die Nadel ganz nach oben."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "mellomtittel": {
+          "no": "Rengjør griperen",
+          "da": "Rengør griberen",
+          "sv": "Rengör griparen",
+          "en": "Clean the hook",
+          "de": "Den Greifer reinigen"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Åpne luken på friarmen, trykk på utløseren og løft av dekselet.",
+          "da": "Åbn lugen på friarmen, tryk på udløseren, og løft dækslet af.",
+          "sv": "Öppna luckan på friarmen, tryck på utlösaren och lyft av locket.",
+          "en": "Open the hatch on the free arm, press the release and lift off the cover.",
+          "de": "Öffne die Klappe am Freiarm, drücke auf den Auslöser und hebe den Deckel ab."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Trykk på fjærspaken til venstre for griperen, så låsebøylen svinger ned.",
+          "da": "Tryk på fjederhåndtaget til venstre for griberen, så låsebøjlen svinger ned.",
+          "sv": "Tryck på fjäderspaken till vänster om griparen, så att låsbygeln svänger ner.",
+          "en": "Press the spring lever to the left of the hook, so that the locking bar swings down.",
+          "de": "Drücke auf den Federhebel links vom Greifer, sodass der Verschlussbügel herunterklappt."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Ta ut spolehuset og skyttelen, og børst bort lo og tråd. Bruk ikke noe av metall.",
+          "da": "Tag spolehuset og skytten ud, og børst fnug og tråd væk. Brug ikke noget af metal.",
+          "sv": "Ta ut spolkapseln och skytteln och borsta bort ludd och tråd. Använd inget av metall.",
+          "en": "Take out the bobbin case and the shuttle, and brush away lint and thread. Do not use anything made of metal.",
+          "de": "Nimm Spulenkapsel und Greifer heraus und bürste Flusen und Fäden weg. Nimm nichts aus Metall."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett alt tilbake, lukk låsebøylen og ha litt olje i sporet.",
+          "da": "Sæt det hele tilbage, luk låsebøjlen, og kom lidt olie i sporet.",
+          "sv": "Sätt tillbaka allt, stäng låsbygeln och droppa lite olja i spåret.",
+          "en": "Put everything back, close the locking bar and put a little oil in the groove.",
+          "de": "Setze alles wieder ein, schließe den Verschlussbügel und gib etwas Öl in die Bahn."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sitter det ikke tråd i griperen, er tannhjulet på akselen med kamskivene det første å mistenke. Når det er slitt eller sprukket, går symaskinen tungt med jevne mellomrom. En ny del finnes, også som tegning for 3D-skriver.",
+          "da": "Sidder der ikke tråd i griberen, er tandhjulet på akslen med kamskiverne det første at mistænke. Når det er slidt eller revnet, går symaskinen tungt med jævne mellemrum. En ny del findes, også som tegning til 3D-printer.",
+          "sv": "Sitter det ingen tråd i griparen är kugghjulet på axeln med kamskivorna det första att misstänka. När det är slitet eller sprucket går symaskinen tungt med jämna mellanrum. En ny del finns, också som ritning för 3D-skrivare.",
+          "en": "If there is no thread in the hook, the gear on the shaft with the cams is the first suspect. When it is worn or cracked, the sewing machine runs heavily at regular intervals. A new part is available, also as a design for a 3D printer.",
+          "de": "Sitzt kein Faden im Greifer, ist das Zahnrad auf der Welle mit den Kurvenscheiben der erste Verdacht. Ist es abgenutzt oder gesprungen, läuft die Nähmaschine in regelmäßigen Abständen schwer. Ein neues Teil gibt es, auch als Vorlage für den 3D-Drucker."
+        },
+        "kilder": [
+          "ifixit-bernina-730-kamaksel",
+          "printables-bernina-730-tannhjul"
+        ],
+        "mellomtittel": {
+          "no": "Når den stopper for hvert åttende til femtende sting",
+          "da": "Når den stopper for hvert ottende til femtende sting",
+          "sv": "När den stannar vart åttonde till femtonde stygn",
+          "en": "When it stops every eight to fifteen stitches",
+          "de": "Wenn sie alle acht bis fünfzehn Stiche stockt"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Prøv å vri hjulet mot deg for hånd, med støpselet ute. Kjenner du at det butter på samme sted om og om igjen, bør du ikke tvinge det. Å bytte tannhjulet betyr at toppen, velgeren og akselen må ut, og at alt må stilles inn igjen etterpå. Det er arbeid for en som har gjort det før, eller for et verksted.",
+          "da": "Prøv at dreje hjulet mod dig med hånden, med stikket ude. Mærker du, at det går trægt samme sted igen og igen, bør du ikke tvinge det. At skifte tandhjulet betyder, at toppen, vælgeren og akslen skal ud, og at alt skal indstilles igen bagefter. Det er arbejde for en, der har gjort det før, eller for et værksted.",
+          "sv": "Prova att vrida hjulet mot dig för hand, med kontakten ur. Känner du att det tar emot på samma ställe om och om igen ska du inte tvinga det. Att byta kugghjulet innebär att överdelen, väljaren och axeln måste ut, och att allt måste ställas in igen efteråt. Det är arbete för någon som har gjort det förr, eller för en verkstad.",
+          "en": "Try turning the handwheel towards you by hand, with the plug pulled out. If it catches in the same place again and again, do not force it. Changing the gear means that the top, the selector and the shaft have to come out, and that everything has to be adjusted again afterwards. That is work for someone who has done it before, or for a workshop.",
+          "de": "Drehe das Handrad bei gezogenem Stecker von Hand zu dir. Spürst du immer wieder an derselben Stelle einen Widerstand, solltest du nichts erzwingen. Zum Wechseln des Zahnrads müssen Oberteil, Wähler und Welle heraus, und danach muss alles neu eingestellt werden. Das ist Arbeit für jemanden mit Erfahrung oder für eine Werkstatt."
+        },
+        "kilder": [
+          "ifixit-bernina-730-kamaksel"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bytt nålen. Den skal være av system 705, med den flate siden bak, og den skal være skjøvet helt opp. Passer ikke tykkelsen til tråden, hopper den også over sting. Blir sømmen ujevn i stedet, kan en liten trådrest ha satt seg mellom spenningsskivene eller under fjæren på spolehuset. La selve overtrådspenningen stå. Den skal aldri endres, står det i manualen.",
+          "da": "Skift nålen. Den skal være af system 705, med den flade side bagtil, og den skal være skubbet helt op. Passer tykkelsen ikke til tråden, springer den også sting over. Bliver sømmen ujævn i stedet, kan en lille trådrest have sat sig mellem spændingsskiverne eller under fjederen på spolehuset. Lad selve overtrådsspændingen være. Den skal aldrig ændres, står der i manualen.",
+          "sv": "Byt nålen. Den ska vara av system 705, med den platta sidan bakåt, och den ska vara helt uppskjuten. Passar inte tjockleken till tråden hoppar den också över stygn. Blir sömmen ojämn i stället kan en liten trådrest ha fastnat mellan spänningsskivorna eller under fjädern på spolkapseln. Låt själva övertrådsspänningen vara. Den ska aldrig ändras, står det i manualen.",
+          "en": "Change the needle. It should be system 705, with the flat side at the back, and it should be pushed all the way up. If its size does not suit the thread, it will also skip stitches. If the seam becomes uneven instead, a bit of thread may be lodged between the tension discs or under the spring on the bobbin case. Leave the upper thread tension itself alone. It is never to be changed, says the manual.",
+          "de": "Wechsle die Nadel. Sie muss System 705 sein, mit der flachen Seite hinten, und ganz nach oben geschoben. Passt die Stärke nicht zum Faden, lässt sie ebenfalls Stiche aus. Wird die Naht stattdessen ungleichmäßig, kann ein kleiner Fadenrest zwischen den Spannungsscheiben oder unter der Feder der Spulenkapsel sitzen. Lass die Oberfadenspannung selbst in Ruhe. Sie soll nie verändert werden, steht in der Anleitung."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "mellomtittel": {
+          "no": "Når den hopper over sting",
+          "da": "Når den springer sting over",
+          "sv": "När den hoppar över stygn",
+          "en": "When it skips stitches",
+          "de": "Wenn sie Stiche auslässt"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Har den stått i et fuktig eller kaldt rom, skal den først bli romvarm, og så smøres. Bensin i smørepunktene gjør den ikke bedre, advarer manualen. Da må den tas fra hverandre og rengjøres.",
+          "da": "Har den stået i et fugtigt eller koldt rum, skal den først blive stuevarm og så smøres. Benzin i smørepunkterne gør den ikke bedre, advarer manualen. Så må den skilles ad og rengøres.",
+          "sv": "Har den stått i ett fuktigt eller kallt rum ska den först bli rumsvarm och sedan smörjas. Bensin i smörjpunkterna gör den inte bättre, varnar manualen. Då måste den tas isär och rengöras.",
+          "en": "If it has stood in a damp or cold room, it should first reach room temperature and then be oiled. Petrol in the oiling points will not improve it, the manual warns. It then has to be taken apart and cleaned.",
+          "de": "Hat sie in einem feuchten oder kalten Raum gestanden, soll sie zuerst Zimmertemperatur annehmen und dann geölt werden. Benzin in den Ölstellen macht sie nicht besser, warnt die Anleitung. Dann muss sie zerlegt und gereinigt werden."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "mellomtittel": {
+          "no": "Når den går tregt",
+          "da": "Når den går trægt",
+          "sv": "När den går trögt",
+          "en": "When it runs stiffly",
+          "de": "Wenn sie träge läuft"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "for",
+        "til": "maskin-bernina-530",
+        "tekst": {
+          "no": "Den første Bernina Record.",
+          "da": "Den første Bernina Record.",
+          "sv": "Den första Bernina Record.",
+          "en": "The first Bernina Record.",
+          "de": "Die erste Bernina Record."
+        }
+      },
+      {
+        "slag": "etter",
+        "til": "maskin-bernina-830",
+        "tekst": {
+          "no": "Den neste i rekken av Record-symaskiner.",
+          "da": "Den næste i rækken af Record-symaskiner.",
+          "sv": "Nästa i raden av Record-symaskiner.",
+          "en": "The next in the line of Record sewing machines.",
+          "de": "Die nächste in der Reihe der Record-Nähmaschinen."
+        }
+      }
+    ],
+    "erstatter_omtale": true
   }
 }

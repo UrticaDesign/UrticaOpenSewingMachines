@@ -92,6 +92,28 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "BD kom i 1924 og BU i 1932. I 1946 laget fabrikken tusen symaskiner om dagen."
+  - nr: 5576
+    id: "masinskikutak-necchi-bu"
+    tittel: "Necchi BU Nova, Necchi BU Mira, Necchi BF"
+    url: "https://www.masinskikutak.com/2021/10/necchi-bu-nova-necchi-bu-mira-necchi-bf.html"
+    ressurstype: "blogg"
+    status: "unchecked"
+    lenkestatus: "virker"
+    kontrollert_dato: ""
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Forklarer bokstavene: BU er «Bobina Universale» og BF «Bobina Famiglia», som bare syr rett søm. KI har lest et sammendrag."
+  - nr: 5577
+    id: "puntoantico-necchi-bu"
+    tittel: "Necchi BU"
+    url: "http://ilpuntoantico.blogspot.com/2013/03/necchi-bu.html"
+    ressurstype: "blogg"
+    status: "unchecked"
+    lenkestatus: "virker"
+    kontrollert_dato: ""
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Italiensk blogg om Necchi BU. En leser mener i kommentarfeltet at BU betyr «bobina unica» og BF «bobina famiglia». KI har lest et sammendrag."
 ---
 
 # Necchi BU
@@ -126,7 +148,7 @@ Necchi BU Mira kan sy pyntesting automatisk med et løst mønsterhjul, kalt Wond
 
 - **Produsert:** Fra 1932. Fortsatt i salg i 1951. (121, 427, 507, 510, 513)
 - **Laget i:** Vittorio Necchi S.p.A., Pavia, Italia (206, 510)
-- **Sting:** Rettsøm og zigzagsøm (121, 427, 510)
+- **Sting:** Rettsøm og zigzagsøm (121, 427, 510, 5576, 5577)
 - **Drivverk:** Motor med reim, eller tråkke (121)
 - **Betjening:** Knestyring eller fotpedal (121)
 - **Arm:** Flat plate (mangler kilde)

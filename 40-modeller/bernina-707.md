@@ -81,7 +81,7 @@ Kraften i nålen var svært ulik på de to symaskinene, 2,0 og 5,5 kp. Prøv der
 
 - **Produsert:** Årstallet er ikke bekreftet (mangler kilde)
 - **Laget i:** Steckborn, Sveits (mangler kilde)
-- **Sting:** Rettsøm, zigzagsøm og pyntesting (405)
+- **Sting:** Rettsøm, zigzagsøm, blindsting, slangesøm, kamzigzag og tråklesting (3411)
 - **Drivverk:** Påbygd motor (405)
 - **Arm:** Friarm (405, 3411)
 - **Slik vender nålen:** Hvilken vei nålen skal vende, er ikke bekreftet (mangler kilde)

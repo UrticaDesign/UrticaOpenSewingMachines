@@ -1,0 +1,291 @@
+{
+  "id": "bernina-731",
+  "merke": "Bernina",
+  "modell": "731",
+  "klasse": "731",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-record-730"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [
+    "knespak",
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-730-manual"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705",
+        "da": "705",
+        "sv": "705",
+        "en": "705",
+        "de": "705"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-730-manual"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-730-manual"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og fire pyntesting",
+        "da": "Ligesøm, zigzagsøm og fire pyntesting",
+        "sv": "Raksöm, sicksacksöm och fyra dekorstygn",
+        "en": "Straight stitch, zigzag and four decorative stitches",
+        "de": "Geradstich, Zickzack und vier Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-730-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor bak",
+        "da": "Motor bagtil",
+        "sv": "Motor baktill",
+        "en": "Motor at the back",
+        "de": "Motor hinten"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-730-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Knespak eller pedal",
+        "da": "Knæhåndtag eller pedal",
+        "sv": "Knäspak eller pedal",
+        "en": "Knee lever or pedal",
+        "de": "Kniehebel oder Pedal"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-730-manual"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med friarm.",
+    "da": "Symaskine fra Bernina med friarm.",
+    "sv": "Symaskin från Bernina med friarm.",
+    "en": "A Bernina sewing machine with a free arm.",
+    "de": "Nähmaschine von Bernina mit Freiarm."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "De fire med stjerne",
+      "da": "De fire med stjerne",
+      "sv": "De fyra med stjärna",
+      "en": "The four with a star",
+      "de": "Die vier mit Stern"
+    },
+    "sporsmal": {
+      "no": "Hva er forskjellen på fire og tjue pyntesting?",
+      "da": "Hvad er forskellen på fire og tyve pyntesting?",
+      "sv": "Vad är skillnaden mellan fyra och tjugo dekorstygn?",
+      "en": "What is the difference between four and twenty decorative stitches?",
+      "de": "Was ist der Unterschied zwischen vier und zwanzig Zierstichen?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "I manualen for Bernina 730, 731 og 732 er noen av pyntestingene merket med en liten stjerne. Det er de fire Bernina 731 kan sy. Ellers betjenes den på nøyaktig samme måte som [[maskin-bernina-record-730|Bernina Record 730]].",
+          "da": "I manualen til Bernina 730, 731 og 732 er nogle af pyntestingene mærket med en lille stjerne. Det er de fire, Bernina 731 kan sy. Ellers betjenes den på nøjagtig samme måde som [[maskin-bernina-record-730|Bernina Record 730]].",
+          "sv": "I manualen för Bernina 730, 731 och 732 är några av dekorstygnen märkta med en liten stjärna. Det är de fyra som Bernina 731 kan sy. I övrigt sköts den på exakt samma sätt som [[maskin-bernina-record-730|Bernina Record 730]].",
+          "en": "In the manual for the Bernina 730, 731 and 732 some of the decorative stitches are marked with a small star. Those are the four the Bernina 731 can sew. Otherwise it is operated in exactly the same way as the [[maskin-bernina-record-730|Bernina Record 730]].",
+          "de": "In der Anleitung zur Bernina 730, 731 und 732 sind einige Zierstiche mit einem kleinen Stern gekennzeichnet. Das sind die vier, die die Bernina 731 nähen kann. Sonst wird sie genau wie die [[maskin-bernina-record-730|Bernina Record 730]] bedient."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina i Steckborn i Sveits delte altså rekken i tre: tjue pyntesting, fire eller ingen. Tilbehøret fulgte samme inndeling. I esken til Bernina 731 lå blant annet en fot for blindsting, en for biser og en innretning for å stoppe strømper, mens glidelåsfot og smal faldefot kostet ekstra.",
+          "da": "Bernina i Steckborn i Schweiz delte altså rækken i tre: tyve pyntesting, fire eller ingen. Tilbehøret fulgte samme inddeling. I æsken til Bernina 731 lå blandt andet en fod til blindsting, en til biser og en indretning til at stoppe strømper, mens lynlåsfod og smal sømmefod kostede ekstra.",
+          "sv": "Bernina i Steckborn i Schweiz delade alltså raden i tre: tjugo dekorstygn, fyra eller inga. Tillbehören följde samma indelning. I asken till Bernina 731 låg bland annat en fot för blindstygn, en för passpoaler och en anordning för att stoppa strumpor, medan blixtlåsfot och smal fållfot kostade extra.",
+          "en": "So Bernina in Steckborn in Switzerland divided the range in three: twenty decorative stitches, four or none. The accessories followed the same division. The box for the Bernina 731 held a foot for blind stitch, one for piping and a device for darning stockings, among other things, while a zipper foot and a narrow hemmer foot cost extra.",
+          "de": "Bernina in Steckborn in der Schweiz teilte die Reihe also in drei: zwanzig Zierstiche, vier oder keiner. Das Zubehör folgte derselben Einteilung. Bei der Bernina 731 lagen unter anderem ein Blindstichfuß, ein Paspelfuß und eine Vorrichtung zum Strümpfestopfen im Kasten, während Reißverschlussfuß und schmaler Säumer extra kosteten."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Med den foten og de fire stingene er Bernina 731 satt opp for klær og reparasjoner, med litt pynt på kjøpet.",
+          "da": "Med den fod og de fire sting er Bernina 731 indrettet til tøj og reparationer med lidt pynt oveni.",
+          "sv": "Med den foten och de fyra stygnen är Bernina 731 inrättad för kläder och lagningar, med lite dekor på köpet.",
+          "en": "With that foot and the four stitches, the Bernina 731 is set up for clothes and repairs, with a little decoration into the bargain.",
+          "de": "Mit diesem Fuß und den vier Stichen ist die Bernina 731 für Kleidung und Reparaturen eingerichtet, mit etwas Zierde dazu."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Den har friarm, motor bak og velger for pyntesting, men bare fire av symbolene er i bruk.",
+          "da": "Den har friarm, motor bagtil og vælger til pyntesting, men kun fire af symbolerne er i brug.",
+          "sv": "Den har friarm, motor baktill och väljare för dekorstygn, men bara fyra av symbolerna används.",
+          "en": "It has a free arm, a motor at the back and a selector for decorative stitches, but only four of the symbols are in use.",
+          "de": "Sie hat einen Freiarm, den Motor hinten und einen Wähler für Zierstiche, aber nur vier der Symbole sind in Gebrauch."
+        },
+        "kilder": [
+          "bernina-730-manual"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Træing, knapphull, valg av pyntesting og rengjøring er beskrevet trinn for trinn på siden om [[maskin-bernina-record-730|Bernina Record 730]].",
+          "da": "Trådning, knaphul, valg af pyntesting og rengøring er beskrevet trin for trin på siden om [[maskin-bernina-record-730|Bernina Record 730]].",
+          "sv": "Trädning, knapphål, val av dekorstygn och rengöring beskrivs steg för steg på sidan om [[maskin-bernina-record-730|Bernina Record 730]].",
+          "en": "Threading, buttonholes, choosing a decorative stitch and cleaning are described step by step on the page about the [[maskin-bernina-record-730|Bernina Record 730]].",
+          "de": "Einfädeln, Knopfloch, Wahl des Zierstichs und Reinigung sind auf der Seite über die [[maskin-bernina-record-730|Bernina Record 730]] Schritt für Schritt beschrieben."
+        },
+        "kilder": [],
+        "mellomtittel": {
+          "no": "Veiledninger",
+          "da": "Vejledninger",
+          "sv": "Instruktioner",
+          "en": "Instructions",
+          "de": "Schritt für Schritt"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-record-730",
+        "tekst": {
+          "no": "Søsteren med tjue pyntesting, og veiledningene for alle tre.",
+          "da": "Søsteren med tyve pyntesting og vejledningerne for alle tre.",
+          "sv": "Systern med tjugo dekorstygn, och instruktionerna för alla tre.",
+          "en": "The sister with twenty decorative stitches, and the instructions for all three.",
+          "de": "Die Schwester mit zwanzig Zierstichen und die Schritte für alle drei."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

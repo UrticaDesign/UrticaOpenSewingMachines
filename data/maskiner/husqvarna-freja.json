@@ -190,7 +190,28 @@
         },
         "kilder": [
           "heltborg-husqvarna"
-        ]
+        ],
+        "bilde": {
+          "fil": "modell-freja-handsveiv-1885.jpg",
+          "aapen": true,
+          "alt": {
+            "no": "Strektegning av en håndsymaskin på treplate. På armen står navnet Freja.",
+            "da": "Stregtegning af en håndsymaskine på en træplade. På armen står navnet Freja.",
+            "sv": "Streckteckning av en handsymaskin på en träplatta. På armen står namnet Freja.",
+            "en": "Line drawing of a hand-cranked sewing machine on a wooden base. The arm bears the name Freja.",
+            "de": "Strichzeichnung einer Handnähmaschine auf einer Holzplatte. Auf dem Arm steht der Name Freja."
+          },
+          "tekst": {
+            "no": "En eldre utgave av Husqvarna Freja, med håndsveiv. Tegningen er fra firmaets egen prisliste fra 1885, seks år før utgaven med høy arm.",
+            "da": "En ældre udgave af Husqvarna Freja med håndsving. Tegningen er fra firmaets egen prisliste fra 1885, seks år før udgaven med høj arm.",
+            "sv": "En äldre utgåva av Husqvarna Freja, med handvev. Teckningen är ur firmans egen priskurant från 1885, sex år före utgåvan med hög arm.",
+            "en": "An older version of the Husqvarna Freja, with a hand crank. The drawing is from the company's own price list of 1885, six years before the high-arm version.",
+            "de": "Eine ältere Ausführung der Husqvarna Freja mit Handkurbel. Die Zeichnung stammt aus der firmeneigenen Preisliste von 1885, sechs Jahre vor der Ausführung mit hohem Arm."
+          },
+          "kilder": [
+            "kb-husqvarna-freja-priskurant"
+          ]
+        }
       }
     ],
     "spesielt": [

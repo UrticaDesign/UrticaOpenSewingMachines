@@ -35,7 +35,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "handsom", "casas", "barthelemy-thimonnier", "elias-howe", "isaac-singer", "helen-blanchard", "ramon-casas", "georg-pfaff", "lina-pfaff", "jane-rae", "arthur-macmanus", "philipp-mees", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom", "agenten", "bevare", "stjalet", "reddet", "salgogreklame", "innkreverne", "japanusa", "oppfinnelsen", "singerstreiken", "japanskenavn", "servicetekniker", "svart")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "handsom", "casas", "barthelemy-thimonnier", "elias-howe", "isaac-singer", "helen-blanchard", "ramon-casas", "georg-pfaff", "lina-pfaff", "jane-rae", "arthur-macmanus", "philipp-mees", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom", "agenten", "bevare", "stjalet", "reddet", "salgogreklame", "innkreverne", "japanusa", "oppfinnelsen", "singerstreiken", "japanskenavn", "servicetekniker", "svart", "alfa", "necchi", "wittenberge", "podolsk", "veritas", "reparasjonskafeer", "kvinnerfabrikk", "systuene", "hjemmesommen", "kjonnogsom", "modellnavnene")
 # Sider som holdes utenfor det åpne til en fagperson har lest dem og står med navn og dato i data/publisering.json under «fagsjekk».
 FAGSJEKK = ("servicetekniker",)
 
@@ -275,7 +275,7 @@ def merke_id(merke):
 
 
 # Adresser til artikler som er avtalt, men ikke ute. En lenke dit vises som vanlig tekst til siden finnes. Se artikkel-lenker/artikler.md.
-PLANLAGTE_ARTIKLER = {"maskin-bernina-117l", "maskin-bernina-531", "maskin-bernina-542", "maskin-bernina-600", "maskin-bernina-610", "maskin-bernina-640", "maskin-bernina-642", "maskin-bernina-644", "maskin-bernina-700", "maskin-bernina-709", "maskin-bernina-717", "maskin-bernina-718", "maskin-bernina-719", "maskin-bernina-727", "maskin-bernina-731", "maskin-bernina-732", "maskin-bernina-740", "maskin-bernina-741", "maskin-bernina-742", "maskin-bernina-800", "maskin-bernina-801", "maskin-bernina-802", "maskin-bernina-803", "maskin-bernina-807", "maskin-bernina-808", "maskin-bernina-809", "maskin-bernina-810", "maskin-bernina-811", "maskin-bernina-812", "maskin-bernina-817", "maskin-bernina-818", "maskin-bernina-819", "maskin-bernina-840", "maskin-bernina-841", "maskin-bernina-842", "maskin-bernina-900", "maskin-bernina-910", "maskin-bernina-930", "maskin-bernina-931", "reparasjonskafeer", "stuemobel"} | {"omreisende", "syerskene", "stuemobel", "singerkortene", "fortjeneste", "lovgivning", "husqvarnaskolene", "huskvarnabyen", "frihet", "verktoy", "elektrisk", "finland", "levetid", "maskin-singer-family-1858", "behovet", "opplaering", "encyclopedien", "japanfor", "stoppeklokken"}
+PLANLAGTE_ARTIKLER = {"maskin-bernina-117l", "maskin-bernina-531", "maskin-bernina-542", "maskin-bernina-600", "maskin-bernina-610", "maskin-bernina-640", "maskin-bernina-642", "maskin-bernina-644", "maskin-bernina-700", "maskin-bernina-709", "maskin-bernina-717", "maskin-bernina-718", "maskin-bernina-719", "maskin-bernina-727", "maskin-bernina-731", "maskin-bernina-732", "maskin-bernina-740", "maskin-bernina-741", "maskin-bernina-742", "maskin-bernina-800", "maskin-bernina-801", "maskin-bernina-802", "maskin-bernina-803", "maskin-bernina-807", "maskin-bernina-808", "maskin-bernina-809", "maskin-bernina-810", "maskin-bernina-811", "maskin-bernina-812", "maskin-bernina-817", "maskin-bernina-818", "maskin-bernina-819", "maskin-bernina-840", "maskin-bernina-841", "maskin-bernina-842", "maskin-bernina-900", "maskin-bernina-910", "maskin-bernina-930", "maskin-bernina-931", "stuemobel"} | {"omreisende", "syerskene", "stuemobel", "singerkortene", "fortjeneste", "lovgivning", "husqvarnaskolene", "huskvarnabyen", "frihet", "verktoy", "elektrisk", "finland", "levetid", "maskin-singer-family-1858", "behovet", "opplaering", "encyclopedien", "japanfor", "stoppeklokken", "industri", "trikotasje", "tilskjaeringen"}
 
 
 def tidslinjemaal(d):
@@ -305,6 +305,13 @@ def kontroller_fortellinger(d, kilder):
         for i, x in enumerate(artikkeldeler(f)):
             if not x["kilder"] or not set(x["kilder"]) <= set(kilder):
                 feil.append(f"fortelling {side} {i + 1}: mangler gyldig kilde")
+        # «valgfri»: avsnittet skjules alene til kildene er godkjent. Overskriften må da ikke bli borte for avsnittene under.
+        del_valgfri = False
+        for i, x in enumerate(f["avsnitt"]):
+            if "mellomtittel" in x or i == 0:
+                del_valgfri = x.get("valgfri", False)
+            if i == 0 and del_valgfri or del_valgfri and not x.get("valgfri"):
+                feil.append(f"fortelling {side} {i + 1}: overskriften står på et valgfritt avsnitt, men delen har avsnitt som alltid vises")
         if "oppsummering" in f and f["oppsummering"]["sjekksum"] != artikkelsum(f):
             feil.append(f"fortelling {side}: artikkelen er endret etter at oppsummeringen ble lest. Les den på nytt, og sett sjekksum til {artikkelsum(f)}")
         for i, x in enumerate(f["avsnitt"] + f.get("oppsummering", {}).get("avsnitt", [])):
@@ -314,7 +321,7 @@ def kontroller_fortellinger(d, kilder):
         for x in f["veier"]:
             if x["slag"] not in ("samtidig", "for", "etter") or x["til"] not in maal:
                 feil.append(f"fortelling {side}: ukjent vei videre til {x['til']}")
-    for m in (m for m in d["maskiner"] if "artikkel" in m):
+    for m in [m for m in d["maskiner"] if "artikkel" in m] + [{"id": f"merke {k}", "artikkel": x["artikkel"]} for k, x in d["merker"].items() if "artikkel" in x]:
         a, n = m["artikkel"], f"artikkel {m.get('id')}"
         if not a["avsnitt"] or not a["avsnitt"][0]["kilder"]:
             feil.append(f"{n}: må begynne med et avsnitt med kilde")
@@ -998,6 +1005,9 @@ def bare_godkjent(d):
         # En artikkel er hel eller borte.
         if "artikkel" in m and not all(set(x["kilder"]) <= god for x in m["artikkel"]["avsnitt"]):
             del m["artikkel"]
+        for x in maskinavsnitt(m):
+            if "bilde" in x and not set(x["bilde"]["kilder"]) <= god:
+                del x["bilde"]
         m["produksjonstall"] = [x for x in m["produksjonstall"] if set(x["kilder"]) & god]
         m["prisutvikling"] = [x for x in m["prisutvikling"] if set(x["kilder"]) & god]
         ut.append(m)
@@ -1011,6 +1021,8 @@ def bare_godkjent(d):
     for x in d["merker"].values():
         for del_ in ("kort", "om", "fabrikk"):
             x[del_] = [y for y in x[del_] if set(y["kilder"]) <= god]
+        if "artikkel" in x and not all(set(y["kilder"]) <= god for y in x["artikkel"]["avsnitt"]):
+            del x["artikkel"]
         for y in x["mangler"]:
             y["kilder"] = [i for i in y["kilder"] if i in god]
         x["mangler"] = [y for y in x["mangler"] if y["kilder"]]
@@ -1045,8 +1057,12 @@ def bare_godkjent(d):
         for x in d[side].get("fortelling", {}).get("avsnitt", []):
             if "bilde" in x and not set(x["bilde"]["kilder"]) <= god:
                 del x["bilde"]
-        # En fortelling er hel eller borte.
+        # Avsnitt merket «valgfri» kan mangle. Resten av fortellingen er hel eller borte.
         f = d[side].get("fortelling")
+        if f and any(x.get("valgfri") for x in f["avsnitt"]):
+            f["avsnitt"] = [x for x in f["avsnitt"] if not x.get("valgfri") or set(x["kilder"]) <= god]
+            if "oppsummering" in f:
+                f["oppsummering"]["sjekksum"] = artikkelsum(f)
         if f and not all(set(y["kilder"]) <= god for y in artikkeldeler(f)):
             del d[side]["fortelling"]
     if "nettverk" in d:
@@ -1143,9 +1159,16 @@ def uten_stromraad(d):
     return d
 
 
+def maskinavsnitt(m):
+    """Alle avsnittene på en symaskinside, både i omtalen og i artikkelen."""
+    return [x for v in m["omtale"].values() for x in v] + m.get("artikkel", {}).get("avsnitt", [])
+
+
 def bildesteder(d):
     """Alt på personsidene og i artiklene som har et bilde."""
-    return ([x for s in TEMASIDER if d.get(s, {}).get("person") for x in [d[s]] + [y for z in d[s]["deler"] for y in z["avsnitt"]] if "bilde" in x]
+    return ([x for m in d["maskiner"] for x in maskinavsnitt(m) if "bilde" in x]
+            + [x for v in d["merker"].values() for x in v.get("artikkel", {}).get("avsnitt", []) if "bilde" in x]
+            + [x for s in TEMASIDER if d.get(s, {}).get("person") for x in [d[s]] + [y for z in d[s]["deler"] for y in z["avsnitt"]] if "bilde" in x]
             + [x for s in TEMASIDER for x in d.get(s, {}).get("fortelling", {}).get("avsnitt", []) if "bilde" in x]
             + [x for x in sytipsliste(d["sytips"]) if "bilde" in x])
 

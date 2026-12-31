@@ -78,7 +78,7 @@ Et løst bord kan skyves på friarmen når du trenger større plass. (105)
 
 - **Produsert:** Omtrent 1967–1970 (405)
 - **Laget i:** Steckborn, Sveits (105)
-- **Sting:** Rettsøm, zigzagsøm, pyntesøm og automatisk knapphull (105, 405)
+- **Sting:** Rettsøm, zigzagsøm, tjue pyntesting og automatisk knapphull (105)
 - **Drivverk:** Motor bak på symaskinen (105)
 - **Betjening:** Knespak eller pedal, etter utgave (105)
 - **Arm:** Friarm (105, 405)

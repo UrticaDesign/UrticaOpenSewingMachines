@@ -1,0 +1,237 @@
+{
+  "id": "bernina-818",
+  "merke": "Bernina",
+  "modell": "818",
+  "klasse": "818",
+  "undermerker": [],
+  "aar_fra": 1973,
+  "aar_til": null,
+  "datering_type": "estimat",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-808",
+    "bernina-819"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705 B",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "I salg omkring 1973, etter trykkoden på manualen",
+        "da": "I handlen omkring 1973, efter trykkoden på manualen",
+        "sv": "I handeln omkring 1973, enligt tryckkoden på manualen",
+        "en": "On sale around 1973, judging by the printing code on the manual",
+        "de": "Um 1973 im Verkauf, nach dem Druckcode der Anleitung"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 B",
+        "da": "705 B",
+        "sv": "705 B",
+        "en": "705 B",
+        "de": "705 B"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Den flate med alle sømmene",
+      "da": "Den flade med alle sømmene",
+      "sv": "Den plana med alla sömmarna",
+      "en": "The flat one with all the stitches",
+      "de": "Die Flache mit allen Stichen"
+    },
+    "sporsmal": {
+      "no": "Hvor skulle symaskinen bo?",
+      "da": "Hvor skulle symaskinen bo?",
+      "sv": "Var skulle symaskinen bo?",
+      "en": "Where was the sewing machine to live?",
+      "de": "Wo sollte die Nähmaschine wohnen?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Knapphull og satengsting hører til på Bernina 818, men ikke på naboen Bernina 819. I manualen står det «Models 808, 818 only» på side etter side.",
+          "da": "Knaphul og satinsting hører til på Bernina 818, men ikke på naboen Bernina 819. I manualen står der «Models 808, 818 only» på side efter side.",
+          "sv": "Knapphål och satinstygn hör till Bernina 818, men inte till grannen Bernina 819. I manualen står det «Models 808, 818 only» på sida efter sida.",
+          "en": "Buttonholes and satin stitch belong on the Bernina 818, but not on its neighbour, the Bernina 819. The manual says «Models 808, 818 only» on page after page.",
+          "de": "Knopfloch und Satinstich gehören zur Bernina 818, aber nicht zur Nachbarin Bernina 819. In der Anleitung steht Seite um Seite «Models 808, 818 only»."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina 818 er den flate zigzagsymaskinen i rekken fra Steckborn i Sveits. Alt den syr, syr også [[maskin-bernina-808|Bernina 808]]. Forskjellen er platen, og den bestemmer hvor symaskinen skal bo: Bernina 808 i koffert, Bernina 818 helst i et bord.",
+          "da": "Bernina 818 er den flade zigzagsymaskine i rækken fra Steckborn i Schweiz. Alt, hvad den syr, syr også [[maskin-bernina-808|Bernina 808]]. Forskellen er pladen, og den bestemmer, hvor symaskinen skal bo: Bernina 808 i kuffert, Bernina 818 helst i et bord.",
+          "sv": "Bernina 818 är den plana sicksacksymaskinen i serien från Steckborn i Schweiz. Allt den syr syr också [[maskin-bernina-808|Bernina 808]]. Skillnaden är plattan, och den avgör var symaskinen ska bo: Bernina 808 i väska, Bernina 818 helst i ett bord.",
+          "en": "The Bernina 818 is the flat-bed zigzag sewing machine in the range from Steckborn in Switzerland. Everything it sews, the [[maskin-bernina-808|Bernina 808]] sews too. The difference is the bed, and it decides where the sewing machine is to live: the Bernina 808 in a case, the Bernina 818 preferably in a table.",
+          "de": "Die Bernina 818 ist die flache Zickzacknähmaschine der Reihe aus Steckborn in der Schweiz. Alles, was sie näht, näht auch die [[maskin-bernina-808|Bernina 808]]. Der Unterschied ist die Platte, und sie bestimmt, wo die Nähmaschine wohnen soll: die Bernina 808 im Koffer, die Bernina 818 am besten in einem Tisch."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Farten kan settes ned til det halve med en bryter. Det kommer godt med når en zigzagsøm skal ligge tett og jevn.",
+          "da": "Farten kan sættes ned til det halve med en kontakt. Det kommer til nytte, når en zigzagsøm skal ligge tæt og jævnt.",
+          "sv": "Farten kan sänkas till hälften med ett reglage. Det kommer väl till pass när en sicksacksöm ska ligga tätt och jämnt.",
+          "en": "A switch halves the speed. That is useful when a zigzag seam is to lie close and even.",
+          "de": "Mit einem Schalter lässt sich das Tempo halbieren. Das ist nützlich, wenn eine Zickzacknaht dicht und gleichmäßig liegen soll."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-808",
+        "tekst": {
+          "no": "Søsteren med friarm.",
+          "da": "Søsteren med friarm.",
+          "sv": "Systern med friarm.",
+          "en": "The sister with a free arm.",
+          "de": "Die Schwester mit Freiarm."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

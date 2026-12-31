@@ -381,7 +381,462 @@
         ],
         "nivaa": "kildebelagt_utkast"
       }
-    ]
+    ],
+    "artikkel": {
+      "tittel": {
+        "no": "Hvilken Bernina har du foran deg?",
+        "da": "Hvilken Bernina har du foran dig?",
+        "sv": "Vilken Bernina har du framför dig?",
+        "en": "Which Bernina do you have in front of you?",
+        "de": "Welche Bernina steht vor dir?"
+      },
+      "sporsmal": {
+        "no": "Begynn med den delen stoffet ligger på. Er den en bred, flat plate, eller en smal arm du kan træ et erme rundt? Svaret forteller mye om hvem symaskinen var tenkt for, og når den kom.",
+        "da": "Begynd med den del, stoffet ligger på. Er det en bred, flad plade, eller en smal arm, du kan trække et ærme rundt om? Svaret fortæller meget om, hvem symaskinen var tænkt til, og hvornår den kom.",
+        "sv": "Börja med den del som tyget ligger på. Är det en bred, plan platta eller en smal arm som du kan trä en ärm runt? Svaret berättar mycket om vem symaskinen var tänkt för och när den kom.",
+        "en": "Start with the part the fabric rests on. Is it a wide, flat bed, or a narrow arm you can slip a sleeve around? The answer says a lot about who the sewing machine was meant for, and when it appeared.",
+        "de": "Beginne mit dem Teil, auf dem der Stoff liegt. Ist es eine breite, flache Platte oder ein schmaler Arm, um den du einen Ärmel ziehen kannst? Die Antwort verrät viel darüber, für wen die Nähmaschine gedacht war und wann sie erschien."
+      },
+      "avsnitt": [
+        {
+          "tekst": {
+            "no": "Bernina er et sveitsisk symaskinmerke fra Steckborn. Denne teksten følger symaskinene fra den tunge Bernina 105 i 1932 til Bernina Record 930 omkring 1981, og viser hvor du kan lese videre.",
+            "da": "Bernina er et schweizisk symaskinemærke fra Steckborn. Denne tekst følger symaskinerne fra den tunge Bernina 105 i 1932 til Bernina Record 930 omkring 1981 og viser, hvor du kan læse videre.",
+            "sv": "Bernina är ett schweiziskt symaskinsmärke från Steckborn. Den här texten följer symaskinerna från den tunga Bernina 105 år 1932 till Bernina Record 930 omkring 1981 och visar var du kan läsa vidare.",
+            "en": "Bernina is a Swiss sewing machine brand from Steckborn. This text follows the sewing machines from the heavy Bernina 105 in 1932 to the Bernina Record 930 around 1981, and shows where you can read on.",
+            "de": "Bernina ist eine Schweizer Nähmaschinenmarke aus Steckborn. Dieser Text folgt den Nähmaschinen von der schweren Bernina 105 im Jahr 1932 bis zur Bernina Record 930 um 1981 und zeigt, wo du weiterlesen kannst."
+          },
+          "kilder": [
+            "hls-bernina",
+            "bernina-historie",
+            "sewingmachineman-bernina"
+          ]
+        },
+        {
+          "tekst": {
+            "no": "I Steckborn i Sveits, en liten by ved Bodensjøen, fant Karl Friedrich Gegauf i 1893 opp en symaskin som sydde hullsøm, en pyntesøm med små hull på rad. Da salget av den falt, måtte fabrikken finne på noe annet.",
+            "da": "I Steckborn i Schweiz, en lille by ved Bodensøen, opfandt Karl Friedrich Gegauf i 1893 en symaskine, der syede hulsøm, en pyntesøm med små huller på række. Da salget af den faldt, måtte fabrikken finde på noget andet.",
+            "sv": "I Steckborn i Schweiz, en liten stad vid Bodensjön, uppfann Karl Friedrich Gegauf 1893 en symaskin som sydde hålsöm, en prydnadssöm med små hål på rad. När försäljningen av den sjönk måste fabriken hitta på något annat.",
+            "en": "In Steckborn in Switzerland, a small town on Lake Constance, Karl Friedrich Gegauf invented a sewing machine in 1893 that sewed hemstitching, a decorative seam with small holes in a row. When its sales fell, the factory had to come up with something else.",
+            "de": "In Steckborn in der Schweiz, einer kleinen Stadt am Bodensee, erfand Karl Friedrich Gegauf 1893 eine Nähmaschine, die Hohlsäume nähte, eine Ziernaht mit kleinen Löchern in einer Reihe. Als ihr Absatz zurückging, musste sich die Fabrik etwas anderes einfallen lassen."
+          },
+          "kilder": [
+            "wikipedia-bernina-de"
+          ],
+          "mellomtittel": {
+            "no": "Fra hullsøm til vanlige hjem",
+            "da": "Fra hulsøm til almindelige hjem",
+            "sv": "Från hålsöm till vanliga hem",
+            "en": "From hemstitching to ordinary homes",
+            "de": "Vom Hohlsaum in die gewöhnlichen Haushalte"
+          }
+        },
+        {
+          "tekst": {
+            "no": "Sønnen Fritz Gegauf og Wilhelm Brütsch utviklet en symaskin for vanlig søm, og i 1932 kom [[maskin-bernina-105|Bernina 105]], med navn etter fjellet Piz Bernina. Hvordan fabrikken kom seg gjennom krisen, og hvorfor den havnet i en strid med Singer, står i artikkelen [[bernina|Fabrikken som måtte begynne på nytt]].",
+            "da": "Sønnen Fritz Gegauf og Wilhelm Brütsch udviklede en symaskine til almindelig syning, og i 1932 kom [[maskin-bernina-105|Bernina 105]], opkaldt efter bjerget Piz Bernina. Hvordan fabrikken kom gennem krisen, og hvorfor den havnede i en strid med Singer, står i artiklen [[bernina|Fabrikken, der måtte begynde forfra]].",
+            "sv": "Sonen Fritz Gegauf och Wilhelm Brütsch utvecklade en symaskin för vanlig sömnad, och 1932 kom [[maskin-bernina-105|Bernina 105]], uppkallad efter berget Piz Bernina. Hur fabriken tog sig igenom krisen, och varför den hamnade i en strid med Singer, står i artikeln [[bernina|Fabriken som måste börja om]].",
+            "en": "His son Fritz Gegauf and Wilhelm Brütsch developed a sewing machine for ordinary sewing, and in 1932 came the [[maskin-bernina-105|Bernina 105]], named after the mountain Piz Bernina. How the factory got through the crisis, and why it ended up in a dispute with Singer, is told in the article [[bernina|The factory that had to start again]].",
+            "de": "Der Sohn Fritz Gegauf und Wilhelm Brütsch entwickelten eine Nähmaschine für gewöhnliches Nähen, und 1932 kam die [[maskin-bernina-105|Bernina 105]], benannt nach dem Berg Piz Bernina. Wie die Fabrik durch die Krise kam und warum sie in einen Streit mit Singer geriet, steht im Artikel [[bernina|Die Fabrik, die neu anfangen musste]]."
+          },
+          "kilder": [
+            "hls-gegauf",
+            "bernina-historie"
+          ]
+        },
+        {
+          "tekst": {
+            "no": "Navnet skulle fram til folk, og fabrikken brukte uvanlige midler. Den fikk en sang på plate, der mannskoret Frohsinn synger om symaskinen. I Zug i Sveits ble en hel husvegg malt med reklame for den i 1941. Og i 1959 svevde Bernina som gassballong.",
+            "da": "Navnet skulle ud til folk, og fabrikken brugte usædvanlige midler. Den fik en sang på plade, hvor mandskoret Frohsinn synger om symaskinen. I Zug i Schweiz blev en hel husmur malet med reklame for den i 1941. Og i 1959 svævede Bernina som gasballon.",
+            "sv": "Namnet skulle nå ut till folk, och fabriken använde ovanliga medel. Den fick en sång på skiva, där manskören Frohsinn sjunger om symaskinen. I Zug i Schweiz målades en hel husvägg med reklam för den 1941. Och 1959 svävade Bernina som gasballong.",
+            "en": "The name had to reach people, and the factory used unusual means. It got a song on record, in which the men's choir Frohsinn sings about the sewing machine. In Zug in Switzerland a whole house wall was painted with an advertisement for it in 1941. And in 1959 Bernina floated by as a gas balloon.",
+            "de": "Der Name sollte bekannt werden, und die Fabrik nutzte ungewöhnliche Mittel. Es gab ein Lied auf Schallplatte, in dem der Männerchor Frohsinn über die Nähmaschine singt. In Zug in der Schweiz wurde 1941 eine ganze Hauswand mit Werbung für sie bemalt. Und 1959 schwebte Bernina als Gasballon."
+          },
+          "kilder": [
+            "bernina-sangen-1937",
+            "srf-bernina-veggmaleri-zug",
+            "alt-steckborn-bernina"
+          ]
+        },
+        {
+          "tekst": {
+            "no": "Bernina 105 syr rettsøm på en flat plate. Slitte klær måtte likevel stoppes, og jersey trenger en søm som gir etter. Kanskje var det derfor neste skritt ble zigzagsømmen.",
+            "da": "Bernina 105 syr ligesøm på en flad plade. Slidt tøj skulle alligevel stoppes, og jersey kræver en søm, der giver efter. Måske var det derfor, næste skridt blev zigzagsømmen.",
+            "sv": "Bernina 105 syr raksöm på en plan platta. Slitna kläder måste ändå stoppas, och jersey behöver en söm som ger efter. Kanske var det därför nästa steg blev sicksacksömmen.",
+            "en": "The Bernina 105 sews straight stitch on a flat bed. Worn clothes still had to be darned, and jersey needs a seam that gives. Perhaps that is why the next step was the zigzag stitch.",
+            "de": "Die Bernina 105 näht Geradstich auf einer flachen Platte. Abgetragene Kleidung musste trotzdem gestopft werden, und Jersey braucht eine Naht, die nachgibt. Vielleicht war deshalb der Zickzackstich der nächste Schritt."
+          },
+          "kilder": [],
+          "mellomtittel": {
+            "no": "Nålen begynner å svinge",
+            "da": "Nålen begynder at svinge",
+            "sv": "Nålen börjar svänga",
+            "en": "The needle begins to swing",
+            "de": "Die Nadel beginnt zu schwingen"
+          }
+        },
+        {
+          "tekst": {
+            "no": "[[maskin-bernina-117|Bernina 117]] fra 1938 var den første zigzagsymaskinen som ble produsert i Sveits. Den er fortsatt stor og tung, og den kunne drives med føttene. Utgaven [[maskin-bernina-117l|Bernina 117L]] fikk også pyntesting. Les mer om hva sømmen forandret, i [[zigzag|Da zigzagsymaskinene kom]].",
+            "da": "[[maskin-bernina-117|Bernina 117]] fra 1938 var den første zigzagsymaskine, der blev produceret i Schweiz. Den er stadig stor og tung, og den kunne drives med fødderne. Udgaven [[maskin-bernina-117l|Bernina 117L]] fik også pyntesting. Læs mere om, hvad sømmen forandrede, i [[zigzag|Da zigzagsymaskinerne kom]].",
+            "sv": "[[maskin-bernina-117|Bernina 117]] från 1938 var den första sicksacksymaskinen som producerades i Schweiz. Den är fortfarande stor och tung, och den kunde drivas med fötterna. Versionen [[maskin-bernina-117l|Bernina 117L]] fick också dekorstygn. Läs mer om vad sömmen förändrade i [[zigzag|När sicksacksymaskinerna kom]].",
+            "en": "The [[maskin-bernina-117|Bernina 117]] of 1938 was the first zigzag sewing machine produced in Switzerland. It is still large and heavy, and it could be driven by foot. The version [[maskin-bernina-117l|Bernina 117L]] also got decorative stitches. Read more about what the stitch changed in [[zigzag|When the zigzag sewing machines came]].",
+            "de": "Die [[maskin-bernina-117|Bernina 117]] von 1938 war die erste Zickzack-Nähmaschine, die in der Schweiz produziert wurde. Sie ist noch groß und schwer und konnte mit den Füßen angetrieben werden. Die Ausführung [[maskin-bernina-117l|Bernina 117L]] bekam auch Zierstiche. Was der Stich veränderte, steht in [[zigzag|Als die Zickzack-Nähmaschinen kamen]]."
+          },
+          "kilder": [
+            "fundinguniverse-bernina"
+          ]
+        },
+        {
+          "tekst": {
+            "no": "Konkurrenten Elna fra Genève i Sveits kom i 1940 med en liten symaskin med friarm. [[casas|Ramon Casas og Elna]] forteller om den. Bernina svarte tre år senere med [[maskin-bernina-121|Bernina 121]], som også hadde friarm, men bare sydde rettsøm.",
+            "da": "Konkurrenten Elna fra Genève i Schweiz kom i 1940 med en lille symaskine med friarm. [[casas|Ramon Casas og Elna]] fortæller om den. Bernina svarede tre år senere med [[maskin-bernina-121|Bernina 121]], som også havde friarm, men kun syede ligesøm.",
+            "sv": "Konkurrenten Elna från Genève i Schweiz kom 1940 med en liten symaskin med friarm. [[casas|Ramon Casas och Elna]] berättar om den. Bernina svarade tre år senare med [[maskin-bernina-121|Bernina 121]], som också hade friarm men bara sydde raksöm.",
+            "en": "The competitor Elna from Geneva in Switzerland came out in 1940 with a small sewing machine with a free arm. [[casas|Ramon Casas and Elna]] tells about it. Bernina answered three years later with the [[maskin-bernina-121|Bernina 121]], which also had a free arm but sewed only straight stitch.",
+            "de": "Die Konkurrentin Elna aus Genf in der Schweiz brachte 1940 eine kleine Nähmaschine mit Freiarm heraus. [[casas|Ramon Casas und Elna]] erzählt davon. Bernina antwortete drei Jahre später mit der [[maskin-bernina-121|Bernina 121]], die ebenfalls einen Freiarm hatte, aber nur Geradstich nähte."
+          },
+          "kilder": [
+            "nmv-bernina"
+          ],
+          "mellomtittel": {
+            "no": "Armen blir smal",
+            "da": "Armen bliver smal",
+            "sv": "Armen blir smal",
+            "en": "The arm becomes narrow",
+            "de": "Der Arm wird schmal"
+          }
+        },
+        {
+          "tekst": {
+            "no": "Kort tid etter ble de to ideene satt sammen: [[maskin-bernina-125|Bernina 125]] har både friarm og zigzagsøm, og den kan bæres i en koffert. Motoren er bygd på bak, og farten styres med kneet. Den oppskriften går igjen i mange av symaskinene som fulgte.",
+            "da": "Kort tid efter blev de to ideer sat sammen: [[maskin-bernina-125|Bernina 125]] har både friarm og zigzagsøm, og den kan bæres i en kuffert. Motoren er bygget på bagpå, og farten styres med knæet. Den opskrift går igen i mange af de symaskiner, der fulgte.",
+            "sv": "Kort därefter sattes de två idéerna ihop: [[maskin-bernina-125|Bernina 125]] har både friarm och sicksacksöm, och den kan bäras i en väska. Motorn är påbyggd bak, och farten styrs med knät. Det receptet går igen i många av symaskinerna som följde.",
+            "en": "Shortly afterwards the two ideas were combined: the [[maskin-bernina-125|Bernina 125]] has both free arm and zigzag stitch, and it can be carried in a case. The motor is built onto the back, and the speed is controlled with the knee. That recipe returns in many of the sewing machines that followed.",
+            "de": "Kurz darauf wurden die beiden Ideen verbunden: Die [[maskin-bernina-125|Bernina 125]] hat Freiarm und Zickzackstich und lässt sich in einem Koffer tragen. Der Motor ist hinten angebaut, und das Tempo wird mit dem Knie gesteuert. Dieses Rezept kehrt bei vielen der folgenden Nähmaschinen wieder."
+          },
+          "kilder": [
+            "bernina-historie",
+            "bernina-manual-125"
+          ]
+        },
+        {
+          "tekst": {
+            "no": "Fra 1954 er det lettere å finne fram, for da fikk symaskinene navn. En Record har friarm, og de dyreste kan sy pyntesting av seg selv. Rekken går fra [[maskin-bernina-530|Bernina Record 530]] til [[maskin-bernina-record-730|Bernina Record 730]], [[maskin-bernina-830|Bernina Record 830]] og [[maskin-bernina-930|Bernina Record 930]].",
+            "da": "Fra 1954 er det lettere at finde rundt, for da fik symaskinerne navne. En Record har friarm, og de dyreste kan sy pyntesting af sig selv. Rækken går fra [[maskin-bernina-530|Bernina Record 530]] til [[maskin-bernina-record-730|Bernina Record 730]], [[maskin-bernina-830|Bernina Record 830]] og [[maskin-bernina-930|Bernina Record 930]].",
+            "sv": "Från 1954 är det lättare att hitta rätt, för då fick symaskinerna namn. En Record har friarm, och de dyraste kan sy dekorstygn av sig själva. Raden går från [[maskin-bernina-530|Bernina Record 530]] till [[maskin-bernina-record-730|Bernina Record 730]], [[maskin-bernina-830|Bernina Record 830]] och [[maskin-bernina-930|Bernina Record 930]].",
+            "en": "From 1954 it is easier to find your way, because the sewing machines were given names. A Record has a free arm, and the most expensive ones can sew decorative stitches by themselves. The line runs from the [[maskin-bernina-530|Bernina Record 530]] to the [[maskin-bernina-record-730|Bernina Record 730]], [[maskin-bernina-830|Bernina Record 830]] and [[maskin-bernina-930|Bernina Record 930]].",
+            "de": "Ab 1954 ist es leichter, sich zurechtzufinden, denn da bekamen die Nähmaschinen Namen. Eine Record hat einen Freiarm, und die teuersten nähen Zierstiche von selbst. Die Reihe geht von der [[maskin-bernina-530|Bernina Record 530]] zur [[maskin-bernina-record-730|Bernina Record 730]], [[maskin-bernina-830|Bernina Record 830]] und [[maskin-bernina-930|Bernina Record 930]]."
+          },
+          "kilder": [],
+          "mellomtittel": {
+            "no": "Navn i tillegg til tall",
+            "da": "Navne oven i tallene",
+            "sv": "Namn utöver siffrorna",
+            "en": "Names as well as numbers",
+            "de": "Namen zusätzlich zu Zahlen"
+          }
+        },
+        {
+          "tekst": {
+            "no": "En Favorit har derimot flat plate, som de første Bernina-symaskinene. [[maskin-bernina-540|Bernina Favorit 540]] kunne fortsatt settes i et tråkkebord. Etter den kom [[maskin-bernina-640|Bernina Favorit 640]], [[maskin-bernina-740|Bernina Favorit 740]] og [[maskin-bernina-840|Bernina 840]].",
+            "da": "En Favorit har derimod flad plade som de første Bernina-symaskiner. [[maskin-bernina-540|Bernina Favorit 540]] kunne stadig sættes i et trædebord. Efter den kom [[maskin-bernina-640|Bernina Favorit 640]], [[maskin-bernina-740|Bernina Favorit 740]] og [[maskin-bernina-840|Bernina 840]].",
+            "sv": "En Favorit har däremot plan platta, som de första Bernina-symaskinerna. [[maskin-bernina-540|Bernina Favorit 540]] kunde fortfarande sättas i ett trampbord. Efter den kom [[maskin-bernina-640|Bernina Favorit 640]], [[maskin-bernina-740|Bernina Favorit 740]] och [[maskin-bernina-840|Bernina 840]].",
+            "en": "A Favorit, on the other hand, has a flat bed, like the first Bernina sewing machines. The [[maskin-bernina-540|Bernina Favorit 540]] could still be fitted in a treadle table. After it came the [[maskin-bernina-640|Bernina Favorit 640]], [[maskin-bernina-740|Bernina Favorit 740]] and [[maskin-bernina-840|Bernina 840]].",
+            "de": "Eine Favorit hat dagegen eine flache Platte wie die ersten Bernina-Nähmaschinen. Die [[maskin-bernina-540|Bernina Favorit 540]] konnte noch in einen Trettisch gesetzt werden. Danach kamen die [[maskin-bernina-640|Bernina Favorit 640]], [[maskin-bernina-740|Bernina Favorit 740]] und [[maskin-bernina-840|Bernina 840]]."
+          },
+          "kilder": []
+        },
+        {
+          "tekst": {
+            "no": "Minimatic er navnet på en mindre rekke med friarm. [[maskin-bernina-707|Bernina Minimatic 707]] ble testet av det norske Forbrukerrådet i 1971, og [[maskin-bernina-807|Bernina Minimatic 807]] kom året før testen.",
+            "da": "Minimatic er navnet på en mindre række med friarm. [[maskin-bernina-707|Bernina Minimatic 707]] blev testet af det norske Forbrukerrådet i 1971, og [[maskin-bernina-807|Bernina Minimatic 807]] kom året før testen.",
+            "sv": "Minimatic är namnet på en mindre rad med friarm. [[maskin-bernina-707|Bernina Minimatic 707]] testades av norska Forbrukerrådet 1971, och [[maskin-bernina-807|Bernina Minimatic 807]] kom året före testet.",
+            "en": "Minimatic is the name of a smaller line with a free arm. The [[maskin-bernina-707|Bernina Minimatic 707]] was tested by the Norwegian Consumer Council in 1971, and the [[maskin-bernina-807|Bernina Minimatic 807]] came out the year before the test.",
+            "de": "Minimatic heißt eine kleinere Reihe mit Freiarm. Die [[maskin-bernina-707|Bernina Minimatic 707]] wurde 1971 vom norwegischen Verbraucherrat getestet, und die [[maskin-bernina-807|Bernina Minimatic 807]] erschien im Jahr vor dem Test."
+          },
+          "kilder": [
+            "forbrukerrapporten-1971-8",
+            "sewalot-bernina"
+          ]
+        },
+        {
+          "tekst": {
+            "no": "Mange av symaskinene kom i to, tre eller fire utgaver som delte manual. Den fremste kunne mest. Søsknene hadde samme kropp, men færre sting, og kostet trolig mindre.",
+            "da": "Mange af symaskinerne kom i to, tre eller fire udgaver, der delte brugsanvisning. Den fornemste kunne mest. Søskendene havde samme krop, men færre sting, og kostede formentlig mindre.",
+            "sv": "Många av symaskinerna kom i två, tre eller fyra versioner som delade bruksanvisning. Den främsta kunde mest. Syskonen hade samma kropp men färre stygn, och kostade troligen mindre.",
+            "en": "Many of the sewing machines came in two, three or four versions that shared a manual. The top one could do the most. Its siblings had the same body but fewer stitches, and probably cost less.",
+            "de": "Viele der Nähmaschinen gab es in zwei, drei oder vier Ausführungen, die sich eine Anleitung teilten. Die beste konnte am meisten. Die Geschwister hatten denselben Körper, aber weniger Stiche, und kosteten wahrscheinlich weniger."
+          },
+          "kilder": [],
+          "mellomtittel": {
+            "no": "Søsken med samme manual",
+            "da": "Søskende med samme brugsanvisning",
+            "sv": "Syskon med samma bruksanvisning",
+            "en": "Siblings sharing a manual",
+            "de": "Geschwister mit gemeinsamer Anleitung"
+          }
+        },
+        {
+          "tekst": {
+            "no": "[[maskin-bernina-740|Bernina Favorit 740]] har tjue pyntesting, [[maskin-bernina-741|Bernina 741]] har fire, og [[maskin-bernina-742|Bernina 742]] har ingen. På samme måte skiller [[maskin-bernina-808|Bernina 808]] og [[maskin-bernina-809|Bernina 809]] seg bare på én viktig ting: Bernina 809 syr ikke zigzag.",
+            "da": "[[maskin-bernina-740|Bernina Favorit 740]] har tyve pyntesting, [[maskin-bernina-741|Bernina 741]] har fire, og [[maskin-bernina-742|Bernina 742]] har ingen. På samme måde adskiller [[maskin-bernina-808|Bernina 808]] og [[maskin-bernina-809|Bernina 809]] sig kun på én vigtig ting: Bernina 809 syr ikke zigzag.",
+            "sv": "[[maskin-bernina-740|Bernina Favorit 740]] har tjugo dekorstygn, [[maskin-bernina-741|Bernina 741]] har fyra och [[maskin-bernina-742|Bernina 742]] har inga. På samma sätt skiljer sig [[maskin-bernina-808|Bernina 808]] och [[maskin-bernina-809|Bernina 809]] bara på en viktig punkt: Bernina 809 syr inte sicksack.",
+            "en": "The [[maskin-bernina-740|Bernina Favorit 740]] has twenty decorative stitches, the [[maskin-bernina-741|Bernina 741]] has four, and the [[maskin-bernina-742|Bernina 742]] has none. In the same way, the [[maskin-bernina-808|Bernina 808]] and [[maskin-bernina-809|Bernina 809]] differ in only one important respect: the Bernina 809 does not sew zigzag.",
+            "de": "Die [[maskin-bernina-740|Bernina Favorit 740]] hat zwanzig Zierstiche, die [[maskin-bernina-741|Bernina 741]] vier und die [[maskin-bernina-742|Bernina 742]] keine. Ebenso unterscheiden sich [[maskin-bernina-808|Bernina 808]] und [[maskin-bernina-809|Bernina 809]] nur in einem wichtigen Punkt: Die Bernina 809 näht keinen Zickzack."
+          },
+          "kilder": [
+            "bernina-manual-740-741-742",
+            "bernina-manual-808-809-818-819"
+          ]
+        },
+        {
+          "tekst": {
+            "no": "Første siffer følger rekkefølgen ganske godt: 1 er de eldste, 5 kom i 1954, 6 og 7 er fra tiden omkring 1960 til 1970, 8 fra 1970 og 9 fra tiden omkring 1980. De to siste sifrene sier noe om typen. 30 er en Record med pyntesting, og 40 er en flat Favorit.",
+            "da": "Det første ciffer følger rækkefølgen ret godt: 1 er de ældste, 5 kom i 1954, 6 og 7 er fra tiden omkring 1960 til 1970, 8 fra 1970 og 9 fra tiden omkring 1980. De to sidste cifre siger noget om typen. 30 er en Record med pyntesting, og 40 er en flad Favorit.",
+            "sv": "Första siffran följer ordningen ganska väl: 1 är de äldsta, 5 kom 1954, 6 och 7 är från tiden omkring 1960 till 1970, 8 från 1970 och 9 från tiden omkring 1980. De två sista siffrorna säger något om typen. 30 är en Record med dekorstygn, och 40 är en plan Favorit.",
+            "en": "The first digit follows the order fairly well: 1 are the oldest, 5 came in 1954, 6 and 7 are from around 1960 to 1970, 8 from 1970 and 9 from around 1980. The last two digits say something about the type. 30 is a Record with decorative stitches, and 40 is a flat-bed Favorit.",
+            "de": "Die erste Ziffer folgt der Reihenfolge recht gut: 1 sind die ältesten, 5 kam 1954, 6 und 7 stammen aus der Zeit um 1960 bis 1970, 8 ab 1970 und 9 aus der Zeit um 1980. Die letzten beiden Ziffern sagen etwas über den Typ. 30 ist eine Record mit Zierstichen, und 40 ist eine flache Favorit."
+          },
+          "kilder": [],
+          "mellomtittel": {
+            "no": "Hva tallene kan fortelle",
+            "da": "Hvad tallene kan fortælle",
+            "sv": "Vad siffrorna kan berätta",
+            "en": "What the numbers can tell",
+            "de": "Was die Zahlen verraten können"
+          }
+        },
+        {
+          "tekst": {
+            "no": "Hos de små symaskinene betyr et ettall i midten som regel flat plate. Bernina 817 er den flate utgaven av Bernina 807, og Bernina 818 av Bernina 808. Bernina 810 er unntaket, for den har friarm. Mønsteret er lest ut av modellene, og er ikke en forklaring fra firmaet.",
+            "da": "Hos de små symaskiner betyder et ettal i midten som regel flad plade. Bernina 817 er den flade udgave af Bernina 807, og Bernina 818 af Bernina 808. Bernina 810 er undtagelsen, for den har friarm. Mønstret er læst ud af modellerne og er ikke en forklaring fra firmaet.",
+            "sv": "Hos de små symaskinerna betyder en etta i mitten oftast plan platta. Bernina 817 är den plana versionen av Bernina 807, och Bernina 818 av Bernina 808. Bernina 810 är undantaget, för den har friarm. Mönstret är utläst ur modellerna och är inte en förklaring från företaget.",
+            "en": "On the small sewing machines, a one in the middle usually means a flat bed. The Bernina 817 is the flat-bed version of the Bernina 807, and the Bernina 818 of the Bernina 808. The Bernina 810 is the exception, because it has a free arm. The pattern has been read from the models and is not an explanation from the company.",
+            "de": "Bei den kleinen Nähmaschinen bedeutet eine Eins in der Mitte meist eine flache Platte. Die Bernina 817 ist die flache Ausführung der Bernina 807, die Bernina 818 die der Bernina 808. Die Bernina 810 ist die Ausnahme, denn sie hat einen Freiarm. Das Muster ist aus den Modellen abgelesen und keine Erklärung der Firma."
+          },
+          "kilder": [
+            "bernina-manual-807-810-817",
+            "bernina-manual-808-809-818-819"
+          ]
+        },
+        {
+          "tekst": {
+            "no": "Serienummeret kan også hjelpe. Fram til 1969 skal de to første sifrene være året, og fra 1970 skal første siffer være tiåret og andre siffer året, skriver en britisk samler. En Bernina 121 med nummer som begynner på 57, er etter det fra 1957. Regelen er ikke bekreftet av fabrikken.",
+            "da": "Serienummeret kan også hjælpe. Frem til 1969 skal de to første cifre være året, og fra 1970 skal det første ciffer være tiåret og det andet året, skriver en britisk samler. En Bernina 121 med et nummer, der begynder med 57, er efter det fra 1957. Reglen er ikke bekræftet af fabrikken.",
+            "sv": "Serienumret kan också hjälpa. Fram till 1969 ska de två första siffrorna vara året, och från 1970 ska första siffran vara årtiondet och andra siffran året, skriver en brittisk samlare. En Bernina 121 med ett nummer som börjar på 57 är enligt det från 1957. Regeln är inte bekräftad av fabriken.",
+            "en": "The serial number can also help. Up to 1969 the first two digits are said to be the year, and from 1970 the first digit is said to be the decade and the second the year, writes a British collector. By that rule, a Bernina 121 with a number beginning with 57 is from 1957. The rule has not been confirmed by the factory.",
+            "de": "Auch die Seriennummer kann helfen. Bis 1969 sollen die ersten beiden Ziffern das Jahr sein, ab 1970 die erste Ziffer das Jahrzehnt und die zweite das Jahr, heißt es in einer britischen Sammlung. Eine Bernina 121, deren Nummer mit 57 beginnt, wäre demnach von 1957. Die Fabrik hat die Regel nicht bestätigt."
+          },
+          "kilder": [
+            "sewalot-bernina",
+            "eyemaozi-bernina-121"
+          ]
+        },
+        {
+          "tekst": {
+            "no": "Menneskene bak symaskinene er det lite å lese om. Antallet er kjent: 35 i 1929, 600 i 1954 og 1400 i 1972. Bak den raske veksten står altså mange flere hender enn de to navnene som oftest nevnes.",
+            "da": "Der er ikke meget at læse om menneskene bag symaskinerne. Antallet er kendt: 35 i 1929, 600 i 1954 og 1400 i 1972. Bag den hurtige vækst står altså mange flere hænder end de to navne, der oftest nævnes.",
+            "sv": "Det finns inte mycket att läsa om människorna bakom symaskinerna. Antalet är känt: 35 år 1929, 600 år 1954 och 1400 år 1972. Bakom den snabba tillväxten står alltså många fler händer än de två namn som oftast nämns.",
+            "en": "There is little to read about the people behind the sewing machines. Their number is known: 35 in 1929, 600 in 1954 and 1,400 in 1972. Behind the rapid growth, then, are many more hands than the two names most often mentioned.",
+            "de": "Über die Menschen hinter den Nähmaschinen gibt es wenig zu lesen. Ihre Zahl ist bekannt: 35 im Jahr 1929, 600 im Jahr 1954 und 1400 im Jahr 1972. Hinter dem schnellen Wachstum stehen also viel mehr Hände als die beiden Namen, die meist genannt werden."
+          },
+          "kilder": [
+            "hls-bernina",
+            "hls-gegauf"
+          ],
+          "mellomtittel": {
+            "no": "De som produserte dem",
+            "da": "De, der producerede dem",
+            "sv": "De som producerade dem",
+            "en": "Those who produced them",
+            "de": "Die Menschen, die sie produzierten"
+          }
+        },
+        {
+          "tekst": {
+            "no": "En Bernina Record ble satt sammen av over tusen deler. I 1963 passerte fabrikken én million symaskiner.",
+            "da": "En Bernina Record blev samlet af over tusind dele. I 1963 passerede fabrikken én million symaskiner.",
+            "sv": "En Bernina Record sattes ihop av över tusen delar. 1963 passerade fabriken en miljon symaskiner.",
+            "en": "A Bernina Record was assembled from more than a thousand parts. In 1963 the factory passed one million sewing machines.",
+            "de": "Eine Bernina Record wurde aus über tausend Teilen zusammengesetzt. 1963 überschritt die Fabrik eine Million Nähmaschinen."
+          },
+          "kilder": [
+            "alt-steckborn-bernina",
+            "fundinguniverse-bernina"
+          ]
+        },
+        {
+          "tekst": {
+            "no": "Sjekk nålen først. Bernina 105, Bernina 117 og de nyere modellene skal ha hver sin type, og feil nål er en vanlig grunn til at en ellers frisk symaskin hopper over sting. Oversikten nedenfor viser hva manualene sier.",
+            "da": "Tjek nålen først. Bernina 105, Bernina 117 og de nyere modeller skal have hver sin type, og en forkert nål er en almindelig grund til, at en ellers sund symaskine springer sting over. Oversigten herunder viser, hvad brugsanvisningerne siger.",
+            "sv": "Kontrollera nålen först. Bernina 105, Bernina 117 och de nyare modellerna ska ha var sin typ, och fel nål är en vanlig orsak till att en annars frisk symaskin hoppar över stygn. Översikten nedan visar vad bruksanvisningarna säger.",
+            "en": "Check the needle first. The Bernina 105, the Bernina 117 and the newer models each need their own type, and the wrong needle is a common reason why an otherwise healthy sewing machine skips stitches. The overview below shows what the manuals say.",
+            "de": "Prüfe zuerst die Nadel. Bernina 105, Bernina 117 und die neueren Modelle brauchen jeweils einen eigenen Typ, und eine falsche Nadel ist ein häufiger Grund, warum eine sonst gesunde Nähmaschine Stiche auslässt. Die Übersicht zeigt, was die Anleitungen sagen."
+          },
+          "kilder": [],
+          "mellomtittel": {
+            "no": "Skal du bruke symaskinen?",
+            "da": "Skal du bruge symaskinen?",
+            "sv": "Ska du använda symaskinen?",
+            "en": "Are you going to use the sewing machine?",
+            "de": "Willst du die Nähmaschine benutzen?"
+          }
+        },
+        {
+          "tekst": {
+            "no": "Bernina 105: en egen type fra 1932. Hakket i skaftet mot deg, og træ fra venstre mot høyre.",
+            "da": "Bernina 105: en egen type fra 1932. Hakket i skaftet mod dig, og tråd fra venstre mod højre.",
+            "sv": "Bernina 105: en egen typ från 1932. Hacket i skaftet mot dig, och trä från vänster till höger.",
+            "en": "Bernina 105: a type of its own from 1932. The notch in the shank towards you, and thread from left to right.",
+            "de": "Bernina 105: ein eigener Typ von 1932. Die Kerbe im Schaft zu dir, und von links nach rechts einfädeln."
+          },
+          "kilder": [
+            "bernina-105-manual"
+          ],
+          "punkt": true
+        },
+        {
+          "tekst": {
+            "no": "Bernina 117 og 117L: 287 WH. Den lange rillen mot deg, og træ forfra og bakover.",
+            "da": "Bernina 117 og 117L: 287 WH. Den lange rille mod dig, og tråd forfra og bagud.",
+            "sv": "Bernina 117 och 117L: 287 WH. Den långa rännan mot dig, och trä framifrån och bakåt.",
+            "en": "Bernina 117 and 117L: 287 WH. The long groove towards you, and thread from front to back.",
+            "de": "Bernina 117 und 117L: 287 WH. Die lange Rille zu dir, und von vorn nach hinten einfädeln."
+          },
+          "kilder": [
+            "bernina-manual-117",
+            "bernina-manual-117l"
+          ],
+          "punkt": true
+        },
+        {
+          "tekst": {
+            "no": "Bernina 125: 705. Den flate siden bak, og træ forfra og bakover.",
+            "da": "Bernina 125: 705. Den flade side bagud, og tråd forfra og bagud.",
+            "sv": "Bernina 125: 705. Den plana sidan bakåt, och trä framifrån och bakåt.",
+            "en": "Bernina 125: 705. The flat side to the back, and thread from front to back.",
+            "de": "Bernina 125: 705. Die flache Seite nach hinten, und von vorn nach hinten einfädeln."
+          },
+          "kilder": [
+            "bernina-manual-125"
+          ],
+          "punkt": true
+        },
+        {
+          "tekst": {
+            "no": "Bernina 530, 532, 600, 610, 700, 730, 731 og 732: 705. Den flate siden bak, og træ forfra og bakover.",
+            "da": "Bernina 530, 532, 600, 610, 700, 730, 731 og 732: 705. Den flade side bagud, og tråd forfra og bagud.",
+            "sv": "Bernina 530, 532, 600, 610, 700, 730, 731 och 732: 705. Den plana sidan bakåt, och trä framifrån och bakåt.",
+            "en": "Bernina 530, 532, 600, 610, 700, 730, 731 and 732: 705. The flat side to the back, and thread from front to back.",
+            "de": "Bernina 530, 532, 600, 610, 700, 730, 731 und 732: 705. Die flache Seite nach hinten, und von vorn nach hinten einfädeln."
+          },
+          "kilder": [
+            "bernina-530-532-manual",
+            "bernina-manual-600-610-700",
+            "bernina-730-manual"
+          ],
+          "punkt": true
+        },
+        {
+          "tekst": {
+            "no": "Bernina 540, 542, 640, 642, 740, 741, 742, 840, 841 og 842: 130, også kalt 15x1. Den flate siden bak, og træ forfra og bakover.",
+            "da": "Bernina 540, 542, 640, 642, 740, 741, 742, 840, 841 og 842: 130, også kaldt 15x1. Den flade side bagud, og tråd forfra og bagud.",
+            "sv": "Bernina 540, 542, 640, 642, 740, 741, 742, 840, 841 och 842: 130, även kallad 15x1. Den plana sidan bakåt, och trä framifrån och bakåt.",
+            "en": "Bernina 540, 542, 640, 642, 740, 741, 742, 840, 841 and 842: 130, also called 15x1. The flat side to the back, and thread from front to back.",
+            "de": "Bernina 540, 542, 640, 642, 740, 741, 742, 840, 841 und 842: 130, auch 15x1 genannt. Die flache Seite nach hinten, und von vorn nach hinten einfädeln."
+          },
+          "kilder": [
+            "bernina-manual-540-542",
+            "bernina-manual-640-642",
+            "bernina-manual-740-741-742",
+            "bernina-manual-840-841-842"
+          ],
+          "punkt": true
+        },
+        {
+          "tekst": {
+            "no": "Bernina 800 til 819 og Bernina Nova 900: 705 B. Den flate siden bak, og træ forfra og bakover.",
+            "da": "Bernina 800 til 819 og Bernina Nova 900: 705 B. Den flade side bagud, og tråd forfra og bagud.",
+            "sv": "Bernina 800 till 819 och Bernina Nova 900: 705 B. Den plana sidan bakåt, och trä framifrån och bakåt.",
+            "en": "Bernina 800 to 819 and Bernina Nova 900: 705 B. The flat side to the back, and thread from front to back.",
+            "de": "Bernina 800 bis 819 und Bernina Nova 900: 705 B. Die flache Seite nach hinten, und von vorn nach hinten einfädeln."
+          },
+          "kilder": [
+            "bernina-manual-807-810-817",
+            "bernina-manual-808-809-818-819",
+            "bernina-manual-900",
+            "bernina-manual-801-802-811-812",
+            "bernina-manual-800"
+          ],
+          "punkt": true
+        },
+        {
+          "tekst": {
+            "no": "Bernina 910, 930 og 931: 130/705 H. Den flate siden bak, og træ forfra og bakover.",
+            "da": "Bernina 910, 930 og 931: 130/705 H. Den flade side bagud, og tråd forfra og bagud.",
+            "sv": "Bernina 910, 930 och 931: 130/705 H. Den plana sidan bakåt, och trä framifrån och bakåt.",
+            "en": "Bernina 910, 930 and 931: 130/705 H. The flat side to the back, and thread from front to back.",
+            "de": "Bernina 910, 930 und 931: 130/705 H. Die flache Seite nach hinten, und von vorn nach hinten einfädeln."
+          },
+          "kilder": [
+            "bernina-manual-910",
+            "bernina-manual-931",
+            "bernina-manual-930"
+          ],
+          "punkt": true
+        },
+        {
+          "tekst": {
+            "no": "705 og 130 er to navn på det som i dag selges som 130/705 H, den vanlige nålen for husholdningssymaskiner. Bernina 121, 707 og 830 er ikke med i oversikten, for nålen er ikke bekreftet der.",
+            "da": "705 og 130 er to navne for det, der i dag sælges som 130/705 H, den almindelige nål til husholdningssymaskiner. Bernina 121, 707 og 830 er ikke med i oversigten, for nålen er ikke bekræftet der.",
+            "sv": "705 och 130 är två namn på det som i dag säljs som 130/705 H, den vanliga nålen för hushållssymaskiner. Bernina 121, 707 och 830 är inte med i översikten, för nålen är inte bekräftad där.",
+            "en": "705 and 130 are two names for what is sold today as 130/705 H, the ordinary needle for household sewing machines. The Bernina 121, 707 and 830 are not in the overview, because their needle has not been confirmed.",
+            "de": "705 und 130 sind zwei Namen für das, was heute als 130/705 H verkauft wird, die gewöhnliche Nadel für Haushaltsnähmaschinen. Bernina 121, 707 und 830 fehlen in der Übersicht, weil die Nadel dort nicht bestätigt ist."
+          },
+          "kilder": []
+        },
+        {
+          "tekst": {
+            "no": "Har symaskinen flat plate og bare rettsøm, er det trolig en Bernina 105. Har den flat plate og zigzagsøm, er den i slekt med Bernina 117 eller en Favorit. En smal arm peker tilbake på Bernina 121 og Bernina 125. Gir den pyntesting når du vrir på en knapp eller drar i en spak, er det gjerne en Record.",
+            "da": "Har symaskinen flad plade og kun ligesøm, er det formentlig en Bernina 105. Har den flad plade og zigzagsøm, er den i slægt med Bernina 117 eller en Favorit. En smal arm peger tilbage på Bernina 121 og Bernina 125. Giver den pyntesting, når du drejer på en knap eller trækker i et håndtag, er det gerne en Record.",
+            "sv": "Har symaskinen plan platta och bara raksöm är det troligen en Bernina 105. Har den plan platta och sicksacksöm är den släkt med Bernina 117 eller en Favorit. En smal arm pekar tillbaka på Bernina 121 och Bernina 125. Ger den dekorstygn när du vrider på en ratt eller drar i en spak är det gärna en Record.",
+            "en": "If the sewing machine has a flat bed and only straight stitch, it is probably a Bernina 105. If it has a flat bed and zigzag stitch, it is related to the Bernina 117 or a Favorit. A narrow arm points back to the Bernina 121 and Bernina 125. If it makes decorative stitches when you turn a knob or pull a lever, it is usually a Record.",
+            "de": "Hat die Nähmaschine eine flache Platte und nur Geradstich, ist es wahrscheinlich eine Bernina 105. Hat sie eine flache Platte und Zickzackstich, ist sie mit der Bernina 117 oder einer Favorit verwandt. Ein schmaler Arm weist zurück auf Bernina 121 und Bernina 125. Näht sie Zierstiche, wenn du an einem Knopf drehst oder einen Hebel ziehst, ist es meist eine Record."
+          },
+          "kilder": [],
+          "mellomtittel": {
+            "no": "Kort oppsummert",
+            "da": "Kort opsummeret",
+            "sv": "Kort sammanfattat",
+            "en": "In short",
+            "de": "Kurz zusammengefasst"
+          }
+        },
+        {
+          "tekst": {
+            "no": "Felles for dem alle er at manualene regner med at symaskinen skal vare. De forteller hvordan den skal børstes, smøres og prøves, og mange av dem går fortsatt.",
+            "da": "Fælles for dem alle er, at brugsanvisningerne regner med, at symaskinen skal holde. De fortæller, hvordan den skal børstes, smøres og prøves, og mange af dem kører stadig.",
+            "sv": "Gemensamt för dem alla är att bruksanvisningarna räknar med att symaskinen ska hålla. De berättar hur den ska borstas, smörjas och provas, och många av dem går fortfarande.",
+            "en": "What they all have in common is that the manuals expect the sewing machine to last. They explain how it should be brushed, oiled and tested, and many of them are still running.",
+            "de": "Allen gemeinsam ist, dass die Anleitungen damit rechnen, dass die Nähmaschine lange hält. Sie erklären, wie sie gebürstet, geölt und ausprobiert wird, und viele von ihnen laufen noch."
+          },
+          "kilder": []
+        }
+      ],
+      "veier": [
+        {
+          "slag": "etter",
+          "til": "bernina",
+          "tekst": {
+            "no": "Hvorfor en vriknapp ble en rettssak helt til høyesterett i USA:",
+            "da": "Hvorfor en drejeknap blev en retssag helt til højesteret i USA:",
+            "sv": "Varför en vridknapp blev en rättssak ända till högsta domstolen i USA:",
+            "en": "Why a knob became a lawsuit all the way to the Supreme Court of the United States:",
+            "de": "Warum ein Drehknopf zum Rechtsstreit bis vor den Obersten Gerichtshof der USA wurde:"
+          }
+        }
+      ]
+    }
   },
   "Elna": {
     "mangler": [],

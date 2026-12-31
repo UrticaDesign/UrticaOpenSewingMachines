@@ -1,0 +1,341 @@
+{
+  "id": "bernina-840",
+  "merke": "Bernina",
+  "modell": "840",
+  "klasse": "840",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-841",
+    "bernina-842"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "knespak"
+  ],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "130 (15x1)",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "130, også kalt 15x1",
+        "da": "130, også kaldt 15x1",
+        "sv": "130, kallas också 15x1",
+        "en": "130, also called 15x1",
+        "de": "130, auch 15x1 genannt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm, nyttesømmer og tjue pyntesting",
+        "da": "Ligesøm, zigzagsøm, nyttesømme og tyve pyntesting",
+        "sv": "Raksöm, sicksacksöm, nyttosömmar och tjugo dekorstygn",
+        "en": "Straight stitch, zigzag, utility stitches and twenty decorative stitches",
+        "de": "Geradstich, Zickzack, Nutzstiche und zwanzig Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842",
+        "tailororfailure-bernina-640"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Kneet løfter trykkfoten",
+        "da": "Knæet løfter trykfoden",
+        "sv": "Knät lyfter pressarfoten",
+        "en": "The knee lifts the presser foot",
+        "de": "Das Knie hebt den Nähfuß"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "En bok for livet",
+      "da": "En bog for livet",
+      "sv": "En bok för livet",
+      "en": "A book for life",
+      "de": "Ein Buch fürs Leben"
+    },
+    "sporsmal": {
+      "no": "Hva skulle prøvene i manualen brukes til?",
+      "da": "Hvad skulle prøverne i manualen bruges til?",
+      "sv": "Vad skulle proverna i manualen användas till?",
+      "en": "What were the samples in the manual to be used for?",
+      "de": "Wozu sollten die Proben in der Anleitung dienen?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Lim inn de beste prøvene dine, så har du en oppslagsbok «for a life-time», skriver Bernina i Steckborn i Sveits i manualen til Bernina 840. Det var ment bokstavelig. Både boken og symaskinen skulle vare livet ut.",
+          "da": "Klæb dine bedste prøver ind, så har du en opslagsbog «for a life-time», skriver Bernina i Steckborn i Schweiz i manualen til Bernina 840. Det var ment bogstaveligt. Både bogen og symaskinen skulle holde livet ud.",
+          "sv": "Klistra in dina bästa prover, så har du en uppslagsbok «for a life-time», skriver Bernina i Steckborn i Schweiz i manualen till Bernina 840. Det var bokstavligt menat. Både boken och symaskinen skulle räcka livet ut.",
+          "en": "Stick in your best samples, and you have a reference book «for a life-time», writes Bernina in Steckborn in Switzerland in the manual for the Bernina 840. It was meant literally. Both the book and the sewing machine were to last for life.",
+          "de": "Klebe deine besten Proben ein, dann hast du ein Nachschlagewerk «for a life-time», schreibt Bernina in Steckborn in der Schweiz in der Anleitung zur Bernina 840. Das war wörtlich gemeint. Buch und Nähmaschine sollten ein Leben lang halten."
+        },
+        "kilder": [
+          "bernina-manual-840-841-842"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Heftet er på over seksti sider og leser nesten som en håndarbeidsbok. Det viser blomster satt sammen av pyntesting, sirkler, engelsk hullbroderi og gitterverk av metalltråd.",
+          "da": "Hæftet er på over tres sider og læses næsten som en håndarbejdsbog. Det viser blomster sat sammen af pyntesting, cirkler, engelsk hulbroderi og gitterværk af metaltråd.",
+          "sv": "Häftet är på över sextio sidor och läses nästan som en handarbetsbok. Det visar blommor sammansatta av dekorstygn, cirklar, engelskt hålbroderi och gallerverk av metalltråd.",
+          "en": "The booklet runs to more than sixty pages and reads almost like a needlework book. It shows flowers built up from decorative stitches, circles, English eyelet embroidery and latticework of metallic thread.",
+          "de": "Das Heft hat über sechzig Seiten und liest sich fast wie ein Handarbeitsbuch. Es zeigt Blumen aus Zierstichen, Kreise, englische Lochstickerei und Gitterwerk aus Metallfaden."
+        },
+        "kilder": [
+          "bernina-manual-840-841-842"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina 840 har mye til felles med [[maskin-bernina-740|Bernina Favorit 740]]: flat plate, tjue pyntesting og et lite vindu som viser hvor i mønsteret du er. Hver gang den røde streken i vinduet når midten, er ett mønster ferdig.",
+          "da": "Bernina 840 har meget til fælles med [[maskin-bernina-740|Bernina Favorit 740]]: flad plade, tyve pyntesting og et lille vindue, der viser, hvor i mønstret du er. Hver gang den røde streg i vinduet når midten, er ét mønster færdigt.",
+          "sv": "Bernina 840 har mycket gemensamt med [[maskin-bernina-740|Bernina Favorit 740]]: plan platta, tjugo dekorstygn och ett litet fönster som visar var i mönstret du är. Varje gång det röda strecket i fönstret når mitten är ett mönster klart.",
+          "en": "The Bernina 840 has much in common with the [[maskin-bernina-740|Bernina Favorit 740]]: flat bed, twenty decorative stitches and a small window that shows where you are in the pattern. Each time the red line in the window reaches the middle, one pattern is finished.",
+          "de": "Die Bernina 840 hat viel mit der [[maskin-bernina-740|Bernina Favorit 740]] gemeinsam: Flachbett, zwanzig Zierstiche und ein kleines Fenster, das zeigt, wo im Muster du bist. Jedes Mal, wenn der rote Strich im Fenster die Mitte erreicht, ist ein Muster fertig."
+        },
+        "kilder": [
+          "bernina-manual-840-841-842",
+          "tailororfailure-bernina-640"
+        ],
+        "mellomtittel": {
+          "no": "Fortsettelsen på en Favorit",
+          "da": "Fortsættelsen på en Favorit",
+          "sv": "Fortsättningen på en Favorit",
+          "en": "The sequel to a Favorit",
+          "de": "Die Fortsetzung einer Favorit"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Skal to mønstre møtes nøyaktig, for eksempel i et hjørne, er det dette vinduet du skal se på.",
+          "da": "Skal to mønstre mødes nøjagtigt, for eksempel i et hjørne, er det dette vindue, du skal se på.",
+          "sv": "Ska två mönster mötas exakt, till exempel i ett hörn, är det det här fönstret du ska titta på.",
+          "en": "If two patterns are to meet exactly, for example in a corner, this is the window to watch.",
+          "de": "Sollen zwei Muster genau aufeinandertreffen, zum Beispiel in einer Ecke, musst du auf dieses Fenster achten."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Kneløfteren blir omtalt som «din tredje hånd». Trykker du spaken til høyre, går trykkfoten opp, og hendene kan bli liggende på arbeidet. Særlig til broderi er det til god hjelp, mener manualen.",
+          "da": "Knæløfteren bliver omtalt som «din tredje hånd». Trykker du håndtaget til højre, går trykfoden op, og hænderne kan blive liggende på arbejdet. Især til broderi er det til god hjælp, mener manualen.",
+          "sv": "Knälyften kallas «din tredje hand». Trycker du spaken åt höger går pressarfoten upp, och händerna kan ligga kvar på arbetet. Särskilt vid broderi är det till god hjälp, menar manualen.",
+          "en": "The knee lift is described as «your third hand». Press the lever to the right, and the presser foot goes up while your hands stay on the work. It is a great help for embroidery in particular, says the manual.",
+          "de": "Der Kniehebel wird «deine dritte Hand» genannt. Drückst du ihn nach rechts, geht der Nähfuß hoch, und die Hände können auf der Arbeit liegen bleiben. Besonders beim Sticken ist das eine gute Hilfe, meint die Anleitung."
+        },
+        "kilder": [
+          "bernina-manual-840-841-842"
+        ],
+        "mellomtittel": {
+          "no": "Den tredje hånden",
+          "da": "Den tredje hånd",
+          "sv": "Den tredje handen",
+          "en": "The third hand",
+          "de": "Die dritte Hand"
+        }
+      },
+      {
+        "tekst": {
+          "no": "[[maskin-bernina-841|Bernina 841]] har nyttesømmer, men ikke pyntesting. [[maskin-bernina-842|Bernina 842]] syr bare rettsøm og zigzag.",
+          "da": "[[maskin-bernina-841|Bernina 841]] har nyttesømme, men ikke pyntesting. [[maskin-bernina-842|Bernina 842]] syr kun ligesøm og zigzag.",
+          "sv": "[[maskin-bernina-841|Bernina 841]] har nyttosömmar men inte dekorstygn. [[maskin-bernina-842|Bernina 842]] syr bara raksöm och sicksack.",
+          "en": "The [[maskin-bernina-841|Bernina 841]] has utility stitches but no decorative ones. The [[maskin-bernina-842|Bernina 842]] sews only straight stitch and zigzag.",
+          "de": "Die [[maskin-bernina-841|Bernina 841]] hat Nutzstiche, aber keine Zierstiche. Die [[maskin-bernina-842|Bernina 842]] näht nur Geradstich und Zickzack."
+        },
+        "kilder": [
+          "bernina-manual-840-841-842"
+        ],
+        "mellomtittel": {
+          "no": "Tre søsken",
+          "da": "Tre søskende",
+          "sv": "Tre syskon",
+          "en": "Three siblings",
+          "de": "Drei Geschwister"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Sy en prøve på det samme stoffet først. De første mønstrene blir ofte ujevne før alt har kommet i gang.",
+          "da": "Sy en prøve på det samme stof først. De første mønstre bliver ofte ujævne, før alt er kommet i gang.",
+          "sv": "Sy ett prov på samma tyg först. De första mönstren blir ofta ojämna innan allt har kommit i gång.",
+          "en": "Sew a sample on the same fabric first. The first patterns are often uneven before everything is under way.",
+          "de": "Nähe zuerst eine Probe auf demselben Stoff. Die ersten Muster werden oft ungleichmäßig, bis alles in Gang gekommen ist."
+        },
+        "kilder": [
+          "bernina-manual-840-841-842"
+        ],
+        "mellomtittel": {
+          "no": "Tips når du syr pyntesting",
+          "da": "Tips, når du syr pyntesting",
+          "sv": "Tips när du syr dekorstygn",
+          "en": "Tips for decorative stitches",
+          "de": "Tipps für Zierstiche"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Trådkutteren sitter på spaken som løfter trykkfoten, så saksen kan ligge.",
+          "da": "Trådkniven sidder på håndtaget, der løfter trykfoden, så saksen kan blive liggende.",
+          "sv": "Trådkniven sitter på spaken som lyfter pressarfoten, så saxen kan ligga kvar.",
+          "en": "The thread cutter is on the lever that lifts the presser foot, so you can leave the scissors where they are.",
+          "de": "Der Fadenabschneider sitzt am Hebel, der den Nähfuß hebt, die Schere kann also liegen bleiben."
+        },
+        "kilder": [
+          "bernina-manual-840-841-842"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "for",
+        "til": "maskin-bernina-740",
+        "tekst": {
+          "no": "Favoriten med det samme vinduet.",
+          "da": "Favoritten med det samme vindue.",
+          "sv": "Favoriten med samma fönster.",
+          "en": "The Favorit with the same window.",
+          "de": "Die Favorit mit demselben Fenster."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

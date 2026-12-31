@@ -1,0 +1,400 @@
+{
+  "id": "bernina-801",
+  "merke": "Bernina",
+  "modell": "801",
+  "klasse": "801",
+  "undermerker": [
+    "801 Sport"
+  ],
+  "aar_fra": 1979,
+  "aar_til": 1983,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-802",
+    "bernina-811"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705 B",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1979 til 1983 er oppgitt, trolig for Bernina 801 Sport",
+        "da": "1979 til 1983 er angivet, sandsynligvis for Bernina 801 Sport",
+        "sv": "1979 till 1983 uppges, troligen för Bernina 801 Sport",
+        "en": "1979 to 1983 is given, probably for the Bernina 801 Sport",
+        "de": "1979 bis 1983 angegeben, wahrscheinlich für die Bernina 801 Sport"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-flickr-vintage"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 B",
+        "da": "705 B",
+        "sv": "705 B",
+        "en": "705 B",
+        "de": "705 B"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm, nyttesømmer og automatisk knapphull",
+        "da": "Ligesøm, zigzagsøm, nyttesømme og automatisk knaphul",
+        "sv": "Raksöm, sicksacksöm, nyttosömmar och automatiskt knapphål",
+        "en": "Straight stitch, zigzag, utility stitches and automatic buttonhole",
+        "de": "Geradstich, Zickzack, Nutzstiche und automatisches Knopfloch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812",
+        "bernina-manual-801-802-803-sport"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor på 90 watt",
+        "da": "Motor på 90 watt",
+        "sv": "Motor på 90 watt",
+        "en": "90-watt motor",
+        "de": "Motor mit 90 Watt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med friarm.",
+    "da": "Symaskine fra Bernina med friarm.",
+    "sv": "Symaskin från Bernina med friarm.",
+    "en": "A Bernina sewing machine with a free arm.",
+    "de": "Nähmaschine von Bernina mit Freiarm."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Boken du fylte ut selv",
+      "da": "Bogen, du selv udfyldte",
+      "sv": "Boken du fyllde i själv",
+      "en": "The book you filled in yourself",
+      "de": "Das Buch, das du selbst ausgefüllt hast"
+    },
+    "sporsmal": {
+      "no": "Hva var det røde feltet i manualen til?",
+      "da": "Hvad var det røde felt i manualen til?",
+      "sv": "Vad var det röda fältet i manualen till för?",
+      "en": "What was the red field in the manual for?",
+      "de": "Wozu diente das rote Feld in der Anleitung?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "«Du er nå den lykkelige eier av en Bernina», begynner manualen. Den heter «My Bernina Guide», og den er laget for å fylles ut. På sidene er det røde felter der du kan lime inn dine egne prøver, og forhandleren skulle lære deg opp i sømmene. Til slutt satt du igjen med din egen oppslagsbok.",
+          "da": "«Du er nu den lykkelige ejer af en Bernina», begynder manualen. Den hedder «My Bernina Guide», og den er lavet til at blive udfyldt. På siderne er der røde felter, hvor du kan klæbe dine egne prøver ind, og forhandleren skulle lære dig sømmene. Til sidst sad du med din egen opslagsbog.",
+          "sv": "«Du är nu den lyckliga ägaren till en Bernina», börjar manualen. Den heter «My Bernina Guide», och den är gjord för att fyllas i. På sidorna finns röda fält där du kan klistra in dina egna prover, och handlaren skulle lära dig sömmarna. Till slut hade du din egen uppslagsbok.",
+          "en": "«You are now the happy owner of a Bernina», the manual begins. It is called «My Bernina Guide», and it is made to be filled in. The pages have red fields where you can stick in your own samples, and the dealer was to teach you the stitches. In the end you had your own reference book.",
+          "de": "«Du bist jetzt glückliche Besitzerin oder glücklicher Besitzer einer Bernina», so beginnt die Anleitung sinngemäß. Sie heißt «My Bernina Guide» und ist zum Ausfüllen gemacht. Auf den Seiten sind rote Felder, in die du eigene Proben einkleben kannst, und im Fachgeschäft solltest du die Stiche lernen. Am Ende hattest du dein eigenes Nachschlagewerk."
+        },
+        "kilder": [
+          "bernina-manual-801-802-811-812"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina 801 fra Steckborn i Sveits er en fullt utstyrt symaskin i lite format. Den veier omtrent 8,1 kg og syr rundt 1100 sting i minuttet. Zigzagen er opptil 4,5 mm bred, og en egen knapp lager knapphullene automatisk.",
+          "da": "Bernina 801 fra Steckborn i Schweiz er en fuldt udstyret symaskine i lille format. Den vejer omkring 8,1 kg og syr cirka 1100 sting i minuttet. Zigzaggen er op til 4,5 mm bred, og en særlig knap laver knaphullerne automatisk.",
+          "sv": "Bernina 801 från Steckborn i Schweiz är en fullt utrustad symaskin i litet format. Den väger ungefär 8,1 kg och syr omkring 1100 stygn i minuten. Sicksacken är upp till 4,5 mm bred, och en särskild knapp gör knapphålen automatiskt.",
+          "en": "The Bernina 801 from Steckborn in Switzerland is a fully equipped sewing machine in a small format. It weighs about 8.1 kg and sews around 1,100 stitches a minute. The zigzag is up to 4.5 mm wide, and a separate knob makes the buttonholes automatically.",
+          "de": "Die Bernina 801 aus Steckborn in der Schweiz ist eine voll ausgestattete Nähmaschine im kleinen Format. Sie wiegt etwa 8,1 kg und näht rund 1100 Stiche in der Minute. Der Zickzack ist bis 4,5 mm breit, und ein eigener Knopf macht die Knopflöcher automatisch."
+        },
+        "kilder": [
+          "bernina-manual-801-802-811-812"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Senere kom den i ny drakt, med tilnavnet Sport og et bærehåndtak. Bernina oppgir selv årene 1979 til 1983 for Bernina 801, og det gjelder trolig denne utgaven.",
+          "da": "Senere kom den i ny dragt med tilnavnet Sport og et bærehåndtag. Bernina oplyser selv årene 1979 til 1983 for Bernina 801, og det gælder sandsynligvis denne udgave.",
+          "sv": "Senare kom den i ny dräkt, med tillnamnet Sport och ett bärhandtag. Bernina uppger själv åren 1979 till 1983 för Bernina 801, och det gäller troligen den här versionen.",
+          "en": "Later it came in a new guise, with the added name Sport and a carrying handle. Bernina itself gives the years 1979 to 1983 for the Bernina 801, and that probably applies to this version.",
+          "de": "Später kam sie in neuem Kleid, mit dem Beinamen Sport und einem Tragegriff. Bernina selbst nennt für die Bernina 801 die Jahre 1979 bis 1983, und das gilt wahrscheinlich dieser Ausführung."
+        },
+        "kilder": [
+          "bernina-manual-801-802-803-sport",
+          "bernina-flickr-vintage"
+        ],
+        "mellomtittel": {
+          "no": "Bernina 801 Sport",
+          "da": "Bernina 801 Sport",
+          "sv": "Bernina 801 Sport",
+          "en": "Bernina 801 Sport",
+          "de": "Bernina 801 Sport"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Forordet er skrevet av Odette Ueltschi-Gegauf, som var styreleder i firmaet. Farten ble nå styrt elektronisk. Det betyr at nålen har full kraft også når du syr langsomt, og det merkes i tykke og tette stoffer.",
+          "da": "Forordet er skrevet af Odette Ueltschi-Gegauf, som var bestyrelsesformand i firmaet. Farten blev nu styret elektronisk. Det betyder, at nålen har fuld kraft, også når du syr langsomt, og det mærkes i tykke og tætte stoffer.",
+          "sv": "Förordet är skrivet av Odette Ueltschi-Gegauf, som var styrelseordförande i företaget. Farten styrdes nu elektroniskt. Det betyder att nålen har full kraft även när du syr långsamt, och det märks i tjocka och täta tyger.",
+          "en": "The foreword was written by Odette Ueltschi-Gegauf, who chaired the company's board. The speed was now controlled electronically. That means the needle has full power even when you sew slowly, and you notice it in thick and dense fabrics.",
+          "de": "Das Vorwort schrieb Odette Ueltschi-Gegauf, die dem Verwaltungsrat der Firma vorstand. Das Tempo wurde nun elektronisch gesteuert. Dadurch hat die Nadel auch bei langsamem Nähen volle Kraft, und das merkt man in dicken und dichten Stoffen."
+        },
+        "kilder": [
+          "bernina-manual-801-802-803-sport"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Nytt var også en mal i tilbehøret, med en rød skyver. Med den kan du merke av knapphull, falder og bølgekanter så avstanden blir lik hele veien.",
+          "da": "Nyt var også en skabelon i tilbehøret med en rød skyder. Med den kan du mærke knaphuller, sømme og bølgekanter af, så afstanden bliver ens hele vejen.",
+          "sv": "Nytt var också en mall bland tillbehören, med ett rött skjutreglage. Med den kan du märka ut knapphål, fållar och vågkanter så att avståndet blir lika hela vägen.",
+          "en": "Another novelty was a gauge among the accessories, with a red slider. With it you can mark out buttonholes, hems and wavy edges so that the spacing stays the same all the way.",
+          "de": "Neu war auch eine Schablone im Zubehör, mit einem roten Schieber. Damit kannst du Knopflöcher, Säume und Wellenkanten so anzeichnen, dass der Abstand überall gleich bleibt."
+        },
+        "kilder": [
+          "bernina-manual-801-802-803-sport"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den har friarm, knapphullknapp og velger for nyttesømmer. Bernina 801 Sport har navnet på seg og et håndtak på toppen. Uten knapphullknapp er det trolig en [[maskin-bernina-802|Bernina 802]].",
+          "da": "Den har friarm, knaphulsknap og vælger til nyttesømme. Bernina 801 Sport har navnet på sig og et håndtag på toppen. Uden knaphulsknap er det sandsynligvis en [[maskin-bernina-802|Bernina 802]].",
+          "sv": "Den har friarm, knapphålsknapp och väljare för nyttosömmar. Bernina 801 Sport har namnet på sig och ett handtag på ovansidan. Utan knapphålsknapp är det troligen en [[maskin-bernina-802|Bernina 802]].",
+          "en": "It has a free arm, a buttonhole knob and a selector for utility stitches. The Bernina 801 Sport carries the name and has a handle on top. Without a buttonhole knob it is probably a [[maskin-bernina-802|Bernina 802]].",
+          "de": "Sie hat einen Freiarm, einen Knopflochknopf und einen Wähler für Nutzstiche. Die Bernina 801 Sport trägt den Namen und oben einen Griff. Ohne Knopflochknopf ist es wahrscheinlich eine [[maskin-bernina-802|Bernina 802]]."
+        },
+        "kilder": [
+          "bernina-manual-801-802-811-812",
+          "bernina-manual-801-802-803-sport"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Mål bredden på knappen. Er den flat, legger du til 2 til 3 mm.",
+          "da": "Mål bredden på knappen. Er den flad, lægger du 2 til 3 mm til.",
+          "sv": "Mät knappens bredd. Är den platt lägger du till 2 till 3 mm.",
+          "en": "Measure the width of the button. If it is flat, add 2 to 3 mm.",
+          "de": "Miss die Breite des Knopfs. Ist er flach, gibst du 2 bis 3 mm dazu."
+        },
+        "kilder": [
+          "bernina-manual-801-802-803-sport"
+        ],
+        "mellomtittel": {
+          "no": "Mål opp til knapphull",
+          "da": "Mål op til knaphuller",
+          "sv": "Mät ut knapphål",
+          "en": "Measure for buttonholes",
+          "de": "Knopflöcher ausmessen"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Er knappen tykk eller rund som en kule, legger du til 5 til 8 mm.",
+          "da": "Er knappen tyk eller rund som en kugle, lægger du 5 til 8 mm til.",
+          "sv": "Är knappen tjock eller rund som en kula lägger du till 5 till 8 mm.",
+          "en": "If the button is thick or round like a ball, add 5 to 8 mm.",
+          "de": "Ist der Knopf dick oder rund wie eine Kugel, gibst du 5 bis 8 mm dazu."
+        },
+        "kilder": [
+          "bernina-manual-801-802-803-sport"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett skyveren på malen til dette målet, og merk av på stoffet.",
+          "da": "Sæt skyderen på skabelonen til dette mål, og mærk af på stoffet.",
+          "sv": "Ställ skjutreglaget på mallen på det måttet och märk ut på tyget.",
+          "en": "Set the slider on the gauge to this measurement, and mark the fabric.",
+          "de": "Stelle den Schieber der Schablone auf dieses Maß und zeichne es auf dem Stoff an."
+        },
+        "kilder": [
+          "bernina-manual-801-802-803-sport"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Bruk den samme innstillingen for alle knapphullene.",
+          "da": "Brug den samme indstilling til alle knaphullerne.",
+          "sv": "Använd samma inställning för alla knapphålen.",
+          "en": "Use the same setting for all the buttonholes.",
+          "de": "Nimm dieselbe Einstellung für alle Knopflöcher."
+        },
+        "kilder": [
+          "bernina-manual-801-802-803-sport"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skal du sy elastisk tøy, finnes det tre slags sømmer å velge mellom. En åpen søm presses ut til sidene og ligger flatt. En overlocksøm syr sammen og kaster over i én omgang, men kan ikke legges ut senere. I en flat sammenføyning ligger kantene over hverandre.",
+          "da": "Skal du sy elastisk tøj, er der tre slags sømme at vælge mellem. En åben søm presses ud til siderne og ligger fladt. En overlocksøm syr sammen og kaster over i én omgang, men kan ikke lægges ud senere. I en flad samling ligger kanterne over hinanden.",
+          "sv": "Ska du sy elastiska kläder finns det tre slags sömmar att välja mellan. En öppen söm pressas ut åt sidorna och ligger platt. En overlocksöm syr ihop och kastar över på en gång, men kan inte läggas ut senare. I en platt sammanfogning ligger kanterna över varandra.",
+          "en": "For stretch clothes there are three kinds of seam to choose from. An open seam is pressed out to the sides and lies flat. An overlock seam joins and neatens in one go, but cannot be let out later. In a flat join the edges overlap.",
+          "de": "Für elastische Kleidung gibt es drei Arten von Nähten. Eine offene Naht wird auseinandergebügelt und liegt flach. Eine Overlocknaht näht zusammen und versäubert in einem Gang, lässt sich später aber nicht auslassen. Bei einer flachen Verbindung liegen die Kanten übereinander."
+        },
+        "kilder": [
+          "bernina-manual-801-802-803-sport"
+        ],
+        "mellomtittel": {
+          "no": "Tips når du syr",
+          "da": "Tips, når du syr",
+          "sv": "Tips när du syr",
+          "en": "Tips when you sew",
+          "de": "Tipps beim Nähen"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Bruk alltid nål av system 705 B. Husk å sette trådspenningen tilbake med streken på midten når du er ferdig med en søm som trengte noe annet.",
+          "da": "Brug altid nål af system 705 B. Husk at sætte trådspændingen tilbage med stregen på midten, når du er færdig med en søm, der krævede noget andet.",
+          "sv": "Använd alltid nål av system 705 B. Kom ihåg att ställa tillbaka trådspänningen med strecket i mitten när du är klar med en söm som behövde något annat.",
+          "en": "Always use system 705 B needles. Remember to set the thread tension back with the line in the middle when you have finished a seam that needed something else.",
+          "de": "Nimm immer Nadeln von System 705 B. Denke daran, die Fadenspannung wieder mit dem Strich in die Mitte zu stellen, wenn eine Naht etwas anderes gebraucht hat."
+        },
+        "kilder": [
+          "bernina-manual-801-802-811-812",
+          "bernina-manual-801-802-803-sport"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-802",
+        "tekst": {
+          "no": "Den samme uten automatisk knapphull.",
+          "da": "Den samme uden automatisk knaphul.",
+          "sv": "Densamma utan automatiskt knapphål.",
+          "en": "The same without the automatic buttonhole.",
+          "de": "Dieselbe ohne automatisches Knopfloch."
+        }
+      },
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-811",
+        "tekst": {
+          "no": "Den samme på flat plate.",
+          "da": "Den samme på flad plade.",
+          "sv": "Densamma på plan platta.",
+          "en": "The same with a flat bed.",
+          "de": "Dieselbe mit Flachbett."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

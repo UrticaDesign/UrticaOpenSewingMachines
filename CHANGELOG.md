@@ -1,5 +1,15 @@
 # Endringslogg
 
+## 0.49.0 – 2026-12-31
+
+- Nye artikler om fabrikkene Alfa i Eibar, Necchi i Pavia, Wittenberge, Podolsk og Veritas.
+- Ny artikkel om hvordan symaskinene fikk navnene sine: «Gresshoppen, måken og slangeøyet».
+- Artikler om 32 Bernina-symaskiner til, og en ny tekst om Bernina på merkesiden. De vises når kildene er godkjent.
+- Bilder fra kildene i artiklene om Husqvarna, der det er tillatt. Hvert bilde står ved avsnittet det hører til.
+- Nye artikler om kvinnene på fabrikkene, i systuene og hjemme, og om hvem som syr.
+- Artikkelen om reparasjonskafeer land for land vises når kildene er godkjent.
+- Flere priser er regnet om til dagens verdi, blant annet i artiklene om innkreverne og Isaac Singer.
+
 ## 0.48.0 – 2026-12-31
 
 - Nye artikler: om Japan, USA og symaskinene etter andre verdenskrig, om hvem som fant opp symaskinen, om streiken i Clydebank i 1911 og om hvorfor én symaskin kan ha mange navn.

@@ -1,0 +1,512 @@
+{
+  "id": "bernina-900",
+  "merke": "Bernina",
+  "modell": "Nova 900",
+  "klasse": "900",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-900"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705",
+        "da": "705",
+        "sv": "705",
+        "en": "705",
+        "de": "705"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-900"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-900"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm, fem andre nyttesømmer og knapphull",
+        "da": "Ligesøm, zigzagsøm, fem andre nyttesømme og knaphul",
+        "sv": "Raksöm, sicksacksöm, fem andra nyttosömmar och knapphål",
+        "en": "Straight stitch, zigzag, five other utility stitches and buttonhole",
+        "de": "Geradstich, Zickzack, fünf weitere Nutzstiche und Knopfloch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-900"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor med elektronisk fartskontroll",
+        "da": "Motor med elektronisk fartkontrol",
+        "sv": "Motor med elektronisk fartkontroll",
+        "en": "Motor with electronic speed control",
+        "de": "Motor mit elektronischer Tempokontrolle"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-900"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med friarm.",
+    "da": "Symaskine fra Bernina med friarm.",
+    "sv": "Symaskin från Bernina med friarm.",
+    "en": "A Bernina sewing machine with a free arm.",
+    "de": "Nähmaschine von Bernina mit Freiarm."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Kofferten som sitter fast",
+      "da": "Kufferten, der sidder fast",
+      "sv": "Väskan som sitter fast",
+      "en": "The case that stays on",
+      "de": "Der Koffer, der dranbleibt"
+    },
+    "sporsmal": {
+      "no": "Hvordan får en symaskin plass i et lite hjem?",
+      "da": "Hvordan får en symaskine plads i et lille hjem?",
+      "sv": "Hur får en symaskin plats i ett litet hem?",
+      "en": "How does a sewing machine fit into a small home?",
+      "de": "Wie findet eine Nähmaschine in einer kleinen Wohnung Platz?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Kofferten til Bernina Nova 900 er ikke noe du tar av og setter i et hjørne. Den er to harde halvdeler som er hengslet til selve symaskinen. Du svinger dem ut når du skal sy, og lukker dem rundt den når du er ferdig. Pedalen får plass på friarmen.",
+          "da": "Kufferten til Bernina Nova 900 er ikke noget, du tager af og sætter i et hjørne. Den er to hårde halvdele, der er hængslet til selve symaskinen. Du svinger dem ud, når du skal sy, og lukker dem om den, når du er færdig. Pedalen har plads på friarmen.",
+          "sv": "Väskan till Bernina Nova 900 är inget du tar av och ställer i ett hörn. Den består av två hårda halvor med gångjärn i själva symaskinen. Du svänger ut dem när du ska sy och stänger dem runt den när du är klar. Pedalen får plats på friarmen.",
+          "en": "The case of the Bernina Nova 900 is not something you take off and put in a corner. It is two hard halves hinged to the sewing machine itself. You swing them out when you are going to sew, and close them around it when you have finished. The pedal fits on the free arm.",
+          "de": "Der Koffer der Bernina Nova 900 wird nicht abgenommen und in eine Ecke gestellt. Er besteht aus zwei harten Hälften, die mit Scharnieren an der Nähmaschine selbst befestigt sind. Du klappst sie auf, wenn du nähen willst, und schließt sie wieder, wenn du fertig bist. Das Pedal findet auf dem Freiarm Platz."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina i Steckborn i Sveits tenkte tydelig på folk med liten plass. En eier skriver at den er lett å bære, men likevel i full størrelse, og helt mekanisk.",
+          "da": "Bernina i Steckborn i Schweiz tænkte tydeligt på folk med lidt plads. En ejer skriver, at den er let at bære, men alligevel i fuld størrelse og helt mekanisk.",
+          "sv": "Bernina i Steckborn i Schweiz tänkte tydligt på folk med ont om plats. En ägare skriver att den är lätt att bära, men ändå i full storlek, och helt mekanisk.",
+          "en": "Bernina in Steckborn in Switzerland was clearly thinking of people with little space. An owner writes that it is easy to carry, yet full size, and entirely mechanical.",
+          "de": "Bernina in Steckborn in der Schweiz dachte offenbar an Leute mit wenig Platz. In einem Blog steht, dass sie leicht zu tragen, aber trotzdem in voller Größe und ganz mechanisch ist."
+        },
+        "kilder": [
+          "tightacres-bernina-900"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "En enkel knapp velger sømmen. Ved siden av rettsømmen er det zigzag, blindsting, buesøm, bølgekant, stretchsøm og overlock. Knapphullet går i fem trinn på den samme knappen.",
+          "da": "En enkelt knap vælger sømmen. Ved siden af ligesømmen er der zigzag, blindsting, buesøm, bølgekant, stretchsøm og overlock. Knaphullet går i fem trin på den samme knap.",
+          "sv": "En enda ratt väljer sömmen. Bredvid raksömmen finns sicksack, blindstygn, bågsöm, vågkant, stretchsöm och overlock. Knapphålet går i fem steg på samma ratt.",
+          "en": "A single knob selects the stitch. Besides straight stitch there are zigzag, blind stitch, arc stitch, wavy edge, stretch stitch and overlock. The buttonhole takes five steps on the same knob.",
+          "de": "Ein einziger Knopf wählt den Stich. Neben dem Geradstich gibt es Zickzack, Blindstich, Bogennaht, Wellenkante, Stretchstich und Overlock. Das Knopfloch entsteht in fünf Schritten am selben Knopf."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "mellomtittel": {
+          "no": "Seks nyttesømmer og et knapphull",
+          "da": "Seks nyttesømme og et knaphul",
+          "sv": "Sex nyttosömmar och ett knapphål",
+          "en": "Six utility stitches and a buttonhole",
+          "de": "Sechs Nutzstiche und ein Knopfloch"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Farten styres elektronisk. Til og med børsten har fått en ekstra jobb: den er også holder når du skal sette inn en ny nål.",
+          "da": "Farten styres elektronisk. Selv børsten har fået en ekstra opgave: den er også holder, når du skal sætte en ny nål i.",
+          "sv": "Farten styrs elektroniskt. Till och med borsten har fått ett extra jobb: den är också hållare när du ska sätta i en ny nål.",
+          "en": "The speed is controlled electronically. Even the brush has been given an extra job: it also serves as a holder when you insert a new needle.",
+          "de": "Das Tempo wird elektronisch gesteuert. Sogar die Bürste hat eine zweite Aufgabe: Sie dient auch als Halter, wenn du eine neue Nadel einsetzt."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Se etter de to skallene på hengsler. Sømmene er merket med bokstaver fra A til G.",
+          "da": "Se efter de to skaller på hængsler. Sømmene er mærket med bogstaver fra A til G.",
+          "sv": "Leta efter de två skalen på gångjärn. Sömmarna är märkta med bokstäver från A till G.",
+          "en": "Look for the two hinged shells. The stitches are marked with letters from A to G.",
+          "de": "Achte auf die zwei Schalen mit Scharnieren. Die Stiche sind mit Buchstaben von A bis G bezeichnet."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Sett på knapphullfoten, og før undertråden gjennom fingeren på spolehuset.",
+          "da": "Sæt knaphulsfoden på, og før undertråden gennem fingeren på spolehuset.",
+          "sv": "Sätt på knapphålsfoten och för undertråden genom fingret på spolkapseln.",
+          "en": "Attach the buttonhole foot, and pass the lower thread through the finger on the bobbin case.",
+          "de": "Setze den Knopflochfuß an und führe den Unterfaden durch den Finger der Spulenkapsel."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "mellomtittel": {
+          "no": "Sy et knapphull",
+          "da": "Sy et knaphul",
+          "sv": "Sy ett knapphål",
+          "en": "Sew a buttonhole",
+          "de": "Ein Knopfloch nähen"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett stingbredden på 4, stinglengden nesten på 0 og nålen i midten.",
+          "da": "Sæt stingbredden på 4, stinglængden næsten på 0 og nålen i midten.",
+          "sv": "Ställ stygnbredden på 4, stygnlängden nästan på 0 och nålen i mitten.",
+          "en": "Set the stitch width to 4, the stitch length almost to 0 and the needle in the centre.",
+          "de": "Stelle die Stichbreite auf 4, die Stichlänge fast auf 0 und die Nadel in die Mitte."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett velgeren på 1, og sy den første kanten forover. Løft nålen.",
+          "da": "Sæt vælgeren på 1, og sy den første kant forlæns. Løft nålen.",
+          "sv": "Ställ väljaren på 1 och sy den första kanten framåt. Lyft nålen.",
+          "en": "Set the selector to 1, and sew the first edge forwards. Raise the needle.",
+          "de": "Stelle den Wähler auf 1 und nähe die erste Raupe vorwärts. Hebe die Nadel."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett velgeren på 2, og sy tverrstingene. Løft nålen.",
+          "da": "Sæt vælgeren på 2, og sy tværstingene. Løft nålen.",
+          "sv": "Ställ väljaren på 2 och sy tvärstygnen. Lyft nålen.",
+          "en": "Set the selector to 2, and sew the cross stitches. Raise the needle.",
+          "de": "Stelle den Wähler auf 2 und nähe die Querstiche. Hebe die Nadel."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett velgeren på 3, og sy den andre kanten baklengs. Løft nålen.",
+          "da": "Sæt vælgeren på 3, og sy den anden kant baglæns. Løft nålen.",
+          "sv": "Ställ väljaren på 3 och sy den andra kanten baklänges. Lyft nålen.",
+          "en": "Set the selector to 3, and sew the second edge backwards. Raise the needle.",
+          "de": "Stelle den Wähler auf 3 und nähe die zweite Raupe rückwärts. Hebe die Nadel."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett velgeren på 4, og sy tverrstingene. Løft nålen.",
+          "da": "Sæt vælgeren på 4, og sy tværstingene. Løft nålen.",
+          "sv": "Ställ väljaren på 4 och sy tvärstygnen. Lyft nålen.",
+          "en": "Set the selector to 4, and sew the cross stitches. Raise the needle.",
+          "de": "Stelle den Wähler auf 4 und nähe die Querstiche. Hebe die Nadel."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett velgeren på 5, og sy festestingene.",
+          "da": "Sæt vælgeren på 5, og sy hæftestingene.",
+          "sv": "Ställ väljaren på 5 och sy fäststygnen.",
+          "en": "Set the selector to 5, and sew the securing stitches.",
+          "de": "Stelle den Wähler auf 5 und nähe die Befestigungsstiche."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Vri alltid velgeren tilbake til 1 før neste knapphull.",
+          "da": "Drej altid vælgeren tilbage til 1 før næste knaphul.",
+          "sv": "Vrid alltid tillbaka väljaren till 1 före nästa knapphål.",
+          "en": "Always turn the selector back to 1 before the next buttonhole.",
+          "de": "Drehe den Wähler vor dem nächsten Knopfloch immer auf 1 zurück."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Trekk ut støpselet. Ta av trykkfoten og nålen, og åpne luken på friarmen.",
+          "da": "Træk stikket ud. Tag trykfoden og nålen af, og åbn lugen på friarmen.",
+          "sv": "Dra ur kontakten. Ta av pressarfoten och nålen och öppna luckan på friarmen.",
+          "en": "Pull out the plug. Take off the presser foot and the needle, and open the hatch on the free arm.",
+          "de": "Zieh den Stecker. Nimm Nähfuß und Nadel ab und öffne die Klappe am Freiarm."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "mellomtittel": {
+          "no": "Rengjør den",
+          "da": "Rengør den",
+          "sv": "Rengör den",
+          "en": "Clean it",
+          "de": "Reinigen"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Hold i dekselet med venstre hånd, trykk på utløseren og løft det av. Da kommer du til transportøren.",
+          "da": "Hold på dækslet med venstre hånd, tryk på udløseren, og løft det af. Så kommer du til transportøren.",
+          "sv": "Håll i locket med vänster hand, tryck på utlösaren och lyft av det. Då kommer du åt mataren.",
+          "en": "Hold the cover with your left hand, press the release and lift it off. You can then reach the feed dog.",
+          "de": "Halte die Abdeckung mit der linken Hand, drücke auf den Auslöser und hebe sie ab. So kommst du an den Transporteur."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Trykk låsen til venstre, fold ned låsebøylen og ta ut griperen.",
+          "da": "Tryk låsen til venstre, fold låsebøjlen ned, og tag griberen ud.",
+          "sv": "Tryck låset åt vänster, fäll ner låsbygeln och ta ut griparen.",
+          "en": "Press the catch to the left, fold down the locking bar and take out the hook.",
+          "de": "Drücke die Verriegelung nach links, klappe den Verschlussbügel herunter und nimm den Greifer heraus."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Børst bort lo og tråd. Bruk aldri saks eller skrutrekker.",
+          "da": "Børst fnug og tråd væk. Brug aldrig saks eller skruetrækker.",
+          "sv": "Borsta bort ludd och tråd. Använd aldrig sax eller skruvmejsel.",
+          "en": "Brush away lint and thread. Never use scissors or a screwdriver.",
+          "de": "Bürste Flusen und Fäden weg. Nimm nie Schere oder Schraubenzieher."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Ha noen dråper olje i sporet, og sett delene tilbake.",
+          "da": "Kom nogle dråber olie i sporet, og sæt delene tilbage.",
+          "sv": "Droppa lite olja i spåret och sätt tillbaka delarna.",
+          "en": "Put a few drops of oil in the groove, and put the parts back.",
+          "de": "Gib einige Tropfen Öl in die Bahn und setze die Teile wieder ein."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Vri på hjulet for å kontrollere at alt sitter.",
+          "da": "Drej på hjulet for at kontrollere, at alt sidder.",
+          "sv": "Vrid på hjulet för att kontrollera att allt sitter.",
+          "en": "Turn the handwheel to check that everything is in place.",
+          "de": "Drehe am Handrad, um zu prüfen, ob alles sitzt."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Nesten alltid er det måten symaskinen brukes på, mener manualen. Se først på nålen: den flate siden skal være bak, og den skal være skjøvet helt opp.",
+          "da": "Næsten altid er det måden, symaskinen bruges på, mener manualen. Se først på nålen: den flade side skal være bagtil, og den skal være skubbet helt op.",
+          "sv": "Nästan alltid beror det på hur symaskinen används, menar manualen. Titta först på nålen: den platta sidan ska vara bakåt, och den ska vara helt uppskjuten.",
+          "en": "Almost always it is the way the sewing machine is used, says the manual. Look at the needle first: the flat side should be at the back, and it should be pushed all the way up.",
+          "de": "Fast immer liegt es daran, wie die Nähmaschine benutzt wird, meint die Anleitung. Sieh zuerst nach der Nadel: Die flache Seite muss hinten sein, und sie muss ganz nach oben geschoben sein."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ],
+        "mellomtittel": {
+          "no": "Når sømmen blir dårlig",
+          "da": "Når sømmen bliver dårlig",
+          "sv": "När sömmen blir dålig",
+          "en": "When the seam goes wrong",
+          "de": "Wenn die Naht schlecht wird"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Ryker overtråden, kan den være for stram, eller den er gammel og tørr. Ryker undertråden, kan spolen være bulket. Trekk alltid arbeidet bakover når du er ferdig. Drar du det mot deg, bøyes nålen og kan brekke.",
+          "da": "Knækker overtråden, kan den være for stram, eller den er gammel og tør. Knækker undertråden, kan spolen være bulet. Træk altid arbejdet bagud, når du er færdig. Trækker du det mod dig, bøjer nålen og kan knække.",
+          "sv": "Går övertråden av kan den vara för stram, eller så är den gammal och torr. Går undertråden av kan spolen vara bucklig. Dra alltid arbetet bakåt när du är klar. Drar du det mot dig böjs nålen och kan gå av.",
+          "en": "If the upper thread breaks, it may be too tight, or old and dry. If the lower thread breaks, the bobbin may be dented. Always pull your work to the back when you have finished. If you pull it towards you, the needle bends and can break.",
+          "de": "Reißt der Oberfaden, ist er vielleicht zu straff oder alt und trocken. Reißt der Unterfaden, ist die Spule vielleicht verbeult. Ziehe die Arbeit am Ende immer nach hinten. Ziehst du sie zu dir, verbiegt sich die Nadel und kann brechen."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Er pedalen skitten, vasker du den hvite gummien med en klut og lunkent såpevann. Det må ikke komme vann inn i den.",
+          "da": "Er pedalen snavset, vasker du det hvide gummi med en klud og lunkent sæbevand. Der må ikke komme vand ind i den.",
+          "sv": "Är pedalen smutsig tvättar du det vita gummit med en trasa och ljummet tvålvatten. Det får inte komma in vatten i den.",
+          "en": "If the pedal is dirty, wash the white rubber with a cloth and lukewarm soapy water. No water must get inside it.",
+          "de": "Ist das Pedal schmutzig, wäschst du den weißen Gummi mit einem Tuch und lauwarmem Seifenwasser. Es darf kein Wasser hineinkommen."
+        },
+        "kilder": [
+          "bernina-manual-900"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "etter",
+        "til": "maskin-bernina-910",
+        "tekst": {
+          "no": "En ny Bernina der nålen stopper av seg selv.",
+          "da": "En ny Bernina, hvor nålen stopper af sig selv.",
+          "sv": "En ny Bernina där nålen stannar av sig själv.",
+          "en": "A new Bernina where the needle stops by itself.",
+          "de": "Eine neue Bernina, bei der die Nadel von selbst anhält."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "id": "bernina-841",
+  "merke": "Bernina",
+  "modell": "841",
+  "klasse": "841",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-840",
+    "bernina-842"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "knespak"
+  ],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "130 (15x1)",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "130, også kalt 15x1",
+        "da": "130, også kaldt 15x1",
+        "sv": "130, kallas också 15x1",
+        "en": "130, also called 15x1",
+        "de": "130, auch 15x1 genannt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og nyttesømmer",
+        "da": "Ligesøm, zigzagsøm og nyttesømme",
+        "sv": "Raksöm, sicksacksöm och nyttosömmar",
+        "en": "Straight stitch, zigzag and utility stitches",
+        "de": "Geradstich, Zickzack und Nutzstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Kneet løfter trykkfoten",
+        "da": "Knæet løfter trykfoden",
+        "sv": "Knät lyfter pressarfoten",
+        "en": "The knee lifts the presser foot",
+        "de": "Das Knie hebt den Nähfuß"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Symaskinen for jersey",
+      "da": "Symaskinen til jersey",
+      "sv": "Symaskinen för jersey",
+      "en": "The sewing machine for jersey",
+      "de": "Die Nähmaschine für Jersey"
+    },
+    "sporsmal": {
+      "no": "Hvilke sømmer trengte folk til vanlige klær?",
+      "da": "Hvilke sømme havde folk brug for til almindeligt tøj?",
+      "sv": "Vilka sömmar behövde folk till vanliga kläder?",
+      "en": "Which stitches did people need for ordinary clothes?",
+      "de": "Welche Stiche brauchte man für gewöhnliche Kleidung?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "En stor del av manualen til Bernina 841 handler om jersey: falder, lapping, reparasjoner, sømmer og blonder på strikket stoff. Det forteller hva folk sydde da den var ny. T-skjorter, undertøy og strekkbukser krever sømmer som gir etter.",
+          "da": "En stor del af manualen til Bernina 841 handler om jersey: sømme, lapning, reparationer og blonder på strikket stof. Det fortæller, hvad folk syede, da den var ny. T-shirts, undertøj og strækbukser kræver sømme, der giver efter.",
+          "sv": "En stor del av manualen till Bernina 841 handlar om jersey: fållar, lappning, lagningar, sömmar och spets på stickat tyg. Det berättar vad folk sydde när den var ny. T-shirtar, underkläder och stretchbyxor kräver sömmar som ger efter.",
+          "en": "A large part of the manual for the Bernina 841 is about jersey: hems, patching, repairs, seams and lace on knitted fabric. It tells what people were sewing when it was new. T-shirts, underwear and stretch trousers need seams that give.",
+          "de": "Ein großer Teil der Anleitung zur Bernina 841 handelt von Jersey: Säume, Flicken, Reparaturen, Nähte und Spitzen auf gestricktem Stoff. Das erzählt, was genäht wurde, als sie neu war. T-Shirts, Unterwäsche und Stretchhosen brauchen Nähte, die nachgeben."
+        },
+        "kilder": [
+          "bernina-manual-840-841-842"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina i Steckborn i Sveits lot Bernina 841 beholde alt dette fra [[maskin-bernina-840|Bernina 840]], men tok bort pyntestingene. Du får stretchsøm, overlock og blindsting, og kneløfteren er med.",
+          "da": "Bernina i Steckborn i Schweiz lod Bernina 841 beholde alt dette fra [[maskin-bernina-840|Bernina 840]], men tog pyntestingene væk. Du får stretchsøm, overlock og blindsting, og knæløfteren er med.",
+          "sv": "Bernina i Steckborn i Schweiz lät Bernina 841 behålla allt detta från [[maskin-bernina-840|Bernina 840]] men tog bort dekorstygnen. Du får stretchsöm, overlock och blindstygn, och knälyften är med.",
+          "en": "Bernina in Steckborn in Switzerland let the Bernina 841 keep all this from the [[maskin-bernina-840|Bernina 840]] but took away the decorative stitches. You get stretch stitch, overlock and blind stitch, and the knee lift is included.",
+          "de": "Bernina in Steckborn in der Schweiz ließ der Bernina 841 all das von der [[maskin-bernina-840|Bernina 840]], nahm aber die Zierstiche weg. Du bekommst Stretchstich, Overlock und Blindstich, und der Kniehebel ist dabei."
+        },
+        "kilder": [
+          "bernina-manual-840-841-842"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Lurer du på hvilken av de to du har, kan du telle symbolene ved velgeren. Bernina 841 har bare nyttesømmene.",
+          "da": "Er du i tvivl om, hvilken af de to du har, kan du tælle symbolerne ved vælgeren. Bernina 841 har kun nyttesømmene.",
+          "sv": "Undrar du vilken av de två du har kan du räkna symbolerna vid väljaren. Bernina 841 har bara nyttosömmarna.",
+          "en": "If you wonder which of the two you have, count the symbols by the selector. The Bernina 841 has only the utility stitches.",
+          "de": "Fragst du dich, welche der beiden du hast, zähle die Symbole am Wähler. Die Bernina 841 hat nur die Nutzstiche."
+        },
+        "kilder": []
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-840",
+        "tekst": {
+          "no": "Søsteren med tjue pyntesting.",
+          "da": "Søsteren med tyve pyntesting.",
+          "sv": "Systern med tjugo dekorstygn.",
+          "en": "The sister with twenty decorative stitches.",
+          "de": "Die Schwester mit zwanzig Zierstichen."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}
