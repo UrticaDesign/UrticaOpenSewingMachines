@@ -29,9 +29,9 @@ sources:
     tittel: "Bernina Favorit 740, 741 og 742, bruksanvisning"
     url: "https://archive.org/details/manualzilla-id-6888550"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisning for Bernina Favorit 740, 741 og 742. Bernina 740 har tjue pyntesting, 741 har fire og 742 ingen. Den beskriver mønstervinduet, motoren med kilerem og nål av system 130. Teksten er maskinlest og har feil."
@@ -48,6 +48,21 @@ Symaskin fra Bernina med flat plate.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Fire mønstre i vinduet
+
+Hvem passet den mellomste Favoriten for?
+
+Bernina 741 har det samme lille mønstervinduet som Bernina Favorit 740, men bare fire pyntesting å vise i det. I manualen er de fire merket med en stjerne. (1112)
+
+Bernina i Steckborn i Sveits bygde den på samme måte som storesøsteren: flat plate, liggende motor bak og kilerem. I esken lå det færre trykkføtter. (1112)
+
+Den som mest sydde klær, men ville ha en bord på en krage eller et forkle av og til, fikk det til med denne.
+
+### Veiledninger
+
+Træing, trådprøven og stell er likt for hele rekken og står på siden om Bernina Favorit 740.
+
 
 ## Opplysninger
 

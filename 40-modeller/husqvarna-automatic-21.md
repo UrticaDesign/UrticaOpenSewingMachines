@@ -132,6 +132,61 @@ Nesten hele symaskinen er av metall. Den er tung, og står derfor støtt. Bare m
 Transportøren kan senkes når du vil styre stoffet selv. (102)
 
 
+## Til nytte og glede
+
+Var Husqvarna Automatic laget for pynt eller for nytte?
+
+«De er kanskje allerede vel fortrolig med maskinsøm og synes at De kan spare Dem å lese bruksanvisningen. Men gjør ikke det.» Slik begynner det norske heftet til Husqvarna 21 E. Leseren blir bedt om å ha symaskinen foran seg, for dette er «Deres første møte på tomannshånd». (124)
+
+Heftet omtaler symaskinen som en ny bekjent, ikke som et redskap. «Det lønner seg å bli god venn med Husqvarna Automatic», står det, og ønsket til slutt er «mange glade syår». (124)
+
+Navnet Automatic gjelder flere symaskiner i Husqvarnas klasse 21, laget fra 1955 til 1966. Alle kunne sy mønstre av seg selv når du stilte inn en knapp. Heftet viser femten slike mønstre, og nesten like mye plass går til å reparere hullete lakener. (503, 124)
+
+### Skivene bak mønstrene
+
+Mirakelet var en stabel med kammer, altså skiver med bølgete kant. Når skiven går rundt, følger en arm kanten og fører nålen til siden. Formen på kanten blir formen på sømmen. I de to første utgavene, Husqvarna 21-1 og Husqvarna 21-2, var mønstrene bygd inn. (503)
+
+Modellen var ny også hjemme i Sverige. Husqvarna Automatic ble lansert året etter 1954, og kunden kunne da velge mellom symaskiner på svært ulike tekniske trinn, ifølge en svensk forsker. Den som bare trengte rettsøm, fikk fortsatt kjøpt det. (744)
+
+### Mønstre du kunne holde i hånden
+
+Med Husqvarna 21 A og Husqvarna 21 E kom mønstrene ut av symaskinen. Nå lå de i løse satser, merket A, B og C. De to modellene oppgis til 1961–1966. (503)
+
+Hver sats har fem mønstre. Tre satser gir femten, og med litt lengre eller kortere sting kan de varieres «i det uendelige», lover heftet. Flere satser kunne kjøpes i tillegg. (124)
+
+For å holde styr på alt fikk kjøperen en mønsternøkkel av plast. Den ene siden viser mønstrene sydd med én nål, den andre med to. Nøkkelen er lett å miste, så den er verdt å spørre etter hvis du finner en brukt Husqvarna 21 E. (124)
+
+### Pynten først
+
+I første halvdel av heftet er det pynten som får plass. «Veslas kjole blir enda fiksere med den søte borden på krave og bærestykke», står det, og Vesla er den lille jenta i huset. Et kapittel om broderi har overskriften «La fantasien råde!». (124)
+
+Bak pynten ligger et løfte om spart tid. Bordene er «lekende lett» sydd, og en fald som ellers måtte sys for hånd, kan gjøres usynlig med symaskinen. (124)
+
+### Ni sider om hull
+
+Lenger bak skifter heftet tema. Fra side 37 til side 45 handler det nesten bare om å reparere. Her er sigaretthullet i duken, riften i ulltøyet og håndklehjørnet som er slitt av. Et tynnslitt laken deles på midten og sys sammen igjen med de hele kantene innerst. (124)
+
+Det viktigste verktøyet er en zigzagsøm med tre små sting til hver side. I heftet heter den Quick-stopp. Under det slitte stedet legges det tarlatan, en stivet gasvev. Stivelsen forsvinner i vask, og stoppen blir nesten usynlig. (124)
+
+Også undertøyet er med. Behåen slites under armene, strikken i hofteholderen ryker før resten, og sømmene i trikotundertøy brister «etter noen få gangers vask». Quick-stopp holder «så lenge plagget varer», lover heftet. (124)
+
+Quick-stopp lå på plass 3 på mønstersats A. Symaskinen som pyntet barnekjolen, reparerte altså lakenet også, og du trengte bare å vri på en knapp. (124)
+
+### Slik kjenner du serien igjen
+
+- Alle utgavene har friarm. De tidlige er grønne, og Husqvarna 21 E finnes i sølvgrått og grønt. (503)
+
+- Nesten alt er av metall. Bare dekselet over motoren er av plast. (505)
+
+- Har den en luke bak med løse mønstersatser, er den en Husqvarna 21 A eller Husqvarna 21 E. (503, 124)
+
+- Står det Viking på den, ble den trolig solgt i USA eller Storbritannia. (142)
+
+### Kort oppsummert
+
+Var Husqvarna Automatic laget for pynt eller for nytte? Bruksanvisningen svarer selv: Mønstersømmene gjør at symaskinen «blir både til nytte og glede». Heftet gir både femten mønstre og ni sider om å stoppe, lappe og forsterke. De første utgavene hadde mønstrene bygd inn, de siste hadde dem i løse satser. (124, 503)
+
+
 ## Opplysninger
 
 - **Produsert:** 1955–1966, alle varianter samlet (503, 504)

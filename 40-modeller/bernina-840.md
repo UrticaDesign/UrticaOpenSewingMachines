@@ -29,9 +29,9 @@ sources:
     tittel: "Bernina 840, 841 og 842, bruksanvisning"
     url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-840-841-842-Manual.pdf"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisning for Bernina 840, 841 og 842 med flat plate, kneløft og nål av system 130. 840 har tjue pyntesting og mønstervindu."
@@ -40,9 +40,9 @@ sources:
     tittel: "Bernina Favorit 640-2 (1958)"
     url: "http://tailororfailure.blogspot.com/2016/10/bernina-favorit-640-2-1958.html"
     ressurstype: "blogg"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: true
     rettigheter: "vernet"
     hva_kilden_skrev: "En eier skriver om sin Bernina Favorit 640-2 fra 1958: tolv pyntesting, kamskive, tannhjul av nylon, og plate med samme mål som en vanlig Singer."
@@ -59,6 +59,35 @@ Symaskin fra Bernina med flat plate.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## En bok for livet
+
+Hva skulle prøvene i manualen brukes til?
+
+Lim inn de beste prøvene dine, så har du en oppslagsbok «for a life-time», skriver Bernina i Steckborn i Sveits i manualen til Bernina 840. Det var ment bokstavelig. Både boken og symaskinen skulle vare livet ut. (1121)
+
+Heftet er på over seksti sider og leser nesten som en håndarbeidsbok. Det viser blomster satt sammen av pyntesting, sirkler, engelsk hullbroderi og gitterverk av metalltråd. (1121)
+
+### Fortsettelsen på en Favorit
+
+Bernina 840 har mye til felles med Bernina Favorit 740: flat plate, tjue pyntesting og et lite vindu som viser hvor i mønsteret du er. Hver gang den røde streken i vinduet når midten, er ett mønster ferdig. (1121, 5519)
+
+Skal to mønstre møtes nøyaktig, for eksempel i et hjørne, er det dette vinduet du skal se på.
+
+### Den tredje hånden
+
+Kneløfteren blir omtalt som «din tredje hånd». Trykker du spaken til høyre, går trykkfoten opp, og hendene kan bli liggende på arbeidet. Særlig til broderi er det til god hjelp, mener manualen. (1121)
+
+### Tre søsken
+
+Bernina 841 har nyttesømmer, men ikke pyntesting. Bernina 842 syr bare rettsøm og zigzag. (1121)
+
+### Tips når du syr pyntesting
+
+Sy en prøve på det samme stoffet først. De første mønstrene blir ofte ujevne før alt har kommet i gang. (1121)
+
+Trådkutteren sitter på spaken som løfter trykkfoten, så saksen kan ligge. (1121)
+
 
 ## Opplysninger
 

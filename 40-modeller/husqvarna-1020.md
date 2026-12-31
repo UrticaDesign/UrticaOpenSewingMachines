@@ -60,6 +60,21 @@ Den veide 11,2 kg med bord. (3410)
 Den klarte langtidsprøven uten merknader. Et mekanisk gir gir ekstra langsom søm. Dette er en test fra 1970 av nye symaskiner, to av hver modell. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3410)
 
 
+## Den klarte langtidsprøven
+
+Hvor god var Husqvarna 1020 da den ble testet?
+
+Husqvarna 1020 er en enkel zigzagsymaskin med friarm. Den hører til numrene 1010 til 1060, som ble laget fra 1966 til 1979. I 1970 var den blant tolv symaskiner som den norske Forbrukerrapporten prøvde. (503, 3410)
+
+I 1970 kostet den 1725 kroner i Norge, og den veide 11,2 kilo med bord. To eksemplarer ble testet, og begge kom gjennom langtidsprøven uten merknader. For den som skulle beholde symaskinen lenge, var det kanskje mer verdt enn et ekstra mønster. (3410)
+
+Husqvarna 1020 hadde også et mekanisk gir for sakte søm. Bladet ba leserne om ikke å legge sammen karakterene. Hva som er best, kommer an på hva du skal sy. (3410)
+
+### Kort oppsummert
+
+Husqvarna 1020 klarte langtidsprøven uten merknader. Den kunne ikke like mye som de dyrere symaskinene, men den holdt. (3410)
+
+
 ## Opplysninger
 
 - **Produsert:** I salg som ny i 1970. Byggeårene er ikke bekreftet. (3410)

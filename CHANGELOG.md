@@ -1,5 +1,37 @@
 # Endringslogg
 
+## 0.52.0 – 2026-12-31
+
+- Nye kilder: fra land som manglet eller hadde få, om sytilbehør, om symaskinen i film, maleri og musikk, og forskning på flere språk.
+- Nye steder på kartet og nye emneord: film, musikk og sytilbehør.
+
+## 0.51.0 – 2026-12-31
+
+- Hver kilde viser forfatter, år og utgiver, en gul linje for hvor mye den er brukt, en oppsummering med antall ord og et trafikklys for faktafeil (`data/kildeomtaler.json`).
+- Forskning står øverst på listen over godkjente kilder. Masteroppgaver og andre studentoppgaver står for seg.
+- En godkjent kilde kan slås av. Da skjules bare teksten som bygger på den.
+- Nye artikler om Phoenix og Anker i Bielefeld, Seidel & Naumann i Dresden og fabrikkene i Altenburg.
+- 58 nye kilder: manualer til Elna, og forskning om reparasjonskafeer.
+- Formen på skyttelen i Singer 27 og 127 er rettet.
+
+## 0.50.0 – 2026-12-31
+
+- 25 nye artikler om Husqvarna og Viking, med åtte nye symaskinsider og flere bilder.
+- Nye artikler om symaskinfabrikkene i Clydebank, Elizabethport, Bridgeport og New England, og om Kayser, Dürkopp, Kochs Adler og Haid & Neu.
+- Butikktallene for Singer i Mexico og Spania, medaljen til Elias Howe, trykkfoten til John Bachelder og året Singer ble størst er rettet etter kildene.
+- Råd om strøm i artiklene er merket og tas ut av det åpne utkastet til en fagperson har godkjent dem.
+
+## 0.49.2 – 2026-12-31
+
+- Under hver kilde viser en søyle hvor mye KI har lest, med en kommentar om hvorfor. Er andelen ikke kjent, står det (`data/lesning.json`).
+- Bernina Record 730: rådet om bensin i smørepunktene og forklaringen av overtrådspenningen er rettet mot manualen.
+
+## 0.49.1 – 2026-12-31
+
+- «Godkjenn disse først» har fått kort med lenke og knapper øverst. Kortet lukker seg når kilden er avgjort, og neste kommer opp.
+- Knappene for å godkjenne, avvise og sette på vent står øverst når en kilde åpnes, også på de andre kildesidene.
+- Artiklene om Bernina 105 og Bernina 117 råder ikke lenger til å bruke parafin.
+
 ## 0.49.0 – 2026-12-31
 
 - Nye artikler om fabrikkene Alfa i Eibar, Necchi i Pavia, Wittenberge, Podolsk og Veritas.

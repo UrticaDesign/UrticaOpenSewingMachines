@@ -221,5 +221,125 @@
         ]
       }
     ]
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "En stor utgift som skulle behandles pent",
+      "da": "En stor udgift, der skulle behandles pænt",
+      "sv": "En stor utgift som skulle behandlas väl",
+      "en": "A large expense to be treated with care",
+      "de": "Eine große Ausgabe, die Pflege verdiente"
+    },
+    "sporsmal": {
+      "no": "Hvorfor ble Husqvarna 20 laget i bare tre år?",
+      "da": "Hvorfor blev Husqvarna 20 kun lavet i tre år?",
+      "sv": "Varför tillverkades Husqvarna 20 i bara tre år?",
+      "en": "Why was the Husqvarna 20 made for only three years?",
+      "de": "Warum wurde die Husqvarna 20 nur drei Jahre lang gebaut?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Husqvarna 20 er en symaskin med friarm og zigzag, laget fra 1953 til 1955. Den kom mellom [[maskin-husqvarna-14|Husqvarna Zig-Zag]] fra 1947 og [[maskin-husqvarna-automatic-21|Husqvarna Automatic]] fra 1955.",
+          "da": "Husqvarna 20 er en symaskine med friarm og zigzag, lavet fra 1953 til 1955. Den kom mellem [[maskin-husqvarna-14|Husqvarna Zig-Zag]] fra 1947 og [[maskin-husqvarna-automatic-21|Husqvarna Automatic]] fra 1955.",
+          "sv": "Husqvarna 20 är en symaskin med friarm och sicksack, tillverkad från 1953 till 1955. Den kom mellan [[maskin-husqvarna-14|Husqvarna Zig-Zag]] från 1947 och [[maskin-husqvarna-automatic-21|Husqvarna Automatic]] från 1955.",
+          "en": "The Husqvarna 20 is a sewing machine with a free arm and zigzag, made from 1953 to 1955. It came between the [[maskin-husqvarna-14|Husqvarna Zig-Zag]] of 1947 and the [[maskin-husqvarna-automatic-21|Husqvarna Automatic]] of 1955.",
+          "de": "Die Husqvarna 20 ist eine Nähmaschine mit Freiarm und Zickzack, gebaut von 1953 bis 1955. Sie steht zwischen der [[maskin-husqvarna-14|Husqvarna Zig-Zag]] von 1947 und der [[maskin-husqvarna-automatic-21|Husqvarna Automatic]] von 1955."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ],
+        "bilde": {
+          "fil": "husqvarna-20.jpg",
+          "aapen": true,
+          "alt": {
+            "no": "Grønn Husqvarna Zig-Zag med friarm og svarte hjul på et hvitt bord",
+            "da": "Grøn Husqvarna Zig-Zag med friarm og sorte hjul på et hvidt bord",
+            "sv": "Grön Husqvarna Zig-Zag med friarm och svarta rattar på ett vitt bord",
+            "en": "Green free-arm Husqvarna Zig-Zag with black dials on a white table",
+            "de": "Grüne Husqvarna Zig-Zag mit Freiarm und schwarzen Reglern auf einem weißen Tisch"
+          },
+          "tekst": {
+            "no": "Husqvarna Zig-Zag med friarm. Foto: So9q, [[https://commons.wikimedia.org/wiki/File:Husqvarna_zig-zag.jpg|Wikimedia Commons]], [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Bildet er gjort mindre.",
+            "da": "Husqvarna Zig-Zag med friarm. Foto: So9q, [[https://commons.wikimedia.org/wiki/File:Husqvarna_zig-zag.jpg|Wikimedia Commons]], [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Billedet er gjort mindre.",
+            "sv": "Husqvarna Zig-Zag med friarm. Foto: So9q, [[https://commons.wikimedia.org/wiki/File:Husqvarna_zig-zag.jpg|Wikimedia Commons]], [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Bilden är förminskad.",
+            "en": "Husqvarna Zig-Zag with a free arm. Photo: So9q, [[https://commons.wikimedia.org/wiki/File:Husqvarna_zig-zag.jpg|Wikimedia Commons]], [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. The picture has been made smaller.",
+            "de": "Husqvarna Zig-Zag mit Freiarm. Foto: So9q, [[https://commons.wikimedia.org/wiki/File:Husqvarna_zig-zag.jpg|Wikimedia Commons]], [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Das Bild wurde verkleinert."
+          },
+          "kilder": [
+            "husqvarna-modell-n19"
+          ]
+        }
+      },
+      {
+        "tekst": {
+          "no": "Bruksanvisningen minner eieren om hva symaskinen kostet. Den er «a considerable investment», en betydelig investering, og skal behandles deretter. Dette er «precision made machinery», et presisjonsverk.",
+          "da": "Brugsanvisningen minder ejeren om, hvad symaskinen kostede. Den er »a considerable investment«, en betydelig investering, og skal behandles derefter. Dette er »precision made machinery«, et præcisionsværk.",
+          "sv": "Bruksanvisningen påminner ägaren om vad symaskinen kostade. Den är ”a considerable investment”, en betydande investering, och ska behandlas därefter. Detta är ”precision made machinery”, ett precisionsverk.",
+          "en": "The instructions remind owners of what the sewing machine cost. It is “a considerable investment” and should be treated accordingly. This is “precision made machinery”.",
+          "de": "Die Anleitung erinnert daran, was die Nähmaschine gekostet hat. Sie sei „a considerable investment“, eine beträchtliche Ausgabe, und entsprechend zu behandeln. Sie sei „precision made machinery“, Präzisionsarbeit."
+        },
+        "kilder": [
+          "husqvarna-20-manual-en"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "En Husqvarna-forhandler har laget en tidslinje over symaskinene gjennom 140 år. Den trekker fram at Husqvarna klasse 20 hadde gir for sakte søm og en griper som ikke trengte olje.",
+          "da": "En Husqvarna-forhandler har lavet en tidslinje over symaskinerne gennem 140 år. Den fremhæver, at Husqvarna klasse 20 havde gear til langsom syning og en griber, der ikke behøvede olie.",
+          "sv": "En Husqvarna-återförsäljare har gjort en tidslinje över symaskinerna genom 140 år. Den lyfter fram att Husqvarna klass 20 hade växel för långsam sömnad och en gripare som inte behövde olja.",
+          "en": "A Husqvarna dealer has made a timeline of the sewing machines over 140 years. It highlights that Husqvarna class 20 had a gear for slow sewing and a hook that needed no oil.",
+          "de": "Ein Husqvarna-Händler hat eine Zeitleiste der Nähmaschinen über 140 Jahre erstellt. Sie hebt hervor, dass die Husqvarna Klasse 20 einen Gang für langsames Nähen hatte und einen Greifer, der kein Öl brauchte."
+        },
+        "kilder": [
+          "husqvarna-modell-n17"
+        ],
+        "valgfri": true
+      },
+      {
+        "tekst": {
+          "no": "Husqvarna 20 hadde ingen mønstre. Det hadde Husqvarna Automatic, som kom i 1955. Kanskje var det derfor Husqvarna 20 ble laget så kort: Den var ikke dårlig, men den ble raskt forbigått.",
+          "da": "Husqvarna 20 havde ingen mønstre. Det havde Husqvarna Automatic, der kom i 1955. Måske var det derfor, Husqvarna 20 blev lavet så kort tid: Den var ikke dårlig, men den blev hurtigt overhalet.",
+          "sv": "Husqvarna 20 hade inga mönster. Det hade Husqvarna Automatic, som kom 1955. Kanske var det därför Husqvarna 20 tillverkades så kort tid: Den var inte dålig, men den blev snabbt omsprungen.",
+          "en": "The Husqvarna 20 had no patterns. The Husqvarna Automatic, which arrived in 1955, did. Perhaps that is why the Husqvarna 20 was made for so short a time: it was not a poor sewing machine, but it was quickly overtaken.",
+          "de": "Die Husqvarna 20 hatte keine Muster. Die Husqvarna Automatic von 1955 hatte welche. Vielleicht wurde die Husqvarna 20 deshalb nur so kurz gebaut: Sie war nicht schlecht, wurde aber schnell überholt."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Husqvarna 20 syr rett og zigzag og har friarm. Trolig ble den laget i bare tre år fordi Husqvarna Automatic kunne det samme og mønstre i tillegg.",
+          "da": "Husqvarna 20 syr ligeud og zigzag og har friarm. Den blev nok kun lavet i tre år, fordi Husqvarna Automatic kunne det samme og mønstre oveni.",
+          "sv": "Husqvarna 20 syr rakt och sicksack och har friarm. Troligen tillverkades den i bara tre år för att Husqvarna Automatic kunde samma sak och mönster därtill.",
+          "en": "The Husqvarna 20 sews straight and zigzag and has a free arm. It was probably made for only three years because the Husqvarna Automatic could do the same and sew patterns too.",
+          "de": "Die Husqvarna 20 näht gerade und Zickzack und hat einen Freiarm. Wahrscheinlich wurde sie nur drei Jahre gebaut, weil die Husqvarna Automatic dasselbe konnte und dazu Muster."
+        },
+        "mellomtittel": {
+          "no": "Kort oppsummert",
+          "da": "Kort opsummeret",
+          "sv": "Kort sammanfattat",
+          "en": "In short",
+          "de": "Kurz zusammengefasst"
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "etter",
+        "til": "maskin-husqvarna-automatic-21",
+        "tekst": {
+          "no": "Hva gjorde Husqvarna Automatic så ny?",
+          "da": "Hvad gjorde Husqvarna Automatic så ny?",
+          "sv": "Vad gjorde Husqvarna Automatic så ny?",
+          "en": "What made the Husqvarna Automatic so new?",
+          "de": "Was war an der Husqvarna Automatic so neu?"
+        }
+      }
+    ]
   }
 }

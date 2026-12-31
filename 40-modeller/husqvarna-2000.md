@@ -107,6 +107,43 @@ Mønstrene ligger i løse pakker som settes inn bak på symaskinen. Med den rett
 Friarmen er praktisk til stopping. Du trekker sokken over armen, så hullet ligger under foten. (115)
 
 
+## Farger i stedet for tall
+
+Hvordan skulle Husqvarna 2000 Colormatic gjøre bruksanvisningen overflødig?
+
+Egentlig trenger du ikke denne boken, skriver Husqvarna i den nederlandske bruksanvisningen. Husqvarna 2000 er så enkel at ingen forklaring er nødvendig. Men noen spørsmål er det alltid, og derfor kom det et hefte likevel. (115)
+
+Det var fargene som skulle gjøre det enkelt. Hvert mønster har sin: gult, grønt, rødt eller blått, og lilla for den usynlige falden. Du finner fargen, stiller tre knapper på den og syr. På Husqvarna 21 E måtte du i stedet lese tall av en nøkkel av plast. (115, 124)
+
+Navnet pekte framover. I 1960-årene lå år 2000 langt unna, og ordet kan ha klingt av framtid. Det er en gjetning, for firmaet forklarer det ikke. Selv daterer firmaet modellen til 1960, mens en dansk modelliste sier 1961. (508, 503)
+
+Ikke alt var like framtidsrettet. Nye syntetiske stoffer burde sys med syntetisk tråd, men den ga «nog geen bevredigend resultaat», ennå ikke tilfredsstillende resultat. Heftet anbefalte derfor bomullstråd inntil videre. Det er uvanlig ærlig i et hefte som skal gjøre kjøperen fornøyd. (115)
+
+### Slik kjenner du den igjen
+
+Husqvarna 2000 Colormatic har friarm og er grønn eller gullfarget. De senere symaskinene med navnet Husqvarna 2000 er hvite. (503)
+
+### Sy et mønster
+
+1. Bytt til broderfoten. (115)
+
+1. Finn mønsteret og fargen på skalaen. (115)
+
+1. Se at riktig mønsterpakke, A til D, sitter bak på symaskinen. (115)
+
+1. Still nålen øverst. (115)
+
+1. Still stingvelgeren, så stinglengden og til slutt stingbredden på fargen. (115)
+
+### Stell
+
+Smør de merkede hullene annenhver uke når symaskinen er jevnlig i bruk. Bruker du den sjelden, smører du den helst hver gang. (115)
+
+### Kort oppsummert
+
+Med farger i stedet for tall skulle Husqvarna 2000 Colormatic være så enkel at du klarte deg uten bruksanvisning. Den kom i 1960 eller 1961 og ble laget til 1966. (115, 508, 503)
+
+
 ## Opplysninger
 
 - **Produsert:** 1961–1966 (503, 508)

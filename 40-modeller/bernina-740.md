@@ -30,9 +30,9 @@ sources:
     tittel: "Bernina Favorit 740, 741 og 742, bruksanvisning"
     url: "https://archive.org/details/manualzilla-id-6888550"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisning for Bernina Favorit 740, 741 og 742. Bernina 740 har tjue pyntesting, 741 har fire og 742 ingen. Den beskriver mønstervinduet, motoren med kilerem og nål av system 130. Teksten er maskinlest og har feil."
@@ -41,9 +41,9 @@ sources:
     tittel: "Bernina 740 Favorit review"
     url: "https://ashleyandthenoisemakers.squarespace.com/blog/2015/7/5/bernina-740-favorit-review"
     ressurstype: "blogg"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: true
     rettigheter: "vernet"
     hva_kilden_skrev: "En eier sammenligner Bernina 740 med Bernina 730. Den er tyngre, har roterende griper og syr opptil omtrent 1250 sting i minuttet. Nylontannhjulene kan sprekke."
@@ -60,6 +60,61 @@ Symaskin fra Bernina med flat plate.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Vinduet som viser mønsteret
+
+Hvordan får du det siste bladet i en bord til å bli helt?
+
+Syr du en bord av små blader, vil du gjerne at det siste bladet skal bli helt. Bernina Favorit 740 fra Steckborn i Sveits har et lite vindu foran på armen, og der ser du symbolet for pyntestinget gli forbi. Når spissen passerer merket, begynner et nytt mønster. Er halve symbolet forbi, er du midt i det. (1112)
+
+Manualen kaller vinduet en nyhet, og den tenker særlig på den som vil sy bare ett enkelt blad på et bestemt sted. (1112)
+
+### Bygd for å stå
+
+Mens Bernina Record 730 kunne bæres bort, var Bernina Favorit 740 tenkt for et bord. Motoren ligger bak og driver symaskinen med en kilerem, og farten styres med fot eller kne. (1112)
+
+En amerikansk blogger som har begge, skriver at den er tyngre enn Bernina Record 730, og at den kan sy opptil omtrent 1250 sting i minuttet. Griperen går rundt i stedet for å svinge. (5513)
+
+### Tjue, fire eller ingen
+
+Den fremste av de tre har tjue pyntesting. Bernina 741 har fire, og Bernina 742 har ingen. Den som kjøpte Bernina Favorit 740, fikk også flest trykkføtter med i esken. (1112)
+
+### Slik kjenner du den igjen
+
+Den har flat plate, spor for tråden på toppen og to små vinduer foran: ett for trådspenningen og ett for pyntestinget. (1112)
+
+### Træ overtråden
+
+1. Sett nålen øverst. Den skal være av system 130, med den lange rillen mot deg. (1112)
+
+1. Sett snellen bak, og legg tråden i sporet over armen. (1112)
+
+1. Før tråden ned gjennom spenningen, opp til trådgiveren og ned til nålen. (1112)
+
+1. Træ nålen forfra og bakover. (1112)
+
+1. Still spenningen så strekene i vinduet står rett overfor hverandre. Da er den riktig for vanlig søm. (1112)
+
+### Prøv om tråden tvinner seg riktig
+
+Tråd er tvunnet mot høyre eller mot venstre, og manualen har en enkel prøve. (1112)
+
+1. Hold et stykke tråd mellom hendene. (1112)
+
+1. Rull den med tommelen mot deg. (1112)
+
+1. Strammer tvinningen seg, er tråden venstretvunnet. Løsner den, er den høyretvunnet. (1112)
+
+1. Bruk venstretvunnet tråd som overtråd når du stopper. (1112)
+
+### Når den går tregt
+
+Kjenn på remmen først. Er kileremmen for stram, går symaskinen saktere. Motoren har dessuten kullbørster som slites, og blir de for korte, kan de ødelegge motoren. La en fagperson kontrollere dem. Lagrene i motoren smører seg selv, så der skal du ikke ha olje. (1112)
+
+### Når pyntestingene blir feil
+
+Tannhjulene inne i den er av nylon og kan sprekke med årene. Skifting er arbeid for et verksted. (5513)
+
 
 ## Opplysninger
 

@@ -36,6 +36,13 @@ Symaskin fra Bernina.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
+## Et bilde i albumet
+
+Hvor finnes et bilde av Bernina 727?
+
+Bernina i Steckborn i Sveits har lagt ut et album på nett med bilder av gamle symaskiner fra fabrikken. En av dem er Bernina 727. (5517)
+
+
 ## Opplysninger
 
 - **Produsert:** Årstallet er ikke bekreftet (mangler kilde)

@@ -28,9 +28,9 @@ sources:
     tittel: "Bernina 807, 810 og 817, bruksanvisning"
     url: "https://archive.org/details/manualzilla-id-6888547"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisningen «My Bernina Guide» for Bernina 807, 810 og 817. Den viser sju sømmer, nål av system 705 B, vekt, fart, rengjøring og røde felter til egne prøver."
@@ -47,6 +47,27 @@ Symaskin fra Bernina med flat plate.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Vippes, ikke åpnes
+
+Hvordan rengjør du en symaskin uten luke?
+
+Skal du rengjøre Bernina 817, legger du hele symaskinen bakover. På Bernina Minimatic 807 åpner du bare en luke. Det er den tydeligste forskjellen på de to, for sømmene er de samme sju. (1111)
+
+Bernina i Steckborn i Sveits laget dem etter samme oppskrift, og de deler manual med Bernina 810. Men en flat symaskin må ha griperen under platen. Derfor har Bernina 817 en skyveplate over spolen og en spak for å senke transportøren. (1111)
+
+### Rengjør den under platen
+
+1. Trekk ut støpselet, og ta tråden ut av nålen. (1111)
+
+1. Vipp symaskinen bakover til den ligger støtt. (1111)
+
+1. Børst bort lo og trådrester rundt griperen. Bruk ikke noe av metall. (1111)
+
+1. Ha noen dråper olje der symaskinen er merket, og vipp den tilbake. (1111)
+
+1. Sy noen sting på en stoffrest før du begynner på arbeidet. (1111)
+
 
 ## Opplysninger
 

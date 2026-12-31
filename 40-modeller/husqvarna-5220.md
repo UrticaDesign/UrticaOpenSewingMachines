@@ -61,6 +61,23 @@ Testen talte 5 mønstersømmer, 4 av dem nyttesømmer. Den veide 11,5 kg med bor
 Transportøren kan senkes. Dette er en test fra 1971 av nye symaskiner, to av hver modell. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3411)
 
 
+## Fire av fem til nytte
+
+Hvor mange mønstre trengte en symaskin i 1971?
+
+Husqvarna 5220 er en symaskin med friarm, testet av den norske Forbrukerrapporten i 1971. Den har fem mønstre, og bladet regnet fire av dem som nyttige. (3411)
+
+Tellingen sier noe om tiden. Bladet skilte mellom mønstre som pynter, og mønstre du bruker til å kaste over kanter, falde og stoppe. Etter den målestokken var det lite på Husqvarna 5220 som bare var til pynt. (3411)
+
+I 1971 kostet den 2190 kroner i Norge. Det var 465 kroner mer enn Husqvarna 1020 året før. Den veide 11,5 kilo med bord. (3411, 3410)
+
+Bladet ga bruksanvisningen en egen karakter. Det er verdt å merke seg, for uten et godt hefte blir de nyttige sømmene fort stående ubrukt. Transportøren kan senkes, så du kan styre stoffet selv når du stopper eller broderer. (3411)
+
+### Kort oppsummert
+
+Fem mønstre, der fire kom til nytte, var det Husqvarna 5220 hadde å by på i 1971. Når den ble laget første og siste gang, er ikke kjent. (3411)
+
+
 ## Opplysninger
 
 - **Produsert:** I salg som ny i 1971. Byggeårene er ikke bekreftet. (3411)

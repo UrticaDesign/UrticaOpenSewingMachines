@@ -1,0 +1,321 @@
+{
+  "id": "viking-vanessa",
+  "merke": "Husqvarna",
+  "modell": "Viking Vanessa",
+  "klasse": "Vanessa",
+  "undermerker": [
+    "5610",
+    "5710"
+  ],
+  "aar_fra": 1976,
+  "aar_til": 1982,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1976–1982, oppgitt for Husqvarna 5610 og Husqvarna 5710",
+        "da": "1976–1982, oplyst for Husqvarna 5610 og Husqvarna 5710",
+        "sv": "1976–1982, uppgivet för Husqvarna 5610 och Husqvarna 5710",
+        "en": "1976–1982, as given for the Husqvarna 5610 and Husqvarna 5710",
+        "de": "1976–1982, angegeben für die Husqvarna 5610 und Husqvarna 5710"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og mønstersøm",
+        "da": "Ligesøm, zigzagsøm og mønstersøm",
+        "sv": "Raksöm, sicksacksöm och mönstersöm",
+        "en": "Straight, zigzag and pattern stitches",
+        "de": "Geradstich, Zickzackstich und Musterstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-modell-n13"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor",
+        "de": "Elektromotor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-modell-n13"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spoletypen er ikke bekreftet",
+        "da": "Spoletypen er ikke bekræftet",
+        "sv": "Spoltypen är inte bekräftad",
+        "en": "The bobbin type is not confirmed",
+        "de": "Der Spulentyp ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Les av merkeplaten på din symaskin.",
+        "da": "Varierer. Aflæs mærkepladen på din symaskine.",
+        "sv": "Varierar. Läs av märkplåten på din symaskin.",
+        "en": "Varies. Read the plate on your sewing machine.",
+        "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine ab."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin med elastiske sømmer, som ikke skal smøres.",
+    "da": "Symaskine med elastiske sømme, som ikke skal smøres.",
+    "sv": "Symaskin med elastiska sömmar som inte ska smörjas.",
+    "en": "Sewing machine with stretch stitches that needs no oiling.",
+    "de": "Nähmaschine mit elastischen Stichen, die nicht geölt wird."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Husqvarna Vanessa 5610 ble solgt som Viking Vanessa i USA.",
+          "da": "Husqvarna Vanessa 5610 blev solgt som Viking Vanessa i USA.",
+          "sv": "Husqvarna Vanessa 5610 såldes som Viking Vanessa i USA.",
+          "en": "The Husqvarna Vanessa 5610 was sold as the Viking Vanessa in the USA.",
+          "de": "Die Husqvarna Vanessa 5610 wurde in den USA als Viking Vanessa verkauft."
+        },
+        "kilder": [
+          "husqvarna-modell-n13"
+        ]
+      }
+    ],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Symaskinen som fikk et fornavn",
+      "da": "Symaskinen, der fik et fornavn",
+      "sv": "Symaskinen som fick ett förnamn",
+      "en": "The sewing machine with a first name",
+      "de": "Die Nähmaschine mit einem Vornamen"
+    },
+    "sporsmal": {
+      "no": "Hva var nytt da Husqvarna Vanessa kom til USA?",
+      "da": "Hvad var nyt, da Husqvarna Vanessa kom til USA?",
+      "sv": "Vad var nytt när Husqvarna Vanessa kom till USA?",
+      "en": "What was new when the Husqvarna Vanessa came to the USA?",
+      "de": "Was war neu, als die Husqvarna Vanessa in die USA kam?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Husqvarna Vanessa er en serie symaskiner som oppgis til 1972–1982, med mange numre. Husqvarna 5610 og Husqvarna 5710 hører til årene 1976–1982.",
+          "da": "Husqvarna Vanessa er en serie symaskiner, der angives til 1972–1982, med mange numre. Husqvarna 5610 og Husqvarna 5710 hører til årene 1976–1982.",
+          "sv": "Husqvarna Vanessa är en serie symaskiner som uppges till 1972–1982, med många nummer. Husqvarna 5610 och Husqvarna 5710 hör till åren 1976–1982.",
+          "en": "The Husqvarna Vanessa is a series of sewing machines dated to 1972–1982, with many numbers. The Husqvarna 5610 and Husqvarna 5710 belong to the years 1976–1982.",
+          "de": "Husqvarna Vanessa ist eine Serie von Nähmaschinen mit vielen Nummern, datiert auf 1972–1982. Husqvarna 5610 und Husqvarna 5710 gehören in die Jahre 1976–1982."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Navn hadde Husqvarna brukt før. [[maskin-husqvarna-freja|Husqvarna Freja]] har navn etter en gudinne. Vanessa er et fornavn, og også navnet på en slekt av sommerfugler. Hvilken av dem firmaet tenkte på, er ikke kjent.",
+          "da": "Navne havde Husqvarna brugt før. [[maskin-husqvarna-freja|Husqvarna Freja]] har navn efter en gudinde. Vanessa er et fornavn og også navnet på en slægt af sommerfugle. Hvilken af dem firmaet tænkte på, vides ikke.",
+          "sv": "Namn hade Husqvarna använt förut. [[maskin-husqvarna-freja|Husqvarna Freja]] har namn efter en gudinna. Vanessa är ett förnamn, och också namnet på ett släkte fjärilar. Vilket av dem företaget tänkte på är inte känt.",
+          "en": "Husqvarna had used names before. The [[maskin-husqvarna-freja|Husqvarna Freja]] is named after a goddess. Vanessa is a first name, and also a genus of butterflies. Which of them the firm had in mind is not known.",
+          "de": "Namen hatte Husqvarna schon früher verwendet. Die [[maskin-husqvarna-freja|Husqvarna Freja]] heißt nach einer Göttin. Vanessa ist ein Vorname und auch eine Gattung von Schmetterlingen. Woran die Firma dachte, ist nicht bekannt."
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant",
+          "heltborg-husqvarna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "I USA sto det Viking Vanessa 5610 på heftet. Fabrikkens datterselskap lå i New Jersey og salgskontoret i Minneapolis i Minnesota. I heftet til Viking 5710 er bare Minneapolis igjen.",
+          "da": "I USA stod der Viking Vanessa 5610 på hæftet. Fabrikkens datterselskab lå i New Jersey og salgskontoret i Minneapolis i Minnesota. I hæftet til Viking 5710 er kun Minneapolis tilbage.",
+          "sv": "I USA stod det Viking Vanessa 5610 på häftet. Fabrikens dotterbolag låg i New Jersey och säljkontoret i Minneapolis i Minnesota. I häftet till Viking 5710 är bara Minneapolis kvar.",
+          "en": "In the USA the booklet said Viking Vanessa 5610. The factory's subsidiary was in New Jersey and the sales office in Minneapolis, Minnesota. In the booklet for the Viking 5710 only Minneapolis remains.",
+          "de": "In den USA stand Viking Vanessa 5610 auf dem Heft. Die Tochterfirma der Fabrik saß in New Jersey, das Verkaufsbüro in Minneapolis in Minnesota. Im Heft zur Viking 5710 ist nur noch Minneapolis genannt."
+        },
+        "kilder": [
+          "husqvarna-modell-n13",
+          "husqvarna-modell-n14"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Også denne gangen viser bildene navnet Husqvarna i stedet for Viking, «for practical reasons», av praktiske grunner.",
+          "da": "Også denne gang viser billederne navnet Husqvarna i stedet for Viking, »for practical reasons«, af praktiske grunde.",
+          "sv": "Även den här gången visar bilderna namnet Husqvarna i stället för Viking, ”for practical reasons”, av praktiska skäl.",
+          "en": "Once again the pictures show the name Husqvarna instead of Viking, “for practical reasons”.",
+          "de": "Auch diesmal zeigen die Bilder den Namen Husqvarna statt Viking, „for practical reasons“, aus praktischen Gründen."
+        },
+        "kilder": [
+          "husqvarna-modell-n13"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Heftet lærer bort en søm av gangen, og stoffene er dobbeltstrikket jersey, badetøy og frotté. Overlocksømmen syr sammen og gjør kanten ferdig i én omgang. Den passer best der sømmen skal være smal og myk, for eksempel på krager og mansjetter.",
+          "da": "Hæftet lærer en søm fra sig ad gangen, og stofferne er dobbeltstrikket jersey, badetøj og frotté. Overlocksømmen syr sammen og gør kanten færdig i én omgang. Den passer bedst, hvor sømmen skal være smal og blød, for eksempel på kraver og manchetter.",
+          "sv": "Häftet lär ut en söm i taget, och tygerna är dubbelstickad jersey, badkläder och frotté. Overlocksömmen syr ihop och gör kanten färdig på en gång. Den passar bäst där sömmen ska vara smal och mjuk, till exempel på kragar och manschetter.",
+          "en": "The booklet teaches one stitch at a time, and the fabrics are double-knit jersey, swimwear and terry cloth. The overlock stitch joins and finishes the edge in one go. It works best where the seam should be narrow and soft, for example on collars and cuffs.",
+          "de": "Das Heft lehrt einen Stich nach dem anderen, und die Stoffe sind Doppeljersey, Badekleidung und Frottee. Der Overlockstich näht zusammen und versäubert in einem Arbeitsgang. Er passt am besten, wo die Naht schmal und weich sein soll, etwa an Kragen und Manschetten."
+        },
+        "kilder": [
+          "husqvarna-modell-n13"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Det var også slutt på oljekannen. Viking Vanessa 5610 skal rengjøres, men trenger ikke smøring. Hvordan det gikk til, står i artikkelen om [[oljekannen|oljekannen som ble borte]].",
+          "da": "Det var også slut med oliekanden. Viking Vanessa 5610 skal rengøres, men behøver ikke smøring. Hvordan det gik til, står i artiklen om [[oljekannen|oliekanden, der forsvandt]].",
+          "sv": "Det var också slut på oljekannan. Viking Vanessa 5610 ska rengöras men behöver inte smörjas. Hur det gick till står i artikeln om [[oljekannen|oljekannan som försvann]].",
+          "en": "The oil can was gone too. The Viking Vanessa 5610 needs cleaning, but no oiling. How that came about is told in the article on [[oljekannen|the oil can that disappeared]].",
+          "de": "Auch das Ölkännchen hatte ausgedient. Die Viking Vanessa 5610 muss gereinigt, aber nicht geölt werden. Wie es dazu kam, steht im Artikel über [[oljekannen|das verschwundene Ölkännchen]]."
+        },
+        "kilder": [
+          "husqvarna-modell-n13"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Ta av stingplaten og børst tennene på transportøren.",
+          "da": "Tag stingpladen af, og børst transportørens tænder.",
+          "sv": "Ta av stygnplåten och borsta matartänderna.",
+          "en": "Take off the needle plate and brush the feed dogs.",
+          "de": "Nimm die Stichplatte ab und bürste die Zähne des Transporteurs."
+        },
+        "mellomtittel": {
+          "no": "Hold den ren",
+          "da": "Hold den ren",
+          "sv": "Håll den ren",
+          "en": "Keep it clean",
+          "de": "Sauber halten"
+        },
+        "kilder": [
+          "husqvarna-modell-n13"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Børst spolehuset og skyttelen.",
+          "da": "Børst spolekapslen og skytten.",
+          "sv": "Borsta spolkapseln och skytteln.",
+          "en": "Brush the bobbin case and the shuttle.",
+          "de": "Bürste Spulenkapsel und Schiffchen ab."
+        },
+        "kilder": [
+          "husqvarna-modell-n13"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Se etter trådrester rundt tappen skyttelen sitter på, og fjern dem.",
+          "da": "Se efter trådrester omkring tappen, som skytten sidder på, og fjern dem.",
+          "sv": "Leta efter trådrester runt tappen som skytteln sitter på och ta bort dem.",
+          "en": "Look for bits of thread around the pin the shuttle sits on, and remove them.",
+          "de": "Suche nach Fadenresten um den Zapfen des Schiffchens und entferne sie."
+        },
+        "kilder": [
+          "husqvarna-modell-n13"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Ikke smør den.",
+          "da": "Smør den ikke.",
+          "sv": "Smörj den inte.",
+          "en": "Do not oil it.",
+          "de": "Öle sie nicht."
+        },
+        "kilder": [
+          "husqvarna-modell-n13"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Viking Vanessa 5610 er en Husqvarna Vanessa solgt i USA. Den har elastiske sømmer til jersey og badetøy, og den skal ikke smøres.",
+          "da": "Viking Vanessa 5610 er en Husqvarna Vanessa solgt i USA. Den har elastiske sømme til jersey og badetøj, og den skal ikke smøres.",
+          "sv": "Viking Vanessa 5610 är en Husqvarna Vanessa såld i USA. Den har elastiska sömmar för jersey och badkläder, och den ska inte smörjas.",
+          "en": "The Viking Vanessa 5610 is a Husqvarna Vanessa sold in the USA. It has stretch stitches for jersey and swimwear, and it needs no oiling.",
+          "de": "Die Viking Vanessa 5610 ist eine in den USA verkaufte Husqvarna Vanessa. Sie hat elastische Stiche für Jersey und Badekleidung und muss nicht geölt werden."
+        },
+        "mellomtittel": {
+          "no": "Kort oppsummert",
+          "da": "Kort opsummeret",
+          "sv": "Kort sammanfattat",
+          "en": "In short",
+          "de": "Kurz zusammengefasst"
+        },
+        "kilder": [
+          "husqvarna-modell-n13"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "husqvarnanumrene",
+        "tekst": {
+          "no": "Hvorfor kan to ulike Husqvarna ha samme nummer?",
+          "da": "Hvorfor kan to forskellige Husqvarna have samme nummer?",
+          "sv": "Varför kan två olika Husqvarna ha samma nummer?",
+          "en": "Why can two different Husqvarnas share a number?",
+          "de": "Warum können zwei verschiedene Husqvarna dieselbe Nummer haben?"
+        }
+      }
+    ]
+  }
+}

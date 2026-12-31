@@ -36,6 +36,15 @@ Symaskin fra Bernina.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
+## En av fire
+
+Hvilken manual passer til Bernina 709?
+
+Bernina 709 fra Steckborn i Sveits er en av fire symaskiner i samme manual. De andre er Bernina 708, Bernina 718 og Bernina 719. (5581)
+
+Heftet viser blant annet knapphull med snor, stopping, glidelåser og dobbeltnål. (5581)
+
+
 ## Opplysninger
 
 - **Produsert:** Årstallet er ikke bekreftet (mangler kilde)

@@ -1,0 +1,651 @@
+{
+  "id": "husqvarna-21e",
+  "merke": "Husqvarna",
+  "modell": "21 E",
+  "klasse": "21",
+  "undermerker": [
+    "21E",
+    "Automatic",
+    "Viking"
+  ],
+  "aar_fra": 1961,
+  "aar_til": 1966,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "spolehus",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "15x1",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1961–1966",
+        "da": "1961–1966",
+        "sv": "1961–1966",
+        "en": "1961–1966",
+        "de": "1961–1966"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og mønstersøm",
+        "da": "Ligesøm, zigzagsøm og mønstersøm",
+        "sv": "Raksöm, sicksacksöm och mönstersöm",
+        "en": "Straight, zigzag and pattern stitches",
+        "de": "Geradstich, Zickzackstich und Musterstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21e-manual-no"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor",
+        "de": "Elektromotor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21e-manual-no"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot pedal",
+        "de": "Fußpedal"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21e-manual-no"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spole i løst spolehus",
+        "da": "Spole i løst spolehus",
+        "sv": "Spole i löst spolhus",
+        "en": "Bobbin in a removable case",
+        "de": "Spule in herausnehmbarer Kapsel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21e-manual-no"
+      ]
+    },
+    "naal": {
+      "tekst": {
+        "no": "15x1 (130/705 H)",
+        "da": "15x1 (130/705 H)",
+        "sv": "15x1 (130/705 H)",
+        "en": "15x1 (130/705 H)",
+        "de": "15x1 (130/705 H)"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21e-manual-no"
+      ]
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side vender bort fra deg, lang rille mot deg",
+        "da": "Flad side vender væk fra dig, lang rille mod dig",
+        "sv": "Platt sida bort från dig, lång ränna mot dig",
+        "en": "Flat side away from you, long groove towards you",
+        "de": "Flache Seite von dir weg, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21e-manual-no"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Les av merkeplaten på din symaskin.",
+        "da": "Varierer. Aflæs mærkepladen på din symaskine.",
+        "sv": "Varierar. Läs av märkplåten på din symaskin.",
+        "en": "Varies. Read the plate on your sewing machine.",
+        "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine ab."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Sølvgrå eller grønn friarmssymaskin med løse mønstersatser.",
+    "da": "Sølvgrå eller grøn friarmssymaskine med løse mønstersæt.",
+    "sv": "Silvergrå eller grön friarmssymaskin med lösa mönstersatser.",
+    "en": "Silver-grey or green free-arm sewing machine with loose cam sets.",
+    "de": "Silbergraue oder grüne Freiarmnähmaschine mit losen Mustersätzen."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Husqvarna 21 E ble laget fra 1961 til 1966. Et norsk hefte forklarer den fra rettsøm til mønstre og reparasjon.",
+          "da": "Husqvarna 21 E blev lavet fra 1961 til 1966. Et norsk hæfte forklarer den fra ligesøm til mønstre og reparation.",
+          "sv": "Husqvarna 21 E tillverkades från 1961 till 1966. Ett norskt häfte förklarar den från raksöm till mönster och lagning.",
+          "en": "The Husqvarna 21 E was made from 1961 to 1966. A Norwegian booklet explains it from straight stitch to patterns and mending.",
+          "de": "Die Husqvarna 21 E wurde von 1961 bis 1966 gebaut. Ein norwegisches Heft erklärt sie vom Geradstich bis zu Mustern und Ausbesserungen."
+        },
+        "kilder": [
+          "heltborg-husqvarna",
+          "husqvarna-21e-manual-no"
+        ]
+      }
+    ],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Heftet på norsk",
+      "da": "Hæftet på norsk",
+      "sv": "Häftet på norska",
+      "en": "The booklet in Norwegian",
+      "de": "Das Heft auf Norwegisch"
+    },
+    "sporsmal": {
+      "no": "Hvordan ble Husqvarna 21 E forklart for dem som skulle bruke den hjemme?",
+      "da": "Hvordan blev Husqvarna 21 E forklaret for dem, der skulle bruge den hjemme?",
+      "sv": "Hur förklarades Husqvarna 21 E för dem som skulle använda den hemma?",
+      "en": "How was the Husqvarna 21 E explained to the people who would use it at home?",
+      "de": "Wie wurde die Husqvarna 21 E den Menschen erklärt, die sie zu Hause benutzten?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "«Trykt i Sverige», står det i heftet til Husqvarna 21 E. Men språket er norsk, og avsenderen er Husqvarna Norsk Aktieselskap, firmaets selskap i Norge. Heftet viser derfor hvordan symaskinen ble forklart i norske hjem. Modellen ble laget fra 1961 til 1966.",
+          "da": "»Trykt i Sverige«, står der i hæftet til Husqvarna 21 E. Men sproget er norsk, og afsenderen er Husqvarna Norsk Aktieselskap, firmaets selskab i Norge. Hæftet viser derfor, hvordan symaskinen blev forklaret i norske hjem. Modellen blev lavet fra 1961 til 1966.",
+          "sv": "”Tryckt i Sverige”, står det i häftet till Husqvarna 21 E. Men språket är norska, och avsändaren är Husqvarna Norsk Aktieselskap, företagets bolag i Norge. Häftet visar därför hur symaskinen förklarades i norska hem. Modellen tillverkades från 1961 till 1966.",
+          "en": "“Printed in Sweden,” says the booklet for the Husqvarna 21 E. But the language is Norwegian, and it was issued by Husqvarna Norsk Aktieselskap, the firm's company in Norway. The booklet therefore shows how the sewing machine was explained in Norwegian homes. The model was made from 1961 to 1966.",
+          "de": "„Gedruckt in Schweden“, steht im Heft zur Husqvarna 21 E. Doch die Sprache ist Norwegisch, und herausgegeben hat es Husqvarna Norsk Aktieselskap, die Gesellschaft der Firma in Norwegen. Das Heft zeigt also, wie die Nähmaschine in norwegischen Haushalten erklärt wurde. Gebaut wurde das Modell von 1961 bis 1966."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no",
+          "heltborg-husqvarna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den første siden ber deg brette ut omslaget. Der er symaskinen tegnet med tall på alle deler, så du slipper å bla fram og tilbake mens du leser.",
+          "da": "Den første side beder dig folde omslaget ud. Der er symaskinen tegnet med tal på alle dele, så du slipper for at bladre frem og tilbage, mens du læser.",
+          "sv": "Första sidan ber dig vika ut omslaget. Där är symaskinen tecknad med siffror på alla delar, så du slipper bläddra fram och tillbaka medan du läser.",
+          "en": "The first page asks you to fold out the cover. There the sewing machine is drawn with numbers on every part, so you need not leaf back and forth as you read.",
+          "de": "Auf der ersten Seite sollst du den Umschlag ausklappen. Dort ist die Nähmaschine mit Nummern an allen Teilen gezeichnet, sodass du beim Lesen nicht hin- und herblättern musst."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Deretter kommer det du trenger mest. Rettsøm er den sømmen man har størst nytte av, mener heftet, og derfor er zigzagdelen koblet helt ut når du syr rett. Griperen, den delen som henter undertråden, er laget slik at den ikke skal sette seg fast. Pedalen gir en myk start mens begge hender er fri.",
+          "da": "Derefter kommer det, du har mest brug for. Ligesøm er den søm, man har størst nytte af, mener hæftet, og derfor er zigzagdelen koblet helt fra, når du syr lige. Griberen, den del, der henter undertråden, er lavet, så den ikke skal sætte sig fast. Pedalen giver en blød start, mens begge hænder er fri.",
+          "sv": "Sedan kommer det du behöver mest. Raksöm är den söm man har störst nytta av, menar häftet, och därför är sicksackdelen helt bortkopplad när du syr rakt. Griparen, delen som hämtar undertråden, är gjord så att den inte ska fastna. Pedalen ger en mjuk start medan båda händerna är fria.",
+          "en": "Then comes what you need most. The straight stitch is the most useful of all, says the booklet, so the zigzag part is completely disengaged when you sew straight. The hook, the part that catches the bobbin thread, is made so that it should not jam. The pedal gives a gentle start while both hands are free.",
+          "de": "Dann kommt, was man am meisten braucht. Der Geradstich sei der nützlichste, meint das Heft, deshalb ist der Zickzackteil beim Geradeausnähen ganz ausgekuppelt. Der Greifer, der den Unterfaden aufnimmt, ist so gebaut, dass er sich nicht festsetzen soll. Der Fußanlasser gibt einen sanften Start, während beide Hände frei sind."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Skal du sy tykt eller sakte, trekker du ut en knapp. Da går symaskinen med en femdel av farten. Knappen må aldri trekkes ut mens den går.",
+          "da": "Skal du sy tykt eller langsomt, trækker du en knap ud. Så går symaskinen med en femtedel af farten. Knappen må aldrig trækkes ud, mens den kører.",
+          "sv": "Ska du sy tjockt eller långsamt drar du ut en knapp. Då går symaskinen med en femtedel av farten. Knappen får aldrig dras ut medan den går.",
+          "en": "For thick fabric or slow sewing you pull out a knob. The sewing machine then runs at one fifth of its speed. The knob must never be pulled out while it is running.",
+          "de": "Für dicke Stoffe oder langsames Nähen ziehst du einen Knopf heraus. Dann läuft die Nähmaschine mit einem Fünftel der Geschwindigkeit. Der Knopf darf nie bei laufender Nähmaschine gezogen werden."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Heftet går ned i de minste detaljer. For å forsterke lommene på en guttebukse oppgir det smale sting, 1,5 bredt og 0,3 langt, på hver side av lommeåpningen, der stoffet ryker først.",
+          "da": "Hæftet går ned i de mindste detaljer. For at forstærke lommerne på et par drengebukser angiver det smalle sting, 1,5 bredt og 0,3 langt, på hver side af lommeåbningen, hvor stoffet ryger først.",
+          "sv": "Häftet går in på minsta detalj. För att förstärka fickorna på ett par pojkbyxor anger det smala stygn, 1,5 brett och 0,3 långt, på var sida om ficköppningen, där tyget går sönder först.",
+          "en": "The booklet goes into the smallest detail. To strengthen the pockets of a boy's trousers it gives narrow stitches, 1.5 wide and 0.3 long, on each side of the opening, where the fabric gives way first.",
+          "de": "Das Heft geht bis ins Kleinste. Um die Taschen einer Jungenhose zu verstärken, nennt es schmale Stiche, 1,5 breit und 0,3 lang, auf beiden Seiten des Eingriffs, wo der Stoff zuerst reißt."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Sølvgrå eller grønn, med friarm. Serienummeret kan stå på innsiden av dekselet foran nålestangen.",
+          "da": "Sølvgrå eller grøn, med friarm. Serienummeret kan stå på indersiden af dækslet foran nålestangen.",
+          "sv": "Silvergrå eller grön, med friarm. Serienumret kan stå på insidan av luckan framför nålstången.",
+          "en": "Silver grey or green, with a free arm. The serial number may be on the inside of the cover in front of the needle bar.",
+          "de": "Silbergrau oder grün, mit Freiarm. Die Seriennummer kann innen auf der Abdeckung vor der Nadelstange stehen."
+        },
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ],
+        "punkt": true
+      },
+      {
+        "tekst": {
+          "no": "Et lite skilt på baksiden sier hvilket nålesystem den bruker: 705 (15x1).",
+          "da": "Et lille skilt på bagsiden fortæller, hvilket nålesystem den bruger: 705 (15x1).",
+          "sv": "En liten skylt på baksidan anger vilket nålsystem den använder: 705 (15x1).",
+          "en": "A small plate on the back states which needle system it uses: 705 (15x1).",
+          "de": "Ein kleines Schild auf der Rückseite nennt das Nadelsystem: 705 (15x1)."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "punkt": true
+      },
+      {
+        "tekst": {
+          "no": "Drei håndhjulet mot deg til nålen står øverst.",
+          "da": "Drej håndhjulet mod dig, til nålen står øverst.",
+          "sv": "Vrid handhjulet mot dig tills nålen står i översta läget.",
+          "en": "Turn the handwheel towards you until the needle is at its highest point.",
+          "de": "Drehe das Handrad zu dir, bis die Nadel ganz oben steht."
+        },
+        "mellomtittel": {
+          "no": "Sett inn nålen",
+          "da": "Sæt nålen i",
+          "sv": "Sätt i nålen",
+          "en": "Fit the needle",
+          "de": "Nadel einsetzen"
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Løsne skruen i nålklemmen.",
+          "da": "Løsn skruen i nåleklemmen.",
+          "sv": "Lossa skruven i nålhållaren.",
+          "en": "Loosen the needle clamp screw.",
+          "de": "Löse die Schraube am Nadelhalter."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skyv nålen helt opp, med den flate siden bort fra deg og den lange rillen mot deg.",
+          "da": "Skub nålen helt op med den flade side væk fra dig og den lange rille mod dig.",
+          "sv": "Skjut upp nålen helt, med den platta sidan bort från dig och den långa rännan mot dig.",
+          "en": "Push the needle all the way up, with the flat side away from you and the long groove towards you.",
+          "de": "Schiebe die Nadel ganz nach oben, die flache Seite von dir weg und die lange Rille zu dir."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skru godt til.",
+          "da": "Skru godt fast.",
+          "sv": "Dra åt ordentligt.",
+          "en": "Tighten the screw firmly.",
+          "de": "Ziehe die Schraube fest an."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Still inn på rettsøm, og sett mønstervelgeren på 5.",
+          "da": "Indstil på ligesøm, og sæt mønstervælgeren på 5.",
+          "sv": "Ställ in på raksöm och sätt mönsterväljaren på 5.",
+          "en": "Set the sewing machine to straight stitch and the pattern selector to 5.",
+          "de": "Stelle auf Geradstich und den Musterwähler auf 5."
+        },
+        "mellomtittel": {
+          "no": "Bytt mønstersats",
+          "da": "Skift mønstersæt",
+          "sv": "Byt mönstersats",
+          "en": "Change the pattern set",
+          "de": "Mustersatz wechseln"
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Åpne luken på baksiden.",
+          "da": "Åbn lågen på bagsiden.",
+          "sv": "Öppna luckan på baksidan.",
+          "en": "Open the door at the back.",
+          "de": "Öffne die Klappe auf der Rückseite."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Hold armen til side med langfingeren, og trekk satsen ut med tommel og pekefinger.",
+          "da": "Hold armen til side med langfingeren, og træk sættet ud med tommel- og pegefinger.",
+          "sv": "Håll armen åt sidan med långfingret och dra ut satsen med tumme och pekfinger.",
+          "en": "Hold the arm aside with your middle finger, and pull the set out with thumb and forefinger.",
+          "de": "Halte den Arm mit dem Mittelfinger zur Seite und ziehe den Satz mit Daumen und Zeigefinger heraus."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skyv den nye satsen inn med bokstaven rett opp, til armen faller i sporet.",
+          "da": "Skub det nye sæt ind med bogstavet lige op, til armen falder i sporet.",
+          "sv": "Skjut in den nya satsen med bokstaven rakt upp tills armen faller i spåret.",
+          "en": "Push the new set in with the letter pointing straight up, until the arm drops into the groove.",
+          "de": "Schiebe den neuen Satz mit dem Buchstaben nach oben ein, bis der Arm in die Rille fällt."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Lukk luken. Start aldri symaskinen uten en sats på plass.",
+          "da": "Luk lågen. Start aldrig symaskinen uden et sæt på plads.",
+          "sv": "Stäng luckan. Starta aldrig symaskinen utan en sats på plats.",
+          "en": "Close the door. Never start the sewing machine without a set in place.",
+          "de": "Schließe die Klappe. Starte die Nähmaschine nie ohne eingesetzten Satz."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett inn mønstersats A og velg 3.",
+          "da": "Sæt mønstersæt A i, og vælg 3.",
+          "sv": "Sätt i mönstersats A och välj 3.",
+          "en": "Fit pattern set A and choose 3.",
+          "de": "Setze Mustersatz A ein und wähle 3."
+        },
+        "mellomtittel": {
+          "no": "Stopp et tynnslitt sted med Quick-stopp",
+          "da": "Stop et tyndslidt sted med Quick-stopp",
+          "sv": "Stoppa ett tunnslitet ställe med Quick-stopp",
+          "en": "Darn a worn spot with Quick-stopp",
+          "de": "Eine dünne Stelle mit Quick-stopp stopfen"
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett bredden på 4 og stinglengden mellom 0,3 og 1. Tynt stoff trenger kortere sting.",
+          "da": "Sæt bredden på 4 og stinglængden mellem 0,3 og 1. Tyndt stof kræver kortere sting.",
+          "sv": "Ställ bredden på 4 och stygnlängden mellan 0,3 och 1. Tunt tyg behöver kortare stygn.",
+          "en": "Set the width to 4 and the stitch length between 0.3 and 1. Thin fabric needs shorter stitches.",
+          "de": "Stelle die Breite auf 4 und die Stichlänge zwischen 0,3 und 1. Dünner Stoff braucht kürzere Stiche."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Legg et stykke tarlatan under det slitte. Til trikot bruker du silkepapir i stedet.",
+          "da": "Læg et stykke tarlatan under det slidte. Til trikot bruger du silkepapir i stedet.",
+          "sv": "Lägg en bit tarlatan under det slitna. Till trikå använder du silkespapper i stället.",
+          "en": "Lay a piece of tarlatan under the worn area. For knitted fabric use tissue paper instead.",
+          "de": "Lege ein Stück Tarlatan unter die dünne Stelle. Bei Trikot nimmst du stattdessen Seidenpapier."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sy fram og tilbake med knappen for tilbakesøm.",
+          "da": "Sy frem og tilbage med knappen til baglæns syning.",
+          "sv": "Sy fram och tillbaka med knappen för backsöm.",
+          "en": "Sew back and forth using the reverse button.",
+          "de": "Nähe mit der Rückwärtstaste vor und zurück."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Flytt stoffet litt til siden for hver runde, så sømmene veves inn i hverandre.",
+          "da": "Flyt stoffet lidt til siden for hver omgang, så sømmene væves ind i hinanden.",
+          "sv": "Flytta tyget lite åt sidan för varje varv, så att sömmarna vävs in i varandra.",
+          "en": "Move the fabric slightly sideways for each round, so the lines of stitching weave into one another.",
+          "de": "Verschiebe den Stoff bei jeder Runde etwas seitlich, sodass die Nähte ineinandergreifen."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett inn mønstersats A og velg 2.",
+          "da": "Sæt mønstersæt A i, og vælg 2.",
+          "sv": "Sätt i mönstersats A och välj 2.",
+          "en": "Fit pattern set A and choose 2.",
+          "de": "Setze Mustersatz A ein und wähle 2."
+        },
+        "mellomtittel": {
+          "no": "Sy en usynlig fald",
+          "da": "Sy en usynlig oplægning",
+          "sv": "Sy en osynlig fåll",
+          "en": "Sew an invisible hem",
+          "de": "Einen unsichtbaren Saum nähen"
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Fest faldsømsplaten S 15818 med skruen til trykkfoten.",
+          "da": "Fastgør blindsømspladen S 15818 med trykfodens skrue.",
+          "sv": "Fäst fållsömsplattan S 15818 med pressarfotens skruv.",
+          "en": "Attach the hemming plate S 15818 with the presser foot screw.",
+          "de": "Befestige die Saumplatte S 15818 mit der Schraube des Nähfußes."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett bredden på 1,5–2,5 og stinglengden på omtrent 2,5.",
+          "da": "Sæt bredden på 1,5–2,5 og stinglængden på cirka 2,5.",
+          "sv": "Ställ bredden på 1,5–2,5 och stygnlängden på ungefär 2,5.",
+          "en": "Set the width to 1.5–2.5 and the stitch length to about 2.5.",
+          "de": "Stelle die Breite auf 1,5–2,5 und die Stichlänge auf etwa 2,5."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Brett falden, og vend den så mot retten til 3 mm av kanten stikker ut.",
+          "da": "Fold oplægningen, og vend den så mod retsiden, til 3 mm af kanten stikker ud.",
+          "sv": "Vik fållen och vänd den sedan mot rätan tills 3 mm av kanten sticker ut.",
+          "en": "Fold the hem, then turn it back against the right side until 3 mm of the edge shows.",
+          "de": "Falte den Saum und schlage ihn dann zur rechten Seite um, bis 3 mm der Kante herausschauen."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "La platen følge bretten. De brede stingene skal bare ta en tråd eller to av stoffet.",
+          "da": "Lad pladen følge folden. De brede sting skal kun tage en tråd eller to af stoffet.",
+          "sv": "Låt plattan följa vikningen. De breda stygnen ska bara ta en eller två trådar av tyget.",
+          "en": "Let the plate follow the fold. The wide stitches should catch only a thread or two of the fabric.",
+          "de": "Führe die Platte am Bruch entlang. Die breiten Stiche sollen nur ein oder zwei Fäden des Stoffes fassen."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Gi hvert merkede hull bare litt olje: hver uke når symaskinen er mye i bruk, ellers av og til.",
+          "da": "Giv hvert mærket hul kun lidt olie: hver uge, når symaskinen er meget i brug, ellers af og til.",
+          "sv": "Ge varje märkt hål bara lite olja: varje vecka när symaskinen används mycket, annars då och då.",
+          "en": "Give each marked hole just a little oil: weekly when the sewing machine is used a lot, otherwise now and then.",
+          "de": "Gib in jedes markierte Loch nur wenig Öl: jede Woche bei häufigem Gebrauch, sonst ab und zu."
+        },
+        "mellomtittel": {
+          "no": "Smør den",
+          "da": "Smør den",
+          "sv": "Smörj den",
+          "en": "Oil it",
+          "de": "Ölen"
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Fukt tappen som skyttelen sitter på, av og til.",
+          "da": "Fugt af og til tappen, som skytten sidder på.",
+          "sv": "Fukta ibland tappen som skytteln sitter på.",
+          "en": "Moisten the pin the shuttle sits on from time to time.",
+          "de": "Befeuchte ab und zu den Zapfen, auf dem das Schiffchen sitzt."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Smør aldri selve skyttelen.",
+          "da": "Smør aldrig selve skytten.",
+          "sv": "Smörj aldrig själva skytteln.",
+          "en": "Never oil the shuttle itself.",
+          "de": "Öle niemals das Schiffchen selbst."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Det norske heftet forklarer Husqvarna 21 E fra det enkle til det vanskelige: først rettsøm, så femten mønstre og til slutt mange måter å reparere på. Symaskinen ble laget fra 1961 til 1966, i sølvgrått eller grønt.",
+          "da": "Det norske hæfte forklarer Husqvarna 21 E fra det enkle til det svære: først ligesøm, så femten mønstre og til sidst mange måder at reparere på. Symaskinen blev lavet fra 1961 til 1966, i sølvgråt eller grønt.",
+          "sv": "Det norska häftet förklarar Husqvarna 21 E från det enkla till det svåra: först raksöm, sedan femton mönster och till sist många sätt att laga. Symaskinen tillverkades från 1961 till 1966, i silvergrått eller grönt.",
+          "en": "The Norwegian booklet explains the Husqvarna 21 E from the simple to the difficult: first the straight stitch, then fifteen patterns and finally many ways of mending. The sewing machine was made from 1961 to 1966, in silver grey or green.",
+          "de": "Das norwegische Heft erklärt die Husqvarna 21 E vom Einfachen zum Schwierigen: erst Geradstich, dann fünfzehn Muster und zuletzt viele Arten des Ausbesserns. Gebaut wurde die Nähmaschine von 1961 bis 1966, in Silbergrau oder Grün."
+        },
+        "mellomtittel": {
+          "no": "Kort oppsummert",
+          "da": "Kort opsummeret",
+          "sv": "Kort sammanfattat",
+          "en": "In short",
+          "de": "Kurz zusammengefasst"
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no",
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-husqvarna-19e",
+        "tekst": {
+          "no": "Hva fikk den som valgte bort mønstrene?",
+          "da": "Hvad fik den, der valgte mønstrene fra?",
+          "sv": "Vad fick den som valde bort mönstren?",
+          "en": "What did you get if you did without the patterns?",
+          "de": "Was bekam, wer auf die Muster verzichtete?"
+        }
+      }
+    ]
+  }
+}

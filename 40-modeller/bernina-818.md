@@ -28,9 +28,9 @@ sources:
     tittel: "Bernina 808, 809, 818 og 819, bruksanvisning"
     url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-808-809-818-819-Manual.pdf"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Felles bruksanvisning for Bernina 808, 809, 818 og 819, trykkode 73/7. 809 og 819 syr bare rettsøm. Farten kan halveres, og heftet har reklame for syhefter."
@@ -47,6 +47,17 @@ Symaskin fra Bernina med flat plate.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Den flate med alle sømmene
+
+Hvor skulle symaskinen bo?
+
+Knapphull og satengsting hører til på Bernina 818, men ikke på naboen Bernina 819. I manualen står det «Models 808, 818 only» på side etter side. (1120)
+
+Bernina 818 er den flate zigzagsymaskinen i rekken fra Steckborn i Sveits. Alt den syr, syr også Bernina 808. Forskjellen er platen, og den bestemmer hvor symaskinen skal bo: Bernina 808 i koffert, Bernina 818 helst i et bord.
+
+Farten kan settes ned til det halve med en bryter. Det kommer godt med når en zigzagsøm skal ligge tett og jevn. (1120)
+
 
 ## Opplysninger
 

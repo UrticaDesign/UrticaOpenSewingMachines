@@ -213,8 +213,13 @@ h1, h2, h3, .knapp, button, label, dt, dd { overflow-wrap: anywhere; hyphens: au
 
 /* Lange lenker i referansene skal brytes, ikke gjøre siden bredere enn skjermen. */
 .apa { overflow-wrap: anywhere; }
-.gfpakke { border-top: 2px solid var(--linje); padding: 6px 0 14px; margin: 0 0 14px; overflow-wrap: anywhere; }
-.gfpakke h3 { margin: .6em 0 .3em; }
+.gfpakke { border: 1.5px solid var(--linje); border-radius: 10px; background: #fff; padding: 4px 20px 14px; margin: 0 0 20px; overflow-wrap: anywhere; }
+.gfkilde { padding: 14px 0; border-bottom: 1px solid var(--linje); } .gfkilde > p { margin: 0 0 8px; }
+.gfkilde h3 { margin: 0 0 12px; font-size: 1.2em; line-height: 1.35; } .gfkilde .vurder { margin: 0 0 14px; }
+.gfkilde .vurder .hoved { min-width: 9.5em; } .gfsammen { margin: 12px 0 0; font-weight: 650; }
+.gfgir { padding-top: 12px; } .gfgir > p { margin: 0 0 6px; }
+.gfferdig { background: var(--flate); border-radius: 10px; padding: 4px 20px 10px; margin: 0 0 20px; } .gfferdig .kvittering { border-top: 0; } .gfferdig > p { margin: 0 0 6px; }
+@media (max-width: 700px) { .gfpakke, .gfferdig { padding-left: 14px; padding-right: 14px; } .gfkilde .vurder .hoved { width: 100%; } }
 .gfpakke ul { margin: 0 0 10px; }
 .utdypning{border:0;background:var(--flate);border-radius:8px;padding:6px 22px;margin:22px 0}.utdypning summary strong{font-size:1.15em}.utdypning summary span{font-weight:400}.utdypning h3{margin:22px 0 6px}.utdypning .inni{max-width:66ch}.utdypning blockquote{margin:12px 0;padding:2px 0 2px 16px;border-left:3px solid var(--lenke)}.utdypning blockquote p{margin:4px 0}@media(max-width:700px){.utdypning{padding:6px 16px}}
 /* Personene over tid */
@@ -277,3 +282,13 @@ mark{background:#ffe58a;color:inherit;border-radius:2px}.funnet{background:#fff3
 a.ilenke{color:inherit;text-decoration:underline dotted;text-decoration-color:#15538d;text-decoration-thickness:1.5px;text-underline-offset:3px}a.ilenke:hover,a.ilenke:focus-visible{color:#15538d;text-decoration-style:solid}
 .tidslinje li.valgtaar{background:#fff3c4}.tidslinje li{scroll-margin-top:calc(var(--ml,56px) + 12px)}
 .appikon{display:block;margin:0 0 16px}
+.lesesoyle { display: block; margin: 8px 0 12px; max-width: 34em; font-weight: 400; font-size: 15px; } .lesesoyle p { margin: 0; }
+.ls { height: 12px; margin: 4px 0; border: 1.5px solid var(--felt); border-radius: 6px; background: #fff; overflow: hidden; } .ls span { display: block; height: 100%; background: var(--felt); }
+.ls.ubekreftet span { background: #8fbbe2; } .ls.ukjent { border-color: var(--svak); border-style: dashed; background: repeating-linear-gradient(135deg, #fff 0 6px, #d5e2ee 6px 12px); }
+@media print { .ls { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
+.ls.brukt { display: flex; gap: 2px; border-color: #8a6400; } .ls.brukt span { flex: 1; height: 100%; background: #fff; } .ls.brukt .paa { background: #f5c518; }
+.kategori { margin: 56px 0 18px; padding: 16px 0 0; border-top: 5px solid var(--felt); font-size: clamp(1.7em, 5vw, 2.3em); line-height: 1.15; }
+.opphav, .resyme p { margin: 0 0 8px; } .resyme { max-width: 44em; }
+.trafikk { margin: 8px 0; } .trafikk p { margin: 0 0 4px; } .trafikk details { border: 0; padding: 0; margin: 0; }
+.lys { display: inline-block; width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid var(--ink); margin-right: 8px; vertical-align: -2px; background: #fff; } .lys-gronn { background: #2e9e4f; } .lys-gul { background: #f5c518; } .lys-rod { background: #d3281f; } .lys-ingen { border-style: dashed; border-color: var(--svak); }
+.avrad { align-items: center; margin: 10px 0; } .avrad .nivaa { flex: 1 1 16em; }

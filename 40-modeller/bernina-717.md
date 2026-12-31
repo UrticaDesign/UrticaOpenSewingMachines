@@ -36,6 +36,15 @@ Symaskin fra Bernina.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
+## Navnet ved siden av 707
+
+Hva sier innholdslisten i manualen?
+
+Manualen for Bernina 717 er på 55 sider, og den deles med Bernina Minimatic 707. Noen kapitler er like for begge. Delene på symaskinen og motoren er beskrevet for hver av dem. (5582)
+
+Innholdslisten viser hva Bernina i Steckborn i Sveits ga veiledning i: knapphull, stopping, falder, applikasjoner, biser, hullsøm i fine stoffer og monogrammer. (5582)
+
+
 ## Opplysninger
 
 - **Produsert:** Årstallet er ikke bekreftet (mangler kilde)

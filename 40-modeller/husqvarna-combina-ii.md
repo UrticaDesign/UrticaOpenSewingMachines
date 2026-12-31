@@ -92,6 +92,25 @@ Husqvarna Combina II ble laget fra 1969 til 1979, i flere utgaver med numre fra 
 Kraftgiret gjør at du kan sy sakte med full kraft. Det er nyttig i tykt stoff og når du trenger god kontroll. (145)
 
 
+## Tre hefter, tre søstre
+
+Hva forandret seg fra Husqvarna 3220 til Husqvarna 3260?
+
+Husqvarna Combina II er en serie hvite symaskiner med friarm og løst sybord, laget fra 1969 til 1979. Husqvarna 3220, Husqvarna 3230 og Husqvarna 3260 hører til serien, og de tre heftene viser hva som forandret seg. (503)
+
+Eieren av Husqvarna 3220 må fortsatt hente oljekannen. Noen få dråper i hvert hull er nok, for ellers renner oljen ut på stoffet. Eieren av Husqvarna 3260 får en annen beskjed: Symaskinen skal rengjøres, men «need not be oiled», den trenger ikke olje. (143, 145)
+
+Også trykkfoten endret seg. På Husqvarna 3230 og Husqvarna 3260 klikkes den på og av i stedet for å skrus. Det høres ut som en bagatell, men den som veksler mellom glidelås, knapphull og vanlig søm, bytter fot mange ganger på en kveld. (144, 145)
+
+Husqvarna 3220 og Husqvarna 3260 har begge et kraftgir. Du skrur på en bryter, og symaskinen syr sakte med full styrke, ett sting av gangen om det trengs. Det er nyttig i dongeri, og godt for nybegynneren. (143, 145)
+
+Jersey og frotté går igjen i alle tre heftene. Stoffene strekker seg, og da ryker en vanlig rettsøm. (143, 144, 145)
+
+### Kort oppsummert
+
+Fra Husqvarna 3220 til Husqvarna 3260 forsvant smøringen, og trykkfoten kunne klikkes av. Husqvarna 3220 skal smøres, Husqvarna 3260 skal ikke. Husqvarna 3230 har også fot som klikkes av. (143, 144, 145)
+
+
 ## Opplysninger
 
 - **Produsert:** 1969–1979 (503)

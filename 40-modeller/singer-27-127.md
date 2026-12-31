@@ -78,7 +78,7 @@ Mekanismen ble konstruert av Robert Whitehill og kom i 1880-årene. Symaskinene 
 
 ## Dette er spesielt
 
-Skyttelen er formet som en liten båt og svinger fram og tilbake under stoffet. (448)
+Skyttelen er lang og formet som en patron. Den svinger fram og tilbake under stoffet. (448)
 
 Singer 127 har en knapp som løfter skyttelen ut, og feste for motor. Singer 27 har ingen av delene. (448)
 

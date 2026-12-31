@@ -77,6 +77,35 @@ Bruksanvisningen og træingen fikk beste karakter. Etter langtidsprøven på 100
 Kraften i nålen var svært ulik på de to symaskinene, 2,0 og 5,5 kp. Prøv derfor tykt stoff på den symaskinen du har. Dette er en test fra 1971 av nye symaskiner, to av hver modell. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3411)
 
 
+## Hundre timer på prøvebenken
+
+Hvor mye tålte en liten Bernina?
+
+2160 kroner kostet en ny Bernina Minimatic 707 i Norge i 1971. Forbrukerrådet testet to av dem i hundre timer, sammen med sju andre modeller. (3411)
+
+Etter langtidsprøven sydde den fortsatt svært rett, og både manualen og træingen fikk beste karakter. (3411)
+
+### Mindre pynt, mer nytte
+
+I tillegg til zigzag hadde den blindsting, slangesøm for elastisk stoff, kamzigzag og tråklesting. Det er sømmer til reparasjoner og klær mer enn til pynt. Navnet Minimatic passer godt til en liten symaskin med litt automatikk, og det ble også brukt på Bernina Minimatic 807. (3411, 5512)
+
+Et eksemplar av manualen er trykt i 1967. Symaskinen hadde altså vært i salg i flere år da nordmennene testet den. (5580)
+
+### To like symaskiner, to resultater
+
+En ting skurret i testen. Kraften i nålen var 2,0 kp på den ene symaskinen og 5,5 på den andre, enda de var nye og like. Skal du kjøpe en brukt, bør du derfor ta med et stykke tykt stoff, gjerne en dongerifald, og prøve akkurat den symaskinen. (3411)
+
+En eier på et tysk forum fant sin etter tretti år i skapet. En mekaniker rengjorde den for 80 sveitsiske franc, og så sydde den igjen. (5580)
+
+### Slik kjenner du den igjen
+
+Den har friarm, påbygd motor og automatikk for flere sømmer. Bernina 717 deler manual med den. (405, 1119)
+
+### Manualen
+
+Bernina i Steckborn i Sveits har manualen for Bernina 707 og 717 på nettsiden sin. Den er ikke lest ennå, og derfor står det ingen veiledning her. Innholdslisten viser at den har kapitler om blant annet knapphull, stopping, glidelås og monogrammer. (1119, 5582)
+
+
 ## Opplysninger
 
 - **Produsert:** Årstallet er ikke bekreftet (mangler kilde)

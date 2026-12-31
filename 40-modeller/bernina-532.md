@@ -40,9 +40,9 @@ sources:
     tittel: "Oldtimer: Bernina 530 Record"
     url: "https://blog.bernina.com/de/2015/06/oldtimer-bernina-530-record/"
     ressurstype: "blogg"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Blogginnlegg om Bernina 530 Record med farger, tilbehør og vekt. En eier oppgir datoen 13. juni 1956 for sin Bernina 532-1."
@@ -68,6 +68,27 @@ Enklere søster av 530, uten pyntesting.
 ## Dette er spesielt
 
 Den har zigzagsøm og knapphull, men ikke automatikk for pyntesting. (163)
+
+
+## Record uten pynt
+
+Hva mister du når pyntestingene er borte?
+
+En eier oppgir datoen 13. juni 1956 for sin Bernina 532-1. Da hadde Bernina Record 530 vært i salg i to år, og fabrikken i Steckborn i Sveits solgte altså en enklere utgave ved siden av. (5515)
+
+De to deler manual. Friarmen, motoren, griperen og knapphullet er de samme. Det som mangler på Bernina 532, er velgeren for pyntesting. Blindsøm må du derfor sy ved å føre zigzagspaken for hånd. (163)
+
+Mangel på automatikk er ikke bare en ulempe. Det er færre deler som kan bli stive eller slites. Syr du mest klær og reparasjoner, savner du neppe noe.
+
+Skal du likevel pynte, viser manualen en gammel løsning: du syr zigzag og vrir på bredden mens symaskinen går. (163)
+
+### Slik kjenner du den igjen
+
+Den har friarm og innebygd motor bak, men ingen skala med stingsymboler ved siden av zigzagspaken. (163)
+
+### Veiledninger
+
+Knapphull, tråd i griperen og feilsøking er likt for begge. Følg trinnene på siden om Bernina Record 530, og hopp over det som gjelder pyntesting.
 
 
 ## Opplysninger

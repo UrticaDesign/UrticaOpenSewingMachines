@@ -60,6 +60,25 @@ Den veide 8,6 kg med bord. (3410)
 Bladet syntes at tilbehøret lå oversiktlig. Dette er en test fra 1970 av nye symaskiner, to av hver modell. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (3410)
 
 
+## Den lette i butikken
+
+Hva fikk en norsk kunde for 1830 kroner i 1970?
+
+Tilbehøret ligger oversiktlig, skrev Forbrukerrapporten om Bernina 708. I 1970 testet det norske Forbrukerrådet tolv nye zigzagsymaskiner sammen med søsterorganisasjoner i Danmark og Sverige, og denne var en av dem. (3410)
+
+Den kostet 1830 kroner og veide 8,6 kg med bord. Bernina Minimatic 707, som hadde flere nyttesømmer, kostet 330 kroner mer året etter. (3410, 3411)
+
+### Fire i samme hefte
+
+Bernina i Steckborn i Sveits skrev én manual for fire symaskiner: Bernina 708, 709, 718 og 719. (5581)
+
+Heftet viser blant annet knapphull med snor, stopping, glidelåser, dobbeltnål og en egen nål for hullsøm. Det siste er en hilsen til fabrikkens fortid, for det var hullsømmen det hele begynte med. (5581)
+
+### Har du en Bernina 708?
+
+Manualen er til salgs hos nettbutikker, men er ikke lest ennå. Et bilde av symaskinen, skiltet på motoren eller manualen ville gjøre denne siden mye bedre.
+
+
 ## Opplysninger
 
 - **Produsert:** I salg som ny i 1970. Byggeårene er ikke bekreftet. (3410)

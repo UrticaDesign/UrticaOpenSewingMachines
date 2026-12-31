@@ -1,0 +1,383 @@
+{
+  "id": "viking-6000",
+  "merke": "Husqvarna",
+  "modell": "Viking 6000 Series",
+  "klasse": "2000",
+  "undermerker": [
+    "6010",
+    "6020",
+    "2000"
+  ],
+  "aar_fra": 1966,
+  "aar_til": 1972,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1966–1972, oppgitt for Husqvarna 2000",
+        "da": "1966–1972, oplyst for Husqvarna 2000",
+        "sv": "1966–1972, uppgivet för Husqvarna 2000",
+        "en": "1966–1972, as given for the Husqvarna 2000",
+        "de": "1966–1972, angegeben für die Husqvarna 2000"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og mønstersøm",
+        "da": "Ligesøm, zigzagsøm og mønstersøm",
+        "sv": "Raksöm, sicksacksöm och mönstersöm",
+        "en": "Straight, zigzag and pattern stitches",
+        "de": "Geradstich, Zickzackstich und Musterstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-modell-n12"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor",
+        "de": "Elektromotor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-modell-n12"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spoletypen er ikke bekreftet",
+        "da": "Spoletypen er ikke bekræftet",
+        "sv": "Spoltypen är inte bekräftad",
+        "en": "The bobbin type is not confirmed",
+        "de": "Der Spulentyp ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Les av merkeplaten på din symaskin.",
+        "da": "Varierer. Aflæs mærkepladen på din symaskine.",
+        "sv": "Varierar. Läs av märkplåten på din symaskin.",
+        "en": "Varies. Read the plate on your sewing machine.",
+        "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine ab."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Hvit symaskin der farger viser innstillingen for hvert mønster.",
+    "da": "Hvid symaskine, hvor farver viser indstillingen for hvert mønster.",
+    "sv": "Vit symaskin där färger visar inställningen för varje mönster.",
+    "en": "White sewing machine on which colours show the setting for each pattern.",
+    "de": "Weiße Nähmaschine, auf der Farben die Einstellung für jedes Muster zeigen."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Viking 6000 Series er navnet Husqvarna 2000 fikk i USA og Storbritannia.",
+          "da": "Viking 6000 Series er det navn, Husqvarna 2000 fik i USA og Storbritannien.",
+          "sv": "Viking 6000 Series är namnet som Husqvarna 2000 fick i USA och Storbritannien.",
+          "en": "Viking 6000 Series is the name the Husqvarna 2000 was given in the USA and the United Kingdom.",
+          "de": "Viking 6000 Series ist der Name, den die Husqvarna 2000 in den USA und in Großbritannien trug."
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ]
+      }
+    ],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Tre knapper i samme farge",
+      "da": "Tre knapper i samme farve",
+      "sv": "Tre knappar i samma färg",
+      "en": "Three knobs, one colour",
+      "de": "Drei Knöpfe in derselben Farbe"
+    },
+    "sporsmal": {
+      "no": "Hvordan stiller du inn et mønster uten å huske et eneste tall?",
+      "da": "Hvordan indstiller du et mønster uden at huske et eneste tal?",
+      "sv": "Hur ställer du in ett mönster utan att komma ihåg en enda siffra?",
+      "en": "How do you set a pattern without remembering a single number?",
+      "de": "Wie stellt man ein Muster ein, ohne sich eine Zahl zu merken?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Viking 6000 Series er navnet Husqvarna 2000 fikk i USA og Storbritannia. Bruksanvisningen sier det rett ut, og bildene viser Husqvarna 2000. Den hvite Husqvarna 2000 med numre fra 6010 til 6020 oppgis til 1966–1972.",
+          "da": "Viking 6000 Series er det navn, Husqvarna 2000 fik i USA og Storbritannien. Brugsanvisningen siger det lige ud, og billederne viser Husqvarna 2000. Den hvide Husqvarna 2000 med numre fra 6010 til 6020 angives til 1966–1972.",
+          "sv": "Viking 6000 Series är namnet Husqvarna 2000 fick i USA och Storbritannien. Bruksanvisningen säger det rakt ut, och bilderna visar Husqvarna 2000. Den vita Husqvarna 2000 med nummer från 6010 till 6020 uppges till 1966–1972.",
+          "en": "Viking 6000 Series is the name the Husqvarna 2000 was given in the USA and the United Kingdom. The instructions say so plainly, and the pictures show the Husqvarna 2000. The white Husqvarna 2000 with numbers from 6010 to 6020 is dated to 1966–1972.",
+          "de": "Viking 6000 Series hieß die Husqvarna 2000 in den USA und in Großbritannien. Die Anleitung sagt es offen, und die Bilder zeigen die Husqvarna 2000. Die weiße Husqvarna 2000 mit den Nummern 6010 bis 6020 wird auf 1966–1972 datiert."
+        },
+        "kilder": [
+          "husqvarna-modell-n12",
+          "heltborg-husqvarna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Navnet kan forvirre, for en eldre og annen symaskin het også 2000. I Montana i USA ble den i 1963 solgt som «2000 Viking». Den er omtalt under [[maskin-husqvarna-2000|Husqvarna 2000 Colormatic]].",
+          "da": "Navnet kan forvirre, for en ældre og anden symaskine hed også 2000. I Montana i USA blev den i 1963 solgt som »2000 Viking«. Den er omtalt under [[maskin-husqvarna-2000|Husqvarna 2000 Colormatic]].",
+          "sv": "Namnet kan förvirra, för en äldre och annan symaskin hette också 2000. I Montana i USA såldes den 1963 som ”2000 Viking”. Den beskrivs under [[maskin-husqvarna-2000|Husqvarna 2000 Colormatic]].",
+          "en": "The name can be confusing, as an older and different sewing machine was also called 2000. In Montana in the USA it was sold in 1963 as the “2000 Viking”. It is described under [[maskin-husqvarna-2000|Husqvarna 2000 Colormatic]].",
+          "de": "Der Name kann verwirren, denn auch eine ältere, andere Nähmaschine hieß 2000. In Montana in den USA wurde sie 1963 als „2000 Viking“ verkauft. Sie wird unter [[maskin-husqvarna-2000|Husqvarna 2000 Colormatic]] beschrieben."
+        },
+        "kilder": [
+          "husqvarna-modell-n11",
+          "heltborg-husqvarna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Fargene gjør jobben. Vil du sy et gult mønster, stiller du stingvelgeren, stinglengden og stingbredden på gult.",
+          "da": "Farverne gør arbejdet. Vil du sy et gult mønster, stiller du stingvælgeren, stinglængden og stingbredden på gult.",
+          "sv": "Färgerna gör jobbet. Vill du sy ett gult mönster ställer du stygnväljaren, stygnlängden och stygnbredden på gult.",
+          "en": "The colours do the work. To sew a yellow pattern, you set the stitch selector, the stitch length and the stitch width to yellow.",
+          "de": "Die Farben erledigen die Arbeit. Für ein gelbes Muster stellst du Stichwähler, Stichlänge und Stichbreite auf Gelb."
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Like mye plass får stoffene som trengte nye sømmer. Jersey strekker seg, og en vanlig rettsøm ryker. Viking 6000 har derfor en elastisk rettsøm som følger med når stoffet strekkes, og en overlocksøm som syr og kaster over kanten samtidig.",
+          "da": "Lige så meget plads får de stoffer, der krævede nye sømme. Jersey strækker sig, og en almindelig ligesøm springer. Viking 6000 har derfor en elastisk ligesøm, der følger med, når stoffet strækkes, og en overlocksøm, der syr og kaster over kanten på samme tid.",
+          "sv": "Lika mycket plats får tygerna som behövde nya sömmar. Jersey töjer sig, och en vanlig raksöm brister. Viking 6000 har därför en elastisk raksöm som följer med när tyget töjs, och en overlocksöm som syr och kastar över kanten samtidigt.",
+          "en": "Just as much space goes to the fabrics that needed new stitches. Jersey stretches, and an ordinary straight stitch snaps. The Viking 6000 therefore has a stretch straight stitch that gives with the fabric, and an overlock stitch that sews and finishes the edge at the same time.",
+          "de": "Ebenso viel Platz bekommen die Stoffe, die neue Stiche brauchten. Jersey dehnt sich, und ein gewöhnlicher Geradstich reißt. Die Viking 6000 hat deshalb einen elastischen Geradstich, der mitgeht, und einen Overlockstich, der die Kante beim Nähen gleich versäubert."
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Reparasjonen er heller ikke glemt. Folk er uforsiktige og brenner hull i duken, står det i heftet, og sømmen Quick mend gjør hullet nesten usynlig etter vask. Rådet er det samme som i det norske heftet til [[maskin-husqvarna-21e|Husqvarna 21 E]].",
+          "da": "Reparationen er heller ikke glemt. Folk er uforsigtige og brænder hul i dugen, står der i hæftet, og sømmen Quick mend gør hullet næsten usynligt efter vask. Rådet er det samme som i det norske hæfte til [[maskin-husqvarna-21e|Husqvarna 21 E]].",
+          "sv": "Lagningen är inte heller glömd. Folk är oförsiktiga och bränner hål i duken, står det i häftet, och sömmen Quick mend gör hålet nästan osynligt efter tvätt. Rådet är detsamma som i det norska häftet till [[maskin-husqvarna-21e|Husqvarna 21 E]].",
+          "en": "Mending is not forgotten either. People are careless and burn holes in the tablecloth, says the booklet, and the Quick mend stitch makes the hole almost invisible after washing. The advice is the same as in the Norwegian booklet for the [[maskin-husqvarna-21e|Husqvarna 21 E]].",
+          "de": "Auch das Ausbessern ist nicht vergessen. Leute seien unvorsichtig und brennten Löcher ins Tischtuch, heißt es im Heft, und der Stich Quick mend mache das Loch nach dem Waschen fast unsichtbar. Der Rat ist derselbe wie im norwegischen Heft zur [[maskin-husqvarna-21e|Husqvarna 21 E]]."
+        },
+        "kilder": [
+          "husqvarna-modell-n12",
+          "husqvarna-21e-manual-no"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bytt til mønsterfoten.",
+          "da": "Skift til mønsterfoden.",
+          "sv": "Byt till mönsterfoten.",
+          "en": "Change to the pattern foot.",
+          "de": "Setze den Musterfuß ein."
+        },
+        "mellomtittel": {
+          "no": "Sy et mønster",
+          "da": "Sy et mønster",
+          "sv": "Sy ett mönster",
+          "en": "Sew a pattern",
+          "de": "Ein Muster nähen"
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Drei håndhjulet mot deg til nålen står øverst.",
+          "da": "Drej håndhjulet mod dig, til nålen står øverst.",
+          "sv": "Vrid handhjulet mot dig tills nålen står i översta läget.",
+          "en": "Turn the handwheel towards you until the needle is at its highest point.",
+          "de": "Drehe das Handrad zu dir, bis die Nadel ganz oben steht."
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Se at riktig sett med mønsterskiver sitter bak på symaskinen.",
+          "da": "Se efter, at det rigtige sæt mønsterskiver sidder bag på symaskinen.",
+          "sv": "Se till att rätt sats mönsterskivor sitter bak på symaskinen.",
+          "en": "Check that the right set of pattern discs is fitted at the back of the sewing machine.",
+          "de": "Prüfe, ob hinten der richtige Satz Musterscheiben eingesetzt ist."
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Still alle tre knappene på fargen til mønsteret.",
+          "da": "Stil alle tre knapper på mønstrets farve.",
+          "sv": "Ställ alla tre knapparna på mönstrets färg.",
+          "en": "Set all three knobs to the colour of the pattern.",
+          "de": "Stelle alle drei Knöpfe auf die Farbe des Musters."
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Løsne overtråden litt til de røde og grønne mønstrene.",
+          "da": "Løsn overtråden lidt til de røde og grønne mønstre.",
+          "sv": "Lossa övertråden lite för de röda och gröna mönstren.",
+          "en": "Loosen the upper thread slightly for the red and green patterns.",
+          "de": "Lockere bei roten und grünen Mustern den Oberfaden etwas."
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Begynn et lite stykke inn fra kanten.",
+          "da": "Begynd et lille stykke inde fra kanten.",
+          "sv": "Börja en liten bit in från kanten.",
+          "en": "Start a little way in from the edge.",
+          "de": "Beginne ein kleines Stück von der Kante entfernt."
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Smør de merkede hullene hver uke når symaskinen er mye i bruk. Noen få dråper i hvert er nok.",
+          "da": "Smør de mærkede huller hver uge, når symaskinen er meget i brug. Et par dråber i hvert er nok.",
+          "sv": "Smörj de märkta hålen varje vecka när symaskinen används mycket. Några droppar i varje räcker.",
+          "en": "Oil the marked holes weekly when the sewing machine is used a lot. A few drops in each is enough.",
+          "de": "Öle die markierten Löcher bei häufigem Gebrauch jede Woche. Wenige Tropfen je Loch genügen."
+        },
+        "mellomtittel": {
+          "no": "Stell",
+          "da": "Pleje",
+          "sv": "Skötsel",
+          "en": "Care",
+          "de": "Pflege"
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Ta av stingplaten av og til, og børst transportøren ren.",
+          "da": "Tag stingpladen af af og til, og børst transportøren ren.",
+          "sv": "Ta av stygnplåten ibland och borsta mataren ren.",
+          "en": "Take off the needle plate from time to time and brush the feed dogs clean.",
+          "de": "Nimm ab und zu die Stichplatte ab und bürste den Transporteur sauber."
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Rengjør spolehus og skyttel når du skifter tråd eller stoff.",
+          "da": "Rengør spolekapsel og skytte, når du skifter tråd eller stof.",
+          "sv": "Rengör spolkapsel och skyttel när du byter tråd eller tyg.",
+          "en": "Clean the bobbin case and shuttle when you change thread or fabric.",
+          "de": "Reinige Spulenkapsel und Schiffchen, wenn du Faden oder Stoff wechselst."
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Viking 6000 er Husqvarna 2000 med et annet navn. Mønstrene velges med farger, og den har sømmer for stoff som strekker seg.",
+          "da": "Viking 6000 er Husqvarna 2000 med et andet navn. Mønstrene vælges med farver, og den har sømme til stof, der strækker sig.",
+          "sv": "Viking 6000 är Husqvarna 2000 med ett annat namn. Mönstren väljs med färger, och den har sömmar för tyg som töjer sig.",
+          "en": "The Viking 6000 is the Husqvarna 2000 under another name. Patterns are chosen by colour, and it has stitches for fabrics that stretch.",
+          "de": "Die Viking 6000 ist die Husqvarna 2000 unter anderem Namen. Muster wählt man nach Farben, und sie hat Stiche für dehnbare Stoffe."
+        },
+        "mellomtittel": {
+          "no": "Kort oppsummert",
+          "da": "Kort opsummeret",
+          "sv": "Kort sammanfattat",
+          "en": "In short",
+          "de": "Kurz zusammengefasst"
+        },
+        "kilder": [
+          "husqvarna-modell-n12"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "for",
+        "til": "maskin-husqvarna-2000",
+        "tekst": {
+          "no": "Hvor kom fargene fra?",
+          "da": "Hvor kom farverne fra?",
+          "sv": "Var kom färgerna ifrån?",
+          "en": "Where did the colours come from?",
+          "de": "Woher kamen die Farben?"
+        }
+      }
+    ]
+  }
+}

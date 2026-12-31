@@ -81,6 +81,35 @@ Husqvarna klasse 10, også kalt VS, ble laget helt fra 1914 til 1960. (503)
 Skyttelen svinger fram og tilbake med en lang spole inni. Tråden må ligge riktig i skyttelen for at symaskinen skal sy. (141)
 
 
+## Lær føttene å gå først
+
+Hvordan lærte du å bruke en symaskin med tråkke?
+
+Heftet til Husqvarna 10 VS ber deg vente med å sy. Først skal du koble fra det øverste hjulet, sette føttene på tråkken og holde den i jevn gang til du kan stoppe når du vil. «Do not attempt to do any sewing until you have obtained full command of the treadling motion», står det i den engelske utgaven: Ikke prøv å sy før du har full kontroll over føttene. (141)
+
+Neste øvelse er et stykke tøy uten tråd i nålen. Du skal kjenne hvordan stoffet flytter seg, og lære å svinge det til høyre og venstre. Først da er det tid for tråd. (141)
+
+Symaskinen var i salg lenge. Husqvarna klasse 10 oppgis fra 1914 til 1960. Da den gikk ut, hadde firmaet solgt Husqvarna Zig-Zag til hjemmene i tretten år. (503)
+
+Under stingplaten sitter en eldre teknikk. Undertråden ligger på en lang, smal spole i en skyttel som svinger fram og tilbake. Nålen er derimot lett å få tak i: Heftet oppgir type 705, i tykkelse 6 til 13 etter datidens nummer. (141)
+
+### Slik bruker du den
+
+1. Løft trykkfoten og koble fra det øverste hjulet når du øver på å tråkke eller spoler tråd. (141)
+
+1. Sett inn nålen med den flate siden mot bunnen av sporet i nålestangen, og skyv den helt opp. (141)
+
+1. La aldri symaskinen gå med trykkfoten nede uten stoff under. (141)
+
+1. Smør stedene pilene viser, og husk lagrene på stativet. Hold oljen unna drivreimen. (141)
+
+Er oljen størknet, foreslår heftet parafin eller bensin. Ikke bruk bensin. Den er svært brannfarlig. (141)
+
+### Kort oppsummert
+
+Husqvarna 10 VS er en svart symaskin med lang, smal spole. Den syr bare rett og ble laget i omtrent 46 år. Bruksanvisningen lærer deg å tråkke før den lærer deg å sy. (141, 503)
+
+
 ## Opplysninger
 
 - **Produsert:** 1914–1960 (503)

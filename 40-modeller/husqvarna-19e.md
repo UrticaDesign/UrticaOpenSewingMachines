@@ -107,6 +107,39 @@ Friarmen er praktisk til stopping. Du trekker strømpen over armen, så hullet l
 Navnetrekk og monogrammer kan sys med zigzagsøm. (114)
 
 
+## Glede uten mønstre
+
+Hva kunne du lage med en symaskin uten mønstre?
+
+Husqvarna 19 E er en grønn symaskin med friarm som syr rett og zigzag. Den ble laget fra 1962 til 1966, samtidig med Husqvarna 21 A og Husqvarna 21 E, som hadde mønstre i tillegg. Kundene kunne altså velge bort mønstrene. (503, 114)
+
+Heftet vil vise at du kan pynte likevel. Vil du ha bokstaver på håndklærne, tegner du dem, legger en bomullstråd langs streken og syr zigzag over. Det går raskt og blir svært slitesterkt, står det. (114)
+
+Heftet foreslår også applikasjon, der du syr figurer av ett stoff på et annet. Det ser ut til å være funnet opp nettopp for zigzag, skriver Husqvarna, og nevner blomster, dyr og bokstaver til barneklær, puter og sengetepper. (114)
+
+Symaskinen ble solgt langt fra Huskvarna i Sverige. Et bevart hefte er stemplet av en butikk i Mentone i Australia. (114)
+
+### Bokstaver på et håndkle
+
+1. Tegn omrisset på stoffet. (114)
+
+1. Legg en tykk bomullstråd langs streken. (114)
+
+1. Sett stinglengden og bredden på omtrent 2 mm. (114)
+
+1. Sy zigzag over tråden. (114)
+
+### Stell
+
+1. Gi hvert merkede hull en dråpe olje i uken når symaskinen er jevnlig i bruk. (114)
+
+1. Smør aldri skyttelen. (114)
+
+### Kort oppsummert
+
+Husqvarna 19 E har ingen mønstervelger. Bokstaver, broderi og applikasjon kunne du likevel lage, med zigzag og litt mer arbeid med hendene. (114)
+
+
 ## Opplysninger
 
 - **Produsert:** 1962–1966 (503)

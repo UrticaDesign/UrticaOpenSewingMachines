@@ -28,9 +28,9 @@ sources:
     tittel: "Bernina sewing machines"
     url: "https://sewalot.com/bernina_sewing_machines.htm"
     ressurstype: "nettside"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "En britisk samler går gjennom Bernina-modellene. Minimatic 807 er oppgitt fra 1970. I 1960 var 610, 640, 642 og 644 i salg. Han forklarer også hvordan serienummeret kan vise året."
@@ -47,6 +47,21 @@ Symaskin fra Bernina med flat plate.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Fortsatt bare rett fram
+
+Hvem ville ha en symaskin uten zigzag i 1960?
+
+I 1960 hadde Bernina i Steckborn i Sveits solgt zigzagsymaskiner i over tjue år. Likevel sto det en ren rettsømsymaskin i rekken: Bernina 644, med flat plate. (5512)
+
+Den var den tredje av de flate. Øverst sto Bernina Favorit 640, så kom Bernina 642 med zigzag, og til slutt Bernina 644. (5512)
+
+En symaskin uten zigzag har færre bevegelige deler, og den holder nålen helt i ro. Kanskje ble den kjøpt av folk som sydde lange, rette sømmer dagen lang. Omkring 1973 gjorde Bernina det samme igjen, med Bernina 809 og Bernina 819.
+
+### Har du en Bernina 644?
+
+Ingen manual er funnet. De flate søstrene bruker nål av system 130, men sjekk nålen som sitter i, før du kjøper nye.
+
 
 ## Opplysninger
 

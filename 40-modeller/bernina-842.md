@@ -29,9 +29,9 @@ sources:
     tittel: "Bernina 840, 841 og 842, bruksanvisning"
     url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-840-841-842-Manual.pdf"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisning for Bernina 840, 841 og 842 med flat plate, kneløft og nål av system 130. 840 har tjue pyntesting og mønstervindu."
@@ -48,6 +48,17 @@ Symaskin fra Bernina med flat plate.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## To stødige hender
+
+Hvor langt kommer du med zigzag alene?
+
+Bernina 842 er den nøkterne av de tre flate symaskinene i samme manual. Den syr rettsøm og zigzag, og ikke mer. (1121)
+
+Med zigzag kommer du langt. Heftet fra Steckborn i Sveits viser hvordan du kaster over kanter, syr knapphull, fester applikasjoner og broderer monogrammer. Det meste av dette trenger bare en nål som svinger, og to stødige hender. (1121)
+
+Den etterfulgte trolig Bernina 742, som også var flat og uten pyntesting. De to andre i heftet er Bernina 840 og Bernina 841.
+
 
 ## Opplysninger
 
