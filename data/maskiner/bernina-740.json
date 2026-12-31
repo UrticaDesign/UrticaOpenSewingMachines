@@ -1,0 +1,517 @@
+{
+  "id": "bernina-740",
+  "merke": "Bernina",
+  "modell": "Favorit 740",
+  "klasse": "740",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "ekstern_motor"
+  ],
+  "betjening": [
+    "knespak",
+    "fotpedal"
+  ],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "130 (15x1)",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-740-741-742"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "130, også kalt 15x1",
+        "da": "130, også kaldt 15x1",
+        "sv": "130, kallas också 15x1",
+        "en": "130, also called 15x1",
+        "de": "130, auch 15x1 genannt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-740-741-742"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-740-741-742"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm, tjue pyntesting og knapphull",
+        "da": "Ligesøm, zigzagsøm, tyve pyntesting og knaphul",
+        "sv": "Raksöm, sicksacksöm, tjugo dekorstygn och knapphål",
+        "en": "Straight stitch, zigzag, twenty decorative stitches and buttonholes",
+        "de": "Geradstich, Zickzack, zwanzig Zierstiche und Knopflöcher"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-740-741-742"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Liggende motor bak med kilerem",
+        "da": "Liggende motor bagtil med kilerem",
+        "sv": "Liggande motor baktill med kilrem",
+        "en": "Horizontal motor at the back with a V-belt",
+        "de": "Liegender Motor hinten mit Keilriemen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-740-741-742"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fot eller kne",
+        "da": "Fod eller knæ",
+        "sv": "Fot eller knä",
+        "en": "Foot or knee",
+        "de": "Fuß oder Knie"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-740-741-742"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterende griper",
+        "da": "Roterende griber",
+        "sv": "Roterande gripare",
+        "en": "Rotary hook",
+        "de": "Umlaufender Greifer"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "ashley-bernina-740"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Vinduet som viser mønsteret",
+      "da": "Vinduet, der viser mønstret",
+      "sv": "Fönstret som visar mönstret",
+      "en": "The window that shows the pattern",
+      "de": "Das Fenster, das das Muster zeigt"
+    },
+    "sporsmal": {
+      "no": "Hvordan får du det siste bladet i en bord til å bli helt?",
+      "da": "Hvordan får du det sidste blad i en bort til at blive helt?",
+      "sv": "Hur får du det sista bladet i en bård att bli helt?",
+      "en": "How do you make sure the last leaf in a border is a whole one?",
+      "de": "Wie wird das letzte Blatt einer Bordüre ein ganzes?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Syr du en bord av små blader, vil du gjerne at det siste bladet skal bli helt. Bernina Favorit 740 fra Steckborn i Sveits har et lite vindu foran på armen, og der ser du symbolet for pyntestinget gli forbi. Når spissen passerer merket, begynner et nytt mønster. Er halve symbolet forbi, er du midt i det.",
+          "da": "Syr du en bort af små blade, vil du gerne have, at det sidste blad bliver helt. Bernina Favorit 740 fra Steckborn i Schweiz har et lille vindue foran på armen, og der ser du symbolet for pyntestinget glide forbi. Når spidsen passerer mærket, begynder et nyt mønster. Er halvdelen af symbolet forbi, er du midt i det.",
+          "sv": "Syr du en bård av små blad vill du gärna att det sista bladet ska bli helt. Bernina Favorit 740 från Steckborn i Schweiz har ett litet fönster framtill på armen, och där ser du symbolen för dekorstygnet glida förbi. När spetsen passerar märket börjar ett nytt mönster. Har halva symbolen passerat är du mitt i det.",
+          "en": "If you are sewing a border of small leaves, you want the last leaf to be a whole one. The Bernina Favorit 740 from Steckborn in Switzerland has a small window at the front of the arm, where you see the symbol for the decorative stitch glide past. When its tip passes the mark, a new pattern begins. When half the symbol has passed, you are halfway through.",
+          "de": "Nähst du eine Bordüre aus kleinen Blättern, soll das letzte Blatt gern ganz werden. Die Bernina Favorit 740 aus Steckborn in der Schweiz hat vorn am Arm ein kleines Fenster, in dem du das Symbol des Zierstichs vorbeigleiten siehst. Wenn die Spitze die Markierung passiert, beginnt ein neues Muster. Ist das halbe Symbol vorbei, bist du mitten darin."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Manualen kaller vinduet en nyhet, og den tenker særlig på den som vil sy bare ett enkelt blad på et bestemt sted.",
+          "da": "Manualen kalder vinduet en nyhed, og den tænker især på den, der vil sy blot et enkelt blad på et bestemt sted.",
+          "sv": "Manualen kallar fönstret en nyhet, och den tänker särskilt på den som vill sy bara ett enda blad på en bestämd plats.",
+          "en": "The manual calls the window a novelty, and has in mind especially anyone who wants to sew just a single leaf in a particular place.",
+          "de": "Die Anleitung nennt das Fenster eine Neuheit und denkt dabei besonders an alle, die nur ein einzelnes Blatt an einer bestimmten Stelle nähen wollen."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Mens [[maskin-bernina-record-730|Bernina Record 730]] kunne bæres bort, var Bernina Favorit 740 tenkt for et bord. Motoren ligger bak og driver symaskinen med en kilerem, og farten styres med fot eller kne.",
+          "da": "Mens [[maskin-bernina-record-730|Bernina Record 730]] kunne bæres væk, var Bernina Favorit 740 tænkt til et bord. Motoren ligger bagtil og driver symaskinen med en kilerem, og farten styres med fod eller knæ.",
+          "sv": "Medan [[maskin-bernina-record-730|Bernina Record 730]] kunde bäras bort var Bernina Favorit 740 tänkt för ett bord. Motorn ligger baktill och driver symaskinen med en kilrem, och farten styrs med fot eller knä.",
+          "en": "While the [[maskin-bernina-record-730|Bernina Record 730]] could be carried away, the Bernina Favorit 740 was meant for a table. The motor lies at the back and drives the sewing machine with a V-belt, and the speed is controlled by foot or knee.",
+          "de": "Während die [[maskin-bernina-record-730|Bernina Record 730]] weggetragen werden konnte, war die Bernina Favorit 740 für einen Tisch gedacht. Der Motor liegt hinten und treibt die Nähmaschine mit einem Keilriemen an, und das Tempo wird mit Fuß oder Knie gesteuert."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "mellomtittel": {
+          "no": "Bygd for å stå",
+          "da": "Bygget til at stå",
+          "sv": "Byggd för att stå",
+          "en": "Built to stay put",
+          "de": "Gebaut zum Stehenbleiben"
+        }
+      },
+      {
+        "tekst": {
+          "no": "En amerikansk blogger som har begge, skriver at den er tyngre enn Bernina Record 730, og at den kan sy opptil omtrent 1250 sting i minuttet. Griperen går rundt i stedet for å svinge.",
+          "da": "En amerikansk blogger, der har begge, skriver, at den er tungere end Bernina Record 730, og at den kan sy op til cirka 1250 sting i minuttet. Griberen går rundt i stedet for at svinge.",
+          "sv": "En amerikansk bloggare som har båda skriver att den är tyngre än Bernina Record 730 och att den kan sy upp till ungefär 1250 stygn i minuten. Griparen går runt i stället för att svänga.",
+          "en": "An American blogger who owns both writes that it is heavier than the Bernina Record 730 and can sew up to about 1,250 stitches a minute. The hook rotates instead of swinging.",
+          "de": "Ein amerikanischer Blog, dessen Verfasserin oder Verfasser beide besitzt, schreibt, dass sie schwerer ist als die Bernina Record 730 und bis zu etwa 1250 Stiche in der Minute nähen kann. Der Greifer läuft um, statt zu schwingen."
+        },
+        "kilder": [
+          "ashley-bernina-740"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den fremste av de tre har tjue pyntesting. [[maskin-bernina-741|Bernina 741]] har fire, og [[maskin-bernina-742|Bernina 742]] har ingen. Den som kjøpte Bernina Favorit 740, fikk også flest trykkføtter med i esken.",
+          "da": "Den fornemste af de tre har tyve pyntesting. [[maskin-bernina-741|Bernina 741]] har fire, og [[maskin-bernina-742|Bernina 742]] har ingen. Den, der købte Bernina Favorit 740, fik også flest trykfødder med i æsken.",
+          "sv": "Den främsta av de tre har tjugo dekorstygn. [[maskin-bernina-741|Bernina 741]] har fyra och [[maskin-bernina-742|Bernina 742]] har inga. Den som köpte Bernina Favorit 740 fick också flest pressarfötter med i asken.",
+          "en": "The top model of the three has twenty decorative stitches. The [[maskin-bernina-741|Bernina 741]] has four, and the [[maskin-bernina-742|Bernina 742]] has none. Those who bought the Bernina Favorit 740 also got the most presser feet in the box.",
+          "de": "Das Spitzenmodell der drei hat zwanzig Zierstiche. Die [[maskin-bernina-741|Bernina 741]] hat vier, die [[maskin-bernina-742|Bernina 742]] hat keinen. Wer die Bernina Favorit 740 kaufte, bekam auch die meisten Nähfüße dazu."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "mellomtittel": {
+          "no": "Tjue, fire eller ingen",
+          "da": "Tyve, fire eller ingen",
+          "sv": "Tjugo, fyra eller inga",
+          "en": "Twenty, four or none",
+          "de": "Zwanzig, vier oder keiner"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Den har flat plate, spor for tråden på toppen og to små vinduer foran: ett for trådspenningen og ett for pyntestinget.",
+          "da": "Den har flad plade, spor til tråden på toppen og to små vinduer foran: et til trådspændingen og et til pyntestinget.",
+          "sv": "Den har plan platta, spår för tråden på ovansidan och två små fönster framtill: ett för trådspänningen och ett för dekorstygnet.",
+          "en": "It has a flat bed, a slot for the thread along the top and two small windows at the front: one for the thread tension and one for the decorative stitch.",
+          "de": "Sie hat ein Flachbett, oben einen Schlitz für den Faden und vorn zwei kleine Fenster: eines für die Fadenspannung und eines für den Zierstich."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Sett nålen øverst. Den skal være av system 130, med den lange rillen mot deg.",
+          "da": "Sæt nålen øverst. Den skal være af system 130, med den lange rille mod dig.",
+          "sv": "Ställ nålen överst. Den ska vara av system 130, med den långa rännan mot dig.",
+          "en": "Raise the needle to the top. It should be system 130, with the long groove facing you.",
+          "de": "Stelle die Nadel ganz nach oben. Sie muss System 130 sein, mit der langen Rille zu dir."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "mellomtittel": {
+          "no": "Træ overtråden",
+          "da": "Tråd overtråden",
+          "sv": "Trä övertråden",
+          "en": "Thread the upper thread",
+          "de": "Oberfaden einfädeln"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett snellen bak, og legg tråden i sporet over armen.",
+          "da": "Sæt trådrullen bagtil, og læg tråden i sporet over armen.",
+          "sv": "Sätt trådrullen baktill och lägg tråden i spåret över armen.",
+          "en": "Put the spool at the back and lay the thread in the slot across the arm.",
+          "de": "Setze die Garnrolle hinten auf und lege den Faden in den Schlitz über dem Arm."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Før tråden ned gjennom spenningen, opp til trådgiveren og ned til nålen.",
+          "da": "Før tråden ned gennem spændingen, op til trådgiveren og ned til nålen.",
+          "sv": "För tråden ner genom spänningen, upp till trådgivaren och ner till nålen.",
+          "en": "Take the thread down through the tension, up to the take-up lever and down to the needle.",
+          "de": "Führe den Faden hinunter durch die Spannung, hinauf zum Fadenhebel und hinunter zur Nadel."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Træ nålen forfra og bakover.",
+          "da": "Tråd nålen forfra og bagud.",
+          "sv": "Trä nålen framifrån och bakåt.",
+          "en": "Thread the needle from front to back.",
+          "de": "Fädle die Nadel von vorn nach hinten ein."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Still spenningen så strekene i vinduet står rett overfor hverandre. Da er den riktig for vanlig søm.",
+          "da": "Indstil spændingen, så stregerne i vinduet står lige over for hinanden. Så er den rigtig til almindelig søm.",
+          "sv": "Ställ in spänningen så att strecken i fönstret står mitt emot varandra. Då är den rätt för vanlig söm.",
+          "en": "Set the tension so that the lines in the window are exactly opposite each other. It is then right for ordinary sewing.",
+          "de": "Stelle die Spannung so ein, dass die Striche im Fenster einander genau gegenüberstehen. Dann ist sie richtig für normale Nähte."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Tråd er tvunnet mot høyre eller mot venstre, og manualen har en enkel prøve.",
+          "da": "Tråd er snoet mod højre eller mod venstre, og manualen har en enkel prøve.",
+          "sv": "Tråd är tvinnad åt höger eller åt vänster, och manualen har ett enkelt prov.",
+          "en": "Thread is twisted to the right or to the left, and the manual has a simple test.",
+          "de": "Faden ist nach rechts oder nach links gedreht, und die Anleitung hat eine einfache Probe."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "mellomtittel": {
+          "no": "Prøv om tråden tvinner seg riktig",
+          "da": "Prøv, om tråden er snoet rigtigt",
+          "sv": "Prova om tråden är rätt tvinnad",
+          "en": "Test which way the thread is twisted",
+          "de": "Prüfe, wie der Faden gedreht ist"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Hold et stykke tråd mellom hendene.",
+          "da": "Hold et stykke tråd mellem hænderne.",
+          "sv": "Håll en bit tråd mellan händerna.",
+          "en": "Hold a piece of thread between your hands.",
+          "de": "Halte ein Stück Faden zwischen den Händen."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Rull den med tommelen mot deg.",
+          "da": "Rul den med tommelfingeren mod dig.",
+          "sv": "Rulla den med tummen mot dig.",
+          "en": "Roll it with your thumb towards you.",
+          "de": "Rolle es mit dem Daumen zu dir."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Strammer tvinningen seg, er tråden venstretvunnet. Løsner den, er den høyretvunnet.",
+          "da": "Strammes snoningen, er tråden venstresnoet. Løsnes den, er den højresnoet.",
+          "sv": "Stramar tvinningen åt är tråden vänstertvinnad. Lossnar den är den högertvinnad.",
+          "en": "If the twist tightens, the thread has a left twist. If it loosens, it has a right twist.",
+          "de": "Wird die Drehung fester, ist der Faden linksgedreht. Löst sie sich, ist er rechtsgedreht."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Bruk venstretvunnet tråd som overtråd når du stopper.",
+          "da": "Brug venstresnoet tråd som overtråd, når du stopper.",
+          "sv": "Använd vänstertvinnad tråd som övertråd när du stoppar.",
+          "en": "Use thread with a left twist as the upper thread when you darn.",
+          "de": "Nimm linksgedrehten Faden als Oberfaden, wenn du stopfst."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Kjenn på remmen først. Er kileremmen for stram, går symaskinen saktere. Motoren har dessuten kullbørster som slites, og blir de for korte, kan de ødelegge motoren. La en fagperson kontrollere dem. Lagrene i motoren smører seg selv, så der skal du ikke ha olje.",
+          "da": "Mærk først på remmen. Er kileremmen for stram, går symaskinen langsommere. Motoren har desuden kulbørster, der slides, og bliver de for korte, kan de ødelægge motoren. Lad en fagperson kontrollere dem. Lejerne i motoren smører sig selv, så der skal du ikke komme olie.",
+          "sv": "Känn på remmen först. Är kilremmen för stram går symaskinen långsammare. Motorn har dessutom kolborstar som slits, och blir de för korta kan de förstöra motorn. Låt en fackperson kontrollera dem. Lagren i motorn är självsmörjande, så där ska du inte ha olja.",
+          "en": "Feel the belt first. If the V-belt is too tight, the sewing machine runs more slowly. The motor also has carbon brushes that wear down, and if they become too short they can ruin the motor. Have a professional check them. The motor bearings lubricate themselves, so do not put oil there.",
+          "de": "Fühle zuerst den Riemen. Ist der Keilriemen zu straff, läuft die Nähmaschine langsamer. Der Motor hat außerdem Kohlebürsten, die sich abnutzen, und werden sie zu kurz, können sie den Motor zerstören. Lass sie von einer Fachperson prüfen. Die Lager im Motor schmieren sich selbst, dort gehört also kein Öl hin."
+        },
+        "kilder": [
+          "bernina-manual-740-741-742"
+        ],
+        "mellomtittel": {
+          "no": "Når den går tregt",
+          "da": "Når den går trægt",
+          "sv": "När den går trögt",
+          "en": "When it runs slowly",
+          "de": "Wenn sie träge läuft"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Tannhjulene inne i den er av nylon og kan sprekke med årene. Skifting er arbeid for et verksted.",
+          "da": "Tandhjulene inde i den er af nylon og kan revne med årene. Udskiftning er arbejde for et værksted.",
+          "sv": "Kugghjulen inuti den är av nylon och kan spricka med åren. Byte är arbete för en verkstad.",
+          "en": "The gears inside it are made of nylon and can crack over the years. Replacing them is work for a repair shop.",
+          "de": "Die Zahnräder im Inneren sind aus Nylon und können mit den Jahren reißen. Der Austausch ist Arbeit für eine Werkstatt."
+        },
+        "kilder": [
+          "ashley-bernina-740"
+        ],
+        "mellomtittel": {
+          "no": "Når pyntestingene blir feil",
+          "da": "Når pyntestingene bliver forkerte",
+          "sv": "När dekorstygnen blir fel",
+          "en": "When the decorative stitches go wrong",
+          "de": "Wenn die Zierstiche nicht stimmen"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-record-730",
+        "tekst": {
+          "no": "Slektningen med friarm og tjue pyntesting.",
+          "da": "Slægtningen med friarm og tyve pyntesting.",
+          "sv": "Släktingen med friarm och tjugo dekorstygn.",
+          "en": "The relative with a free arm and twenty decorative stitches.",
+          "de": "Die Verwandte mit Freiarm und zwanzig Zierstichen."
+        }
+      },
+      {
+        "slag": "for",
+        "til": "maskin-bernina-540",
+        "tekst": {
+          "no": "Favoriten som kunne settes i et tråkkebord.",
+          "da": "Favoritten, der kunne sættes i et trædebord.",
+          "sv": "Favoriten som kunde sättas i ett trampbord.",
+          "en": "The Favorit that could be fitted into a treadle table.",
+          "de": "Die Favorit, die in ein Tretgestell passte."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

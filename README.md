@@ -86,6 +86,10 @@ Referansen til hver kilde vises i APA 7-stil og lages av dataene når siden bygg
 - Passer ikke reglene, rettes enkeltdeler under `poster`.
 - Finn aldri på forfatter eller år. Mangler de, følger referansen reglene for det (`u.å.`, eller tittelen først). `python3 tools/usm.py referanser` lister kildene det gjelder.
 
+### Når noe nytt skrives
+
+Nye steder skal i `data/steder.json`, personer med egen side i `data/personnettverk.json`, hendelser i tidslinjen i `data/historie.json` og nye begreper i `data/begreper.json`. `usm.py kontroller` sier fra når et sted eller en person mangler. Ord som ligner stedsnavn, men ikke er det, står i `data/ikke-steder.json`.
+
 ### Stikkord
 
 Kildene får stikkord av seg selv hver gang siden bygges. Merker, land, steder, tid, type og språk hentes fra dataene, og emnene fra reglene i `data/stikkord.json`, som leser tittelen og den norske omtalen. `kontroller` varsler når en kilde ikke har noe emneord. Legg da til en regel i `finn`, eller skriv kilden inn under `legg_til`. Et feil stikkord tas bort under `fjern`. Ordskyene teller bare godkjente kilder.

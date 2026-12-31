@@ -26,12 +26,14 @@
   "konstruksjon_fra": "",
   "produksjonstall": [],
   "prisutvikling": [],
-  "stingtype": [],
+  "stingtype": [
+    "rettsom"
+  ],
   "drivverk": [
     "treadle"
   ],
   "betjening": [],
-  "arm": "ukjent",
+  "arm": "flat",
   "spoleplassering": "ukjent",
   "gripertype": "roterende",
   "spolesystem": "",
@@ -75,15 +77,15 @@
     },
     "sting": {
       "tekst": {
-        "no": "Syr forover og bakover. Hvilke andre sting den har, er ikke bekreftet.",
-        "da": "Syr forlæns og baglæns. Hvilke andre sting den har, er ikke bekræftet.",
-        "sv": "Syr framåt och bakåt. Vilka andra stygn den har är inte bekräftat.",
-        "en": "Sews forward and in reverse. Its other stitches are not confirmed.",
-        "de": "Näht vorwärts und rückwärts. Welche weiteren Stiche sie hat, ist nicht bestätigt."
+        "no": "Rettsøm fram og tilbake",
+        "da": "Ligesøm frem og tilbage",
+        "sv": "Raksöm framåt och bakåt",
+        "en": "Straight stitch forwards and backwards",
+        "de": "Geradstich vorwärts und rückwärts"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
-        "facebook-bernina-105"
+        "bernina-105-manual"
       ]
     },
     "drivverk": {
@@ -114,14 +116,16 @@
     },
     "naalretning": {
       "tekst": {
-        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
-        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
-        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
-        "en": "Which way the needle faces is not confirmed",
-        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+        "no": "Hakket i skaftet skal vende mot deg, og tråden går fra venstre mot høyre",
+        "da": "Hakket i skaftet skal vende mod dig, og tråden går fra venstre mod højre",
+        "sv": "Hacket i skaftet ska vara vänt mot dig, och tråden går från vänster till höger",
+        "en": "The notch in the shank faces you, and the thread goes from left to right",
+        "de": "Die Kerbe im Kolben zeigt zu dir, und der Faden geht von links nach rechts"
       },
-      "nivaa": "trenger_kilde",
-      "kilder": []
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-105-manual"
+      ]
     },
     "spenning": {
       "tekst": {
@@ -136,14 +140,16 @@
     },
     "naal": {
       "tekst": {
-        "no": "Nålesystemet er ikke bekreftet",
-        "da": "Nålesystemet er ikke bekræftet",
-        "sv": "Nålsystemet är inte bekräftat",
-        "en": "The needle system is not confirmed",
-        "de": "Das Nadelsystem ist nicht bestätigt"
+        "no": "Egen type fra 1932, også oppgitt som SY 6620",
+        "da": "Egen type fra 1932, også angivet som SY 6620",
+        "sv": "Egen typ från 1932, uppges också som SY 6620",
+        "en": "Its own type from 1932, also given as SY 6620",
+        "de": "Eigener Typ von 1932, auch als SY 6620 angegeben"
       },
-      "nivaa": "trenger_kilde",
-      "kilder": []
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-105-manual"
+      ]
     },
     "spole": {
       "tekst": {
@@ -167,6 +173,19 @@
       "nivaa": "kildebelagt_utkast",
       "kilder": [
         "facebook-bernina-105"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-105-manual"
       ]
     }
   },
@@ -219,5 +238,476 @@
         ]
       }
     ]
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Symaskinen på husveggen",
+      "da": "Symaskinen på husmuren",
+      "sv": "Symaskinen på husväggen",
+      "en": "The sewing machine on the wall",
+      "de": "Die Nähmaschine an der Hauswand"
+    },
+    "sporsmal": {
+      "no": "Hva kunne en symaskin som bare syr rett fram?",
+      "da": "Hvad kunne en symaskine, der kun syr lige ud?",
+      "sv": "Vad kunde en symaskin som bara syr rakt fram?",
+      "en": "What could a sewing machine do that only sews straight?",
+      "de": "Was konnte eine Nähmaschine, die nur geradeaus näht?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "På en husvegg i Alpenstrasse i Zug i Sveits kom det i 2026 fram et stort maleri av en symaskin. Det hadde vært skjult lenge. Bildet er fra 1941, og symaskinen er en Bernina 105.",
+          "da": "På en husmur i Alpenstrasse i Zug i Schweiz kom et stort maleri af en symaskine til syne i 2026. Det havde været skjult længe. Billedet er fra 1941, og symaskinen er en Bernina 105.",
+          "sv": "På en husvägg i Alpenstrasse i Zug i Schweiz kom en stor målning av en symaskin fram 2026. Den hade varit dold länge. Bilden är från 1941, och symaskinen är en Bernina 105.",
+          "en": "In 2026 a large painting of a sewing machine came to light on the wall of a house in Alpenstrasse in Zug, Switzerland. It had long been hidden. The picture dates from 1941, and the sewing machine is a Bernina 105.",
+          "de": "An einer Hauswand in der Alpenstrasse in Zug in der Schweiz kam 2026 ein großes Gemälde einer Nähmaschine zum Vorschein. Es war lange verborgen gewesen. Das Bild stammt von 1941, und die Nähmaschine ist eine Bernina 105."
+        },
+        "kilder": [
+          "srf-bernina-veggmaleri-zug",
+          "bernina-blogg-veggmaleri-zug"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "En forhandler i byen hadde bestilt det. Han solgte sykler, motorsykler og symaskiner, og lot male et motiv som bygger på Bernina-plakaten «Näh' mit Bernina» fra 1933. Slik kunne alle som gikk forbi, se hva han hadde inne i butikken.",
+          "da": "En forhandler i byen havde bestilt det. Han solgte cykler, motorcykler og symaskiner og lod male et motiv, der bygger på Bernina-plakaten «Näh' mit Bernina» fra 1933. Sådan kunne alle, der gik forbi, se, hvad han havde i butikken.",
+          "sv": "En handlare i staden hade beställt den. Han sålde cyklar, motorcyklar och symaskiner och lät måla ett motiv som bygger på Berninaaffischen «Näh' mit Bernina» från 1933. Så kunde alla som gick förbi se vad han hade i butiken.",
+          "en": "A dealer in the town had ordered it. He sold bicycles, motorcycles and sewing machines, and he had a design painted that is based on the Bernina poster «Näh' mit Bernina» from 1933. That way everyone who walked past could see what he had in his shop.",
+          "de": "Ein Händler in der Stadt hatte es bestellt. Er verkaufte Fahrräder, Motorräder und Nähmaschinen und ließ ein Motiv malen, das auf dem Bernina-Plakat «Näh' mit Bernina» von 1933 beruht. So konnten alle, die vorbeigingen, sehen, was er im Laden hatte."
+        },
+        "kilder": [
+          "bernina-blogg-veggmaleri-zug"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina 105 ble vist fram i Luzern 4. september 1932. Fabrikken i Steckborn hadde til da levd av hullsømmaskiner. Wilhelm Brütsch konstruerte den nye symaskinen sammen med Fritz Gegauf.",
+          "da": "Bernina 105 blev vist frem i Luzern 4. september 1932. Fabrikken i Steckborn havde indtil da levet af hulsømsmaskiner. Wilhelm Brütsch konstruerede den nye symaskine sammen med Fritz Gegauf.",
+          "sv": "Bernina 105 visades upp i Luzern den 4 september 1932. Fabriken i Steckborn hade dittills levt på hålsömsmaskiner. Wilhelm Brütsch konstruerade den nya symaskinen tillsammans med Fritz Gegauf.",
+          "en": "The Bernina 105 was presented in Lucerne on 4 September 1932. Until then the factory in Steckborn had lived by making hemstitching machines. Wilhelm Brütsch designed the new sewing machine together with Fritz Gegauf.",
+          "de": "Die Bernina 105 wurde am 4. September 1932 in Luzern vorgestellt. Die Fabrik in Steckborn hatte bis dahin von Hohlsaummaschinen gelebt. Wilhelm Brütsch konstruierte die neue Nähmaschine zusammen mit Fritz Gegauf."
+        },
+        "kilder": [
+          "bernina-blogg-veggmaleri-zug",
+          "hls-gegauf",
+          "fiddlebase-bernina"
+        ],
+        "mellomtittel": {
+          "no": "En sveitsisk symaskin for sveitsiske hjem",
+          "da": "En schweizisk symaskine til schweiziske hjem",
+          "sv": "En schweizisk symaskin för schweiziska hem",
+          "en": "A Swiss sewing machine for Swiss homes",
+          "de": "Eine Schweizer Nähmaschine für Schweizer Haushalte"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Budskapet var enkelt: sveitsiske husmødre skulle ha sveitsiske symaskiner. Fem år senere, i oktober 1937, ble nummer 20 000 feiret. Året står også på en grammofonplate med en egen sang om symaskinen, sunget av mannskoret Frohsinn. Den blanke, svarte lakken og den runde A-en i navnetrekket gjorde den lett å kjenne igjen.",
+          "da": "Budskabet var enkelt: schweiziske husmødre skulle have schweiziske symaskiner. Fem år senere, i oktober 1937, blev nummer 20.000 fejret. Året står også på en grammofonplade med en egen sang om symaskinen, sunget af mandskoret Frohsinn. Den blanke, sorte lak og det runde A i navnetrækket gjorde den let at genkende.",
+          "sv": "Budskapet var enkelt: schweiziska husmödrar skulle ha schweiziska symaskiner. Fem år senare, i oktober 1937, firades nummer 20 000. Årtalet står också på en grammofonskiva med en egen sång om symaskinen, sjungen av manskören Frohsinn. Den blanka, svarta lacken och det runda A:et i namnteckningen gjorde den lätt att känna igen.",
+          "en": "The message was simple: Swiss housewives should have Swiss sewing machines. Five years later, in October 1937, number 20,000 was celebrated. That year also appears on a gramophone record with a song about the sewing machine, sung by the Frohsinn men's choir. The glossy black lacquer and the rounded A in the name made it easy to recognise.",
+          "de": "Die Botschaft war einfach: Schweizer Hausfrauen sollten Schweizer Nähmaschinen haben. Fünf Jahre später, im Oktober 1937, wurde Nummer 20 000 gefeiert. Das Jahr steht auch auf einer Schallplatte mit einem eigenen Lied über die Nähmaschine, gesungen vom Männerchor Frohsinn. Der glänzende schwarze Lack und das runde A im Schriftzug machten sie leicht erkennbar."
+        },
+        "kilder": [
+          "bernina-sangen-1937",
+          "bernina-historie"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina 105 syr bare rettsøm, men heftet viser at den kan mer enn det høres ut som. Du kan sy baklengs, senke transportøren og stoppe eller brodere på frihånd. Det fantes utstyr for å stoppe strømper, falde stoff i flere bredder og rynke det.",
+          "da": "Bernina 105 syr kun ligesøm, men hæftet viser, at den kan mere, end det lyder til. Du kan sy baglæns, sænke transportøren og stoppe eller brodere på frihånd. Der fandtes udstyr til at stoppe strømper, folde stof i flere bredder og rynke det.",
+          "sv": "Bernina 105 syr bara raksöm, men häftet visar att den kan mer än det låter. Du kan sy baklänges, sänka mataren och stoppa eller brodera på fri hand. Det fanns utrustning för att stoppa strumpor, fålla tyg i flera bredder och rynka det.",
+          "en": "The Bernina 105 only sews straight stitch, but the booklet shows that it can do more than that suggests. You can sew backwards, lower the feed dog and darn or embroider freehand. There were attachments for darning stockings, hemming fabric in several widths and gathering it.",
+          "de": "Die Bernina 105 näht nur Geradstich, aber das Heft zeigt, dass sie mehr kann, als es klingt. Du kannst rückwärts nähen, den Transporteur versenken und freihändig stopfen oder sticken. Es gab Zubehör, um Strümpfe zu stopfen, Stoff in mehreren Breiten zu säumen und ihn zu kräuseln."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "mellomtittel": {
+          "no": "Det manualen kan lære bort",
+          "da": "Det, manualen kan lære fra sig",
+          "sv": "Det manualen kan lära ut",
+          "en": "What the manual can teach",
+          "de": "Was die Anleitung lehren kann"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Et sted beskriver manualen hvordan du lapper med en slags zigzag. Da er det hendene som fører stoffet fram og tilbake, sting for sting. Seks år senere fikk Bernina en symaskin som gjorde det av seg selv, [[maskin-bernina-117|Bernina 117]].",
+          "da": "Et sted beskriver manualen, hvordan du lapper med en slags zigzag. Her er det hænderne, der fører stoffet frem og tilbage, sting for sting. Seks år senere fik Bernina en symaskine, der gjorde det af sig selv, [[maskin-bernina-117|Bernina 117]].",
+          "sv": "På ett ställe beskriver manualen hur du lappar med ett slags sicksack. Då är det händerna som för tyget fram och tillbaka, stygn för stygn. Sex år senare fick Bernina en symaskin som gjorde det av sig själv, [[maskin-bernina-117|Bernina 117]].",
+          "en": "In one place the manual describes how to patch with a kind of zigzag. Here it is the hands that move the fabric back and forth, stitch by stitch. Six years later Bernina had a sewing machine that did it by itself, the [[maskin-bernina-117|Bernina 117]].",
+          "de": "An einer Stelle beschreibt die Anleitung, wie du mit einer Art Zickzack flickst. Dabei führen die Hände den Stoff hin und her, Stich für Stich. Sechs Jahre später hatte Bernina eine Nähmaschine, die das von selbst tat, die [[maskin-bernina-117|Bernina 117]]."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Mange av dem ble tråkket. En eier viser fram en Bernina 105 med tråkkebord som ble solgt i 1945, det siste året den er oppgitt å være produsert.",
+          "da": "Mange af dem blev trådt. En ejer viser en Bernina 105 med trædebord, som blev solgt i 1945, det sidste år den er angivet at være produceret.",
+          "sv": "Många av dem trampades. En ägare visar upp en Bernina 105 med trampbord som såldes 1945, det sista året den uppges ha producerats.",
+          "en": "Many of them were worked with a treadle. One owner shows a Bernina 105 with a treadle table that was sold in 1945, the last year it is said to have been produced.",
+          "de": "Viele von ihnen wurden getreten. Eine Person zeigt ihre Bernina 105 mit Tretgestell, die 1945 verkauft wurde, im letzten Jahr, für das die Produktion angegeben ist."
+        },
+        "kilder": [
+          "facebook-bernina-105",
+          "fiddlebase-bernina"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den har flat plate, ikke friarm. Stinglengden går fra 0 til 4, og når spaken er helt oppe, syr den baklengs. Ved siden av sitter en knapp for transportøren. Smørepunktene er merket med røde prikker.",
+          "da": "Den har flad plade, ikke friarm. Stinglængden går fra 0 til 4, og når håndtaget er helt oppe, syr den baglæns. Ved siden af sidder en knap til transportøren. Smørepunkterne er mærket med røde prikker.",
+          "sv": "Den har plan platta, inte friarm. Stygnlängden går från 0 till 4, och när spaken är högst upp syr den baklänges. Bredvid sitter en knapp för mataren. Smörjpunkterna är märkta med röda prickar.",
+          "en": "It has a flat bed, not a free arm. The stitch length runs from 0 to 4, and with the lever at the very top it sews backwards. Beside it is a knob for the feed dog. The oiling points are marked with red dots.",
+          "de": "Sie hat ein Flachbett, keinen Freiarm. Die Stichlänge reicht von 0 bis 4, und steht der Hebel ganz oben, näht sie rückwärts. Daneben sitzt ein Knopf für den Transporteur. Die Ölstellen sind mit roten Punkten markiert."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Vri hjulet mot deg til nålen står på det høyeste.",
+          "da": "Drej hjulet mod dig, til nålen står højest.",
+          "sv": "Vrid hjulet mot dig tills nålen står som högst.",
+          "en": "Turn the wheel towards you until the needle is at its highest.",
+          "de": "Drehe das Handrad zu dir, bis die Nadel am höchsten steht."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "mellomtittel": {
+          "no": "Sett inn nålen og træ overtråden",
+          "da": "Sæt nålen i, og tråd overtråden",
+          "sv": "Sätt i nålen och trä övertråden",
+          "en": "Insert the needle and thread the upper thread",
+          "de": "Nadel einsetzen und Oberfaden einfädeln"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Løsne skruen på nålholderen. Hold nålen slik at hakket i skaftet vender rett mot deg. Nålen har ingen flat side å rette seg etter.",
+          "da": "Løsn skruen på nåleholderen. Hold nålen, så hakket i skaftet vender lige mod dig. Nålen har ingen flad side at rette sig efter.",
+          "sv": "Lossa skruven på nålhållaren. Håll nålen så att hacket i skaftet är vänt rakt mot dig. Nålen har ingen platt sida att rätta sig efter.",
+          "en": "Loosen the screw on the needle holder. Hold the needle so that the notch in the shank faces straight towards you. The needle has no flat side to go by.",
+          "de": "Löse die Schraube am Nadelhalter. Halte die Nadel so, dass die Kerbe im Kolben genau zu dir zeigt. Die Nadel hat keine flache Seite, nach der du dich richten könntest."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skyv nålen helt opp, og stram skruen.",
+          "da": "Skub nålen helt op, og stram skruen.",
+          "sv": "Skjut upp nålen helt och dra åt skruven.",
+          "en": "Push the needle all the way up and tighten the screw.",
+          "de": "Schiebe die Nadel ganz nach oben und ziehe die Schraube fest."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Før tråden fra snellen til trådføringen øverst, ned til trådspenningen, opp gjennom trådgiveren og ned til nålen.",
+          "da": "Før tråden fra trådrullen til trådføringen øverst, ned til trådspændingen, op gennem trådgiveren og ned til nålen.",
+          "sv": "För tråden från trådrullen till trådledaren överst, ner till trådspänningen, upp genom trådgivaren och ner till nålen.",
+          "en": "Take the thread from the spool to the thread guide at the top, down to the thread tension, up through the take-up lever and down to the needle.",
+          "de": "Führe den Faden von der Spule zur oberen Fadenführung, hinunter zur Fadenspannung, hinauf durch den Fadenhebel und hinunter zur Nadel."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Træ nålen fra venstre mot høyre.",
+          "da": "Tråd nålen fra venstre mod højre.",
+          "sv": "Trä nålen från vänster till höger.",
+          "en": "Thread the needle from left to right.",
+          "de": "Fädle die Nadel von links nach rechts ein."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "La 15 til 20 cm tråd henge ut av spolehuset før du setter det inn.",
+          "da": "Lad 15 til 20 cm tråd hænge ud af spolehuset, før du sætter det i.",
+          "sv": "Låt 15 till 20 cm tråd hänga ut ur spolkapseln innan du sätter i den.",
+          "en": "Let 15 to 20 cm of thread hang out of the bobbin case before you insert it.",
+          "de": "Lass 15 bis 20 cm Faden aus der Spulenkapsel hängen, bevor du sie einsetzt."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "mellomtittel": {
+          "no": "Hent opp undertråden",
+          "da": "Hent undertråden op",
+          "sv": "Hämta upp undertråden",
+          "en": "Bring up the lower thread",
+          "de": "Unterfaden heraufholen"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Hold overtråden løst i venstre hånd.",
+          "da": "Hold overtråden løst i venstre hånd.",
+          "sv": "Håll övertråden löst i vänster hand.",
+          "en": "Hold the upper thread loosely in your left hand.",
+          "de": "Halte den Oberfaden locker in der linken Hand."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Vri hjulet mot deg, én hel runde, til trådgiveren er øverst igjen.",
+          "da": "Drej hjulet mod dig, én hel omgang, til trådgiveren er øverst igen.",
+          "sv": "Vrid hjulet mot dig, ett helt varv, tills trådgivaren är överst igen.",
+          "en": "Turn the wheel towards you, one full turn, until the take-up lever is at the top again.",
+          "de": "Drehe das Handrad eine ganze Umdrehung zu dir, bis der Fadenhebel wieder oben steht."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Dra lett i overtråden. Da kommer undertråden opp gjennom hullet i en løkke.",
+          "da": "Træk let i overtråden. Så kommer undertråden op gennem hullet i en løkke.",
+          "sv": "Dra lätt i övertråden. Då kommer undertråden upp genom hålet i en ögla.",
+          "en": "Pull gently on the upper thread. The lower thread then comes up through the hole in a loop.",
+          "de": "Ziehe leicht am Oberfaden. Dann kommt der Unterfaden als Schlinge durch das Loch herauf."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Legg begge trådene bakover, under trykkfoten.",
+          "da": "Læg begge tråde bagud, under trykfoden.",
+          "sv": "Lägg båda trådarna bakåt, under pressarfoten.",
+          "en": "Lay both threads towards the back, under the presser foot.",
+          "de": "Lege beide Fäden nach hinten, unter den Nähfuß."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Bruk gjerne litt tynnere tråd på spolen enn på nålen. Undertråden skal gå lettere enn overtråden, og en tynnere tråd gir en penere søm.",
+          "da": "Brug gerne lidt tyndere tråd på spolen end på nålen. Undertråden skal gå lettere end overtråden, og en tyndere tråd giver en pænere søm.",
+          "sv": "Använd gärna lite tunnare tråd på spolen än på nålen. Undertråden ska löpa lättare än övertråden, och en tunnare tråd ger en finare söm.",
+          "en": "It helps to use slightly thinner thread on the bobbin than on the needle. The lower thread should run more easily than the upper thread, and a thinner thread gives a neater seam.",
+          "de": "Nimm für die Spule ruhig etwas dünneren Faden als für die Nadel. Der Unterfaden soll leichter laufen als der Oberfaden, und ein dünnerer Faden ergibt eine schönere Naht."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "mellomtittel": {
+          "no": "Tips når du syr",
+          "da": "Tips, når du syr",
+          "sv": "Tips när du syr",
+          "en": "Tips for sewing",
+          "de": "Tipps beim Nähen"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Syr du i jersey, skal du skyve stoffet lett inn mot nålen, ikke dra i det. Da rynker sømmen seg mindre. Og når du er ferdig, trekker du arbeidet bakover, bort fra deg. Drar du det mot deg, kan nålen bøye seg, slå i platen og brekke ved neste sting.",
+          "da": "Syr du i jersey, skal du skubbe stoffet let ind mod nålen, ikke trække i det. Så rynker sømmen mindre. Og når du er færdig, trækker du arbejdet bagud, væk fra dig. Trækker du det mod dig, kan nålen bøje, slå i pladen og knække ved næste sting.",
+          "sv": "Syr du i jersey ska du skjuta tyget lätt in mot nålen, inte dra i det. Då rynkar sömmen sig mindre. Och när du är klar drar du arbetet bakåt, bort från dig. Drar du det mot dig kan nålen böjas, slå i plattan och gå av vid nästa stygn.",
+          "en": "When you sew jersey, push the fabric gently in towards the needle, and do not pull it. The seam then puckers less. When you have finished, draw the work backwards, away from you. If you pull it towards you, the needle may bend, hit the plate and break at the next stitch.",
+          "de": "Nähst du Jersey, schiebe den Stoff leicht zur Nadel hin und ziehe nicht daran. Dann kräuselt sich die Naht weniger. Wenn du fertig bist, ziehst du die Arbeit nach hinten, von dir weg. Ziehst du sie zu dir, kann sich die Nadel verbiegen, auf die Platte schlagen und beim nächsten Stich brechen."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Tråkker du symaskinen, bør du alltid bruke hånden på hjulet når trådgiveren skal opp. Ikke prøv å tråkke den opp. Et lite stykke stoff under trykkfoten beskytter transportøren når symaskinen står.",
+          "da": "Træder du symaskinen, bør du altid bruge hånden på hjulet, når trådgiveren skal op. Prøv ikke at træde den op. Et lille stykke stof under trykfoden beskytter transportøren, når symaskinen står stille.",
+          "sv": "Trampar du symaskinen bör du alltid använda handen på hjulet när trådgivaren ska upp. Försök inte trampa upp den. En liten tygbit under pressarfoten skyddar mataren när symaskinen står still.",
+          "en": "If you use a treadle, always use your hand on the wheel when the take-up lever has to go up. Do not try to treadle it up. A small piece of fabric under the presser foot protects the feed dog when the sewing machine is not in use.",
+          "de": "Trittst du die Nähmaschine, nimm immer die Hand ans Rad, wenn der Fadenhebel nach oben soll. Versuche nicht, ihn hochzutreten. Ein kleines Stück Stoff unter dem Nähfuß schützt den Transporteur, wenn die Nähmaschine steht."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Går hjulet tungt eller stopper det helt, har tråden trolig viklet seg inn i griperen. Du trenger ikke å skru noe fra hverandre.",
+          "da": "Går hjulet tungt, eller stopper det helt, har tråden nok viklet sig ind i griberen. Du behøver ikke skrue noget fra hinanden.",
+          "sv": "Går hjulet tungt eller stannar det helt har tråden troligen trasslat in sig i griparen. Du behöver inte skruva isär något.",
+          "en": "If the wheel turns heavily or stops altogether, the thread has probably wound itself into the hook. You do not need to unscrew anything.",
+          "de": "Geht das Rad schwer oder steht es ganz still, hat sich der Faden wahrscheinlich im Greifer verwickelt. Du musst nichts auseinanderschrauben."
+        },
+        "kilder": [],
+        "mellomtittel": {
+          "no": "Når tråden har satt seg fast i griperen",
+          "da": "Når tråden har sat sig fast i griberen",
+          "sv": "När tråden har fastnat i griparen",
+          "en": "When the thread is caught in the hook",
+          "de": "Wenn der Faden im Greifer festsitzt"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Ta ut overtråden og fjern alle trådender du ser.",
+          "da": "Tag overtråden ud, og fjern alle trådender, du ser.",
+          "sv": "Ta ut övertråden och ta bort alla trådändar du ser.",
+          "en": "Take out the upper thread and remove all the thread ends you can see.",
+          "de": "Nimm den Oberfaden heraus und entferne alle Fadenenden, die du siehst."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sjekk at utløseren på hjulet er strammet, slik at hjulet driver symaskinen.",
+          "da": "Kontrollér, at udløseren på hjulet er strammet, så hjulet driver symaskinen.",
+          "sv": "Kontrollera att frikopplingen på hjulet är åtdragen, så att hjulet driver symaskinen.",
+          "en": "Check that the release on the wheel is tightened, so that the wheel drives the sewing machine.",
+          "de": "Prüfe, ob die Auslösung am Rad festgezogen ist, damit das Rad die Nähmaschine antreibt."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Vri hjulet raskt fram og tilbake noen ganger. Da kuttes tråden i småbiter.",
+          "da": "Drej hjulet hurtigt frem og tilbage nogle gange. Så klippes tråden i småstykker.",
+          "sv": "Vrid hjulet snabbt fram och tillbaka några gånger. Då klipps tråden i småbitar.",
+          "en": "Turn the wheel quickly back and forth a few times. This cuts the thread into small pieces.",
+          "de": "Drehe das Rad einige Male schnell hin und her. Dabei wird der Faden in kleine Stücke geschnitten."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Plukk ut bitene. Skru aldri griperen av.",
+          "da": "Pil stykkerne ud. Skru aldrig griberen af.",
+          "sv": "Plocka ut bitarna. Skruva aldrig av griparen.",
+          "en": "Pick out the pieces. Never unscrew the hook.",
+          "de": "Zupfe die Stücke heraus. Schraube den Greifer nie ab."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "En Bernina 105 som har stått lenge, er ofte full av gammel olje som er blitt til lim. Manualen råder til å skylle med parafin og smøre på nytt, og til å la en mekaniker ta den fra hverandre hvis det ikke hjelper. Parafin er brannfarlig: luft godt, hold ild borte og la en eventuell motor være uten støpsel til alt har fordampet. Bruk deretter én eller to dråper ren symaskinolje ved hver røde prikk. Smør før du syr, ikke etterpå.",
+          "da": "En Bernina 105, der har stået længe, er ofte fuld af gammel olie, som er blevet til lim. Manualen råder til at skylle med petroleum og smøre igen, og til at lade en mekaniker skille den ad, hvis det ikke hjælper. Petroleum er brandfarligt: luft godt ud, hold ild væk, og lad en eventuel motor være uden stik, til alt er fordampet. Brug derefter en eller to dråber ren symaskineolie ved hver røde prik. Smør, før du syr, ikke bagefter.",
+          "sv": "En Bernina 105 som har stått länge är ofta full av gammal olja som har blivit till lim. Manualen råder till att skölja med fotogen och smörja på nytt, och till att låta en mekaniker ta isär den om det inte hjälper. Fotogen är brandfarligt: vädra väl, håll eld borta och låt en eventuell motor vara urkopplad tills allt har dunstat. Använd därefter en eller två droppar ren symaskinsolja vid varje röd prick. Smörj innan du syr, inte efteråt.",
+          "en": "A Bernina 105 that has stood for a long time is often full of old oil that has turned to glue. The manual advises you to flush it with paraffin and oil it again, and to have a mechanic take it apart if that does not help. Paraffin (kerosene) is flammable: air the room well, keep flames away and leave any motor unplugged until it has all evaporated. Then use one or two drops of clean sewing machine oil at each red dot. Oil before you sew, not afterwards.",
+          "de": "Eine Bernina 105, die lange gestanden hat, ist oft voll von altem Öl, das zu Leim geworden ist. Die Anleitung rät, mit Petroleum zu spülen und neu zu ölen und sie von einer Fachperson zerlegen zu lassen, wenn das nicht hilft. Petroleum ist feuergefährlich: Lüfte gut, halte Feuer fern und lass einen vorhandenen Motor ausgesteckt, bis alles verdunstet ist. Gib danach ein oder zwei Tropfen reines Nähmaschinenöl an jeden roten Punkt. Öle vor dem Nähen, nicht danach."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "mellomtittel": {
+          "no": "Når den går tungt",
+          "da": "Når den går tungt",
+          "sv": "När den går tungt",
+          "en": "When it runs heavily",
+          "de": "Wenn sie schwer läuft"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Løper symaskinen med når du spoler, selv om du har løsnet utløseren på hjulet, er det også gammel olje som er synderen.",
+          "da": "Løber symaskinen med, når du spoler, selv om du har løsnet udløseren på hjulet, er det også gammel olie, der er synderen.",
+          "sv": "Går symaskinen med när du spolar, trots att du har lossat frikopplingen på hjulet, är det också gammal olja som är boven.",
+          "en": "If the sewing machine runs along while you wind the bobbin, even though you have loosened the release on the wheel, old oil is to blame there too.",
+          "de": "Läuft die Nähmaschine beim Spulen mit, obwohl du die Auslösung am Rad gelöst hast, ist ebenfalls altes Öl schuld."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bytt nålen først. Se at det er riktig type, at hakket vender mot deg, og at den er skjøvet helt opp. Træ så symaskinen på nytt, og husk at tråden skal gå fra venstre mot høyre. Ryker tråden, kan den være for gammel: tråd som har ligget i et varmt rom, tørker og blir skjør.",
+          "da": "Skift nålen først. Se, at det er den rigtige type, at hakket vender mod dig, og at den er skubbet helt op. Tråd så symaskinen igen, og husk, at tråden skal gå fra venstre mod højre. Knækker tråden, kan den være for gammel: tråd, der har ligget i et varmt rum, tørrer ud og bliver skør.",
+          "sv": "Byt nål först. Se till att det är rätt typ, att hacket är vänt mot dig och att den är helt uppskjuten. Trä sedan symaskinen på nytt, och kom ihåg att tråden ska gå från vänster till höger. Går tråden av kan den vara för gammal: tråd som har legat i ett varmt rum torkar och blir skör.",
+          "en": "Change the needle first. Check that it is the right type, that the notch faces you and that it is pushed all the way up. Then rethread the sewing machine, and remember that the thread goes from left to right. If the thread breaks, it may be too old: thread that has been kept in a warm room dries out and becomes brittle.",
+          "de": "Wechsle zuerst die Nadel. Achte darauf, dass es der richtige Typ ist, dass die Kerbe zu dir zeigt und dass sie ganz nach oben geschoben ist. Fädle dann neu ein und denke daran, dass der Faden von links nach rechts geht. Reißt der Faden, ist er vielleicht zu alt: Garn, das in einem warmen Raum gelegen hat, trocknet aus und wird spröde."
+        },
+        "kilder": [
+          "bernina-105-manual"
+        ],
+        "mellomtittel": {
+          "no": "Når den hopper over sting",
+          "da": "Når den springer sting over",
+          "sv": "När den hoppar över stygn",
+          "en": "When it skips stitches",
+          "de": "Wenn sie Stiche auslässt"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "for",
+        "til": "bernina",
+        "tekst": {
+          "no": "Hva fabrikken levde av før den fikk en symaskin for hjemmet.",
+          "da": "Hvad fabrikken levede af, før den fik en symaskine til hjemmet.",
+          "sv": "Vad fabriken levde på innan den fick en symaskin för hemmet.",
+          "en": "What the factory lived by before it had a sewing machine for the home.",
+          "de": "Wovon die Fabrik lebte, bevor sie eine Nähmaschine für den Haushalt hatte."
+        }
+      },
+      {
+        "slag": "etter",
+        "til": "maskin-bernina-117",
+        "tekst": {
+          "no": "Symaskinen som svinger nålen selv.",
+          "da": "Symaskinen, der selv svinger nålen.",
+          "sv": "Symaskinen som svänger nålen själv.",
+          "en": "The sewing machine that swings the needle itself.",
+          "de": "Die Nähmaschine, die die Nadel selbst schwingt."
+        }
+      }
+    ],
+    "erstatter_omtale": true
   }
 }

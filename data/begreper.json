@@ -402,5 +402,358 @@
     "japanische Nähmaschinenindustrie"
    ]
   }
+ },
+ {
+  "id": "ja-jc-kode",
+  "side": "japanskenavn",
+  "ord": {
+   "no": [
+    "JA-kode",
+    "JC-kode"
+   ],
+   "da": [
+    "JA-kode",
+    "JC-kode"
+   ],
+   "sv": [
+    "JA-kod",
+    "JC-kod"
+   ],
+   "en": [
+    "JA code",
+    "JC code"
+   ],
+   "de": [
+    "JA-Code",
+    "JC-Code"
+   ]
+  }
+ },
+ {
+  "id": "svart-lakk",
+  "side": "svart",
+  "ord": {
+   "no": [
+    "svart lakk",
+    "svarte lakken"
+   ],
+   "da": [
+    "sort lak",
+    "sorte lak"
+   ],
+   "sv": [
+    "svart lack",
+    "svarta lacken"
+   ],
+   "en": [
+    "black varnish",
+    "black japan"
+   ],
+   "de": [
+    "schwarzer Lack",
+    "schwarzen Lack",
+    "schwarze Lack"
+   ]
+  }
+ },
+ {
+  "id": "streik",
+  "side": "historie-arbeidsforhold",
+  "ord": {
+   "no": [
+    "streik",
+    "streiken"
+   ],
+   "da": [
+    "strejke",
+    "strejken"
+   ],
+   "sv": [
+    "strejk",
+    "strejken"
+   ],
+   "en": [
+    "strike"
+   ],
+   "de": [
+    "Streik"
+   ]
+  }
+ },
+ {
+  "id": "tvangsarbeid",
+  "side": "historie-krig",
+  "ord": {
+   "no": [
+    "tvangsarbeid",
+    "tvangsarbeidere"
+   ],
+   "da": [
+    "tvangsarbejde",
+    "tvangsarbejdere"
+   ],
+   "sv": [
+    "tvångsarbete",
+    "tvångsarbetare"
+   ],
+   "en": [
+    "forced labour",
+    "forced labourers"
+   ],
+   "de": [
+    "Zwangsarbeit",
+    "Zwangsarbeiter",
+    "Zwangsarbeiterinnen"
+   ]
+  }
+ },
+ {
+  "id": "samleband",
+  "side": "historie-framstilling",
+  "ord": {
+   "no": [
+    "samlebånd",
+    "samlebåndet"
+   ],
+   "da": [
+    "samlebånd",
+    "samlebåndet"
+   ],
+   "sv": [
+    "löpande band",
+    "löpande bandet"
+   ],
+   "en": [
+    "assembly line"
+   ],
+   "de": [
+    "Fließband"
+   ]
+  }
+ },
+ {
+  "id": "stoperi",
+  "side": "historie-framstilling",
+  "ord": {
+   "no": [
+    "støperi",
+    "støperiet",
+    "støpejern"
+   ],
+   "da": [
+    "støberi",
+    "støberiet",
+    "støbejern"
+   ],
+   "sv": [
+    "gjuteri",
+    "gjuteriet",
+    "gjutjärn"
+   ],
+   "en": [
+    "foundry",
+    "cast iron"
+   ],
+   "de": [
+    "Gießerei",
+    "Gusseisen"
+   ]
+  }
+ },
+ {
+  "id": "akkord",
+  "side": "historie-arbeidsforhold",
+  "ord": {
+   "no": [
+    "akkord",
+    "akkordlønn"
+   ],
+   "da": [
+    "akkord",
+    "akkordløn"
+   ],
+   "sv": [
+    "ackord",
+    "ackordslön"
+   ],
+   "en": [
+    "piece rate",
+    "piece rates",
+    "piecework"
+   ],
+   "de": [
+    "Akkord",
+    "Akkordlohn"
+   ]
+  }
+ },
+ {
+  "id": "fagforening",
+  "side": "historie-arbeidsforhold",
+  "ord": {
+   "no": [
+    "fagforening",
+    "fagforeningen"
+   ],
+   "da": [
+    "fagforening",
+    "fagforeningen"
+   ],
+   "sv": [
+    "fackförening",
+    "fackföreningen"
+   ],
+   "en": [
+    "trade union",
+    "trade unions"
+   ],
+   "de": [
+    "Gewerkschaft",
+    "Gewerkschaften"
+   ]
+  }
+ },
+ {
+  "id": "rettssak",
+  "side": "rettssaker",
+  "ord": {
+   "no": [
+    "rettssak",
+    "rettssaken",
+    "rettssaker"
+   ],
+   "da": [
+    "retssag",
+    "retssagen",
+    "retssager"
+   ],
+   "sv": [
+    "rättegång",
+    "rättegången",
+    "rättegångar"
+   ],
+   "en": [
+    "lawsuit",
+    "lawsuits",
+    "court case",
+    "court cases"
+   ],
+   "de": [
+    "Gerichtsverfahren"
+   ]
+  }
+ },
+ {
+  "id": "dekaler",
+  "side": "design",
+  "ord": {
+   "no": [
+    "dekaler",
+    "dekalene",
+    "overføringsbilder"
+   ],
+   "da": [
+    "dekaler",
+    "dekalerne"
+   ],
+   "sv": [
+    "dekaler",
+    "dekalerna"
+   ],
+   "en": [
+    "decals"
+   ],
+   "de": [
+    "Abziehbilder"
+   ]
+  }
+ },
+ {
+  "id": "reservedeler",
+  "side": "verksteder",
+  "ord": {
+   "no": [
+    "reservedeler"
+   ],
+   "da": [
+    "reservedele"
+   ],
+   "sv": [
+    "reservdelar"
+   ],
+   "en": [
+    "spare parts"
+   ],
+   "de": [
+    "Ersatzteile"
+   ]
+  }
+ },
+ {
+  "id": "uniformer",
+  "side": "krig",
+  "ord": {
+   "no": [
+    "uniformer"
+   ],
+   "da": [
+    "uniformer"
+   ],
+   "sv": [
+    "uniformer"
+   ],
+   "en": [
+    "uniforms"
+   ],
+   "de": [
+    "Uniformen"
+   ]
+  }
+ },
+ {
+  "id": "handarbeid",
+  "side": "skolen",
+  "ord": {
+   "no": [
+    "håndarbeid",
+    "håndarbeidstimene"
+   ],
+   "da": [
+    "håndarbejde",
+    "håndarbejdstimerne"
+   ],
+   "sv": [
+    "slöjd",
+    "handarbete"
+   ],
+   "en": [
+    "needlework"
+   ],
+   "de": [
+    "Handarbeit",
+    "Handarbeitsunterricht"
+   ]
+  }
+ },
+ {
+  "id": "lakk",
+  "side": "bevare",
+  "ord": {
+   "no": [
+    "lakken"
+   ],
+   "da": [
+    "lakken"
+   ],
+   "sv": [
+    "lacken"
+   ],
+   "en": [
+    "varnish"
+   ],
+   "de": [
+    "Lack"
+   ]
+  }
  }
 ]

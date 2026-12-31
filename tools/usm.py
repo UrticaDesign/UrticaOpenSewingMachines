@@ -35,7 +35,9 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "handsom", "casas", "barthelemy-thimonnier", "elias-howe", "isaac-singer", "helen-blanchard", "ramon-casas", "georg-pfaff", "lina-pfaff", "jane-rae", "arthur-macmanus", "philipp-mees", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom", "agenten", "bevare", "stjalet", "reddet", "salgogreklame", "innkreverne")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "handsom", "casas", "barthelemy-thimonnier", "elias-howe", "isaac-singer", "helen-blanchard", "ramon-casas", "georg-pfaff", "lina-pfaff", "jane-rae", "arthur-macmanus", "philipp-mees", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom", "agenten", "bevare", "stjalet", "reddet", "salgogreklame", "innkreverne", "japanusa", "oppfinnelsen", "singerstreiken", "japanskenavn", "servicetekniker", "svart")
+# Sider som holdes utenfor det åpne til en fagperson har lest dem og står med navn og dato i data/publisering.json under «fagsjekk».
+FAGSJEKK = ("servicetekniker",)
 
 
 class Feil(Exception):
@@ -71,7 +73,7 @@ def last():
         "maskiner": [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROT / "data/maskiner").glob("*.json"))],
         "kilder": les("data/kilder.json"), "sikkerhet": les("data/sikkerhet.json"), "sjekkliste": les("data/sjekkliste.json"),
         "raad": les("data/raad.json"), "ordliste": les("data/ordliste.json"), "merker": les("data/merker.json"), "historie": les("data/historie.json"), "sytips": les("data/sytips.json"), # Siden om trygg bruk kan utelates der koden er åpen, til en fagperson har sjekket den.
-        **{s: les(f"data/{s}.json") for s in TEMASIDER if s != "tryggbruk" or (ROT / "data/tryggbruk.json").exists()}, "tilbehor": les("data/tilbehor.json"), "sommer": les("data/sommer.json"), "steder": les("data/steder.json"), "singer_fabrikker": les("data/singer_fabrikker.json"), "fabrikker": les("data/fabrikker.json"), "virker": les("data/virker.json"),
+        **{s: les(f"data/{s}.json") for s in TEMASIDER if s not in ("tryggbruk", *FAGSJEKK) or (ROT / f"data/{s}.json").exists()}, "tilbehor": les("data/tilbehor.json"), "sommer": les("data/sommer.json"), "steder": les("data/steder.json"), "singer_fabrikker": les("data/singer_fabrikker.json"), "fabrikker": les("data/fabrikker.json"), "virker": les("data/virker.json"),
         "tegninger": tegninger(),
     }
 
@@ -273,7 +275,7 @@ def merke_id(merke):
 
 
 # Adresser til artikler som er avtalt, men ikke ute. En lenke dit vises som vanlig tekst til siden finnes. Se artikkel-lenker/artikler.md.
-PLANLAGTE_ARTIKLER = {"singerstreiken", "omreisende", "syerskene", "stuemobel", "singerkortene", "fortjeneste", "lovgivning", "husqvarnaskolene", "huskvarnabyen", "frihet", "verktoy", "elektrisk", "finland", "levetid", "maskin-singer-family-1858", "behovet", "opplaering", "encyclopedien"}
+PLANLAGTE_ARTIKLER = {"maskin-bernina-117l", "maskin-bernina-531", "maskin-bernina-542", "maskin-bernina-600", "maskin-bernina-610", "maskin-bernina-640", "maskin-bernina-642", "maskin-bernina-644", "maskin-bernina-700", "maskin-bernina-709", "maskin-bernina-717", "maskin-bernina-718", "maskin-bernina-719", "maskin-bernina-727", "maskin-bernina-731", "maskin-bernina-732", "maskin-bernina-740", "maskin-bernina-741", "maskin-bernina-742", "maskin-bernina-800", "maskin-bernina-801", "maskin-bernina-802", "maskin-bernina-803", "maskin-bernina-807", "maskin-bernina-808", "maskin-bernina-809", "maskin-bernina-810", "maskin-bernina-811", "maskin-bernina-812", "maskin-bernina-817", "maskin-bernina-818", "maskin-bernina-819", "maskin-bernina-840", "maskin-bernina-841", "maskin-bernina-842", "maskin-bernina-900", "maskin-bernina-910", "maskin-bernina-930", "maskin-bernina-931", "reparasjonskafeer", "stuemobel"} | {"omreisende", "syerskene", "stuemobel", "singerkortene", "fortjeneste", "lovgivning", "husqvarnaskolene", "huskvarnabyen", "frihet", "verktoy", "elektrisk", "finland", "levetid", "maskin-singer-family-1858", "behovet", "opplaering", "encyclopedien", "japanfor", "stoppeklokken"}
 
 
 def tidslinjemaal(d):
@@ -294,7 +296,7 @@ def artikkelsum(f):
 
 def kontroller_fortellinger(d, kilder):
     """Hver fortelling må ha gyldige kilder på alt, lenker til steder som finnes, og de samme lenkene på alle språk."""
-    feil, maal = [], tidslinjemaal(d) | PLANLAGTE_ARTIKLER
+    feil, maal = [], tidslinjemaal(d) | PLANLAGTE_ARTIKLER | {"virker"} | set(FAGSJEKK)
     for side in (s for s in TEMASIDER if s in d and "fortelling" in d[s]):
         f = d[side]["fortelling"]
         for a in [f["aar"]] + [x["aar"] for x in f["stripe"]]:
@@ -1031,6 +1033,7 @@ def bare_godkjent(d):
             x[del_] = [y for y in x[del_] if set(y["kilder"]) <= god]
     if "tryggbruk" in d and not trygg_bruk_sjekket():
         d = uten_trygg_bruk(d)
+    d = uten_usjekkede(d)
     for side in (s for s in TEMASIDER if s in d):
         for x in d[side]["deler"]:
             x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
@@ -1105,6 +1108,13 @@ def trygg_bruk_sjekket():
     return bool(x.get("ok") and x.get("navn") and x.get("dato"))
 
 
+def uten_usjekkede(d):
+    """Returnerer en kopi uten sidene i FAGSJEKK som ingen fagperson har skrevet under på. Kildene deres brukes av andre sider og blir stående."""
+    x = les("data/publisering.json").get("fagsjekk", {})
+    bort = [s for s in FAGSJEKK if s in d and not all(x.get(s, {}).get(k) for k in ("ok", "navn", "dato"))]
+    return {k: v for k, v in d.items() if k not in bort}
+
+
 def uten_trygg_bruk(d):
     """Returnerer en kopi uten siden om trygg bruk og uten kildene som bare den bruker."""
     d = copy.deepcopy(d)
@@ -1125,6 +1135,11 @@ def uten_stromraad(d):
     for m in d["maskiner"]:
         m["belegg"].pop("spenning", None)
         m.update(copy.deepcopy(FELT["spenning"]))
+        for start in u["strom_avsnitt"].get(m["id"], []):  # avsnitt i artikkelen med råd om strøm
+            for_ = len(m["artikkel"]["avsnitt"])
+            m["artikkel"]["avsnitt"] = [x for x in m["artikkel"]["avsnitt"] if not x["tekst"]["no"].startswith(start)]
+            if len(m["artikkel"]["avsnitt"]) == for_:
+                raise Feil(f"Fant ikke avsnittet om strøm i {m['id']}: {start}")
     return d
 
 
@@ -1218,6 +1233,41 @@ def kontroller_omregning(o, kilder):
     return f
 
 
+def mangler_i_oversiktene(d):
+    """Steder og personer som står i artiklene, men mangler på kartet eller på «Personene over tid».
+    Landet står alltid ved stedet første gang det nevnes, så «Randers i Danmark» er nok til å finne et sted som mangler."""
+    steder = d["steder"]["steder"]
+    kjente = {w.casefold() for p in steder for w in p["ord"]} | {p["navn"]["no"].casefold() for p in steder} | {w.casefold() for w in les("data/ikke-steder.json")}
+    # Merker, firmaer og personer er ikke steder.
+    kjente |= {x["navn"].casefold() + e for x in [*({"navn": n} for n in d["merker"]), *d.get("personnettverk", {}).get("personer", [])] for e in ("", "s")}
+    land = sorted({(p["land"] or p["navn"])["no"] for p in steder if p["land"] or p["type"] == "land"}, key=len, reverse=True)
+    ord_ = r"(?:St\. )?[A-ZÆØÅÄÖÜÉ][\w’'-]+"
+    monster = re.compile(rf"(?<![\w’-])({ord_}(?: (?:(?:de|la|am|an der|sur|del|do) )?{ord_})*) (?:i|på|sør i|nord i|vest i|øst i) (?:{'|'.join(map(re.escape, land))})(?![\w-])")
+    funn = {}
+
+    def les_i(x, side):
+        if isinstance(x, dict):
+            if isinstance(x.get("tekst"), dict) and isinstance(x["tekst"].get("no"), str):
+                tekst = re.sub(r"\[\[[^|\]]+\|([^\]]+)\]\]", r"\1", x["tekst"]["no"])
+                for m in monster.finditer(tekst):
+                    deler = m[1].split()
+                    if not any(" ".join(deler[i:]).casefold() in kjente for i in range(len(deler))):
+                        funn.setdefault(m[1], set()).add(side)
+            for y in x.values():
+                les_i(y, side)
+        elif isinstance(x, list):
+            for y in x:
+                les_i(y, side)
+    for side in (*TEMASIDER, "historie", "maskiner", "merker", "fabrikker", "sytips"):
+        if side in d:
+            les_i(d[side], side)
+    ut = [f"stedet {n} mangler i data/steder.json ({', '.join(sorted(s))})" for n, s in sorted(funn.items())]
+    if "personnettverk" in d:
+        folk = {p["id"] for p in d["personnettverk"]["personer"]}
+        ut += [f"personen {s} mangler i data/personnettverk.json" for s in TEMASIDER if s in d and d[s].get("person") and s not in folk]
+    return ut
+
+
 def kontroller_alt():
     d = last()
     krev_gyldig(d)
@@ -1227,6 +1277,8 @@ def kontroller_alt():
             raise Feil("\n".join(feil))
     print("Alt er gyldig.")
     for f in apa.feil(les("data/apa.json"), d["kilder"]):
+        print("Varsel: " + f)
+    for f in mangler_i_oversiktene(d):
         print("Varsel: " + f)
     uten = [k for k in uten_emneord(d) if next(x for x in d["kilder"] if x["id"] == k)["status"] != "rejected"]
     if uten:
@@ -1248,7 +1300,7 @@ def utkast():
         raise Feil("Utkastet ble ikke bygd: data/kilder.json har avviste kilder. De skal bare ligge i den private listen.")
     if not trygg_bruk_sjekket():
         d = uten_trygg_bruk(d)
-    d = uten_ventende(d)
+    d = uten_ventende(uten_usjekkede(d))
     for k in d["kilder"]:
         if k["status"] == "on_hold":  # «på vent» er bare for redaktøren
             k.update(status="unchecked", kontrollert_av="", kontrollert_dato="")
@@ -1332,7 +1384,7 @@ def notat(m, d):
             if "mellomtittel" in x:
                 l += [f"### {x['mellomtittel']['no']}", ""]
             nr = ", ".join(str(kilder[i]["nr"]) for i in x["kilder"])
-            l += [("- " if x.get("punkt") else "") + ren(x["tekst"]["no"]) + (f" ({nr})" if nr else ""), ""]
+            l += [("- " if x.get("punkt") else "1. " if x.get("steg") else "") + ren(x["tekst"]["no"]) + (f" ({nr})" if nr else ""), ""]
     l += ["", "## Opplysninger", ""]
     for k, b in m["belegg"].items():
         l.append(f"- **{navn['f_' + k][0]}:** {b['tekst']['no']} ({', '.join(str(n) for n in sorted(kilder[i]['nr'] for i in b['kilder'])) or 'mangler kilde'})" + (f". {b['merknad']['no']}" if b.get("merknad") else ""))

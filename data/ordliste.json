@@ -1,396 +1,653 @@
 [
-  {
-    "id": "griper",
-    "no": "griper",
-    "da": "griber",
-    "sv": "gripare",
-    "en": "hook",
-    "de": "Greifer",
-    "forklaring": {
-      "no": "Delen under stingplaten som fanger overtråden og lager stinget.",
-      "da": "Delen under stingpladen, som fanger overtråden og danner stinget.",
-      "sv": "Delen under stygnplåten som fångar övertråden och bildar stygnet.",
-      "en": "The part under the throat plate that catches the upper thread and forms the stitch.",
-      "de": "Das Teil unter der Stichplatte, das den Oberfaden fängt und den Stich bildet."
-    },
-    "synonymer": [
-      "skyttel",
-      "shuttle"
-    ]
+ {
+  "id": "griper",
+  "no": "griper",
+  "da": "griber",
+  "sv": "gripare",
+  "en": "hook",
+  "de": "Greifer",
+  "forklaring": {
+   "no": "Delen under stingplaten som fanger overtråden og lager stinget.",
+   "da": "Delen under stingpladen, som fanger overtråden og danner stinget.",
+   "sv": "Delen under stygnplåten som fångar övertråden och bildar stygnet.",
+   "en": "The part under the throat plate that catches the upper thread and forms the stitch.",
+   "de": "Das Teil unter der Stichplatte, das den Oberfaden fängt und den Stich bildet."
   },
-  {
-    "id": "transportor",
-    "no": "transportør",
-    "da": "transportør",
-    "sv": "matare",
-    "en": "feed dog",
-    "de": "Transporteur",
-    "forklaring": {
-      "no": "Tennene som skyver stoffet framover.",
-      "da": "Tænderne, som skubber stoffet fremad.",
-      "sv": "Tänderna som skjuter tyget framåt.",
-      "en": "The teeth that move the fabric along.",
-      "de": "Die Zähne, die den Stoff vorwärtsschieben."
-    },
-    "synonymer": [
-      "mater"
-    ]
+  "synonymer": [
+   "skyttel",
+   "shuttle"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Griperen ligger under stoffet, der du vanligvis ikke ser den. Når nålen er på vei opp igjen, danner tråden en liten løkke. Spissen på griperen går inn i løkken og fører den rundt spolen, slik at overtråden og undertråden låser seg i hverandre. Eldre symaskiner har ofte en skyttel, som går fram og tilbake eller svinger. Andre har en griper som går rundt. Lo og trådrester ved griperen kan gi hoppesting og trådfloker.",
+    "da": "Griberen ligger under stoffet, hvor du normalt ikke ser den. Når nålen er på vej op igen, danner tråden en lille løkke. Spidsen på griberen går ind i løkken og fører den rundt om spolen, så overtråden og undertråden låser sig i hinanden. Ældre symaskiner har ofte en skytte, som går frem og tilbage eller svinger. Andre har en griber, som går rundt. Fnug og trådrester ved griberen kan give springsting og trådfiltre.",
+    "sv": "Griparen sitter under tyget, där du oftast inte ser den. När nålen är på väg upp igen bildar tråden en liten ögla. Griparens spets går in i öglan och för den runt spolen, så att övertråden och undertråden låser sig i varandra. Äldre symaskiner har ofta en skyttel som går fram och tillbaka eller svänger. Andra har en gripare som går runt. Ludd och trådrester vid griparen kan ge hoppstygn och trådtrassel.",
+    "en": "The hook sits under the fabric, where you normally do not see it. As the needle starts to rise again, the thread forms a small loop. The point of the hook enters the loop and carries it around the bobbin, so that the upper and lower threads lock together. Older sewing machines often have a shuttle that moves back and forth or swings. Others have a hook that turns all the way round. Lint and thread ends around the hook can cause skipped stitches and tangles.",
+    "de": "Der Greifer liegt unter dem Stoff, wo du ihn normalerweise nicht siehst. Wenn die Nadel wieder nach oben geht, bildet der Faden eine kleine Schlinge. Die Greiferspitze fährt in die Schlinge und führt sie um die Spule, sodass sich Ober- und Unterfaden verschlingen. Ältere Nähmaschinen haben oft ein Schiffchen, das hin- und hergeht oder schwingt. Andere haben einen umlaufenden Greifer. Flusen und Fadenreste am Greifer können Fehlstiche und Fadenknäuel verursachen."
+   }
   },
-  {
-    "id": "stingplate",
-    "no": "stingplate",
-    "da": "stingplade",
-    "sv": "stygnplåt",
-    "en": "throat plate",
-    "de": "Stichplatte",
-    "forklaring": {
-      "no": "Metallplaten under nålen.",
-      "da": "Metalpladen under nålen.",
-      "sv": "Metallplattan under nålen.",
-      "en": "The metal plate beneath the needle.",
-      "de": "Die Metallplatte unter der Nadel."
-    },
-    "synonymer": [
-      "needle plate"
-    ]
+  "sider": [
+   "virker",
+   "utvikling"
+  ]
+ },
+ {
+  "id": "transportor",
+  "no": "transportør",
+  "da": "transportør",
+  "sv": "matare",
+  "en": "feed dog",
+  "de": "Transporteur",
+  "forklaring": {
+   "no": "Tennene som skyver stoffet framover.",
+   "da": "Tænderne, som skubber stoffet fremad.",
+   "sv": "Tänderna som skjuter tyget framåt.",
+   "en": "The teeth that move the fabric along.",
+   "de": "Die Zähne, die den Stoff vorwärtsschieben."
   },
-  {
-    "id": "spole",
-    "no": "spole",
-    "da": "spole",
-    "sv": "spole",
-    "en": "bobbin",
-    "de": "Spule",
-    "forklaring": {
-      "no": "Den lille snellen med undertråd.",
-      "da": "Den lille spole med undertråd.",
-      "sv": "Den lilla rullen med undertråd.",
-      "en": "The small reel that holds the lower thread.",
-      "de": "Die kleine Rolle mit dem Unterfaden."
-    },
-    "synonymer": [
-      "undertråd"
-    ]
+  "synonymer": [
+   "mater"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Transportøren stikker opp gjennom stingplaten som små, skrå tenner. Den løfter seg, skyver stoffet ett sting framover, går ned og tilbake, og begynner på nytt. Hvor langt den skyver, avgjør stinglengden. Transportøren gjør arbeidet, så du skal bare styre stoffet, ikke dra i det. Drar du, kan nålen bøye seg eller brekke. På noen symaskiner kan tennene senkes, for eksempel når du skal stoppe hull eller brodere fritt.",
+    "da": "Transportøren stikker op gennem stingpladen som små, skrå tænder. Den løfter sig, skubber stoffet ét sting frem, går ned og tilbage og begynder forfra. Hvor langt den skubber, bestemmer stinglængden. Transportøren gør arbejdet, så du skal kun styre stoffet, ikke trække i det. Trækker du, kan nålen bøje eller knække. På nogle symaskiner kan tænderne sænkes, for eksempel når du skal stoppe huller eller brodere frit.",
+    "sv": "Mataren sticker upp genom stygnplåten som små, sneda tänder. Den lyfter sig, skjuter tyget ett stygn framåt, går ner och tillbaka och börjar om. Hur långt den skjuter avgör stygnlängden. Mataren gör arbetet, så du ska bara styra tyget, inte dra i det. Drar du kan nålen böjas eller gå av. På en del symaskiner kan tänderna sänkas, till exempel när du ska laga hål eller brodera fritt.",
+    "en": "The feed dog shows through the throat plate as small, slanted teeth. It rises, moves the fabric forward by one stitch, drops, goes back and starts again. How far it moves decides the stitch length. The feed dog does the work, so you only guide the fabric and do not pull it. If you pull, the needle may bend or break. On some sewing machines the teeth can be lowered, for example for darning or free embroidery.",
+    "de": "Der Transporteur ragt mit kleinen, schrägen Zähnen durch die Stichplatte. Er hebt sich, schiebt den Stoff um einen Stich weiter, senkt sich, geht zurück und beginnt von vorn. Wie weit er schiebt, bestimmt die Stichlänge. Der Transporteur macht die Arbeit, du führst den Stoff also nur und ziehst nicht daran. Wenn du ziehst, kann sich die Nadel verbiegen oder brechen. Bei manchen Nähmaschinen lassen sich die Zähne versenken, zum Beispiel zum Stopfen oder freien Sticken."
+   }
   },
-  {
-    "id": "spolehus",
-    "no": "spolehus",
-    "da": "spolekapsel",
-    "sv": "spolkapsel",
-    "en": "bobbin case",
-    "de": "Spulenkapsel",
-    "forklaring": {
-      "no": "Holder spolen og gir undertråden motstand.",
-      "da": "Holder spolen og giver undertråden modstand.",
-      "sv": "Håller spolen och ger undertråden motstånd.",
-      "en": "Holds the bobbin and gives the lower thread its tension.",
-      "de": "Hält die Spule und gibt dem Unterfaden Widerstand."
-    },
-    "synonymer": [
-      "spolehus",
-      "spolhus"
-    ]
+  "sider": [
+   "virker",
+   "utvikling"
+  ]
+ },
+ {
+  "id": "stingplate",
+  "no": "stingplate",
+  "da": "stingplade",
+  "sv": "stygnplåt",
+  "en": "throat plate",
+  "de": "Stichplatte",
+  "forklaring": {
+   "no": "Metallplaten under nålen.",
+   "da": "Metalpladen under nålen.",
+   "sv": "Metallplattan under nålen.",
+   "en": "The metal plate beneath the needle.",
+   "de": "Die Metallplatte unter der Nadel."
   },
-  {
-    "id": "trykkfot",
-    "no": "trykkfot",
-    "da": "trykfod",
-    "sv": "pressarfot",
-    "en": "presser foot",
-    "de": "Nähfuß",
-    "forklaring": {
-      "no": "Foten som holder stoffet nede.",
-      "da": "Foden, som holder stoffet nede.",
-      "sv": "Foten som håller ner tyget.",
-      "en": "The foot that holds the fabric down.",
-      "de": "Der Fuß, der den Stoff niederhält."
-    },
-    "synonymer": [
-      "syfot"
-    ]
+  "synonymer": [
+   "needle plate"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Stingplaten har et hull til nålen og spalter til transportøren. Et lite, rundt hull holder tynt stoff godt nede når du syr rettsøm. Et bredt hull gir nålen plass til å svinge når du syr zigzag. Streker på platen viser avstanden til nålen, så du kan holde sømmonnet jevnt. Se etter hakk rundt hullet, for de kan rive i tråden.",
+    "da": "Stingpladen har et hul til nålen og sprækker til transportøren. Et lille, rundt hul holder tyndt stof godt nede, når du syr ligesøm. Et bredt hul giver nålen plads til at svinge, når du syr zigzag. Streger på pladen viser afstanden til nålen, så du kan holde sømrummet jævnt. Se efter hakker rundt om hullet, for de kan rive i tråden.",
+    "sv": "Stygnplåten har ett hål för nålen och springor för mataren. Ett litet, runt hål håller tunt tyg på plats när du syr raksöm. Ett brett hål ger nålen plats att svänga när du syr sicksack. Linjer på plåten visar avståndet till nålen, så att du kan hålla sömsmånen jämn. Titta efter hack runt hålet, för de kan slita i tråden.",
+    "en": "The throat plate has a hole for the needle and slots for the feed dog. A small round hole keeps thin fabric well supported when you sew a straight stitch. A wide hole gives the needle room to swing when you sew zigzag. Lines on the plate show the distance from the needle, so you can keep the seam allowance even. Look for nicks around the hole, as they can fray the thread.",
+    "de": "Die Stichplatte hat ein Loch für die Nadel und Schlitze für den Transporteur. Ein kleines, rundes Loch stützt dünnen Stoff gut, wenn du Geradstich nähst. Ein breites Loch gibt der Nadel Platz zum Schwingen, wenn du Zickzack nähst. Linien auf der Platte zeigen den Abstand zur Nadel, damit die Nahtzugabe gleichmäßig bleibt. Achte auf Kerben am Loch, denn sie können den Faden aufreiben."
+   }
   },
-  {
-    "id": "friarm",
-    "no": "friarm",
-    "da": "friarm",
-    "sv": "friarm",
-    "en": "free arm",
-    "de": "Freiarm",
-    "forklaring": {
-      "no": "Smal arm som lar deg træ ermer og bukseben rundt symaskinen.",
-      "da": "Smal arm, så du kan trække ærmer og bukseben rundt om symaskinen.",
-      "sv": "Smal arm som låter dig trä ärmar och byxben runt symaskinen.",
-      "en": "A narrow arm that lets you slide sleeves and trouser legs around it.",
-      "de": "Schmaler Arm, über den du Ärmel und Hosenbeine ziehen kannst."
-    },
-    "synonymer": [
-      "fri arm"
-    ]
+  "sider": [
+   "virker"
+  ]
+ },
+ {
+  "id": "spole",
+  "no": "spole",
+  "da": "spole",
+  "sv": "spole",
+  "en": "bobbin",
+  "de": "Spule",
+  "forklaring": {
+   "no": "Den lille snellen med undertråd.",
+   "da": "Den lille spole med undertråd.",
+   "sv": "Den lilla rullen med undertråd.",
+   "en": "The small reel that holds the lower thread.",
+   "de": "Die kleine Rolle mit dem Unterfaden."
   },
-  {
-    "id": "zigzag",
-    "no": "zigzagsøm",
-    "da": "zigzagsøm",
-    "sv": "sicksacksöm",
-    "en": "zigzag",
-    "de": "Zickzack",
-    "forklaring": {
-      "no": "Nålen svinger fra side til side, så sømmen blir takkete og tøyelig.",
-      "da": "Nålen svinger fra side til side, så sømmen bliver takket og elastisk.",
-      "sv": "Nålen svänger från sida till sida, så att sömmen blir taggig och töjbar.",
-      "en": "The needle swings from side to side, making a jagged, stretchy seam.",
-      "de": "Die Nadel schwingt hin und her, die Naht wird zackig und dehnbar."
-    },
-    "synonymer": [
-      "sikksakk",
-      "sikk-sakk",
-      "sikksakksøm",
-      "zig zag",
-      "zig-zag",
-      "zigzag",
-      "sicksack"
-    ]
+  "synonymer": [
+   "undertråd"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Du vikler undertråden på spolen, ofte på en egen spolevikler på symaskinen. Spolen må være av riktig type. To spoler kan se like ut, men ha litt ulik høyde eller diameter, og da blir stingene ujevne. Lange, smale spoler hører til i skyttelen på mange av de eldste symaskinene. Tråden skal ligge jevnt og fast, uten å bule ut.",
+    "da": "Du vikler undertråden på spolen, ofte på en særlig spoleopvikler på symaskinen. Spolen skal være af den rigtige type. To spoler kan ligne hinanden, men have lidt forskellig højde eller diameter, og så bliver stingene ujævne. Lange, smalle spoler hører til i skytten på mange af de ældste symaskiner. Tråden skal ligge jævnt og fast uden at bule ud.",
+    "sv": "Du spolar undertråden på spolen, ofta med en särskild spolapparat på symaskinen. Spolen måste vara av rätt typ. Två spolar kan se likadana ut men ha lite olika höjd eller diameter, och då blir stygnen ojämna. Långa, smala spolar hör till skytteln på många av de äldsta symaskinerna. Tråden ska ligga jämnt och fast utan att bukta ut.",
+    "en": "You wind the lower thread onto the bobbin, often with a bobbin winder on the sewing machine itself. The bobbin must be the right type. Two bobbins can look alike but differ slightly in height or diameter, and then the stitches become uneven. Long, narrow bobbins belong in the shuttle of many of the oldest sewing machines. The thread should lie evenly and firmly without bulging.",
+    "de": "Du wickelst den Unterfaden auf die Spule, oft mit einem eigenen Spuler an der Nähmaschine. Die Spule muss vom richtigen Typ sein. Zwei Spulen können gleich aussehen, aber etwas unterschiedlich hoch oder breit sein, und dann werden die Stiche ungleichmäßig. Lange, schmale Spulen gehören in das Schiffchen vieler sehr alter Nähmaschinen. Der Faden soll gleichmäßig und fest liegen, ohne sich zu wölben."
+   }
   },
-  {
-    "id": "rettsom",
-    "no": "rettsøm",
-    "da": "ligesøm",
-    "sv": "raksöm",
-    "en": "straight stitch",
-    "de": "Geradstich",
-    "forklaring": {
-      "no": "Sting i en rett linje.",
-      "da": "Sting i en lige linje.",
-      "sv": "Stygn i en rak linje.",
-      "en": "Stitches in a straight line.",
-      "de": "Stiche in einer geraden Linie."
-    },
-    "synonymer": []
+  "sider": [
+   "virker"
+  ]
+ },
+ {
+  "id": "spolehus",
+  "no": "spolehus",
+  "da": "spolekapsel",
+  "sv": "spolkapsel",
+  "en": "bobbin case",
+  "de": "Spulenkapsel",
+  "forklaring": {
+   "no": "Holder spolen og gir undertråden motstand.",
+   "da": "Holder spolen og giver undertråden modstand.",
+   "sv": "Håller spolen och ger undertråden motstånd.",
+   "en": "Holds the bobbin and gives the lower thread its tension.",
+   "de": "Hält die Spule und gibt dem Unterfaden Widerstand."
   },
-  {
-    "id": "treadle",
-    "no": "tråkkemaskin",
-    "da": "trædemaskine",
-    "sv": "trampmaskin",
-    "en": "treadle machine",
-    "de": "Tretnähmaschine",
-    "forklaring": {
-      "no": "Symaskin du driver med føttene på en stor pedal.",
-      "da": "Symaskine, som du driver med fødderne på en stor pedal.",
-      "sv": "Symaskin som du driver med fötterna på en stor trampa.",
-      "en": "A sewing machine you drive with your feet on a large pedal.",
-      "de": "Nähmaschine, die du mit den Füßen auf einem großen Pedal antreibst."
-    },
-    "synonymer": [
-      "trømaskin",
-      "trømaskine",
-      "treadle",
-      "tråkke",
-      "trædeværk",
-      "trampa"
-    ]
+  "synonymer": [
+   "spolehus",
+   "spolhus"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Spolen ligger i spolehuset. Tråden går under en liten fjær av metall som bremser den, og en liten skrue på fjæren endrer motstanden. På noen symaskiner tar du spolehuset ut for å bytte spole. På andre sitter det fast, og du legger spolen rett i. Mangler spolehuset på en gammel symaskin, kan den ikke sy låsesting før du har funnet et som passer til modellen.",
+    "da": "Spolen ligger i spolekapslen. Tråden går under en lille metalfjeder, som bremser den, og en lille skrue på fjederen ændrer modstanden. På nogle symaskiner tager du spolekapslen ud for at skifte spole. På andre sidder den fast, og du lægger spolen direkte i. Mangler spolekapslen på en gammel symaskine, kan den ikke sy låsesting, før du har fundet en, der passer til modellen.",
+    "sv": "Spolen ligger i spolkapseln. Tråden går under en liten metallfjäder som bromsar den, och en liten skruv på fjädern ändrar motståndet. På en del symaskiner tar du ut spolkapseln för att byta spole. På andra sitter den fast och du lägger spolen direkt i. Saknas spolkapseln på en gammal symaskin kan den inte sy låsstygn förrän du har hittat en som passar modellen.",
+    "en": "The bobbin sits in the bobbin case. The thread runs under a small metal spring that slows it, and a tiny screw on the spring changes the resistance. On some sewing machines you take the case out to change the bobbin. On others it stays in place and you drop the bobbin straight in. If the case is missing from an old sewing machine, it cannot sew a lockstitch until you find one that fits the model.",
+    "de": "Die Spule liegt in der Spulenkapsel. Der Faden läuft unter einer kleinen Metallfeder, die ihn bremst, und eine kleine Schraube an der Feder verändert den Widerstand. Bei manchen Nähmaschinen nimmst du die Kapsel zum Spulenwechsel heraus. Bei anderen bleibt sie fest, und du legst die Spule direkt ein. Fehlt die Kapsel an einer alten Nähmaschine, kann diese keinen Steppstich nähen, bis du eine passende für das Modell gefunden hast."
+   }
   },
-  {
-    "id": "haandsveiv",
-    "no": "håndsveiv",
-    "da": "håndsving",
-    "sv": "handvev",
-    "en": "hand crank",
-    "de": "Handkurbel",
-    "forklaring": {
-      "no": "Symaskin du driver ved å sveive med høyre hånd.",
-      "da": "Symaskine, som du driver ved at dreje et sving med højre hånd.",
-      "sv": "Symaskin som du driver genom att veva med höger hand.",
-      "en": "A sewing machine you drive by cranking with the right hand.",
-      "de": "Nähmaschine, die du mit der rechten Hand kurbelst."
-    },
-    "synonymer": [
-      "sveivemaskin",
-      "hånddrevet"
-    ]
+  "sider": [
+   "virker"
+  ]
+ },
+ {
+  "id": "trykkfot",
+  "no": "trykkfot",
+  "da": "trykfod",
+  "sv": "pressarfot",
+  "en": "presser foot",
+  "de": "Nähfuß",
+  "forklaring": {
+   "no": "Foten som holder stoffet nede.",
+   "da": "Foden, som holder stoffet nede.",
+   "sv": "Foten som håller ner tyget.",
+   "en": "The foot that holds the fabric down.",
+   "de": "Der Fuß, der den Stoff niederhält."
   },
-  {
-    "id": "haandhjul",
-    "no": "håndhjul",
-    "da": "håndhjul",
-    "sv": "handhjul",
-    "en": "handwheel",
-    "de": "Handrad",
-    "forklaring": {
-      "no": "Hjulet på høyre side som flytter nålen for hånd.",
-      "da": "Hjulet på højre side, som flytter nålen med håndkraft.",
-      "sv": "Hjulet på höger sida som flyttar nålen för hand.",
-      "en": "The wheel on the right that moves the needle by hand.",
-      "de": "Das Rad rechts, mit dem du die Nadel von Hand bewegst."
-    },
-    "synonymer": [
-      "svinghjul",
-      "balance wheel"
-    ]
+  "synonymer": [
+   "syfot"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Trykkfoten presser stoffet mot transportøren, så det flytter seg jevnt. Du løfter den med en spak bak på symaskinen og senker den før du syr. Glemmer du å senke den, blir det gjerne trådfloker under stoffet. Det finnes egne trykkføtter til glidelås, knapphull, fald og mye annet. Festet og høyden er ikke like på alle symaskiner, så sjekk hva som passer før du kjøper.",
+    "da": "Trykfoden presser stoffet mod transportøren, så det flytter sig jævnt. Du løfter den med en arm bag på symaskinen og sænker den, før du syr. Glemmer du at sænke den, kommer der let trådfiltre under stoffet. Der findes særlige trykfødder til lynlås, knaphuller, søm og meget andet. Fæstet og højden er ikke ens på alle symaskiner, så tjek, hvad der passer, før du køber.",
+    "sv": "Pressarfoten trycker tyget mot mataren, så att det rör sig jämnt. Du lyfter den med en spak på baksidan av symaskinen och sänker den innan du syr. Glömmer du att sänka den blir det lätt trådtrassel under tyget. Det finns särskilda pressarfötter för dragkedja, knapphål, fåll och mycket annat. Fästet och höjden är inte lika på alla symaskiner, så kontrollera vad som passar innan du köper.",
+    "en": "The presser foot holds the fabric against the feed dog so that it moves evenly. You raise it with a lever at the back of the sewing machine and lower it before you sew. If you forget to lower it, thread often tangles under the fabric. There are special feet for zips, buttonholes, hems and much more. The fitting and height are not the same on all sewing machines, so check what fits before you buy.",
+    "de": "Der Nähfuß drückt den Stoff gegen den Transporteur, damit er sich gleichmäßig bewegt. Du hebst ihn mit einem Hebel an der Rückseite der Nähmaschine und senkst ihn vor dem Nähen. Vergisst du das Senken, bilden sich leicht Fadenknäuel unter dem Stoff. Es gibt besondere Füße für Reißverschlüsse, Knopflöcher, Säume und vieles mehr. Befestigung und Höhe sind nicht bei allen Nähmaschinen gleich, prüfe also vor dem Kauf, was passt."
+   }
   },
-  {
-    "id": "traadspenning",
-    "no": "trådspenning",
-    "da": "trådspænding",
-    "sv": "trådspänning",
-    "en": "thread tension",
-    "de": "Fadenspannung",
-    "forklaring": {
-      "no": "Hvor stramt tråden holdes. Avgjør om stinget blir jevnt.",
-      "da": "Hvor stramt tråden holdes. Afgør, om stinget bliver jævnt.",
-      "sv": "Hur hårt tråden hålls. Avgör om stygnet blir jämnt.",
-      "en": "How tightly the thread is held. Decides whether the stitch is even.",
-      "de": "Wie straff der Faden gehalten wird. Davon hängt ab, ob der Stich gleichmäßig wird."
-    },
-    "synonymer": []
+  "sider": [
+   "tilbehor",
+   "utvikling"
+  ]
+ },
+ {
+  "id": "friarm",
+  "no": "friarm",
+  "da": "friarm",
+  "sv": "friarm",
+  "en": "free arm",
+  "de": "Freiarm",
+  "forklaring": {
+   "no": "Smal arm som lar deg træ ermer og bukseben rundt symaskinen.",
+   "da": "Smal arm, så du kan trække ærmer og bukseben rundt om symaskinen.",
+   "sv": "Smal arm som låter dig trä ärmar och byxben runt symaskinen.",
+   "en": "A narrow arm that lets you slide sleeves and trouser legs around it.",
+   "de": "Schmaler Arm, über den du Ärmel und Hosenbeine ziehen kannst."
   },
-  {
-    "id": "knespak",
-    "no": "knespak",
-    "da": "knæarm",
-    "sv": "knäspak",
-    "en": "knee lever",
-    "de": "Kniehebel",
-    "forklaring": {
-      "no": "Spak du styrer med kneet. På noen symaskiner gir den fart.",
-      "da": "Arm, som du styrer med knæet. På nogle symaskiner regulerer den farten.",
-      "sv": "Spak som du styr med knät. På vissa symaskiner reglerar den farten.",
-      "en": "A lever worked with your knee. On some sewing machines it controls the speed.",
-      "de": "Hebel, den du mit dem Knie steuerst. Bei manchen Nähmaschinen regelt er die Geschwindigkeit."
-    },
-    "synonymer": [
-      "kneløfter",
-      "knæløfter"
-    ]
-  },
-  {
-    "id": "naal15x1",
-    "no": "15x1",
-    "da": "15x1",
-    "sv": "15x1",
-    "en": "15x1",
-    "de": "130/705 H",
-    "forklaring": {
-      "no": "Vanlig husholdningsnål. Selges i dag som 130/705 H.",
-      "da": "Almindelig husholdningsnål. Sælges i dag som 130/705 H.",
-      "sv": "Vanlig hushållsnål. Säljs i dag som 130/705 H.",
-      "en": "The ordinary household needle. Sold today as 130/705 H.",
-      "de": "Übliche Haushaltsnadel. Heute als 130/705 H verkauft."
-    },
-    "synonymer": [
-      "130/705",
-      "130/705 H",
-      "705",
-      "2020",
-      "HAx1",
-      "705 H"
-    ]
-  },
-  {
-    "id": "naal",
-    "no": "nål",
-    "da": "nål",
-    "sv": "nål",
-    "en": "needle",
-    "de": "Nadel",
-    "forklaring": {
-      "no": "Symaskinnålen har øyet nede ved spissen og fører overtråden gjennom stoffet.",
-      "da": "Symaskinenålen har øjet nede ved spidsen og fører overtråden gennem stoffet.",
-      "sv": "Symaskinsnålen har ögat nere vid spetsen och för övertråden genom tyget.",
-      "en": "A sewing machine needle has its eye near the point and carries the upper thread through the fabric.",
-      "de": "Die Nähmaschinennadel hat das Öhr nahe der Spitze und führt den Oberfaden durch den Stoff."
-    },
-    "synonymer": []
-  },
-  {
-    "id": "traadgiver",
-    "no": "trådgiver",
-    "da": "trådgiver",
-    "sv": "trådgivare",
-    "en": "take-up lever",
-    "de": "Fadenhebel",
-    "forklaring": {
-      "no": "Armen som går opp og ned foran på symaskinen. Den gir ut tråd og strammer stinget.",
-      "da": "Armen, som går op og ned foran på symaskinen. Den giver tråd ud og strammer stinget.",
-      "sv": "Armen som går upp och ner framtill på symaskinen. Den ger ut tråd och drar åt stygnet.",
-      "en": "The arm that moves up and down at the front of the sewing machine. It gives out thread and pulls the stitch tight.",
-      "de": "Der Hebel, der vorn an der Nähmaschine auf und ab geht. Er gibt Faden frei und zieht den Stich fest."
-    },
-    "synonymer": [
-      "Fadengeber"
-    ]
-  },
-  {
-    "id": "overtraad",
-    "no": "overtråd",
-    "da": "overtråd",
-    "sv": "övertråd",
-    "en": "upper thread",
-    "de": "Oberfaden",
-    "forklaring": {
-      "no": "Tråden som går gjennom nålen.",
-      "da": "Tråden, som går gennem nålen.",
-      "sv": "Tråden som går genom nålen.",
-      "en": "The thread that runs through the needle.",
-      "de": "Der Faden, der durch die Nadel läuft."
-    },
-    "synonymer": [
-      "needle thread"
-    ]
-  },
-  {
-    "id": "undertraad",
-    "no": "undertråd",
-    "da": "undertråd",
-    "sv": "undertråd",
-    "en": "lower thread",
-    "de": "Unterfaden",
-    "forklaring": {
-      "no": "Tråden på spolen under stoffet.",
-      "da": "Tråden på spolen under stoffet.",
-      "sv": "Tråden på spolen under tyget.",
-      "en": "The thread on the bobbin under the fabric.",
-      "de": "Der Faden auf der Spule unter dem Stoff."
-    },
-    "synonymer": [
-      "bobbin thread"
-    ]
-  },
-  {
-    "id": "laasesting",
-    "no": "låsesting",
-    "da": "låsesting",
-    "sv": "låsstygn",
-    "en": "lockstitch",
-    "de": "Steppstich",
-    "forklaring": {
-      "no": "Sting der overtråd og undertråd er låst i hverandre midt i stoffet.",
-      "da": "Sting, hvor overtråd og undertråd er låst i hinanden midt i stoffet.",
-      "sv": "Stygn där övertråd och undertråd är låsta i varandra mitt i tyget.",
-      "en": "A stitch in which the upper and lower threads are locked together in the middle of the fabric.",
-      "de": "Stich, bei dem Ober- und Unterfaden in der Mitte des Stoffs ineinander verschlungen sind."
-    },
-    "synonymer": [
-      "stikkesting",
-      "Doppelsteppstich"
-    ]
-  },
-  {
-    "id": "kjedesting",
-    "no": "kjedesting",
-    "da": "kædesting",
-    "sv": "kedjestygn",
-    "en": "chain stitch",
-    "de": "Kettenstich",
-    "forklaring": {
-      "no": "Sting der trådløkkene henger i hverandre som en kjede.",
-      "da": "Sting, hvor trådløkkerne hænger i hinanden som en kæde.",
-      "sv": "Stygn där trådöglorna hänger ihop som en kedja.",
-      "en": "A stitch in which the loops of thread hang together like a chain.",
-      "de": "Stich, bei dem die Fadenschlingen wie eine Kette ineinanderhängen."
-    },
-    "synonymer": [
-      "kjedesøm"
-    ]
+  "synonymer": [
+   "fri arm"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "På en symaskin med friarm er delen under nålen smal og står fritt ut fra resten. Da kan du træ et erme eller et bukseben rundt den og sy hele veien rundt uten å brette stoffet. På mange modeller setter du på et bord som gjør flaten større når du syr noe stort. Symaskiner uten friarm har en flat plate og står ofte nedfelt i et bord eller en kasse.",
+    "da": "På en symaskine med friarm er delen under nålen smal og står frit ud fra resten. Så kan du trække et ærme eller et bukseben ind over den og sy hele vejen rundt uden at folde stoffet. På mange modeller sætter du et bord på, som gør fladen større, når du syr noget stort. Symaskiner uden friarm har en flad plade og sidder ofte nedfældet i et bord eller en kasse.",
+    "sv": "På en symaskin med friarm är delen under nålen smal och står fritt ut från resten. Då kan du trä en ärm eller ett byxben runt den och sy hela vägen runt utan att vika tyget. På många modeller sätter du på ett bord som gör ytan större när du syr något stort. Symaskiner utan friarm har en plan platta och sitter ofta nedsänkta i ett bord eller en låda.",
+    "en": "On a sewing machine with a free arm, the part under the needle is narrow and stands clear of the rest. You can slip a sleeve or trouser leg over it and sew all the way round without folding the fabric. On many models you add a table that gives a larger surface when you sew something big. Sewing machines without a free arm have a flat bed and often sit sunk into a table or a case.",
+    "de": "Bei einer Nähmaschine mit Freiarm ist der Teil unter der Nadel schmal und steht frei. Du kannst einen Ärmel oder ein Hosenbein darüberziehen und rundherum nähen, ohne den Stoff zu falten. Bei vielen Modellen setzt du einen Tisch an, der die Fläche für große Näharbeiten vergrößert. Nähmaschinen ohne Freiarm haben eine flache Grundplatte und sind oft in einen Tisch oder Kasten eingelassen."
+   }
   }
+ },
+ {
+  "id": "zigzag",
+  "no": "zigzagsøm",
+  "da": "zigzagsøm",
+  "sv": "sicksacksöm",
+  "en": "zigzag",
+  "de": "Zickzack",
+  "forklaring": {
+   "no": "Nålen svinger fra side til side, så sømmen blir takkete og tøyelig.",
+   "da": "Nålen svinger fra side til side, så sømmen bliver takket og elastisk.",
+   "sv": "Nålen svänger från sida till sida, så att sömmen blir taggig och töjbar.",
+   "en": "The needle swings from side to side, making a jagged, stretchy seam.",
+   "de": "Die Nadel schwingt hin und her, die Naht wird zackig und dehnbar."
+  },
+  "synonymer": [
+   "sikksakk",
+   "sikk-sakk",
+   "sikksakksøm",
+   "zig zag",
+   "zig-zag",
+   "zigzag",
+   "sicksack"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Nålen setter annethvert sting til høyre og til venstre mens stoffet går framover. Sømmen kan strekke seg litt, og derfor passer den til strikket og elastisk stoff. Den brukes også langs kanter, så de ikke rakner, og til knapphull. Du velger bredden og lengden hver for seg. Mange eldre symaskiner syr bare rettsøm. Til noen av dem finnes det tilbehør som flytter stoffet fra side til side i stedet for nålen.",
+    "da": "Nålen sætter hvert andet sting til højre og til venstre, mens stoffet går fremad. Sømmen kan strække sig lidt, og derfor passer den til strik og elastisk stof. Den bruges også langs kanter, så de ikke trævler, og til knaphuller. Du vælger bredde og længde hver for sig. Mange ældre symaskiner syr kun ligesøm. Til nogle af dem findes der tilbehør, som flytter stoffet fra side til side i stedet for nålen.",
+    "sv": "Nålen sätter vartannat stygn till höger och till vänster medan tyget går framåt. Sömmen kan töja sig lite och passar därför till trikå och elastiskt tyg. Den används också längs kanter så att de inte fransar sig, och till knapphål. Du väljer bredd och längd var för sig. Många äldre symaskiner syr bara raksöm. Till en del av dem finns tillbehör som flyttar tyget från sida till sida i stället för nålen.",
+    "en": "The needle places every other stitch to the right and to the left while the fabric moves forward. The seam can stretch a little, so it suits knitted and elastic fabric. It is also used along edges to stop them fraying, and for buttonholes. You set the width and the length separately. Many older sewing machines sew only a straight stitch. For some of them there are attachments that move the fabric from side to side instead of the needle.",
+    "de": "Die Nadel setzt die Stiche abwechselnd rechts und links, während der Stoff weiterläuft. Die Naht kann sich etwas dehnen und eignet sich deshalb für Strickstoff und elastischen Stoff. Man verwendet sie auch an Kanten, damit sie nicht ausfransen, und für Knopflöcher. Breite und Länge stellst du getrennt ein. Viele ältere Nähmaschinen nähen nur Geradstich. Für einige gibt es Zubehör, das statt der Nadel den Stoff hin- und herbewegt."
+   }
+  },
+  "sider": [
+   "zigzag",
+   "sommer"
+  ]
+ },
+ {
+  "id": "rettsom",
+  "no": "rettsøm",
+  "da": "ligesøm",
+  "sv": "raksöm",
+  "en": "straight stitch",
+  "de": "Geradstich",
+  "forklaring": {
+   "no": "Sting i en rett linje.",
+   "da": "Sting i en lige linje.",
+   "sv": "Stygn i en rak linje.",
+   "en": "Stitches in a straight line.",
+   "de": "Stiche in einer geraden Linie."
+  },
+  "synonymer": [],
+  "mer": {
+   "tekst": {
+    "no": "Rettsøm er den vanligste sømmen og den eneste mange eldre symaskiner kan sy. Du bruker den til å feste to stoffstykker sammen. Korte sting gir en tett og sterk søm. Lange sting er lettere å ta opp igjen og brukes når du tråkler noe sammen midlertidig. I elastisk stoff kan en vanlig rettsøm ryke når stoffet strekkes.",
+    "da": "Ligesøm er den mest almindelige søm og den eneste, mange ældre symaskiner kan sy. Du bruger den til at sy to stykker stof sammen. Korte sting giver en tæt og stærk søm. Lange sting er lettere at sprætte op og bruges, når du rier noget sammen midlertidigt. I elastisk stof kan en almindelig ligesøm springe, når stoffet strækkes.",
+    "sv": "Raksöm är den vanligaste sömmen och den enda som många äldre symaskiner kan sy. Du använder den för att sy ihop två tygstycken. Korta stygn ger en tät och stark söm. Långa stygn är lättare att sprätta upp och används när du tråcklar ihop något tillfälligt. I elastiskt tyg kan en vanlig raksöm brista när tyget töjs.",
+    "en": "The straight stitch is the most common seam, and the only one many older sewing machines can make. You use it to join two pieces of fabric. Short stitches give a close, strong seam. Long stitches are easier to unpick and are used to hold something together for a while. In stretchy fabric an ordinary straight stitch may break when the fabric is stretched.",
+    "de": "Der Geradstich ist die häufigste Naht und die einzige, die viele ältere Nähmaschinen nähen können. Du verbindest damit zwei Stoffstücke. Kurze Stiche ergeben eine dichte, feste Naht. Lange Stiche lassen sich leichter auftrennen und dienen zum vorläufigen Heften. In elastischem Stoff kann eine gewöhnliche Geradstichnaht reißen, wenn der Stoff gedehnt wird."
+   }
+  },
+  "sider": [
+   "sommer",
+   "virker"
+  ]
+ },
+ {
+  "id": "treadle",
+  "no": "tråkkemaskin",
+  "da": "trædemaskine",
+  "sv": "trampmaskin",
+  "en": "treadle machine",
+  "de": "Tretnähmaschine",
+  "forklaring": {
+   "no": "Symaskin du driver med føttene på en stor pedal.",
+   "da": "Symaskine, som du driver med fødderne på en stor pedal.",
+   "sv": "Symaskin som du driver med fötterna på en stor trampa.",
+   "en": "A sewing machine you drive with your feet on a large pedal.",
+   "de": "Nähmaschine, die du mit den Füßen auf einem großen Pedal antreibst."
+  },
+  "synonymer": [
+   "trømaskin",
+   "trømaskine",
+   "treadle",
+   "tråkke",
+   "trædeværk",
+   "trampa"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Under bordet sitter en bred pedal av jern. Når du vipper den med føttene, går et stort hjul rundt, og en rem fører bevegelsen opp til symaskinen. Du har begge hendene fri og styrer farten selv. Symaskinen trenger ikke strøm. Det tar litt øvelse å få hjulet til å gå jevnt i riktig retning. Går hjulet feil vei, kan tråden sette seg fast. Remmen er en slitedel som kan byttes.",
+    "da": "Under bordet sidder en bred pedal af jern. Når du vipper den med fødderne, går et stort hjul rundt, og en rem fører bevægelsen op til symaskinen. Du har begge hænder fri og styrer selv farten. Symaskinen behøver ikke strøm. Det kræver lidt øvelse at få hjulet til at gå jævnt i den rigtige retning. Går hjulet den forkerte vej, kan tråden sætte sig fast. Remmen er en sliddel, som kan skiftes.",
+    "sv": "Under bordet sitter en bred järnpedal. När du trampar på den går ett stort hjul runt, och en rem för rörelsen upp till symaskinen. Du har båda händerna fria och styr farten själv. Symaskinen behöver ingen el. Det krävs lite övning för att få hjulet att gå jämnt åt rätt håll. Går hjulet åt fel håll kan tråden fastna. Remmen är en slitdel som kan bytas.",
+    "en": "Under the table there is a wide iron pedal. When you rock it with your feet, a large wheel turns and a belt carries the movement up to the sewing machine. Both hands are free and you control the speed yourself. The sewing machine needs no electricity. It takes a little practice to keep the wheel turning evenly in the right direction. If it turns the wrong way, the thread can jam. The belt wears out over time and can be replaced.",
+    "de": "Unter dem Tisch sitzt ein breites Pedal aus Eisen. Wenn du es mit den Füßen wippst, dreht sich ein großes Rad, und ein Riemen überträgt die Bewegung auf die Nähmaschine. Du hast beide Hände frei und bestimmst das Tempo selbst. Die Nähmaschine braucht keinen Strom. Es braucht etwas Übung, bis das Rad gleichmäßig in die richtige Richtung läuft. Läuft es falsch herum, kann sich der Faden verklemmen. Der Riemen ist ein Verschleißteil und lässt sich ersetzen."
+   }
+  },
+  "sider": [
+   "bevare",
+   "virker"
+  ]
+ },
+ {
+  "id": "haandsveiv",
+  "no": "håndsveiv",
+  "da": "håndsving",
+  "sv": "handvev",
+  "en": "hand crank",
+  "de": "Handkurbel",
+  "forklaring": {
+   "no": "Symaskin du driver ved å sveive med høyre hånd.",
+   "da": "Symaskine, som du driver ved at dreje et sving med højre hånd.",
+   "sv": "Symaskin som du driver genom att veva med höger hand.",
+   "en": "A sewing machine you drive by cranking with the right hand.",
+   "de": "Nähmaschine, die du mit der rechten Hand kurbelst."
+  },
+  "synonymer": [
+   "sveivemaskin",
+   "hånddrevet"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Sveiven sitter ved håndhjulet på høyre side. Du sveiver med høyre hånd og styrer stoffet med venstre. Symaskinen er lett å flytte, trenger ikke strøm og kan sy svært sakte. Derfor passer den godt til å øve på og til nøyaktig arbeid. Ulempen er at du bare har én hånd til stoffet. På noen symaskiner kan sveiven settes på eller tas av.",
+    "da": "Håndsvinget sidder ved håndhjulet på højre side. Du drejer med højre hånd og styrer stoffet med venstre. Symaskinen er let at flytte, behøver ikke strøm og kan sy meget langsomt. Derfor egner den sig godt til at øve på og til præcist arbejde. Ulempen er, at du kun har én hånd til stoffet. På nogle symaskiner kan svinget sættes på eller tages af.",
+    "sv": "Handveven sitter vid handhjulet på höger sida. Du vevar med höger hand och styr tyget med vänster. Symaskinen är lätt att flytta, behöver ingen el och kan sy mycket långsamt. Därför passar den bra att öva på och till noggrant arbete. Nackdelen är att du bara har en hand till tyget. På en del symaskiner kan veven sättas på eller tas av.",
+    "en": "The crank sits by the handwheel on the right side. You turn it with your right hand and guide the fabric with your left. The sewing machine is easy to move, needs no electricity and can sew very slowly. That makes it good for practice and for precise work. The drawback is that you have only one hand for the fabric. On some sewing machines the crank can be fitted or removed.",
+    "de": "Die Kurbel sitzt am Handrad auf der rechten Seite. Du kurbelst mit der rechten Hand und führst den Stoff mit der linken. Die Nähmaschine lässt sich leicht versetzen, braucht keinen Strom und kann sehr langsam nähen. Deshalb eignet sie sich gut zum Üben und für genaues Arbeiten. Der Nachteil ist, dass du nur eine Hand für den Stoff hast. Bei manchen Nähmaschinen lässt sich die Kurbel an- oder abbauen."
+   }
+  },
+  "sider": [
+   "bevare"
+  ]
+ },
+ {
+  "id": "haandhjul",
+  "no": "håndhjul",
+  "da": "håndhjul",
+  "sv": "handhjul",
+  "en": "handwheel",
+  "de": "Handrad",
+  "forklaring": {
+   "no": "Hjulet på høyre side som flytter nålen for hånd.",
+   "da": "Hjulet på højre side, som flytter nålen med håndkraft.",
+   "sv": "Hjulet på höger sida som flyttar nålen för hand.",
+   "en": "The wheel on the right that moves the needle by hand.",
+   "de": "Das Rad rechts, mit dem du die Nadel von Hand bewegst."
+  },
+  "synonymer": [
+   "svinghjul",
+   "balance wheel"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Håndhjulet flytter nålen, trådgiveren og griperen samtidig. Du dreier det for hånd når du skal plassere nålen nøyaktig, sy de første stingene eller ta tak i undertråden. På de fleste symaskiner dreier du det mot deg selv. Går det tungt, bør du ikke bruke makt. Da kan det sitte tråd fast ved griperen, eller symaskinen kan trenge rengjøring og olje. Mange har en knapp i midten av hjulet som kobler ut nålen mens du spoler.",
+    "da": "Håndhjulet flytter nålen, trådgiveren og griberen på samme tid. Du drejer det med hånden, når du skal placere nålen præcist, sy de første sting eller få fat i undertråden. På de fleste symaskiner drejer du det mod dig selv. Går det tungt, bør du ikke bruge magt. Så kan der sidde tråd fast ved griberen, eller symaskinen kan trænge til rengøring og olie. Mange har en knap midt i hjulet, som kobler nålen fra, mens du spoler.",
+    "sv": "Handhjulet rör nålen, trådgivaren och griparen samtidigt. Du vrider det för hand när du ska placera nålen exakt, sy de första stygnen eller fånga undertråden. På de flesta symaskiner vrider du det mot dig själv. Går det trögt ska du inte ta i. Då kan tråd ha fastnat vid griparen, eller så kan symaskinen behöva rengöras och oljas. Många har en knapp mitt i hjulet som kopplar ur nålen medan du spolar.",
+    "en": "The handwheel moves the needle, the take-up lever and the hook at the same time. You turn it by hand to place the needle exactly, sew the first stitches or catch the lower thread. On most sewing machines you turn it towards yourself. If it is stiff, do not force it. Thread may be caught at the hook, or the sewing machine may need cleaning and oil. Many have a knob in the middle of the wheel that disengages the needle while you wind a bobbin.",
+    "de": "Das Handrad bewegt Nadel, Fadenhebel und Greifer gleichzeitig. Du drehst es von Hand, um die Nadel genau zu setzen, die ersten Stiche zu nähen oder den Unterfaden heraufzuholen. Bei den meisten Nähmaschinen drehst du es zu dir hin. Geht es schwer, wende keine Gewalt an. Dann kann Faden am Greifer klemmen, oder die Nähmaschine braucht Reinigung und Öl. Viele haben einen Knopf in der Mitte des Rades, der die Nadel beim Spulen auskuppelt."
+   }
+  },
+  "sider": [
+   "virker"
+  ]
+ },
+ {
+  "id": "traadspenning",
+  "no": "trådspenning",
+  "da": "trådspænding",
+  "sv": "trådspänning",
+  "en": "thread tension",
+  "de": "Fadenspannung",
+  "forklaring": {
+   "no": "Hvor stramt tråden holdes. Avgjør om stinget blir jevnt.",
+   "da": "Hvor stramt tråden holdes. Afgør, om stinget bliver jævnt.",
+   "sv": "Hur hårt tråden hålls. Avgör om stygnet blir jämnt.",
+   "en": "How tightly the thread is held. Decides whether the stitch is even.",
+   "de": "Wie straff der Faden gehalten wird. Davon hängt ab, ob der Stich gleichmäßig wird."
+  },
+  "synonymer": [],
+  "mer": {
+   "tekst": {
+    "no": "Overtråden går mellom to små skiver som klemmer den, og undertråden bremses i spolehuset. Når de to er i balanse, møtes trådene inne i stoffet, og sømmen ser lik ut på begge sider. Ser du løkker av overtråd på undersiden, er overtråden for løs eller feil trædd. Ligger undertråden synlig på oversiden, er overtråden for stram. Træ på nytt med trykkfoten oppe før du skrur på noe, for det løser ofte problemet.",
+    "da": "Overtråden går mellem to små skiver, som klemmer den, og undertråden bremses i spolekapslen. Når de to er i balance, mødes trådene inde i stoffet, og sømmen ser ens ud på begge sider. Ser du løkker af overtråd på undersiden, er overtråden for løs eller trådet forkert. Ligger undertråden synligt på oversiden, er overtråden for stram. Tråd igen med trykfoden oppe, før du skruer på noget, for det løser ofte problemet.",
+    "sv": "Övertråden går mellan två små skivor som klämmer den, och undertråden bromsas i spolkapseln. När de två är i balans möts trådarna inne i tyget, och sömmen ser likadan ut på båda sidor. Ser du öglor av övertråd på undersidan är övertråden för lös eller fel trädd. Ligger undertråden synlig på ovansidan är övertråden för spänd. Trä om med pressarfoten uppe innan du skruvar på något, för det löser ofta problemet.",
+    "en": "The upper thread runs between two small discs that squeeze it, and the lower thread is slowed in the bobbin case. When the two are balanced, the threads meet inside the fabric and the seam looks the same on both sides. If you see loops of upper thread underneath, the upper thread is too loose or wrongly threaded. If the lower thread shows on top, the upper thread is too tight. Rethread with the presser foot up before you adjust anything, as that often solves the problem.",
+    "de": "Der Oberfaden läuft zwischen zwei kleinen Scheiben, die ihn klemmen, und der Unterfaden wird in der Spulenkapsel gebremst. Sind beide im Gleichgewicht, treffen sich die Fäden im Stoff, und die Naht sieht auf beiden Seiten gleich aus. Siehst du unten Schlaufen des Oberfadens, ist er zu locker oder falsch eingefädelt. Liegt der Unterfaden oben sichtbar, ist der Oberfaden zu straff. Fädle mit angehobenem Nähfuß neu ein, bevor du etwas verstellst, denn das löst das Problem oft."
+   }
+  },
+  "sider": [
+   "raad",
+   "utvikling"
+  ]
+ },
+ {
+  "id": "knespak",
+  "no": "knespak",
+  "da": "knæarm",
+  "sv": "knäspak",
+  "en": "knee lever",
+  "de": "Kniehebel",
+  "forklaring": {
+   "no": "Spak du styrer med kneet. På noen symaskiner gir den fart.",
+   "da": "Arm, som du styrer med knæet. På nogle symaskiner regulerer den farten.",
+   "sv": "Spak som du styr med knät. På vissa symaskiner reglerar den farten.",
+   "en": "A lever worked with your knee. On some sewing machines it controls the speed.",
+   "de": "Hebel, den du mit dem Knie steuerst. Bei manchen Nähmaschinen regelt er die Geschwindigkeit."
+  },
+  "synonymer": [
+   "kneløfter",
+   "knæløfter"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Knespaken stikker ned foran symaskinen eller under bordet, der du når den med høyre kne. På noen elektriske symaskiner styrer den farten, slik fotpedalen gjør på andre. På andre symaskiner løfter den trykkfoten, så du har begge hendene fri til å snu stoffet. Den kan ofte tas av. Finner du et tomt hull foran på symaskinen, kan det være der spaken hørte til.",
+    "da": "Knæarmen stikker ned foran symaskinen eller under bordet, hvor du kan nå den med højre knæ. På nogle elektriske symaskiner styrer den farten, som fodpedalen gør på andre. På andre symaskiner løfter den trykfoden, så du har begge hænder fri til at vende stoffet. Den kan ofte tages af. Finder du et tomt hul foran på symaskinen, kan det være der, armen hørte til.",
+    "sv": "Knäspaken sticker ner framför symaskinen eller under bordet, där du når den med höger knä. På en del elektriska symaskiner styr den farten, som fotpedalen gör på andra. På andra symaskiner lyfter den pressarfoten, så att du har båda händerna fria att vända tyget. Den kan ofta tas av. Hittar du ett tomt hål framtill på symaskinen kan det vara där spaken satt.",
+    "en": "The knee lever hangs down in front of the sewing machine or under the table, where your right knee can reach it. On some electric sewing machines it controls the speed, as the foot pedal does on others. On other sewing machines it lifts the presser foot, leaving both hands free to turn the fabric. It can often be removed. An empty hole at the front of the sewing machine may be where the lever belonged.",
+    "de": "Der Kniehebel ragt vor der Nähmaschine oder unter dem Tisch herunter, wo du ihn mit dem rechten Knie erreichst. Bei manchen elektrischen Nähmaschinen steuert er das Tempo, wie bei anderen das Fußpedal. Bei anderen Nähmaschinen hebt er den Nähfuß, sodass beide Hände zum Drehen des Stoffes frei sind. Er lässt sich oft abnehmen. Ein leeres Loch vorn an der Nähmaschine kann die Stelle sein, an der der Hebel saß."
+   }
+  }
+ },
+ {
+  "id": "naal15x1",
+  "no": "15x1",
+  "da": "15x1",
+  "sv": "15x1",
+  "en": "15x1",
+  "de": "130/705 H",
+  "forklaring": {
+   "no": "Vanlig husholdningsnål. Selges i dag som 130/705 H.",
+   "da": "Almindelig husholdningsnål. Sælges i dag som 130/705 H.",
+   "sv": "Vanlig hushållsnål. Säljs i dag som 130/705 H.",
+   "en": "The ordinary household needle. Sold today as 130/705 H.",
+   "de": "Übliche Haushaltsnadel. Heute als 130/705 H verkauft."
+  },
+  "synonymer": [
+   "130/705",
+   "130/705 H",
+   "705",
+   "2020",
+   "HAx1",
+   "705 H"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "15x1 er navnet på et nålesystem. Det sier hvor lang nålen er, og hvordan skaftet ser ut. Systemet heter også 130/705 H, og nålene har skaft med én flat side. Tykkelsen er noe annet og står som to tall, for eksempel 80/12. Mange symaskiner fra 1900-tallet bruker dette systemet, men ikke alle. Noen eldre modeller trenger en annen lengde eller et rundt skaft. Se i bruksanvisningen, for feil system kan gi hoppesting eller skade griperen.",
+    "da": "15x1 er navnet på et nålesystem. Det fortæller, hvor lang nålen er, og hvordan skaftet ser ud. Systemet hedder også 130/705 H, og nålene har et skaft med én flad side. Tykkelsen er noget andet og står som to tal, for eksempel 80/12. Mange symaskiner fra 1900-tallet bruger dette system, men ikke alle. Nogle ældre modeller kræver en anden længde eller et rundt skaft. Se i brugsanvisningen, for et forkert system kan give springsting eller skade griberen.",
+    "sv": "15x1 är namnet på ett nålsystem. Det anger hur lång nålen är och hur skaftet ser ut. Systemet heter också 130/705 H, och nålarna har ett skaft med en plan sida. Tjockleken är något annat och anges med två tal, till exempel 80/12. Många symaskiner från 1900-talet använder detta system, men inte alla. En del äldre modeller behöver en annan längd eller ett runt skaft. Se i bruksanvisningen, för fel system kan ge hoppstygn eller skada griparen.",
+    "en": "15x1 is the name of a needle system. It tells you how long the needle is and how the shank is shaped. The system is also called 130/705 H, and the needles have a shank with one flat side. Thickness is something else and is given as two numbers, such as 80/12. Many sewing machines from the 1900s use this system, but not all. Some older models need a different length or a round shank. Check the manual, as the wrong system can cause skipped stitches or damage the hook.",
+    "de": "15x1 ist der Name eines Nadelsystems. Es gibt an, wie lang die Nadel ist und wie der Kolben aussieht. Das System heißt auch 130/705 H, und die Nadeln haben einen Kolben mit einer flachen Seite. Die Dicke ist etwas anderes und steht als zwei Zahlen, zum Beispiel 80/12. Viele Nähmaschinen aus dem 20. Jahrhundert verwenden dieses System, aber nicht alle. Manche älteren Modelle brauchen eine andere Länge oder einen runden Kolben. Sieh in der Anleitung nach, denn das falsche System kann Fehlstiche verursachen oder den Greifer beschädigen."
+   }
+  },
+  "sider": [
+   "raad"
+  ]
+ },
+ {
+  "id": "naal",
+  "no": "nål",
+  "da": "nål",
+  "sv": "nål",
+  "en": "needle",
+  "de": "Nadel",
+  "forklaring": {
+   "no": "Symaskinnålen har øyet nede ved spissen og fører overtråden gjennom stoffet.",
+   "da": "Symaskinenålen har øjet nede ved spidsen og fører overtråden gennem stoffet.",
+   "sv": "Symaskinsnålen har ögat nere vid spetsen och för övertråden genom tyget.",
+   "en": "A sewing machine needle has its eye near the point and carries the upper thread through the fabric.",
+   "de": "Die Nähmaschinennadel hat das Öhr nahe der Spitze und führt den Oberfaden durch den Stoff."
+  },
+  "synonymer": [],
+  "mer": {
+   "tekst": {
+    "no": "På en synål til håndsøm sitter øyet øverst. På en symaskinnål sitter det nede ved spissen, så tråden kommer gjennom stoffet uten at hele nålen må følge med. En lang renne på den ene siden beskytter tråden på vei ned. Nålen må settes helt opp og vendes riktig vei. En bøyd eller sløv nål er en vanlig grunn til hoppesting, så bytt nål først når noe går galt. Tynt stoff trenger tynn nål, tykt stoff en tykkere.",
+    "da": "På en synål til håndsyning sidder øjet øverst. På en symaskinenål sidder det nede ved spidsen, så tråden kommer gennem stoffet, uden at hele nålen skal med. En lang rille på den ene side beskytter tråden på vej ned. Nålen skal sættes helt op og vende rigtigt. En bøjet eller sløv nål er en almindelig årsag til springsting, så skift nål først, når noget går galt. Tyndt stof kræver en tynd nål, tykt stof en tykkere.",
+    "sv": "På en synål för handsömnad sitter ögat upptill. På en symaskinsnål sitter det nere vid spetsen, så att tråden kommer genom tyget utan att hela nålen måste följa med. En lång ränna på ena sidan skyddar tråden på väg ner. Nålen måste skjutas ända upp och vändas rätt. En böjd eller slö nål är en vanlig orsak till hoppstygn, så byt nål först när något går fel. Tunt tyg behöver tunn nål, tjockt tyg en tjockare.",
+    "en": "On a hand-sewing needle the eye is at the top. On a sewing machine needle it is down near the point, so the thread gets through the fabric without the whole needle having to follow. A long groove on one side protects the thread on the way down. The needle must be pushed all the way up and face the right way. A bent or blunt needle is a common cause of skipped stitches, so change the needle first when something goes wrong. Thin fabric needs a thin needle, thick fabric a thicker one.",
+    "de": "Bei einer Handnähnadel sitzt das Öhr oben. Bei einer Nähmaschinennadel sitzt es unten an der Spitze, sodass der Faden durch den Stoff kommt, ohne dass die ganze Nadel folgen muss. Eine lange Rinne auf einer Seite schützt den Faden auf dem Weg nach unten. Die Nadel muss ganz nach oben geschoben und richtig herum eingesetzt sein. Eine verbogene oder stumpfe Nadel ist eine häufige Ursache für Fehlstiche, wechsle also zuerst die Nadel, wenn etwas nicht klappt. Dünner Stoff braucht eine dünne Nadel, dicker Stoff eine dickere."
+   }
+  },
+  "sider": [
+   "virker",
+   "utvikling"
+  ]
+ },
+ {
+  "id": "traadgiver",
+  "no": "trådgiver",
+  "da": "trådgiver",
+  "sv": "trådgivare",
+  "en": "take-up lever",
+  "de": "Fadenhebel",
+  "forklaring": {
+   "no": "Armen som går opp og ned foran på symaskinen. Den gir ut tråd og strammer stinget.",
+   "da": "Armen, som går op og ned foran på symaskinen. Den giver tråd ud og strammer stinget.",
+   "sv": "Armen som går upp och ner framtill på symaskinen. Den ger ut tråd och drar åt stygnet.",
+   "en": "The arm that moves up and down at the front of the sewing machine. It gives out thread and pulls the stitch tight.",
+   "de": "Der Hebel, der vorn an der Nähmaschine auf und ab geht. Er gibt Faden frei und zieht den Stich fest."
+  },
+  "synonymer": [
+   "Fadengeber"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Trådgiveren er armen med et hull eller en krok som du ser gå opp og ned foran på symaskinen. Når nålen går ned, slipper den ut tråd nok til løkken rundt spolen. Når den går opp, trekker den tråden stram, så stinget lukker seg. Har du glemt å træ trådgiveren, blir det floker etter få sting. La den stå øverst når du begynner og slutter, så glir ikke tråden ut av nålen.",
+    "da": "Trådgiveren er armen med et hul eller en krog, som du ser gå op og ned foran på symaskinen. Når nålen går ned, giver den tråd nok til løkken rundt om spolen. Når den går op, trækker den tråden stram, så stinget lukker sig. Har du glemt at tråde trådgiveren, bliver der filtret tråd efter få sting. Lad den stå øverst, når du begynder og slutter, så glider tråden ikke ud af nålen.",
+    "sv": "Trådgivaren är armen med ett hål eller en krok som du ser gå upp och ner framtill på symaskinen. När nålen går ner släpper den fram tråd nog till öglan runt spolen. När den går upp drar den åt tråden så att stygnet sluts. Har du glömt att trä trådgivaren blir det trassel efter några stygn. Låt den stå högst upp när du börjar och slutar, så glider inte tråden ur nålen.",
+    "en": "The take-up lever is the arm with a hole or hook that you see moving up and down at the front of the sewing machine. When the needle goes down, it lets out enough thread for the loop around the bobbin. When it rises, it pulls the thread tight so the stitch closes. If you forget to thread it, you get a tangle after a few stitches. Keep it at its highest point when you start and stop, so the thread does not slip out of the needle.",
+    "de": "Der Fadenhebel ist der Arm mit einem Loch oder Haken, der sich vorn an der Nähmaschine auf und ab bewegt. Geht die Nadel nach unten, gibt er genug Faden für die Schlinge um die Spule frei. Geht er nach oben, zieht er den Faden straff, sodass sich der Stich schließt. Hast du vergessen, ihn einzufädeln, gibt es nach wenigen Stichen ein Knäuel. Lass ihn am Anfang und am Ende ganz oben stehen, damit der Faden nicht aus der Nadel rutscht."
+   }
+  },
+  "sider": [
+   "virker"
+  ]
+ },
+ {
+  "id": "overtraad",
+  "no": "overtråd",
+  "da": "overtråd",
+  "sv": "övertråd",
+  "en": "upper thread",
+  "de": "Oberfaden",
+  "forklaring": {
+   "no": "Tråden som går gjennom nålen.",
+   "da": "Tråden, som går gennem nålen.",
+   "sv": "Tråden som går genom nålen.",
+   "en": "The thread that runs through the needle.",
+   "de": "Der Faden, der durch die Nadel läuft."
+  },
+  "synonymer": [
+   "needle thread"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Overtråden går fra snellen, gjennom trådspenningen, opp til trådgiveren og ned til nålen. Rekkefølgen er viktig, og den står i bruksanvisningen. Træ med trykkfoten oppe, for da er trådspenningen åpen og tråden legger seg på plass. Gammel tråd kan være skjør, selv om den ser fin ut. Ryker den lett når du drar i den, bør du bruke ny.",
+    "da": "Overtråden går fra trådrullen gennem trådspændingen, op til trådgiveren og ned til nålen. Rækkefølgen er vigtig, og den står i brugsanvisningen. Tråd med trykfoden oppe, for så er trådspændingen åben, og tråden lægger sig på plads. Gammel tråd kan være skør, selv om den ser fin ud. Knækker den let, når du trækker i den, bør du bruge ny.",
+    "sv": "Övertråden går från trådrullen genom trådspänningen, upp till trådgivaren och ner till nålen. Ordningen är viktig och står i bruksanvisningen. Trä med pressarfoten uppe, för då är trådspänningen öppen och tråden lägger sig på plats. Gammal tråd kan vara skör även om den ser fin ut. Går den lätt av när du drar i den bör du använda ny.",
+    "en": "The upper thread runs from the reel through the tension discs, up to the take-up lever and down to the needle. The order matters, and it is shown in the manual. Thread with the presser foot up, because the tension is then open and the thread settles into place. Old thread can be brittle even when it looks fine. If it snaps easily when you pull it, use new thread.",
+    "de": "Der Oberfaden läuft von der Garnrolle durch die Fadenspannung, hinauf zum Fadenhebel und hinunter zur Nadel. Die Reihenfolge ist wichtig und steht in der Anleitung. Fädle mit angehobenem Nähfuß ein, denn dann ist die Spannung offen und der Faden legt sich richtig hinein. Alter Faden kann brüchig sein, auch wenn er gut aussieht. Reißt er leicht, wenn du daran ziehst, nimm neuen."
+   }
+  },
+  "sider": [
+   "virker"
+  ]
+ },
+ {
+  "id": "undertraad",
+  "no": "undertråd",
+  "da": "undertråd",
+  "sv": "undertråd",
+  "en": "lower thread",
+  "de": "Unterfaden",
+  "forklaring": {
+   "no": "Tråden på spolen under stoffet.",
+   "da": "Tråden på spolen under stoffet.",
+   "sv": "Tråden på spolen under tyget.",
+   "en": "The thread on the bobbin under the fabric.",
+   "de": "Der Faden auf der Spule unter dem Stoff."
+  },
+  "synonymer": [
+   "bobbin thread"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Undertråden ligger på spolen og kommer opp gjennom hullet i stingplaten. Før du begynner, holder du i overtråden og dreier håndhjulet én runde mot deg, så nålen henter undertråden opp. Legg begge trådene bakover under trykkfoten. Undertråden tar slutt uten forvarsel på de fleste gamle symaskiner. Da ser det ut som om du syr, men stingene holder ikke.",
+    "da": "Undertråden ligger på spolen og kommer op gennem hullet i stingpladen. Før du begynder, holder du i overtråden og drejer håndhjulet én omgang mod dig, så nålen henter undertråden op. Læg begge tråde bagud under trykfoden. Undertråden slipper op uden varsel på de fleste gamle symaskiner. Så ser det ud, som om du syr, men stingene holder ikke.",
+    "sv": "Undertråden ligger på spolen och kommer upp genom hålet i stygnplåten. Innan du börjar håller du i övertråden och vrider handhjulet ett varv mot dig, så att nålen hämtar upp undertråden. Lägg båda trådarna bakåt under pressarfoten. Undertråden tar slut utan förvarning på de flesta gamla symaskiner. Då ser det ut som om du syr, men stygnen håller inte.",
+    "en": "The lower thread is on the bobbin and comes up through the hole in the throat plate. Before you start, hold the upper thread and turn the handwheel one turn towards you, so the needle brings the lower thread up. Lay both threads back under the presser foot. On most old sewing machines the lower thread runs out without warning. It then looks as if you are sewing, but the stitches do not hold.",
+    "de": "Der Unterfaden liegt auf der Spule und kommt durch das Loch in der Stichplatte nach oben. Halte vor dem Nähen den Oberfaden fest und drehe das Handrad eine Umdrehung zu dir, damit die Nadel den Unterfaden heraufholt. Lege beide Fäden unter dem Nähfuß nach hinten. Bei den meisten alten Nähmaschinen geht der Unterfaden ohne Vorwarnung zu Ende. Dann sieht es aus, als würdest du nähen, aber die Stiche halten nicht."
+   }
+  },
+  "sider": [
+   "virker"
+  ]
+ },
+ {
+  "id": "laasesting",
+  "no": "låsesting",
+  "da": "låsesting",
+  "sv": "låsstygn",
+  "en": "lockstitch",
+  "de": "Steppstich",
+  "forklaring": {
+   "no": "Sting der overtråd og undertråd er låst i hverandre midt i stoffet.",
+   "da": "Sting, hvor overtråd og undertråd er låst i hinanden midt i stoffet.",
+   "sv": "Stygn där övertråd och undertråd är låsta i varandra mitt i tyget.",
+   "en": "A stitch in which the upper and lower threads are locked together in the middle of the fabric.",
+   "de": "Stich, bei dem Ober- und Unterfaden in der Mitte des Stoffs ineinander verschlungen sind."
+  },
+  "synonymer": [
+   "stikkesting",
+   "Doppelsteppstich"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Låsestinget trenger to tråder, én ovenfra og én nedenfra. Det er stinget de fleste symaskiner til hjemmebruk syr. Sømmen ser lik ut på begge sider og går ikke opp av seg selv om én tråd ryker. Den er tettere enn kjedesting, men gir mindre etter når stoffet strekkes. Spolen må fylles igjen når undertråden er brukt opp.",
+    "da": "Låsestinget kræver to tråde, én oppefra og én nedefra. Det er det sting, de fleste symaskiner til hjemmebrug syr. Sømmen ser ens ud på begge sider og går ikke op af sig selv, hvis én tråd springer. Den er tættere end kædesting, men giver mindre efter, når stoffet strækkes. Spolen skal fyldes igen, når undertråden er brugt op.",
+    "sv": "Låsstygnet behöver två trådar, en uppifrån och en underifrån. Det är det stygn som de flesta symaskiner för hemmabruk syr. Sömmen ser likadan ut på båda sidor och går inte upp av sig själv om en tråd brister. Den är tätare än kedjestygn men ger mindre efter när tyget töjs. Spolen måste fyllas på när undertråden är slut.",
+    "en": "The lockstitch needs two threads, one from above and one from below. It is the stitch most household sewing machines make. The seam looks the same on both sides and does not come undone by itself if one thread breaks. It is firmer than a chain stitch but gives less when the fabric is stretched. The bobbin must be refilled when the lower thread is used up.",
+    "de": "Der Steppstich braucht zwei Fäden, einen von oben und einen von unten. Es ist der Stich, den die meisten Haushaltsnähmaschinen nähen. Die Naht sieht auf beiden Seiten gleich aus und geht nicht von selbst auf, wenn ein Faden reißt. Sie ist fester als ein Kettenstich, gibt aber weniger nach, wenn der Stoff gedehnt wird. Die Spule muss neu gefüllt werden, wenn der Unterfaden aufgebraucht ist."
+   }
+  },
+  "sider": [
+   "virker",
+   "sommer",
+   "patentkrigen"
+  ]
+ },
+ {
+  "id": "kjedesting",
+  "no": "kjedesting",
+  "da": "kædesting",
+  "sv": "kedjestygn",
+  "en": "chain stitch",
+  "de": "Kettenstich",
+  "forklaring": {
+   "no": "Sting der trådløkkene henger i hverandre som en kjede.",
+   "da": "Sting, hvor trådløkkerne hænger i hinanden som en kæde.",
+   "sv": "Stygn där trådöglorna hänger ihop som en kedja.",
+   "en": "A stitch in which the loops of thread hang together like a chain.",
+   "de": "Stich, bei dem die Fadenschlingen wie eine Kette ineinanderhängen."
+  },
+  "synonymer": [
+   "kjedesøm"
+  ],
+  "mer": {
+   "tekst": {
+    "no": "Et enkelt kjedesting lages av én tråd, uten spole. Hver løkke går gjennom den forrige, så undersiden ser ut som en liten kjede. Sømmen er myk og gir litt etter. Den er lett å ta opp, for den kan rakne hele veien hvis enden ikke er festet. Noen av de første symaskinene sydde slik, og stinget brukes også på mange lekesymaskiner. Finnes det ingen spole under stingplaten, kan symaskinen være laget for kjedesting.",
+    "da": "Et enkelt kædesting laves af én tråd uden spole. Hver løkke går gennem den forrige, så undersiden ligner en lille kæde. Sømmen er blød og giver lidt efter. Den er let at trævle op, for den kan løbe hele vejen, hvis enden ikke er hæftet. Nogle af de første symaskiner syede sådan, og stinget bruges også på mange legetøjssymaskiner. Er der ingen spole under stingpladen, kan symaskinen være lavet til kædesting.",
+    "sv": "Ett enkelt kedjestygn görs av en tråd, utan spole. Varje ögla går genom den förra, så undersidan ser ut som en liten kedja. Sömmen är mjuk och ger efter lite. Den är lätt att repa upp, för den kan gå upp hela vägen om änden inte är fäst. En del av de första symaskinerna sydde så, och stygnet används också på många leksakssymaskiner. Finns det ingen spole under stygnplåten kan symaskinen vara gjord för kedjestygn.",
+    "en": "A single chain stitch is made with one thread and no bobbin. Each loop passes through the one before, so the underside looks like a small chain. The seam is soft and gives a little. It is easy to undo, because it can unravel all the way if the end is not fastened. Some of the first sewing machines sewed this way, and the stitch is also used on many toy sewing machines. If there is no bobbin under the throat plate, the sewing machine may be made for chain stitch.",
+    "de": "Ein einfacher Kettenstich entsteht aus einem Faden, ohne Spule. Jede Schlinge geht durch die vorige, sodass die Unterseite wie eine kleine Kette aussieht. Die Naht ist weich und gibt etwas nach. Sie lässt sich leicht auftrennen, denn sie kann ganz aufgehen, wenn das Ende nicht gesichert ist. Einige der ersten Nähmaschinen nähten so, und auch viele Spielzeugnähmaschinen verwenden den Stich. Gibt es unter der Stichplatte keine Spule, kann die Nähmaschine für Kettenstich gebaut sein."
+   }
+  },
+  "sider": [
+   "sommer",
+   "utvikling"
+  ]
+ }
 ]

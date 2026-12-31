@@ -1,0 +1,277 @@
+{
+  "id": "bernina-542",
+  "merke": "Bernina",
+  "modell": "542",
+  "klasse": "542",
+  "undermerker": [],
+  "aar_fra": 1955,
+  "aar_til": null,
+  "datering_type": "estimat",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-540"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "treadle",
+    "ekstern_motor"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "130 (15x1)",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Trolig fra 1955, etter trykkoden på manualen",
+        "da": "Sandsynligvis fra 1955, efter trykkoden på manualen",
+        "sv": "Troligen från 1955, enligt tryckkoden på manualen",
+        "en": "Probably from 1955, judging by the printing code on the manual",
+        "de": "Wahrscheinlich ab 1955, nach dem Druckcode der Anleitung"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-540-542"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-540-542"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "130, også kalt 15x1",
+        "da": "130, også kaldt 15x1",
+        "sv": "130, kallas också 15x1",
+        "en": "130, also called 15x1",
+        "de": "130, auch 15x1 genannt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-540-542"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-540-542"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-540-542"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkking eller motor",
+        "da": "Trædning eller motor",
+        "sv": "Trampning eller motor",
+        "en": "Treadle or motor",
+        "de": "Tretantrieb oder Motor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-540-542"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "To navn på samme manual",
+      "da": "To navne på samme manual",
+      "sv": "Två namn på samma manual",
+      "en": "Two names on one manual",
+      "de": "Zwei Namen auf einer Anleitung"
+    },
+    "sporsmal": {
+      "no": "Hva skiller Bernina 542 fra Bernina Favorit 540?",
+      "da": "Hvad skiller Bernina 542 fra Bernina Favorit 540?",
+      "sv": "Vad skiljer Bernina 542 från Bernina Favorit 540?",
+      "en": "What separates the Bernina 542 from the Bernina Favorit 540?",
+      "de": "Was unterscheidet die Bernina 542 von der Bernina Favorit 540?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Manualen for Bernina 542 fra 1955 er også manualen for [[maskin-bernina-540|Bernina Favorit 540]]. Side etter side gjelder begge. Først når heftet kommer til de automatiske pyntestingene, må den som har Bernina 542, bla videre.",
+          "da": "Manualen til Bernina 542 fra 1955 er også manualen til [[maskin-bernina-540|Bernina Favorit 540]]. Side efter side gælder begge. Først når hæftet kommer til de automatiske pyntesting, må den, der har Bernina 542, bladre videre.",
+          "sv": "Manualen för Bernina 542 från 1955 är också manualen för [[maskin-bernina-540|Bernina Favorit 540]]. Sida efter sida gäller båda. Först när häftet kommer till de automatiska dekorstygnen får den som har Bernina 542 bläddra vidare.",
+          "en": "The manual for the Bernina 542 from 1955 is also the manual for the [[maskin-bernina-540|Bernina Favorit 540]]. Page after page applies to both. Only when the booklet reaches the automatic decorative stitches does the owner of a Bernina 542 have to turn the page.",
+          "de": "Die Anleitung zur Bernina 542 von 1955 ist auch die Anleitung zur [[maskin-bernina-540|Bernina Favorit 540]]. Seite um Seite gilt für beide. Erst wenn das Heft zu den automatischen Zierstichen kommt, muss weiterblättern, wer eine Bernina 542 hat."
+        },
+        "kilder": [
+          "bernina-manual-540-542"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Det var trolig meningen. Fabrikken i Steckborn i Sveits kunne produsere to symaskiner av nesten de samme delene, og kunden slapp trolig å betale for noe som ikke trengtes.",
+          "da": "Det var sandsynligvis meningen. Fabrikken i Steckborn i Schweiz kunne producere to symaskiner af næsten de samme dele, og kunden slap nok for at betale for noget, der ikke var brug for.",
+          "sv": "Det var troligen meningen. Fabriken i Steckborn i Schweiz kunde tillverka två symaskiner av nästan samma delar, och kunden slapp troligen betala för något som inte behövdes.",
+          "en": "That was probably the idea. The factory in Steckborn in Switzerland could produce two sewing machines from almost the same parts, and customers were probably spared paying for something they did not need.",
+          "de": "Das war wahrscheinlich so gedacht. Die Fabrik in Steckborn in der Schweiz konnte aus fast denselben Teilen zwei Nähmaschinen produzieren, und die Kundschaft musste wahrscheinlich nichts bezahlen, was sie nicht brauchte."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Bernina 542 syr rettsøm og zigzag, og den kan både tråkkes og drives med motor. Trykkføttene smekkes på uten verktøy, slik som på de dyrere modellene.",
+          "da": "Bernina 542 syr ligesøm og zigzag, og den kan både trædes og drives med motor. Trykfødderne klikkes på uden værktøj, ligesom på de dyrere modeller.",
+          "sv": "Bernina 542 syr raksöm och sicksack, och den kan både trampas och drivas med motor. Pressarfötterna snäpps på utan verktyg, precis som på de dyrare modellerna.",
+          "en": "The Bernina 542 sews straight stitch and zigzag, and it can be both treadled and driven by a motor. The presser feet snap on without tools, just as on the dearer models.",
+          "de": "Die Bernina 542 näht Geradstich und Zickzack und lässt sich treten oder mit Motor betreiben. Die Nähfüße werden ohne Werkzeug aufgesteckt, wie bei den teureren Modellen."
+        },
+        "kilder": [
+          "bernina-manual-540-542"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Flat plate og zigzag, men ingen skala med stingsymboler.",
+          "da": "Flad plade og zigzag, men ingen skala med stingsymboler.",
+          "sv": "Plan platta och sicksack, men ingen skala med stygnsymboler.",
+          "en": "Flat bed and zigzag, but no scale with stitch symbols.",
+          "de": "Flachbett und Zickzack, aber keine Skala mit Stichsymbolen."
+        },
+        "kilder": [
+          "bernina-manual-540-542"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Træing, griper og smøring er likt for de to. Trinnene står på siden om [[maskin-bernina-540|Bernina Favorit 540]].",
+          "da": "Trådning, griber og smøring er ens for de to. Trinene står på siden om [[maskin-bernina-540|Bernina Favorit 540]].",
+          "sv": "Trädning, gripare och smörjning är lika för de två. Stegen finns på sidan om [[maskin-bernina-540|Bernina Favorit 540]].",
+          "en": "Threading, hook and oiling are the same for the two. The steps are on the page about the [[maskin-bernina-540|Bernina Favorit 540]].",
+          "de": "Einfädeln, Greifer und Ölen sind bei beiden gleich. Die Schritte stehen auf der Seite über die [[maskin-bernina-540|Bernina Favorit 540]]."
+        },
+        "kilder": [],
+        "mellomtittel": {
+          "no": "Veiledninger",
+          "da": "Vejledninger",
+          "sv": "Instruktioner",
+          "en": "Instructions",
+          "de": "Schritt für Schritt"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-540",
+        "tekst": {
+          "no": "Søsteren med tolv pyntesting, og veiledningene for begge.",
+          "da": "Søsteren med tolv pyntesting og vejledningerne for begge.",
+          "sv": "Systern med tolv dekorstygn, och instruktionerna för båda.",
+          "en": "The sister with twelve decorative stitches, and the instructions for both.",
+          "de": "Die Schwester mit zwölf Zierstichen und die Schritte für beide."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

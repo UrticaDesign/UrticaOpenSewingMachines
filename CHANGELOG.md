@@ -1,5 +1,15 @@
 # Endringslogg
 
+## 0.48.0 – 2026-12-31
+
+- Nye artikler: om Japan, USA og symaskinene etter andre verdenskrig, om hvem som fant opp symaskinen, om streiken i Clydebank i 1911 og om hvorfor én symaskin kan ha mange navn.
+- Nye og fyldigere artikler om Bernina-modellene. De vises når kildene er godkjent.
+- Ordlisten har fått lengre forklaringer på alle ordene, med lenker videre.
+- Flere ord i artiklene lenker til siden som forklarer dem.
+- Kartet har fått 140 nye steder, og hvert sted viser hvilke artikler og sider som nevner det. Listen følger med når artiklene endres.
+- «Personene over tid» har fått Helen Blanchard, Philipp Mees og lederne av streiken i Clydebank.
+- En ny kontroll sier fra når et sted eller en person i en artikkel mangler i oversiktene.
+
 ## 0.47.1 – 2026-12-31
 
 - Kartet viser tidligere navn på Oslo og St. Petersburg riktig.

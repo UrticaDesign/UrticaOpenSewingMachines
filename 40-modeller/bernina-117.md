@@ -22,7 +22,7 @@ belegg:
   spole: "kildebelagt_utkast"
   naal: "kildebelagt_utkast"
   materiale: "kildebelagt_utkast"
-  naalretning: "trenger_kilde"
+  naalretning: "kildebelagt_utkast"
   spenning: "trenger_kilde"
 sources:
   - nr: 405
@@ -58,6 +58,17 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Første husholdningssymaskin i 1932, zigzag i 1938 og bærbar zigzagmaskin i 1945. Trykkfot med klips i 1954. 830 kom i 1971 og solgte best i elleve år."
+  - nr: 1113
+    id: "bernina-manual-117"
+    tittel: "Bernina 117, bruksanvisning"
+    url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-Zigzag-Model-117-Manual.pdf"
+    ressurstype: "user_manual"
+    status: "unchecked"
+    lenkestatus: "virker"
+    kontrollert_dato: ""
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Bruksanvisningen for Bernina 117 forklarer griperen grundig, fem vaner som holder den fri for tråd, smøring, årlig rengjøring og nål av system 287 WH."
 ---
 
 # Bernina 117
@@ -86,14 +97,14 @@ Både kroppen og tannhjulene er i metall, og den veier omtrent 16 kg. Den trenge
 
 - **Produsert:** 1938–1945 (405, 537, 538)
 - **Laget i:** Steckborn, Sveits (405, 537)
-- **Sting:** Rettsøm og zigzagsøm. 117L har også tre pyntesting. (405)
+- **Sting:** Rettsøm og zigzagsøm opptil 4 mm (405)
 - **Drivverk:** Tråkking, eller påbygd motor (405)
 - **Arm:** Flat plate (405)
 - **Griper:** Dobbeltomløpsgriper (405)
 - **Spole:** Berninas egen spole, 22 mm i diameter på 117K. Vanlige spoler passer ikke. (405)
 - **Nål:** 287 WH. Ikke den vanlige 130/705 H. (405)
 - **Materiale:** Metall (405)
-- **Slik vender nålen:** Hvilken vei nålen skal vende, er ikke bekreftet (mangler kilde)
+- **Slik vender nålen:** Lang rille rett mot deg. Nålen har rundt skaft (1113)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
 
 ## Ansvar

@@ -6,10 +6,10 @@
   "undermerker": [
     "532-2"
   ],
-  "aar_fra": null,
+  "aar_fra": 1956,
   "aar_til": null,
-  "datering_type": "ukjent",
-  "dato_presisjon": "ukjent",
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "aar",
   "usikkerhetsintervall": "",
   "lokaliteter": [
     {
@@ -55,15 +55,15 @@
   "belegg": {
     "aar": {
       "tekst": {
-        "no": "Årstallet er ikke bekreftet",
-        "da": "Årstallet er ikke bekræftet",
-        "sv": "Årtalet är inte bekräftat",
-        "en": "The year is not confirmed",
-        "de": "Das Jahr ist nicht bestätigt"
+        "no": "I salg i 1956",
+        "da": "I handlen i 1956",
+        "sv": "I handeln 1956",
+        "en": "On sale in 1956",
+        "de": "1956 im Verkauf"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
-        "bernina-530-532-manual"
+        "bernina-blogg-530-2015"
       ]
     },
     "sted": {
@@ -218,5 +218,119 @@
         ]
       }
     ]
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Record uten pynt",
+      "da": "Record uden pynt",
+      "sv": "Record utan dekor",
+      "en": "A Record without the decoration",
+      "de": "Record ohne Zierde"
+    },
+    "sporsmal": {
+      "no": "Hva mister du når pyntestingene er borte?",
+      "da": "Hvad mister du, når pyntestingene er væk?",
+      "sv": "Vad förlorar du när dekorstygnen är borta?",
+      "en": "What do you lose when the decorative stitches are gone?",
+      "de": "Was fehlt dir, wenn die Zierstiche weg sind?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "En eier oppgir datoen 13. juni 1956 for sin Bernina 532-1. Da hadde [[maskin-bernina-530|Bernina Record 530]] vært i salg i to år, og fabrikken i Steckborn i Sveits solgte altså en enklere utgave ved siden av.",
+          "da": "En ejer oplyser datoen 13. juni 1956 for sin Bernina 532-1. Da havde [[maskin-bernina-530|Bernina Record 530]] været i handlen i to år, og fabrikken i Steckborn i Schweiz solgte altså en enklere udgave ved siden af.",
+          "sv": "En ägare anger datumet 13 juni 1956 för sin Bernina 532-1. Då hade [[maskin-bernina-530|Bernina Record 530]] sålts i två år, och fabriken i Steckborn i Schweiz sålde alltså en enklare version vid sidan av.",
+          "en": "An owner gives the date 13 June 1956 for a Bernina 532-1. By then the [[maskin-bernina-530|Bernina Record 530]] had been on sale for two years, so the factory in Steckborn in Switzerland was selling a simpler version alongside it.",
+          "de": "Zu einer Bernina 532-1 ist aus Privatbesitz das Datum 13. Juni 1956 angegeben. Damals war die [[maskin-bernina-530|Bernina Record 530]] seit zwei Jahren im Verkauf, und die Fabrik in Steckborn in der Schweiz verkaufte also daneben eine einfachere Ausführung."
+        },
+        "kilder": [
+          "bernina-blogg-530-2015"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "De to deler manual. Friarmen, motoren, griperen og knapphullet er de samme. Det som mangler på Bernina 532, er velgeren for pyntesting. Blindsøm må du derfor sy ved å føre zigzagspaken for hånd.",
+          "da": "De to deler manual. Friarmen, motoren, griberen og knaphullet er de samme. Det, der mangler på Bernina 532, er vælgeren til pyntesting. Blindsøm må du derfor sy ved at føre zigzaghåndtaget med hånden.",
+          "sv": "De två delar manual. Friarmen, motorn, griparen och knapphålet är desamma. Det som saknas på Bernina 532 är väljaren för dekorstygn. Blindsöm måste du därför sy genom att föra sicksackspaken för hand.",
+          "en": "The two share a manual. The free arm, the motor, the hook and the buttonhole are the same. What the Bernina 532 lacks is the selector for decorative stitches. For a blind hem you therefore have to move the zigzag lever by hand.",
+          "de": "Die beiden teilen sich eine Anleitung. Freiarm, Motor, Greifer und Knopfloch sind dieselben. Was der Bernina 532 fehlt, ist der Wähler für Zierstiche. Den Blindstich musst du deshalb nähen, indem du den Zickzackhebel von Hand führst."
+        },
+        "kilder": [
+          "bernina-530-532-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Mangel på automatikk er ikke bare en ulempe. Det er færre deler som kan bli stive eller slites. Syr du mest klær og reparasjoner, savner du neppe noe.",
+          "da": "Mangel på automatik er ikke kun en ulempe. Der er færre dele, der kan blive stive eller slides. Syr du mest tøj og reparationer, savner du næppe noget.",
+          "sv": "Att automatiken saknas är inte bara en nackdel. Det finns färre delar som kan bli tröga eller slitas. Syr du mest kläder och lagningar saknar du knappast något.",
+          "en": "Doing without the automatic part is not only a drawback. There are fewer parts that can stiffen or wear. If you mostly sew clothes and repairs, you will hardly miss anything.",
+          "de": "Dass die Automatik fehlt, ist nicht nur ein Nachteil. Es gibt weniger Teile, die steif werden oder sich abnutzen können. Nähst du vor allem Kleidung und Reparaturen, vermisst du kaum etwas."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Skal du likevel pynte, viser manualen en gammel løsning: du syr zigzag og vrir på bredden mens symaskinen går.",
+          "da": "Vil du alligevel pynte, viser manualen en gammel løsning: du syr zigzag og drejer på bredden, mens symaskinen går.",
+          "sv": "Vill du ändå dekorera visar manualen en gammal lösning: du syr sicksack och vrider på bredden medan symaskinen går.",
+          "en": "If you still want to decorate, the manual shows an old solution: you sew zigzag and turn the width control while the sewing machine is running.",
+          "de": "Willst du trotzdem verzieren, zeigt die Anleitung eine alte Lösung: Du nähst Zickzack und drehst an der Breite, während die Nähmaschine läuft."
+        },
+        "kilder": [
+          "bernina-530-532-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den har friarm og innebygd motor bak, men ingen skala med stingsymboler ved siden av zigzagspaken.",
+          "da": "Den har friarm og indbygget motor bagtil, men ingen skala med stingsymboler ved siden af zigzaghåndtaget.",
+          "sv": "Den har friarm och inbyggd motor baktill, men ingen skala med stygnsymboler bredvid sicksackspaken.",
+          "en": "It has a free arm and a built-in motor at the back, but no scale with stitch symbols beside the zigzag lever.",
+          "de": "Sie hat einen Freiarm und hinten einen eingebauten Motor, aber neben dem Zickzackhebel keine Skala mit Stichsymbolen."
+        },
+        "kilder": [
+          "bernina-530-532-manual"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Knapphull, tråd i griperen og feilsøking er likt for begge. Følg trinnene på siden om [[maskin-bernina-530|Bernina Record 530]], og hopp over det som gjelder pyntesting.",
+          "da": "Knaphul, tråd i griberen og fejlsøgning er ens for begge. Følg trinene på siden om [[maskin-bernina-530|Bernina Record 530]], og spring det over, der gælder pyntesting.",
+          "sv": "Knapphål, tråd i griparen och felsökning är lika för båda. Följ stegen på sidan om [[maskin-bernina-530|Bernina Record 530]] och hoppa över det som gäller dekorstygn.",
+          "en": "Buttonholes, thread in the hook and fault-finding are the same for both. Follow the steps on the page about the [[maskin-bernina-530|Bernina Record 530]], and skip what concerns decorative stitches.",
+          "de": "Knopfloch, Faden im Greifer und Fehlersuche sind bei beiden gleich. Folge den Schritten auf der Seite über die [[maskin-bernina-530|Bernina Record 530]] und überspringe, was die Zierstiche betrifft."
+        },
+        "kilder": [],
+        "mellomtittel": {
+          "no": "Veiledninger",
+          "da": "Vejledninger",
+          "sv": "Instruktioner",
+          "en": "Instructions",
+          "de": "Schritt für Schritt"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-530",
+        "tekst": {
+          "no": "Søsteren med pyntesting, og veiledningene for begge.",
+          "da": "Søsteren med pyntesting og vejledningerne for begge.",
+          "sv": "Systern med dekorstygn, och instruktionerna för båda.",
+          "en": "The sister with decorative stitches, and the instructions for both.",
+          "de": "Die Schwester mit Zierstichen und die Schritte für beide."
+        }
+      }
+    ],
+    "erstatter_omtale": true
   }
 }

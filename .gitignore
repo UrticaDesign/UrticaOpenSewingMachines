@@ -8,8 +8,8 @@ __pycache__/
 *.png
 !data/bilder/*.png
 !data/bilder/*.jpg
-!web/ikon/*.png
 !docs/apple-touch-icon.png
+!web/ikon/*.png
 avgjorelser*.json
 tekster*.json
 data/bilder/privat/

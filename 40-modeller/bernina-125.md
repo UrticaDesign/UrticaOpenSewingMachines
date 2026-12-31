@@ -22,7 +22,7 @@ belegg:
   griper: "kildebelagt_utkast"
   spole: "trenger_kilde"
   naal: "kildebelagt_utkast"
-  naalretning: "trenger_kilde"
+  naalretning: "kildebelagt_utkast"
   spenning: "trenger_kilde"
 sources:
   - nr: 405
@@ -58,6 +58,17 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Første husholdningssymaskin i 1932, zigzag i 1938 og bærbar zigzagmaskin i 1945. Trykkfot med klips i 1954. 830 kom i 1971 og solgte best i elleve år."
+  - nr: 1115
+    id: "bernina-manual-125"
+    tittel: "Bernina 125, bruksanvisning"
+    url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-Zigzag-Model-125-Manual.pdf"
+    ressurstype: "user_manual"
+    status: "unchecked"
+    lenkestatus: "virker"
+    kontrollert_dato: ""
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Bruksanvisningen for Bernina 125 viser træing, spoling på motorakselen, åpning av griperen uten verktøy, bytte av drivrem og nål av system 705."
 ---
 
 # Bernina 125
@@ -93,7 +104,7 @@ Med litt øvelse kan du lage omtrent femten pyntesting manuelt. (405)
 - **Griper:** Oscillerende CB-griper (405)
 - **Spole:** Spolen er ikke bekreftet (mangler kilde)
 - **Nål:** 130/705 H (15x1) (405)
-- **Slik vender nålen:** Hvilken vei nålen skal vende, er ikke bekreftet (mangler kilde)
+- **Slik vender nålen:** Flat side bak, lang rille mot deg (1115)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
 
 ## Ansvar

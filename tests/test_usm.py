@@ -84,7 +84,7 @@ class Data(unittest.TestCase):
 
     def test_maskinene_er_med(self):
         ider = {m["id"] for m in self.d["maskiner"]}
-        self.assertEqual(len(ider), 136)
+        self.assertGreaterEqual(len(ider), 136)
         self.assertLessEqual({"elna-1-grasshopper", "singer-201k", "japansk-ha-1", "pfaff-31", "necchi-bu"}, ider)
 
     def test_historien_viser_bare_godkjente_kilder(self):
@@ -163,7 +163,7 @@ class Data(unittest.TestCase):
         self.assertLessEqual({"casas", "tavaro", "bernina"}, set(sider))
         for k in self.d["kilder"]:
             k["status"] = "approved"
-        self.assertTrue(all("fortelling" in usm.bare_godkjent(self.d)[s] for s in sider))
+        self.assertTrue(all("fortelling" in usm.bare_godkjent(self.d)[s] for s in sider if s not in usm.FAGSJEKK))
         ett = self.d["tavaro"]["fortelling"]["avsnitt"][1]["kilder"][0]
         next(k for k in self.d["kilder"] if k["id"] == ett)["status"] = "unchecked"
         ut = usm.bare_godkjent(self.d)
@@ -289,6 +289,13 @@ class Data(unittest.TestCase):
             for x in alle:
                 self.assertEqual(len(ord_["dig_" + x["tilgang"]]), 5)
 
+    def test_steder_og_personer_i_artiklene_staar_i_oversiktene(self):
+        self.assertEqual(usm.mangler_i_oversiktene(self.d), [])
+
+    def test_ordlisten_har_lang_forklaring_paa_fem_sprak(self):
+        for x in self.d["ordliste"]:
+            self.assertTrue(all(len(x["mer"]["tekst"][k]) > 100 for k in ("no", "da", "sv", "en", "de")), x["id"])
+
     def test_begreper_har_fem_sprak_og_kjente_sider(self):
         historie = {"historie-" + x["id"] for x in self.d["historie"]["deler"]}
         for b in json.loads((usm.ROT / "data/begreper.json").read_text(encoding="utf-8")):
@@ -308,6 +315,14 @@ class Data(unittest.TestCase):
         for ut in (usm.bare_godkjent(self.d), usm.uten_trygg_bruk(self.d)):
             self.assertNotIn("tryggbruk", ut)
             self.assertNotIn("meti-asbest-2005", json.dumps(ut))
+
+    def test_sider_uten_fagsjekk_er_ikke_med_i_det_aapne(self):
+        for s in usm.FAGSJEKK:
+            if s not in self.d:
+                self.skipTest("siden er ikke med i denne kopien")
+            self.assertFalse(usm.les("data/publisering.json")["fagsjekk"][s]["ok"])
+            self.assertNotIn(s, usm.bare_godkjent(self.d))
+            self.assertNotIn(s, usm.uten_usjekkede(self.d))
 
     def test_kilde_paa_vent_teller_ikke_som_godkjent(self):
         k = next(k for k in self.d["kilder"] if k["status"] == "approved")

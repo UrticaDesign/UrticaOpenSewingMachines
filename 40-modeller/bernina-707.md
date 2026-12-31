@@ -91,7 +91,7 @@ Kraften i nålen var svært ulik på de to symaskinene, 2,0 og 5,5 kp. Prøv der
 
 ## Beslektede maskiner
 
-- [[bernina-600-700]]
+- [[bernina-700]]
 
 ## Ansvar
 

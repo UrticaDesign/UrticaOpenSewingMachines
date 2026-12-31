@@ -1,0 +1,419 @@
+{
+  "id": "bernina-117l",
+  "merke": "Bernina",
+  "modell": "117L",
+  "klasse": "117",
+  "undermerker": [],
+  "aar_fra": 1940,
+  "aar_til": 1959,
+  "datering_type": "estimat",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-117"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "roterende",
+  "spolesystem": "",
+  "naalesystem": "287 WH",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Trolig fra omkring 1940 til 1950-årene",
+        "da": "Sandsynligvis fra omkring 1940 til 1950'erne",
+        "sv": "Troligen från omkring 1940 till 1950-talet",
+        "en": "Probably from around 1940 to the 1950s",
+        "de": "Wahrscheinlich von etwa 1940 bis in die 1950er-Jahre"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina",
+        "eyemaozi-bernina"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Lang rille rett mot deg. Nålen har rundt skaft",
+        "da": "Lang rille lige mod dig. Nålen har rundt skaft",
+        "sv": "Lång ränna rakt mot dig. Nålen har runt skaft",
+        "en": "Long groove facing you directly. The needle has a round shank",
+        "de": "Lange Rille genau zu dir. Die Nadel hat einen runden Kolben"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-117l"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "287 WH",
+        "da": "287 WH",
+        "sv": "287 WH",
+        "en": "287 WH",
+        "de": "287 WH"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-117l"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og pyntesting",
+        "da": "Ligesøm, zigzagsøm og pyntesting",
+        "sv": "Raksöm, sicksacksöm och dekorstygn",
+        "en": "Straight stitch, zigzag and decorative stitches",
+        "de": "Geradstich, Zickzack und Zierstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkking. Vanlige påbygde motorer passer ikke",
+        "da": "Trædning. Almindelige påbyggede motorer passer ikke",
+        "sv": "Trampning. Vanliga påbyggda motorer passar inte",
+        "en": "Treadle. Ordinary attached motors do not fit",
+        "de": "Tretantrieb. Übliche Anbaumotoren passen nicht"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    },
+    "griper": {
+      "tekst": {
+        "no": "Roterer to runder for hvert sting",
+        "da": "Roterer to omgange for hvert sting",
+        "sv": "Roterar två varv för varje stygn",
+        "en": "Rotates twice for every stitch",
+        "de": "Dreht sich zweimal pro Stich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "nmv-bernina"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Den flate med pyntesting",
+      "da": "Den flade med pyntesting",
+      "sv": "Den plana med dekorstygn",
+      "en": "The flat one with decorative stitches",
+      "de": "Die Flache mit Zierstichen"
+    },
+    "sporsmal": {
+      "no": "Hva kan en nål som står til siden?",
+      "da": "Hvad kan en nål, der står i siden?",
+      "sv": "Vad kan en nål som står åt sidan?",
+      "en": "What can a needle do when it sits to one side?",
+      "de": "Was kann eine Nadel, die seitlich steht?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Et av smørehullene på Bernina 117L ligger gjemt bak den fremste skruen i stingplaten. Det er lett å overse, og derfor nevner manualen det særskilt. Heftet er fullt av slike små råd fra folk som visste hvor det pleide å gå galt.",
+          "da": "Et af smørehullerne på Bernina 117L ligger gemt bag den forreste skrue i stingpladen. Det er let at overse, og derfor nævner manualen det særskilt. Hæftet er fuldt af den slags små råd fra folk, der vidste, hvor det plejede at gå galt.",
+          "sv": "Ett av smörjhålen på Bernina 117L ligger gömt bakom den främsta skruven i stygnplåten. Det är lätt att missa, och därför nämner manualen det särskilt. Häftet är fullt av sådana små råd från folk som visste var det brukade gå fel.",
+          "en": "One of the oiling holes on the Bernina 117L is hidden behind the front screw in the needle plate. It is easy to miss, so the manual gives it a special mention. The booklet is full of small tips like this from people who knew where things usually went wrong.",
+          "de": "Eines der Öllöcher der Bernina 117L liegt hinter der vorderen Schraube der Stichplatte versteckt. Es ist leicht zu übersehen, und deshalb erwähnt die Anleitung es eigens. Das Heft ist voll solcher kleiner Ratschläge von Leuten, die wussten, wo es gewöhnlich schiefging."
+        },
+        "kilder": [
+          "bernina-manual-117l"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Symaskinen bygger på [[maskin-bernina-117|Bernina 117]] fra Steckborn i Sveits. De har samme flate plate, samme nål og samme griper. Det nye er en innebygd automatikk for pyntesting, og en nål som kan stilles til venstre, i midten eller til høyre.",
+          "da": "Symaskinen bygger på [[maskin-bernina-117|Bernina 117]] fra Steckborn i Schweiz. De har samme flade plade, samme nål og samme griber. Det nye er en indbygget automatik til pyntesting og en nål, der kan stilles til venstre, i midten eller til højre.",
+          "sv": "Symaskinen bygger på [[maskin-bernina-117|Bernina 117]] från Steckborn i Schweiz. De har samma plana platta, samma nål och samma gripare. Det nya är en inbyggd automatik för dekorstygn och en nål som kan ställas till vänster, i mitten eller till höger.",
+          "en": "The sewing machine is based on the [[maskin-bernina-117|Bernina 117]] from Steckborn in Switzerland. They have the same flat bed, the same needle and the same hook. What is new is a built-in mechanism for decorative stitches, and a needle that can be set to the left, the centre or the right.",
+          "de": "Die Nähmaschine baut auf der [[maskin-bernina-117|Bernina 117]] aus Steckborn in der Schweiz auf. Beide haben dasselbe Flachbett, dieselbe Nadel und denselben Greifer. Neu sind eine eingebaute Automatik für Zierstiche und eine Nadel, die links, in der Mitte oder rechts stehen kann."
+        },
+        "kilder": [
+          "nmv-bernina",
+          "bernina-manual-117l"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Det siste kan høres lite ut. Men med nålen helt ute til siden kan du sy tett inntil en glidelås eller en kant uten å flytte stoffet.",
+          "da": "Det sidste kan lyde af lidt. Men med nålen helt ude til siden kan du sy tæt ind til en lynlås eller en kant uden at flytte stoffet.",
+          "sv": "Det sista kan låta som lite. Men med nålen längst ut åt sidan kan du sy tätt intill ett blixtlås eller en kant utan att flytta tyget.",
+          "en": "The last part may not sound like much. But with the needle right out to one side, you can sew close to a zip or an edge without moving the fabric.",
+          "de": "Letzteres klingt vielleicht nach wenig. Aber mit der Nadel ganz außen kannst du dicht an einem Reißverschluss oder einer Kante nähen, ohne den Stoff zu verschieben."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Den bærbare [[maskin-bernina-125|Bernina 125]] gjorde ikke de flate symaskinene overflødige. En samler har datert sin Bernina 117L til omtrent 1954. En annen oversikt legger modellen til tiden omkring 1940. Trolig ble den altså produsert i mange år.",
+          "da": "Den bærbare [[maskin-bernina-125|Bernina 125]] gjorde ikke de flade symaskiner overflødige. En samler har dateret sin Bernina 117L til omkring 1954. En anden oversigt lægger modellen til tiden omkring 1940. Sandsynligvis blev den altså produceret i mange år.",
+          "sv": "Den bärbara [[maskin-bernina-125|Bernina 125]] gjorde inte de plana symaskinerna överflödiga. En samlare har daterat sin Bernina 117L till ungefär 1954. En annan översikt förlägger modellen till tiden omkring 1940. Troligen tillverkades den alltså i många år.",
+          "en": "The portable [[maskin-bernina-125|Bernina 125]] did not make the flat-bed sewing machines redundant. One collector has dated a Bernina 117L to about 1954. Another overview places the model around 1940. It was probably produced for many years, then.",
+          "de": "Die tragbare [[maskin-bernina-125|Bernina 125]] machte die flachen Nähmaschinen nicht überflüssig. In einer Sammlung ist eine Bernina 117L auf etwa 1954 datiert. Eine andere Übersicht setzt das Modell in die Zeit um 1940. Wahrscheinlich wurde sie also viele Jahre lang produziert."
+        },
+        "kilder": [
+          "eyemaozi-bernina",
+          "nmv-bernina"
+        ],
+        "mellomtittel": {
+          "no": "Hvor gammel er den?",
+          "da": "Hvor gammel er den?",
+          "sv": "Hur gammal är den?",
+          "en": "How old is it?",
+          "de": "Wie alt ist sie?"
+        }
+      },
+      {
+        "tekst": {
+          "no": "To spaker har skala fra 0 til 5, én for stinglengde og én for zigzagbredde. Den er av metall og har flat plate.",
+          "da": "To håndtag har skala fra 0 til 5, et til stinglængde og et til zigzagbredde. Den er af metal og har flad plade.",
+          "sv": "Två spakar har skala från 0 till 5, en för stygnlängd och en för sicksackbredd. Den är av metall och har plan platta.",
+          "en": "Two levers have a scale from 0 to 5, one for stitch length and one for zigzag width. It is made of metal and has a flat bed.",
+          "de": "Zwei Hebel haben eine Skala von 0 bis 5, einer für die Stichlänge und einer für die Zickzackbreite. Sie ist aus Metall und hat ein Flachbett."
+        },
+        "kilder": [
+          "bernina-manual-117l",
+          "eyemaozi-bernina"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Vri hjulet mot deg til nålen står på det høyeste.",
+          "da": "Drej hjulet mod dig, til nålen står højest.",
+          "sv": "Vrid hjulet mot dig tills nålen står som högst.",
+          "en": "Turn the handwheel towards you until the needle is at its highest.",
+          "de": "Drehe das Handrad zu dir, bis die Nadel ganz oben steht."
+        },
+        "kilder": [
+          "bernina-manual-117",
+          "bernina-manual-117l"
+        ],
+        "mellomtittel": {
+          "no": "Sett inn nålen og træ den",
+          "da": "Sæt nålen i, og tråd den",
+          "sv": "Sätt i nålen och trä den",
+          "en": "Insert and thread the needle",
+          "de": "Nadel einsetzen und einfädeln"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Bruk nål av system 287 WH. Den har rundt skaft, så det er den lange rillen du skal se etter. Den skal vende rett mot deg.",
+          "da": "Brug nål af system 287 WH. Den har rundt skaft, så det er den lange rille, du skal se efter. Den skal vende lige mod dig.",
+          "sv": "Använd nål av system 287 WH. Den har runt skaft, så det är den långa rännan du ska titta efter. Den ska vara vänd rakt mot dig.",
+          "en": "Use a system 287 WH needle. It has a round shank, so the long groove is what to look for. It should face you directly.",
+          "de": "Nimm eine Nadel von System 287 WH. Sie hat einen runden Kolben, deshalb musst du auf die lange Rille achten. Sie soll genau zu dir zeigen."
+        },
+        "kilder": [
+          "bernina-manual-117",
+          "bernina-manual-117l"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skyv nålen helt opp, og stram skruen.",
+          "da": "Skub nålen helt op, og stram skruen.",
+          "sv": "Skjut upp nålen helt och dra åt skruven.",
+          "en": "Push the needle all the way up and tighten the screw.",
+          "de": "Schiebe die Nadel ganz nach oben und ziehe die Schraube an."
+        },
+        "kilder": [
+          "bernina-manual-117",
+          "bernina-manual-117l"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Træ nålen forfra og bakover.",
+          "da": "Tråd nålen forfra og bagud.",
+          "sv": "Trä nålen framifrån och bakåt.",
+          "en": "Thread the needle from front to back.",
+          "de": "Fädle die Nadel von vorn nach hinten ein."
+        },
+        "kilder": [
+          "bernina-manual-117",
+          "bernina-manual-117l"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Står det en vanlig nål med flat side i symaskinen, er den feil.",
+          "da": "Sidder der en almindelig nål med flad side i symaskinen, er den forkert.",
+          "sv": "Sitter det en vanlig nål med platt sida i symaskinen är den fel.",
+          "en": "If there is an ordinary needle with a flat side in the sewing machine, it is the wrong one.",
+          "de": "Sitzt eine gewöhnliche Nadel mit flacher Seite in der Nähmaschine, ist es die falsche."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Manualen har de samme rådene som for Bernina 117: vri alltid hjulet mot deg, hold begge trådene bakover ved de første stingene, og stopp med trådgiveren øverst. Sitter tråden likevel fast, finner du framgangsmåten på [[maskin-bernina-117|siden om Bernina 117]].",
+          "da": "Manualen har de samme råd som for Bernina 117: drej altid hjulet mod dig, hold begge tråde bagud ved de første sting, og stop med trådgiveren øverst. Sidder tråden alligevel fast, finder du fremgangsmåden på [[maskin-bernina-117|siden om Bernina 117]].",
+          "sv": "Manualen har samma råd som för Bernina 117: vrid alltid hjulet mot dig, håll båda trådarna bakåt vid de första stygnen och stanna med trådgivaren överst. Sitter tråden ändå fast hittar du tillvägagångssättet på [[maskin-bernina-117|sidan om Bernina 117]].",
+          "en": "The manual has the same advice as for the Bernina 117: always turn the handwheel towards you, hold both threads to the back for the first stitches, and stop with the take-up lever at the top. If the thread still gets stuck, you will find out what to do on [[maskin-bernina-117|the page about the Bernina 117]].",
+          "de": "Die Anleitung gibt dieselben Ratschläge wie bei der Bernina 117: Drehe das Handrad immer zu dir, halte bei den ersten Stichen beide Fäden nach hinten und halte an, wenn der Fadenhebel oben steht. Sitzt der Faden trotzdem fest, findest du das Vorgehen auf [[maskin-bernina-117|der Seite über die Bernina 117]]."
+        },
+        "kilder": [
+          "bernina-manual-117l"
+        ],
+        "mellomtittel": {
+          "no": "Hold griperen fri for tråd",
+          "da": "Hold griberen fri for tråd",
+          "sv": "Håll griparen fri från tråd",
+          "en": "Keep thread out of the hook",
+          "de": "Halte den Greifer frei von Fäden"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Går hjulet lett for hånd, men tungt når du tråkker, er remmen for stram. Den vanlige typen motor passer ikke på Bernina 117L, så spør en som kjenner modellen før du bestiller en.",
+          "da": "Går hjulet let med hånden, men tungt, når du træder, er remmen for stram. Den almindelige type motor passer ikke på Bernina 117L, så spørg en, der kender modellen, før du bestiller en.",
+          "sv": "Går hjulet lätt för hand, men tungt när du trampar, är remmen för stram. Den vanliga typen av motor passar inte på Bernina 117L, så fråga någon som kan modellen innan du beställer en.",
+          "en": "If the handwheel moves easily by hand but heavily when you treadle, the belt is too tight. The usual type of motor does not fit the Bernina 117L, so ask someone who knows the model before you order one.",
+          "de": "Geht das Handrad mit der Hand leicht, beim Treten aber schwer, ist der Riemen zu straff. Der übliche Motortyp passt nicht an die Bernina 117L. Frage also jemanden, der das Modell kennt, bevor du einen bestellst."
+        },
+        "kilder": [
+          "bernina-manual-117l",
+          "nmv-bernina"
+        ],
+        "mellomtittel": {
+          "no": "Når den går tungt",
+          "da": "Når den går tungt",
+          "sv": "När den går tungt",
+          "en": "When it runs heavily",
+          "de": "Wenn sie schwer läuft"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "for",
+        "til": "maskin-bernina-117",
+        "tekst": {
+          "no": "Den første zigzagsymaskinen som ble produsert i Sveits.",
+          "da": "Den første zigzagsymaskine, der blev produceret i Schweiz.",
+          "sv": "Den första sicksacksymaskinen som tillverkades i Schweiz.",
+          "en": "The first zigzag sewing machine produced in Switzerland.",
+          "de": "Die erste in der Schweiz produzierte Zickzacknähmaschine."
+        }
+      },
+      {
+        "slag": "etter",
+        "til": "maskin-bernina-530",
+        "tekst": {
+          "no": "Pyntestingene kommer til en friarm.",
+          "da": "Pyntestingene kommer til en friarm.",
+          "sv": "Dekorstygnen kommer till en friarm.",
+          "en": "Decorative stitches come to a free arm.",
+          "de": "Die Zierstiche kommen auf den Freiarm."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}
