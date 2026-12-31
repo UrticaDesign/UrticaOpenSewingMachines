@@ -1,0 +1,438 @@
+{
+  "id": "bernina-910",
+  "merke": "Bernina",
+  "modell": "910 Matic",
+  "klasse": "910",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-910"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "130/705 H",
+        "da": "130/705 H",
+        "sv": "130/705 H",
+        "en": "130/705 H",
+        "de": "130/705 H"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-910"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-910"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og nyttesømmer, til sammen åtte",
+        "da": "Ligesøm, zigzagsøm og nyttesømme, i alt otte",
+        "sv": "Raksöm, sicksacksöm och nyttosömmar, sammanlagt åtta",
+        "en": "Straight stitch, zigzag and utility stitches, eight in all",
+        "de": "Geradstich, Zickzack und Nutzstiche, insgesamt acht"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-910"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Likestrømsmotor med tre fartsstillinger og nålstopp",
+        "da": "Jævnstrømsmotor med tre fartstillinger og nålestop",
+        "sv": "Likströmsmotor med tre fartlägen och nålstopp",
+        "en": "Direct-current motor with three speed settings and needle stop",
+        "de": "Gleichstrommotor mit drei Tempostufen und Nadelstopp"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-910"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med friarm.",
+    "da": "Symaskine fra Bernina med friarm.",
+    "sv": "Symaskin från Bernina med friarm.",
+    "en": "A Bernina sewing machine with a free arm.",
+    "de": "Nähmaschine von Bernina mit Freiarm."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Symaskinen som stopper riktig",
+      "da": "Symaskinen, der stopper rigtigt",
+      "sv": "Symaskinen som stannar rätt",
+      "en": "The sewing machine that stops in the right place",
+      "de": "Die Nähmaschine, die richtig anhält"
+    },
+    "sporsmal": {
+      "no": "Hvorfor er det så viktig hvor nålen stopper?",
+      "da": "Hvorfor er det så vigtigt, hvor nålen stopper?",
+      "sv": "Varför är det så viktigt var nålen stannar?",
+      "en": "Why does it matter so much where the needle stops?",
+      "de": "Warum ist es so wichtig, wo die Nadel stehen bleibt?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Slipper du pedalen på en Bernina 910 Matic, stopper nålen av seg selv i øverste stilling. Tråkker du lett med hælen, går den ned eller opp igjen. Du slipper å vri på hjulet mellom hvert hjørne.",
+          "da": "Slipper du pedalen på en Bernina 910 Matic, stopper nålen af sig selv i øverste stilling. Trykker du let med hælen, går den ned eller op igen. Du slipper for at dreje på hjulet ved hvert hjørne.",
+          "sv": "Släpper du pedalen på en Bernina 910 Matic stannar nålen av sig själv i översta läget. Trycker du lätt med hälen går den ner eller upp igen. Du slipper vrida på hjulet vid varje hörn.",
+          "en": "Release the pedal on a Bernina 910 Matic, and the needle stops by itself at its highest position. Press lightly with your heel, and it goes down or up again. You are spared turning the handwheel at every corner.",
+          "de": "Lässt du das Pedal einer Bernina 910 Matic los, bleibt die Nadel von selbst ganz oben stehen. Drückst du leicht mit der Ferse, geht sie wieder hinunter oder hinauf. So musst du nicht an jeder Ecke am Handrad drehen."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Det høres ut som en bagatell, men det løser et gammelt problem. Stopper nålen halvveis, glir tråden ut, eller nålen bøyer seg når du drar i tykt stoff. Den elektroniske nålstoppen skulle hindre begge deler.",
+          "da": "Det lyder som en bagatel, men det løser et gammelt problem. Stopper nålen halvvejs, glider tråden ud, eller nålen bøjer, når du trækker i tykt stof. Det elektroniske nålestop skulle forhindre begge dele.",
+          "sv": "Det låter som en bagatell, men det löser ett gammalt problem. Stannar nålen halvvägs glider tråden ut, eller så böjs nålen när du drar i tjockt tyg. Det elektroniska nålstoppet skulle hindra båda delarna.",
+          "en": "It sounds like a trifle, but it solves an old problem. If the needle stops halfway, the thread slips out, or the needle bends when you pull on thick fabric. The electronic needle stop was meant to prevent both.",
+          "de": "Das klingt nach einer Kleinigkeit, löst aber ein altes Problem. Bleibt die Nadel auf halber Höhe stehen, rutscht der Faden heraus, oder die Nadel verbiegt sich, wenn du an dickem Stoff ziehst. Der elektronische Nadelstopp sollte beides verhindern."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "En bryter har tre stillinger, og den ene er halv fart. Manualen anbefaler den til folk som ikke er vant til elektriske symaskiner. Motoren går på likestrøm og styres elektronisk.",
+          "da": "En kontakt har tre stillinger, og den ene er halv fart. Manualen anbefaler den til folk, der ikke er vant til elektriske symaskiner. Motoren kører på jævnstrøm og styres elektronisk.",
+          "sv": "Ett reglage har tre lägen, och ett av dem är halv fart. Manualen rekommenderar det till folk som inte är vana vid elektriska symaskiner. Motorn går på likström och styrs elektroniskt.",
+          "en": "A switch has three positions, and one is half speed. The manual recommends it to people who are not used to electric sewing machines. The motor runs on direct current and is controlled electronically.",
+          "de": "Ein Schalter hat drei Stellungen, und eine davon ist halbes Tempo. Die Anleitung empfiehlt sie allen, die elektrische Nähmaschinen nicht gewohnt sind. Der Motor läuft mit Gleichstrom und wird elektronisch gesteuert."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ],
+        "mellomtittel": {
+          "no": "For den som er litt redd for farten",
+          "da": "For den, der er lidt bange for farten",
+          "sv": "För den som är lite rädd för farten",
+          "en": "For anyone a little afraid of the speed",
+          "de": "Für alle, die etwas Angst vor dem Tempo haben"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Bernina i Steckborn i Sveits ga den åtte sømmer, fem nålstillinger og bærehåndtak. Pyntesting finnes ikke. De hører til på [[maskin-bernina-930|Bernina Record 930]].",
+          "da": "Bernina i Steckborn i Schweiz gav den otte sømme, fem nålestillinger og bærehåndtag. Pyntesting findes ikke. De hører til på [[maskin-bernina-930|Bernina Record 930]].",
+          "sv": "Bernina i Steckborn i Schweiz gav den åtta sömmar, fem nållägen och bärhandtag. Dekorstygn finns inte. De hör till [[maskin-bernina-930|Bernina Record 930]].",
+          "en": "Bernina in Steckborn in Switzerland gave it eight stitches, five needle positions and a carrying handle. There are no decorative stitches. Those belong on the [[maskin-bernina-930|Bernina Record 930]].",
+          "de": "Bernina in Steckborn in der Schweiz gab ihr acht Stiche, fünf Nadelstellungen und einen Tragegriff. Zierstiche gibt es nicht. Die gehören zur [[maskin-bernina-930|Bernina Record 930]]."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "En blogger som bruker sin til ola-bukser, forteller at den går gjennom mange lag denim, og at kroppen er av metall.",
+          "da": "En blogger, der bruger sin til cowboybukser, fortæller, at den går gennem mange lag denim, og at kroppen er af metal.",
+          "sv": "En bloggare som använder sin till jeans berättar att den går genom många lager denim och att kroppen är av metall.",
+          "en": "A blogger who uses one for jeans reports that it goes through many layers of denim, and that the body is metal.",
+          "de": "In einem Blog über das Nähen von Jeans steht, dass sie durch viele Lagen Denim geht und dass der Körper aus Metall ist."
+        },
+        "kilder": [
+          "fabricsstore-bernina-910"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Manualen har en egen side om det. Sett symaskinen 6 til 10 cm fra bordkanten, og sitt rett foran nålen, ikke foran midten av symaskinen. Før stoffet fra siden med fingrene på venstre hånd. Trekk aldri i det bak foten.",
+          "da": "Manualen har en særlig side om det. Sæt symaskinen 6 til 10 cm fra bordkanten, og sid lige foran nålen, ikke foran midten af symaskinen. Før stoffet fra siden med fingrene på venstre hånd. Træk aldrig i det bag foden.",
+          "sv": "Manualen har en egen sida om det. Ställ symaskinen 6 till 10 cm från bordskanten och sitt mitt framför nålen, inte framför symaskinens mitt. För tyget från sidan med vänster hands fingrar. Dra aldrig i det bakom foten.",
+          "en": "The manual has a page of its own on this. Put the sewing machine 6 to 10 cm from the edge of the table, and sit directly in front of the needle, not in front of the middle of the sewing machine. Guide the fabric from the side with the fingers of your left hand. Never pull it behind the foot.",
+          "de": "Die Anleitung hat dazu eine eigene Seite. Stelle die Nähmaschine 6 bis 10 cm von der Tischkante auf und setze dich genau vor die Nadel, nicht vor die Mitte der Nähmaschine. Führe den Stoff mit den Fingern der linken Hand von der Seite. Ziehe nie hinter dem Fuß daran."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ],
+        "mellomtittel": {
+          "no": "Sitt riktig",
+          "da": "Sid rigtigt",
+          "sv": "Sitt rätt",
+          "en": "Sit correctly",
+          "de": "Richtig sitzen"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Den har friarm, håndtak og en skyvespak for sømmene, merket fra 0 til 7.",
+          "da": "Den har friarm, håndtag og et skydehåndtag til sømmene, mærket fra 0 til 7.",
+          "sv": "Den har friarm, handtag och en skjutspak för sömmarna, märkt från 0 till 7.",
+          "en": "It has a free arm, a handle and a sliding lever for the stitches, marked from 0 to 7.",
+          "de": "Sie hat einen Freiarm, einen Griff und einen Schiebehebel für die Stiche, von 0 bis 7 bezeichnet."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Løft nålen ut av stoffet.",
+          "da": "Løft nålen ud af stoffet.",
+          "sv": "Lyft nålen ur tyget.",
+          "en": "Raise the needle out of the fabric.",
+          "de": "Hebe die Nadel aus dem Stoff."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ],
+        "mellomtittel": {
+          "no": "Velg en nyttesøm",
+          "da": "Vælg en nyttesøm",
+          "sv": "Välj en nyttosöm",
+          "en": "Choose a utility stitch",
+          "de": "Einen Nutzstich wählen"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Trykk spaken til høyre, så den løsner.",
+          "da": "Tryk håndtaget til højre, så det løsnes.",
+          "sv": "Tryck spaken åt höger så att den lossnar.",
+          "en": "Press the lever to the right so that it is released.",
+          "de": "Drücke den Hebel nach rechts, sodass er sich löst."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Før den til nummeret du vil ha, og slipp.",
+          "da": "Før det til det nummer, du vil have, og slip.",
+          "sv": "För den till numret du vill ha och släpp.",
+          "en": "Move it to the number you want, and let go.",
+          "de": "Führe ihn zur gewünschten Nummer und lass los."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Bruk 3 for tråklesting, 4 for universalsøm, 6 for overlock og 7 for bølgekant.",
+          "da": "Brug 3 til risting, 4 til universalsøm, 6 til overlock og 7 til bølgekant.",
+          "sv": "Använd 3 för tråckelstygn, 4 för universalsöm, 6 för overlock och 7 för vågkant.",
+          "en": "Use 3 for basting stitch, 4 for universal stitch, 6 for overlock and 7 for a wavy edge.",
+          "de": "Nimm 3 zum Heften, 4 für den Universalstich, 6 für Overlock und 7 für die Wellenkante."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett stingbredden på 4. Til overlock skal nålen stå til høyre.",
+          "da": "Sæt stingbredden på 4. Til overlock skal nålen stå til højre.",
+          "sv": "Ställ stygnbredden på 4. För overlock ska nålen stå till höger.",
+          "en": "Set the stitch width to 4. For overlock the needle should be on the right.",
+          "de": "Stelle die Stichbreite auf 4. Für Overlock muss die Nadel rechts stehen."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sy fram til enden av sømmen, og stopp helt.",
+          "da": "Sy frem til enden af sømmen, og stop helt.",
+          "sv": "Sy fram till sömmens slut och stanna helt.",
+          "en": "Sew to the end of the seam, and stop completely.",
+          "de": "Nähe bis zum Ende der Naht und halte ganz an."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ],
+        "mellomtittel": {
+          "no": "Fest tykke sømmer",
+          "da": "Hæft tykke sømme",
+          "sv": "Fäst tjocka sömmar",
+          "en": "Secure thick seams",
+          "de": "Dicke Nähte sichern"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Vent til nålen er oppe.",
+          "da": "Vent, til nålen er oppe.",
+          "sv": "Vänta tills nålen är uppe.",
+          "en": "Wait until the needle is up.",
+          "de": "Warte, bis die Nadel oben ist."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Skyv stinglengdeknappen opp, og sy omtrent 1 cm baklengs.",
+          "da": "Skub stinglængdeknappen op, og sy cirka 1 cm baglæns.",
+          "sv": "Skjut upp stygnlängdsknappen och sy ungefär 1 cm baklänges.",
+          "en": "Push the stitch length knob up, and sew about 1 cm backwards.",
+          "de": "Schiebe den Stichlängenknopf nach oben und nähe etwa 1 cm rückwärts."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Stopp igjen, slipp knappen og sy fram.",
+          "da": "Stop igen, slip knappen, og sy frem.",
+          "sv": "Stanna igen, släpp knappen och sy framåt.",
+          "en": "Stop again, let go of the knob and sew forwards.",
+          "de": "Halte wieder an, lass den Knopf los und nähe vorwärts."
+        },
+        "kilder": [
+          "bernina-manual-910"
+        ],
+        "steg": true
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-930",
+        "tekst": {
+          "no": "Den største i samme rekke.",
+          "da": "Den største i samme række.",
+          "sv": "Den största i samma serie.",
+          "en": "The largest in the same series.",
+          "de": "Die größte derselben Reihe."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

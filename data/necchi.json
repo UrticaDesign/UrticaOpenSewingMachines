@@ -1,0 +1,606 @@
+{
+ "tittel": {
+  "no": "Necchi og Pavia",
+  "da": "Necchi og Pavia",
+  "sv": "Necchi och Pavia",
+  "en": "Necchi and Pavia",
+  "de": "Necchi und Pavia"
+ },
+ "ingress": {
+  "no": "Hvordan et støperi i Pavia i Italia ble en av landets store symaskinfabrikker, og hvorfor det tok slutt.",
+  "da": "Hvordan et støberi i Pavia i Italien blev en af landets store symaskinefabrikker, og hvorfor det sluttede.",
+  "sv": "Hur ett gjuteri i Pavia i Italien blev en av landets stora symaskinsfabriker, och varför det tog slut.",
+  "en": "How a foundry in Pavia in Italy became one of the country's large sewing machine factories, and why it came to an end.",
+  "de": "Wie eine Gießerei in Pavia in Italien zu einer der großen Nähmaschinenfabriken des Landes wurde und warum es damit zu Ende ging."
+ },
+ "forbehold": {
+  "no": "Beretningene fra dem som arbeidet der, er samlet av en forening i Pavia, men er ikke funnet på nett. Opplysningene er uenige om når produksjonen tok slutt.",
+  "da": "Beretningerne fra dem, der arbejdede der, er samlet af en forening i Pavia, men er ikke fundet på nettet. Oplysningerne er uenige om, hvornår produktionen holdt op.",
+  "sv": "Berättelserna från dem som arbetade där har samlats av en förening i Pavia men har inte hittats på nätet. Uppgifterna går isär om när tillverkningen upphörde.",
+  "en": "The accounts of those who worked there have been collected by an association in Pavia, but have not been found online. The information differs on when production ended.",
+  "de": "Die Berichte der Menschen, die dort arbeiteten, hat ein Verein in Pavia gesammelt; im Netz wurden sie nicht gefunden. Die Angaben dazu, wann die Produktion endete, gehen auseinander."
+ },
+ "fortelling": {
+  "tittel": {
+   "no": "Støpejernet som ble til symaskiner",
+   "da": "Støbejernet, der blev til symaskiner",
+   "sv": "Gjutjärnet som blev symaskiner",
+   "en": "The cast iron that became sewing machines",
+   "de": "Das Gusseisen, aus dem Nähmaschinen wurden"
+  },
+  "aar": "1919–2021",
+  "sporsmal": {
+   "no": "Hvordan ble et støperi i Pavia til en av Italias store symaskinfabrikker, og hvorfor varte det ikke?",
+   "da": "Hvordan blev et støberi i Pavia til en af Italiens store symaskinefabrikker, og hvorfor varede det ikke ved?",
+   "sv": "Hur blev ett gjuteri i Pavia en av Italiens stora symaskinsfabriker, och varför varade det inte?",
+   "en": "How did a foundry in Pavia become one of Italy's large sewing machine factories, and why did it not last?",
+   "de": "Wie wurde aus einer Gießerei in Pavia eine der großen Nähmaschinenfabriken Italiens, und warum hielt das nicht an?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "Vittorio Necchi var ikke særlig opptatt av mekanikk. Han likte klassiske studier, fotografering og dyreoppdrett. Likevel fikk etternavnet hans plass på symaskiner i mange land.",
+     "da": "Vittorio Necchi var ikke særlig optaget af mekanik. Han holdt af klassiske studier, fotografering og dyreavl. Alligevel fik hans efternavn plads på symaskiner i mange lande.",
+     "sv": "Vittorio Necchi var inte särskilt intresserad av mekanik. Han tyckte om klassiska studier, fotografering och djuruppfödning. Ändå fick hans efternamn plats på symaskiner i många länder.",
+     "en": "Vittorio Necchi was not especially interested in mechanics. He liked classical studies, photography and animal breeding. Even so, his surname found its way onto sewing machines in many countries.",
+     "de": "Vittorio Necchi interessierte sich nicht besonders für Mechanik. Er mochte klassische Studien, Fotografie und Tierzucht. Trotzdem kam sein Nachname in vielen Ländern auf Nähmaschinen."
+    },
+    "kilder": [
+     "paviafree-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Familien drev støperi i Pavia, en by sør for Milano i Italia. Der ble det produsert radiatorer, og senere badekar og komfyrer. Vittorio kom hjem fra første verdenskrig til et firma uten leder, for faren Ambrogio var død i 1916.",
+     "da": "Familien drev støberi i Pavia, en by syd for Milano i Italien. Der blev produceret radiatorer og senere badekar og komfurer. Vittorio kom hjem fra første verdenskrig til et firma uden leder, for faren Ambrogio var død i 1916.",
+     "sv": "Familjen drev gjuteri i Pavia, en stad söder om Milano i Italien. Där tillverkades radiatorer och senare badkar och spisar. Vittorio kom hem från första världskriget till ett företag utan ledare, för fadern Ambrogio hade dött 1916.",
+     "en": "The family ran a foundry in Pavia, a city south of Milan in Italy. It produced radiators, and later bathtubs and cookers. Vittorio came home from the First World War to a firm without a leader, for his father Ambrogio had died in 1916.",
+     "de": "Die Familie betrieb eine Gießerei in Pavia, einer Stadt südlich von Mailand in Italien. Dort wurden Heizkörper hergestellt, später auch Badewannen und Herde. Vittorio kam aus dem Ersten Weltkrieg in eine Firma ohne Leitung zurück, denn sein Vater Ambrogio war 1916 gestorben."
+    },
+    "kilder": [
+     "treccani-necchi",
+     "wikipedia-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Hvorfor det ble symaskiner, fortelles på to måter. Den ene er at kona hans gjentatte ganger ba ham kjøpe en symaskin. Alle som var å få, var utenlandske, og da bestemte han seg for å produsere en selv.",
+     "da": "Hvorfor det blev symaskiner, fortælles på to måder. Den ene er, at hans kone gang på gang bad ham købe en symaskine. Alle dem, man kunne få, var udenlandske, og så besluttede han at producere en selv.",
+     "sv": "Varför det blev symaskiner berättas på två sätt. Det ena är att hans hustru gång på gång bad honom köpa en symaskin. Alla som gick att få var utländska, och då bestämde han sig för att tillverka en själv.",
+     "en": "Why it came to be sewing machines is told in two ways. One is that his wife asked him again and again to buy a sewing machine. All those available were foreign, and so he decided to produce one himself.",
+     "de": "Warum es Nähmaschinen wurden, wird auf zwei Arten erzählt. Nach der einen bat ihn seine Frau immer wieder, eine Nähmaschine zu kaufen. Alle erhältlichen kamen aus dem Ausland, und da beschloss er, selbst eine herzustellen."
+    },
+    "kilder": [
+     "fiddlebase-necchi",
+     "paviafree-necchi"
+    ],
+    "mellomtittel": {
+     "no": "To forklaringer på samme valg",
+     "da": "To forklaringer på samme valg",
+     "sv": "Två förklaringar till samma val",
+     "en": "Two explanations for the same choice",
+     "de": "Zwei Erklärungen für dieselbe Entscheidung"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Den andre er mer jordnær. Faren hadde etterlatt et stort lager av støpejern, og det gjorde det lettere å komme i gang. En symaskin trengte en tung og stødig kropp, og støpejern var det familien kunne.",
+     "da": "Den anden er mere jordnær. Faren havde efterladt et stort lager af støbejern, og det gjorde det lettere at komme i gang. En symaskine krævede en tung og stabil krop, og støbejern var det, familien kunne.",
+     "sv": "Det andra är mer jordnära. Fadern hade lämnat efter sig ett stort lager gjutjärn, och det gjorde det lättare att komma i gång. En symaskin behövde en tung och stadig kropp, och gjutjärn var det familjen kunde.",
+     "en": "The other is more down to earth. His father had left a large stock of cast iron, and that made it easier to get started. A sewing machine needed a heavy, steady body, and cast iron was what the family knew.",
+     "de": "Die andere ist nüchterner. Der Vater hatte ein großes Lager an Gusseisen hinterlassen, und das erleichterte den Anfang. Eine Nähmaschine brauchte einen schweren, stabilen Körper, und mit Gusseisen kannte sich die Familie aus."
+    },
+    "kilder": [
+     "treccani-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "De to forklaringene utelukker ikke hverandre. I 1919 startet Vittorio Necchi et firma med 50 ansatte, der symaskiner til hjemmet var hovedsaken.",
+     "da": "De to forklaringer udelukker ikke hinanden. I 1919 startede Vittorio Necchi et firma med 50 ansatte, hvor symaskiner til hjemmet var hovedsagen.",
+     "sv": "De två förklaringarna utesluter inte varandra. År 1919 startade Vittorio Necchi ett företag med 50 anställda, där symaskiner för hemmet var huvudsaken.",
+     "en": "The two explanations do not rule each other out. In 1919 Vittorio Necchi started a firm with 50 employees, in which sewing machines for the home were the main business.",
+     "de": "Die beiden Erklärungen schließen einander nicht aus. 1919 gründete Vittorio Necchi eine Firma mit 50 Beschäftigten, in der Nähmaschinen für den Haushalt die Hauptsache waren."
+    },
+    "kilder": [
+     "treccani-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Den første modellen het Necchi BD og ble drevet med håndsveiv. Den lignet på symaskiner som alt solgte godt, blant annet Singer 15.",
+     "da": "Den første model hed Necchi BD og blev drevet med håndsving. Den lignede symaskiner, der allerede solgte godt, blandt andet Singer 15.",
+     "sv": "Den första modellen hette Necchi BD och drevs med handvev. Den liknade symaskiner som redan sålde bra, bland annat Singer 15.",
+     "en": "The first model was called the Necchi BD and was worked with a hand crank. It resembled sewing machines that already sold well, among them the Singer 15.",
+     "de": "Das erste Modell hieß Necchi BD und wurde mit einer Handkurbel angetrieben. Es ähnelte Nähmaschinen, die sich bereits gut verkauften, darunter die Singer 15."
+    },
+    "kilder": [
+     "paviafree-necchi",
+     "fiddlebase-necchi"
+    ],
+    "mellomtittel": {
+     "no": "Necchi BD og en vanskelig start",
+     "da": "Necchi BD og en svær start",
+     "sv": "Necchi BD och en svår start",
+     "en": "The Necchi BD and a difficult start",
+     "de": "Die Necchi BD und ein schwieriger Anfang"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Folk var skeptiske til en italiensk symaskin. Det tok tid før de stolte på den, men prisen hjalp. I begynnelsen av 1920-årene ble det produsert omtrent 2000 symaskiner i året.",
+     "da": "Folk var skeptiske over for en italiensk symaskine. Det tog tid, før de stolede på den, men prisen hjalp. I begyndelsen af 1920'erne blev der produceret omkring 2000 symaskiner om året.",
+     "sv": "Folk var skeptiska till en italiensk symaskin. Det tog tid innan de litade på den, men priset hjälpte. I början av 1920-talet tillverkades omkring 2000 symaskiner om året.",
+     "en": "People were sceptical of an Italian sewing machine. It took time before they trusted it, but the price helped. In the early 1920s, about 2,000 sewing machines were produced each year.",
+     "de": "Gegenüber einer italienischen Nähmaschine waren die Leute skeptisch. Es dauerte, bis sie ihr vertrauten, aber der Preis half. Anfang der 1920er Jahre wurden rund 2000 Nähmaschinen im Jahr hergestellt."
+    },
+    "kilder": [
+     "paviafree-necchi",
+     "treccani-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "I 1925 delte familien virksomheten. Søstrene til Vittorio Necchi og en svoger overtok støperiene, mens han beholdt symaskinene. Fem år senere var produksjonen nesten tidoblet, til 19 669 symaskiner.",
+     "da": "I 1925 delte familien virksomheden. Vittorio Necchis søstre og en svoger overtog støberierne, mens han beholdt symaskinerne. Fem år senere var produktionen næsten tidoblet, til 19.669 symaskiner.",
+     "sv": "År 1925 delade familjen verksamheten. Vittorio Necchis systrar och en svåger tog över gjuterierna, medan han behöll symaskinerna. Fem år senare var tillverkningen nästan tiodubblad, till 19 669 symaskiner.",
+     "en": "In 1925 the family divided the business. Vittorio Necchi's sisters and a brother-in-law took over the foundries, while he kept the sewing machines. Five years later production had grown almost tenfold, to 19,669 sewing machines.",
+     "de": "1925 teilte die Familie das Unternehmen auf. Vittorio Necchis Schwestern und ein Schwager übernahmen die Gießereien, er behielt die Nähmaschinen. Fünf Jahre später hatte sich die Produktion fast verzehnfacht, auf 19.669 Nähmaschinen."
+    },
+    "kilder": [
+     "treccani-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Å drive en ny fabrikk ble ikke lettere da det amerikanske firmaet Singer åpnet i Monza i Italia i 1934. Necchi trengte noe Singer ikke hadde.",
+     "da": "Det blev ikke lettere at drive en ny fabrik, da det amerikanske firma Singer åbnede i Monza i Italien i 1934. Necchi havde brug for noget, Singer ikke havde.",
+     "sv": "Att driva en ny fabrik blev inte lättare när det amerikanska företaget Singer öppnade i Monza i Italien 1934. Necchi behövde något som Singer inte hade.",
+     "en": "Running a new factory did not get easier when the American firm Singer opened in Monza in Italy in 1934. Necchi needed something Singer did not have.",
+     "de": "Eine junge Fabrik zu führen wurde nicht leichter, als die amerikanische Firma Singer 1934 in Monza in Italien eröffnete. Necchi brauchte etwas, das Singer nicht hatte."
+    },
+    "kilder": [
+     "treccani-necchi"
+    ],
+    "mellomtittel": {
+     "no": "Necchi BU, uten ekstra utstyr",
+     "da": "Necchi BU, uden ekstra udstyr",
+     "sv": "Necchi BU, utan extra utrustning",
+     "en": "The Necchi BU, without extra attachments",
+     "de": "Die Necchi BU, ohne Zusatzgeräte"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Svaret kom fra Emilio Cerri, den tekniske direktøren. Han konstruerte en symaskin til hjemmet der nålen også gikk fra side til side. Den ble kalt Necchi BU. Med den gikk det an å sy pynt, stoppe, sy i knapper og lage knapphull uten ekstra utstyr.",
+     "da": "Svaret kom fra Emilio Cerri, den tekniske direktør. Han konstruerede en symaskine til hjemmet, hvor nålen også gik fra side til side. Den blev kaldt Necchi BU. Med den kunne man sy pynt, stoppe, sy knapper i og lave knaphuller uden ekstra udstyr.",
+     "sv": "Svaret kom från Emilio Cerri, den tekniske direktören. Han konstruerade en symaskin för hemmet där nålen också gick från sida till sida. Den kallades Necchi BU. Med den gick det att sy dekorsömmar, stoppa, sy i knappar och göra knapphål utan extra utrustning.",
+     "en": "The answer came from Emilio Cerri, the technical director. He designed a sewing machine for the home in which the needle also moved from side to side. It was called the Necchi BU. With it, people could sew decorative stitches, darn, sew on buttons and make buttonholes without extra attachments.",
+     "de": "Die Antwort kam von Emilio Cerri, dem technischen Direktor. Er konstruierte eine Haushaltsnähmaschine, bei der die Nadel auch von Seite zu Seite ging. Sie hieß Necchi BU. Mit ihr konnte man ohne Zusatzgeräte Zierstiche nähen, stopfen, Knöpfe annähen und Knopflöcher machen."
+    },
+    "kilder": [
+     "treccani-necchi",
+     "necchi-historie"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Firmaet oppgir at Necchi BU kom i 1932, og at den var den første av sitt slag. Det er ikke sikkert. Hvordan flere fabrikker nærmet seg det samme på samme tid, står i artikkelen om [[zigzag|zigzag]].",
+     "da": "Firmaet oplyser, at Necchi BU kom i 1932, og at den var den første af sin slags. Det er ikke sikkert. Hvordan flere fabrikker nærmede sig det samme på samme tid, står i artiklen om [[zigzag|zigzag]].",
+     "sv": "Företaget uppger att Necchi BU kom 1932 och att den var den första i sitt slag. Det är inte säkert. Hur flera fabriker närmade sig samma sak vid samma tid står i artikeln om [[zigzag|sicksack]].",
+     "en": "The firm states that the Necchi BU came in 1932 and that it was the first of its kind. That is not certain. How several factories approached the same thing at the same time is told in the article on [[zigzag|zigzag]].",
+     "de": "Die Firma gibt an, die Necchi BU sei 1932 erschienen und die erste ihrer Art gewesen. Sicher ist das nicht. Wie sich mehrere Fabriken zur selben Zeit demselben Ziel näherten, steht im Artikel über den [[zigzag|Zickzack]]."
+    },
+    "kilder": [
+     "necchi-historie"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Under andre verdenskrig ble Italia okkupert av Tyskland etter våpenhvilen 8. september 1943. Hos Necchi ble over 20 000 symaskiner gjemt bort rundt om i Pavia-området, så de ikke skulle bli tatt.",
+     "da": "Under anden verdenskrig blev Italien besat af Tyskland efter våbenhvilen den 8. september 1943. Hos Necchi blev over 20.000 symaskiner gemt væk rundt om i Pavia-området, så de ikke skulle blive taget.",
+     "sv": "Under andra världskriget ockuperades Italien av Tyskland efter vapenvilan den 8 september 1943. Hos Necchi gömdes över 20 000 symaskiner runt om i Pavia-området för att de inte skulle bli tagna.",
+     "en": "During the Second World War, Italy was occupied by Germany after the armistice of 8 September 1943. At Necchi, more than 20,000 sewing machines were hidden around the Pavia area so that they would not be taken.",
+     "de": "Im Zweiten Weltkrieg wurde Italien nach dem Waffenstillstand vom 8. September 1943 von Deutschland besetzt. Bei Necchi wurden über 20.000 Nähmaschinen in der Gegend um Pavia versteckt, damit sie nicht mitgenommen wurden."
+    },
+    "kilder": [
+     "treccani-necchi"
+    ],
+    "mellomtittel": {
+     "no": "De skjulte symaskinene",
+     "da": "De skjulte symaskiner",
+     "sv": "De gömda symaskinerna",
+     "en": "The hidden sewing machines",
+     "de": "Die versteckten Nähmaschinen"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Da krigshandlingene var over, var de gjemte symaskinene en verdifull start. De kunne selges mens produksjonen kom i gang igjen.",
+     "da": "Da krigshandlingerne var ovre, var de gemte symaskiner en værdifuld start. De kunne sælges, mens produktionen kom i gang igen.",
+     "sv": "När krigshandlingarna var över var de gömda symaskinerna en värdefull start. De kunde säljas medan tillverkningen kom i gång igen.",
+     "en": "When the fighting was over, the hidden sewing machines were a valuable start. They could be sold while production got going again.",
+     "de": "Als die Kämpfe vorbei waren, bedeuteten die versteckten Nähmaschinen einen wertvollen Anfang. Sie konnten verkauft werden, während die Produktion wieder in Gang kam."
+    },
+    "kilder": [
+     "treccani-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "I 1948 produserte Necchi over 75 000 symaskiner. Omtrent to av tre ble solgt til andre land, flest til Argentina.",
+     "da": "I 1948 producerede Necchi over 75.000 symaskiner. Omkring to ud af tre blev solgt til andre lande, flest til Argentina.",
+     "sv": "År 1948 tillverkade Necchi över 75 000 symaskiner. Omkring två av tre såldes till andra länder, flest till Argentina.",
+     "en": "In 1948 Necchi produced more than 75,000 sewing machines. About two in three were sold to other countries, most of them to Argentina.",
+     "de": "1948 stellte Necchi über 75.000 Nähmaschinen her. Etwa zwei von drei wurden in andere Länder verkauft, die meisten nach Argentinien."
+    },
+    "kilder": [
+     "treccani-necchi"
+    ],
+    "mellomtittel": {
+     "no": "Fra etasjer til én stor hall",
+     "da": "Fra etager til én stor hal",
+     "sv": "Från våningar till en stor hall",
+     "en": "From many floors to one large hall",
+     "de": "Von vielen Stockwerken in eine große Halle"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Samme år kom Gino Martinoli til Pavia som teknisk direktør. Først ansatte han flere, slik at det våren 1949 arbeidet 2034 mennesker der. Deretter la han om fabrikken.",
+     "da": "Samme år kom Gino Martinoli til Pavia som teknisk direktør. Først ansatte han flere, så der i foråret 1949 arbejdede 2034 mennesker der. Derefter lagde han fabrikken om.",
+     "sv": "Samma år kom Gino Martinoli till Pavia som teknisk direktör. Först anställde han fler, så att 2034 människor arbetade där våren 1949. Därefter lade han om fabriken.",
+     "en": "The same year, Gino Martinoli came to Pavia as technical director. First he hired more people, so that 2,034 worked there in the spring of 1949. Then he reorganised the factory.",
+     "de": "Im selben Jahr kam Gino Martinoli als technischer Direktor nach Pavia. Zuerst stellte er mehr Leute ein, sodass im Frühjahr 1949 dort 2034 Menschen arbeiteten. Danach stellte er die Fabrik um."
+    },
+    "kilder": [
+     "treccani-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Til da hadde arbeidet gått opp og ned mellom etasjene i en høy bygning. Martinoli flyttet det til én hall, der symaskinen for første gang ble satt sammen på samlebånd. Nye verktøymaskiner ble kjøpt med støtte fra Marshallhjelpen, USAs hjelp til å bygge opp Europa.",
+     "da": "Indtil da var arbejdet gået op og ned mellem etagerne i en høj bygning. Martinoli flyttede det til én hal, hvor symaskinen for første gang blev samlet på samlebånd. Nye værktøjsmaskiner blev købt med støtte fra Marshallhjælpen, USA's hjælp til at genopbygge Europa.",
+     "sv": "Dittills hade arbetet gått upp och ned mellan våningarna i en hög byggnad. Martinoli flyttade det till en enda hall, där symaskinen för första gången monterades på löpande band. Nya verktygsmaskiner köptes med stöd från Marshallhjälpen, USA:s hjälp till att bygga upp Europa.",
+     "en": "Until then, the work had gone up and down between the floors of a tall building. Martinoli moved it into a single hall, where the sewing machine was put together on an assembly line for the first time. New machine tools were bought with support from the Marshall Plan, US aid to rebuild Europe.",
+     "de": "Bis dahin war die Arbeit in einem hohen Gebäude zwischen den Stockwerken auf und ab gewandert. Martinoli verlegte sie in eine einzige Halle, wo die Nähmaschine zum ersten Mal am Fließband montiert wurde. Neue Werkzeugmaschinen wurden mit Mitteln des Marshallplans gekauft, der Hilfe der USA beim Wiederaufbau Europas."
+    },
+    "kilder": [
+     "treccani-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Noen år senere tok hver symaskin over en tredel mindre tid å produsere. For firmaet var det en seier. Hvordan det føltes å gå fra benken til båndet, er ikke fortalt.",
+     "da": "Nogle år senere tog hver symaskine over en tredjedel mindre tid at producere. For firmaet var det en sejr. Hvordan det føltes at gå fra bænken til båndet, er ikke fortalt.",
+     "sv": "Några år senare tog varje symaskin över en tredjedel mindre tid att tillverka. För företaget var det en seger. Hur det kändes att gå från bänken till bandet är inte berättat.",
+     "en": "Some years later, each sewing machine took over a third less time to produce. For the firm it was a victory. How it felt to go from the bench to the line has not been told.",
+     "de": "Einige Jahre später brauchte jede Nähmaschine über ein Drittel weniger Arbeitszeit. Für die Firma war das ein Erfolg. Wie es sich anfühlte, von der Werkbank ans Band zu wechseln, ist nicht überliefert."
+    },
+    "kilder": [
+     "treccani-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "I 1952 ventet importøren i USA å selge over 50 000 Necchi-symaskiner på ett år, selv om de kostet 25 til 60 dollar mer enn en Singer.",
+     "da": "I 1952 ventede importøren i USA at sælge over 50.000 Necchi-symaskiner på ét år, selv om de kostede 25 til 60 dollar mere end en Singer.",
+     "sv": "År 1952 räknade importören i USA med att sälja över 50 000 Necchi-symaskiner på ett år, trots att de kostade 25 till 60 dollar mer än en Singer.",
+     "en": "In 1952 the importer in the USA expected to sell more than 50,000 Necchi sewing machines in one year, even though they cost 25 to 60 dollars more than a Singer.",
+     "de": "1952 rechnete der Importeur in den USA damit, in einem Jahr über 50.000 Necchi-Nähmaschinen zu verkaufen, obwohl sie 25 bis 60 Dollar mehr kosteten als eine Singer."
+    },
+    "kilder": [
+     "time-necchi-1952"
+    ],
+    "mellomtittel": {
+     "no": "Symaskinen som ble utstilt",
+     "da": "Symaskinen, der blev udstillet",
+     "sv": "Symaskinen som ställdes ut",
+     "en": "The sewing machine that was put on display",
+     "de": "Die Nähmaschine, die ausgestellt wurde"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Necchi satset også på formen. Marcello Nizzoli tegnet Necchi Supernova, som kom i 1953 og fikk den italienske designprisen Compasso d'Oro året etter. Han formga også Necchi Mirella fra 1956, som i dag er i samlingen til Museum of Modern Art i New York i USA.",
+     "da": "Necchi satsede også på formen. Marcello Nizzoli tegnede Necchi Supernova, som kom i 1953 og fik den italienske designpris Compasso d'Oro året efter. Han formgav også Necchi Mirella fra 1956, som i dag er i samlingen på Museum of Modern Art i New York i USA.",
+     "sv": "Necchi satsade också på formen. Marcello Nizzoli ritade Necchi Supernova, som kom 1953 och fick det italienska designpriset Compasso d'Oro året därpå. Han formgav också Necchi Mirella från 1956, som i dag finns i samlingen på Museum of Modern Art i New York i USA.",
+     "en": "Necchi also put effort into design. Marcello Nizzoli designed the Necchi Supernova, which came in 1953 and won the Italian design award Compasso d'Oro the year after. He also designed the Necchi Mirella of 1956, which is now in the collection of the Museum of Modern Art in New York in the USA.",
+     "de": "Necchi setzte auch auf die Form. Marcello Nizzoli entwarf die Necchi Supernova, die 1953 herauskam und im Jahr darauf den italienischen Designpreis Compasso d'Oro erhielt. Er gestaltete auch die Necchi Mirella von 1956, die heute zur Sammlung des Museum of Modern Art in New York in den USA gehört."
+    },
+    "kilder": [
+     "wikipedia-necchi",
+     "adi-supernova",
+     "moma-mirella-1956"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Midt i 1950-årene arbeidet omtrent 4500 mennesker hos Necchi. Firmaet hadde 10 000 utsalgssteder og produserte mer enn 1000 symaskiner om dagen.",
+     "da": "Midt i 1950'erne arbejdede omkring 4500 mennesker hos Necchi. Firmaet havde 10.000 udsalgssteder og producerede mere end 1000 symaskiner om dagen.",
+     "sv": "I mitten av 1950-talet arbetade omkring 4500 människor hos Necchi. Företaget hade 10 000 försäljningsställen och tillverkade mer än 1000 symaskiner om dagen.",
+     "en": "In the mid-1950s about 4,500 people worked at Necchi. The firm had 10,000 sales outlets and produced more than 1,000 sewing machines a day.",
+     "de": "Mitte der 1950er Jahre arbeiteten rund 4500 Menschen bei Necchi. Die Firma hatte 10.000 Verkaufsstellen und stellte mehr als 1000 Nähmaschinen am Tag her."
+    },
+    "kilder": [
+     "treccani-necchi",
+     "paviafree-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Ved siden av fabrikken lå det boliger til arbeiderne.",
+     "da": "Ved siden af fabrikken lå der boliger til arbejderne.",
+     "sv": "Bredvid fabriken låg bostäder för arbetarna.",
+     "en": "Next to the factory there was housing for the workers.",
+     "de": "Neben der Fabrik lagen Wohnungen für die Arbeiter."
+    },
+    "kilder": [
+     "storiedimenticate-necchi"
+    ],
+    "valgfri": true
+   },
+   {
+    "tekst": {
+     "no": "Nettopp det som hadde gjort Necchi stort, ble et problem. Mange hjem i Italia hadde nå en symaskin, og en symaskin av støpejern og stål varer lenge. Samtidig kom det flere symaskiner fra Japan.",
+     "da": "Netop det, der havde gjort Necchi stort, blev et problem. Mange hjem i Italien havde nu en symaskine, og en symaskine af støbejern og stål holder længe. Samtidig kom der flere symaskiner fra Japan.",
+     "sv": "Just det som hade gjort Necchi stort blev ett problem. Många hem i Italien hade nu en symaskin, och en symaskin av gjutjärn och stål håller länge. Samtidigt kom det fler symaskiner från Japan.",
+     "en": "The very thing that had made Necchi large became a problem. Many homes in Italy now had a sewing machine, and a sewing machine of cast iron and steel lasts a long time. Meanwhile, more sewing machines were arriving from Japan.",
+     "de": "Gerade das, was Necchi groß gemacht hatte, wurde zum Problem. Viele Haushalte in Italien besaßen nun eine Nähmaschine, und eine Nähmaschine aus Gusseisen und Stahl hält lange. Gleichzeitig kamen mehr Nähmaschinen aus Japan."
+    },
+    "kilder": [
+     "treccani-necchi"
+    ],
+    "mellomtittel": {
+     "no": "Da alle hadde fått en",
+     "da": "Da alle havde fået en",
+     "sv": "När alla hade fått en",
+     "en": "When everyone had one",
+     "de": "Als alle eine hatten"
+    }
+   },
+   {
+    "tekst": {
+     "no": "I 1960-årene ble det dessuten billigere å kjøpe klær ferdigsydd. Behovet for å sy selv ble mindre.",
+     "da": "I 1960'erne blev det desuden billigere at købe færdigsyet tøj. Behovet for at sy selv blev mindre.",
+     "sv": "På 1960-talet blev det dessutom billigare att köpa färdigsydda kläder. Behovet av att sy själv minskade.",
+     "en": "In the 1960s it also became cheaper to buy ready-made clothes. The need to sew at home grew smaller.",
+     "de": "In den 1960er Jahren wurde es außerdem billiger, fertige Kleidung zu kaufen. Es wurde weniger nötig, selbst zu nähen."
+    },
+    "kilder": [
+     "wikipedia-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Fabrikken lette etter noe annet, slik Vittorio Necchi en gang hadde gjort. I 1959 fikk den lisens på kompressorer til kjøleskap, men gjelden vokste. Han døde i 1975, uten barn, og familien solgte firmaet.",
+     "da": "Fabrikken ledte efter noget andet, sådan som Vittorio Necchi engang havde gjort. I 1959 fik den licens på kompressorer til køleskabe, men gælden voksede. Han døde i 1975 uden børn, og familien solgte firmaet.",
+     "sv": "Fabriken letade efter något annat, så som Vittorio Necchi en gång hade gjort. År 1959 fick den licens på kompressorer till kylskåp, men skulderna växte. Han dog 1975, utan barn, och familjen sålde företaget.",
+     "en": "The factory looked for something else, as Vittorio Necchi had once done. In 1959 it obtained a licence for refrigerator compressors, but the debts grew. He died in 1975, without children, and the family sold the firm.",
+     "de": "Die Fabrik suchte nach etwas anderem, so wie Vittorio Necchi es einst getan hatte. 1959 erhielt sie eine Lizenz für Kühlschrankkompressoren, doch die Schulden wuchsen. Er starb 1975 kinderlos, und die Familie verkaufte die Firma."
+    },
+    "kilder": [
+     "treccani-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Symaskinene fikk en siste, dristig form. Necchi Logica, med knapper på en skrå flate, ble tegnet av designfirmaet Italdesign og er datert til begynnelsen av 1980-årene. I 1990-årene ble firmaet delt opp, og produksjonen flyttet ut av landet.",
+     "da": "Symaskinerne fik en sidste, dristig form. Necchi Logica, med knapper på en skrå flade, blev tegnet af designfirmaet Italdesign og er dateret til begyndelsen af 1980'erne. I 1990'erne blev firmaet delt op, og produktionen flyttede ud af landet.",
+     "sv": "Symaskinerna fick en sista, djärv form. Necchi Logica, med knappar på en sluttande yta, ritades av designföretaget Italdesign och är daterad till början av 1980-talet. På 1990-talet delades företaget upp, och tillverkningen flyttade ut ur landet.",
+     "en": "The sewing machines were given one last, bold shape. The Necchi Logica, with buttons on a sloping surface, was designed by the design firm Italdesign and is dated to the early 1980s. In the 1990s the firm was split up, and production moved out of the country.",
+     "de": "Die Nähmaschinen bekamen eine letzte, kühne Form. Die Necchi Logica mit Tasten auf einer schrägen Fläche wurde von der Designfirma Italdesign entworfen und wird auf den Anfang der 1980er Jahre datiert. In den 1990er Jahren wurde die Firma aufgeteilt, und die Produktion verließ das Land."
+    },
+    "kilder": [
+     "italdesign-logica",
+     "boijmans-logica-1981",
+     "paviafree-necchi"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "For byen var slutten et sjokk. En gang hadde det vært vanskelig å finne noen i Pavia som ikke hadde arbeidet på fabrikken.",
+     "da": "For byen var slutningen et chok. Engang havde det været svært at finde nogen i Pavia, der ikke havde arbejdet på fabrikken.",
+     "sv": "För staden var slutet en chock. En gång hade det varit svårt att hitta någon i Pavia som inte hade arbetat på fabriken.",
+     "en": "For the city, the end was a shock. It had once been hard to find anyone in Pavia who had not worked at the factory.",
+     "de": "Für die Stadt war das Ende ein Schock. Früher war es schwer gewesen, in Pavia jemanden zu finden, der nicht in der Fabrik gearbeitet hatte."
+    },
+    "kilder": [
+     "ilfoglio-necchi-2021"
+    ],
+    "mellomtittel": {
+     "no": "Minnene fra fabrikken",
+     "da": "Minderne fra fabrikken",
+     "sv": "Minnena från fabriken",
+     "en": "The memories of the factory",
+     "de": "Die Erinnerungen an die Fabrik"
+    }
+   },
+   {
+    "tekst": {
+     "no": "En liten historie fra 2002 sier noe om hva stedet hadde betydd. Lyset på graven til Vittorio Necchi skulle slukkes fordi ingen betalte for det. Da samlet permitterte arbeidere inn pengene.",
+     "da": "En lille historie fra 2002 siger noget om, hvad stedet havde betydet. Lyset på Vittorio Necchis grav skulle slukkes, fordi ingen betalte for det. Så samlede hjemsendte arbejdere pengene ind.",
+     "sv": "En liten historia från 2002 säger något om vad platsen hade betytt. Ljuset på Vittorio Necchis grav skulle släckas för att ingen betalade för det. Då samlade permitterade arbetare in pengarna.",
+     "en": "A small story from 2002 says something about what the place had meant. The light on Vittorio Necchi's grave was to be put out because no one was paying for it. Laid-off workers then collected the money.",
+     "de": "Eine kleine Geschichte von 2002 zeigt, was der Ort bedeutet hatte. Das Licht auf Vittorio Necchis Grab sollte gelöscht werden, weil niemand dafür bezahlte. Da sammelten freigestellte Arbeiter das Geld."
+    },
+    "kilder": [
+     "storiedimenticate-necchi"
+    ],
+    "valgfri": true
+   },
+   {
+    "tekst": {
+     "no": "En forening i Pavia samler på minner fra dem som arbeidet der, og håper på et museum. Den har tatt vare på adgangskort, lønnsslipper, reklame og titalls beretninger.",
+     "da": "En forening i Pavia samler på minder fra dem, der arbejdede der, og håber på et museum. Den har bevaret adgangskort, lønsedler, reklamer og snesevis af beretninger.",
+     "sv": "En förening i Pavia samlar på minnen från dem som arbetade där och hoppas på ett museum. Den har bevarat passerkort, lönebesked, reklam och tiotals berättelser.",
+     "en": "An association in Pavia collects memories from those who worked there and hopes for a museum. It has preserved entry cards, payslips, advertising and dozens of accounts.",
+     "de": "Ein Verein in Pavia sammelt Erinnerungen der Menschen, die dort arbeiteten, und hofft auf ein Museum. Er hat Werksausweise, Lohnzettel, Werbung und Dutzende Berichte bewahrt."
+    },
+    "kilder": [
+     "ilfoglio-necchi-2021"
+    ]
+   }
+  ],
+  "stripe": [
+   {
+    "aar": "1919",
+    "her": {
+     "no": "Vittorio Necchi starter et firma med 50 ansatte.",
+     "da": "Vittorio Necchi starter et firma med 50 ansatte.",
+     "sv": "Vittorio Necchi startar ett företag med 50 anställda.",
+     "en": "Vittorio Necchi starts a firm with 50 employees.",
+     "de": "Vittorio Necchi gründet eine Firma mit 50 Beschäftigten."
+    },
+    "andre": null,
+    "kilder": [
+     "treccani-necchi"
+    ]
+   },
+   {
+    "aar": "1934",
+    "her": {
+     "no": "Singer åpner fabrikk i Monza.",
+     "da": "Singer åbner fabrik i Monza.",
+     "sv": "Singer öppnar fabrik i Monza.",
+     "en": "Singer opens a factory in Monza.",
+     "de": "Singer eröffnet eine Fabrik in Monza."
+    },
+    "andre": null,
+    "kilder": [
+     "treccani-necchi"
+    ]
+   },
+   {
+    "aar": "1943",
+    "her": {
+     "no": "Over 20 000 symaskiner gjemmes rundt Pavia.",
+     "da": "Over 20.000 symaskiner gemmes omkring Pavia.",
+     "sv": "Över 20 000 symaskiner göms runt Pavia.",
+     "en": "More than 20,000 sewing machines are hidden around Pavia.",
+     "de": "Über 20.000 Nähmaschinen werden rund um Pavia versteckt."
+    },
+    "andre": null,
+    "kilder": [
+     "treccani-necchi"
+    ]
+   },
+   {
+    "aar": "1948",
+    "her": {
+     "no": "Gino Martinoli legger om fabrikken.",
+     "da": "Gino Martinoli lægger fabrikken om.",
+     "sv": "Gino Martinoli lägger om fabriken.",
+     "en": "Gino Martinoli reorganises the factory.",
+     "de": "Gino Martinoli stellt die Fabrik um."
+    },
+    "andre": null,
+    "kilder": [
+     "treccani-necchi"
+    ]
+   },
+   {
+    "aar": "1953",
+    "her": {
+     "no": "Necchi Supernova kommer.",
+     "da": "Necchi Supernova kommer.",
+     "sv": "Necchi Supernova kommer.",
+     "en": "The Necchi Supernova arrives.",
+     "de": "Die Necchi Supernova kommt heraus."
+    },
+    "andre": null,
+    "kilder": [
+     "wikipedia-necchi"
+    ]
+   },
+   {
+    "aar": "1975",
+    "her": {
+     "no": "Vittorio Necchi dør, og familien selger firmaet.",
+     "da": "Vittorio Necchi dør, og familien sælger firmaet.",
+     "sv": "Vittorio Necchi dör, och familjen säljer företaget.",
+     "en": "Vittorio Necchi dies, and the family sells the firm.",
+     "de": "Vittorio Necchi stirbt, und die Familie verkauft die Firma."
+    },
+    "andre": null,
+    "kilder": [
+     "treccani-necchi"
+    ]
+   }
+  ],
+  "veier": [
+   {
+    "slag": "etter",
+    "til": "levetid",
+    "tekst": {
+     "no": "Hvor lenge varer egentlig en symaskin?",
+     "da": "Hvor længe holder en symaskine egentlig?",
+     "sv": "Hur länge håller egentligen en symaskin?",
+     "en": "How long does a sewing machine really last?",
+     "de": "Wie lange hält eine Nähmaschine eigentlich?"
+    }
+   },
+   {
+    "slag": "samtidig",
+    "til": "zigzag",
+    "tekst": {
+     "no": "Hvem var først med zigzag til hjemmet?",
+     "da": "Hvem var først med zigzag til hjemmet?",
+     "sv": "Vem var först med sicksack för hemmet?",
+     "en": "Who was first with zigzag for the home?",
+     "de": "Wer brachte als Erster den Zickzack in den Haushalt?"
+    }
+   },
+   {
+    "slag": "samtidig",
+    "til": "alfa",
+    "tekst": {
+     "no": "Hvordan kom Spania i gang med egne symaskiner?",
+     "da": "Hvordan kom Spanien i gang med egne symaskiner?",
+     "sv": "Hur kom Spanien i gång med egna symaskiner?",
+     "en": "How did Spain get started with sewing machines of its own?",
+     "de": "Wie kam Spanien zu eigenen Nähmaschinen?"
+    }
+   }
+  ],
+  "oppsummering": {
+   "tittel": {
+    "no": "Oppsummering",
+    "da": "Opsummering",
+    "sv": "Sammanfattning",
+    "en": "Summary",
+    "de": "Zusammenfassung"
+   },
+   "avsnitt": [
+    {
+     "tekst": {
+      "no": "Necchi begynte med det familien hadde: støpejern og kunnskap om å forme det. Med Necchi BU fikk fabrikken en symaskin som kunne mer enn rette sømmer, og etter andre verdenskrig lærte den å produsere mange av dem.",
+      "da": "Necchi begyndte med det, familien havde: støbejern og viden om at forme det. Med Necchi BU fik fabrikken en symaskine, der kunne mere end lige sømme, og efter anden verdenskrig lærte den at producere mange af dem.",
+      "sv": "Necchi började med det familjen hade: gjutjärn och kunskap om att forma det. Med Necchi BU fick fabriken en symaskin som kunde mer än raka sömmar, och efter andra världskriget lärde den sig att tillverka många av dem.",
+      "en": "Necchi began with what the family had: cast iron and the knowledge of how to shape it. With the Necchi BU the factory had a sewing machine that could do more than straight seams, and after the Second World War it learned to produce them in large numbers.",
+      "de": "Necchi begann mit dem, was die Familie hatte: Gusseisen und dem Wissen, wie man es formt. Mit der Necchi BU bekam die Fabrik eine Nähmaschine, die mehr konnte als gerade Nähte, und nach dem Zweiten Weltkrieg lernte sie, viele davon herzustellen."
+     },
+     "kilder": [
+      "treccani-necchi"
+     ]
+    },
+    {
+     "tekst": {
+      "no": "Den ble offer for sin egen suksess. Da hjemmene hadde fått sin symaskin, trengte de ikke en ny så snart. Men det betyr også at mange av dem finnes ennå. En Necchi BU eller en Necchi Supernova kan fortsatt sy både rette sømmer og zigzag, med et navn fra Pavia på armen.",
+      "da": "Den blev offer for sin egen succes. Da hjemmene havde fået deres symaskine, havde de ikke brug for en ny så snart. Men det betyder også, at mange af dem stadig findes. En Necchi BU eller en Necchi Supernova kan stadig sy både lige sømme og zigzag, med et navn fra Pavia på armen.",
+      "sv": "Den blev offer för sin egen framgång. När hemmen hade fått sin symaskin behövde de inte en ny så snart. Men det betyder också att många av dem finns kvar. En Necchi BU eller en Necchi Supernova kan fortfarande sy både raka sömmar och sicksack, med ett namn från Pavia på armen.",
+      "en": "It fell victim to its own success. Once homes had their sewing machine, they did not need a new one so soon. But that also means that many of them are still around. A Necchi BU or a Necchi Supernova can still sew both straight seams and zigzag, with a name from Pavia on its arm.",
+      "de": "Sie wurde Opfer ihres eigenen Erfolgs. Als die Haushalte ihre Nähmaschine hatten, brauchten sie so bald keine neue. Das heißt aber auch, dass es viele von ihnen noch gibt. Eine Necchi BU oder eine Necchi Supernova kann noch immer gerade Nähte und Zickzack nähen, mit einem Namen aus Pavia auf dem Arm."
+     },
+     "kilder": [
+      "treccani-necchi",
+      "necchi-historie",
+      "adi-supernova"
+     ]
+    }
+   ],
+   "sjekksum": "5c2a364512aa"
+  }
+ },
+ "deler": []
+}

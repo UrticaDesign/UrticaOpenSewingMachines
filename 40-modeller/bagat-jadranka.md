@@ -44,6 +44,17 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Mekanikeren Šime Pavić gjorde konstruksjonen ferdig i Zadar i 1955. Den ble vist på messen i Zagreb i 1956. Serieproduksjonen begynte sommeren 1958 med lisens fra Necchi. Over 100 000 symaskiner var laget i 1969. Slavica og Jadranka solgte mest."
+  - nr: 5578
+    id: "bagat-jadranka-navnet"
+    tittel: "Jadranka"
+    url: "https://www.bagat.hr/jadranka"
+    ressurstype: "nettside"
+    status: "unchecked"
+    lenkestatus: "virker"
+    kontrollert_dato: ""
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Produktside for symaskinen Jadranka som selges i dag. Skriver at den har navn etter Adriaterhavet. KI har lest et sammendrag."
 ---
 
 # Bagat Jadranka
@@ -70,7 +81,7 @@ Den bruker vanlige nåler av typen 15x1 eller 705. Den flate siden skal vende mo
 
 ## Opplysninger
 
-- **Produsert:** Årstallet er ikke bekreftet (189, 596)
+- **Produsert:** Årstallet er ikke bekreftet (189, 596, 5578). Navnet brukes også på en symaskin som selges i dag.
 - **Laget i:** Zadar, Kroatia (Jugoslavia) (189, 596)
 - **Sting:** Rettsøm, også bakover (189)
 - **Drivverk:** Tråkking eller elektrisk motor (189)

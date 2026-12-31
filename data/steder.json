@@ -518,7 +518,8 @@
         "friese-journal-leirer-2023",
         "dresdner-friedhoefe-ofre",
         "nachbarschaft-clemens-mueller",
-        "fiddlebase-clemens-mueller"
+        "fiddlebase-clemens-mueller",
+        "museum-veritas-brosjyre-1964"
       ]
     },
     {
@@ -603,7 +604,11 @@
         "euskonews-alfa-2007",
         "apraiz-alfa-microfusion",
         "egoibarra-symaskinen",
-        "hispanopedia-sigma"
+        "hispanopedia-sigma",
+        "exfibar-alfa-2020",
+        "beistegi-eibar-2003",
+        "berriochoa-echevarria-2019",
+        "egoibarra-echevarria"
       ]
     },
     {
@@ -1097,7 +1102,8 @@
         "museum-pfaff-30-1948",
         "museum-pfaff-30-1950",
         "museum-pfaff-332",
-        "museum-k20-tyrkia"
+        "museum-k20-tyrkia",
+        "museum-veritas-1910"
       ]
     },
     {
@@ -1150,7 +1156,8 @@
         "Kristiania"
       ],
       "kilder": [
-        "ssb-syersker-1906"
+        "ssb-syersker-1906",
+        "uio-reparasjonskafe"
       ],
       "tidligere": "Kristiania"
     },
@@ -1299,7 +1306,8 @@
         "adi-mirella",
         "ferrari-unive-2018",
         "letteraicompagni-borletti-1943",
-        "ilfoglio-necchi-2021"
+        "ilfoglio-necchi-2021",
+        "carc-borletti-intervju"
       ]
     },
     {
@@ -1623,7 +1631,9 @@
         "ismacs-thimonnier-1881",
         "cnam-katalog-1942",
         "geneawiki-bonnaz",
-        "journal-debats-1831"
+        "journal-debats-1831",
+        "coffin-consumption-1996",
+        "offen-foot-1988"
       ]
     },
     {
@@ -1660,7 +1670,8 @@
         "difesaonline-necchi-granatiere",
         "fiddlebase-vigorelli",
         "paviafree-necchi",
-        "ilfoglio-necchi-2021"
+        "ilfoglio-necchi-2021",
+        "storiedimenticate-necchi"
       ]
     },
     {
@@ -1728,7 +1739,9 @@
         "cmwl-singer-podolsk",
         "koryagina-kirillov-2021",
         "dp-singer-nevskij-2007",
-        "ssi-wittenberge"
+        "ssi-wittenberge",
+        "podolsk-ru-tsjajka",
+        "chayka-om-navnet"
       ]
     },
     {
@@ -2172,7 +2185,14 @@
         "ssi-wittenberge",
         "ismacs-wittenberge",
         "patifakte-wittenberge",
-        "wittenberge-kronikk-6"
+        "wittenberge-kronikk-6",
+        "karl-2023-symaskinverk",
+        "tagesspiegel-veritas-2015",
+        "volksstimme-wittenberge-2018",
+        "museum-veritas-8014-2",
+        "museum-veritas-8014-4440e",
+        "wittenberge-inwit-2025",
+        "nadelei-wittenberge-2020"
       ]
     },
     {
@@ -3428,7 +3448,8 @@
       "kilder": [
         "lrcrafts-singer-fabrikker",
         "mitidieri-buenos-aires-2022",
-        "freitas-territorios-costura-2022"
+        "freitas-territorios-costura-2022",
+        "club-de-reparadores"
       ]
     },
     {
@@ -4892,7 +4913,8 @@
         "Toronto"
       ],
       "kilder": [
-        "dao-eaton-seamstress-1919"
+        "dao-eaton-seamstress-1919",
+        "repaircafe-toronto"
       ]
     },
     {
@@ -4944,7 +4966,8 @@
         "Hamburg"
       ],
       "kilder": [
-        "brasiliana-rollack-schmidt"
+        "brasiliana-rollack-schmidt",
+        "hausen-sozialgeschichte"
       ]
     },
     {
@@ -5446,7 +5469,8 @@
         "Reykjavík"
       ],
       "kilder": [
-        "pfaff-is-saga"
+        "pfaff-is-saga",
+        "reykjavik-repair-cafe-2026"
       ]
     },
     {
@@ -6537,7 +6561,8 @@
         "Madrid"
       ],
       "kilder": [
-        "ismacs-singer-spania"
+        "ismacs-singer-spania",
+        "repair-cafe-madrid"
       ]
     },
     {
@@ -7002,7 +7027,10 @@
         "Frankrike"
       ],
       "kilder": [
-        "ismacs-hurtu-friarm"
+        "ismacs-hurtu-friarm",
+        "coffin-consumption-1996",
+        "offen-foot-1988",
+        "delatour-travail-femmes"
       ]
     },
     {
@@ -7991,7 +8019,8 @@
       ],
       "kilder": [
         "foretagshistoria-singer-2020",
-        "handelnshistoria-singer"
+        "handelnshistoria-singer",
+        "abf-sodergarden-repair-cafe"
       ]
     },
     {
@@ -8680,7 +8709,8 @@
         "Bangladesh"
       ],
       "kilder": [
-        "ajkerpatrika-symaskin-2022"
+        "ajkerpatrika-symaskin-2022",
+        "ilo-garment-gender-2023"
       ]
     },
     {
@@ -10716,7 +10746,9 @@
       "ord": [
         "Monaco"
       ],
-      "kilder": []
+      "kilder": [
+        "elna-pl-historia"
+      ]
     },
     {
       "id": "ivrea",
@@ -12469,6 +12501,423 @@
       ],
       "kilder": [
         "janome-525-manual"
+      ]
+    },
+    {
+      "id": "pamplona",
+      "type": "by",
+      "navn": {
+        "no": "Pamplona",
+        "da": "Pamplona",
+        "sv": "Pamplona",
+        "en": "Pamplona",
+        "de": "Pamplona"
+      },
+      "land": {
+        "no": "Spania",
+        "da": "Spanien",
+        "sv": "Spanien",
+        "en": "Spain",
+        "de": "Spanien"
+      },
+      "lat": 42.82,
+      "lon": -1.64,
+      "ord": [
+        "Pamplona"
+      ],
+      "kilder": [
+        "egoibarra-echevarria"
+      ]
+    },
+    {
+      "id": "caracas",
+      "type": "by",
+      "navn": {
+        "no": "Caracas",
+        "da": "Caracas",
+        "sv": "Caracas",
+        "en": "Caracas",
+        "de": "Caracas"
+      },
+      "land": {
+        "no": "Venezuela",
+        "da": "Venezuela",
+        "sv": "Venezuela",
+        "en": "Venezuela",
+        "de": "Venezuela"
+      },
+      "lat": 10.49,
+      "lon": -66.88,
+      "ord": [
+        "Caracas"
+      ],
+      "kilder": [
+        "egoibarra-echevarria"
+      ]
+    },
+    {
+      "id": "heilbronn",
+      "type": "by",
+      "navn": {
+        "no": "Heilbronn",
+        "da": "Heilbronn",
+        "sv": "Heilbronn",
+        "en": "Heilbronn",
+        "de": "Heilbronn"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 49.14,
+      "lon": 9.22,
+      "ord": [
+        "Heilbronn"
+      ],
+      "kilder": [
+        "wikipedia-clemens-mueller"
+      ]
+    },
+    {
+      "id": "marbach",
+      "type": "by",
+      "navn": {
+        "no": "Marbach am Neckar",
+        "da": "Marbach am Neckar",
+        "sv": "Marbach am Neckar",
+        "en": "Marbach am Neckar",
+        "de": "Marbach am Neckar"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 48.94,
+      "lon": 9.26,
+      "ord": [
+        "Marbach"
+      ],
+      "kilder": [
+        "marbach-repair-cafe-2024"
+      ]
+    },
+    {
+      "id": "amsterdam",
+      "type": "by",
+      "navn": {
+        "no": "Amsterdam",
+        "da": "Amsterdam",
+        "sv": "Amsterdam",
+        "en": "Amsterdam",
+        "de": "Amsterdam"
+      },
+      "land": {
+        "no": "Nederland",
+        "da": "Nederlandene",
+        "sv": "Nederländerna",
+        "en": "The Netherlands",
+        "de": "Niederlande"
+      },
+      "lat": 52.37,
+      "lon": 4.9,
+      "ord": [
+        "Amsterdam"
+      ],
+      "kilder": [
+        "repaircafe-about"
+      ]
+    },
+    {
+      "id": "palo-alto",
+      "type": "by",
+      "navn": {
+        "no": "Palo Alto",
+        "da": "Palo Alto",
+        "sv": "Palo Alto",
+        "en": "Palo Alto",
+        "de": "Palo Alto"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 37.44,
+      "lon": -122.14,
+      "ord": [
+        "Palo Alto"
+      ],
+      "kilder": [
+        "palo-alto-mixes-of-fixes-2015"
+      ]
+    },
+    {
+      "id": "niagara-on-the-lake",
+      "type": "by",
+      "navn": {
+        "no": "Niagara-on-the-Lake",
+        "da": "Niagara-on-the-Lake",
+        "sv": "Niagara-on-the-Lake",
+        "en": "Niagara-on-the-Lake",
+        "de": "Niagara-on-the-Lake"
+      },
+      "land": {
+        "no": "Canada",
+        "da": "Canada",
+        "sv": "Kanada",
+        "en": "Canada",
+        "de": "Kanada"
+      },
+      "lat": 43.26,
+      "lon": -79.07,
+      "ord": [
+        "Niagara-on-the-Lake"
+      ],
+      "kilder": [
+        "niagara-now-repair-cafe-2022"
+      ]
+    },
+    {
+      "id": "malmo",
+      "type": "by",
+      "navn": {
+        "no": "Malmö",
+        "da": "Malmø",
+        "sv": "Malmö",
+        "en": "Malmö",
+        "de": "Malmö"
+      },
+      "land": {
+        "no": "Sverige",
+        "da": "Sverige",
+        "sv": "Sverige",
+        "en": "Sweden",
+        "de": "Schweden"
+      },
+      "lat": 55.6,
+      "lon": 13.0,
+      "ord": [
+        "Malmö"
+      ],
+      "kilder": [
+        "repaircafe-malmo"
+      ]
+    },
+    {
+      "id": "tampere",
+      "type": "by",
+      "navn": {
+        "no": "Tampere",
+        "da": "Tampere",
+        "sv": "Tammerfors",
+        "en": "Tampere",
+        "de": "Tampere"
+      },
+      "land": {
+        "no": "Finland",
+        "da": "Finland",
+        "sv": "Finland",
+        "en": "Finland",
+        "de": "Finnland"
+      },
+      "lat": 61.5,
+      "lon": 23.76,
+      "ord": [
+        "Tampere"
+      ],
+      "kilder": [
+        "werstas-korjauskahvila-2026"
+      ]
+    },
+    {
+      "id": "montevideo",
+      "type": "by",
+      "navn": {
+        "no": "Montevideo",
+        "da": "Montevideo",
+        "sv": "Montevideo",
+        "en": "Montevideo",
+        "de": "Montevideo"
+      },
+      "land": {
+        "no": "Uruguay",
+        "da": "Uruguay",
+        "sv": "Uruguay",
+        "en": "Uruguay",
+        "de": "Uruguay"
+      },
+      "lat": -34.9,
+      "lon": -56.16,
+      "ord": [
+        "Montevideo"
+      ],
+      "kilder": [
+        "club-de-reparadores"
+      ]
+    },
+    {
+      "id": "bengaluru",
+      "type": "by",
+      "navn": {
+        "no": "Bengaluru",
+        "da": "Bengaluru",
+        "sv": "Bengaluru",
+        "en": "Bengaluru",
+        "de": "Bengaluru"
+      },
+      "land": {
+        "no": "India",
+        "da": "Indien",
+        "sv": "Indien",
+        "en": "India",
+        "de": "Indien"
+      },
+      "lat": 12.97,
+      "lon": 77.59,
+      "ord": [
+        "Bengaluru"
+      ],
+      "kilder": [
+        "repaircafe-india-2016",
+        "repair-cafe-collective-india"
+      ]
+    },
+    {
+      "id": "bergen",
+      "type": "by",
+      "navn": {
+        "no": "Bergen",
+        "da": "Bergen",
+        "sv": "Bergen",
+        "en": "Bergen",
+        "de": "Bergen"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 60.39,
+      "lon": 5.32,
+      "ord": [
+        "Bergen"
+      ],
+      "kilder": [
+        "ramstrom-salhus-2015"
+      ]
+    },
+    {
+      "id": "salhus",
+      "type": "by",
+      "navn": {
+        "no": "Salhus",
+        "da": "Salhus",
+        "sv": "Salhus",
+        "en": "Salhus",
+        "de": "Salhus"
+      },
+      "land": {
+        "no": "Norge",
+        "da": "Norge",
+        "sv": "Norge",
+        "en": "Norway",
+        "de": "Norwegen"
+      },
+      "lat": 60.51,
+      "lon": 5.27,
+      "ord": [
+        "Salhus"
+      ],
+      "kilder": [
+        "ramstrom-salhus-2015"
+      ]
+    },
+    {
+      "id": "leeds",
+      "type": "by",
+      "navn": {
+        "no": "Leeds",
+        "da": "Leeds",
+        "sv": "Leeds",
+        "en": "Leeds",
+        "de": "Leeds"
+      },
+      "land": {
+        "no": "England, Storbritannia",
+        "da": "England, Storbritannien",
+        "sv": "England, Storbritannien",
+        "en": "England, United Kingdom",
+        "de": "England, Vereinigtes Königreich"
+      },
+      "lat": 53.8,
+      "lon": -1.55,
+      "ord": [
+        "Leeds"
+      ],
+      "kilder": [
+        "hannam-leeds-employment"
+      ]
+    },
+    {
+      "id": "colmar",
+      "type": "by",
+      "navn": {
+        "no": "Colmar",
+        "da": "Colmar",
+        "sv": "Colmar",
+        "en": "Colmar",
+        "de": "Colmar"
+      },
+      "land": {
+        "no": "Frankrike",
+        "da": "Frankrig",
+        "sv": "Frankrike",
+        "en": "France",
+        "de": "Frankreich"
+      },
+      "lat": 48.08,
+      "lon": 7.36,
+      "ord": [
+        "Colmar"
+      ],
+      "kilder": [
+        "offen-foot-1988"
+      ]
+    },
+    {
+      "id": "rorschach",
+      "type": "by",
+      "navn": {
+        "no": "Rorschach",
+        "da": "Rorschach",
+        "sv": "Rorschach",
+        "en": "Rorschach",
+        "de": "Rorschach"
+      },
+      "land": {
+        "no": "Sveits",
+        "da": "Schweiz",
+        "sv": "Schweiz",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "lat": 47.48,
+      "lon": 9.49,
+      "ord": [
+        "Rorschach"
+      ],
+      "kilder": [
+        "bernina-manual-800"
       ]
     }
   ]

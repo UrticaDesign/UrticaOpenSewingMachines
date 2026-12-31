@@ -1,2053 +1,2112 @@
 {
- "tittel": {
-  "no": "Personene over tid",
-  "da": "Personerne over tid",
-  "sv": "Personerna över tid",
-  "en": "The people over time",
-  "de": "Die Menschen im Lauf der Zeit"
- },
- "ingress": {
-  "no": "Hvem levde samtidig, og hvem hadde kontakt med hverandre? Velg et år og se.",
-  "da": "Hvem levede samtidig, og hvem havde kontakt med hinanden? Vælg et år og se.",
-  "sv": "Vilka levde samtidigt, och vilka hade kontakt med varandra? Välj ett år och se.",
-  "en": "Who lived at the same time, and who were in contact with each other? Choose a year and see.",
-  "de": "Wer lebte zur gleichen Zeit, und wer hatte Kontakt miteinander? Wähle ein Jahr und sieh nach."
- },
- "forbehold": {
-  "no": "En strek betyr at det er fortalt om kontakt mellom de to. At to personer levde samtidig, betyr ikke at de kjente hverandre. Mange kontakter kan mangle, særlig med arbeiderne, som sjelden er nevnt ved navn.",
-  "da": "En streg betyder, at der er fortalt om kontakt mellem de to. At to personer levede samtidig, betyder ikke, at de kendte hinanden. Mange kontakter kan mangle, især med arbejderne, som sjældent er nævnt ved navn.",
-  "sv": "Ett streck betyder att det finns berättat om kontakt mellan de två. Att två personer levde samtidigt betyder inte att de kände varandra. Många kontakter kan saknas, särskilt med arbetarna, som sällan nämns vid namn.",
-  "en": "A line means that contact between the two has been described. That two people lived at the same time does not mean they knew each other. Many contacts may be missing, especially with the workers, who are seldom named.",
-  "de": "Eine Linie bedeutet, dass ein Kontakt zwischen den beiden beschrieben ist. Dass zwei Menschen zur gleichen Zeit lebten, heißt nicht, dass sie sich kannten. Viele Kontakte können fehlen, besonders zu den Arbeitern, die selten mit Namen genannt werden."
- },
- "personer": [
-  {
-   "id": "balthasar-krems",
-   "navn": "Balthasar Krems",
-   "liv": {
-    "fodt": 1760,
-    "dod": 1813,
-    "kilder": [
-     "cooper-invention"
-    ]
-   }
+  "tittel": {
+    "no": "Personene over tid",
+    "da": "Personerne over tid",
+    "sv": "Personerna över tid",
+    "en": "The people over time",
+    "de": "Die Menschen im Lauf der Zeit"
   },
-  {
-   "id": "josef-madersperger",
-   "navn": "Josef Madersperger",
-   "liv": {
-    "fodt": null,
-    "dod": 1850,
-    "kilder": [
-     "cooper-invention"
-    ]
-   },
-   "kjent": [
-    1814,
-    1850
-   ]
+  "ingress": {
+    "no": "Hvem levde samtidig, og hvem hadde kontakt med hverandre? Velg et år og se.",
+    "da": "Hvem levede samtidig, og hvem havde kontakt med hinanden? Vælg et år og se.",
+    "sv": "Vilka levde samtidigt, och vilka hade kontakt med varandra? Välj ett år och se.",
+    "en": "Who lived at the same time, and who were in contact with each other? Choose a year and see.",
+    "de": "Wer lebte zur gleichen Zeit, und wer hatte Kontakt miteinander? Wähle ein Jahr und sieh nach."
   },
-  {
-   "id": "maximilian-gritzner",
-   "navn": "Maximilian Carl Gritzner",
-   "liv": {
-    "fodt": 1825,
-    "dod": 1892,
-    "kilder": [
-     "karlsruhe-togo-gritzner"
-    ]
-   }
+  "forbehold": {
+    "no": "En strek betyr at det er fortalt om kontakt mellom de to. At to personer levde samtidig, betyr ikke at de kjente hverandre. Mange kontakter kan mangle, særlig med arbeiderne, som sjelden er nevnt ved navn.",
+    "da": "En streg betyder, at der er fortalt om kontakt mellem de to. At to personer levede samtidig, betyder ikke, at de kendte hinanden. Mange kontakter kan mangle, især med arbejderne, som sjældent er nævnt ved navn.",
+    "sv": "Ett streck betyder att det finns berättat om kontakt mellan de två. Att två personer levde samtidigt betyder inte att de kände varandra. Många kontakter kan saknas, särskilt med arbetarna, som sällan nämns vid namn.",
+    "en": "A line means that contact between the two has been described. That two people lived at the same time does not mean they knew each other. Many contacts may be missing, especially with the workers, who are seldom named.",
+    "de": "Eine Linie bedeutet, dass ein Kontakt zwischen den beiden beschrieben ist. Dass zwei Menschen zur gleichen Zeit lebten, heißt nicht, dass sie sich kannten. Viele Kontakte können fehlen, besonders zu den Arbeitern, die selten mit Namen genannt werden."
   },
-  {
-   "id": "barthelemy-thimonnier",
-   "navn": "Barthélemy Thimonnier",
-   "liv": {
-    "fodt": 1793,
-    "dod": 1857,
-    "kilder": [
-     "cooper-invention"
-    ]
-   }
-  },
-  {
-   "id": "ferrand",
-   "navn": "Ferrand"
-  },
-  {
-   "id": "beaunier",
-   "navn": "Beaunier"
-  },
-  {
-   "id": "jean-marie-magnin",
-   "navn": "Jean Marie Magnin"
-  },
-  {
-   "id": "walter-hunt",
-   "navn": "Walter Hunt",
-   "liv": {
-    "fodt": 1796,
-    "dod": 1859,
-    "kilder": [
-     "cooper-invention",
-     "wikipedia-walter-hunt"
-    ],
-    "merknad": {
-     "no": "Dødsåret er oppgitt til både 1859 og 1860.",
-     "da": "Dødsåret er oplyst til både 1859 og 1860.",
-     "sv": "Dödsåret anges till både 1859 och 1860.",
-     "en": "The year of death is given as both 1859 and 1860.",
-     "de": "Als Todesjahr werden 1859 und 1860 genannt."
-    }
-   }
-  },
-  {
-   "id": "elias-howe",
-   "navn": "Elias Howe",
-   "liv": {
-    "fodt": 1819,
-    "dod": 1867,
-    "kilder": [
-     "cooper-invention"
-    ]
-   }
-  },
-  {
-   "id": "amasa-howe",
-   "navn": "Amasa Howe"
-  },
-  {
-   "id": "ari-davis",
-   "navn": "Ari Davis"
-  },
-  {
-   "id": "george-fisher",
-   "navn": "George Fisher"
-  },
-  {
-   "id": "william-thomas",
-   "navn": "William Thomas"
-  },
-  {
-   "id": "george-bliss",
-   "navn": "George Bliss"
-  },
-  {
-   "id": "isaac-singer",
-   "navn": "Isaac Singer",
-   "liv": {
-    "fodt": 1811,
-    "dod": 1875,
-    "kilder": [
-     "cooper-invention"
-    ]
-   }
-  },
-  {
-   "id": "edward-clark",
-   "navn": "Edward Clark",
-   "liv": {
-    "fodt": 1811,
-    "dod": 1882,
-    "kilder": [
-     "wikipedia-edward-clark"
-    ]
-   }
-  },
-  {
-   "id": "george-zieber",
-   "navn": "George Zieber"
-  },
-  {
-   "id": "orson-phelps",
-   "navn": "Orson Phelps"
-  },
-  {
-   "id": "john-lerow",
-   "navn": "John A. Lerow"
-  },
-  {
-   "id": "sherburne-blodgett",
-   "navn": "Sherburne C. Blodgett"
-  },
-  {
-   "id": "orlando-potter",
-   "navn": "Orlando B. Potter",
-   "liv": {
-    "fodt": 1823,
-    "dod": 1894,
-    "kilder": [
-     "wikipedia-orlando-potter"
-    ]
-   }
-  },
-  {
-   "id": "william-grover",
-   "navn": "William O. Grover"
-  },
-  {
-   "id": "william-baker",
-   "navn": "William E. Baker"
-  },
-  {
-   "id": "allen-wilson",
-   "navn": "Allen B. Wilson",
-   "liv": {
-    "fodt": 1824,
-    "dod": 1888,
-    "kilder": [
-     "cooper-invention"
-    ]
-   }
-  },
-  {
-   "id": "nathaniel-wheeler",
-   "navn": "Nathaniel Wheeler",
-   "liv": {
-    "fodt": 1820,
-    "dod": 1893,
-    "kilder": [
-     "wikipedia-nathaniel-wheeler"
-    ]
-   }
-  },
-  {
-   "id": "edward-lee",
-   "navn": "Edward Lee"
-  },
-  {
-   "id": "a-p-kline",
-   "navn": "A. P. Kline"
-  },
-  {
-   "id": "james-gibbs",
-   "navn": "James Gibbs",
-   "liv": {
-    "fodt": 1829,
-    "dod": 1902,
-    "kilder": [
-     "wikipedia-gibbs"
-    ]
-   }
-  },
-  {
-   "id": "james-willcox",
-   "navn": "James Willcox"
-  },
-  {
-   "id": "charles-willcox",
-   "navn": "Charles Willcox"
-  },
-  {
-   "id": "carl-baer",
-   "navn": "Carl Baer",
-   "liv": {
-    "fodt": 1833,
-    "dod": 1910,
-    "kilder": [
-     "wikipedia-phoenix"
-    ]
-   }
-  },
-  {
-   "id": "heinrich-koch",
-   "navn": "Heinrich Koch"
-  },
-  {
-   "id": "rudolf-rempel",
-   "navn": "Rudolf Rempel",
-   "liv": {
-    "fodt": 1815,
-    "dod": 1868,
-    "kilder": [
-     "wikipedia-phoenix"
-    ]
-   }
-  },
-  {
-   "id": "nikolaus-duerkopp",
-   "navn": "Nikolaus Dürkopp",
-   "liv": {
-    "fodt": null,
-    "dod": 1918,
-    "kilder": [
-     "wikipedia-duerkopp-adler"
-    ]
-   }
-  },
-  {
-   "id": "carl-schmidt",
-   "navn": "Carl Schmidt"
-  },
-  {
-   "id": "hugo-hengstenberg",
-   "navn": "Hugo Hengstenberg"
-  },
-  {
-   "id": "georg-michael-pfaff",
-   "navn": "Georg Michael Pfaff",
-   "liv": {
-    "fodt": 1823,
-    "dod": 1893,
-    "kilder": [
-     "wikipedia-lina-pfaff"
-    ]
-   }
-  },
-  {
-   "id": "georg-pfaff",
-   "navn": "Georg Pfaff",
-   "liv": {
-    "fodt": 1853,
-    "dod": 1917,
-    "kilder": [
-     "wikipedia-lina-pfaff",
-     "ndb-pfaff-georg"
-    ]
-   }
-  },
-  {
-   "id": "lina-pfaff",
-   "navn": "Lina Pfaff",
-   "liv": {
-    "fodt": 1854,
-    "dod": 1929,
-    "kilder": [
-     "wikipedia-lina-pfaff"
-    ]
-   }
-  },
-  {
-   "id": "karl-pfaff",
-   "navn": "Karl Pfaff"
-  },
-  {
-   "id": "karl-friedrich-gegauf",
-   "navn": "Karl Friedrich Gegauf",
-   "liv": {
-    "fodt": 1860,
-    "dod": 1926,
-    "kilder": [
-     "wikipedia-bernina-de"
-    ]
-   }
-  },
-  {
-   "id": "georg-gegauf",
-   "navn": "Georg Gegauf"
-  },
-  {
-   "id": "fritz-gegauf",
-   "navn": "Fritz Gegauf",
-   "liv": {
-    "fodt": 1893,
-    "dod": 1980,
-    "kilder": [
-     "hls-gegauf"
-    ]
-   }
-  },
-  {
-   "id": "gustav-gegauf",
-   "navn": "Gustav Gegauf"
-  },
-  {
-   "id": "wilhelm-bruetsch",
-   "navn": "Wilhelm Brütsch"
-  },
-  {
-   "id": "odette-ueltschi",
-   "navn": "Odette Ueltschi"
-  },
-  {
-   "id": "ramon-casas",
-   "navn": "Ramon Casas",
-   "liv": {
-    "fodt": 1905,
-    "dod": 1993,
-    "kilder": [
-     "fulls-casas-2024"
-    ]
-   }
-  },
-  {
-   "id": "joan-giro",
-   "navn": "Joan Giró"
-  },
-  {
-   "id": "marc-birkigt",
-   "navn": "Marc Birkigt"
-  },
-  {
-   "id": "vittorio-necchi",
-   "navn": "Vittorio Necchi",
-   "liv": {
-    "fodt": 1898,
-    "dod": 1975,
-    "kilder": [
-     "treccani-necchi"
-    ]
-   }
-  },
-  {
-   "id": "emilio-cerri",
-   "navn": "Emilio Cerri"
-  },
-  {
-   "id": "gino-martinoli",
-   "navn": "Gino Martinoli"
-  },
-  {
-   "id": "marcello-nizzoli",
-   "navn": "Marcello Nizzoli"
-  },
-  {
-   "id": "arnaldo-vigorelli",
-   "navn": "Arnaldo Vigorelli"
-  },
-  {
-   "id": "helen-blanchard",
-   "navn": "Helen Blanchard",
-   "liv": {
-    "fodt": 1840,
-    "dod": 1922,
-    "kilder": [
-     "wikipedia-helen-blanchard"
-    ]
-   }
-  },
-  {
-   "id": "philipp-mees",
-   "navn": "Philipp Mees",
-   "liv": {
-    "fodt": 1901,
-    "dod": 1971,
-    "kilder": [
-     "wikipedia-philipp-mees"
-    ]
-   }
-  },
-  {
-   "id": "jane-rae",
-   "navn": "Jane Rae",
-   "liv": {
-    "fodt": 1872,
-    "dod": 1959,
-    "kilder": [
-     "wikipedia-jane-rae"
-    ]
-   }
-  },
-  {
-   "id": "fanny-abbott",
-   "navn": "Fanny Abbott"
-  },
-  {
-   "id": "arthur-macmanus",
-   "navn": "Arthur MacManus",
-   "liv": {
-    "dod": 1927,
-    "kilder": [
-     "wikipedia-arthur-macmanus"
-    ]
-   }
-  },
-  {
-   "id": "tom-bell",
-   "navn": "Tom Bell"
-  }
- ],
- "deler": [
-  {
-   "id": "frankrike",
-   "tittel": {
-    "no": "Thimonnier i Frankrike",
-    "da": "Thimonnier i Frankrig",
-    "sv": "Thimonnier i Frankrike",
-    "en": "Thimonnier in France",
-    "de": "Thimonnier in Frankreich"
-   },
-   "hoyde": 270,
-   "plass": {
-    "ferrand": [
-     18,
-     10
-    ],
-    "beaunier": [
-     18,
-     62
-    ],
-    "barthelemy-thimonnier": [
-     50,
-     36
-    ],
-    "jean-marie-magnin": [
-     82,
-     36
-    ]
-   },
-   "avsnitt": [
+  "personer": [
     {
-     "id": "thimonnier-ferrand",
-     "par": [
-      [
-       "barthelemy-thimonnier",
-       "ferrand"
-      ]
-     ],
-     "aar": 1829,
-     "til": 1831,
-     "ar": "1829–1831",
-     "type": "penger",
-     "tekst": {
-      "no": "Ferrand arbeidet ved gruveskolen i Saint-Étienne i Frankrike. Senest i 1829 ble han kjent med Thimonnier, fattet interesse for symaskinen og hjalp til med å betale for den. Sammen prøvde de å få den tatt i bruk i Paris.",
-      "da": "Ferrand arbejdede ved mineskolen i Saint-Étienne i Frankrig. Senest i 1829 lærte han Thimonnier at kende, fattede interesse for symaskinen og hjalp med at betale for den. Sammen forsøgte de at få den taget i brug i Paris.",
-      "sv": "Ferrand arbetade vid gruvskolan i Saint-Étienne i Frankrike. Senast 1829 lärde han känna Thimonnier, blev intresserad av symaskinen och hjälpte till att betala för den. Tillsammans försökte de få den i bruk i Paris.",
-      "en": "Ferrand was at the school of mines in Saint-Étienne, France. By 1829 he had come to know Thimonnier, taken an interest in the sewing machine and helped to pay for it. Together they tried to introduce it in Paris.",
-      "de": "Ferrand war an der Bergbauschule in Saint-Étienne in Frankreich. Spätestens 1829 lernte er Thimonnier kennen, interessierte sich für die Nähmaschine und half, sie zu bezahlen. Gemeinsam versuchten sie, sie in Paris einzuführen."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "senest"
+      "id": "balthasar-krems",
+      "navn": "Balthasar Krems",
+      "liv": {
+        "fodt": 1760,
+        "dod": 1813,
+        "kilder": [
+          "cooper-invention"
+        ]
+      }
     },
     {
-     "id": "thimonnier-beaunier",
-     "par": [
-      [
-       "barthelemy-thimonnier",
-       "beaunier"
+      "id": "josef-madersperger",
+      "navn": "Josef Madersperger",
+      "liv": {
+        "fodt": null,
+        "dod": 1850,
+        "kilder": [
+          "cooper-invention"
+        ]
+      },
+      "kjent": [
+        1814,
+        1850
+      ]
+    },
+    {
+      "id": "maximilian-gritzner",
+      "navn": "Maximilian Carl Gritzner",
+      "liv": {
+        "fodt": 1825,
+        "dod": 1892,
+        "kilder": [
+          "karlsruhe-togo-gritzner"
+        ]
+      }
+    },
+    {
+      "id": "barthelemy-thimonnier",
+      "navn": "Barthélemy Thimonnier",
+      "liv": {
+        "fodt": 1793,
+        "dod": 1857,
+        "kilder": [
+          "cooper-invention"
+        ]
+      }
+    },
+    {
+      "id": "ferrand",
+      "navn": "Ferrand"
+    },
+    {
+      "id": "beaunier",
+      "navn": "Beaunier"
+    },
+    {
+      "id": "jean-marie-magnin",
+      "navn": "Jean Marie Magnin"
+    },
+    {
+      "id": "walter-hunt",
+      "navn": "Walter Hunt",
+      "liv": {
+        "fodt": 1796,
+        "dod": 1859,
+        "kilder": [
+          "cooper-invention",
+          "wikipedia-walter-hunt"
+        ],
+        "merknad": {
+          "no": "Dødsåret er oppgitt til både 1859 og 1860.",
+          "da": "Dødsåret er oplyst til både 1859 og 1860.",
+          "sv": "Dödsåret anges till både 1859 och 1860.",
+          "en": "The year of death is given as both 1859 and 1860.",
+          "de": "Als Todesjahr werden 1859 und 1860 genannt."
+        }
+      }
+    },
+    {
+      "id": "elias-howe",
+      "navn": "Elias Howe",
+      "liv": {
+        "fodt": 1819,
+        "dod": 1867,
+        "kilder": [
+          "cooper-invention"
+        ]
+      }
+    },
+    {
+      "id": "amasa-howe",
+      "navn": "Amasa Howe"
+    },
+    {
+      "id": "ari-davis",
+      "navn": "Ari Davis"
+    },
+    {
+      "id": "george-fisher",
+      "navn": "George Fisher"
+    },
+    {
+      "id": "william-thomas",
+      "navn": "William Thomas"
+    },
+    {
+      "id": "george-bliss",
+      "navn": "George Bliss"
+    },
+    {
+      "id": "isaac-singer",
+      "navn": "Isaac Singer",
+      "liv": {
+        "fodt": 1811,
+        "dod": 1875,
+        "kilder": [
+          "cooper-invention"
+        ]
+      }
+    },
+    {
+      "id": "edward-clark",
+      "navn": "Edward Clark",
+      "liv": {
+        "fodt": 1811,
+        "dod": 1882,
+        "kilder": [
+          "wikipedia-edward-clark"
+        ]
+      }
+    },
+    {
+      "id": "george-zieber",
+      "navn": "George Zieber"
+    },
+    {
+      "id": "orson-phelps",
+      "navn": "Orson Phelps"
+    },
+    {
+      "id": "john-lerow",
+      "navn": "John A. Lerow"
+    },
+    {
+      "id": "sherburne-blodgett",
+      "navn": "Sherburne C. Blodgett"
+    },
+    {
+      "id": "orlando-potter",
+      "navn": "Orlando B. Potter",
+      "liv": {
+        "fodt": 1823,
+        "dod": 1894,
+        "kilder": [
+          "wikipedia-orlando-potter"
+        ]
+      }
+    },
+    {
+      "id": "william-grover",
+      "navn": "William O. Grover"
+    },
+    {
+      "id": "william-baker",
+      "navn": "William E. Baker"
+    },
+    {
+      "id": "allen-wilson",
+      "navn": "Allen B. Wilson",
+      "liv": {
+        "fodt": 1824,
+        "dod": 1888,
+        "kilder": [
+          "cooper-invention"
+        ]
+      }
+    },
+    {
+      "id": "nathaniel-wheeler",
+      "navn": "Nathaniel Wheeler",
+      "liv": {
+        "fodt": 1820,
+        "dod": 1893,
+        "kilder": [
+          "wikipedia-nathaniel-wheeler"
+        ]
+      }
+    },
+    {
+      "id": "edward-lee",
+      "navn": "Edward Lee"
+    },
+    {
+      "id": "a-p-kline",
+      "navn": "A. P. Kline"
+    },
+    {
+      "id": "james-gibbs",
+      "navn": "James Gibbs",
+      "liv": {
+        "fodt": 1829,
+        "dod": 1902,
+        "kilder": [
+          "wikipedia-gibbs"
+        ]
+      }
+    },
+    {
+      "id": "james-willcox",
+      "navn": "James Willcox"
+    },
+    {
+      "id": "charles-willcox",
+      "navn": "Charles Willcox"
+    },
+    {
+      "id": "carl-baer",
+      "navn": "Carl Baer",
+      "liv": {
+        "fodt": 1833,
+        "dod": 1910,
+        "kilder": [
+          "wikipedia-phoenix"
+        ]
+      }
+    },
+    {
+      "id": "heinrich-koch",
+      "navn": "Heinrich Koch"
+    },
+    {
+      "id": "rudolf-rempel",
+      "navn": "Rudolf Rempel",
+      "liv": {
+        "fodt": 1815,
+        "dod": 1868,
+        "kilder": [
+          "wikipedia-phoenix"
+        ]
+      }
+    },
+    {
+      "id": "nikolaus-duerkopp",
+      "navn": "Nikolaus Dürkopp",
+      "liv": {
+        "fodt": null,
+        "dod": 1918,
+        "kilder": [
+          "wikipedia-duerkopp-adler"
+        ]
+      }
+    },
+    {
+      "id": "carl-schmidt",
+      "navn": "Carl Schmidt"
+    },
+    {
+      "id": "hugo-hengstenberg",
+      "navn": "Hugo Hengstenberg"
+    },
+    {
+      "id": "georg-michael-pfaff",
+      "navn": "Georg Michael Pfaff",
+      "liv": {
+        "fodt": 1823,
+        "dod": 1893,
+        "kilder": [
+          "wikipedia-lina-pfaff"
+        ]
+      }
+    },
+    {
+      "id": "georg-pfaff",
+      "navn": "Georg Pfaff",
+      "liv": {
+        "fodt": 1853,
+        "dod": 1917,
+        "kilder": [
+          "wikipedia-lina-pfaff",
+          "ndb-pfaff-georg"
+        ]
+      }
+    },
+    {
+      "id": "lina-pfaff",
+      "navn": "Lina Pfaff",
+      "liv": {
+        "fodt": 1854,
+        "dod": 1929,
+        "kilder": [
+          "wikipedia-lina-pfaff"
+        ]
+      }
+    },
+    {
+      "id": "karl-pfaff",
+      "navn": "Karl Pfaff"
+    },
+    {
+      "id": "karl-friedrich-gegauf",
+      "navn": "Karl Friedrich Gegauf",
+      "liv": {
+        "fodt": 1860,
+        "dod": 1926,
+        "kilder": [
+          "wikipedia-bernina-de"
+        ]
+      }
+    },
+    {
+      "id": "georg-gegauf",
+      "navn": "Georg Gegauf"
+    },
+    {
+      "id": "fritz-gegauf",
+      "navn": "Fritz Gegauf",
+      "liv": {
+        "fodt": 1893,
+        "dod": 1980,
+        "kilder": [
+          "hls-gegauf"
+        ]
+      }
+    },
+    {
+      "id": "gustav-gegauf",
+      "navn": "Gustav Gegauf"
+    },
+    {
+      "id": "wilhelm-bruetsch",
+      "navn": "Wilhelm Brütsch"
+    },
+    {
+      "id": "odette-ueltschi",
+      "navn": "Odette Ueltschi"
+    },
+    {
+      "id": "ramon-casas",
+      "navn": "Ramon Casas",
+      "liv": {
+        "fodt": 1905,
+        "dod": 1993,
+        "kilder": [
+          "fulls-casas-2024"
+        ]
+      }
+    },
+    {
+      "id": "joan-giro",
+      "navn": "Joan Giró"
+    },
+    {
+      "id": "marc-birkigt",
+      "navn": "Marc Birkigt"
+    },
+    {
+      "id": "vittorio-necchi",
+      "navn": "Vittorio Necchi",
+      "liv": {
+        "fodt": 1898,
+        "dod": 1975,
+        "kilder": [
+          "treccani-necchi"
+        ]
+      }
+    },
+    {
+      "id": "emilio-cerri",
+      "navn": "Emilio Cerri"
+    },
+    {
+      "id": "gino-martinoli",
+      "navn": "Gino Martinoli"
+    },
+    {
+      "id": "marcello-nizzoli",
+      "navn": "Marcello Nizzoli"
+    },
+    {
+      "id": "arnaldo-vigorelli",
+      "navn": "Arnaldo Vigorelli"
+    },
+    {
+      "id": "helen-blanchard",
+      "navn": "Helen Blanchard",
+      "liv": {
+        "fodt": 1840,
+        "dod": 1922,
+        "kilder": [
+          "wikipedia-helen-blanchard"
+        ]
+      }
+    },
+    {
+      "id": "philipp-mees",
+      "navn": "Philipp Mees",
+      "liv": {
+        "fodt": 1901,
+        "dod": 1971,
+        "kilder": [
+          "wikipedia-philipp-mees"
+        ]
+      }
+    },
+    {
+      "id": "jane-rae",
+      "navn": "Jane Rae",
+      "liv": {
+        "fodt": 1872,
+        "dod": 1959,
+        "kilder": [
+          "wikipedia-jane-rae"
+        ]
+      }
+    },
+    {
+      "id": "fanny-abbott",
+      "navn": "Fanny Abbott"
+    },
+    {
+      "id": "arthur-macmanus",
+      "navn": "Arthur MacManus",
+      "liv": {
+        "dod": 1927,
+        "kilder": [
+          "wikipedia-arthur-macmanus"
+        ]
+      }
+    },
+    {
+      "id": "tom-bell",
+      "navn": "Tom Bell"
+    },
+    {
+      "id": "toribio-echevarria",
+      "navn": "Toribio Echevarría"
+    },
+    {
+      "id": "benito-galarraga",
+      "navn": "Benito Galarraga"
+    },
+    {
+      "id": "odette-ueltschi-gegauf",
+      "navn": "Odette Ueltschi-Gegauf"
+    }
+  ],
+  "deler": [
+    {
+      "id": "frankrike",
+      "tittel": {
+        "no": "Thimonnier i Frankrike",
+        "da": "Thimonnier i Frankrig",
+        "sv": "Thimonnier i Frankrike",
+        "en": "Thimonnier in France",
+        "de": "Thimonnier in Frankreich"
+      },
+      "hoyde": 270,
+      "plass": {
+        "ferrand": [
+          18,
+          10
+        ],
+        "beaunier": [
+          18,
+          62
+        ],
+        "barthelemy-thimonnier": [
+          50,
+          36
+        ],
+        "jean-marie-magnin": [
+          82,
+          36
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "thimonnier-ferrand",
+          "par": [
+            [
+              "barthelemy-thimonnier",
+              "ferrand"
+            ]
+          ],
+          "aar": 1829,
+          "til": 1831,
+          "ar": "1829–1831",
+          "type": "penger",
+          "tekst": {
+            "no": "Ferrand arbeidet ved gruveskolen i Saint-Étienne i Frankrike. Senest i 1829 ble han kjent med Thimonnier, fattet interesse for symaskinen og hjalp til med å betale for den. Sammen prøvde de å få den tatt i bruk i Paris.",
+            "da": "Ferrand arbejdede ved mineskolen i Saint-Étienne i Frankrig. Senest i 1829 lærte han Thimonnier at kende, fattede interesse for symaskinen og hjalp med at betale for den. Sammen forsøgte de at få den taget i brug i Paris.",
+            "sv": "Ferrand arbetade vid gruvskolan i Saint-Étienne i Frankrike. Senast 1829 lärde han känna Thimonnier, blev intresserad av symaskinen och hjälpte till att betala för den. Tillsammans försökte de få den i bruk i Paris.",
+            "en": "Ferrand was at the school of mines in Saint-Étienne, France. By 1829 he had come to know Thimonnier, taken an interest in the sewing machine and helped to pay for it. Together they tried to introduce it in Paris.",
+            "de": "Ferrand war an der Bergbauschule in Saint-Étienne in Frankreich. Spätestens 1829 lernte er Thimonnier kennen, interessierte sich für die Nähmaschine und half, sie zu bezahlen. Gemeinsam versuchten sie, sie in Paris einzuführen."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "senest"
+        },
+        {
+          "id": "thimonnier-beaunier",
+          "par": [
+            [
+              "barthelemy-thimonnier",
+              "beaunier"
+            ],
+            [
+              "ferrand",
+              "beaunier"
+            ]
+          ],
+          "aar": 1830,
+          "til": 1831,
+          "ar": "1830–1831",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Beaunier var med da Thimonnier og Ferrand prøvde å få symaskinen tatt i bruk i Paris. Når samarbeidet begynte, er ikke oppgitt. Det var etter patentet i 1830. Verkstedet i Paris ble angrepet i januar 1831.",
+            "da": "Beaunier var med, da Thimonnier og Ferrand forsøgte at få symaskinen taget i brug i Paris. Hvornår samarbejdet begyndte, er ikke oplyst. Det var efter patentet i 1830. Værkstedet i Paris blev angrebet i januar 1831.",
+            "sv": "Beaunier var med när Thimonnier och Ferrand försökte få symaskinen i bruk i Paris. När samarbetet började anges inte. Det var efter patentet 1830. Verkstaden i Paris angreps i januari 1831.",
+            "en": "Beaunier took part when Thimonnier and Ferrand tried to introduce the sewing machine in Paris. When this began is not stated. It was after the patent of 1830. The workshop in Paris was attacked in January 1831.",
+            "de": "Beaunier war dabei, als Thimonnier und Ferrand versuchten, die Nähmaschine in Paris einzuführen. Wann das begann, ist nicht angegeben. Es war nach dem Patent von 1830. Die Werkstatt in Paris wurde im Januar 1831 angegriffen."
+          },
+          "kilder": [
+            "cooper-invention",
+            "journal-debats-1831"
+          ],
+          "form": "ca"
+        },
+        {
+          "id": "thimonnier-magnin",
+          "par": [
+            [
+              "barthelemy-thimonnier",
+              "jean-marie-magnin"
+            ]
+          ],
+          "aar": 1845,
+          "til": 1848,
+          "ar": "1845–1848",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Ingeniøren Magnin betalte for å utvikle symaskinen videre. I 1845 startet de to det første franske symaskinfirmaet. I 1848 dro de til England sammen og fikk patent der.",
+            "da": "Ingeniøren Magnin betalte for at udvikle symaskinen videre. I 1845 startede de to det første franske symaskinefirma. I 1848 rejste de sammen til England og fik patent der.",
+            "sv": "Ingenjören Magnin betalade för att utveckla symaskinen vidare. 1845 startade de två det första franska symaskinsföretaget. 1848 reste de tillsammans till England och fick patent där.",
+            "en": "The engineer Magnin paid for further work on the sewing machine. In 1845 the two started the first French sewing machine company. In 1848 they went to England together and received a patent there.",
+            "de": "Der Ingenieur Magnin bezahlte die Weiterentwicklung der Nähmaschine. 1845 gründeten die beiden die erste französische Nähmaschinenfirma. 1848 reisten sie gemeinsam nach England und erhielten dort ein Patent."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "senest"
+        }
+      ]
+    },
+    {
+      "id": "usa",
+      "tittel": {
+        "no": "Howe, Hunt og Singer",
+        "da": "Howe, Hunt og Singer",
+        "sv": "Howe, Hunt och Singer",
+        "en": "Howe, Hunt and Singer",
+        "de": "Howe, Hunt und Singer"
+      },
+      "hoyde": 580,
+      "plass": {
+        "ari-davis": [
+          8,
+          12
+        ],
+        "william-thomas": [
+          30,
+          6
+        ],
+        "amasa-howe": [
+          46,
+          10
+        ],
+        "george-fisher": [
+          8,
+          38
+        ],
+        "elias-howe": [
+          27,
+          38
+        ],
+        "george-bliss": [
+          9,
+          62
+        ],
+        "walter-hunt": [
+          42,
+          60
+        ],
+        "isaac-singer": [
+          55,
+          36
+        ],
+        "edward-clark": [
+          68,
+          10
+        ],
+        "george-zieber": [
+          76,
+          36
+        ],
+        "orson-phelps": [
+          64,
+          64
+        ],
+        "john-lerow": [
+          90,
+          58
+        ],
+        "sherburne-blodgett": [
+          82,
+          84
+        ],
+        "orlando-potter": [
+          25,
+          68
+        ],
+        "william-grover": [
+          15,
+          87
+        ],
+        "william-baker": [
+          36,
+          87
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "howe-davis",
+          "par": [
+            [
+              "elias-howe",
+              "ari-davis"
+            ]
+          ],
+          "aar": 1837,
+          "til": 1839,
+          "ar": "1837–1839",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Howe arbeidet i verkstedet til instrumentmakeren Ari Davis i Boston i USA. Det fortelles at han hørte Davis si høyt til en kunde at han heller burde lage en symaskin.",
+            "da": "Howe arbejdede i instrumentmageren Ari Davis' værksted i Boston i USA. Det fortælles, at han hørte Davis sige højt til en kunde, at han hellere burde lave en symaskine.",
+            "sv": "Howe arbetade i instrumentmakaren Ari Davis verkstad i Boston i USA. Det berättas att han hörde Davis säga högt till en kund att han hellre borde göra en symaskin.",
+            "en": "Howe worked in the shop of the instrument maker Ari Davis in Boston, USA. It is said that he overheard Davis telling a customer loudly to make a sewing machine instead.",
+            "de": "Howe arbeitete in der Werkstatt des Instrumentenmachers Ari Davis in Boston in den USA. Es heißt, er habe gehört, wie Davis einem Kunden laut riet, lieber eine Nähmaschine zu bauen."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "fra"
+        },
+        {
+          "id": "howe-fisher",
+          "par": [
+            [
+              "elias-howe",
+              "george-fisher"
+            ]
+          ],
+          "aar": 1845,
+          "til": 1851,
+          "ar": "1845–1851",
+          "type": "penger",
+          "tekst": {
+            "no": "Vennen George Fisher ga Howe og familien husrom og mat og betalte 500 dollar til verktøy og materialer. Til gjengjeld skulle han ha halvparten av patentet. I 1851 var han lei og solgte sin del.",
+            "da": "Vennen George Fisher gav Howe og familien husly og mad og betalte 500 dollar til værktøj og materialer. Til gengæld skulle han have halvdelen af patentet. I 1851 havde han mistet troen og solgte sin del.",
+            "sv": "Vännen George Fisher gav Howe och familjen husrum och mat och betalade 500 dollar för verktyg och material. I gengäld skulle han få hälften av patentet. 1851 hade han tröttnat och sålde sin del.",
+            "en": "Howe's friend George Fisher gave him and his family board and lodging and paid 500 dollars for tools and materials. In return he was to have half the patent. By 1851 he had lost interest and sold his share.",
+            "de": "Howes Freund George Fisher gab ihm und der Familie Kost und Unterkunft und zahlte 500 Dollar für Werkzeug und Material. Dafür sollte er die Hälfte des Patents bekommen. 1851 hatte er das Interesse verloren und verkaufte seinen Anteil."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "slutt": true,
+          "form": "senest"
+        },
+        {
+          "id": "howe-amasa",
+          "par": [
+            [
+              "elias-howe",
+              "amasa-howe"
+            ]
+          ],
+          "aar": 1846,
+          "til": 1867,
+          "ar": "1846–1867",
+          "type": "familie",
+          "tekst": {
+            "no": "Amasa var broren til Elias. Han tok med symaskinen til England for å finne en kjøper, og i februar 1847 reiste brødrene dit sammen. Senere drev Amasa sitt eget symaskinfirma. Da Elias brukte samme firmanavn, endte det i retten, og Elias tapte.",
+            "da": "Amasa var Elias' bror. Han tog symaskinen med til England for at finde en køber, og i februar 1847 rejste brødrene dertil sammen. Senere drev Amasa sit eget symaskinefirma. Da Elias brugte samme firmanavn, endte det i retten, og Elias tabte.",
+            "sv": "Amasa var bror till Elias. Han tog med symaskinen till England för att hitta en köpare, och i februari 1847 reste bröderna dit tillsammans. Senare drev Amasa ett eget symaskinsföretag. När Elias använde samma företagsnamn slutade det i rätten, och Elias förlorade.",
+            "en": "Amasa was Elias's brother. He took the sewing machine to England to find a buyer, and in February 1847 the brothers travelled there together. Amasa later ran his own sewing machine company. When Elias used the same company name it went to court, and Elias lost.",
+            "de": "Amasa war der Bruder von Elias. Er brachte die Nähmaschine nach England, um einen Käufer zu finden, und im Februar 1847 reisten die Brüder gemeinsam dorthin. Später führte Amasa eine eigene Nähmaschinenfirma. Als Elias denselben Firmennamen benutzte, kam es zum Prozess, und Elias verlor."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "slutt": true,
+          "form": "senest"
+        },
+        {
+          "id": "amasa-thomas",
+          "par": [
+            [
+              "amasa-howe",
+              "william-thomas"
+            ]
+          ],
+          "aar": 1846,
+          "til": 1847,
+          "ar": "1846–1847",
+          "type": "avtale",
+          "tekst": {
+            "no": "Etter mange forsøk møtte Amasa korsett- og paraplyfabrikanten William Thomas i England. Thomas tilbød 250 pund for symaskinen og arbeid til Elias.",
+            "da": "Efter mange forsøg mødte Amasa korset- og paraplyfabrikanten William Thomas i England. Thomas tilbød 250 pund for symaskinen og arbejde til Elias.",
+            "sv": "Efter många försök träffade Amasa korsett- och paraplyfabrikanten William Thomas i England. Thomas erbjöd 250 pund för symaskinen och arbete åt Elias.",
+            "en": "After many attempts Amasa met the corset and umbrella manufacturer William Thomas in England. Thomas offered 250 pounds for the sewing machine and a job for Elias.",
+            "de": "Nach vielen Versuchen traf Amasa in England den Korsett- und Schirmfabrikanten William Thomas. Thomas bot 250 Pfund für die Nähmaschine und Arbeit für Elias."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "ca"
+        },
+        {
+          "id": "howe-thomas",
+          "par": [
+            [
+              "elias-howe",
+              "william-thomas"
+            ]
+          ],
+          "aar": 1847,
+          "til": 1848,
+          "ar": "1847–1848",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Howe arbeidet hos Thomas i London i England for tre pund i uken. Han skulle tilpasse symaskinen til korsetter. Opplysningene om hvor lenge det varte, motsier hverandre. I april 1849 var Howe tilbake i New York i USA, nesten uten penger.",
+            "da": "Howe arbejdede hos Thomas i London i England for tre pund om ugen. Han skulle tilpasse symaskinen til korsetter. Oplysningerne om, hvor længe det varede, modsiger hinanden. I april 1849 var Howe tilbage i New York i USA, næsten uden penge.",
+            "sv": "Howe arbetade hos Thomas i London i England för tre pund i veckan. Han skulle anpassa symaskinen till korsetter. Uppgifterna om hur länge det varade motsäger varandra. I april 1849 var Howe tillbaka i New York i USA, nästan utan pengar.",
+            "en": "Howe worked for Thomas in London, England, for three pounds a week. He was to adapt the sewing machine to corsets. Accounts of how long this lasted contradict each other. By April 1849 Howe was back in New York, USA, with almost no money.",
+            "de": "Howe arbeitete bei Thomas in London in England für drei Pfund pro Woche. Er sollte die Nähmaschine für Korsetts anpassen. Die Angaben, wie lange das dauerte, widersprechen sich. Im April 1849 war Howe zurück in New York in den USA, fast ohne Geld."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "fra"
+        },
+        {
+          "id": "howe-bliss",
+          "par": [
+            [
+              "elias-howe",
+              "george-bliss"
+            ]
+          ],
+          "aar": 1852,
+          "til": 1852,
+          "ar": "1852",
+          "type": "penger",
+          "tekst": {
+            "no": "George Bliss kjøpte halvparten av patentet til Howe i november 1852 og betalte for rettssakene. Han krevde ekstra sikkerhet, og faren til Howe pantsatte gården. Da Bliss døde, kjøpte Howe andelen tilbake. Dødsåret er ikke oppgitt.",
+            "da": "George Bliss købte halvdelen af Howes patent i november 1852 og betalte for retssagerne. Han krævede ekstra sikkerhed, og Howes far pantsatte gården. Da Bliss døde, købte Howe andelen tilbage. Dødsåret er ikke oplyst.",
+            "sv": "George Bliss köpte hälften av Howes patent i november 1852 och betalade för rättegångarna. Han krävde extra säkerhet, och Howes far pantsatte gården. När Bliss dog köpte Howe tillbaka andelen. Dödsåret anges inte.",
+            "en": "George Bliss bought half of Howe's patent in November 1852 and paid for the lawsuits. He demanded extra security, and Howe's father mortgaged his farm. When Bliss died, Howe bought the share back. The year of his death is not given.",
+            "de": "George Bliss kaufte im November 1852 die Hälfte von Howes Patent und bezahlte die Prozesse. Er verlangte zusätzliche Sicherheit, und Howes Vater verpfändete seinen Hof. Als Bliss starb, kaufte Howe den Anteil zurück. Das Todesjahr ist nicht angegeben."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "fra"
+        },
+        {
+          "id": "howe-hunt",
+          "par": [
+            [
+              "elias-howe",
+              "walter-hunt"
+            ]
+          ],
+          "aar": 1854,
+          "til": 1854,
+          "ar": "1854",
+          "type": "strid",
+          "tekst": {
+            "no": "Howe og Hunt sto mot hverandre i en sak hos patentkommissæren om hvem som hadde rett til symaskinen med låsesting. 24. mai 1854 vant Howe, fordi Hunt hadde latt oppfinnelsen ligge i atten år. Om de to møttes, er ikke oppgitt.",
+            "da": "Howe og Hunt stod over for hinanden i en sag hos patentkommissæren om, hvem der havde ret til symaskinen med låsesting. 24. maj 1854 vandt Howe, fordi Hunt havde ladet opfindelsen ligge i atten år. Om de to mødtes, er ikke oplyst.",
+            "sv": "Howe och Hunt stod mot varandra i ett ärende hos patentkommissarien om vem som hade rätt till symaskinen med låssöm. Den 24 maj 1854 vann Howe, eftersom Hunt hade låtit uppfinningen ligga i arton år. Om de två träffades anges inte.",
+            "en": "Howe and Hunt opposed each other before the Commissioner of Patents over who had the right to the lockstitch sewing machine. On 24 May 1854 Howe won, because Hunt had let the invention lie for eighteen years. Whether the two met is not stated.",
+            "de": "Howe und Hunt standen sich vor dem Patentkommissar gegenüber. Es ging darum, wem die Nähmaschine mit Steppstich zustand. Am 24. Mai 1854 gewann Howe, weil Hunt die Erfindung achtzehn Jahre hatte liegen lassen. Ob sich die beiden trafen, ist nicht angegeben."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "usikker": true
+        },
+        {
+          "id": "howe-singer",
+          "par": [
+            [
+              "elias-howe",
+              "isaac-singer"
+            ]
+          ],
+          "aar": 1854,
+          "til": 1854,
+          "ar": "1854",
+          "type": "strid",
+          "tekst": {
+            "no": "Howe krevde 25 000 dollar fordi symaskinene til Singer brukte patentet hans. 1. juli 1854 betalte Singer og Clark 15 000 dollar og tok lisens. Om Howe og Singer selv møttes, er ikke oppgitt.",
+            "da": "Howe krævede 25.000 dollar, fordi Singers symaskiner brugte hans patent. 1. juli 1854 betalte Singer og Clark 15.000 dollar og tog licens. Om Howe og Singer selv mødtes, er ikke oplyst.",
+            "sv": "Howe krävde 25 000 dollar eftersom Singers symaskiner använde hans patent. Den 1 juli 1854 betalade Singer och Clark 15 000 dollar och tog licens. Om Howe och Singer själva träffades anges inte.",
+            "en": "Howe demanded 25,000 dollars because Singer's sewing machines used his patent. On 1 July 1854 Singer and Clark paid 15,000 dollars and took out a licence. Whether Howe and Singer met in person is not stated.",
+            "de": "Howe verlangte 25.000 Dollar, weil Singers Nähmaschinen sein Patent nutzten. Am 1. Juli 1854 zahlten Singer und Clark 15.000 Dollar und nahmen eine Lizenz. Ob sich Howe und Singer persönlich trafen, ist nicht angegeben."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "senest",
+          "usikker": true
+        },
+        {
+          "id": "hunt-singer",
+          "par": [
+            [
+              "walter-hunt",
+              "isaac-singer"
+            ]
+          ],
+          "aar": 1854,
+          "til": 1854,
+          "ar": "1854",
+          "type": "avtale",
+          "tekst": {
+            "no": "Firmaet til Singer lette opp Hunt og fikk ham til å bygge den gamle symaskinen på nytt. Den skulle brukes mot patentet til Howe. Hvem i firmaet som snakket med Hunt, er ikke oppgitt.",
+            "da": "Singers firma opsøgte Hunt og fik ham til at bygge den gamle symaskine igen. Den skulle bruges mod Howes patent. Hvem i firmaet der talte med Hunt, er ikke oplyst.",
+            "sv": "Singers företag letade upp Hunt och fick honom att bygga den gamla symaskinen på nytt. Den skulle användas mot Howes patent. Vem i företaget som talade med Hunt anges inte.",
+            "en": "Singer's company sought out Hunt and had him rebuild his old sewing machine. It was to be used against Howe's patent. Who in the company spoke to Hunt is not stated.",
+            "de": "Singers Firma machte Hunt ausfindig und ließ ihn die alte Nähmaschine neu bauen. Sie sollte gegen Howes Patent eingesetzt werden. Wer in der Firma mit Hunt sprach, ist nicht angegeben."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "senest",
+          "usikker": true
+        },
+        {
+          "id": "blodgett-lerow",
+          "par": [
+            [
+              "sherburne-blodgett",
+              "john-lerow"
+            ]
+          ],
+          "aar": 1849,
+          "til": 1849,
+          "ar": "1849",
+          "type": "penger",
+          "tekst": {
+            "no": "Skredderen Blodgett fant opp en symaskin, og Lerow støttet ham med penger. 2. oktober 1849 fikk de to patent på den sammen.",
+            "da": "Skrædderen Blodgett opfandt en symaskine, og Lerow støttede ham med penge. 2. oktober 1849 fik de to patent på den sammen.",
+            "sv": "Skräddaren Blodgett uppfann en symaskin, och Lerow stödde honom med pengar. Den 2 oktober 1849 fick de två patent på den tillsammans.",
+            "en": "The tailor Blodgett invented a sewing machine, and Lerow backed him with money. On 2 October 1849 the two were granted a joint patent on it.",
+            "de": "Der Schneider Blodgett erfand eine Nähmaschine, und Lerow unterstützte ihn mit Geld. Am 2. Oktober 1849 erhielten die beiden gemeinsam ein Patent darauf."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "senest"
+        },
+        {
+          "id": "phelps-lerow",
+          "par": [
+            [
+              "orson-phelps",
+              "john-lerow"
+            ],
+            [
+              "orson-phelps",
+              "sherburne-blodgett"
+            ]
+          ],
+          "aar": 1849,
+          "til": 1850,
+          "ar": "1849–1850",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Phelps produserte symaskinen til Lerow og Blodgett i verkstedet sitt i Boston. Hvor mye de tre hadde med hverandre å gjøre, er ikke oppgitt.",
+            "da": "Phelps producerede Lerows og Blodgetts symaskine på sit værksted i Boston. Hvor meget de tre havde med hinanden at gøre, er ikke oplyst.",
+            "sv": "Phelps tillverkade Lerows och Blodgetts symaskin i sin verkstad i Boston. Hur mycket de tre hade med varandra att göra anges inte.",
+            "en": "Phelps manufactured the sewing machine of Lerow and Blodgett in his Boston workshop. How much the three dealt with each other is not stated.",
+            "de": "Phelps produzierte die Nähmaschine von Lerow und Blodgett in seiner Werkstatt in Boston. Wie viel die drei miteinander zu tun hatten, ist nicht angegeben."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "usikker": true
+        },
+        {
+          "id": "singer-zieber",
+          "par": [
+            [
+              "isaac-singer",
+              "george-zieber"
+            ]
+          ],
+          "aar": 1850,
+          "til": 1851,
+          "ar": "1850–1851",
+          "type": "penger",
+          "tekst": {
+            "no": "Bokhandleren Zieber betalte først for maskinen Singer hadde funnet opp til å skjære trykktyper av tre. Siden ga han 40 dollar til den første symaskinen. Singer fortalte at Zieber holdt lampen mens de prøvde den om natten.",
+            "da": "Boghandleren Zieber betalte først for den maskine, Singer havde opfundet til at skære tryktyper af træ. Siden gav han 40 dollar til den første symaskine. Singer fortalte, at Zieber holdt lampen, mens de prøvede den om natten.",
+            "sv": "Bokhandlaren Zieber betalade först för maskinen som Singer hade uppfunnit för att skära trycktyper av trä. Sedan gav han 40 dollar till den första symaskinen. Singer berättade att Zieber höll lampan medan de provade den på natten.",
+            "en": "The bookseller Zieber first paid for the machine Singer had invented for carving wooden printing type. He then gave 40 dollars towards the first sewing machine. Singer said that Zieber held the lamp while they tried it out at night.",
+            "de": "Der Buchhändler Zieber bezahlte zuerst die Maschine, die Singer zum Schnitzen hölzerner Drucktypen erfunden hatte. Dann gab er 40 Dollar für die erste Nähmaschine. Singer erzählte, dass Zieber die Lampe hielt, während sie sie nachts ausprobierten."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "senest"
+        },
+        {
+          "id": "singer-phelps",
+          "par": [
+            [
+              "isaac-singer",
+              "orson-phelps"
+            ],
+            [
+              "george-zieber",
+              "orson-phelps"
+            ]
+          ],
+          "aar": 1850,
+          "til": 1850,
+          "ar": "1850",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Singer og Zieber leide plass i verkstedet til Phelps i Boston. Der foreslo Singer endringer på symaskinen Phelps laget. De tre skulle dele likt, og den nye var ferdig på elleve dager. Singer kjøpte ut Phelps sent i desember 1850. Det er også oppgitt til 1851.",
+            "da": "Singer og Zieber lejede plads på Phelps' værksted i Boston. Der foreslog Singer ændringer på den symaskine, Phelps lavede. De tre skulle dele lige, og den nye var færdig på elleve dage. Singer købte Phelps ud sidst i december 1850. Det er også oplyst til 1851.",
+            "sv": "Singer och Zieber hyrde plats i Phelps verkstad i Boston. Där föreslog Singer ändringar på symaskinen som Phelps tillverkade. De tre skulle dela lika, och den nya var klar på elva dagar. Singer köpte ut Phelps i slutet av december 1850. Det anges också till 1851.",
+            "en": "Singer and Zieber rented space in Phelps's workshop in Boston. There Singer suggested changes to the sewing machine Phelps was making. The three were to share equally, and the new one was finished in eleven days. Singer bought Phelps out in late December 1850. It is also given as 1851.",
+            "de": "Singer und Zieber mieteten Platz in Phelps' Werkstatt in Boston. Dort schlug Singer Änderungen an der Nähmaschine vor, die Phelps herstellte. Die drei wollten zu gleichen Teilen teilen, und die neue war in elf Tagen fertig. Ende Dezember 1850 kaufte Singer Phelps' Anteil. Auch 1851 wird genannt."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "slutt": true
+        },
+        {
+          "id": "singer-clark",
+          "par": [
+            [
+              "isaac-singer",
+              "edward-clark"
+            ]
+          ],
+          "aar": 1851,
+          "til": 1863,
+          "ar": "1851–1863",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Advokaten Clark hjalp Singer mot Howe og ble medeier. Det var Clark som foreslo at folk skulle få betale symaskinen på avbetaling. Samarbeidet varte til 1863, da firmaet ble et aksjeselskap og Singer trakk seg tilbake.",
+            "da": "Advokaten Clark hjalp Singer mod Howe og blev medejer. Det var Clark, der foreslog, at folk skulle kunne betale symaskinen på afbetaling. Samarbejdet varede til 1863, da firmaet blev et aktieselskab, og Singer trak sig tilbage.",
+            "sv": "Advokaten Clark hjälpte Singer mot Howe och blev delägare. Det var Clark som föreslog att folk skulle få betala symaskinen på avbetalning. Samarbetet varade till 1863, då företaget blev aktiebolag och Singer drog sig tillbaka.",
+            "en": "The lawyer Clark helped Singer against Howe and became a partner. It was Clark who suggested letting people pay for the sewing machine by instalments. The partnership lasted until 1863, when the firm became a corporation and Singer withdrew.",
+            "de": "Der Anwalt Clark half Singer gegen Howe und wurde Teilhaber. Clark schlug vor, Nähmaschinen auf Raten zu verkaufen. Die Partnerschaft dauerte bis 1863, als die Firma zur Aktiengesellschaft wurde und Singer sich zurückzog."
+          },
+          "kilder": [
+            "cooper-invention",
+            "wikipedia-singer"
+          ],
+          "slutt": true
+        },
+        {
+          "id": "grover-baker",
+          "par": [
+            [
+              "william-grover",
+              "william-baker"
+            ]
+          ],
+          "aar": 1851,
+          "til": 1852,
+          "ar": "1851–1852",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Grover og Baker var begge skreddere i Boston. De ble partnere og fikk patent sammen 11. februar 1851, på en symaskin med dobbelt kjedesting. I 1852 fikk de et patent til sammen.",
+            "da": "Grover og Baker var begge skræddere i Boston. De blev partnere og fik patent sammen 11. februar 1851 på en symaskine med dobbelt kædesting. I 1852 fik de endnu et patent sammen.",
+            "sv": "Grover och Baker var båda skräddare i Boston. De blev kompanjoner och fick patent tillsammans den 11 februari 1851, på en symaskin med dubbel kedjesöm. 1852 fick de ännu ett patent tillsammans.",
+            "en": "Grover and Baker were both tailors in Boston. They became partners and received a joint patent on 11 February 1851, for a sewing machine with a double chain stitch. In 1852 they received another patent together.",
+            "de": "Grover und Baker waren beide Schneider in Boston. Sie wurden Partner und erhielten am 11. Februar 1851 gemeinsam ein Patent auf eine Nähmaschine mit Doppelkettenstich. 1852 erhielten sie ein weiteres gemeinsames Patent."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "senest"
+        },
+        {
+          "id": "potter-grover-baker",
+          "par": [
+            [
+              "orlando-potter",
+              "william-grover"
+            ],
+            [
+              "orlando-potter",
+              "william-baker"
+            ]
+          ],
+          "aar": 1856,
+          "til": 1856,
+          "ar": "1856",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Grover og Baker tok advokaten Potter inn i firmaet. Han betalte ikke med penger, men med arbeidet sitt som advokat, og ble president. Når han kom inn, er ikke oppgitt, men i 1856 ledet han firmaet.",
+            "da": "Grover og Baker optog advokaten Potter i firmaet. Han betalte ikke med penge, men med sit arbejde som advokat, og blev præsident. Hvornår han kom ind, er ikke oplyst, men i 1856 ledede han firmaet.",
+            "sv": "Grover och Baker tog in advokaten Potter i företaget. Han betalade inte med pengar utan med sitt arbete som advokat, och blev direktör. När han kom in anges inte, men 1856 ledde han företaget.",
+            "en": "Grover and Baker took the lawyer Potter into the firm. He contributed his work as a lawyer instead of money, and became president. When he joined is not stated, but by 1856 he was running the firm.",
+            "de": "Grover und Baker nahmen den Anwalt Potter in die Firma auf. Er brachte statt Geld seine Arbeit als Anwalt ein und wurde Präsident. Wann er eintrat, ist nicht angegeben, aber 1856 leitete er die Firma."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "senest"
+        },
+        {
+          "id": "potter-howe",
+          "par": [
+            [
+              "orlando-potter",
+              "elias-howe"
+            ]
+          ],
+          "aar": 1856,
+          "til": 1856,
+          "ar": "1856",
+          "type": "avtale",
+          "tekst": {
+            "no": "Potter foreslo at de som eide de viktigste patentene, skulle dele dem i stedet for å saksøke hverandre. Han prøvde å overtale Howe, som var imot, men til slutt ble med på visse vilkår. Om de møttes ansikt til ansikt, er ikke oppgitt.",
+            "da": "Potter foreslog, at de, der ejede de vigtigste patenter, skulle dele dem i stedet for at sagsøge hinanden. Han forsøgte at overtale Howe, som var imod, men til sidst gik med på visse vilkår. Om de mødtes ansigt til ansigt, er ikke oplyst.",
+            "sv": "Potter föreslog att de som ägde de viktigaste patenten skulle dela dem i stället för att stämma varandra. Han försökte övertala Howe, som var emot men till slut gick med på vissa villkor. Om de träffades ansikte mot ansikte anges inte.",
+            "en": "Potter proposed that the owners of the main patents should share them instead of suing each other. He tried to persuade Howe, who was against it but finally agreed on certain terms. Whether they met face to face is not stated.",
+            "de": "Potter schlug vor, dass die Inhaber der wichtigsten Patente sie teilen, statt einander zu verklagen. Er versuchte Howe zu überzeugen, der dagegen war, aber schließlich unter Bedingungen zustimmte. Ob sie sich persönlich trafen, ist nicht angegeben."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "usikker": true
+        }
       ],
-      [
-       "ferrand",
-       "beaunier"
-      ]
-     ],
-     "aar": 1830,
-     "til": 1831,
-     "ar": "1830–1831",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Beaunier var med da Thimonnier og Ferrand prøvde å få symaskinen tatt i bruk i Paris. Når samarbeidet begynte, er ikke oppgitt. Det var etter patentet i 1830. Verkstedet i Paris ble angrepet i januar 1831.",
-      "da": "Beaunier var med, da Thimonnier og Ferrand forsøgte at få symaskinen taget i brug i Paris. Hvornår samarbejdet begyndte, er ikke oplyst. Det var efter patentet i 1830. Værkstedet i Paris blev angrebet i januar 1831.",
-      "sv": "Beaunier var med när Thimonnier och Ferrand försökte få symaskinen i bruk i Paris. När samarbetet började anges inte. Det var efter patentet 1830. Verkstaden i Paris angreps i januari 1831.",
-      "en": "Beaunier took part when Thimonnier and Ferrand tried to introduce the sewing machine in Paris. When this began is not stated. It was after the patent of 1830. The workshop in Paris was attacked in January 1831.",
-      "de": "Beaunier war dabei, als Thimonnier und Ferrand versuchten, die Nähmaschine in Paris einzuführen. Wann das begann, ist nicht angegeben. Es war nach dem Patent von 1830. Die Werkstatt in Paris wurde im Januar 1831 angegriffen."
-     },
-     "kilder": [
-      "cooper-invention",
-      "journal-debats-1831"
-     ],
-     "form": "ca"
+      "smal": {
+        "ari-davis": [
+          13,
+          6
+        ],
+        "william-thomas": [
+          44,
+          3
+        ],
+        "amasa-howe": [
+          80,
+          6
+        ],
+        "george-fisher": [
+          13,
+          21
+        ],
+        "elias-howe": [
+          42,
+          24
+        ],
+        "isaac-singer": [
+          66,
+          35
+        ],
+        "edward-clark": [
+          87,
+          22
+        ],
+        "george-bliss": [
+          13,
+          37
+        ],
+        "walter-hunt": [
+          41,
+          43
+        ],
+        "george-zieber": [
+          87,
+          45
+        ],
+        "orson-phelps": [
+          66,
+          57
+        ],
+        "john-lerow": [
+          87,
+          69
+        ],
+        "sherburne-blodgett": [
+          62,
+          77
+        ],
+        "orlando-potter": [
+          15,
+          57
+        ],
+        "william-grover": [
+          13,
+          75
+        ],
+        "william-baker": [
+          37,
+          80
+        ]
+      },
+      "hoyde_smal": 800
     },
     {
-     "id": "thimonnier-magnin",
-     "par": [
-      [
-       "barthelemy-thimonnier",
-       "jean-marie-magnin"
+      "id": "wilson",
+      "tittel": {
+        "no": "Wilson og Wheeler",
+        "da": "Wilson og Wheeler",
+        "sv": "Wilson och Wheeler",
+        "en": "Wilson and Wheeler",
+        "de": "Wilson und Wheeler"
+      },
+      "hoyde": 270,
+      "plass": {
+        "edward-lee": [
+          18,
+          10
+        ],
+        "a-p-kline": [
+          18,
+          62
+        ],
+        "allen-wilson": [
+          50,
+          36
+        ],
+        "nathaniel-wheeler": [
+          82,
+          36
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "wilson-lee-kline",
+          "par": [
+            [
+              "allen-wilson",
+              "edward-lee"
+            ],
+            [
+              "allen-wilson",
+              "a-p-kline"
+            ],
+            [
+              "edward-lee",
+              "a-p-kline"
+            ]
+          ],
+          "aar": 1850,
+          "til": 1851,
+          "ar": "1850–1851",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Wilson hadde ikke råd til en rettssak om patentet og ga fra seg halvparten til Kline og Lee. I november 1850 solgte han resten til dem for 2000 dollar, men pengene kom aldri. Tidlig i 1851 brøt han med dem.",
+            "da": "Wilson havde ikke råd til en retssag om patentet og afgav halvdelen til Kline og Lee. I november 1850 solgte han resten til dem for 2000 dollar, men pengene kom aldrig. Tidligt i 1851 brød han med dem.",
+            "sv": "Wilson hade inte råd med en rättegång om patentet och lämnade ifrån sig hälften till Kline och Lee. I november 1850 sålde han resten till dem för 2 000 dollar, men pengarna kom aldrig. Tidigt 1851 bröt han med dem.",
+            "en": "Wilson could not afford a lawsuit over the patent and gave up half of it to Kline and Lee. In November 1850 he sold them the rest for 2,000 dollars, but the money never came. Early in 1851 he broke with them.",
+            "de": "Wilson konnte sich keinen Prozess um das Patent leisten und überließ Kline und Lee die Hälfte. Im November 1850 verkaufte er ihnen den Rest für 2.000 Dollar, doch das Geld kam nie. Anfang 1851 trennte er sich von ihnen."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "slutt": true
+        },
+        {
+          "id": "wilson-wheeler",
+          "par": [
+            [
+              "allen-wilson",
+              "nathaniel-wheeler"
+            ]
+          ],
+          "aar": 1851,
+          "til": 1853,
+          "ar": "1851–1853",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Wheeler så symaskinen til Wilson på en forretningsreise til New York. Han bestilte 500 og fikk Wilson med seg til Watertown i USA for å lede arbeidet. Sammen med to andre startet de Wheeler, Wilson & Co. Wilson trakk seg tilbake i 1853 på grunn av helsen, men fikk fortsatt lønn.",
+            "da": "Wheeler så Wilsons symaskine på en forretningsrejse til New York. Han bestilte 500 og fik Wilson med til Watertown i USA for at lede arbejdet. Sammen med to andre startede de Wheeler, Wilson & Co. Wilson trak sig tilbage i 1853 på grund af helbredet, men fik fortsat løn.",
+            "sv": "Wheeler såg Wilsons symaskin på en affärsresa till New York. Han beställde 500 och fick med sig Wilson till Watertown i USA för att leda arbetet. Tillsammans med två andra startade de Wheeler, Wilson & Co. Wilson drog sig tillbaka 1853 på grund av hälsan men fick fortsatt lön.",
+            "en": "Wheeler saw Wilson's sewing machine on a business trip to New York. He ordered 500 and took Wilson with him to Watertown, USA, to supervise the work. With two others they started Wheeler, Wilson & Co. Wilson retired in 1853 because of his health but continued to receive a salary.",
+            "de": "Wheeler sah Wilsons Nähmaschine auf einer Geschäftsreise nach New York. Er bestellte 500 Stück und nahm Wilson mit nach Watertown in den USA, um die Arbeit zu leiten. Mit zwei weiteren gründeten sie Wheeler, Wilson & Co. Wilson zog sich 1853 aus gesundheitlichen Gründen zurück, bekam aber weiter Gehalt."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "ca"
+        }
       ]
-     ],
-     "aar": 1845,
-     "til": 1848,
-     "ar": "1845–1848",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Ingeniøren Magnin betalte for å utvikle symaskinen videre. I 1845 startet de to det første franske symaskinfirmaet. I 1848 dro de til England sammen og fikk patent der.",
-      "da": "Ingeniøren Magnin betalte for at udvikle symaskinen videre. I 1845 startede de to det første franske symaskinefirma. I 1848 rejste de sammen til England og fik patent der.",
-      "sv": "Ingenjören Magnin betalade för att utveckla symaskinen vidare. 1845 startade de två det första franska symaskinsföretaget. 1848 reste de tillsammans till England och fick patent där.",
-      "en": "The engineer Magnin paid for further work on the sewing machine. In 1845 the two started the first French sewing machine company. In 1848 they went to England together and received a patent there.",
-      "de": "Der Ingenieur Magnin bezahlte die Weiterentwicklung der Nähmaschine. 1845 gründeten die beiden die erste französische Nähmaschinenfirma. 1848 reisten sie gemeinsam nach England und erhielten dort ein Patent."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "senest"
+    },
+    {
+      "id": "willcox",
+      "tittel": {
+        "no": "Gibbs og Willcox",
+        "da": "Gibbs og Willcox",
+        "sv": "Gibbs och Willcox",
+        "en": "Gibbs and Willcox",
+        "de": "Gibbs und Willcox"
+      },
+      "hoyde": 230,
+      "plass": {
+        "james-gibbs": [
+          22,
+          34
+        ],
+        "james-willcox": [
+          78,
+          8
+        ],
+        "charles-willcox": [
+          78,
+          58
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "gibbs-james-willcox",
+          "par": [
+            [
+              "james-gibbs",
+              "james-willcox"
+            ]
+          ],
+          "aar": 1856,
+          "til": 1857,
+          "ar": "1856–1857",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Gibbs reiste til Philadelphia i USA og viste oppfinnelsen sin til modellbyggeren James Willcox. Willcox likte den og ordnet det slik at Gibbs fikk arbeide i et lite rom bak verkstedet.",
+            "da": "Gibbs rejste til Philadelphia i USA og viste sin opfindelse til modelbyggeren James Willcox. Willcox kunne lide den og sørgede for, at Gibbs fik lov at arbejde i et lille rum bag værkstedet.",
+            "sv": "Gibbs reste till Philadelphia i USA och visade sin uppfinning för modellbyggaren James Willcox. Willcox tyckte om den och ordnade så att Gibbs fick arbeta i ett litet rum bakom verkstaden.",
+            "en": "Gibbs travelled to Philadelphia, USA, and showed his invention to the model builder James Willcox. Willcox was impressed and arranged for Gibbs to work in a small room behind his shop.",
+            "de": "Gibbs reiste nach Philadelphia in den USA und zeigte seine Erfindung dem Modellbauer James Willcox. Willcox war beeindruckt und sorgte dafür, dass Gibbs in einem kleinen Raum hinter der Werkstatt arbeiten konnte."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "ca"
+        },
+        {
+          "id": "gibbs-charles-willcox",
+          "par": [
+            [
+              "james-gibbs",
+              "charles-willcox"
+            ]
+          ],
+          "aar": 1856,
+          "til": 1865,
+          "ar": "1856–1865",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Gibbs arbeidet sammen med Charles, sønnen til James Willcox. I 1857 begynte de å produsere symaskiner. Under den amerikanske borgerkrigen var Gibbs hjemme i Virginia, og da han kom tilbake, hadde Willcox tatt vare på hans del av firmaet.",
+            "da": "Gibbs arbejdede sammen med Charles, James Willcox' søn. I 1857 begyndte de at producere symaskiner. Under den amerikanske borgerkrig var Gibbs hjemme i Virginia, og da han kom tilbage, havde Willcox passet på hans del af firmaet.",
+            "sv": "Gibbs arbetade tillsammans med Charles, son till James Willcox. 1857 började de tillverka symaskiner. Under amerikanska inbördeskriget var Gibbs hemma i Virginia, och när han kom tillbaka hade Willcox tagit hand om hans del av företaget.",
+            "en": "Gibbs worked with Charles, James Willcox's son. In 1857 they began making sewing machines. During the American Civil War Gibbs was at home in Virginia, and when he returned Willcox had looked after his share of the business.",
+            "de": "Gibbs arbeitete mit Charles zusammen, dem Sohn von James Willcox. 1857 begannen sie, Nähmaschinen zu produzieren. Während des Amerikanischen Bürgerkriegs war Gibbs zu Hause in Virginia, und als er zurückkam, hatte Willcox seinen Anteil an der Firma bewahrt."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "ca"
+        },
+        {
+          "id": "willcox-far-sonn",
+          "par": [
+            [
+              "james-willcox",
+              "charles-willcox"
+            ]
+          ],
+          "aar": 1856,
+          "til": 1857,
+          "ar": "1856–1857",
+          "type": "familie",
+          "tekst": {
+            "no": "Charles var sønnen til James og arbeidet i rommet bak farens verksted.",
+            "da": "Charles var søn af James og arbejdede i rummet bag faderens værksted.",
+            "sv": "Charles var son till James och arbetade i rummet bakom faderns verkstad.",
+            "en": "Charles was James's son and worked in the room behind his father's shop.",
+            "de": "Charles war der Sohn von James und arbeitete im Raum hinter der Werkstatt des Vaters."
+          },
+          "kilder": [
+            "cooper-invention"
+          ],
+          "form": "senest"
+        }
+      ]
+    },
+    {
+      "id": "bielefeld",
+      "tittel": {
+        "no": "Bielefeld",
+        "da": "Bielefeld",
+        "sv": "Bielefeld",
+        "en": "Bielefeld",
+        "de": "Bielefeld"
+      },
+      "hoyde": 350,
+      "plass": {
+        "heinrich-koch": [
+          58,
+          6
+        ],
+        "carl-baer": [
+          20,
+          6
+        ],
+        "rudolf-rempel": [
+          20,
+          48
+        ],
+        "nikolaus-duerkopp": [
+          48,
+          44
+        ],
+        "carl-schmidt": [
+          82,
+          40
+        ],
+        "hugo-hengstenberg": [
+          82,
+          76
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "baer-koch",
+          "par": [
+            [
+              "carl-baer",
+              "heinrich-koch"
+            ]
+          ],
+          "aar": 1860,
+          "til": 1865,
+          "ar": "1860–1865",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Baer og Koch startet den første symaskinfabrikken i Bielefeld i Tyskland sammen. Tidlig i 1865 gikk Baer ut av firmaet.",
+            "da": "Baer og Koch startede den første symaskinefabrik i Bielefeld i Tyskland sammen. Tidligt i 1865 trådte Baer ud af firmaet.",
+            "sv": "Baer och Koch startade den första symaskinsfabriken i Bielefeld i Tyskland tillsammans. Tidigt 1865 lämnade Baer företaget.",
+            "en": "Baer and Koch started the first sewing machine factory in Bielefeld, Germany, together. Early in 1865 Baer left the firm.",
+            "de": "Baer und Koch gründeten gemeinsam die erste Nähmaschinenfabrik in Bielefeld in Deutschland. Anfang 1865 schied Baer aus."
+          },
+          "kilder": [
+            "wikipedia-phoenix"
+          ],
+          "slutt": true,
+          "form": "ca"
+        },
+        {
+          "id": "baer-rempel",
+          "par": [
+            [
+              "carl-baer",
+              "rudolf-rempel"
+            ]
+          ],
+          "aar": 1865,
+          "til": 1868,
+          "ar": "1865–1868",
+          "type": "arbeid",
+          "tekst": {
+            "no": "27. juni 1865 startet Baer et nytt firma med Rudolf Rempel. Rempel døde allerede i 1868. Symaskinene derfra ble senere kjent som Phoenix.",
+            "da": "27. juni 1865 startede Baer et nyt firma med Rudolf Rempel. Rempel døde allerede i 1868. Symaskinerne derfra blev senere kendt som Phoenix.",
+            "sv": "Den 27 juni 1865 startade Baer ett nytt företag med Rudolf Rempel. Rempel dog redan 1868. Symaskinerna därifrån blev senare kända som Phoenix.",
+            "en": "On 27 June 1865 Baer started a new firm with Rudolf Rempel. Rempel died as early as 1868. Its sewing machines later became known as Phoenix.",
+            "de": "Am 27. Juni 1865 gründete Baer mit Rudolf Rempel eine neue Firma. Rempel starb schon 1868. Die Nähmaschinen von dort wurden später als Phoenix bekannt."
+          },
+          "kilder": [
+            "wikipedia-phoenix"
+          ],
+          "slutt": true
+        },
+        {
+          "id": "koch-duerkopp-schmidt",
+          "par": [
+            [
+              "heinrich-koch",
+              "nikolaus-duerkopp"
+            ],
+            [
+              "heinrich-koch",
+              "carl-schmidt"
+            ]
+          ],
+          "aar": 1865,
+          "til": 1867,
+          "ar": "1865–1867",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Dürkopp var mekaniker og Schmidt mester hos Koch før de startet for seg selv.",
+            "da": "Dürkopp var mekaniker og Schmidt mester hos Koch, før de startede for sig selv.",
+            "sv": "Dürkopp var mekaniker och Schmidt verkmästare hos Koch innan de startade eget.",
+            "en": "Dürkopp was a mechanic and Schmidt a foreman at Koch's before they set up on their own.",
+            "de": "Dürkopp war Mechaniker und Schmidt Meister bei Koch, bevor sie sich selbstständig machten."
+          },
+          "kilder": [
+            "wikipedia-duerkopp-adler"
+          ],
+          "slutt": true,
+          "form": "ca"
+        },
+        {
+          "id": "duerkopp-schmidt",
+          "par": [
+            [
+              "nikolaus-duerkopp",
+              "carl-schmidt"
+            ]
+          ],
+          "aar": 1867,
+          "til": 1876,
+          "ar": "1867–1876",
+          "type": "arbeid",
+          "tekst": {
+            "no": "De to kjente hverandre fra arbeidet hos Koch og startet Dürkopp & Schmidt 22. oktober 1867. Schmidt gikk ut i 1876 og startet firmaet som ble til Anker.",
+            "da": "De to kendte hinanden fra arbejdet hos Koch og startede Dürkopp & Schmidt 22. oktober 1867. Schmidt trådte ud i 1876 og startede firmaet, der blev til Anker.",
+            "sv": "De två kände varandra från arbetet hos Koch och startade Dürkopp & Schmidt den 22 oktober 1867. Schmidt lämnade 1876 och startade företaget som blev Anker.",
+            "en": "The two knew each other from working for Koch and started Dürkopp & Schmidt on 22 October 1867. Schmidt left in 1876 and started the firm that became Anker.",
+            "de": "Die beiden kannten sich von der Arbeit bei Koch und gründeten am 22. Oktober 1867 Dürkopp & Schmidt. Schmidt schied 1876 aus und gründete die Firma, aus der Anker wurde."
+          },
+          "kilder": [
+            "wikipedia-duerkopp-adler"
+          ],
+          "slutt": true
+        },
+        {
+          "id": "schmidt-hengstenberg",
+          "par": [
+            [
+              "carl-schmidt",
+              "hugo-hengstenberg"
+            ]
+          ],
+          "aar": 1878,
+          "til": 1883,
+          "ar": "1878–1883",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Hugo Hengstenberg ble medeier i firmaet til Schmidt i juli 1878. Schmidt gikk ut i 1883, etter en tapt rettssak.",
+            "da": "Hugo Hengstenberg blev medejer af Schmidts firma i juli 1878. Schmidt trådte ud i 1883 efter en tabt retssag.",
+            "sv": "Hugo Hengstenberg blev delägare i Schmidts företag i juli 1878. Schmidt lämnade 1883, efter en förlorad rättegång.",
+            "en": "Hugo Hengstenberg became a partner in Schmidt's firm in July 1878. Schmidt left in 1883 after losing a lawsuit.",
+            "de": "Hugo Hengstenberg wurde im Juli 1878 Teilhaber in Schmidts Firma. Schmidt schied 1883 nach einem verlorenen Prozess aus."
+          },
+          "kilder": [
+            "wikipedia-anker"
+          ],
+          "slutt": true
+        }
+      ]
+    },
+    {
+      "id": "pfaff",
+      "tittel": {
+        "no": "Familien Pfaff i Kaiserslautern",
+        "da": "Familien Pfaff i Kaiserslautern",
+        "sv": "Familjen Pfaff i Kaiserslautern",
+        "en": "The Pfaff family in Kaiserslautern",
+        "de": "Familie Pfaff in Kaiserslautern"
+      },
+      "hoyde": 300,
+      "plass": {
+        "georg-michael-pfaff": [
+          76,
+          6
+        ],
+        "georg-pfaff": [
+          24,
+          40
+        ],
+        "lina-pfaff": [
+          76,
+          40
+        ],
+        "karl-pfaff": [
+          76,
+          74
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "pfaff-far-lina",
+          "par": [
+            [
+              "georg-michael-pfaff",
+              "lina-pfaff"
+            ]
+          ],
+          "aar": 1854,
+          "til": 1893,
+          "ar": "1854–1893",
+          "type": "familie",
+          "tekst": {
+            "no": "Lina var datteren til Georg Michael Pfaff, som grunnla symaskinfabrikken.",
+            "da": "Lina var datter af Georg Michael Pfaff, som grundlagde symaskinefabrikken.",
+            "sv": "Lina var dotter till Georg Michael Pfaff, som grundade symaskinsfabriken.",
+            "en": "Lina was the daughter of Georg Michael Pfaff, who founded the sewing machine factory.",
+            "de": "Lina war die Tochter von Georg Michael Pfaff, dem Gründer der Nähmaschinenfabrik."
+          },
+          "kilder": [
+            "wikipedia-lina-pfaff"
+          ],
+          "slutt": true
+        },
+        {
+          "id": "pfaff-georg-lina",
+          "par": [
+            [
+              "georg-pfaff",
+              "lina-pfaff"
+            ]
+          ],
+          "aar": 1917,
+          "til": 1917,
+          "ar": "1917",
+          "type": "familie",
+          "tekst": {
+            "no": "Georg var broren til Lina og ledet fabrikken til han døde 21. april 1917. Da overtok hun.",
+            "da": "Georg var Linas bror og ledede fabrikken, til han døde 21. april 1917. Så overtog hun.",
+            "sv": "Georg var Linas bror och ledde fabriken tills han dog den 21 april 1917. Då tog hon över.",
+            "en": "Georg was Lina's brother and ran the factory until he died on 21 April 1917. She then took over.",
+            "de": "Georg war Linas Bruder und leitete die Fabrik bis zu seinem Tod am 21. April 1917. Dann übernahm sie."
+          },
+          "kilder": [
+            "wikipedia-lina-pfaff"
+          ],
+          "slutt": true,
+          "form": "senest"
+        },
+        {
+          "id": "pfaff-lina-karl",
+          "par": [
+            [
+              "lina-pfaff",
+              "karl-pfaff"
+            ]
+          ],
+          "aar": 1926,
+          "til": 1929,
+          "ar": "1926–1929",
+          "type": "familie",
+          "tekst": {
+            "no": "Karl var nevøen til Lina. Hun adopterte ham 1. mai 1926, og han ble direktør før hun døde i 1929.",
+            "da": "Karl var Linas nevø. Hun adopterede ham 1. maj 1926, og han blev direktør, før hun døde i 1929.",
+            "sv": "Karl var Linas brorson. Hon adopterade honom den 1 maj 1926, och han blev direktör innan hon dog 1929.",
+            "en": "Karl was Lina's nephew. She adopted him on 1 May 1926, and he became director before she died in 1929.",
+            "de": "Karl war Linas Neffe. Sie adoptierte ihn am 1. Mai 1926, und er wurde Direktor, bevor sie 1929 starb."
+          },
+          "kilder": [
+            "wikipedia-lina-pfaff"
+          ],
+          "slutt": true,
+          "form": "senest"
+        }
+      ]
+    },
+    {
+      "id": "steckborn",
+      "tittel": {
+        "no": "Familien Gegauf i Steckborn",
+        "da": "Familien Gegauf i Steckborn",
+        "sv": "Familjen Gegauf i Steckborn",
+        "en": "The Gegauf family in Steckborn",
+        "de": "Familie Gegauf in Steckborn"
+      },
+      "hoyde": 350,
+      "plass": {
+        "karl-friedrich-gegauf": [
+          28,
+          6
+        ],
+        "georg-gegauf": [
+          76,
+          6
+        ],
+        "fritz-gegauf": [
+          28,
+          42
+        ],
+        "gustav-gegauf": [
+          76,
+          42
+        ],
+        "wilhelm-bruetsch": [
+          16,
+          78
+        ],
+        "odette-ueltschi": [
+          56,
+          78
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "gegauf-brodre",
+          "par": [
+            [
+              "karl-friedrich-gegauf",
+              "georg-gegauf"
+            ]
+          ],
+          "aar": 1890,
+          "til": 1890,
+          "ar": "1890",
+          "type": "familie",
+          "tekst": {
+            "no": "Brødrene drev verkstedet «Gebrüder Gegauf» sammen, og i 1890 flyttet det til Steckborn i Sveits. Når Georg sluttet, er ikke oppgitt.",
+            "da": "Brødrene drev værkstedet »Gebrüder Gegauf« sammen, og i 1890 flyttede det til Steckborn i Schweiz. Hvornår Georg holdt op, er ikke oplyst.",
+            "sv": "Bröderna drev verkstaden ”Gebrüder Gegauf” tillsammans, och 1890 flyttade den till Steckborn i Schweiz. När Georg slutade anges inte.",
+            "en": "The brothers ran the workshop “Gebrüder Gegauf” together, and in 1890 it moved to Steckborn, Switzerland. When Georg left is not stated.",
+            "de": "Die Brüder führten gemeinsam die Werkstatt „Gebrüder Gegauf“, die 1890 nach Steckborn in der Schweiz zog. Wann Georg ausschied, ist nicht angegeben."
+          },
+          "kilder": [
+            "wikipedia-bernina-de"
+          ],
+          "form": "senest"
+        },
+        {
+          "id": "gegauf-far-fritz",
+          "par": [
+            [
+              "karl-friedrich-gegauf",
+              "fritz-gegauf"
+            ]
+          ],
+          "aar": 1893,
+          "til": 1926,
+          "ar": "1893–1926",
+          "type": "familie",
+          "tekst": {
+            "no": "Fritz var sønnen til Karl Friedrich og gikk i mekanikerlære hos ham fra 1910 til 1914.",
+            "da": "Fritz var søn af Karl Friedrich og var i mekanikerlære hos ham fra 1910 til 1914.",
+            "sv": "Fritz var son till Karl Friedrich och gick i mekanikerlära hos honom från 1910 till 1914.",
+            "en": "Fritz was Karl Friedrich's son and served a mechanic's apprenticeship with him from 1910 to 1914.",
+            "de": "Fritz war der Sohn von Karl Friedrich und machte bei ihm von 1910 bis 1914 eine Mechanikerlehre."
+          },
+          "kilder": [
+            "hls-gegauf",
+            "wikipedia-bernina-de"
+          ],
+          "slutt": true
+        },
+        {
+          "id": "gegauf-fritz-gustav",
+          "par": [
+            [
+              "fritz-gegauf",
+              "gustav-gegauf"
+            ]
+          ],
+          "aar": 1926,
+          "til": 1926,
+          "ar": "1926",
+          "type": "familie",
+          "tekst": {
+            "no": "Brødrene Fritz og Gustav overtok firmaet sammen etter faren i 1926.",
+            "da": "Brødrene Fritz og Gustav overtog firmaet sammen efter faderen i 1926.",
+            "sv": "Bröderna Fritz och Gustav tog över företaget tillsammans efter fadern 1926.",
+            "en": "The brothers Fritz and Gustav took over the firm together after their father in 1926.",
+            "de": "Die Brüder Fritz und Gustav übernahmen 1926 gemeinsam die Firma des Vaters."
+          },
+          "kilder": [
+            "hls-gegauf",
+            "wikipedia-bernina-de"
+          ],
+          "form": "senest"
+        },
+        {
+          "id": "gegauf-bruetsch",
+          "par": [
+            [
+              "fritz-gegauf",
+              "wilhelm-bruetsch"
+            ]
+          ],
+          "aar": 1932,
+          "til": 1932,
+          "ar": "1932",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Sammen med Wilhelm Brütsch utviklet Fritz Gegauf den første Bernina til vanlige hjem.",
+            "da": "Sammen med Wilhelm Brütsch udviklede Fritz Gegauf den første Bernina til almindelige hjem.",
+            "sv": "Tillsammans med Wilhelm Brütsch utvecklade Fritz Gegauf den första Bernina för vanliga hem.",
+            "en": "Together with Wilhelm Brütsch, Fritz Gegauf developed the first Bernina for ordinary homes.",
+            "de": "Zusammen mit Wilhelm Brütsch entwickelte Fritz Gegauf die erste Bernina für den Haushalt."
+          },
+          "kilder": [
+            "hls-gegauf",
+            "hls-bernina"
+          ],
+          "form": "senest"
+        },
+        {
+          "id": "gegauf-odette",
+          "par": [
+            [
+              "fritz-gegauf",
+              "odette-ueltschi"
+            ]
+          ],
+          "aar": 1959,
+          "til": 1980,
+          "ar": "1959–1980",
+          "type": "familie",
+          "tekst": {
+            "no": "Odette var datteren til Fritz. Han lærte henne opp i ledelsen fra 1959, og i 1965 overtok hun.",
+            "da": "Odette var datter af Fritz. Han oplærte hende i ledelsen fra 1959, og i 1965 overtog hun.",
+            "sv": "Odette var dotter till Fritz. Han lärde upp henne i ledningen från 1959, och 1965 tog hon över.",
+            "en": "Odette was Fritz's daughter. He introduced her to the management from 1959, and in 1965 she took over.",
+            "de": "Odette war die Tochter von Fritz. Er führte sie ab 1959 in die Firmenleitung ein, und 1965 übernahm sie."
+          },
+          "kilder": [
+            "wikipedia-bernina-de",
+            "hls-gegauf"
+          ],
+          "slutt": true,
+          "form": "senest"
+        }
+      ]
+    },
+    {
+      "id": "casas",
+      "tittel": {
+        "no": "Casas og partnerne",
+        "da": "Casas og partnerne",
+        "sv": "Casas och kompanjonerna",
+        "en": "Casas and his partners",
+        "de": "Casas und seine Partner"
+      },
+      "hoyde": 190,
+      "plass": {
+        "joan-giro": [
+          18,
+          24
+        ],
+        "ramon-casas": [
+          50,
+          24
+        ],
+        "marc-birkigt": [
+          82,
+          24
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "casas-giro",
+          "par": [
+            [
+              "ramon-casas",
+              "joan-giro"
+            ]
+          ],
+          "aar": 1936,
+          "til": 1936,
+          "ar": "1936",
+          "type": "penger",
+          "tekst": {
+            "no": "Joan Giró og sønnene hans, fra familien bak firmaet OSSA, betalte for prototyper og patenter til symaskinen som ble Elna. De skulle ha halvparten av et framtidig overskudd. Avtalen kom etter patentsøknaden i oktober 1935.",
+            "da": "Joan Giró og hans sønner, fra familien bag firmaet OSSA, betalte for prototyper og patenter til symaskinen, der blev Elna. De skulle have halvdelen af et fremtidigt overskud. Aftalen kom efter patentansøgningen i oktober 1935.",
+            "sv": "Joan Giró och hans söner, från familjen bakom företaget OSSA, betalade för prototyper och patent till symaskinen som blev Elna. De skulle få hälften av en framtida vinst. Avtalet kom efter patentansökan i oktober 1935.",
+            "en": "Joan Giró and his sons, of the family behind the company OSSA, paid for prototypes and patents for the sewing machine that became the Elna. They were to have half of any future profit. The agreement came after the patent application of October 1935.",
+            "de": "Joan Giró und seine Söhne aus der Familie hinter der Firma OSSA bezahlten Prototypen und Patente für die Nähmaschine, aus der die Elna wurde. Dafür sollten sie die Hälfte künftiger Gewinne erhalten. Die Vereinbarung kam nach der Patentanmeldung vom Oktober 1935."
+          },
+          "kilder": [
+            "fulls-casas-2024"
+          ],
+          "form": "ca"
+        },
+        {
+          "id": "casas-birkigt",
+          "par": [
+            [
+              "ramon-casas",
+              "marc-birkigt"
+            ]
+          ],
+          "aar": 1936,
+          "til": 1936,
+          "ar": "1936",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Marc Birkigt, som var med på å starte bilfirmaet Hispano-Suiza, var blant dem Casas fikk med seg som partnere. Hvordan de fikk kontakt, er ikke oppgitt.",
+            "da": "Marc Birkigt, som var med til at starte bilfirmaet Hispano-Suiza, var blandt dem, Casas fik med som partnere. Hvordan de fik kontakt, er ikke oplyst.",
+            "sv": "Marc Birkigt, som var med och startade bilföretaget Hispano-Suiza, var en av dem som Casas fick med sig som kompanjoner. Hur de fick kontakt anges inte.",
+            "en": "Marc Birkigt, who helped found the car maker Hispano-Suiza, was among the partners Casas won over. How they came into contact is not stated.",
+            "de": "Marc Birkigt, Mitgründer der Autofirma Hispano-Suiza, gehörte zu den Partnern, die Casas gewann. Wie der Kontakt zustande kam, ist nicht angegeben."
+          },
+          "kilder": [
+            "fulls-casas-2024"
+          ],
+          "form": "ca",
+          "usikker": true
+        }
+      ]
+    },
+    {
+      "id": "pavia",
+      "tittel": {
+        "no": "Necchi i Pavia",
+        "da": "Necchi i Pavia",
+        "sv": "Necchi i Pavia",
+        "en": "Necchi in Pavia",
+        "de": "Necchi in Pavia"
+      },
+      "hoyde": 270,
+      "plass": {
+        "emilio-cerri": [
+          18,
+          10
+        ],
+        "vittorio-necchi": [
+          50,
+          10
+        ],
+        "arnaldo-vigorelli": [
+          82,
+          10
+        ],
+        "gino-martinoli": [
+          50,
+          60
+        ],
+        "marcello-nizzoli": [
+          82,
+          60
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "necchi-cerri",
+          "par": [
+            [
+              "vittorio-necchi",
+              "emilio-cerri"
+            ]
+          ],
+          "aar": 1925,
+          "til": 1947,
+          "ar": "1925–1947",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Cerri var teknisk direktør under Vittorio Necchi og konstruerte symaskinen med zigzagsøm. Han døde før 1948. Nøyaktig år er ikke oppgitt.",
+            "da": "Cerri var teknisk direktør under Vittorio Necchi og konstruerede symaskinen med zigzagsøm. Han døde før 1948. Det nøjagtige år er ikke oplyst.",
+            "sv": "Cerri var teknisk direktör under Vittorio Necchi och konstruerade symaskinen med sicksacksöm. Han dog före 1948. Exakt år anges inte.",
+            "en": "Cerri was technical director under Vittorio Necchi and designed the zigzag sewing machine. He died before 1948. The exact year is not given.",
+            "de": "Cerri war technischer Direktor unter Vittorio Necchi und konstruierte die Nähmaschine mit Zickzackstich. Er starb vor 1948. Das genaue Jahr ist nicht angegeben."
+          },
+          "kilder": [
+            "treccani-necchi"
+          ],
+          "form": "ca"
+        },
+        {
+          "id": "necchi-martinoli",
+          "par": [
+            [
+              "vittorio-necchi",
+              "gino-martinoli"
+            ]
+          ],
+          "aar": 1948,
+          "til": 1948,
+          "ar": "1948",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Etter at Cerri var død, ble Gino Martinoli ansatt i forståelse med eieren. Han kom fra Olivetti og la om produksjonen.",
+            "da": "Efter Cerris død blev Gino Martinoli ansat efter aftale med ejeren. Han kom fra Olivetti og lagde produktionen om.",
+            "sv": "Efter Cerris död anställdes Gino Martinoli i samförstånd med ägaren. Han kom från Olivetti och lade om produktionen.",
+            "en": "After Cerri's death Gino Martinoli was hired in agreement with the owner. He came from Olivetti and reorganised production.",
+            "de": "Nach Cerris Tod wurde Gino Martinoli im Einvernehmen mit dem Eigentümer eingestellt. Er kam von Olivetti und stellte die Produktion um."
+          },
+          "kilder": [
+            "treccani-necchi"
+          ],
+          "form": "fra"
+        },
+        {
+          "id": "martinoli-nizzoli",
+          "par": [
+            [
+              "gino-martinoli",
+              "marcello-nizzoli"
+            ]
+          ],
+          "aar": 1948,
+          "til": 1954,
+          "ar": "1948–1954",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Martinoli kjente formgiveren Nizzoli fra Olivetti i Ivrea i Italia. Nizzoli ga siden Necchi-symaskinene form, og Necchi fikk en designpris i 1954. Om Nizzoli hadde direkte kontakt med Vittorio Necchi, er ikke oppgitt.",
+            "da": "Martinoli kendte formgiveren Nizzoli fra Olivetti i Ivrea i Italien. Nizzoli formgav siden Necchis symaskiner, og Necchi fik en designpris i 1954. Om Nizzoli havde direkte kontakt med Vittorio Necchi, er ikke oplyst.",
+            "sv": "Martinoli kände formgivaren Nizzoli från Olivetti i Ivrea i Italien. Nizzoli formgav sedan Necchis symaskiner, och Necchi fick ett designpris 1954. Om Nizzoli hade direkt kontakt med Vittorio Necchi anges inte.",
+            "en": "Martinoli knew the designer Nizzoli from Olivetti in Ivrea, Italy. Nizzoli went on to style Necchi's sewing machines, and Necchi won a design award in 1954. Whether Nizzoli had direct contact with Vittorio Necchi is not stated.",
+            "de": "Martinoli kannte den Gestalter Nizzoli von Olivetti in Ivrea in Italien. Nizzoli gestaltete später die Nähmaschinen von Necchi, und Necchi erhielt 1954 einen Designpreis. Ob Nizzoli direkten Kontakt zu Vittorio Necchi hatte, ist nicht angegeben."
+          },
+          "kilder": [
+            "treccani-necchi"
+          ],
+          "form": "senest"
+        },
+        {
+          "id": "necchi-vigorelli",
+          "par": [
+            [
+              "vittorio-necchi",
+              "arnaldo-vigorelli"
+            ]
+          ],
+          "aar": 1933,
+          "til": 1933,
+          "ar": "1933",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Arnaldo Vigorelli hadde vært ingeniør hos Necchi før han startet sitt eget symaskinfirma i samme by i 1933. Om han og Vittorio Necchi hadde personlig kontakt, er ikke oppgitt.",
+            "da": "Arnaldo Vigorelli havde været ingeniør hos Necchi, før han startede sit eget symaskinefirma i samme by i 1933. Om han og Vittorio Necchi havde personlig kontakt, er ikke oplyst.",
+            "sv": "Arnaldo Vigorelli hade varit ingenjör hos Necchi innan han startade ett eget symaskinsföretag i samma stad 1933. Om han och Vittorio Necchi hade personlig kontakt anges inte.",
+            "en": "Arnaldo Vigorelli had been an engineer at Necchi before starting his own sewing machine firm in the same town in 1933. Whether he and Vittorio Necchi had personal contact is not stated.",
+            "de": "Arnaldo Vigorelli war Ingenieur bei Necchi, bevor er 1933 in derselben Stadt eine eigene Nähmaschinenfirma gründete. Ob er und Vittorio Necchi persönlichen Kontakt hatten, ist nicht angegeben."
+          },
+          "kilder": [
+            "fiddlebase-vigorelli"
+          ],
+          "form": "senest",
+          "usikker": true
+        }
+      ]
+    },
+    {
+      "id": "clydebank",
+      "tittel": {
+        "no": "Streiken i Clydebank",
+        "da": "Strejken i Clydebank",
+        "sv": "Strejken i Clydebank",
+        "en": "The strike in Clydebank",
+        "de": "Der Streik in Clydebank"
+      },
+      "hoyde": 270,
+      "plass": {
+        "jane-rae": [
+          50,
+          10
+        ],
+        "fanny-abbott": [
+          18,
+          36
+        ],
+        "arthur-macmanus": [
+          82,
+          10
+        ],
+        "tom-bell": [
+          82,
+          62
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "streikeledere",
+          "par": [
+            [
+              "jane-rae",
+              "fanny-abbott"
+            ],
+            [
+              "jane-rae",
+              "arthur-macmanus"
+            ],
+            [
+              "jane-rae",
+              "tom-bell"
+            ]
+          ],
+          "aar": 1911,
+          "til": 1911,
+          "ar": "1911",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Jane Rae, Fanny Abbott, Arthur MacManus og Tom Bell sto fram som ledere i streiken på Singers fabrikk i Clydebank i Skottland. Hvor godt de fire kjente hverandre, er ikke oppgitt.",
+            "da": "Jane Rae, Fanny Abbott, Arthur MacManus og Tom Bell trådte frem som ledere i strejken på Singers fabrik i Clydebank i Skotland. Hvor godt de fire kendte hinanden, er ikke oplyst.",
+            "sv": "Jane Rae, Fanny Abbott, Arthur MacManus och Tom Bell trädde fram som ledare i strejken på Singers fabrik i Clydebank i Skottland. Hur väl de fyra kände varandra anges inte.",
+            "en": "Jane Rae, Fanny Abbott, Arthur MacManus and Tom Bell came forward as leaders of the strike at Singer's factory in Clydebank, Scotland. How well the four knew each other is not stated.",
+            "de": "Jane Rae, Fanny Abbott, Arthur MacManus und Tom Bell traten beim Streik in der Singer-Fabrik in Clydebank in Schottland als Anführer hervor. Wie gut die vier einander kannten, ist nicht angegeben."
+          },
+          "kilder": [
+            "griffin-clydeside"
+          ]
+        },
+        {
+          "id": "bell-macmanus",
+          "par": [
+            [
+              "tom-bell",
+              "arthur-macmanus"
+            ]
+          ],
+          "aar": 1911,
+          "til": 1911,
+          "ar": "1911",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Tom Bell var venn av Arthur MacManus og skrev ned det MacManus fortalte om arbeidet med nålene hos Singer. Når de ble kjent, er ikke oppgitt her.",
+            "da": "Tom Bell var ven med Arthur MacManus og skrev det ned, som MacManus fortalte om arbejdet med nålene hos Singer. Hvornår de lærte hinanden at kende, er ikke oplyst her.",
+            "sv": "Tom Bell var vän till Arthur MacManus och skrev ner det MacManus berättade om arbetet med nålarna hos Singer. När de lärde känna varandra anges inte här.",
+            "en": "Tom Bell was a friend of Arthur MacManus and wrote down what MacManus told him about working on the needles at Singer. When they came to know each other is not stated here.",
+            "de": "Tom Bell war ein Freund von Arthur MacManus und schrieb auf, was MacManus über die Arbeit an den Nadeln bei Singer erzählte. Wann sie sich kennenlernten, ist hier nicht angegeben."
+          },
+          "kilder": [
+            "bell-pioneering-days-1941"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eibar",
+      "tittel": {
+        "no": "Alfa i Eibar",
+        "da": "Alfa i Eibar",
+        "sv": "Alfa i Eibar",
+        "en": "Alfa in Eibar",
+        "de": "Alfa in Eibar"
+      },
+      "hoyde": 270,
+      "plass": {
+        "toribio-echevarria": [
+          25,
+          36
+        ],
+        "benito-galarraga": [
+          75,
+          36
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "echevarria-galarraga",
+          "par": [
+            [
+              "toribio-echevarria",
+              "benito-galarraga"
+            ]
+          ],
+          "aar": 1925,
+          "til": 1925,
+          "ar": "1925",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Echevarría ledet kooperativet Alfa da det gikk fra våpen til symaskiner. Teknikeren Galarraga fikk ansvaret for heftene som symaskinene skulle produseres etter.",
+            "da": "Echevarría ledede kooperativet Alfa, da det gik fra våben til symaskiner. Teknikeren Galarraga fik ansvaret for de hæfter, symaskinerne skulle produceres efter.",
+            "sv": "Echevarría ledde kooperativet Alfa när det gick från vapen till symaskiner. Teknikern Galarraga fick ansvaret för de häften som symaskinerna skulle tillverkas efter.",
+            "en": "Echevarría headed the cooperative Alfa when it went from weapons to sewing machines. The technician Galarraga was put in charge of the booklets the sewing machines were to be made from.",
+            "de": "Echevarría leitete die Genossenschaft Alfa, als sie von Waffen zu Nähmaschinen wechselte. Der Techniker Galarraga war für die Hefte verantwortlich, nach denen die Nähmaschinen gebaut werden sollten."
+          },
+          "kilder": [
+            "egoibarra-symaskinen",
+            "wikipedia-alfa"
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "usa",
-   "tittel": {
-    "no": "Howe, Hunt og Singer",
-    "da": "Howe, Hunt og Singer",
-    "sv": "Howe, Hunt och Singer",
-    "en": "Howe, Hunt and Singer",
-    "de": "Howe, Hunt und Singer"
-   },
-   "hoyde": 580,
-   "plass": {
-    "ari-davis": [
-     8,
-     12
-    ],
-    "william-thomas": [
-     30,
-     6
-    ],
-    "amasa-howe": [
-     46,
-     10
-    ],
-    "george-fisher": [
-     8,
-     38
-    ],
-    "elias-howe": [
-     27,
-     38
-    ],
-    "george-bliss": [
-     9,
-     62
-    ],
-    "walter-hunt": [
-     42,
-     60
-    ],
-    "isaac-singer": [
-     55,
-     36
-    ],
-    "edward-clark": [
-     68,
-     10
-    ],
-    "george-zieber": [
-     76,
-     36
-    ],
-    "orson-phelps": [
-     64,
-     64
-    ],
-    "john-lerow": [
-     90,
-     58
-    ],
-    "sherburne-blodgett": [
-     82,
-     84
-    ],
-    "orlando-potter": [
-     25,
-     68
-    ],
-    "william-grover": [
-     15,
-     87
-    ],
-    "william-baker": [
-     36,
-     87
-    ]
-   },
-   "avsnitt": [
-    {
-     "id": "howe-davis",
-     "par": [
-      [
-       "elias-howe",
-       "ari-davis"
-      ]
-     ],
-     "aar": 1837,
-     "til": 1839,
-     "ar": "1837–1839",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Howe arbeidet i verkstedet til instrumentmakeren Ari Davis i Boston i USA. Det fortelles at han hørte Davis si høyt til en kunde at han heller burde lage en symaskin.",
-      "da": "Howe arbejdede i instrumentmageren Ari Davis' værksted i Boston i USA. Det fortælles, at han hørte Davis sige højt til en kunde, at han hellere burde lave en symaskine.",
-      "sv": "Howe arbetade i instrumentmakaren Ari Davis verkstad i Boston i USA. Det berättas att han hörde Davis säga högt till en kund att han hellre borde göra en symaskin.",
-      "en": "Howe worked in the shop of the instrument maker Ari Davis in Boston, USA. It is said that he overheard Davis telling a customer loudly to make a sewing machine instead.",
-      "de": "Howe arbeitete in der Werkstatt des Instrumentenmachers Ari Davis in Boston in den USA. Es heißt, er habe gehört, wie Davis einem Kunden laut riet, lieber eine Nähmaschine zu bauen."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "fra"
-    },
-    {
-     "id": "howe-fisher",
-     "par": [
-      [
-       "elias-howe",
-       "george-fisher"
-      ]
-     ],
-     "aar": 1845,
-     "til": 1851,
-     "ar": "1845–1851",
-     "type": "penger",
-     "tekst": {
-      "no": "Vennen George Fisher ga Howe og familien husrom og mat og betalte 500 dollar til verktøy og materialer. Til gjengjeld skulle han ha halvparten av patentet. I 1851 var han lei og solgte sin del.",
-      "da": "Vennen George Fisher gav Howe og familien husly og mad og betalte 500 dollar til værktøj og materialer. Til gengæld skulle han have halvdelen af patentet. I 1851 havde han mistet troen og solgte sin del.",
-      "sv": "Vännen George Fisher gav Howe och familjen husrum och mat och betalade 500 dollar för verktyg och material. I gengäld skulle han få hälften av patentet. 1851 hade han tröttnat och sålde sin del.",
-      "en": "Howe's friend George Fisher gave him and his family board and lodging and paid 500 dollars for tools and materials. In return he was to have half the patent. By 1851 he had lost interest and sold his share.",
-      "de": "Howes Freund George Fisher gab ihm und der Familie Kost und Unterkunft und zahlte 500 Dollar für Werkzeug und Material. Dafür sollte er die Hälfte des Patents bekommen. 1851 hatte er das Interesse verloren und verkaufte seinen Anteil."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "slutt": true,
-     "form": "senest"
-    },
-    {
-     "id": "howe-amasa",
-     "par": [
-      [
-       "elias-howe",
-       "amasa-howe"
-      ]
-     ],
-     "aar": 1846,
-     "til": 1867,
-     "ar": "1846–1867",
-     "type": "familie",
-     "tekst": {
-      "no": "Amasa var broren til Elias. Han tok med symaskinen til England for å finne en kjøper, og i februar 1847 reiste brødrene dit sammen. Senere drev Amasa sitt eget symaskinfirma. Da Elias brukte samme firmanavn, endte det i retten, og Elias tapte.",
-      "da": "Amasa var Elias' bror. Han tog symaskinen med til England for at finde en køber, og i februar 1847 rejste brødrene dertil sammen. Senere drev Amasa sit eget symaskinefirma. Da Elias brugte samme firmanavn, endte det i retten, og Elias tabte.",
-      "sv": "Amasa var bror till Elias. Han tog med symaskinen till England för att hitta en köpare, och i februari 1847 reste bröderna dit tillsammans. Senare drev Amasa ett eget symaskinsföretag. När Elias använde samma företagsnamn slutade det i rätten, och Elias förlorade.",
-      "en": "Amasa was Elias's brother. He took the sewing machine to England to find a buyer, and in February 1847 the brothers travelled there together. Amasa later ran his own sewing machine company. When Elias used the same company name it went to court, and Elias lost.",
-      "de": "Amasa war der Bruder von Elias. Er brachte die Nähmaschine nach England, um einen Käufer zu finden, und im Februar 1847 reisten die Brüder gemeinsam dorthin. Später führte Amasa eine eigene Nähmaschinenfirma. Als Elias denselben Firmennamen benutzte, kam es zum Prozess, und Elias verlor."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "slutt": true,
-     "form": "senest"
-    },
-    {
-     "id": "amasa-thomas",
-     "par": [
-      [
-       "amasa-howe",
-       "william-thomas"
-      ]
-     ],
-     "aar": 1846,
-     "til": 1847,
-     "ar": "1846–1847",
-     "type": "avtale",
-     "tekst": {
-      "no": "Etter mange forsøk møtte Amasa korsett- og paraplyfabrikanten William Thomas i England. Thomas tilbød 250 pund for symaskinen og arbeid til Elias.",
-      "da": "Efter mange forsøg mødte Amasa korset- og paraplyfabrikanten William Thomas i England. Thomas tilbød 250 pund for symaskinen og arbejde til Elias.",
-      "sv": "Efter många försök träffade Amasa korsett- och paraplyfabrikanten William Thomas i England. Thomas erbjöd 250 pund för symaskinen och arbete åt Elias.",
-      "en": "After many attempts Amasa met the corset and umbrella manufacturer William Thomas in England. Thomas offered 250 pounds for the sewing machine and a job for Elias.",
-      "de": "Nach vielen Versuchen traf Amasa in England den Korsett- und Schirmfabrikanten William Thomas. Thomas bot 250 Pfund für die Nähmaschine und Arbeit für Elias."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "ca"
-    },
-    {
-     "id": "howe-thomas",
-     "par": [
-      [
-       "elias-howe",
-       "william-thomas"
-      ]
-     ],
-     "aar": 1847,
-     "til": 1848,
-     "ar": "1847–1848",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Howe arbeidet hos Thomas i London i England for tre pund i uken. Han skulle tilpasse symaskinen til korsetter. Opplysningene om hvor lenge det varte, motsier hverandre. I april 1849 var Howe tilbake i New York i USA, nesten uten penger.",
-      "da": "Howe arbejdede hos Thomas i London i England for tre pund om ugen. Han skulle tilpasse symaskinen til korsetter. Oplysningerne om, hvor længe det varede, modsiger hinanden. I april 1849 var Howe tilbage i New York i USA, næsten uden penge.",
-      "sv": "Howe arbetade hos Thomas i London i England för tre pund i veckan. Han skulle anpassa symaskinen till korsetter. Uppgifterna om hur länge det varade motsäger varandra. I april 1849 var Howe tillbaka i New York i USA, nästan utan pengar.",
-      "en": "Howe worked for Thomas in London, England, for three pounds a week. He was to adapt the sewing machine to corsets. Accounts of how long this lasted contradict each other. By April 1849 Howe was back in New York, USA, with almost no money.",
-      "de": "Howe arbeitete bei Thomas in London in England für drei Pfund pro Woche. Er sollte die Nähmaschine für Korsetts anpassen. Die Angaben, wie lange das dauerte, widersprechen sich. Im April 1849 war Howe zurück in New York in den USA, fast ohne Geld."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "fra"
-    },
-    {
-     "id": "howe-bliss",
-     "par": [
-      [
-       "elias-howe",
-       "george-bliss"
-      ]
-     ],
-     "aar": 1852,
-     "til": 1852,
-     "ar": "1852",
-     "type": "penger",
-     "tekst": {
-      "no": "George Bliss kjøpte halvparten av patentet til Howe i november 1852 og betalte for rettssakene. Han krevde ekstra sikkerhet, og faren til Howe pantsatte gården. Da Bliss døde, kjøpte Howe andelen tilbake. Dødsåret er ikke oppgitt.",
-      "da": "George Bliss købte halvdelen af Howes patent i november 1852 og betalte for retssagerne. Han krævede ekstra sikkerhed, og Howes far pantsatte gården. Da Bliss døde, købte Howe andelen tilbage. Dødsåret er ikke oplyst.",
-      "sv": "George Bliss köpte hälften av Howes patent i november 1852 och betalade för rättegångarna. Han krävde extra säkerhet, och Howes far pantsatte gården. När Bliss dog köpte Howe tillbaka andelen. Dödsåret anges inte.",
-      "en": "George Bliss bought half of Howe's patent in November 1852 and paid for the lawsuits. He demanded extra security, and Howe's father mortgaged his farm. When Bliss died, Howe bought the share back. The year of his death is not given.",
-      "de": "George Bliss kaufte im November 1852 die Hälfte von Howes Patent und bezahlte die Prozesse. Er verlangte zusätzliche Sicherheit, und Howes Vater verpfändete seinen Hof. Als Bliss starb, kaufte Howe den Anteil zurück. Das Todesjahr ist nicht angegeben."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "fra"
-    },
-    {
-     "id": "howe-hunt",
-     "par": [
-      [
-       "elias-howe",
-       "walter-hunt"
-      ]
-     ],
-     "aar": 1854,
-     "til": 1854,
-     "ar": "1854",
-     "type": "strid",
-     "tekst": {
-      "no": "Howe og Hunt sto mot hverandre i en sak hos patentkommissæren om hvem som hadde rett til symaskinen med låsesting. 24. mai 1854 vant Howe, fordi Hunt hadde latt oppfinnelsen ligge i atten år. Om de to møttes, er ikke oppgitt.",
-      "da": "Howe og Hunt stod over for hinanden i en sag hos patentkommissæren om, hvem der havde ret til symaskinen med låsesting. 24. maj 1854 vandt Howe, fordi Hunt havde ladet opfindelsen ligge i atten år. Om de to mødtes, er ikke oplyst.",
-      "sv": "Howe och Hunt stod mot varandra i ett ärende hos patentkommissarien om vem som hade rätt till symaskinen med låssöm. Den 24 maj 1854 vann Howe, eftersom Hunt hade låtit uppfinningen ligga i arton år. Om de två träffades anges inte.",
-      "en": "Howe and Hunt opposed each other before the Commissioner of Patents over who had the right to the lockstitch sewing machine. On 24 May 1854 Howe won, because Hunt had let the invention lie for eighteen years. Whether the two met is not stated.",
-      "de": "Howe und Hunt standen sich vor dem Patentkommissar gegenüber. Es ging darum, wem die Nähmaschine mit Steppstich zustand. Am 24. Mai 1854 gewann Howe, weil Hunt die Erfindung achtzehn Jahre hatte liegen lassen. Ob sich die beiden trafen, ist nicht angegeben."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "usikker": true
-    },
-    {
-     "id": "howe-singer",
-     "par": [
-      [
-       "elias-howe",
-       "isaac-singer"
-      ]
-     ],
-     "aar": 1854,
-     "til": 1854,
-     "ar": "1854",
-     "type": "strid",
-     "tekst": {
-      "no": "Howe krevde 25 000 dollar fordi symaskinene til Singer brukte patentet hans. 1. juli 1854 betalte Singer og Clark 15 000 dollar og tok lisens. Om Howe og Singer selv møttes, er ikke oppgitt.",
-      "da": "Howe krævede 25.000 dollar, fordi Singers symaskiner brugte hans patent. 1. juli 1854 betalte Singer og Clark 15.000 dollar og tog licens. Om Howe og Singer selv mødtes, er ikke oplyst.",
-      "sv": "Howe krävde 25 000 dollar eftersom Singers symaskiner använde hans patent. Den 1 juli 1854 betalade Singer och Clark 15 000 dollar och tog licens. Om Howe och Singer själva träffades anges inte.",
-      "en": "Howe demanded 25,000 dollars because Singer's sewing machines used his patent. On 1 July 1854 Singer and Clark paid 15,000 dollars and took out a licence. Whether Howe and Singer met in person is not stated.",
-      "de": "Howe verlangte 25.000 Dollar, weil Singers Nähmaschinen sein Patent nutzten. Am 1. Juli 1854 zahlten Singer und Clark 15.000 Dollar und nahmen eine Lizenz. Ob sich Howe und Singer persönlich trafen, ist nicht angegeben."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "senest",
-     "usikker": true
-    },
-    {
-     "id": "hunt-singer",
-     "par": [
-      [
-       "walter-hunt",
-       "isaac-singer"
-      ]
-     ],
-     "aar": 1854,
-     "til": 1854,
-     "ar": "1854",
-     "type": "avtale",
-     "tekst": {
-      "no": "Firmaet til Singer lette opp Hunt og fikk ham til å bygge den gamle symaskinen på nytt. Den skulle brukes mot patentet til Howe. Hvem i firmaet som snakket med Hunt, er ikke oppgitt.",
-      "da": "Singers firma opsøgte Hunt og fik ham til at bygge den gamle symaskine igen. Den skulle bruges mod Howes patent. Hvem i firmaet der talte med Hunt, er ikke oplyst.",
-      "sv": "Singers företag letade upp Hunt och fick honom att bygga den gamla symaskinen på nytt. Den skulle användas mot Howes patent. Vem i företaget som talade med Hunt anges inte.",
-      "en": "Singer's company sought out Hunt and had him rebuild his old sewing machine. It was to be used against Howe's patent. Who in the company spoke to Hunt is not stated.",
-      "de": "Singers Firma machte Hunt ausfindig und ließ ihn die alte Nähmaschine neu bauen. Sie sollte gegen Howes Patent eingesetzt werden. Wer in der Firma mit Hunt sprach, ist nicht angegeben."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "senest",
-     "usikker": true
-    },
-    {
-     "id": "blodgett-lerow",
-     "par": [
-      [
-       "sherburne-blodgett",
-       "john-lerow"
-      ]
-     ],
-     "aar": 1849,
-     "til": 1849,
-     "ar": "1849",
-     "type": "penger",
-     "tekst": {
-      "no": "Skredderen Blodgett fant opp en symaskin, og Lerow støttet ham med penger. 2. oktober 1849 fikk de to patent på den sammen.",
-      "da": "Skrædderen Blodgett opfandt en symaskine, og Lerow støttede ham med penge. 2. oktober 1849 fik de to patent på den sammen.",
-      "sv": "Skräddaren Blodgett uppfann en symaskin, och Lerow stödde honom med pengar. Den 2 oktober 1849 fick de två patent på den tillsammans.",
-      "en": "The tailor Blodgett invented a sewing machine, and Lerow backed him with money. On 2 October 1849 the two were granted a joint patent on it.",
-      "de": "Der Schneider Blodgett erfand eine Nähmaschine, und Lerow unterstützte ihn mit Geld. Am 2. Oktober 1849 erhielten die beiden gemeinsam ein Patent darauf."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "senest"
-    },
-    {
-     "id": "phelps-lerow",
-     "par": [
-      [
-       "orson-phelps",
-       "john-lerow"
-      ],
-      [
-       "orson-phelps",
-       "sherburne-blodgett"
-      ]
-     ],
-     "aar": 1849,
-     "til": 1850,
-     "ar": "1849–1850",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Phelps produserte symaskinen til Lerow og Blodgett i verkstedet sitt i Boston. Hvor mye de tre hadde med hverandre å gjøre, er ikke oppgitt.",
-      "da": "Phelps producerede Lerows og Blodgetts symaskine på sit værksted i Boston. Hvor meget de tre havde med hinanden at gøre, er ikke oplyst.",
-      "sv": "Phelps tillverkade Lerows och Blodgetts symaskin i sin verkstad i Boston. Hur mycket de tre hade med varandra att göra anges inte.",
-      "en": "Phelps manufactured the sewing machine of Lerow and Blodgett in his Boston workshop. How much the three dealt with each other is not stated.",
-      "de": "Phelps produzierte die Nähmaschine von Lerow und Blodgett in seiner Werkstatt in Boston. Wie viel die drei miteinander zu tun hatten, ist nicht angegeben."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "usikker": true
-    },
-    {
-     "id": "singer-zieber",
-     "par": [
-      [
-       "isaac-singer",
-       "george-zieber"
-      ]
-     ],
-     "aar": 1850,
-     "til": 1851,
-     "ar": "1850–1851",
-     "type": "penger",
-     "tekst": {
-      "no": "Bokhandleren Zieber betalte først for maskinen Singer hadde funnet opp til å skjære trykktyper av tre. Siden ga han 40 dollar til den første symaskinen. Singer fortalte at Zieber holdt lampen mens de prøvde den om natten.",
-      "da": "Boghandleren Zieber betalte først for den maskine, Singer havde opfundet til at skære tryktyper af træ. Siden gav han 40 dollar til den første symaskine. Singer fortalte, at Zieber holdt lampen, mens de prøvede den om natten.",
-      "sv": "Bokhandlaren Zieber betalade först för maskinen som Singer hade uppfunnit för att skära trycktyper av trä. Sedan gav han 40 dollar till den första symaskinen. Singer berättade att Zieber höll lampan medan de provade den på natten.",
-      "en": "The bookseller Zieber first paid for the machine Singer had invented for carving wooden printing type. He then gave 40 dollars towards the first sewing machine. Singer said that Zieber held the lamp while they tried it out at night.",
-      "de": "Der Buchhändler Zieber bezahlte zuerst die Maschine, die Singer zum Schnitzen hölzerner Drucktypen erfunden hatte. Dann gab er 40 Dollar für die erste Nähmaschine. Singer erzählte, dass Zieber die Lampe hielt, während sie sie nachts ausprobierten."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "senest"
-    },
-    {
-     "id": "singer-phelps",
-     "par": [
-      [
-       "isaac-singer",
-       "orson-phelps"
-      ],
-      [
-       "george-zieber",
-       "orson-phelps"
-      ]
-     ],
-     "aar": 1850,
-     "til": 1850,
-     "ar": "1850",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Singer og Zieber leide plass i verkstedet til Phelps i Boston. Der foreslo Singer endringer på symaskinen Phelps laget. De tre skulle dele likt, og den nye var ferdig på elleve dager. Singer kjøpte ut Phelps sent i desember 1850. Det er også oppgitt til 1851.",
-      "da": "Singer og Zieber lejede plads på Phelps' værksted i Boston. Der foreslog Singer ændringer på den symaskine, Phelps lavede. De tre skulle dele lige, og den nye var færdig på elleve dage. Singer købte Phelps ud sidst i december 1850. Det er også oplyst til 1851.",
-      "sv": "Singer och Zieber hyrde plats i Phelps verkstad i Boston. Där föreslog Singer ändringar på symaskinen som Phelps tillverkade. De tre skulle dela lika, och den nya var klar på elva dagar. Singer köpte ut Phelps i slutet av december 1850. Det anges också till 1851.",
-      "en": "Singer and Zieber rented space in Phelps's workshop in Boston. There Singer suggested changes to the sewing machine Phelps was making. The three were to share equally, and the new one was finished in eleven days. Singer bought Phelps out in late December 1850. It is also given as 1851.",
-      "de": "Singer und Zieber mieteten Platz in Phelps' Werkstatt in Boston. Dort schlug Singer Änderungen an der Nähmaschine vor, die Phelps herstellte. Die drei wollten zu gleichen Teilen teilen, und die neue war in elf Tagen fertig. Ende Dezember 1850 kaufte Singer Phelps' Anteil. Auch 1851 wird genannt."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "slutt": true
-    },
-    {
-     "id": "singer-clark",
-     "par": [
-      [
-       "isaac-singer",
-       "edward-clark"
-      ]
-     ],
-     "aar": 1851,
-     "til": 1863,
-     "ar": "1851–1863",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Advokaten Clark hjalp Singer mot Howe og ble medeier. Det var Clark som foreslo at folk skulle få betale symaskinen på avbetaling. Samarbeidet varte til 1863, da firmaet ble et aksjeselskap og Singer trakk seg tilbake.",
-      "da": "Advokaten Clark hjalp Singer mod Howe og blev medejer. Det var Clark, der foreslog, at folk skulle kunne betale symaskinen på afbetaling. Samarbejdet varede til 1863, da firmaet blev et aktieselskab, og Singer trak sig tilbage.",
-      "sv": "Advokaten Clark hjälpte Singer mot Howe och blev delägare. Det var Clark som föreslog att folk skulle få betala symaskinen på avbetalning. Samarbetet varade till 1863, då företaget blev aktiebolag och Singer drog sig tillbaka.",
-      "en": "The lawyer Clark helped Singer against Howe and became a partner. It was Clark who suggested letting people pay for the sewing machine by instalments. The partnership lasted until 1863, when the firm became a corporation and Singer withdrew.",
-      "de": "Der Anwalt Clark half Singer gegen Howe und wurde Teilhaber. Clark schlug vor, Nähmaschinen auf Raten zu verkaufen. Die Partnerschaft dauerte bis 1863, als die Firma zur Aktiengesellschaft wurde und Singer sich zurückzog."
-     },
-     "kilder": [
-      "cooper-invention",
-      "wikipedia-singer"
-     ],
-     "slutt": true
-    },
-    {
-     "id": "grover-baker",
-     "par": [
-      [
-       "william-grover",
-       "william-baker"
-      ]
-     ],
-     "aar": 1851,
-     "til": 1852,
-     "ar": "1851–1852",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Grover og Baker var begge skreddere i Boston. De ble partnere og fikk patent sammen 11. februar 1851, på en symaskin med dobbelt kjedesting. I 1852 fikk de et patent til sammen.",
-      "da": "Grover og Baker var begge skræddere i Boston. De blev partnere og fik patent sammen 11. februar 1851 på en symaskine med dobbelt kædesting. I 1852 fik de endnu et patent sammen.",
-      "sv": "Grover och Baker var båda skräddare i Boston. De blev kompanjoner och fick patent tillsammans den 11 februari 1851, på en symaskin med dubbel kedjesöm. 1852 fick de ännu ett patent tillsammans.",
-      "en": "Grover and Baker were both tailors in Boston. They became partners and received a joint patent on 11 February 1851, for a sewing machine with a double chain stitch. In 1852 they received another patent together.",
-      "de": "Grover und Baker waren beide Schneider in Boston. Sie wurden Partner und erhielten am 11. Februar 1851 gemeinsam ein Patent auf eine Nähmaschine mit Doppelkettenstich. 1852 erhielten sie ein weiteres gemeinsames Patent."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "senest"
-    },
-    {
-     "id": "potter-grover-baker",
-     "par": [
-      [
-       "orlando-potter",
-       "william-grover"
-      ],
-      [
-       "orlando-potter",
-       "william-baker"
-      ]
-     ],
-     "aar": 1856,
-     "til": 1856,
-     "ar": "1856",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Grover og Baker tok advokaten Potter inn i firmaet. Han betalte ikke med penger, men med arbeidet sitt som advokat, og ble president. Når han kom inn, er ikke oppgitt, men i 1856 ledet han firmaet.",
-      "da": "Grover og Baker optog advokaten Potter i firmaet. Han betalte ikke med penge, men med sit arbejde som advokat, og blev præsident. Hvornår han kom ind, er ikke oplyst, men i 1856 ledede han firmaet.",
-      "sv": "Grover och Baker tog in advokaten Potter i företaget. Han betalade inte med pengar utan med sitt arbete som advokat, och blev direktör. När han kom in anges inte, men 1856 ledde han företaget.",
-      "en": "Grover and Baker took the lawyer Potter into the firm. He contributed his work as a lawyer instead of money, and became president. When he joined is not stated, but by 1856 he was running the firm.",
-      "de": "Grover und Baker nahmen den Anwalt Potter in die Firma auf. Er brachte statt Geld seine Arbeit als Anwalt ein und wurde Präsident. Wann er eintrat, ist nicht angegeben, aber 1856 leitete er die Firma."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "senest"
-    },
-    {
-     "id": "potter-howe",
-     "par": [
-      [
-       "orlando-potter",
-       "elias-howe"
-      ]
-     ],
-     "aar": 1856,
-     "til": 1856,
-     "ar": "1856",
-     "type": "avtale",
-     "tekst": {
-      "no": "Potter foreslo at de som eide de viktigste patentene, skulle dele dem i stedet for å saksøke hverandre. Han prøvde å overtale Howe, som var imot, men til slutt ble med på visse vilkår. Om de møttes ansikt til ansikt, er ikke oppgitt.",
-      "da": "Potter foreslog, at de, der ejede de vigtigste patenter, skulle dele dem i stedet for at sagsøge hinanden. Han forsøgte at overtale Howe, som var imod, men til sidst gik med på visse vilkår. Om de mødtes ansigt til ansigt, er ikke oplyst.",
-      "sv": "Potter föreslog att de som ägde de viktigaste patenten skulle dela dem i stället för att stämma varandra. Han försökte övertala Howe, som var emot men till slut gick med på vissa villkor. Om de träffades ansikte mot ansikte anges inte.",
-      "en": "Potter proposed that the owners of the main patents should share them instead of suing each other. He tried to persuade Howe, who was against it but finally agreed on certain terms. Whether they met face to face is not stated.",
-      "de": "Potter schlug vor, dass die Inhaber der wichtigsten Patente sie teilen, statt einander zu verklagen. Er versuchte Howe zu überzeugen, der dagegen war, aber schließlich unter Bedingungen zustimmte. Ob sie sich persönlich trafen, ist nicht angegeben."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "usikker": true
-    }
-   ],
-   "smal": {
-    "ari-davis": [
-     13,
-     6
-    ],
-    "william-thomas": [
-     44,
-     3
-    ],
-    "amasa-howe": [
-     80,
-     6
-    ],
-    "george-fisher": [
-     13,
-     21
-    ],
-    "elias-howe": [
-     42,
-     24
-    ],
-    "isaac-singer": [
-     66,
-     35
-    ],
-    "edward-clark": [
-     87,
-     22
-    ],
-    "george-bliss": [
-     13,
-     37
-    ],
-    "walter-hunt": [
-     41,
-     43
-    ],
-    "george-zieber": [
-     87,
-     45
-    ],
-    "orson-phelps": [
-     66,
-     57
-    ],
-    "john-lerow": [
-     87,
-     69
-    ],
-    "sherburne-blodgett": [
-     62,
-     77
-    ],
-    "orlando-potter": [
-     15,
-     57
-    ],
-    "william-grover": [
-     13,
-     75
-    ],
-    "william-baker": [
-     37,
-     80
-    ]
-   },
-   "hoyde_smal": 800
-  },
-  {
-   "id": "wilson",
-   "tittel": {
-    "no": "Wilson og Wheeler",
-    "da": "Wilson og Wheeler",
-    "sv": "Wilson och Wheeler",
-    "en": "Wilson and Wheeler",
-    "de": "Wilson und Wheeler"
-   },
-   "hoyde": 270,
-   "plass": {
-    "edward-lee": [
-     18,
-     10
-    ],
-    "a-p-kline": [
-     18,
-     62
-    ],
-    "allen-wilson": [
-     50,
-     36
-    ],
-    "nathaniel-wheeler": [
-     82,
-     36
-    ]
-   },
-   "avsnitt": [
-    {
-     "id": "wilson-lee-kline",
-     "par": [
-      [
-       "allen-wilson",
-       "edward-lee"
-      ],
-      [
-       "allen-wilson",
-       "a-p-kline"
-      ],
-      [
-       "edward-lee",
-       "a-p-kline"
-      ]
-     ],
-     "aar": 1850,
-     "til": 1851,
-     "ar": "1850–1851",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Wilson hadde ikke råd til en rettssak om patentet og ga fra seg halvparten til Kline og Lee. I november 1850 solgte han resten til dem for 2000 dollar, men pengene kom aldri. Tidlig i 1851 brøt han med dem.",
-      "da": "Wilson havde ikke råd til en retssag om patentet og afgav halvdelen til Kline og Lee. I november 1850 solgte han resten til dem for 2000 dollar, men pengene kom aldrig. Tidligt i 1851 brød han med dem.",
-      "sv": "Wilson hade inte råd med en rättegång om patentet och lämnade ifrån sig hälften till Kline och Lee. I november 1850 sålde han resten till dem för 2 000 dollar, men pengarna kom aldrig. Tidigt 1851 bröt han med dem.",
-      "en": "Wilson could not afford a lawsuit over the patent and gave up half of it to Kline and Lee. In November 1850 he sold them the rest for 2,000 dollars, but the money never came. Early in 1851 he broke with them.",
-      "de": "Wilson konnte sich keinen Prozess um das Patent leisten und überließ Kline und Lee die Hälfte. Im November 1850 verkaufte er ihnen den Rest für 2.000 Dollar, doch das Geld kam nie. Anfang 1851 trennte er sich von ihnen."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "slutt": true
-    },
-    {
-     "id": "wilson-wheeler",
-     "par": [
-      [
-       "allen-wilson",
-       "nathaniel-wheeler"
-      ]
-     ],
-     "aar": 1851,
-     "til": 1853,
-     "ar": "1851–1853",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Wheeler så symaskinen til Wilson på en forretningsreise til New York. Han bestilte 500 og fikk Wilson med seg til Watertown i USA for å lede arbeidet. Sammen med to andre startet de Wheeler, Wilson & Co. Wilson trakk seg tilbake i 1853 på grunn av helsen, men fikk fortsatt lønn.",
-      "da": "Wheeler så Wilsons symaskine på en forretningsrejse til New York. Han bestilte 500 og fik Wilson med til Watertown i USA for at lede arbejdet. Sammen med to andre startede de Wheeler, Wilson & Co. Wilson trak sig tilbage i 1853 på grund af helbredet, men fik fortsat løn.",
-      "sv": "Wheeler såg Wilsons symaskin på en affärsresa till New York. Han beställde 500 och fick med sig Wilson till Watertown i USA för att leda arbetet. Tillsammans med två andra startade de Wheeler, Wilson & Co. Wilson drog sig tillbaka 1853 på grund av hälsan men fick fortsatt lön.",
-      "en": "Wheeler saw Wilson's sewing machine on a business trip to New York. He ordered 500 and took Wilson with him to Watertown, USA, to supervise the work. With two others they started Wheeler, Wilson & Co. Wilson retired in 1853 because of his health but continued to receive a salary.",
-      "de": "Wheeler sah Wilsons Nähmaschine auf einer Geschäftsreise nach New York. Er bestellte 500 Stück und nahm Wilson mit nach Watertown in den USA, um die Arbeit zu leiten. Mit zwei weiteren gründeten sie Wheeler, Wilson & Co. Wilson zog sich 1853 aus gesundheitlichen Gründen zurück, bekam aber weiter Gehalt."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "ca"
-    }
-   ]
-  },
-  {
-   "id": "willcox",
-   "tittel": {
-    "no": "Gibbs og Willcox",
-    "da": "Gibbs og Willcox",
-    "sv": "Gibbs och Willcox",
-    "en": "Gibbs and Willcox",
-    "de": "Gibbs und Willcox"
-   },
-   "hoyde": 230,
-   "plass": {
-    "james-gibbs": [
-     22,
-     34
-    ],
-    "james-willcox": [
-     78,
-     8
-    ],
-    "charles-willcox": [
-     78,
-     58
-    ]
-   },
-   "avsnitt": [
-    {
-     "id": "gibbs-james-willcox",
-     "par": [
-      [
-       "james-gibbs",
-       "james-willcox"
-      ]
-     ],
-     "aar": 1856,
-     "til": 1857,
-     "ar": "1856–1857",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Gibbs reiste til Philadelphia i USA og viste oppfinnelsen sin til modellbyggeren James Willcox. Willcox likte den og ordnet det slik at Gibbs fikk arbeide i et lite rom bak verkstedet.",
-      "da": "Gibbs rejste til Philadelphia i USA og viste sin opfindelse til modelbyggeren James Willcox. Willcox kunne lide den og sørgede for, at Gibbs fik lov at arbejde i et lille rum bag værkstedet.",
-      "sv": "Gibbs reste till Philadelphia i USA och visade sin uppfinning för modellbyggaren James Willcox. Willcox tyckte om den och ordnade så att Gibbs fick arbeta i ett litet rum bakom verkstaden.",
-      "en": "Gibbs travelled to Philadelphia, USA, and showed his invention to the model builder James Willcox. Willcox was impressed and arranged for Gibbs to work in a small room behind his shop.",
-      "de": "Gibbs reiste nach Philadelphia in den USA und zeigte seine Erfindung dem Modellbauer James Willcox. Willcox war beeindruckt und sorgte dafür, dass Gibbs in einem kleinen Raum hinter der Werkstatt arbeiten konnte."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "ca"
-    },
-    {
-     "id": "gibbs-charles-willcox",
-     "par": [
-      [
-       "james-gibbs",
-       "charles-willcox"
-      ]
-     ],
-     "aar": 1856,
-     "til": 1865,
-     "ar": "1856–1865",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Gibbs arbeidet sammen med Charles, sønnen til James Willcox. I 1857 begynte de å produsere symaskiner. Under den amerikanske borgerkrigen var Gibbs hjemme i Virginia, og da han kom tilbake, hadde Willcox tatt vare på hans del av firmaet.",
-      "da": "Gibbs arbejdede sammen med Charles, James Willcox' søn. I 1857 begyndte de at producere symaskiner. Under den amerikanske borgerkrig var Gibbs hjemme i Virginia, og da han kom tilbage, havde Willcox passet på hans del af firmaet.",
-      "sv": "Gibbs arbetade tillsammans med Charles, son till James Willcox. 1857 började de tillverka symaskiner. Under amerikanska inbördeskriget var Gibbs hemma i Virginia, och när han kom tillbaka hade Willcox tagit hand om hans del av företaget.",
-      "en": "Gibbs worked with Charles, James Willcox's son. In 1857 they began making sewing machines. During the American Civil War Gibbs was at home in Virginia, and when he returned Willcox had looked after his share of the business.",
-      "de": "Gibbs arbeitete mit Charles zusammen, dem Sohn von James Willcox. 1857 begannen sie, Nähmaschinen zu produzieren. Während des Amerikanischen Bürgerkriegs war Gibbs zu Hause in Virginia, und als er zurückkam, hatte Willcox seinen Anteil an der Firma bewahrt."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "ca"
-    },
-    {
-     "id": "willcox-far-sonn",
-     "par": [
-      [
-       "james-willcox",
-       "charles-willcox"
-      ]
-     ],
-     "aar": 1856,
-     "til": 1857,
-     "ar": "1856–1857",
-     "type": "familie",
-     "tekst": {
-      "no": "Charles var sønnen til James og arbeidet i rommet bak farens verksted.",
-      "da": "Charles var søn af James og arbejdede i rummet bag faderens værksted.",
-      "sv": "Charles var son till James och arbetade i rummet bakom faderns verkstad.",
-      "en": "Charles was James's son and worked in the room behind his father's shop.",
-      "de": "Charles war der Sohn von James und arbeitete im Raum hinter der Werkstatt des Vaters."
-     },
-     "kilder": [
-      "cooper-invention"
-     ],
-     "form": "senest"
-    }
-   ]
-  },
-  {
-   "id": "bielefeld",
-   "tittel": {
-    "no": "Bielefeld",
-    "da": "Bielefeld",
-    "sv": "Bielefeld",
-    "en": "Bielefeld",
-    "de": "Bielefeld"
-   },
-   "hoyde": 350,
-   "plass": {
-    "heinrich-koch": [
-     58,
-     6
-    ],
-    "carl-baer": [
-     20,
-     6
-    ],
-    "rudolf-rempel": [
-     20,
-     48
-    ],
-    "nikolaus-duerkopp": [
-     48,
-     44
-    ],
-    "carl-schmidt": [
-     82,
-     40
-    ],
-    "hugo-hengstenberg": [
-     82,
-     76
-    ]
-   },
-   "avsnitt": [
-    {
-     "id": "baer-koch",
-     "par": [
-      [
-       "carl-baer",
-       "heinrich-koch"
-      ]
-     ],
-     "aar": 1860,
-     "til": 1865,
-     "ar": "1860–1865",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Baer og Koch startet den første symaskinfabrikken i Bielefeld i Tyskland sammen. Tidlig i 1865 gikk Baer ut av firmaet.",
-      "da": "Baer og Koch startede den første symaskinefabrik i Bielefeld i Tyskland sammen. Tidligt i 1865 trådte Baer ud af firmaet.",
-      "sv": "Baer och Koch startade den första symaskinsfabriken i Bielefeld i Tyskland tillsammans. Tidigt 1865 lämnade Baer företaget.",
-      "en": "Baer and Koch started the first sewing machine factory in Bielefeld, Germany, together. Early in 1865 Baer left the firm.",
-      "de": "Baer und Koch gründeten gemeinsam die erste Nähmaschinenfabrik in Bielefeld in Deutschland. Anfang 1865 schied Baer aus."
-     },
-     "kilder": [
-      "wikipedia-phoenix"
-     ],
-     "slutt": true,
-     "form": "ca"
-    },
-    {
-     "id": "baer-rempel",
-     "par": [
-      [
-       "carl-baer",
-       "rudolf-rempel"
-      ]
-     ],
-     "aar": 1865,
-     "til": 1868,
-     "ar": "1865–1868",
-     "type": "arbeid",
-     "tekst": {
-      "no": "27. juni 1865 startet Baer et nytt firma med Rudolf Rempel. Rempel døde allerede i 1868. Symaskinene derfra ble senere kjent som Phoenix.",
-      "da": "27. juni 1865 startede Baer et nyt firma med Rudolf Rempel. Rempel døde allerede i 1868. Symaskinerne derfra blev senere kendt som Phoenix.",
-      "sv": "Den 27 juni 1865 startade Baer ett nytt företag med Rudolf Rempel. Rempel dog redan 1868. Symaskinerna därifrån blev senare kända som Phoenix.",
-      "en": "On 27 June 1865 Baer started a new firm with Rudolf Rempel. Rempel died as early as 1868. Its sewing machines later became known as Phoenix.",
-      "de": "Am 27. Juni 1865 gründete Baer mit Rudolf Rempel eine neue Firma. Rempel starb schon 1868. Die Nähmaschinen von dort wurden später als Phoenix bekannt."
-     },
-     "kilder": [
-      "wikipedia-phoenix"
-     ],
-     "slutt": true
-    },
-    {
-     "id": "koch-duerkopp-schmidt",
-     "par": [
-      [
-       "heinrich-koch",
-       "nikolaus-duerkopp"
-      ],
-      [
-       "heinrich-koch",
-       "carl-schmidt"
-      ]
-     ],
-     "aar": 1865,
-     "til": 1867,
-     "ar": "1865–1867",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Dürkopp var mekaniker og Schmidt mester hos Koch før de startet for seg selv.",
-      "da": "Dürkopp var mekaniker og Schmidt mester hos Koch, før de startede for sig selv.",
-      "sv": "Dürkopp var mekaniker och Schmidt verkmästare hos Koch innan de startade eget.",
-      "en": "Dürkopp was a mechanic and Schmidt a foreman at Koch's before they set up on their own.",
-      "de": "Dürkopp war Mechaniker und Schmidt Meister bei Koch, bevor sie sich selbstständig machten."
-     },
-     "kilder": [
-      "wikipedia-duerkopp-adler"
-     ],
-     "slutt": true,
-     "form": "ca"
-    },
-    {
-     "id": "duerkopp-schmidt",
-     "par": [
-      [
-       "nikolaus-duerkopp",
-       "carl-schmidt"
-      ]
-     ],
-     "aar": 1867,
-     "til": 1876,
-     "ar": "1867–1876",
-     "type": "arbeid",
-     "tekst": {
-      "no": "De to kjente hverandre fra arbeidet hos Koch og startet Dürkopp & Schmidt 22. oktober 1867. Schmidt gikk ut i 1876 og startet firmaet som ble til Anker.",
-      "da": "De to kendte hinanden fra arbejdet hos Koch og startede Dürkopp & Schmidt 22. oktober 1867. Schmidt trådte ud i 1876 og startede firmaet, der blev til Anker.",
-      "sv": "De två kände varandra från arbetet hos Koch och startade Dürkopp & Schmidt den 22 oktober 1867. Schmidt lämnade 1876 och startade företaget som blev Anker.",
-      "en": "The two knew each other from working for Koch and started Dürkopp & Schmidt on 22 October 1867. Schmidt left in 1876 and started the firm that became Anker.",
-      "de": "Die beiden kannten sich von der Arbeit bei Koch und gründeten am 22. Oktober 1867 Dürkopp & Schmidt. Schmidt schied 1876 aus und gründete die Firma, aus der Anker wurde."
-     },
-     "kilder": [
-      "wikipedia-duerkopp-adler"
-     ],
-     "slutt": true
-    },
-    {
-     "id": "schmidt-hengstenberg",
-     "par": [
-      [
-       "carl-schmidt",
-       "hugo-hengstenberg"
-      ]
-     ],
-     "aar": 1878,
-     "til": 1883,
-     "ar": "1878–1883",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Hugo Hengstenberg ble medeier i firmaet til Schmidt i juli 1878. Schmidt gikk ut i 1883, etter en tapt rettssak.",
-      "da": "Hugo Hengstenberg blev medejer af Schmidts firma i juli 1878. Schmidt trådte ud i 1883 efter en tabt retssag.",
-      "sv": "Hugo Hengstenberg blev delägare i Schmidts företag i juli 1878. Schmidt lämnade 1883, efter en förlorad rättegång.",
-      "en": "Hugo Hengstenberg became a partner in Schmidt's firm in July 1878. Schmidt left in 1883 after losing a lawsuit.",
-      "de": "Hugo Hengstenberg wurde im Juli 1878 Teilhaber in Schmidts Firma. Schmidt schied 1883 nach einem verlorenen Prozess aus."
-     },
-     "kilder": [
-      "wikipedia-anker"
-     ],
-     "slutt": true
-    }
-   ]
-  },
-  {
-   "id": "pfaff",
-   "tittel": {
-    "no": "Familien Pfaff i Kaiserslautern",
-    "da": "Familien Pfaff i Kaiserslautern",
-    "sv": "Familjen Pfaff i Kaiserslautern",
-    "en": "The Pfaff family in Kaiserslautern",
-    "de": "Familie Pfaff in Kaiserslautern"
-   },
-   "hoyde": 300,
-   "plass": {
-    "georg-michael-pfaff": [
-     76,
-     6
-    ],
-    "georg-pfaff": [
-     24,
-     40
-    ],
-    "lina-pfaff": [
-     76,
-     40
-    ],
-    "karl-pfaff": [
-     76,
-     74
-    ]
-   },
-   "avsnitt": [
-    {
-     "id": "pfaff-far-lina",
-     "par": [
-      [
-       "georg-michael-pfaff",
-       "lina-pfaff"
-      ]
-     ],
-     "aar": 1854,
-     "til": 1893,
-     "ar": "1854–1893",
-     "type": "familie",
-     "tekst": {
-      "no": "Lina var datteren til Georg Michael Pfaff, som grunnla symaskinfabrikken.",
-      "da": "Lina var datter af Georg Michael Pfaff, som grundlagde symaskinefabrikken.",
-      "sv": "Lina var dotter till Georg Michael Pfaff, som grundade symaskinsfabriken.",
-      "en": "Lina was the daughter of Georg Michael Pfaff, who founded the sewing machine factory.",
-      "de": "Lina war die Tochter von Georg Michael Pfaff, dem Gründer der Nähmaschinenfabrik."
-     },
-     "kilder": [
-      "wikipedia-lina-pfaff"
-     ],
-     "slutt": true
-    },
-    {
-     "id": "pfaff-georg-lina",
-     "par": [
-      [
-       "georg-pfaff",
-       "lina-pfaff"
-      ]
-     ],
-     "aar": 1917,
-     "til": 1917,
-     "ar": "1917",
-     "type": "familie",
-     "tekst": {
-      "no": "Georg var broren til Lina og ledet fabrikken til han døde 21. april 1917. Da overtok hun.",
-      "da": "Georg var Linas bror og ledede fabrikken, til han døde 21. april 1917. Så overtog hun.",
-      "sv": "Georg var Linas bror och ledde fabriken tills han dog den 21 april 1917. Då tog hon över.",
-      "en": "Georg was Lina's brother and ran the factory until he died on 21 April 1917. She then took over.",
-      "de": "Georg war Linas Bruder und leitete die Fabrik bis zu seinem Tod am 21. April 1917. Dann übernahm sie."
-     },
-     "kilder": [
-      "wikipedia-lina-pfaff"
-     ],
-     "slutt": true,
-     "form": "senest"
-    },
-    {
-     "id": "pfaff-lina-karl",
-     "par": [
-      [
-       "lina-pfaff",
-       "karl-pfaff"
-      ]
-     ],
-     "aar": 1926,
-     "til": 1929,
-     "ar": "1926–1929",
-     "type": "familie",
-     "tekst": {
-      "no": "Karl var nevøen til Lina. Hun adopterte ham 1. mai 1926, og han ble direktør før hun døde i 1929.",
-      "da": "Karl var Linas nevø. Hun adopterede ham 1. maj 1926, og han blev direktør, før hun døde i 1929.",
-      "sv": "Karl var Linas brorson. Hon adopterade honom den 1 maj 1926, och han blev direktör innan hon dog 1929.",
-      "en": "Karl was Lina's nephew. She adopted him on 1 May 1926, and he became director before she died in 1929.",
-      "de": "Karl war Linas Neffe. Sie adoptierte ihn am 1. Mai 1926, und er wurde Direktor, bevor sie 1929 starb."
-     },
-     "kilder": [
-      "wikipedia-lina-pfaff"
-     ],
-     "slutt": true,
-     "form": "senest"
-    }
-   ]
-  },
-  {
-   "id": "steckborn",
-   "tittel": {
-    "no": "Familien Gegauf i Steckborn",
-    "da": "Familien Gegauf i Steckborn",
-    "sv": "Familjen Gegauf i Steckborn",
-    "en": "The Gegauf family in Steckborn",
-    "de": "Familie Gegauf in Steckborn"
-   },
-   "hoyde": 350,
-   "plass": {
-    "karl-friedrich-gegauf": [
-     28,
-     6
-    ],
-    "georg-gegauf": [
-     76,
-     6
-    ],
-    "fritz-gegauf": [
-     28,
-     42
-    ],
-    "gustav-gegauf": [
-     76,
-     42
-    ],
-    "wilhelm-bruetsch": [
-     16,
-     78
-    ],
-    "odette-ueltschi": [
-     56,
-     78
-    ]
-   },
-   "avsnitt": [
-    {
-     "id": "gegauf-brodre",
-     "par": [
-      [
-       "karl-friedrich-gegauf",
-       "georg-gegauf"
-      ]
-     ],
-     "aar": 1890,
-     "til": 1890,
-     "ar": "1890",
-     "type": "familie",
-     "tekst": {
-      "no": "Brødrene drev verkstedet «Gebrüder Gegauf» sammen, og i 1890 flyttet det til Steckborn i Sveits. Når Georg sluttet, er ikke oppgitt.",
-      "da": "Brødrene drev værkstedet »Gebrüder Gegauf« sammen, og i 1890 flyttede det til Steckborn i Schweiz. Hvornår Georg holdt op, er ikke oplyst.",
-      "sv": "Bröderna drev verkstaden ”Gebrüder Gegauf” tillsammans, och 1890 flyttade den till Steckborn i Schweiz. När Georg slutade anges inte.",
-      "en": "The brothers ran the workshop “Gebrüder Gegauf” together, and in 1890 it moved to Steckborn, Switzerland. When Georg left is not stated.",
-      "de": "Die Brüder führten gemeinsam die Werkstatt „Gebrüder Gegauf“, die 1890 nach Steckborn in der Schweiz zog. Wann Georg ausschied, ist nicht angegeben."
-     },
-     "kilder": [
-      "wikipedia-bernina-de"
-     ],
-     "form": "senest"
-    },
-    {
-     "id": "gegauf-far-fritz",
-     "par": [
-      [
-       "karl-friedrich-gegauf",
-       "fritz-gegauf"
-      ]
-     ],
-     "aar": 1893,
-     "til": 1926,
-     "ar": "1893–1926",
-     "type": "familie",
-     "tekst": {
-      "no": "Fritz var sønnen til Karl Friedrich og gikk i mekanikerlære hos ham fra 1910 til 1914.",
-      "da": "Fritz var søn af Karl Friedrich og var i mekanikerlære hos ham fra 1910 til 1914.",
-      "sv": "Fritz var son till Karl Friedrich och gick i mekanikerlära hos honom från 1910 till 1914.",
-      "en": "Fritz was Karl Friedrich's son and served a mechanic's apprenticeship with him from 1910 to 1914.",
-      "de": "Fritz war der Sohn von Karl Friedrich und machte bei ihm von 1910 bis 1914 eine Mechanikerlehre."
-     },
-     "kilder": [
-      "hls-gegauf",
-      "wikipedia-bernina-de"
-     ],
-     "slutt": true
-    },
-    {
-     "id": "gegauf-fritz-gustav",
-     "par": [
-      [
-       "fritz-gegauf",
-       "gustav-gegauf"
-      ]
-     ],
-     "aar": 1926,
-     "til": 1926,
-     "ar": "1926",
-     "type": "familie",
-     "tekst": {
-      "no": "Brødrene Fritz og Gustav overtok firmaet sammen etter faren i 1926.",
-      "da": "Brødrene Fritz og Gustav overtog firmaet sammen efter faderen i 1926.",
-      "sv": "Bröderna Fritz och Gustav tog över företaget tillsammans efter fadern 1926.",
-      "en": "The brothers Fritz and Gustav took over the firm together after their father in 1926.",
-      "de": "Die Brüder Fritz und Gustav übernahmen 1926 gemeinsam die Firma des Vaters."
-     },
-     "kilder": [
-      "hls-gegauf",
-      "wikipedia-bernina-de"
-     ],
-     "form": "senest"
-    },
-    {
-     "id": "gegauf-bruetsch",
-     "par": [
-      [
-       "fritz-gegauf",
-       "wilhelm-bruetsch"
-      ]
-     ],
-     "aar": 1932,
-     "til": 1932,
-     "ar": "1932",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Sammen med Wilhelm Brütsch utviklet Fritz Gegauf den første Bernina til vanlige hjem.",
-      "da": "Sammen med Wilhelm Brütsch udviklede Fritz Gegauf den første Bernina til almindelige hjem.",
-      "sv": "Tillsammans med Wilhelm Brütsch utvecklade Fritz Gegauf den första Bernina för vanliga hem.",
-      "en": "Together with Wilhelm Brütsch, Fritz Gegauf developed the first Bernina for ordinary homes.",
-      "de": "Zusammen mit Wilhelm Brütsch entwickelte Fritz Gegauf die erste Bernina für den Haushalt."
-     },
-     "kilder": [
-      "hls-gegauf",
-      "hls-bernina"
-     ],
-     "form": "senest"
-    },
-    {
-     "id": "gegauf-odette",
-     "par": [
-      [
-       "fritz-gegauf",
-       "odette-ueltschi"
-      ]
-     ],
-     "aar": 1959,
-     "til": 1980,
-     "ar": "1959–1980",
-     "type": "familie",
-     "tekst": {
-      "no": "Odette var datteren til Fritz. Han lærte henne opp i ledelsen fra 1959, og i 1965 overtok hun.",
-      "da": "Odette var datter af Fritz. Han oplærte hende i ledelsen fra 1959, og i 1965 overtog hun.",
-      "sv": "Odette var dotter till Fritz. Han lärde upp henne i ledningen från 1959, och 1965 tog hon över.",
-      "en": "Odette was Fritz's daughter. He introduced her to the management from 1959, and in 1965 she took over.",
-      "de": "Odette war die Tochter von Fritz. Er führte sie ab 1959 in die Firmenleitung ein, und 1965 übernahm sie."
-     },
-     "kilder": [
-      "wikipedia-bernina-de",
-      "hls-gegauf"
-     ],
-     "slutt": true,
-     "form": "senest"
-    }
-   ]
-  },
-  {
-   "id": "casas",
-   "tittel": {
-    "no": "Casas og partnerne",
-    "da": "Casas og partnerne",
-    "sv": "Casas och kompanjonerna",
-    "en": "Casas and his partners",
-    "de": "Casas und seine Partner"
-   },
-   "hoyde": 190,
-   "plass": {
-    "joan-giro": [
-     18,
-     24
-    ],
-    "ramon-casas": [
-     50,
-     24
-    ],
-    "marc-birkigt": [
-     82,
-     24
-    ]
-   },
-   "avsnitt": [
-    {
-     "id": "casas-giro",
-     "par": [
-      [
-       "ramon-casas",
-       "joan-giro"
-      ]
-     ],
-     "aar": 1936,
-     "til": 1936,
-     "ar": "1936",
-     "type": "penger",
-     "tekst": {
-      "no": "Joan Giró og sønnene hans, fra familien bak firmaet OSSA, betalte for prototyper og patenter til symaskinen som ble Elna. De skulle ha halvparten av et framtidig overskudd. Avtalen kom etter patentsøknaden i oktober 1935.",
-      "da": "Joan Giró og hans sønner, fra familien bag firmaet OSSA, betalte for prototyper og patenter til symaskinen, der blev Elna. De skulle have halvdelen af et fremtidigt overskud. Aftalen kom efter patentansøgningen i oktober 1935.",
-      "sv": "Joan Giró och hans söner, från familjen bakom företaget OSSA, betalade för prototyper och patent till symaskinen som blev Elna. De skulle få hälften av en framtida vinst. Avtalet kom efter patentansökan i oktober 1935.",
-      "en": "Joan Giró and his sons, of the family behind the company OSSA, paid for prototypes and patents for the sewing machine that became the Elna. They were to have half of any future profit. The agreement came after the patent application of October 1935.",
-      "de": "Joan Giró und seine Söhne aus der Familie hinter der Firma OSSA bezahlten Prototypen und Patente für die Nähmaschine, aus der die Elna wurde. Dafür sollten sie die Hälfte künftiger Gewinne erhalten. Die Vereinbarung kam nach der Patentanmeldung vom Oktober 1935."
-     },
-     "kilder": [
-      "fulls-casas-2024"
-     ],
-     "form": "ca"
-    },
-    {
-     "id": "casas-birkigt",
-     "par": [
-      [
-       "ramon-casas",
-       "marc-birkigt"
-      ]
-     ],
-     "aar": 1936,
-     "til": 1936,
-     "ar": "1936",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Marc Birkigt, som var med på å starte bilfirmaet Hispano-Suiza, var blant dem Casas fikk med seg som partnere. Hvordan de fikk kontakt, er ikke oppgitt.",
-      "da": "Marc Birkigt, som var med til at starte bilfirmaet Hispano-Suiza, var blandt dem, Casas fik med som partnere. Hvordan de fik kontakt, er ikke oplyst.",
-      "sv": "Marc Birkigt, som var med och startade bilföretaget Hispano-Suiza, var en av dem som Casas fick med sig som kompanjoner. Hur de fick kontakt anges inte.",
-      "en": "Marc Birkigt, who helped found the car maker Hispano-Suiza, was among the partners Casas won over. How they came into contact is not stated.",
-      "de": "Marc Birkigt, Mitgründer der Autofirma Hispano-Suiza, gehörte zu den Partnern, die Casas gewann. Wie der Kontakt zustande kam, ist nicht angegeben."
-     },
-     "kilder": [
-      "fulls-casas-2024"
-     ],
-     "form": "ca",
-     "usikker": true
-    }
-   ]
-  },
-  {
-   "id": "pavia",
-   "tittel": {
-    "no": "Necchi i Pavia",
-    "da": "Necchi i Pavia",
-    "sv": "Necchi i Pavia",
-    "en": "Necchi in Pavia",
-    "de": "Necchi in Pavia"
-   },
-   "hoyde": 270,
-   "plass": {
-    "emilio-cerri": [
-     18,
-     10
-    ],
-    "vittorio-necchi": [
-     50,
-     10
-    ],
-    "arnaldo-vigorelli": [
-     82,
-     10
-    ],
-    "gino-martinoli": [
-     50,
-     60
-    ],
-    "marcello-nizzoli": [
-     82,
-     60
-    ]
-   },
-   "avsnitt": [
-    {
-     "id": "necchi-cerri",
-     "par": [
-      [
-       "vittorio-necchi",
-       "emilio-cerri"
-      ]
-     ],
-     "aar": 1925,
-     "til": 1947,
-     "ar": "1925–1947",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Cerri var teknisk direktør under Vittorio Necchi og konstruerte symaskinen med zigzagsøm. Han døde før 1948. Nøyaktig år er ikke oppgitt.",
-      "da": "Cerri var teknisk direktør under Vittorio Necchi og konstruerede symaskinen med zigzagsøm. Han døde før 1948. Det nøjagtige år er ikke oplyst.",
-      "sv": "Cerri var teknisk direktör under Vittorio Necchi och konstruerade symaskinen med sicksacksöm. Han dog före 1948. Exakt år anges inte.",
-      "en": "Cerri was technical director under Vittorio Necchi and designed the zigzag sewing machine. He died before 1948. The exact year is not given.",
-      "de": "Cerri war technischer Direktor unter Vittorio Necchi und konstruierte die Nähmaschine mit Zickzackstich. Er starb vor 1948. Das genaue Jahr ist nicht angegeben."
-     },
-     "kilder": [
-      "treccani-necchi"
-     ],
-     "form": "ca"
-    },
-    {
-     "id": "necchi-martinoli",
-     "par": [
-      [
-       "vittorio-necchi",
-       "gino-martinoli"
-      ]
-     ],
-     "aar": 1948,
-     "til": 1948,
-     "ar": "1948",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Etter at Cerri var død, ble Gino Martinoli ansatt i forståelse med eieren. Han kom fra Olivetti og la om produksjonen.",
-      "da": "Efter Cerris død blev Gino Martinoli ansat efter aftale med ejeren. Han kom fra Olivetti og lagde produktionen om.",
-      "sv": "Efter Cerris död anställdes Gino Martinoli i samförstånd med ägaren. Han kom från Olivetti och lade om produktionen.",
-      "en": "After Cerri's death Gino Martinoli was hired in agreement with the owner. He came from Olivetti and reorganised production.",
-      "de": "Nach Cerris Tod wurde Gino Martinoli im Einvernehmen mit dem Eigentümer eingestellt. Er kam von Olivetti und stellte die Produktion um."
-     },
-     "kilder": [
-      "treccani-necchi"
-     ],
-     "form": "fra"
-    },
-    {
-     "id": "martinoli-nizzoli",
-     "par": [
-      [
-       "gino-martinoli",
-       "marcello-nizzoli"
-      ]
-     ],
-     "aar": 1948,
-     "til": 1954,
-     "ar": "1948–1954",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Martinoli kjente formgiveren Nizzoli fra Olivetti i Ivrea i Italia. Nizzoli ga siden Necchi-symaskinene form, og Necchi fikk en designpris i 1954. Om Nizzoli hadde direkte kontakt med Vittorio Necchi, er ikke oppgitt.",
-      "da": "Martinoli kendte formgiveren Nizzoli fra Olivetti i Ivrea i Italien. Nizzoli formgav siden Necchis symaskiner, og Necchi fik en designpris i 1954. Om Nizzoli havde direkte kontakt med Vittorio Necchi, er ikke oplyst.",
-      "sv": "Martinoli kände formgivaren Nizzoli från Olivetti i Ivrea i Italien. Nizzoli formgav sedan Necchis symaskiner, och Necchi fick ett designpris 1954. Om Nizzoli hade direkt kontakt med Vittorio Necchi anges inte.",
-      "en": "Martinoli knew the designer Nizzoli from Olivetti in Ivrea, Italy. Nizzoli went on to style Necchi's sewing machines, and Necchi won a design award in 1954. Whether Nizzoli had direct contact with Vittorio Necchi is not stated.",
-      "de": "Martinoli kannte den Gestalter Nizzoli von Olivetti in Ivrea in Italien. Nizzoli gestaltete später die Nähmaschinen von Necchi, und Necchi erhielt 1954 einen Designpreis. Ob Nizzoli direkten Kontakt zu Vittorio Necchi hatte, ist nicht angegeben."
-     },
-     "kilder": [
-      "treccani-necchi"
-     ],
-     "form": "senest"
-    },
-    {
-     "id": "necchi-vigorelli",
-     "par": [
-      [
-       "vittorio-necchi",
-       "arnaldo-vigorelli"
-      ]
-     ],
-     "aar": 1933,
-     "til": 1933,
-     "ar": "1933",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Arnaldo Vigorelli hadde vært ingeniør hos Necchi før han startet sitt eget symaskinfirma i samme by i 1933. Om han og Vittorio Necchi hadde personlig kontakt, er ikke oppgitt.",
-      "da": "Arnaldo Vigorelli havde været ingeniør hos Necchi, før han startede sit eget symaskinefirma i samme by i 1933. Om han og Vittorio Necchi havde personlig kontakt, er ikke oplyst.",
-      "sv": "Arnaldo Vigorelli hade varit ingenjör hos Necchi innan han startade ett eget symaskinsföretag i samma stad 1933. Om han och Vittorio Necchi hade personlig kontakt anges inte.",
-      "en": "Arnaldo Vigorelli had been an engineer at Necchi before starting his own sewing machine firm in the same town in 1933. Whether he and Vittorio Necchi had personal contact is not stated.",
-      "de": "Arnaldo Vigorelli war Ingenieur bei Necchi, bevor er 1933 in derselben Stadt eine eigene Nähmaschinenfirma gründete. Ob er und Vittorio Necchi persönlichen Kontakt hatten, ist nicht angegeben."
-     },
-     "kilder": [
-      "fiddlebase-vigorelli"
-     ],
-     "form": "senest",
-     "usikker": true
-    }
-   ]
-  },
-  {
-   "id": "clydebank",
-   "tittel": {
-    "no": "Streiken i Clydebank",
-    "da": "Strejken i Clydebank",
-    "sv": "Strejken i Clydebank",
-    "en": "The strike in Clydebank",
-    "de": "Der Streik in Clydebank"
-   },
-   "hoyde": 270,
-   "plass": {
-    "jane-rae": [
-     50,
-     10
-    ],
-    "fanny-abbott": [
-     18,
-     36
-    ],
-    "arthur-macmanus": [
-     82,
-     10
-    ],
-    "tom-bell": [
-     82,
-     62
-    ]
-   },
-   "avsnitt": [
-    {
-     "id": "streikeledere",
-     "par": [
-      [
-       "jane-rae",
-       "fanny-abbott"
-      ],
-      [
-       "jane-rae",
-       "arthur-macmanus"
-      ],
-      [
-       "jane-rae",
-       "tom-bell"
-      ]
-     ],
-     "aar": 1911,
-     "til": 1911,
-     "ar": "1911",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Jane Rae, Fanny Abbott, Arthur MacManus og Tom Bell sto fram som ledere i streiken på Singers fabrikk i Clydebank i Skottland. Hvor godt de fire kjente hverandre, er ikke oppgitt.",
-      "da": "Jane Rae, Fanny Abbott, Arthur MacManus og Tom Bell trådte frem som ledere i strejken på Singers fabrik i Clydebank i Skotland. Hvor godt de fire kendte hinanden, er ikke oplyst.",
-      "sv": "Jane Rae, Fanny Abbott, Arthur MacManus och Tom Bell trädde fram som ledare i strejken på Singers fabrik i Clydebank i Skottland. Hur väl de fyra kände varandra anges inte.",
-      "en": "Jane Rae, Fanny Abbott, Arthur MacManus and Tom Bell came forward as leaders of the strike at Singer's factory in Clydebank, Scotland. How well the four knew each other is not stated.",
-      "de": "Jane Rae, Fanny Abbott, Arthur MacManus und Tom Bell traten beim Streik in der Singer-Fabrik in Clydebank in Schottland als Anführer hervor. Wie gut die vier einander kannten, ist nicht angegeben."
-     },
-     "kilder": [
-      "griffin-clydeside"
-     ]
-    },
-    {
-     "id": "bell-macmanus",
-     "par": [
-      [
-       "tom-bell",
-       "arthur-macmanus"
-      ]
-     ],
-     "aar": 1911,
-     "til": 1911,
-     "ar": "1911",
-     "type": "arbeid",
-     "tekst": {
-      "no": "Tom Bell var venn av Arthur MacManus og skrev ned det MacManus fortalte om arbeidet med nålene hos Singer. Når de ble kjent, er ikke oppgitt her.",
-      "da": "Tom Bell var ven med Arthur MacManus og skrev det ned, som MacManus fortalte om arbejdet med nålene hos Singer. Hvornår de lærte hinanden at kende, er ikke oplyst her.",
-      "sv": "Tom Bell var vän till Arthur MacManus och skrev ner det MacManus berättade om arbetet med nålarna hos Singer. När de lärde känna varandra anges inte här.",
-      "en": "Tom Bell was a friend of Arthur MacManus and wrote down what MacManus told him about working on the needles at Singer. When they came to know each other is not stated here.",
-      "de": "Tom Bell war ein Freund von Arthur MacManus und schrieb auf, was MacManus über die Arbeit an den Nadeln bei Singer erzählte. Wann sie sich kennenlernten, ist hier nicht angegeben."
-     },
-     "kilder": [
-      "bell-pioneering-days-1941"
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

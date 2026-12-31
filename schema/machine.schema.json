@@ -2365,6 +2365,87 @@
                 "items": {
                   "type": "string"
                 }
+              },
+              "bilde": {
+                "type": "object",
+                "required": [
+                  "fil",
+                  "aapen",
+                  "alt",
+                  "tekst",
+                  "kilder"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "fil": {
+                    "type": "string"
+                  },
+                  "aapen": {
+                    "type": "boolean"
+                  },
+                  "alt": {
+                    "type": "object",
+                    "required": [
+                      "no",
+                      "da",
+                      "sv",
+                      "en",
+                      "de"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "no": {
+                        "type": "string"
+                      },
+                      "da": {
+                        "type": "string"
+                      },
+                      "sv": {
+                        "type": "string"
+                      },
+                      "en": {
+                        "type": "string"
+                      },
+                      "de": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "tekst": {
+                    "type": "object",
+                    "required": [
+                      "no",
+                      "da",
+                      "sv",
+                      "en",
+                      "de"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "no": {
+                        "type": "string"
+                      },
+                      "da": {
+                        "type": "string"
+                      },
+                      "sv": {
+                        "type": "string"
+                      },
+                      "en": {
+                        "type": "string"
+                      },
+                      "de": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "kilder": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
               }
             }
           }
@@ -2411,6 +2492,87 @@
                 "type": "array",
                 "items": {
                   "type": "string"
+                }
+              },
+              "bilde": {
+                "type": "object",
+                "required": [
+                  "fil",
+                  "aapen",
+                  "alt",
+                  "tekst",
+                  "kilder"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "fil": {
+                    "type": "string"
+                  },
+                  "aapen": {
+                    "type": "boolean"
+                  },
+                  "alt": {
+                    "type": "object",
+                    "required": [
+                      "no",
+                      "da",
+                      "sv",
+                      "en",
+                      "de"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "no": {
+                        "type": "string"
+                      },
+                      "da": {
+                        "type": "string"
+                      },
+                      "sv": {
+                        "type": "string"
+                      },
+                      "en": {
+                        "type": "string"
+                      },
+                      "de": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "tekst": {
+                    "type": "object",
+                    "required": [
+                      "no",
+                      "da",
+                      "sv",
+                      "en",
+                      "de"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "no": {
+                        "type": "string"
+                      },
+                      "da": {
+                        "type": "string"
+                      },
+                      "sv": {
+                        "type": "string"
+                      },
+                      "en": {
+                        "type": "string"
+                      },
+                      "de": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "kilder": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
                 }
               }
             }
@@ -2561,6 +2723,87 @@
               },
               "steg": {
                 "type": "boolean"
+              },
+              "bilde": {
+                "type": "object",
+                "required": [
+                  "fil",
+                  "aapen",
+                  "alt",
+                  "tekst",
+                  "kilder"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "fil": {
+                    "type": "string"
+                  },
+                  "aapen": {
+                    "type": "boolean"
+                  },
+                  "alt": {
+                    "type": "object",
+                    "required": [
+                      "no",
+                      "da",
+                      "sv",
+                      "en",
+                      "de"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "no": {
+                        "type": "string"
+                      },
+                      "da": {
+                        "type": "string"
+                      },
+                      "sv": {
+                        "type": "string"
+                      },
+                      "en": {
+                        "type": "string"
+                      },
+                      "de": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "tekst": {
+                    "type": "object",
+                    "required": [
+                      "no",
+                      "da",
+                      "sv",
+                      "en",
+                      "de"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "no": {
+                        "type": "string"
+                      },
+                      "da": {
+                        "type": "string"
+                      },
+                      "sv": {
+                        "type": "string"
+                      },
+                      "en": {
+                        "type": "string"
+                      },
+                      "de": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "kilder": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
               }
             }
           }

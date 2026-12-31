@@ -1,0 +1,238 @@
+{
+  "id": "bernina-819",
+  "merke": "Bernina",
+  "modell": "819",
+  "klasse": "819",
+  "undermerker": [],
+  "aar_fra": 1973,
+  "aar_til": null,
+  "datering_type": "estimat",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-809",
+    "bernina-818"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705 B",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "I salg omkring 1973, etter trykkoden på manualen",
+        "da": "I handlen omkring 1973, efter trykkoden på manualen",
+        "sv": "I handeln omkring 1973, enligt tryckkoden på manualen",
+        "en": "On sale around 1973, judging by the printing code on the manual",
+        "de": "Um 1973 im Verkauf, nach dem Druckcode der Anleitung"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 B",
+        "da": "705 B",
+        "sv": "705 B",
+        "en": "705 B",
+        "de": "705 B"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Tilbake til begynnelsen",
+      "da": "Tilbage til begyndelsen",
+      "sv": "Tillbaka till början",
+      "en": "Back to the beginning",
+      "de": "Zurück zum Anfang"
+    },
+    "sporsmal": {
+      "no": "Hva var likt etter førti år?",
+      "da": "Hvad var ens efter fyrre år?",
+      "sv": "Vad var likadant efter fyrtio år?",
+      "en": "What was the same after forty years?",
+      "de": "Was war nach vierzig Jahren gleich?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Bernina 819 ligner i oppsett på den aller første Bernina for hjemmet. Som [[maskin-bernina-105|Bernina 105]] har den flat plate og syr bare rettsøm. Mellom dem ligger omtrent førti år.",
+          "da": "Bernina 819 ligner i opsætning den allerførste Bernina til hjemmet. Som [[maskin-bernina-105|Bernina 105]] har den flad plade og syr kun ligesøm. Mellem dem ligger omkring fyrre år.",
+          "sv": "Bernina 819 liknar till upplägget den allra första Bernina för hemmet. Precis som [[maskin-bernina-105|Bernina 105]] har den plan platta och syr bara raksöm. Mellan dem ligger ungefär fyrtio år.",
+          "en": "In its layout the Bernina 819 resembles the very first Bernina for the home. Like the [[maskin-bernina-105|Bernina 105]] it has a flat bed and sews only straight stitch. About forty years lie between them.",
+          "de": "Die Bernina 819 gleicht im Aufbau der allerersten Bernina für den Haushalt. Wie die [[maskin-bernina-105|Bernina 105]] hat sie ein Flachbett und näht nur Geradstich. Dazwischen liegen etwa vierzig Jahre."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Mye er likevel nytt. Trykkføttene smekkes på, nålen er av den vanlige typen med flat side, og farten kan settes ned til det halve. Den som har slitt med å skaffe nåler til en Bernina 105, vil sette pris på det.",
+          "da": "Meget er dog nyt. Trykfødderne klikkes på, nålen er af den almindelige type med flad side, og farten kan sættes ned til det halve. Den, der har haft svært ved at skaffe nåle til en Bernina 105, vil sætte pris på det.",
+          "sv": "Mycket är ändå nytt. Pressarfötterna snäpps på, nålen är av den vanliga typen med platt sida, och farten kan sänkas till hälften. Den som har haft svårt att få tag i nålar till en Bernina 105 kommer att uppskatta det.",
+          "en": "Much is new all the same. The presser feet snap on, the needle is the usual type with a flat side, and the speed can be halved. Anyone who has struggled to find needles for a Bernina 105 will appreciate that.",
+          "de": "Vieles ist trotzdem neu. Die Nähfüße werden aufgesteckt, die Nadel ist die übliche mit flacher Seite, und das Tempo lässt sich halbieren. Wer sich mit der Suche nach Nadeln für eine Bernina 105 geplagt hat, wird das schätzen."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "I manualen fra Steckborn i Sveits deler Bernina 819 innholdsliste med [[maskin-bernina-809|Bernina 809]]: rettsøm, stopping, glidelås, fald, biser og hullsøm.",
+          "da": "I manualen fra Steckborn i Schweiz deler Bernina 819 indholdsliste med [[maskin-bernina-809|Bernina 809]]: ligesøm, stopning, lynlås, søm, biser og hulsøm.",
+          "sv": "I manualen från Steckborn i Schweiz delar Bernina 819 innehållsförteckning med [[maskin-bernina-809|Bernina 809]]: raksöm, stoppning, blixtlås, fåll, passpoaler och hålsöm.",
+          "en": "In the manual from Steckborn in Switzerland the Bernina 819 shares its table of contents with the [[maskin-bernina-809|Bernina 809]]: straight stitch, darning, zips, hems, piping and hemstitching.",
+          "de": "In der Anleitung aus Steckborn in der Schweiz teilt sich die Bernina 819 das Inhaltsverzeichnis mit der [[maskin-bernina-809|Bernina 809]]: Geradstich, Stopfen, Reißverschluss, Saum, Paspeln und Hohlsaum."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "for",
+        "til": "maskin-bernina-105",
+        "tekst": {
+          "no": "Den første Bernina for hjemmet, også med bare rettsøm.",
+          "da": "Den første Bernina til hjemmet, også kun med ligesøm.",
+          "sv": "Den första Bernina för hemmet, också med bara raksöm.",
+          "en": "The first Bernina for the home, also with straight stitch only.",
+          "de": "Die erste Bernina für den Haushalt, ebenfalls nur mit Geradstich."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

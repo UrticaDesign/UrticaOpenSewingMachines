@@ -1,0 +1,250 @@
+{
+  "id": "bernina-842",
+  "merke": "Bernina",
+  "modell": "842",
+  "klasse": "842",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-840",
+    "bernina-841"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "knespak"
+  ],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "130 (15x1)",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "130, også kalt 15x1",
+        "da": "130, også kaldt 15x1",
+        "sv": "130, kallas också 15x1",
+        "en": "130, also called 15x1",
+        "de": "130, auch 15x1 genannt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Kneet løfter trykkfoten",
+        "da": "Knæet løfter trykfoden",
+        "sv": "Knät lyfter pressarfoten",
+        "en": "The knee lifts the presser foot",
+        "de": "Das Knie hebt den Nähfuß"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-840-841-842"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "To stødige hender",
+      "da": "To rolige hænder",
+      "sv": "Två stadiga händer",
+      "en": "Two steady hands",
+      "de": "Zwei ruhige Hände"
+    },
+    "sporsmal": {
+      "no": "Hvor langt kommer du med zigzag alene?",
+      "da": "Hvor langt kommer du med zigzag alene?",
+      "sv": "Hur långt kommer du med bara sicksack?",
+      "en": "How far does zigzag alone take you?",
+      "de": "Wie weit kommst du mit Zickzack allein?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Bernina 842 er den nøkterne av de tre flate symaskinene i samme manual. Den syr rettsøm og zigzag, og ikke mer.",
+          "da": "Bernina 842 er den nøgterne af de tre flade symaskiner i samme manual. Den syr ligesøm og zigzag, og ikke mere.",
+          "sv": "Bernina 842 är den sakliga av de tre plana symaskinerna i samma manual. Den syr raksöm och sicksack, och inget mer.",
+          "en": "The Bernina 842 is the plain one of the three flat-bed sewing machines in the same manual. It sews straight stitch and zigzag, and no more.",
+          "de": "Die Bernina 842 ist die nüchterne der drei flachen Nähmaschinen in derselben Anleitung. Sie näht Geradstich und Zickzack, und nicht mehr."
+        },
+        "kilder": [
+          "bernina-manual-840-841-842"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Med zigzag kommer du langt. Heftet fra Steckborn i Sveits viser hvordan du kaster over kanter, syr knapphull, fester applikasjoner og broderer monogrammer. Det meste av dette trenger bare en nål som svinger, og to stødige hender.",
+          "da": "Med zigzag kommer du langt. Hæftet fra Steckborn i Schweiz viser, hvordan du kaster over kanter, syr knaphuller, fæstner applikationer og broderer monogrammer. Det meste af dette kræver kun en nål, der svinger, og to rolige hænder.",
+          "sv": "Med sicksack kommer du långt. Häftet från Steckborn i Schweiz visar hur du kastar över kanter, syr knapphål, fäster applikationer och broderar monogram. Det mesta av detta kräver bara en nål som svänger och två stadiga händer.",
+          "en": "Zigzag takes you a long way. The booklet from Steckborn in Switzerland shows how to neaten edges, sew buttonholes, attach appliqué and embroider monograms. Most of this needs only a needle that swings and two steady hands.",
+          "de": "Mit Zickzack kommst du weit. Das Heft aus Steckborn in der Schweiz zeigt, wie du Kanten versäuberst, Knopflöcher nähst, Applikationen befestigst und Monogramme stickst. Das meiste davon braucht nur eine schwingende Nadel und zwei ruhige Hände."
+        },
+        "kilder": [
+          "bernina-manual-840-841-842"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den etterfulgte trolig [[maskin-bernina-742|Bernina 742]], som også var flat og uten pyntesting. De to andre i heftet er [[maskin-bernina-840|Bernina 840]] og [[maskin-bernina-841|Bernina 841]].",
+          "da": "Den efterfulgte sandsynligvis [[maskin-bernina-742|Bernina 742]], som også var flad og uden pyntesting. De to andre i hæftet er [[maskin-bernina-840|Bernina 840]] og [[maskin-bernina-841|Bernina 841]].",
+          "sv": "Den efterträdde troligen [[maskin-bernina-742|Bernina 742]], som också var plan och utan dekorstygn. De två andra i häftet är [[maskin-bernina-840|Bernina 840]] och [[maskin-bernina-841|Bernina 841]].",
+          "en": "It probably succeeded the [[maskin-bernina-742|Bernina 742]], which was also a flat bed without decorative stitches. The other two in the booklet are the [[maskin-bernina-840|Bernina 840]] and the [[maskin-bernina-841|Bernina 841]].",
+          "de": "Sie folgte wahrscheinlich auf die [[maskin-bernina-742|Bernina 742]], die ebenfalls flach und ohne Zierstiche war. Die beiden anderen im Heft sind die [[maskin-bernina-840|Bernina 840]] und die [[maskin-bernina-841|Bernina 841]]."
+        },
+        "kilder": []
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-840",
+        "tekst": {
+          "no": "Søsteren med tjue pyntesting.",
+          "da": "Søsteren med tyve pyntesting.",
+          "sv": "Systern med tjugo dekorstygn.",
+          "en": "The sister with twenty decorative stitches.",
+          "de": "Die Schwester mit zwanzig Zierstichen."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

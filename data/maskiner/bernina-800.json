@@ -1,0 +1,335 @@
+{
+  "id": "bernina-800",
+  "merke": "Bernina",
+  "modell": "800",
+  "klasse": "800",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705 B",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-800"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 B",
+        "da": "705 B",
+        "sv": "705 B",
+        "en": "705 B",
+        "de": "705 B"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-800"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-800"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-800"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med friarm.",
+    "da": "Symaskine fra Bernina med friarm.",
+    "sv": "Symaskin från Bernina med friarm.",
+    "en": "A Bernina sewing machine with a free arm.",
+    "de": "Nähmaschine von Bernina mit Freiarm."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Et klikk, så er du i gang",
+      "da": "Et klik, så er du i gang",
+      "sv": "Ett klick, sedan är du i gång",
+      "en": "One click and you are under way",
+      "de": "Ein Klick, und es geht los"
+    },
+    "sporsmal": {
+      "no": "Hvor mange små hindre kan en symaskin ta bort?",
+      "da": "Hvor mange små forhindringer kan en symaskine fjerne?",
+      "sv": "Hur många små hinder kan en symaskin ta bort?",
+      "en": "How many small obstacles can a sewing machine remove?",
+      "de": "Wie viele kleine Hindernisse kann eine Nähmaschine beseitigen?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "«Just clip it on!» står det i den engelske manualen om trykkføttene til Bernina 800. Et klikk, og så er du i gang. Setningen kunne stått i en annonse.",
+          "da": "«Just clip it on!» står der i den engelske manual om trykfødderne til Bernina 800. Et klik, og så er du i gang. Sætningen kunne have stået i en annonce.",
+          "sv": "«Just clip it on!» står det i den engelska manualen om pressarfötterna till Bernina 800. Ett klick, och sedan är du i gång. Meningen kunde ha stått i en annons.",
+          "en": "«Just clip it on!» says the English manual about the presser feet for the Bernina 800. One click and you are under way. The sentence could have been in an advertisement.",
+          "de": "«Just clip it on!» steht in der englischen Anleitung über die Nähfüße der Bernina 800. Ein Klick, und es geht los. Der Satz hätte in einer Anzeige stehen können."
+        },
+        "kilder": [
+          "bernina-manual-800"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Heftet er trykt i Rorschach, en by ved Bodensjøen i Sveits, ikke langt fra fabrikken i Steckborn. Det er skrevet i en vennlig tone, og nesten hvert avsnitt fjerner et lite hinder.",
+          "da": "Hæftet er trykt i Rorschach, en by ved Bodensøen i Schweiz, ikke langt fra fabrikken i Steckborn. Det er skrevet i en venlig tone, og næsten hvert afsnit fjerner en lille forhindring.",
+          "sv": "Häftet är tryckt i Rorschach, en stad vid Bodensjön i Schweiz, inte långt från fabriken i Steckborn. Det är skrivet i en vänlig ton, och nästan varje stycke tar bort ett litet hinder.",
+          "en": "The booklet was printed in Rorschach, a town by Lake Constance in Switzerland, not far from the factory in Steckborn. It is written in a friendly tone, and almost every paragraph removes a small obstacle.",
+          "de": "Das Heft ist in Rorschach gedruckt, einer Stadt am Bodensee in der Schweiz, nicht weit von der Fabrik in Steckborn. Es ist in freundlichem Ton geschrieben, und fast jeder Absatz räumt ein kleines Hindernis weg."
+        },
+        "kilder": [
+          "bernina-manual-800"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Pedalen og manualen får plass i en beholder som settes på friarmen. Dermed ligger alt på ett sted når symaskinen settes bort.",
+          "da": "Pedalen og manualen kan ligge i en beholder, der sættes på friarmen. Så ligger alt ét sted, når symaskinen sættes væk.",
+          "sv": "Pedalen och manualen får plats i en behållare som sätts på friarmen. Då ligger allt på ett ställe när symaskinen ställs undan.",
+          "en": "The pedal and the manual fit in a container that goes on the free arm. Everything is then in one place when the sewing machine is put away.",
+          "de": "Pedal und Anleitung finden Platz in einem Behälter, der auf den Freiarm gesteckt wird. So liegt alles an einem Ort, wenn die Nähmaschine weggeräumt wird."
+        },
+        "kilder": [
+          "bernina-manual-800"
+        ],
+        "mellomtittel": {
+          "no": "Små løsninger på små plager",
+          "da": "Små løsninger på små plager",
+          "sv": "Små lösningar på små besvär",
+          "en": "Small solutions to small nuisances",
+          "de": "Kleine Lösungen für kleine Plagen"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Trykkfoten har en hvit plate bak nåløyet. Mot den lyse bakgrunnen ser du øyet mye tydeligere, og det blir lettere å træ. Manualen kaller det en Bernina-nyhet. Lampen er på 15 watt og skal ikke blende.",
+          "da": "Trykfoden har en hvid plade bag nåleøjet. Mod den lyse baggrund ser du øjet meget tydeligere, og det bliver lettere at tråde. Manualen kalder det en Bernina-nyhed. Lampen er på 15 watt og skal ikke blænde.",
+          "sv": "Pressarfoten har en vit platta bakom nålsögat. Mot den ljusa bakgrunden ser du ögat mycket tydligare, och det blir lättare att trä. Manualen kallar det en Berninanyhet. Lampan är på 15 watt och ska inte blända.",
+          "en": "The presser foot has a white plate behind the eye of the needle. Against the light background you see the eye much more clearly, and threading becomes easier. The manual calls it a Bernina novelty. The lamp is 15 watts and is meant not to dazzle.",
+          "de": "Der Nähfuß hat hinter dem Nadelöhr eine weiße Platte. Vor dem hellen Hintergrund siehst du das Öhr viel deutlicher, und das Einfädeln wird leichter. Die Anleitung nennt das eine Bernina-Neuheit. Die Lampe hat 15 Watt und soll nicht blenden."
+        },
+        "kilder": [
+          "bernina-manual-800"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den har friarm og knapper for zigzagbredde og nålstilling. Den er trolig en av de enkleste i 800-rekken. [[maskin-bernina-801|Bernina 801]] har flere nyttesømmer.",
+          "da": "Den har friarm og knapper til zigzagbredde og nålestilling. Den er sandsynligvis en af de enkleste i 800-rækken. [[maskin-bernina-801|Bernina 801]] har flere nyttesømme.",
+          "sv": "Den har friarm och rattar för sicksackbredd och nålläge. Den är troligen en av de enklaste i 800-serien. [[maskin-bernina-801|Bernina 801]] har fler nyttosömmar.",
+          "en": "It has a free arm and knobs for zigzag width and needle position. It is probably one of the simplest in the 800 series. The [[maskin-bernina-801|Bernina 801]] has more utility stitches.",
+          "de": "Sie hat einen Freiarm und Knöpfe für Zickzackbreite und Nadelstellung. Wahrscheinlich ist sie eine der einfachsten der 800er-Reihe. Die [[maskin-bernina-801|Bernina 801]] hat mehr Nutzstiche."
+        },
+        "kilder": [
+          "bernina-manual-800"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Da er det hendene dine som bestemmer stinglengden, og undersiden forteller hvordan det går:",
+          "da": "Så er det dine hænder, der bestemmer stinglængden, og undersiden fortæller, hvordan det går:",
+          "sv": "Då är det dina händer som bestämmer stygnlängden, och undersidan berättar hur det går:",
+          "en": "Your hands then decide the stitch length, and the underside tells you how it is going:",
+          "de": "Dann bestimmen deine Hände die Stichlänge, und die Unterseite sagt dir, wie es läuft:"
+        },
+        "kilder": [
+          "bernina-manual-800"
+        ],
+        "mellomtittel": {
+          "no": "Når du stopper på frihånd",
+          "da": "Når du stopper på frihånd",
+          "sv": "När du stoppar på fri hand",
+          "en": "When you darn freehand",
+          "de": "Wenn du freihändig stopfst"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Senk transportøren, og sett på stoppefoten.",
+          "da": "Sænk transportøren, og sæt stoppefoden på.",
+          "sv": "Sänk mataren och sätt på stoppfoten.",
+          "en": "Lower the feed dog and attach the darning foot.",
+          "de": "Versenke den Transporteur und setze den Stopffuß an."
+        },
+        "kilder": [],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sy noen rader på en prøvelapp, og se på begge sider.",
+          "da": "Sy nogle rækker på en prøvelap, og se på begge sider.",
+          "sv": "Sy några rader på en provlapp och titta på båda sidorna.",
+          "en": "Sew a few rows on a test piece, and look at both sides.",
+          "de": "Nähe einige Reihen auf einem Probestück und sieh dir beide Seiten an."
+        },
+        "kilder": [],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Ligger det løkker på oversiden, fører du stoffet for fort. Flytt hendene roligere.",
+          "da": "Ligger der løkker på oversiden, fører du stoffet for hurtigt. Flyt hænderne roligere.",
+          "sv": "Ligger det öglor på ovansidan för du tyget för fort. Flytta händerna lugnare.",
+          "en": "If there are loops on top, you are moving the fabric too fast. Move your hands more calmly.",
+          "de": "Liegen oben Schlingen, führst du den Stoff zu schnell. Bewege die Hände ruhiger."
+        },
+        "kilder": [],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Er undersiden grynete, fører du det for sakte. Flytt hendene litt raskere.",
+          "da": "Er undersiden grynet, fører du det for langsomt. Flyt hænderne lidt hurtigere.",
+          "sv": "Är undersidan grynig för du det för sakta. Flytta händerna lite snabbare.",
+          "en": "If the underside is lumpy, you are moving it too slowly. Move your hands a little faster.",
+          "de": "Ist die Unterseite körnig, führst du ihn zu langsam. Bewege die Hände etwas schneller."
+        },
+        "kilder": [],
+        "steg": true
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-801",
+        "tekst": {
+          "no": "Den fullt utstyrte i samme rekke.",
+          "da": "Den fuldt udstyrede i samme række.",
+          "sv": "Den fullt utrustade i samma serie.",
+          "en": "The fully equipped one in the same series.",
+          "de": "Die voll ausgestattete derselben Reihe."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

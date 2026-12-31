@@ -57,6 +57,17 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Den første symaskinen ble laget i 1905. Etter andre verdenskrig fikk fabrikken utstyr fra Wittenberge."
+  - nr: 5574
+    id: "chayka-om-navnet"
+    tittel: "История происхождения бренда CHAYKA"
+    url: "https://www.chayka-company.ru/about-chayka"
+    ressurstype: "nettside"
+    status: "unchecked"
+    lenkestatus: "virker"
+    kontrollert_dato: ""
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Firmaet bak merket Tsjajka i dag. Skriver at symaskinen kom i begynnelsen av 1960-årene og fikk navn til ære for Valentina Teresjkova. KI har lest et sammendrag."
 ---
 
 # Tsjajka 115-1
@@ -86,7 +97,7 @@ Rettsømmen kan flyttes til høyre eller venstre. Transportøren kan kobles ut n
 ## Opplysninger
 
 - **Produsert:** Bruksanvisningen er fra 1972. Hele perioden er ikke kjent. (139)
-- **Laget i:** Podolsk, Sovjetunionen (Russland) (139, 438, 439)
+- **Laget i:** Podolsk, Sovjetunionen (Russland) (139, 438, 439, 5574)
 - **Sting:** Rettsøm og zigzagsøm opptil 5,5 mm (139)
 - **Drivverk:** Tråkke i skap på hjul (139)
 - **Arm:** Formen på armen er ikke bekreftet (mangler kilde)

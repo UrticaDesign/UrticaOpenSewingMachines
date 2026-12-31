@@ -110,6 +110,8 @@ Liten, firkantet symaskin med klaffer som lukker seg rundt den.
 
 Elna Lotus ble laget fra 1968 til 1980 i utgavene EC, ZZ, SP og TSP. Formen knyttes til designeren Raymond Loewy. (456, 460)
 
+Navnet kommer fra lotusblomsten, for klaffene åpnes som kronblader, skriver symaskinhistorikeren Les Godfrey. (402)
+
 
 ## Dette er spesielt
 

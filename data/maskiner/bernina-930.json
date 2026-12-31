@@ -1,0 +1,449 @@
+{
+  "id": "bernina-930",
+  "merke": "Bernina",
+  "modell": "Record 930",
+  "klasse": "930",
+  "undermerker": [],
+  "aar_fra": 1981,
+  "aar_til": null,
+  "datering_type": "introduksjon",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-931"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "130/705 H",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Fra 1981 eller 1982",
+        "da": "Fra 1981 eller 1982",
+        "sv": "Från 1981 eller 1982",
+        "en": "From 1981 or 1982",
+        "de": "Ab 1981 oder 1982"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "sewingmachineman-bernina",
+        "weallsew-bernina-930"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-930"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "130/705 H",
+        "da": "130/705 H",
+        "sv": "130/705 H",
+        "en": "130/705 H",
+        "de": "130/705 H"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-930"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-930"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm, pyntesting, stretchsømmer og knapphull",
+        "da": "Ligesøm, zigzagsøm, pyntesting, stretchsømme og knaphul",
+        "sv": "Raksöm, sicksacksöm, dekorstygn, stretchsömmar och knapphål",
+        "en": "Straight stitch, zigzag, decorative stitches, stretch stitches and buttonhole",
+        "de": "Geradstich, Zickzack, Zierstiche, Stretchstiche und Knopfloch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-930"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Likestrømsmotor med halv fart og nålstopp",
+        "da": "Jævnstrømsmotor med halv fart og nålestop",
+        "sv": "Likströmsmotor med halv fart och nålstopp",
+        "en": "Direct-current motor with half speed and needle stop",
+        "de": "Gleichstrommotor mit halbem Tempo und Nadelstopp"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-930"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med friarm.",
+    "da": "Symaskine fra Bernina med friarm.",
+    "sv": "Symaskin från Bernina med friarm.",
+    "en": "A Bernina sewing machine with a free arm.",
+    "de": "Nähmaschine von Bernina mit Freiarm."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Sømmer som skal tåle å strekkes",
+      "da": "Sømme, der skal kunne strækkes",
+      "sv": "Sömmar som ska tåla att sträckas",
+      "en": "Seams made to stretch",
+      "de": "Nähte, die sich dehnen dürfen"
+    },
+    "sporsmal": {
+      "no": "Hva skjedde da klærne ble elastiske?",
+      "da": "Hvad skete der, da tøjet blev elastisk?",
+      "sv": "Vad hände när kläderna blev elastiska?",
+      "en": "What happened when clothes became elastic?",
+      "de": "Was geschah, als die Kleidung elastisch wurde?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Sportstøy og tettsittende klær av strikk kan sprenge en vanlig søm. Bernina Record 930 fikk derfor en stretchsøm der symaskinen syr fram og tilbake i samme søm, så tråden får noe å gå på. Den var den første Bernina med slike sømmer.",
+          "da": "Sportstøj og tætsiddende tøj af strik kan sprænge en almindelig søm. Bernina Record 930 fik derfor en stretchsøm, hvor symaskinen syr frem og tilbage i samme søm, så tråden får noget at give af. Den var den første Bernina med den slags sømme.",
+          "sv": "Sportkläder och åtsittande trikåplagg kan spränga en vanlig söm. Bernina Record 930 fick därför en stretchsöm där symaskinen syr fram och tillbaka i samma söm, så att tråden har något att ge av. Den var den första Bernina med sådana sömmar.",
+          "en": "Sportswear and close-fitting knitwear can burst an ordinary seam. The Bernina Record 930 was therefore given a stretch stitch in which the sewing machine sews back and forth in the same seam, so that the thread has some give. It was the first Bernina with stitches of this kind.",
+          "de": "Sportkleidung und eng anliegender Strick können eine gewöhnliche Naht sprengen. Die Bernina Record 930 bekam deshalb einen Stretchstich, bei dem die Nähmaschine in derselben Naht vor und zurück näht, sodass der Faden nachgeben kann. Sie war die erste Bernina mit solchen Stichen."
+        },
+        "kilder": [
+          "weallsew-bernina-930"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Motoren måtte bli sterkere for å klare det. Den ble så kraftig at Bernina i Steckborn i Sveits brukte symaskinen som grunnlag for en utgave til industrien.",
+          "da": "Motoren måtte blive stærkere for at klare det. Den blev så kraftig, at Bernina i Steckborn i Schweiz brugte symaskinen som grundlag for en udgave til industrien.",
+          "sv": "Motorn måste bli starkare för att klara det. Den blev så kraftig att Bernina i Steckborn i Schweiz använde symaskinen som grund för en version till industrin.",
+          "en": "The motor had to be stronger to manage it. It became so powerful that Bernina in Steckborn in Switzerland used the sewing machine as the basis for an industrial version.",
+          "de": "Dafür musste der Motor stärker werden. Er wurde so kräftig, dass Bernina in Steckborn in der Schweiz die Nähmaschine als Grundlage für eine Industrieausführung verwendete."
+        },
+        "kilder": [
+          "weallsew-bernina-930"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "En reparatør oppgir at den kom i 1981, og at den ligner svært på [[maskin-bernina-830|Bernina Record 830]]. En nettside fra Bernina i USA sier 1982.",
+          "da": "En reparatør oplyser, at den kom i 1981, og at den ligner [[maskin-bernina-830|Bernina Record 830]] meget. En hjemmeside fra Bernina i USA siger 1982.",
+          "sv": "En reparatör uppger att den kom 1981 och att den liknar [[maskin-bernina-830|Bernina Record 830]] mycket. En webbplats från Bernina i USA säger 1982.",
+          "en": "One repairer states that it came in 1981 and that it closely resembles the [[maskin-bernina-830|Bernina Record 830]]. A website from Bernina in the USA says 1982.",
+          "de": "In einer Reparaturwerkstatt heißt es, sie sei 1981 gekommen und gleiche der [[maskin-bernina-830|Bernina Record 830]] sehr. Eine Website von Bernina in den USA nennt 1982."
+        },
+        "kilder": [
+          "sewingmachineman-bernina",
+          "weallsew-bernina-930"
+        ],
+        "mellomtittel": {
+          "no": "1981 eller 1982",
+          "da": "1981 eller 1982",
+          "sv": "1981 eller 1982",
+          "en": "1981 or 1982",
+          "de": "1981 oder 1982"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Manualen deler sømmene i to farger. Grønne sting, fra 1 til 20, er pyntesømmer og nyttesømmer. Røde sting, fra 1 til 6, er de sterke, blant annet tredobbel rettsøm, tredobbel zigzag, jerseysøm og dobbel overlock.",
+          "da": "Manualen deler sømmene i to farver. Grønne sting, fra 1 til 20, er pyntesømme og nyttesømme. Røde sting, fra 1 til 6, er de stærke, blandt andet tredobbelt ligesøm, tredobbelt zigzag, jerseysøm og dobbelt overlock.",
+          "sv": "Manualen delar in sömmarna i två färger. Gröna stygn, från 1 till 20, är dekorsömmar och nyttosömmar. Röda stygn, från 1 till 6, är de starka, bland annat tredubbel raksöm, tredubbel sicksack, jerseysöm och dubbel overlock.",
+          "en": "The manual divides the stitches into two colours. Green stitches, from 1 to 20, are decorative and utility stitches. Red stitches, from 1 to 6, are the strong ones, including triple straight stitch, triple zigzag, jersey stitch and double overlock.",
+          "de": "Die Anleitung teilt die Stiche in zwei Farben. Grüne Stiche, von 1 bis 20, sind Zier- und Nutzstiche. Rote Stiche, von 1 bis 6, sind die starken, darunter dreifacher Geradstich, dreifacher Zickzack, Jerseystich und Doppeloverlock."
+        },
+        "kilder": [
+          "bernina-manual-930"
+        ],
+        "mellomtittel": {
+          "no": "Grønt og rødt",
+          "da": "Grønt og rødt",
+          "sv": "Grönt och rött",
+          "en": "Green and red",
+          "de": "Grün und Rot"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Den tredoble rettsømmen er noe å huske når en skrittsøm har revnet for tredje gang.",
+          "da": "Den tredobbelte ligesøm er værd at huske, når en skridtsøm er sprængt for tredje gang.",
+          "sv": "Den tredubbla raksömmen är något att minnas när en grensöm har spruckit för tredje gången.",
+          "en": "The triple straight stitch is worth remembering when a crotch seam has split for the third time.",
+          "de": "Den dreifachen Geradstich sollte man sich merken, wenn eine Schrittnaht zum dritten Mal gerissen ist."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Den har friarm, velgere merket med grønt og rødt og fem nålstillinger. Spoleapparatet ligger under et lokk, og symaskinen går ikke når lokket er åpent. Vil den ikke starte, er det altså verdt å se der først.",
+          "da": "Den har friarm, vælgere mærket med grønt og rødt og fem nålestillinger. Spoleapparatet ligger under et låg, og symaskinen går ikke, når låget er åbent. Vil den ikke starte, er det altså værd at se dér først.",
+          "sv": "Den har friarm, väljare märkta med grönt och rött och fem nållägen. Spolapparaten ligger under ett lock, och symaskinen går inte när locket är öppet. Vill den inte starta är det alltså värt att titta där först.",
+          "en": "It has a free arm, selectors marked in green and red and five needle positions. The bobbin winder is under a lid, and the sewing machine will not run when the lid is open. If it will not start, that is worth checking first.",
+          "de": "Sie hat einen Freiarm, grün und rot bezeichnete Wähler und fünf Nadelstellungen. Der Spulapparat liegt unter einem Deckel, und die Nähmaschine läuft nicht, wenn er offen ist. Will sie nicht anlaufen, lohnt es sich also, zuerst dort nachzusehen."
+        },
+        "kilder": [
+          "bernina-manual-930"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "En innretning lar nålen hoppe over sting, så du får lange tråklesting.",
+          "da": "En indretning lader nålen springe sting over, så du får lange risting.",
+          "sv": "En anordning låter nålen hoppa över stygn, så att du får långa tråckelstygn.",
+          "en": "A device makes the needle skip stitches, so that you get long basting stitches.",
+          "de": "Eine Vorrichtung lässt die Nadel Stiche überspringen, sodass lange Heftstiche entstehen."
+        },
+        "kilder": [
+          "bernina-manual-930"
+        ],
+        "mellomtittel": {
+          "no": "Trakle med symaskinen",
+          "da": "Ri med symaskinen",
+          "sv": "Tråckla med symaskinen",
+          "en": "Baste with the sewing machine",
+          "de": "Mit der Nähmaschine heften"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Sett velgeren på rettsøm, og stingbredden på 0.",
+          "da": "Sæt vælgeren på ligesøm og stingbredden på 0.",
+          "sv": "Ställ väljaren på raksöm och stygnbredden på 0.",
+          "en": "Set the selector to straight stitch, and the stitch width to 0.",
+          "de": "Stelle den Wähler auf Geradstich und die Stichbreite auf 0."
+        },
+        "kilder": [
+          "bernina-manual-930"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett stinglengden mellom 2 og 4, og slå på langstinginnretningen.",
+          "da": "Sæt stinglængden mellem 2 og 4, og slå langstingsindretningen til.",
+          "sv": "Ställ stygnlängden mellan 2 och 4 och slå på långstygnsanordningen.",
+          "en": "Set the stitch length between 2 and 4, and switch on the long-stitch device.",
+          "de": "Stelle die Stichlänge zwischen 2 und 4 und schalte die Langstichvorrichtung ein."
+        },
+        "kilder": [
+          "bernina-manual-930"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Hold stoffet lett stramt, og sy langs merket.",
+          "da": "Hold stoffet let stramt, og sy langs mærket.",
+          "sv": "Håll tyget lätt spänt och sy längs märket.",
+          "en": "Hold the fabric slightly taut, and sew along the mark.",
+          "de": "Halte den Stoff leicht gespannt und nähe an der Markierung entlang."
+        },
+        "kilder": [
+          "bernina-manual-930"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Slå av langsting mot slutten, og sy noen vanlige sting så tråden sitter.",
+          "da": "Slå langsting fra mod slutningen, og sy nogle almindelige sting, så tråden sidder.",
+          "sv": "Slå av långstygnen mot slutet och sy några vanliga stygn så att tråden sitter.",
+          "en": "Switch off the long stitch towards the end, and sew a few ordinary stitches to hold the thread.",
+          "de": "Schalte den Langstich gegen Ende aus und nähe einige normale Stiche, damit der Faden hält."
+        },
+        "kilder": [
+          "bernina-manual-930"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sett spaken i hullet foran på symaskinen.",
+          "da": "Sæt håndtaget i hullet foran på symaskinen.",
+          "sv": "Sätt spaken i hålet framtill på symaskinen.",
+          "en": "Put the lever in the hole at the front of the sewing machine.",
+          "de": "Stecke den Hebel in das Loch vorn an der Nähmaschine."
+        },
+        "kilder": [
+          "bernina-manual-930"
+        ],
+        "mellomtittel": {
+          "no": "Bruk kneløfteren",
+          "da": "Brug knæløfteren",
+          "sv": "Använd knälyften",
+          "en": "Use the knee lift",
+          "de": "Den Kniehebel benutzen"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Trykk den til høyre med kneet. Trykkfoten går opp, og transportøren går ned.",
+          "da": "Tryk det til højre med knæet. Trykfoden går op, og transportøren går ned.",
+          "sv": "Tryck den åt höger med knät. Pressarfoten går upp, och mataren går ner.",
+          "en": "Press it to the right with your knee. The presser foot goes up, and the feed dog goes down.",
+          "de": "Drücke ihn mit dem Knie nach rechts. Der Nähfuß geht hoch, und der Transporteur geht hinunter."
+        },
+        "kilder": [
+          "bernina-manual-930"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Snu eller flytt stoffet med begge hendene.",
+          "da": "Vend eller flyt stoffet med begge hænder.",
+          "sv": "Vänd eller flytta tyget med båda händerna.",
+          "en": "Turn or move the fabric with both hands.",
+          "de": "Drehe oder verschiebe den Stoff mit beiden Händen."
+        },
+        "kilder": [
+          "bernina-manual-930"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Slipp kneet langsomt tilbake.",
+          "da": "Slip langsomt knæet tilbage.",
+          "sv": "Släpp långsamt tillbaka knät.",
+          "en": "Let your knee slowly back.",
+          "de": "Lass das Knie langsam zurückgehen."
+        },
+        "kilder": [
+          "bernina-manual-930"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Se etter tråden i spolehuset. Har du sydd knapphull og latt undertråden stå i fingeren på spolehuset, blir vanlig søm ujevn. Ha én til to dråper olje i griperen etter tre til fire timers sying.",
+          "da": "Se efter tråden i spolehuset. Har du syet knaphuller og ladet undertråden blive i fingeren på spolehuset, bliver almindelig søm ujævn. Kom en til to dråber olie i griberen efter tre til fire timers syning.",
+          "sv": "Titta efter tråden i spolkapseln. Har du sytt knapphål och låtit undertråden vara kvar i fingret på spolkapseln blir vanlig söm ojämn. Droppa en till två droppar olja i griparen efter tre till fyra timmars sömnad.",
+          "en": "Check the thread in the bobbin case. If you have sewn buttonholes and left the lower thread in the finger on the bobbin case, ordinary seams will be uneven. Put one or two drops of oil in the hook after three to four hours of sewing.",
+          "de": "Sieh nach dem Faden in der Spulenkapsel. Hast du Knopflöcher genäht und den Unterfaden im Finger der Spulenkapsel gelassen, wird die normale Naht ungleichmäßig. Gib nach drei bis vier Stunden Nähen ein bis zwei Tropfen Öl in den Greifer."
+        },
+        "kilder": [
+          "bernina-manual-930"
+        ],
+        "mellomtittel": {
+          "no": "Når den syr dårlig",
+          "da": "Når den syr dårligt",
+          "sv": "När den syr dåligt",
+          "en": "When it sews badly",
+          "de": "Wenn sie schlecht näht"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "for",
+        "til": "maskin-bernina-830",
+        "tekst": {
+          "no": "Forgjengeren, mest solgt i elleve år.",
+          "da": "Forgængeren, mest solgt i elleve år.",
+          "sv": "Föregångaren, mest såld i elva år.",
+          "en": "Its predecessor, best seller for eleven years.",
+          "de": "Die Vorgängerin, elf Jahre lang meistverkauft."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

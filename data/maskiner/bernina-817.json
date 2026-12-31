@@ -1,0 +1,296 @@
+{
+  "id": "bernina-817",
+  "merke": "Bernina",
+  "modell": "817",
+  "klasse": "817",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-807"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705 B",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 B",
+        "da": "705 B",
+        "sv": "705 B",
+        "en": "705 B",
+        "de": "705 B"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Sju sømmer, blant annet zigzag, stretchsøm og overlock",
+        "da": "Syv sømme, blandt andet zigzag, stretchsøm og overlock",
+        "sv": "Sju sömmar, bland annat sicksack, stretchsöm och overlock",
+        "en": "Seven stitches, including zigzag, stretch stitch and overlock",
+        "de": "Sieben Stiche, darunter Zickzack, Stretchstich und Overlock"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Vippes, ikke åpnes",
+      "da": "Vippes, ikke åbnes",
+      "sv": "Fälls, öppnas inte",
+      "en": "Tipped, not opened",
+      "de": "Kippen statt öffnen"
+    },
+    "sporsmal": {
+      "no": "Hvordan rengjør du en symaskin uten luke?",
+      "da": "Hvordan rengør du en symaskine uden luge?",
+      "sv": "Hur rengör du en symaskin utan lucka?",
+      "en": "How do you clean a sewing machine without a hatch?",
+      "de": "Wie reinigst du eine Nähmaschine ohne Klappe?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Skal du rengjøre Bernina 817, legger du hele symaskinen bakover. På [[maskin-bernina-807|Bernina Minimatic 807]] åpner du bare en luke. Det er den tydeligste forskjellen på de to, for sømmene er de samme sju.",
+          "da": "Skal du rengøre Bernina 817, lægger du hele symaskinen bagover. På [[maskin-bernina-807|Bernina Minimatic 807]] åbner du bare en luge. Det er den tydeligste forskel på de to, for sømmene er de samme syv.",
+          "sv": "Ska du rengöra Bernina 817 lägger du hela symaskinen bakåt. På [[maskin-bernina-807|Bernina Minimatic 807]] öppnar du bara en lucka. Det är den tydligaste skillnaden mellan de två, för sömmarna är samma sju.",
+          "en": "To clean the Bernina 817, you lay the whole sewing machine on its back. On the [[maskin-bernina-807|Bernina Minimatic 807]] you simply open a hatch. That is the clearest difference between the two, for the stitches are the same seven.",
+          "de": "Zum Reinigen der Bernina 817 legst du die ganze Nähmaschine nach hinten. Bei der [[maskin-bernina-807|Bernina Minimatic 807]] öffnest du nur eine Klappe. Das ist der deutlichste Unterschied zwischen den beiden, denn die Stiche sind dieselben sieben."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Bernina i Steckborn i Sveits laget dem etter samme oppskrift, og de deler manual med [[maskin-bernina-810|Bernina 810]]. Men en flat symaskin må ha griperen under platen. Derfor har Bernina 817 en skyveplate over spolen og en spak for å senke transportøren.",
+          "da": "Bernina i Steckborn i Schweiz lavede dem efter samme opskrift, og de deler manual med [[maskin-bernina-810|Bernina 810]]. Men en flad symaskine må have griberen under pladen. Derfor har Bernina 817 en skydeplade over spolen og et håndtag til at sænke transportøren.",
+          "sv": "Bernina i Steckborn i Schweiz gjorde dem efter samma recept, och de delar manual med [[maskin-bernina-810|Bernina 810]]. Men en plan symaskin måste ha griparen under plattan. Därför har Bernina 817 en skjutplåt över spolen och en spak för att sänka mataren.",
+          "en": "Bernina in Steckborn in Switzerland made them to the same recipe, and they share a manual with the [[maskin-bernina-810|Bernina 810]]. But a flat-bed sewing machine has to have its hook under the bed. That is why the Bernina 817 has a slide plate over the bobbin and a lever to lower the feed dog.",
+          "de": "Bernina in Steckborn in der Schweiz machte sie nach demselben Rezept, und sie teilen sich die Anleitung mit der [[maskin-bernina-810|Bernina 810]]. Aber eine flache Nähmaschine muss den Greifer unter der Platte haben. Deshalb hat die Bernina 817 eine Schiebeplatte über der Spule und einen Hebel zum Versenken des Transporteurs."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Trekk ut støpselet, og ta tråden ut av nålen.",
+          "da": "Træk stikket ud, og tag tråden ud af nålen.",
+          "sv": "Dra ur kontakten och ta ut tråden ur nålen.",
+          "en": "Pull out the plug, and take the thread out of the needle.",
+          "de": "Zieh den Stecker und nimm den Faden aus der Nadel."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "mellomtittel": {
+          "no": "Rengjør den under platen",
+          "da": "Rengør den under pladen",
+          "sv": "Rengör den under plattan",
+          "en": "Clean it under the bed",
+          "de": "Unter der Platte reinigen"
+        },
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Vipp symaskinen bakover til den ligger støtt.",
+          "da": "Vip symaskinen bagover, til den ligger støt.",
+          "sv": "Fäll symaskinen bakåt tills den ligger stadigt.",
+          "en": "Tip the sewing machine back until it lies steadily.",
+          "de": "Kippe die Nähmaschine nach hinten, bis sie sicher liegt."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Børst bort lo og trådrester rundt griperen. Bruk ikke noe av metall.",
+          "da": "Børst fnug og trådrester omkring griberen væk. Brug ikke noget af metal.",
+          "sv": "Borsta bort ludd och trådrester runt griparen. Använd inget av metall.",
+          "en": "Brush away lint and bits of thread around the hook. Do not use anything made of metal.",
+          "de": "Bürste Flusen und Fadenreste um den Greifer weg. Nimm nichts aus Metall."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Ha noen dråper olje der symaskinen er merket, og vipp den tilbake.",
+          "da": "Kom nogle dråber olie, hvor symaskinen er mærket, og vip den tilbage.",
+          "sv": "Droppa lite olja där symaskinen är märkt och fäll tillbaka den.",
+          "en": "Put a few drops of oil where the sewing machine is marked, and tip it back up.",
+          "de": "Gib einige Tropfen Öl an die markierten Stellen und kippe die Nähmaschine zurück."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      },
+      {
+        "tekst": {
+          "no": "Sy noen sting på en stoffrest før du begynner på arbeidet.",
+          "da": "Sy nogle sting på en stofrest, før du begynder på arbejdet.",
+          "sv": "Sy några stygn på en tygrest innan du börjar på arbetet.",
+          "en": "Sew a few stitches on a scrap of fabric before you start your work.",
+          "de": "Nähe einige Stiche auf einem Stoffrest, bevor du mit der Arbeit beginnst."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ],
+        "steg": true
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-807",
+        "tekst": {
+          "no": "Symaskinen den bygger på, og veiledningene.",
+          "da": "Symaskinen, den bygger på, og vejledningerne.",
+          "sv": "Symaskinen den bygger på, och instruktionerna.",
+          "en": "The sewing machine it is based on, and the instructions.",
+          "de": "Die Nähmaschine, auf der sie aufbaut, und die Schritte."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

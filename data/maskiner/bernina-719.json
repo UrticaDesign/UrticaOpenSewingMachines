@@ -1,0 +1,188 @@
+{
+  "id": "bernina-719",
+  "merke": "Bernina",
+  "modell": "719",
+  "klasse": "719",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+        "en": "Which way the needle faces is not confirmed",
+        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sting": {
+      "tekst": {
+        "no": "Hvilke sting den har, er ikke bekreftet",
+        "da": "Hvilke sting den har, er ikke bekræftet",
+        "sv": "Vilka stygn den har är inte bekräftat",
+        "en": "Its stitches are not confirmed",
+        "de": "Welche Stiche sie hat, ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina.",
+    "da": "Symaskine fra Bernina.",
+    "sv": "Symaskin från Bernina.",
+    "en": "A Bernina sewing machine.",
+    "de": "Nähmaschine von Bernina."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Den siste av fire",
+      "da": "Den sidste af fire",
+      "sv": "Den sista av fyra",
+      "en": "The last of four",
+      "de": "Die letzte von vieren"
+    },
+    "sporsmal": {
+      "no": "Hvilken manual passer til Bernina 719?",
+      "da": "Hvilken manual passer til Bernina 719?",
+      "sv": "Vilken manual passar till Bernina 719?",
+      "en": "Which manual fits the Bernina 719?",
+      "de": "Welche Anleitung passt zur Bernina 719?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Fire symaskiner fra Steckborn i Sveits deler én manual, og Bernina 719 er den siste som nevnes. De andre er [[maskin-bernina-708|Bernina 708]], [[maskin-bernina-709|Bernina 709]] og [[maskin-bernina-718|Bernina 718]].",
+          "da": "Fire symaskiner fra Steckborn i Schweiz deler én manual, og Bernina 719 er den sidste, der nævnes. De andre er [[maskin-bernina-708|Bernina 708]], [[maskin-bernina-709|Bernina 709]] og [[maskin-bernina-718|Bernina 718]].",
+          "sv": "Fyra symaskiner från Steckborn i Schweiz delar en manual, och Bernina 719 är den sista som nämns. De andra är [[maskin-bernina-708|Bernina 708]], [[maskin-bernina-709|Bernina 709]] och [[maskin-bernina-718|Bernina 718]].",
+          "en": "Four sewing machines from Steckborn in Switzerland share one manual, and the Bernina 719 is the last one mentioned. The others are the [[maskin-bernina-708|Bernina 708]], the [[maskin-bernina-709|Bernina 709]] and the [[maskin-bernina-718|Bernina 718]].",
+          "de": "Vier Nähmaschinen aus Steckborn in der Schweiz teilen sich eine Anleitung, und die Bernina 719 wird als letzte genannt. Die anderen sind die [[maskin-bernina-708|Bernina 708]], die [[maskin-bernina-709|Bernina 709]] und die [[maskin-bernina-718|Bernina 718]]."
+        },
+        "kilder": [
+          "etsy-bernina-708-709-718-719"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-708",
+        "tekst": {
+          "no": "Artikkelen om symaskinen den deler manual med.",
+          "da": "Artiklen om symaskinen, den deler manual med.",
+          "sv": "Artikeln om symaskinen den delar manual med.",
+          "en": "The article about the sewing machine it shares a manual with.",
+          "de": "Der Artikel über die Nähmaschine, mit der sie sich die Anleitung teilt."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "id": "bernina-810",
+  "merke": "Bernina",
+  "modell": "810",
+  "klasse": "810",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-807"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705 B",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 B",
+        "da": "705 B",
+        "sv": "705 B",
+        "en": "705 B",
+        "de": "705 B"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Sju sømmer, blant annet zigzag, stretchsøm og overlock",
+        "da": "Syv sømme, blandt andet zigzag, stretchsøm og overlock",
+        "sv": "Sju sömmar, bland annat sicksack, stretchsöm och overlock",
+        "en": "Seven stitches, including zigzag, stretch stitch and overlock",
+        "de": "Sieben Stiche, darunter Zickzack, Stretchstich und Overlock"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor på 85 watt",
+        "da": "Motor på 85 watt",
+        "sv": "Motor på 85 watt",
+        "en": "85-watt motor",
+        "de": "Motor mit 85 Watt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-807-810-817"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med friarm.",
+    "da": "Symaskine fra Bernina med friarm.",
+    "sv": "Symaskin från Bernina med friarm.",
+    "en": "A Bernina sewing machine with a free arm.",
+    "de": "Nähmaschine von Bernina mit Freiarm."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Med håndtak på toppen",
+      "da": "Med håndtag på toppen",
+      "sv": "Med handtag på ovansidan",
+      "en": "With a handle on top",
+      "de": "Mit einem Griff obendrauf"
+    },
+    "sporsmal": {
+      "no": "Hva gjør du når symaskinen verken skal stå eller reise?",
+      "da": "Hvad gør du, når symaskinen hverken skal stå eller rejse?",
+      "sv": "Vad gör du när symaskinen varken ska stå eller resa?",
+      "en": "What do you do when the sewing machine is neither to stand nor to travel?",
+      "de": "Was tun, wenn die Nähmaschine weder stehen noch reisen soll?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Noen bærer symaskinen med seg på kurs. Andre lar den stå på bordet. Bernina 810 er for dem i midten: den har et håndtak på toppen, og når den ikke er i bruk, tar du over et trekk med lomme til manualen.",
+          "da": "Nogle bærer symaskinen med på kursus. Andre lader den stå på bordet. Bernina 810 er til dem midt imellem: den har et håndtag på toppen, og når den ikke er i brug, trækker du et betræk med lomme til manualen over.",
+          "sv": "Några bär med sig symaskinen på kurs. Andra låter den stå på bordet. Bernina 810 är för dem mitt emellan: den har ett handtag på ovansidan, och när den inte används trär du över ett överdrag med ficka för manualen.",
+          "en": "Some people carry the sewing machine to classes. Others leave it on the table. The Bernina 810 is for those in between: it has a handle on top, and when not in use it is covered with a sleeve that has a pocket for the manual.",
+          "de": "Manche tragen die Nähmaschine zum Kurs. Andere lassen sie auf dem Tisch stehen. Die Bernina 810 ist für alle dazwischen: Sie hat oben einen Griff, und wenn sie nicht gebraucht wird, ziehst du eine Hülle mit einer Tasche für die Anleitung darüber."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Tilbehøret ligger i en beholder som settes på friarmen. Selve symaskinen er den samme som [[maskin-bernina-807|Bernina Minimatic 807]], med de samme sju sømmene.",
+          "da": "Tilbehøret ligger i en beholder, der sættes på friarmen. Selve symaskinen er den samme som [[maskin-bernina-807|Bernina Minimatic 807]], med de samme syv sømme.",
+          "sv": "Tillbehören ligger i en behållare som sätts på friarmen. Själva symaskinen är densamma som [[maskin-bernina-807|Bernina Minimatic 807]], med samma sju sömmar.",
+          "en": "The accessories are kept in a container that goes on the free arm. The sewing machine itself is the same as the [[maskin-bernina-807|Bernina Minimatic 807]], with the same seven stitches.",
+          "de": "Das Zubehör liegt in einem Behälter, der auf den Freiarm gesteckt wird. Die Nähmaschine selbst ist dieselbe wie die [[maskin-bernina-807|Bernina Minimatic 807]], mit denselben sieben Stichen."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Tallet kan lure deg. På de andre små symaskinene fra Steckborn i Sveits betyr et ettall i midten flat plate, men Bernina 810 har friarm.",
+          "da": "Tallet kan narre dig. På de andre små symaskiner fra Steckborn i Schweiz betyder et ettal i midten flad plade, men Bernina 810 har friarm.",
+          "sv": "Siffran kan lura dig. På de andra små symaskinerna från Steckborn i Schweiz betyder en etta i mitten plan platta, men Bernina 810 har friarm.",
+          "en": "The number can mislead you. On the other small sewing machines from Steckborn in Switzerland, a one in the middle means a flat bed, but the Bernina 810 has a free arm.",
+          "de": "Die Zahl kann dich täuschen. Bei den anderen kleinen Nähmaschinen aus Steckborn in der Schweiz bedeutet eine Eins in der Mitte Flachbett, aber die Bernina 810 hat einen Freiarm."
+        },
+        "kilder": [
+          "bernina-manual-807-810-817"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Nål, trykkfot og rengjøring er beskrevet trinn for trinn på siden om [[maskin-bernina-807|Bernina Minimatic 807]].",
+          "da": "Nål, trykfod og rengøring er beskrevet trin for trin på siden om [[maskin-bernina-807|Bernina Minimatic 807]].",
+          "sv": "Nål, pressarfot och rengöring beskrivs steg för steg på sidan om [[maskin-bernina-807|Bernina Minimatic 807]].",
+          "en": "Needle, presser foot and cleaning are described step by step on the page about the [[maskin-bernina-807|Bernina Minimatic 807]].",
+          "de": "Nadel, Nähfuß und Reinigung sind auf der Seite über die [[maskin-bernina-807|Bernina Minimatic 807]] Schritt für Schritt beschrieben."
+        },
+        "kilder": [],
+        "mellomtittel": {
+          "no": "Veiledninger",
+          "da": "Vejledninger",
+          "sv": "Instruktioner",
+          "en": "Instructions",
+          "de": "Schritt für Schritt"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-807",
+        "tekst": {
+          "no": "Symaskinen den bygger på, og veiledningene.",
+          "da": "Symaskinen, den bygger på, og vejledningerne.",
+          "sv": "Symaskinen den bygger på, och instruktionerna.",
+          "en": "The sewing machine it is based on, and the instructions.",
+          "de": "Die Nähmaschine, auf der sie aufbaut, und die Schritte."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

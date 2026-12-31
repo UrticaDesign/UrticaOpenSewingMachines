@@ -1,0 +1,235 @@
+{
+  "id": "bernina-811",
+  "merke": "Bernina",
+  "modell": "811",
+  "klasse": "811",
+  "undermerker": [],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-801",
+    "bernina-812"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705 B",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 B",
+        "da": "705 B",
+        "sv": "705 B",
+        "en": "705 B",
+        "de": "705 B"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan platta",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm, nyttesømmer og automatisk knapphull",
+        "da": "Ligesøm, zigzagsøm, nyttesømme og automatisk knaphul",
+        "sv": "Raksöm, sicksacksöm, nyttosömmar och automatiskt knapphål",
+        "en": "Straight stitch, zigzag, utility stitches and automatic buttonhole",
+        "de": "Geradstich, Zickzack, Nutzstiche und automatisches Knopfloch"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med flat plate.",
+    "da": "Symaskine fra Bernina med flad plade.",
+    "sv": "Symaskin från Bernina med plan platta.",
+    "en": "A Bernina sewing machine with a flat bed.",
+    "de": "Nähmaschine von Bernina mit Flachbett."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Bernina 801 for bordet",
+      "da": "Bernina 801 til bordet",
+      "sv": "Bernina 801 för bordet",
+      "en": "The Bernina 801 for the table",
+      "de": "Die Bernina 801 für den Tisch"
+    },
+    "sporsmal": {
+      "no": "Hva forandrer seg når friarmen blir borte?",
+      "da": "Hvad ændrer sig, når friarmen er væk?",
+      "sv": "Vad ändras när friarmen är borta?",
+      "en": "What changes when the free arm is gone?",
+      "de": "Was ändert sich, wenn der Freiarm wegfällt?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Bernina 811 er omtalt noen få steder i manualen for [[maskin-bernina-801|Bernina 801]]: spolen, lampen, rengjøringen og den elektriske tilkoblingen har egne sider for den. Alt det andre er felles.",
+          "da": "Bernina 811 er omtalt få steder i manualen til [[maskin-bernina-801|Bernina 801]]: spolen, lampen, rengøringen og den elektriske tilslutning har særlige sider til den. Alt det andet er fælles.",
+          "sv": "Bernina 811 nämns på några få ställen i manualen för [[maskin-bernina-801|Bernina 801]]: spolen, lampan, rengöringen och den elektriska anslutningen har egna sidor för den. Allt annat är gemensamt.",
+          "en": "The Bernina 811 is mentioned in only a few places in the manual for the [[maskin-bernina-801|Bernina 801]]: the bobbin, the lamp, the cleaning and the electrical connection have pages of their own for it. Everything else is shared.",
+          "de": "Die Bernina 811 wird in der Anleitung zur [[maskin-bernina-801|Bernina 801]] nur an wenigen Stellen erwähnt: Spule, Lampe, Reinigung und Stromanschluss haben eigene Seiten für sie. Alles andere ist gemeinsam."
+        },
+        "kilder": [
+          "bernina-manual-801-802-811-812"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Forskjellene kommer av at Bernina 811 fra Steckborn i Sveits er flat. Spolen må settes inn på en annen måte når det ikke er noen friarm å åpne. Knapphullene syr den derimot av seg selv, akkurat som Bernina 801.",
+          "da": "Forskellene kommer af, at Bernina 811 fra Steckborn i Schweiz er flad. Spolen skal sættes i på en anden måde, når der ikke er nogen friarm at åbne. Knaphullerne syr den derimod af sig selv, ganske som Bernina 801.",
+          "sv": "Skillnaderna beror på att Bernina 811 från Steckborn i Schweiz är plan. Spolen måste sättas in på ett annat sätt när det inte finns någon friarm att öppna. Knapphålen syr den däremot av sig själv, precis som Bernina 801.",
+          "en": "The differences arise because the Bernina 811 from Steckborn in Switzerland is a flat bed. The bobbin has to be inserted in another way when there is no free arm to open. Buttonholes, on the other hand, it sews by itself, just like the Bernina 801.",
+          "de": "Die Unterschiede kommen daher, dass die Bernina 811 aus Steckborn in der Schweiz ein Flachbett hat. Die Spule muss anders eingesetzt werden, wenn es keinen Freiarm zu öffnen gibt. Knopflöcher näht sie dagegen von selbst, genau wie die Bernina 801."
+        },
+        "kilder": [
+          "bernina-manual-801-802-811-812"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den passer i et bord der symaskinen kan stå framme, og der store arbeider får god støtte. Uten automatikk for knapphull heter den [[maskin-bernina-812|Bernina 812]].",
+          "da": "Den passer i et bord, hvor symaskinen kan stå fremme, og hvor store arbejder får god støtte. Uden automatik til knaphuller hedder den [[maskin-bernina-812|Bernina 812]].",
+          "sv": "Den passar i ett bord där symaskinen kan stå framme och där stora arbeten får gott stöd. Utan automatik för knapphål heter den [[maskin-bernina-812|Bernina 812]].",
+          "en": "It fits a table where the sewing machine can stay out and large projects are well supported. Without the automatic buttonhole it is called the [[maskin-bernina-812|Bernina 812]].",
+          "de": "Sie passt in einen Tisch, in dem die Nähmaschine stehen bleiben kann und große Arbeiten gut aufliegen. Ohne Knopflochautomatik heißt sie [[maskin-bernina-812|Bernina 812]]."
+        },
+        "kilder": []
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-801",
+        "tekst": {
+          "no": "Søsteren med automatisk knapphull.",
+          "da": "Søsteren med automatisk knaphul.",
+          "sv": "Systern med automatiskt knapphål.",
+          "en": "The sister with an automatic buttonhole.",
+          "de": "Die Schwester mit automatischem Knopfloch."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

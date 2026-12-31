@@ -1,0 +1,326 @@
+{
+  "id": "bernina-808",
+  "merke": "Bernina",
+  "modell": "808",
+  "klasse": "808",
+  "undermerker": [],
+  "aar_fra": 1973,
+  "aar_til": null,
+  "datering_type": "estimat",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-809",
+    "bernina-818"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705 B",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "I salg omkring 1973, etter trykkoden på manualen",
+        "da": "I handlen omkring 1973, efter trykkoden på manualen",
+        "sv": "I handeln omkring 1973, enligt tryckkoden på manualen",
+        "en": "On sale around 1973, judging by the printing code on the manual",
+        "de": "Um 1973 im Verkauf, nach dem Druckcode der Anleitung"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 B",
+        "da": "705 B",
+        "sv": "705 B",
+        "en": "705 B",
+        "de": "705 B"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm og zigzagsøm",
+        "da": "Ligesøm og zigzagsøm",
+        "sv": "Raksöm och sicksacksöm",
+        "en": "Straight stitch and zigzag",
+        "de": "Geradstich und Zickzack"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med friarm.",
+    "da": "Symaskine fra Bernina med friarm.",
+    "sv": "Symaskin från Bernina med friarm.",
+    "en": "A Bernina sewing machine with a free arm.",
+    "de": "Nähmaschine von Bernina mit Freiarm."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Symaskinen som kom med syhefter",
+      "da": "Symaskinen, der kom med syhæfter",
+      "sv": "Symaskinen som kom med syhäften",
+      "en": "The sewing machine that came with sewing booklets",
+      "de": "Die Nähmaschine mit den Nähheften"
+    },
+    "sporsmal": {
+      "no": "Hva solgte fabrikken i tillegg til symaskinen?",
+      "da": "Hvad solgte fabrikken ud over symaskinen?",
+      "sv": "Vad sålde fabriken utöver symaskinen?",
+      "en": "What did the factory sell besides the sewing machine?",
+      "de": "Was verkaufte die Fabrik außer der Nähmaschine?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Midt i manualen til Bernina 808 ligger det reklame for noe helt annet enn symaskiner. Bernina ga også ut syhefter, og til sammen viser fem av dem 300 fargelagte modeller for store og små, til hverdag, sport, sommer og vinter. Snittmønstre kunne kjøpes til hver av dem.",
+          "da": "Midt i manualen til Bernina 808 ligger der reklame for noget helt andet end symaskiner. Bernina udgav også syhæfter, og tilsammen viser fem af dem 300 farvelagte modeller til store og små, til hverdag, sport, sommer og vinter. Snitmønstre kunne købes til hver af dem.",
+          "sv": "Mitt i manualen till Bernina 808 finns reklam för något helt annat än symaskiner. Bernina gav också ut syhäften, och tillsammans visar fem av dem 300 modeller i färg för stora och små, till vardag, sport, sommar och vinter. Mönster kunde köpas till var och en av dem.",
+          "en": "In the middle of the manual for the Bernina 808 is an advertisement for something quite different from sewing machines. Bernina also published sewing booklets, and together five of them show 300 designs in colour for young and old, for everyday, sport, summer and winter. Patterns could be bought for each of them.",
+          "de": "Mitten in der Anleitung zur Bernina 808 steht Werbung für etwas ganz anderes als Nähmaschinen. Bernina gab auch Nähhefte heraus, und fünf davon zeigen zusammen 300 farbige Modelle für Groß und Klein, für Alltag, Sport, Sommer und Winter. Zu jedem gab es Schnittmuster zu kaufen."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Heftene handlet om mer enn klær. Ett viser monogrammer i alle størrelser, og ett lærer bort broderi på frihånd. Fabrikken i Steckborn i Sveits solgte altså ikke bare en symaskin, men også noe å bruke den til.",
+          "da": "Hæfterne handlede om mere end tøj. Ét viser monogrammer i alle størrelser, og ét lærer frihåndsbroderi fra sig. Fabrikken i Steckborn i Schweiz solgte altså ikke kun en symaskine, men også noget at bruge den til.",
+          "sv": "Häftena handlade om mer än kläder. Ett visar monogram i alla storlekar, och ett lär ut broderi på fri hand. Fabriken i Steckborn i Schweiz sålde alltså inte bara en symaskin, utan också något att använda den till.",
+          "en": "The booklets were about more than clothes. One shows monograms in every size, and one teaches freehand embroidery. So the factory in Steckborn in Switzerland sold not just a sewing machine but also something to use it for.",
+          "de": "Die Hefte handelten von mehr als Kleidung. Eines zeigt Monogramme in allen Größen, und eines lehrt das freihändige Sticken. Die Fabrik in Steckborn in der Schweiz verkaufte also nicht nur eine Nähmaschine, sondern auch etwas, wofür man sie brauchen konnte."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Koden «73/7» tyder på at heftet ble trykt i juli 1973. Reklamen er på blant annet tysk, fransk, italiensk, engelsk, nederlandsk og svensk, så symaskinen ble solgt i mange land.",
+          "da": "Koden «73/7» tyder på, at hæftet blev trykt i juli 1973. Reklamen er på blandt andet tysk, fransk, italiensk, engelsk, hollandsk og svensk, så symaskinen blev solgt i mange lande.",
+          "sv": "Koden «73/7» tyder på att häftet trycktes i juli 1973. Reklamen är på bland annat tyska, franska, italienska, engelska, nederländska och svenska, så symaskinen såldes i många länder.",
+          "en": "The code «73/7» suggests that the booklet was printed in July 1973. The advertisement is in German, French, Italian, English, Dutch and Swedish, among others, so the sewing machine was sold in many countries.",
+          "de": "Der Code «73/7» deutet darauf hin, dass das Heft im Juli 1973 gedruckt wurde. Die Werbung ist unter anderem auf Deutsch, Französisch, Italienisch, Englisch, Niederländisch und Schwedisch, die Nähmaschine wurde also in vielen Ländern verkauft."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ],
+        "mellomtittel": {
+          "no": "Trykt sommeren 1973",
+          "da": "Trykt sommeren 1973",
+          "sv": "Tryckt sommaren 1973",
+          "en": "Printed in the summer of 1973",
+          "de": "Gedruckt im Sommer 1973"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Fire symaskiner deler manualen. Bernina 808 har friarm og zigzag. [[maskin-bernina-809|Bernina 809]] har friarm og rettsøm, [[maskin-bernina-818|Bernina 818]] er flat med zigzag, og [[maskin-bernina-819|Bernina 819]] er flat med rettsøm.",
+          "da": "Fire symaskiner deler manualen. Bernina 808 har friarm og zigzag. [[maskin-bernina-809|Bernina 809]] har friarm og ligesøm, [[maskin-bernina-818|Bernina 818]] er flad med zigzag, og [[maskin-bernina-819|Bernina 819]] er flad med ligesøm.",
+          "sv": "Fyra symaskiner delar manualen. Bernina 808 har friarm och sicksack. [[maskin-bernina-809|Bernina 809]] har friarm och raksöm, [[maskin-bernina-818|Bernina 818]] är plan med sicksack, och [[maskin-bernina-819|Bernina 819]] är plan med raksöm.",
+          "en": "Four sewing machines share the manual. The Bernina 808 has a free arm and zigzag. The [[maskin-bernina-809|Bernina 809]] has a free arm and straight stitch, the [[maskin-bernina-818|Bernina 818]] is a flat bed with zigzag, and the [[maskin-bernina-819|Bernina 819]] is a flat bed with straight stitch.",
+          "de": "Vier Nähmaschinen teilen sich die Anleitung. Die Bernina 808 hat Freiarm und Zickzack. Die [[maskin-bernina-809|Bernina 809]] hat Freiarm und Geradstich, die [[maskin-bernina-818|Bernina 818]] hat Flachbett und Zickzack, und die [[maskin-bernina-819|Bernina 819]] hat Flachbett und Geradstich."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den har friarm og to knapper som Bernina 809 mangler: en for zigzagbredde og en for nålstilling.",
+          "da": "Den har friarm og to knapper, som Bernina 809 mangler: en til zigzagbredde og en til nålestilling.",
+          "sv": "Den har friarm och två rattar som Bernina 809 saknar: en för sicksackbredd och en för nålläge.",
+          "en": "It has a free arm and two knobs that the Bernina 809 lacks: one for zigzag width and one for needle position.",
+          "de": "Sie hat einen Freiarm und zwei Knöpfe, die der Bernina 809 fehlen: einen für die Zickzackbreite und einen für die Nadelstellung."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Mange arbeider går lettere når symaskinen går sakte. Skyv bryteren til venstre, så går den med halv fart. Det hjelper når du skal rundt en krage, eller når noen skal lære å sy.",
+          "da": "Meget arbejde går lettere, når symaskinen går langsomt. Skub kontakten til venstre, så går den med halv fart. Det hjælper, når du skal rundt om en krave, eller når nogen skal lære at sy.",
+          "sv": "Många arbeten går lättare när symaskinen går sakta. Skjut reglaget åt vänster, så går den med halv fart. Det hjälper när du ska runt en krage, eller när någon ska lära sig sy.",
+          "en": "Many jobs are easier when the sewing machine runs slowly. Push the switch to the left, and it runs at half speed. It helps when you are going round a collar, or when someone is learning to sew.",
+          "de": "Viele Arbeiten gehen leichter, wenn die Nähmaschine langsam läuft. Schiebe den Schalter nach links, dann läuft sie mit halbem Tempo. Das hilft, wenn du um einen Kragen nähst oder wenn jemand nähen lernt."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ],
+        "mellomtittel": {
+          "no": "Sy med halv fart",
+          "da": "Sy med halv fart",
+          "sv": "Sy med halv fart",
+          "en": "Sew at half speed",
+          "de": "Mit halbem Tempo nähen"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Kofferten lukker seg bare når alt ligger på sin plass. Går ikke lokket igjen, bør du ikke presse. Ta ut pedalen og ledningen, og prøv på nytt.",
+          "da": "Kufferten lukker kun, når alt ligger på sin plads. Går låget ikke i, bør du ikke presse. Tag pedalen og ledningen ud, og prøv igen.",
+          "sv": "Väskan går bara att stänga när allt ligger på sin plats. Går locket inte igen ska du inte trycka. Ta ut pedalen och sladden och försök igen.",
+          "en": "The case closes only when everything is in its place. If the lid will not shut, do not force it. Take out the pedal and the cord, and try again.",
+          "de": "Der Koffer schließt nur, wenn alles an seinem Platz liegt. Geht der Deckel nicht zu, solltest du nicht drücken. Nimm Pedal und Kabel heraus und versuche es noch einmal."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ],
+        "mellomtittel": {
+          "no": "Pakk den riktig",
+          "da": "Pak den rigtigt",
+          "sv": "Packa den rätt",
+          "en": "Pack it correctly",
+          "de": "Richtig einpacken"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-809",
+        "tekst": {
+          "no": "Den samme uten zigzag.",
+          "da": "Den samme uden zigzag.",
+          "sv": "Densamma utan sicksack.",
+          "en": "The same without zigzag.",
+          "de": "Dieselbe ohne Zickzack."
+        }
+      },
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-818",
+        "tekst": {
+          "no": "Den samme på flat plate.",
+          "da": "Den samme på flad plade.",
+          "sv": "Densamma på plan platta.",
+          "en": "The same with a flat bed.",
+          "de": "Dieselbe mit Flachbett."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

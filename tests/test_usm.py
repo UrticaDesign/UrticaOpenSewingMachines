@@ -29,7 +29,7 @@ class Data(unittest.TestCase):
         sider = {s for s in usm.TEMASIDER if d.get(s, {}).get("fortelling")} | {"maskin-" + m["id"] for m in d["maskiner"] if m.get("artikkel")}
         personer = {s for s in usm.TEMASIDER if d.get(s, {}).get("person")}
         self.assertEqual(sider - set(logg), set())
-        self.assertTrue(set(logg) - sider - personer <= {*usm.TEMASIDER, "sytips"})
+        self.assertTrue(set(logg) - sider - personer <= {*usm.TEMASIDER, "sytips"} | {"merke-" + k.lower() for k, x in d["merker"].items() if "artikkel" in x})
         self.assertNotIn("logg", d)
         self.assertTrue('"logg":' in usm.html(d, "redaktor"))
         for utgave in ("utkast", "offentlig"):
@@ -84,7 +84,7 @@ class Data(unittest.TestCase):
 
     def test_maskinene_er_med(self):
         ider = {m["id"] for m in self.d["maskiner"]}
-        self.assertGreaterEqual(len(ider), 136)
+        self.assertGreaterEqual(len(ider), 174)
         self.assertLessEqual({"elna-1-grasshopper", "singer-201k", "japansk-ha-1", "pfaff-31", "necchi-bu"}, ider)
 
     def test_historien_viser_bare_godkjente_kilder(self):
@@ -187,6 +187,21 @@ class Data(unittest.TestCase):
         a["veier"][0]["til"] = "finnes-ikke"
         self.assertEqual(len(usm.kontroller_fortellinger(self.d, kilder)), 3)
 
+    def test_valgfrie_avsnitt_skjules_uten_at_artikkelen_blir_borte(self):
+        f = self.d["alfa"]["fortelling"]
+        valgfrie = {i for x in f["avsnitt"] if x.get("valgfri") for i in x["kilder"]}
+        faste = {i for x in f["avsnitt"] + f["stripe"] + f["oppsummering"]["avsnitt"] if not x.get("valgfri") for i in x["kilder"]}
+        nye = valgfrie - faste
+        self.assertTrue(nye)
+        for k in self.d["kilder"]:
+            k["status"] = "unchecked" if k["id"] in nye else "approved"
+        ut = usm.bare_godkjent(self.d)["alfa"]["fortelling"]["avsnitt"]
+        self.assertFalse(any(set(x["kilder"]) & nye for x in ut))
+        self.assertEqual(len(ut), sum(not set(x["kilder"]) & nye for x in f["avsnitt"]))
+        forste = next(x for x in f["avsnitt"] if "mellomtittel" in x and not x.get("valgfri"))
+        forste["valgfri"] = True
+        self.assertTrue(any("valgfritt avsnitt" in x for x in usm.kontroller_fortellinger(self.d, {k["id"]: k for k in self.d["kilder"]})))
+
     def test_fortellinger_har_aar_nettverket_kan_lese(self):
         kilder = {k["id"] for k in self.d["kilder"]}
         self.d["casas"]["fortelling"]["stripe"][0]["aar"] = "ca. 1932"
@@ -267,6 +282,13 @@ class Data(unittest.TestCase):
         x["tekst"]["de"] = x["tekst"]["de"].replace("[[casas|", "[[finnes-ikke|")
         self.d["barthelemy-thimonnier"]["bilde"]["kilder"] = ["finnes-ikke"]
         self.assertEqual(2, len(usm.kontroller_personer(self.d, kilder)))
+
+    def test_bilder_paa_symaskinsidene_folger_kilden(self):
+        self.assertIn("data", usm.maskinavsnitt(next(m for m in usm.med_bilder(self.d, "utkast")["maskiner"] if m["id"] == "husqvarna-freja"))[0]["bilde"])
+        d = copy.deepcopy(self.d)
+        next(k for k in d["kilder"] if k["id"] == "kb-husqvarna-freja-priskurant")["status"] = "unchecked"
+        ut = usm.bare_godkjent(d)
+        self.assertFalse(any("bilde" in x for m in ut["maskiner"] if m["id"] == "husqvarna-freja" for x in usm.maskinavsnitt(m)))
 
     def test_bilder_som_ikke_er_avklart_er_bare_for_redaktoren(self):
         d = copy.deepcopy(self.d)

@@ -1,0 +1,263 @@
+{
+  "id": "bernina-802",
+  "merke": "Bernina",
+  "modell": "802",
+  "klasse": "802",
+  "undermerker": [
+    "802 Sport"
+  ],
+  "aar_fra": null,
+  "aar_til": null,
+  "datering_type": "ukjent",
+  "dato_presisjon": "ukjent",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-801",
+    "bernina-812"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag"
+  ],
+  "drivverk": [
+    "integrert_motor"
+  ],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705 B",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "Årstallet er ikke bekreftet",
+        "da": "Årstallet er ikke bekræftet",
+        "sv": "Årtalet är inte bekräftat",
+        "en": "The year is not confirmed",
+        "de": "Das Jahr ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 B",
+        "da": "705 B",
+        "sv": "705 B",
+        "en": "705 B",
+        "de": "705 B"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og nyttesømmer",
+        "da": "Ligesøm, zigzagsøm og nyttesømme",
+        "sv": "Raksöm, sicksacksöm och nyttosömmar",
+        "en": "Straight stitch, zigzag and utility stitches",
+        "de": "Geradstich, Zickzack und Nutzstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Motor på 90 watt",
+        "da": "Motor på 90 watt",
+        "sv": "Motor på 90 watt",
+        "en": "90-watt motor",
+        "de": "Motor mit 90 Watt"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med friarm.",
+    "da": "Symaskine fra Bernina med friarm.",
+    "sv": "Symaskin från Bernina med friarm.",
+    "en": "A Bernina sewing machine with a free arm.",
+    "de": "Nähmaschine von Bernina mit Freiarm."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Ett ord fra Bernina 801",
+      "da": "Ét ord fra Bernina 801",
+      "sv": "Ett ord från Bernina 801",
+      "en": "One word from the Bernina 801",
+      "de": "Ein Wort von der Bernina 801 entfernt"
+    },
+    "sporsmal": {
+      "no": "Hvor mye betyr det å mangle én knapp?",
+      "da": "Hvor meget betyder det at mangle én knap?",
+      "sv": "Hur mycket betyder det att sakna en knapp?",
+      "en": "How much does it matter to lack one knob?",
+      "de": "Wie viel macht es aus, wenn ein Knopf fehlt?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Forskjellen mellom Bernina 802 og [[maskin-bernina-801|Bernina 801]] får plass i ett ord i manualen: knapphullautomatikken. Den har Bernina 801, men ikke Bernina 802.",
+          "da": "Forskellen på Bernina 802 og [[maskin-bernina-801|Bernina 801]] kan siges med ét ord i manualen: knaphulsautomatikken. Den har Bernina 801, men ikke Bernina 802.",
+          "sv": "Skillnaden mellan Bernina 802 och [[maskin-bernina-801|Bernina 801]] ryms i ett ord i manualen: knapphålsautomatiken. Den har Bernina 801, men inte Bernina 802.",
+          "en": "The difference between the Bernina 802 and the [[maskin-bernina-801|Bernina 801]] fits in one phrase in the manual: the automatic buttonhole. The Bernina 801 has it, the Bernina 802 does not.",
+          "de": "Der Unterschied zwischen der Bernina 802 und der [[maskin-bernina-801|Bernina 801]] passt in ein Wort der Anleitung: die Knopflochautomatik. Die Bernina 801 hat sie, die Bernina 802 nicht."
+        },
+        "kilder": [
+          "bernina-manual-801-802-811-812"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Knapphull kan du sy likevel. Da stiller du zigzagen selv, først smal for kanten, så bred for enden, og tilbake igjen. Manualen har en egen side om det.",
+          "da": "Knaphuller kan du alligevel sy. Så indstiller du selv zigzaggen, først smal til kanten, så bred til enden og tilbage igen. Manualen har en særlig side om det.",
+          "sv": "Knapphål kan du sy ändå. Då ställer du in sicksacken själv, först smal för kanten, sedan bred för änden och tillbaka igen. Manualen har en egen sida om det.",
+          "en": "You can sew buttonholes all the same. You then set the zigzag yourself, first narrow for the edge, then wide for the end, and back again. The manual has a page of its own on this.",
+          "de": "Knopflöcher kannst du trotzdem nähen. Dann stellst du den Zickzack selbst ein, zuerst schmal für die Raupe, dann breit für das Ende und wieder zurück. Die Anleitung hat dafür eine eigene Seite."
+        },
+        "kilder": [
+          "bernina-manual-801-802-811-812"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Resten er felles: friarm, motor på 90 watt, 1100 sting i minuttet og innebygde nyttesømmer. Bernina i Steckborn i Sveits laget også en Sport-utgave. Den har blindsting, universalsøm og bølgekant, akkurat som Bernina 801 Sport.",
+          "da": "Resten er fælles: friarm, motor på 90 watt, 1100 sting i minuttet og indbyggede nyttesømme. Bernina i Steckborn i Schweiz lavede også en Sport-udgave. Den har blindsting, universalsøm og bølgekant, ganske som Bernina 801 Sport.",
+          "sv": "Resten är gemensamt: friarm, motor på 90 watt, 1100 stygn i minuten och inbyggda nyttosömmar. Bernina i Steckborn i Schweiz gjorde också en Sport-version. Den har blindstygn, universalsöm och vågkant, precis som Bernina 801 Sport.",
+          "en": "The rest is shared: free arm, 90-watt motor, 1,100 stitches a minute and built-in utility stitches. Bernina in Steckborn in Switzerland also made a Sport version. It has blind stitch, universal stitch and a wavy edge, just like the Bernina 801 Sport.",
+          "de": "Der Rest ist gemeinsam: Freiarm, Motor mit 90 Watt, 1100 Stiche in der Minute und eingebaute Nutzstiche. Bernina in Steckborn in der Schweiz machte auch eine Sport-Ausführung. Sie hat Blindstich, Universalstich und Wellenkante, genau wie die Bernina 801 Sport."
+        },
+        "kilder": [
+          "bernina-manual-801-802-811-812",
+          "bernina-manual-801-802-803-sport"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den har friarm og velger for nyttesømmer, men ingen egen knapp for knapphull.",
+          "da": "Den har friarm og vælger til nyttesømme, men ingen særlig knap til knaphuller.",
+          "sv": "Den har friarm och väljare för nyttosömmar, men ingen egen knapp för knapphål.",
+          "en": "It has a free arm and a selector for utility stitches, but no separate knob for buttonholes.",
+          "de": "Sie hat einen Freiarm und einen Wähler für Nutzstiche, aber keinen eigenen Knopf für Knopflöcher."
+        },
+        "kilder": [
+          "bernina-manual-801-802-811-812"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-bernina-801",
+        "tekst": {
+          "no": "Søsteren med automatisk knapphull.",
+          "da": "Søsteren med automatisk knaphul.",
+          "sv": "Systern med automatiskt knapphål.",
+          "en": "The sister with an automatic buttonhole.",
+          "de": "Die Schwester mit automatischem Knopfloch."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}

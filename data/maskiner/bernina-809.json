@@ -1,0 +1,272 @@
+{
+  "id": "bernina-809",
+  "merke": "Bernina",
+  "modell": "809",
+  "klasse": "809",
+  "undermerker": [],
+  "aar_fra": 1973,
+  "aar_til": null,
+  "datering_type": "estimat",
+  "dato_presisjon": "aar",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Steckborn",
+      "region": "",
+      "land": "Sveits",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [
+    "bernina-808",
+    "bernina-819"
+  ],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "705 B",
+  "naal_flat_side": "bak",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "I salg omkring 1973, etter trykkoden på manualen",
+        "da": "I handlen omkring 1973, efter trykkoden på manualen",
+        "sv": "I handeln omkring 1973, enligt tryckkoden på manualen",
+        "en": "On sale around 1973, judging by the printing code on the manual",
+        "de": "Um 1973 im Verkauf, nach dem Druckcode der Anleitung"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Steckborn, Sveits",
+        "da": "Steckborn, Schweiz",
+        "sv": "Steckborn, Schweiz",
+        "en": "Steckborn, Switzerland",
+        "de": "Steckborn, Schweiz"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naalretning": {
+      "tekst": {
+        "no": "Flat side bak, lang rille mot deg",
+        "da": "Flad side bagtil, lang rille mod dig",
+        "sv": "Platt sida bakåt, lång ränna mot dig",
+        "en": "Flat side at the back, long groove towards you",
+        "de": "Flache Seite hinten, lange Rille zu dir"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "705 B",
+        "da": "705 B",
+        "sv": "705 B",
+        "en": "705 B",
+        "de": "705 B"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spolen er ikke bekreftet",
+        "da": "Spolen er ikke bekræftet",
+        "sv": "Spolen är inte bekräftad",
+        "en": "The bobbin is not confirmed",
+        "de": "Die Spule ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-808-809-818-819"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drevet er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra Bernina med friarm.",
+    "da": "Symaskine fra Bernina med friarm.",
+    "sv": "Symaskin från Bernina med friarm.",
+    "en": "A Bernina sewing machine with a free arm.",
+    "de": "Nähmaschine von Bernina mit Freiarm."
+  },
+  "omtale": {
+    "historie": [],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Rett fram i 1973",
+      "da": "Ligeud i 1973",
+      "sv": "Rakt fram 1973",
+      "en": "Straight ahead in 1973",
+      "de": "Geradeaus im Jahr 1973"
+    },
+    "sporsmal": {
+      "no": "Hvem trengte en ny symaskin uten zigzag?",
+      "da": "Hvem havde brug for en ny symaskine uden zigzag?",
+      "sv": "Vem behövde en ny symaskin utan sicksack?",
+      "en": "Who needed a new sewing machine without zigzag?",
+      "de": "Wer brauchte eine neue Nähmaschine ohne Zickzack?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "I 1973 kunne du fortsatt kjøpe en ny Bernina som ikke sydde zigzag. Bernina 809 fra Steckborn i Sveits har friarm som [[maskin-bernina-808|Bernina 808]], men knappene for zigzag og nålstilling er borte.",
+          "da": "I 1973 kunne du stadig købe en ny Bernina, der ikke syede zigzag. Bernina 809 fra Steckborn i Schweiz har friarm som [[maskin-bernina-808|Bernina 808]], men knapperne til zigzag og nålestilling er væk.",
+          "sv": "År 1973 kunde du fortfarande köpa en ny Bernina som inte sydde sicksack. Bernina 809 från Steckborn i Schweiz har friarm som [[maskin-bernina-808|Bernina 808]], men rattarna för sicksack och nålläge är borta.",
+          "en": "In 1973 you could still buy a new Bernina that did not sew zigzag. The Bernina 809 from Steckborn in Switzerland has a free arm like the [[maskin-bernina-808|Bernina 808]], but the knobs for zigzag and needle position are gone.",
+          "de": "1973 konntest du noch immer eine neue Bernina kaufen, die keinen Zickzack nähte. Die Bernina 809 aus Steckborn in der Schweiz hat einen Freiarm wie die [[maskin-bernina-808|Bernina 808]], aber die Knöpfe für Zickzack und Nadelstellung fehlen."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Innholdslisten blir kort av det. Knapphull og satengsting er ikke med, men stopping, glidelås, fald, biser og rynking er det.",
+          "da": "Indholdslisten bliver kort af det. Knaphuller og satinsting er ikke med, men stopning, lynlås, søm, biser og rynkning er det.",
+          "sv": "Innehållsförteckningen blir kort av det. Knapphål och satinstygn är inte med, men stoppning, blixtlås, fåll, passpoaler och rynkning är det.",
+          "en": "That makes the table of contents short. Buttonholes and satin stitch are not included, but darning, zips, hems, piping and gathering are.",
+          "de": "Das Inhaltsverzeichnis wird dadurch kurz. Knopflöcher und Satinstich sind nicht dabei, wohl aber Stopfen, Reißverschluss, Saum, Paspeln und Kräuseln."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "En rettsømsymaskin med friarm var ikke noe nytt fra fabrikken. [[maskin-bernina-121|Bernina 121]] var den samme ideen tretti år før. Kanskje ble Bernina 809 kjøpt av skoler og av folk som ville ha noe enkelt som varte.",
+          "da": "En ligesømssymaskine med friarm var ikke noget nyt fra fabrikken. [[maskin-bernina-121|Bernina 121]] var den samme idé tredive år før. Måske blev Bernina 809 købt af skoler og af folk, der ville have noget enkelt, som holdt.",
+          "sv": "En raksömssymaskin med friarm var inget nytt från fabriken. [[maskin-bernina-121|Bernina 121]] var samma idé trettio år tidigare. Kanske köptes Bernina 809 av skolor och av folk som ville ha något enkelt som höll.",
+          "en": "A straight-stitch sewing machine with a free arm was nothing new from the factory. The [[maskin-bernina-121|Bernina 121]] was the same idea thirty years earlier. Perhaps the Bernina 809 was bought by schools and by people who wanted something simple that lasted.",
+          "de": "Eine Geradstichnähmaschine mit Freiarm war für die Fabrik nichts Neues. Die [[maskin-bernina-121|Bernina 121]] war dreißig Jahre zuvor dieselbe Idee. Vielleicht wurde die Bernina 809 von Schulen gekauft und von Leuten, die etwas Einfaches und Haltbares wollten."
+        },
+        "kilder": []
+      },
+      {
+        "tekst": {
+          "no": "Den har friarm, men ingen knapp for zigzagbredde.",
+          "da": "Den har friarm, men ingen knap til zigzagbredde.",
+          "sv": "Den har friarm, men ingen ratt för sicksackbredd.",
+          "en": "It has a free arm, but no knob for zigzag width.",
+          "de": "Sie hat einen Freiarm, aber keinen Knopf für die Zickzackbreite."
+        },
+        "kilder": [
+          "bernina-manual-808-809-818-819"
+        ],
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        }
+      },
+      {
+        "tekst": {
+          "no": "Når nålen alltid går rett ned på samme sted, er det lett å sy jevnt langs en kant. La stoffkanten følge kanten av trykkfoten, og se på den, ikke på nålen.",
+          "da": "Når nålen altid går lige ned samme sted, er det let at sy jævnt langs en kant. Lad stofkanten følge trykfodens kant, og se på den, ikke på nålen.",
+          "sv": "När nålen alltid går rakt ner på samma ställe är det lätt att sy jämnt längs en kant. Låt tygkanten följa pressarfotens kant, och titta på den, inte på nålen.",
+          "en": "When the needle always goes straight down in the same place, it is easy to sew evenly along an edge. Let the edge of the fabric follow the edge of the presser foot, and look at that, not at the needle.",
+          "de": "Wenn die Nadel immer an derselben Stelle gerade hinuntergeht, ist es leicht, gleichmäßig an einer Kante entlang zu nähen. Lass die Stoffkante an der Kante des Nähfußes entlanglaufen und sieh dorthin, nicht auf die Nadel."
+        },
+        "kilder": [],
+        "mellomtittel": {
+          "no": "Tips når du syr",
+          "da": "Tips, når du syr",
+          "sv": "Tips när du syr",
+          "en": "Tips when you sew",
+          "de": "Tipps beim Nähen"
+        }
+      }
+    ],
+    "veier": [
+      {
+        "slag": "for",
+        "til": "maskin-bernina-121",
+        "tekst": {
+          "no": "Den første med friarm og bare rettsøm.",
+          "da": "Den første med friarm og kun ligesøm.",
+          "sv": "Den första med friarm och bara raksöm.",
+          "en": "The first with a free arm and straight stitch only.",
+          "de": "Die erste mit Freiarm und nur Geradstich."
+        }
+      }
+    ],
+    "erstatter_omtale": true
+  }
+}
