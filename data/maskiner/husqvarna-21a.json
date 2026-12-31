@@ -1,0 +1,315 @@
+{
+  "id": "husqvarna-21a",
+  "merke": "Husqvarna",
+  "modell": "21 A",
+  "klasse": "21",
+  "undermerker": [
+    "21A",
+    "Automatic",
+    "Viking",
+    "Nordic Husqvarna"
+  ],
+  "aar_fra": 1961,
+  "aar_til": 1966,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [
+    "fotpedal"
+  ],
+  "arm": "friarm",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1961–1966",
+        "da": "1961–1966",
+        "sv": "1961–1966",
+        "en": "1961–1966",
+        "de": "1961–1966"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og mønstersøm",
+        "da": "Ligesøm, zigzagsøm og mønstersøm",
+        "sv": "Raksöm, sicksacksöm och mönstersöm",
+        "en": "Straight, zigzag and pattern stitches",
+        "de": "Geradstich, Zickzackstich und Musterstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21a-manual"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Elektrisk motor",
+        "da": "Elektrisk motor",
+        "sv": "Elektrisk motor",
+        "en": "Electric motor",
+        "de": "Elektromotor"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21a-manual"
+      ]
+    },
+    "betjening": {
+      "tekst": {
+        "no": "Fotpedal",
+        "da": "Fodpedal",
+        "sv": "Fotpedal",
+        "en": "Foot pedal",
+        "de": "Fußpedal"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "husqvarna-21a-manual"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Friarm",
+        "da": "Friarm",
+        "sv": "Friarm",
+        "en": "Free arm",
+        "de": "Freiarm"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spoletypen er ikke bekreftet",
+        "da": "Spoletypen er ikke bekræftet",
+        "sv": "Spoltypen är inte bekräftad",
+        "en": "The bobbin type is not confirmed",
+        "de": "Der Spulentyp ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Les av merkeplaten på din symaskin.",
+        "da": "Varierer. Aflæs mærkepladen på din symaskine.",
+        "sv": "Varierar. Läs av märkplåten på din symaskin.",
+        "en": "Varies. Read the plate on your sewing machine.",
+        "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine ab."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Friarmssymaskin med tre løse mønstersatser, A, B og C.",
+    "da": "Friarmssymaskine med tre løse mønstersæt, A, B og C.",
+    "sv": "Friarmssymaskin med tre lösa mönstersatser, A, B och C.",
+    "en": "Free-arm sewing machine with three loose cam sets, A, B and C.",
+    "de": "Freiarmnähmaschine mit drei losen Mustersätzen, A, B und C."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Husqvarna 21 A ble laget fra 1961 til 1966. Den het Viking i USA og Nordic Husqvarna i Canada.",
+          "da": "Husqvarna 21 A blev lavet fra 1961 til 1966. Den hed Viking i USA og Nordic Husqvarna i Canada.",
+          "sv": "Husqvarna 21 A tillverkades från 1961 till 1966. Den hette Viking i USA och Nordic Husqvarna i Kanada.",
+          "en": "The Husqvarna 21 A was made from 1961 to 1966. It was called Viking in the USA and Nordic Husqvarna in Canada.",
+          "de": "Die Husqvarna 21 A wurde von 1961 bis 1966 gebaut. In den USA hieß sie Viking, in Kanada Nordic Husqvarna."
+        },
+        "kilder": [
+          "heltborg-husqvarna",
+          "husqvarna-21a-manual"
+        ]
+      }
+    ],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Kjent under tre navn",
+      "da": "Kendt under tre navne",
+      "sv": "Känd under tre namn",
+      "en": "Known by three names",
+      "de": "Bekannt unter drei Namen"
+    },
+    "sporsmal": {
+      "no": "Hvorfor kan den samme symaskinen hete Husqvarna, Viking og Nordic Husqvarna?",
+      "da": "Hvorfor kan den samme symaskine hedde Husqvarna, Viking og Nordic Husqvarna?",
+      "sv": "Varför kan samma symaskin heta Husqvarna, Viking och Nordic Husqvarna?",
+      "en": "Why can the same sewing machine be called Husqvarna, Viking and Nordic Husqvarna?",
+      "de": "Warum kann dieselbe Nähmaschine Husqvarna, Viking und Nordic Husqvarna heißen?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "På omslaget til det engelske heftet står det en opplysning som sparer dagens eiere for mye leting. Husqvarna 21 A er kjent som Viking i USA og Nordic Husqvarna i Canada. Har du en gammel Viking 21 A, er altså heftet til Husqvarna 21 A det riktige.",
+          "da": "På omslaget af det engelske hæfte står en oplysning, der sparer nutidens ejere for megen leden. Husqvarna 21 A er kendt som Viking i USA og Nordic Husqvarna i Canada. Har du en gammel Viking 21 A, er hæftet til Husqvarna 21 A altså det rigtige.",
+          "sv": "På omslaget till det engelska häftet står en upplysning som besparar dagens ägare mycket letande. Husqvarna 21 A är känd som Viking i USA och Nordic Husqvarna i Kanada. Har du en gammal Viking 21 A är alltså häftet till Husqvarna 21 A det rätta.",
+          "en": "The cover of the English booklet carries a piece of information that spares today's owners a lot of searching. The Husqvarna 21 A is known as Viking in the USA and Nordic Husqvarna in Canada. So if you have an old Viking 21 A, the booklet for the Husqvarna 21 A is the right one.",
+          "de": "Auf dem Umschlag des englischen Heftes steht ein Hinweis, der viel Suchen erspart. Die Husqvarna 21 A heißt in den USA Viking und in Kanada Nordic Husqvarna. Wer eine alte Viking 21 A hat, braucht also das Heft zur Husqvarna 21 A."
+        },
+        "kilder": [
+          "husqvarna-21a-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Tonen i heftet er lett. Husqvarna Automatic skal «put skill into your fingers and make sewing fun», gi fingrene ferdigheter og gjøre syingen morsom. Den som tenker på å hoppe over bruksanvisningen, får et kort råd: «Don't.»",
+          "da": "Tonen i hæftet er let. Husqvarna Automatic skal »put skill into your fingers and make sewing fun«, give fingrene færdigheder og gøre syningen sjov. Den, der overvejer at springe brugsanvisningen over, får et kort råd: »Don't.« Lad være.",
+          "sv": "Tonen i häftet är lätt. Husqvarna Automatic ska ”put skill into your fingers and make sewing fun”, ge fingrarna färdighet och göra sömnaden rolig. Den som funderar på att hoppa över bruksanvisningen får ett kort råd: ”Don't.” Gör inte det.",
+          "en": "The tone of the booklet is light. The Husqvarna Automatic will “put skill into your fingers and make sewing fun”. Anyone thinking of skipping the instructions gets a short piece of advice: “Don't.”",
+          "de": "Der Ton des Heftes ist locker. Die Husqvarna Automatic soll „put skill into your fingers and make sewing fun“, den Fingern Geschick geben und Nähen zum Vergnügen machen. Wer die Anleitung überspringen will, bekommt einen kurzen Rat: „Don't.“ Lieber nicht."
+        },
+        "kilder": [
+          "husqvarna-21a-manual"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Det kan virke overdrevet at en symaskin gir ferdigheter. Men mye av det som er vanskelig for hånd, som å holde stingene jevne og like brede, tar mønsterskivene seg av. Skivene sitter i tre løse satser, A, B og C, som du bytter etter hva du skal sy.",
+          "da": "Det kan virke overdrevet, at en symaskine giver færdigheder. Men meget af det, der er svært i hånden, som at holde stingene jævne og lige brede, tager mønsterskiverne sig af. Skiverne sidder i tre løse sæt, A, B og C, som du skifter efter, hvad du skal sy.",
+          "sv": "Det kan verka överdrivet att en symaskin ger färdighet. Men mycket av det som är svårt för hand, som att hålla stygnen jämna och lika breda, tar mönsterskivorna hand om. Skivorna sitter i tre lösa satser, A, B och C, som du byter efter vad du ska sy.",
+          "en": "It may seem an exaggeration that a sewing machine gives you skill. But much of what is difficult by hand, such as keeping stitches even and equally wide, is taken care of by the pattern discs. The discs come in three loose sets, A, B and C, which you change according to what you are sewing.",
+          "de": "Dass eine Nähmaschine Geschick verleiht, mag übertrieben klingen. Doch vieles, was von Hand schwierig ist, etwa gleichmäßige und gleich breite Stiche, übernehmen die Musterscheiben. Sie sitzen in drei losen Sätzen, A, B und C, die man je nach Arbeit wechselt."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "En samler har tatt en symaskin i klasse 21 fra hverandre og forteller hva som ligger under lakken: nesten bare metall, to kileremmer fra motoren og tre skiver med fem sting hver. Alt metallet gjør den tung, og derfor står den støtt.",
+          "da": "En samler har skilt en symaskine i klasse 21 ad og fortæller, hvad der ligger under lakken: næsten kun metal, to kileremme fra motoren og tre skiver med fem sting hver. Alt metallet gør den tung, og derfor står den stabilt.",
+          "sv": "En samlare har tagit isär en symaskin i klass 21 och berättar vad som finns under lacken: nästan bara metall, två kilremmar från motorn och tre skivor med fem stygn var. All metall gör den tung, och därför står den stadigt.",
+          "en": "A collector has taken a class 21 sewing machine apart and describes what lies under the paint: almost nothing but metal, two V-belts from the motor and three discs with five stitches each. All that metal makes it heavy, and so it stands firmly.",
+          "de": "In einer Sammlung wurde eine Nähmaschine der Klasse 21 zerlegt. Unter dem Lack steckt fast nur Metall, dazu zwei Keilriemen vom Motor und drei Scheiben mit je fünf Stichen. Das viele Metall macht sie schwer, und deshalb steht sie fest."
+        },
+        "kilder": [
+          "kutak-21"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Friarm og løse mønstersatser merket A, B og C. Den ble laget fra 1961 til 1966, men det første året er usikkert.",
+          "da": "Friarm og løse mønstersæt mærket A, B og C. Den blev lavet fra 1961 til 1966, men det første år er usikkert.",
+          "sv": "Friarm och lösa mönstersatser märkta A, B och C. Den tillverkades från 1961 till 1966, men det första året är osäkert.",
+          "en": "Free arm and loose pattern sets marked A, B and C. It was made from 1961 to 1966, but the first year is uncertain.",
+          "de": "Freiarm und lose Mustersätze mit den Buchstaben A, B und C. Gebaut von 1961 bis 1966, das erste Jahr ist unsicher."
+        },
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ],
+        "punkt": true
+      },
+      {
+        "tekst": {
+          "no": "Luken til mønstersatsene sitter på baksiden. Det er vist i heftet til [[maskin-husqvarna-21e|Husqvarna 21 E]], som har samme system.",
+          "da": "Lågen til mønstersættene sidder på bagsiden. Det er vist i hæftet til [[maskin-husqvarna-21e|Husqvarna 21 E]], som har samme system.",
+          "sv": "Luckan till mönstersatserna sitter på baksidan. Det visas i häftet till [[maskin-husqvarna-21e|Husqvarna 21 E]], som har samma system.",
+          "en": "The door to the pattern sets is at the back. This is shown in the booklet for the [[maskin-husqvarna-21e|Husqvarna 21 E]], which has the same system.",
+          "de": "Die Klappe für die Mustersätze sitzt hinten. Das zeigt das Heft zur [[maskin-husqvarna-21e|Husqvarna 21 E]], die dasselbe System hat."
+        },
+        "kilder": [
+          "husqvarna-21e-manual-no",
+          "heltborg-husqvarna"
+        ],
+        "punkt": true
+      },
+      {
+        "tekst": {
+          "no": "Navnet på den kan være Husqvarna, Viking eller Nordic Husqvarna.",
+          "da": "Navnet på den kan være Husqvarna, Viking eller Nordic Husqvarna.",
+          "sv": "Namnet på den kan vara Husqvarna, Viking eller Nordic Husqvarna.",
+          "en": "The name on it may be Husqvarna, Viking or Nordic Husqvarna.",
+          "de": "Als Name kann Husqvarna, Viking oder Nordic Husqvarna darauf stehen."
+        },
+        "kilder": [
+          "husqvarna-21a-manual"
+        ],
+        "punkt": true
+      },
+      {
+        "tekst": {
+          "no": "Navnet fulgte landet den ble solgt i: Viking i USA, Nordic Husqvarna i Canada og Husqvarna ellers. Husqvarna 21 A hadde mønstrene i tre løse satser, og heftet gjelder for alle tre navnene.",
+          "da": "Navnet fulgte det land, den blev solgt i: Viking i USA, Nordic Husqvarna i Canada og Husqvarna ellers. Husqvarna 21 A havde mønstrene i tre løse sæt, og hæftet gælder for alle tre navne.",
+          "sv": "Namnet följde landet den såldes i: Viking i USA, Nordic Husqvarna i Kanada och Husqvarna i övrigt. Husqvarna 21 A hade mönstren i tre lösa satser, och häftet gäller för alla tre namnen.",
+          "en": "The name depended on the country where it was sold: Viking in the USA, Nordic Husqvarna in Canada and Husqvarna elsewhere. The Husqvarna 21 A had its patterns in three loose sets, and the booklet applies to all three names.",
+          "de": "Der Name richtete sich nach dem Verkaufsland: Viking in den USA, Nordic Husqvarna in Kanada, sonst Husqvarna. Die Husqvarna 21 A hatte die Muster in drei losen Sätzen, und das Heft gilt für alle drei Namen."
+        },
+        "mellomtittel": {
+          "no": "Kort oppsummert",
+          "da": "Kort opsummeret",
+          "sv": "Kort sammanfattat",
+          "en": "In short",
+          "de": "Kurz zusammengefasst"
+        },
+        "kilder": [
+          "husqvarna-21a-manual",
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-husqvarna-21e",
+        "tekst": {
+          "no": "Hva sto i det norske heftet?",
+          "da": "Hvad stod der i det norske hæfte?",
+          "sv": "Vad stod det i det norska häftet?",
+          "en": "What did the Norwegian booklet say?",
+          "de": "Was stand im norwegischen Heft?"
+        }
+      }
+    ]
+  }
+}

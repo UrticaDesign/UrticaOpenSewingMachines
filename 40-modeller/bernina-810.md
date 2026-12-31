@@ -28,9 +28,9 @@ sources:
     tittel: "Bernina 807, 810 og 817, bruksanvisning"
     url: "https://archive.org/details/manualzilla-id-6888547"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisningen «My Bernina Guide» for Bernina 807, 810 og 817. Den viser sju sømmer, nål av system 705 B, vekt, fart, rengjøring og røde felter til egne prøver."
@@ -47,6 +47,21 @@ Symaskin fra Bernina med friarm.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Med håndtak på toppen
+
+Hva gjør du når symaskinen verken skal stå eller reise?
+
+Noen bærer symaskinen med seg på kurs. Andre lar den stå på bordet. Bernina 810 er for dem i midten: den har et håndtak på toppen, og når den ikke er i bruk, tar du over et trekk med lomme til manualen. (1111)
+
+Tilbehøret ligger i en beholder som settes på friarmen. Selve symaskinen er den samme som Bernina Minimatic 807, med de samme sju sømmene. (1111)
+
+Tallet kan lure deg. På de andre små symaskinene fra Steckborn i Sveits betyr et ettall i midten flat plate, men Bernina 810 har friarm. (1111)
+
+### Veiledninger
+
+Nål, trykkfot og rengjøring er beskrevet trinn for trinn på siden om Bernina Minimatic 807.
+
 
 ## Opplysninger
 

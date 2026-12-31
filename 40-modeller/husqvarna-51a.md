@@ -81,6 +81,21 @@ Husqvarna 51 A ble laget fra 1960 til 1962. Den er i slekt med 21 A, men har fla
 Pyntesømmene lages av mønstersatser som du bytter selv. Pedalen gir myk start, og griperen er laget for ikke å sette seg fast. (140)
 
 
+## Et møte under fire øyne
+
+Hva skilte Husqvarna 51 A fra Husqvarna 21 A?
+
+Husqvarna 51 A har de samme løse mønstersatsene som Husqvarna 21 A, merket A, B og C. Forskjellen ligger i armen: Husqvarna 51 A har flat plate, mens Husqvarna 21 A har friarm. Den ble laget fra 1960 til 1962. (503, 140)
+
+For den som syr laken og gardiner, er en flat flate en fordel, for der ligger det store stoffet støtt. For den som stopper sokker eller syr ermer, er friarmen bedre. Den tyske bruksanvisningen gjør seg likevel flid med stopping og beskriver fire måter: vanlig stopping, kantstopping, hjørnestopping og pyntestopping, som gjør skaden til dekorasjon. (140)
+
+Tonen er vennlig. Heftet kaller det første møtet «unter vier Augen», under fire øyne, og mener at eieren og Husqvarna 51 A snart blir «gut Freund», gode venner. Griperen skal aldri smøres, og nettopp derfor, står det, er symaskinen lett å stelle. (140)
+
+### Kort oppsummert
+
+Husqvarna 51 A er Husqvarna Automatic med flat plate i stedet for friarm. Den har løse mønstersatser i en luke. Søsteren Husqvarna 51 E er fra de samme årene. (503, 140)
+
+
 ## Opplysninger
 
 - **Produsert:** 1960–1962. Husqvarna klasse 51 samlet kom i 1957. (503)

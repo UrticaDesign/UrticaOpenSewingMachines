@@ -114,6 +114,21 @@ Husqvarna 20 ble laget fra 1953 til 1955. Den regnes som Husqvarnas første zigz
 Symaskinen har gir, og griperen er laget for ikke å sette seg fast. (508)
 
 
+## En stor utgift som skulle behandles pent
+
+Hvorfor ble Husqvarna 20 laget i bare tre år?
+
+Husqvarna 20 er en symaskin med friarm og zigzag, laget fra 1953 til 1955. Den kom mellom Husqvarna Zig-Zag fra 1947 og Husqvarna Automatic fra 1955. (503)
+
+Bruksanvisningen minner eieren om hva symaskinen kostet. Den er «a considerable investment», en betydelig investering, og skal behandles deretter. Dette er «precision made machinery», et presisjonsverk. (133)
+
+Husqvarna 20 hadde ingen mønstre. Det hadde Husqvarna Automatic, som kom i 1955. Kanskje var det derfor Husqvarna 20 ble laget så kort: Den var ikke dårlig, men den ble raskt forbigått. (503)
+
+### Kort oppsummert
+
+Husqvarna 20 syr rett og zigzag og har friarm. Trolig ble den laget i bare tre år fordi Husqvarna Automatic kunne det samme og mønstre i tillegg. (503)
+
+
 ## Opplysninger
 
 - **Produsert:** 1953–1955 (503, 508)

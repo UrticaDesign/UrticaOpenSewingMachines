@@ -80,6 +80,21 @@ Husqvarna 33 regnes som den første zigzagmaskinen fra Husqvarna. Den ble laget 
 Den er laget for klesfabrikker, og kan bygges om til å sy med to nåler. (134)
 
 
+## Zigzag på klesfabrikken
+
+Hvor sydde Husqvarna zigzag før det kom hjem til folk?
+
+Husqvarna 33 er en symaskin for klesfabrikker, ikke for kjøkkenbordet. «For clothing factories», står det på heftet. Den er med her fordi den er en forløper: Den sydde zigzag fra 1939, åtte år før firmaet solgte Husqvarna Zig-Zag til hjemmene. (503, 134)
+
+Heftene for hjemmet ønsker lykke til. Dette går rett på hvordan et sting blir til: Nålen går helt ned og stiger igjen, og på siden med den korte rillen holdes tråden igjen av stoffet. Da dannes en løkke, og den fanger spissen på skyttelen. (134)
+
+Den som sydde på Husqvarna 33, satt trolig ved den hele arbeidsdagen og måtte forstå hva som skjedde når noe gikk galt. Nålen er heller ikke av vanlig type: Husqvarna 33 bruker systemet 16x231, også kalt 1738. Nåler til hjemmesymaskiner passer ikke. (134)
+
+### Kort oppsummert
+
+Husqvarna 33 sydde zigzag på klesfabrikker fra 1939 og ble laget til 1965. Hjemmene måtte vente til 1947. (503, 134)
+
+
 ## Opplysninger
 
 - **Produsert:** 1939–1965 (503, 516)

@@ -1,0 +1,325 @@
+{
+  "id": "husqvarna-weed",
+  "merke": "Husqvarna",
+  "modell": "Weed",
+  "klasse": "Weed",
+  "undermerker": [],
+  "aar_fra": 1885,
+  "aar_til": 1886,
+  "datering_type": "dokumentert_eksemplar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Huskvarna",
+      "region": "",
+      "land": "Sverige",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "I salg i 1885 og 1886. Når produksjonen begynte og sluttet, er ikke kjent.",
+        "da": "I salg i 1885 og 1886. Hvornår produktionen begyndte og sluttede, vides ikke.",
+        "sv": "I försäljning 1885 och 1886. När tillverkningen började och slutade är inte känt.",
+        "en": "On sale in 1885 and 1886. When production began and ended is not known.",
+        "de": "1885 und 1886 im Verkauf. Beginn und Ende der Produktion sind nicht bekannt."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kb-husqvarna-freja-priskurant",
+        "kb-husqvarna-priskurant-1886"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Huskvarna, Sverige",
+        "da": "Huskvarna, Sverige",
+        "sv": "Huskvarna, Sverige",
+        "en": "Huskvarna, Sweden",
+        "de": "Huskvarna, Schweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kb-husqvarna-freja-priskurant"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kb-husqvarna-freja-priskurant"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke",
+        "da": "Trædepedal",
+        "sv": "Trampa",
+        "en": "Treadle",
+        "de": "Tretantrieb"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kb-husqvarna-freja-priskurant"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kb-husqvarna-freja-priskurant"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spoletypen er ikke bekreftet",
+        "da": "Spoletypen er ikke bekræftet",
+        "sv": "Spoltypen är inte bekräftad",
+        "en": "The bobbin type is not confirmed",
+        "de": "Der Spulentyp ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm. Er det satt på motor senere, gjelder motorens merkeplate.",
+        "da": "Ingen strøm. Er der sat motor på senere, gælder motorens mærkeplade.",
+        "sv": "Ingen ström. Har en motor satts på senare gäller motorns märkplåt.",
+        "en": "No electricity. If a motor was added later, go by the motor plate.",
+        "de": "Kein Strom. Ist später ein Motor angebaut worden, gilt dessen Typenschild."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kb-husqvarna-freja-priskurant"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Enkel symaskin på tråbord, med en pedal formet som to fotsåler.",
+    "da": "Enkel symaskine på trædebord, med en pedal formet som to fodsåler.",
+    "sv": "Enkel symaskin på trampbord, med en pedal formad som två fotsulor.",
+    "en": "Simple sewing machine on a treadle table, with a treadle shaped like two soles.",
+    "de": "Einfache Nähmaschine auf einem Trettisch, mit einem Pedal in Form zweier Fußsohlen."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Husqvarna Weed var den billigste familiesymaskinen på tråbord i Husqvarnas prisliste fra 1886.",
+          "da": "Husqvarna Weed var den billigste familiesymaskine på trædebord i Husqvarnas prisliste fra 1886.",
+          "sv": "Husqvarna Weed var den billigaste familjesymaskinen på trampbord i Husqvarnas priskurant från 1886.",
+          "en": "The Husqvarna Weed was the cheapest family sewing machine on a treadle table in Husqvarna's price list of 1886.",
+          "de": "Die Husqvarna Weed war die günstigste Familiennähmaschine auf einem Trettisch in Husqvarnas Preisliste von 1886."
+        },
+        "kilder": [
+          "kb-husqvarna-priskurant-1886",
+          "kb-husqvarna-freja-priskurant"
+        ]
+      }
+    ],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Den billige til lintøy",
+      "da": "Den billige til linned",
+      "sv": "Den billiga för linne",
+      "en": "The cheap one for linen",
+      "de": "Die günstige für Leinenwäsche"
+    },
+    "sporsmal": {
+      "no": "Hvorfor solgte Husqvarna en symaskin de selv sa hadde svakheter?",
+      "da": "Hvorfor solgte Husqvarna en symaskine, de selv sagde havde svagheder?",
+      "sv": "Varför sålde Husqvarna en symaskin som de själva sa hade svagheter?",
+      "en": "Why did Husqvarna sell a sewing machine it said had weaknesses?",
+      "de": "Warum verkaufte Husqvarna eine Nähmaschine, deren Schwächen die Firma selbst nannte?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Husqvarna Weed var den enkleste av tre symaskiner i Husqvarnas prisliste fra 1885. De to andre var [[maskin-husqvarna-freja|Husqvarna Freja]] og [[maskin-husqvarna-triumf|Husqvarna Triumf]]. Den sto på et tråbord og ble drevet med føttene.",
+          "da": "Husqvarna Weed var den enkleste af tre symaskiner i Husqvarnas prisliste fra 1885. De to andre var [[maskin-husqvarna-freja|Husqvarna Freja]] og [[maskin-husqvarna-triumf|Husqvarna Triumf]]. Den stod på et trædebord og blev drevet med fødderne.",
+          "sv": "Husqvarna Weed var den enklaste av tre symaskiner i Husqvarnas priskurant från 1885. De två andra var [[maskin-husqvarna-freja|Husqvarna Freja]] och [[maskin-husqvarna-triumf|Husqvarna Triumf]]. Den stod på ett trampbord och drevs med fötterna.",
+          "en": "The Husqvarna Weed was the simplest of three sewing machines in Husqvarna's price list of 1885. The other two were the [[maskin-husqvarna-freja|Husqvarna Freja]] and the [[maskin-husqvarna-triumf|Husqvarna Triumf]]. It stood on a treadle table and was driven by the feet.",
+          "de": "Die Husqvarna Weed war die einfachste von drei Nähmaschinen in Husqvarnas Preisliste von 1885. Die beiden anderen waren die [[maskin-husqvarna-freja|Husqvarna Freja]] und die [[maskin-husqvarna-triumf|Husqvarna Triumf]]. Sie stand auf einem Trettisch und wurde mit den Füßen angetrieben."
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ],
+        "bilde": {
+          "fil": "weed-trakke-1885.jpg",
+          "aapen": true,
+          "alt": {
+            "no": "Tegning av Husqvarna Weed på tråbord med én skuff og en pedal formet som to fotsåler",
+            "da": "Tegning af Husqvarna Weed på trædebord med én skuffe og en pedal formet som to fodsåler",
+            "sv": "Teckning av Husqvarna Weed på trampbord med en låda och en pedal formad som två fotsulor",
+            "en": "Drawing of the Husqvarna Weed on a treadle table with one drawer and a treadle shaped like two soles",
+            "de": "Zeichnung der Husqvarna Weed auf einem Trettisch mit einer Schublade und einem Pedal in Form zweier Fußsohlen"
+          },
+          "tekst": {
+            "no": "Husqvarna Weed på tråbord, tegnet i Husqvarnas prisliste fra 1885. Utsnitt. Bilde: Kungliga biblioteket, Stockholm.",
+            "da": "Husqvarna Weed på trædebord, tegnet i Husqvarnas prisliste fra 1885. Udsnit. Billede: Kungliga biblioteket, Stockholm.",
+            "sv": "Husqvarna Weed på trampbord, tecknad i Husqvarnas priskurant från 1885. Utsnitt. Bild: Kungliga biblioteket, Stockholm.",
+            "en": "The Husqvarna Weed on a treadle table, drawn in Husqvarna's price list of 1885. Detail. Picture: Kungliga biblioteket, Stockholm.",
+            "de": "Die Husqvarna Weed auf dem Trettisch, gezeichnet in Husqvarnas Preisliste von 1885. Ausschnitt. Bild: Kungliga biblioteket, Stockholm."
+          },
+          "kilder": [
+            "kb-husqvarna-freja-priskurant"
+          ]
+        }
+      },
+      {
+        "tekst": {
+          "no": "Firmaet anbefalte den med et forbehold. Husqvarna Weed er god til å sy lin, men «lämpar sig mindre väl för arbete i tjocka tyger», den passer dårligere til tykke stoffer.",
+          "da": "Firmaet anbefalede den med et forbehold. Husqvarna Weed er god til at sy linned, men »lämpar sig mindre väl för arbete i tjocka tyger«, den egner sig mindre godt til tykke stoffer.",
+          "sv": "Företaget rekommenderade den med en reservation. Husqvarna Weed är bra för linnesömnad, men ”lämpar sig mindre väl för arbete i tjocka tyger”.",
+          "en": "The firm recommended it with a reservation. The Husqvarna Weed is good for sewing linen, but “lämpar sig mindre väl för arbete i tjocka tyger”, it is less suited to thick fabrics.",
+          "de": "Die Firma empfahl sie mit einer Einschränkung. Die Husqvarna Weed sei gut für Leinen, aber „lämpar sig mindre väl för arbete i tjocka tyger“, sie eigne sich weniger für dicke Stoffe."
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Deretter følger grunnen til at den likevel er med. Den lave prisen gjør den passende for «sådana mindre bemedlade personer», folk med mindre penger, som mest syr lintøy. Også Husqvarna Weed kom med firmaets sertifikat og den samme garantien for at den skulle vare.",
+          "da": "Derefter følger grunden til, at den alligevel er med. Den lave pris gør den passende for »sådana mindre bemedlade personer«, folk med færre penge, som mest syr linned. Også Husqvarna Weed kom med firmaets certifikat og den samme garanti for, at den skulle holde.",
+          "sv": "Sedan följer skälet till att den ändå är med. Det låga priset gör den passande för ”sådana mindre bemedlade personer” som mest syr linne. Också Husqvarna Weed kom med företagets certifikat och samma garanti för att den skulle hålla.",
+          "en": "Then comes the reason it is included all the same. The low price makes it suitable for “sådana mindre bemedlade personer”, people of lesser means, who mostly sew linen. The Husqvarna Weed too came with the firm's certificate and the same guarantee that it would last.",
+          "de": "Dann folgt der Grund, warum sie trotzdem dabei ist. Der niedrige Preis mache sie geeignet für „sådana mindre bemedlade personer“, Menschen mit weniger Geld, die vor allem Leinen nähen. Auch die Husqvarna Weed kam mit dem Zertifikat der Firma und derselben Haltbarkeitsgarantie."
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Prisene finnes i en prisliste fra året etter, 1886. Husqvarna Weed kostet 50 kroner, og 55 med låsbart lokk av valnøtt. Husqvarna Freja på tråbord kostet 65 kroner, og Husqvarna Triumf 85.",
+          "da": "Priserne findes i en prisliste fra året efter, 1886. Husqvarna Weed kostede 50 kroner, og 55 med aflåseligt låg af valnød. Husqvarna Freja på trædebord kostede 65 kroner, og Husqvarna Triumf 85.",
+          "sv": "Priserna finns i en priskurant från året därpå, 1886. Husqvarna Weed kostade 50 kronor, och 55 med låsbart lock av valnöt. Husqvarna Freja på trampbord kostade 65 kronor, och Husqvarna Triumf 85.",
+          "en": "The prices are found in a price list from the following year, 1886. The Husqvarna Weed cost 50 kronor, and 55 with a lockable walnut cover. The Husqvarna Freja on a treadle table cost 65 kronor, and the Husqvarna Triumf 85.",
+          "de": "Die Preise stehen in einer Preisliste aus dem folgenden Jahr, 1886. Die Husqvarna Weed kostete 50 Kronen, mit abschließbarer Nussbaumhaube 55. Die Husqvarna Freja auf dem Trettisch kostete 65 Kronen, die Husqvarna Triumf 85."
+        },
+        "kilder": [
+          "kb-husqvarna-priskurant-1886"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Lintøy var skjorter, laken og undertøy, noe av det alle hjem trengte. Kanskje var den billigste symaskinen god nok for den som skulle sy nettopp det.",
+          "da": "Linned var skjorter, lagner og undertøj, noget af det, alle hjem havde brug for. Måske var den billigste symaskine god nok for den, der skulle sy netop det.",
+          "sv": "Linne var skjortor, lakan och underkläder, sådant som alla hem behövde. Kanske var den billigaste symaskinen god nog för den som skulle sy just det.",
+          "en": "Linen meant shirts, sheets and underwear, things every home needed. Perhaps the cheapest sewing machine was good enough for anyone who sewed just that.",
+          "de": "Leinenwäsche, das waren Hemden, Laken und Unterwäsche, also was jeder Haushalt brauchte. Vielleicht war die günstigste Nähmaschine gut genug für alle, die genau das nähen wollten."
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "På tegningen er pedalen formet som to fotsåler ved siden av hverandre. De henger sammen, så begge føttene trår på den samme pedalen.",
+          "da": "På tegningen er pedalen formet som to fodsåler ved siden af hinanden. De hænger sammen, så begge fødder træder på den samme pedal.",
+          "sv": "På teckningen är pedalen formad som två fotsulor bredvid varandra. De sitter ihop, så båda fötterna trampar på samma pedal.",
+          "en": "In the drawing the treadle is shaped like two soles side by side. They are joined, so both feet work the same pedal.",
+          "de": "Auf der Zeichnung hat das Pedal die Form von zwei Fußsohlen nebeneinander. Sie sind verbunden, beide Füße treten also dasselbe Pedal."
+        },
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Husqvarna solgte Husqvarna Weed fordi den var billig og god nok til lintøy, for folk som ikke hadde råd til mer. Når den gikk ut av salg, er ikke kjent.",
+          "da": "Husqvarna solgte Husqvarna Weed, fordi den var billig og god nok til linned, for folk, der ikke havde råd til mere. Hvornår den udgik, vides ikke.",
+          "sv": "Husqvarna sålde Husqvarna Weed för att den var billig och god nog för linne, till folk som inte hade råd med mer. När den utgick är inte känt.",
+          "en": "Husqvarna sold the Husqvarna Weed because it was cheap and good enough for linen, for people who could not afford more. When it went off sale is not known.",
+          "de": "Husqvarna verkaufte die Husqvarna Weed, weil sie günstig und für Leinen gut genug war, für Menschen, die sich nicht mehr leisten konnten. Wann sie aus dem Verkauf ging, ist nicht bekannt."
+        },
+        "mellomtittel": {
+          "no": "Kort oppsummert",
+          "da": "Kort opsummeret",
+          "sv": "Kort sammanfattat",
+          "en": "In short",
+          "de": "Kurz zusammengefasst"
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "husqvarna1885",
+        "tekst": {
+          "no": "Hva mer kunne en familie velge mellom i 1885?",
+          "da": "Hvad kunne en familie ellers vælge imellem i 1885?",
+          "sv": "Vad mer kunde en familj välja mellan 1885?",
+          "en": "What else could a family choose from in 1885?",
+          "de": "Was stand einer Familie 1885 noch zur Wahl?"
+        }
+      }
+    ]
+  }
+}

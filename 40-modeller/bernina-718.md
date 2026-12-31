@@ -36,6 +36,15 @@ Symaskin fra Bernina.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
+## Søsteren med dobbeltnål i heftet
+
+Hvilken manual passer til Bernina 718?
+
+Bernina i Steckborn i Sveits skrev én manual for Bernina 718 og tre andre symaskiner: Bernina 708, Bernina 709 og Bernina 719. (5581)
+
+Heftet viser blant annet hvordan du syr med dobbeltnål og trippelnål, syr biser og setter inn glidelås. (5581)
+
+
 ## Opplysninger
 
 - **Produsert:** Årstallet er ikke bekreftet (mangler kilde)

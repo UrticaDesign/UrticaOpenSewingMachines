@@ -171,7 +171,8 @@
         "fundinguniverse-durkopp",
         "archivportal-anker-bestand",
         "museum-bielefeld-kochs-adler-abc",
-        "bok-kuehne-2002"
+        "bok-kuehne-2002",
+        "nivell-anker-2010"
       ]
     },
     {
@@ -197,7 +198,8 @@
         "Boskovice"
       ],
       "kilder": [
-        "minerva-historie"
+        "minerva-historie",
+        "ohlasy-minerva-140-2021"
       ]
     },
     {
@@ -255,7 +257,13 @@
         "Csepel"
       ],
       "kilder": [
-        "museum-csepel-30"
+        "museum-csepel-30",
+        "magyar-neprajz-szabok",
+        "szlama-divatpropaganda-2021",
+        "toth-feher-miklos",
+        "skanzen-varrogep-2026",
+        "hirhatar-csepel-fredsprodukter",
+        "bardoczeva-csepel-30-2017"
       ]
     },
     {
@@ -459,7 +467,9 @@
       ],
       "kilder": [
         "alba24-casnica",
-        "alba24-ileana-reklame"
+        "alba24-ileana-reklame",
+        "adevarul-casnica-2019",
+        "cugirinfo-tre-symaskiner-2017"
       ]
     },
     {
@@ -1633,7 +1643,8 @@
         "geneawiki-bonnaz",
         "journal-debats-1831",
         "coffin-consumption-1996",
-        "offen-foot-1988"
+        "offen-foot-1988",
+        "toth-feher-miklos"
       ]
     },
     {
@@ -1929,7 +1940,8 @@
         "Soběslav"
       ],
       "kilder": [
-        "mjh-lada-2019"
+        "mjh-lada-2019",
+        "aktualne-lada-100-2019"
       ]
     },
     {
@@ -2220,7 +2232,8 @@
       "kilder": [
         "bagat-jadranka-manual",
         "bagat-maja-manual",
-        "tportal-bagat-2010"
+        "tportal-bagat-2010",
+        "kemind-bagat-2021"
       ]
     },
     {
@@ -2246,7 +2259,9 @@
         "Zagreb"
       ],
       "kilder": [
-        "tportal-bagat-2010"
+        "tportal-bagat-2010",
+        "stefok-medimurje-singer-2022",
+        "kemind-bagat-2021"
       ]
     },
     {
@@ -2752,7 +2767,8 @@
       "ord": [],
       "kilder": [
         "cruz-fernandez-atlantic",
-        "landgrave-mexico-2014"
+        "landgrave-mexico-2014",
+        "adligmary-singer-cuba-2017"
       ]
     },
     {
@@ -2797,7 +2813,8 @@
         "finlit-joka-kodin-singer",
         "yle-masiinalla-tikkaa",
         "hkm-sidorow-rotary",
-        "yle-sjundea-symaskin"
+        "yle-sjundea-symaskin",
+        "parkkisenniemi-2026"
       ]
     },
     {
@@ -2879,7 +2896,9 @@
       "lon": 121.0,
       "ord": [],
       "kilder": [
-        "possumjim-nelco"
+        "possumjim-nelco",
+        "chen-taiwan-kvinner-2014",
+        "oki-taiwan-yosai-2015"
       ]
     },
     {
@@ -2963,7 +2982,8 @@
       "kilder": [
         "zimmermann-ostarbeiter",
         "ushmm-singer-suceava",
-        "suspilne-kramatorsk-2024"
+        "suspilne-kramatorsk-2024",
+        "varyvonchyk-maskinbroderi-2018"
       ]
     },
     {
@@ -4156,7 +4176,9 @@
         "Seoul"
       ],
       "kilder": [
-        "lee-korea-misin-2021"
+        "lee-korea-misin-2021",
+        "kim-kyungri-jaebongteul-2021",
+        "kwmuseum-jabongchim-2025"
       ]
     },
     {
@@ -4182,7 +4204,8 @@
         "Incheon"
       ],
       "kilder": [
-        "lee-korea-misin-2021"
+        "lee-korea-misin-2021",
+        "incheon-museum-symaskin-2023"
       ]
     },
     {
@@ -6348,7 +6371,9 @@
       "kilder": [
         "fiddlebase-wertheim",
         "ismacs-singer-spania",
-        "fulls-casas-2024"
+        "fulls-casas-2024",
+        "cabana-escuder",
+        "modista-barcelona-tdx"
       ]
     },
     {
@@ -7518,7 +7543,8 @@
       "lat": 39.76,
       "lon": -84.19,
       "ord": [
-        "Dayton, Ohio"
+        "Dayton, Ohio",
+        "Dayton"
       ],
       "kilder": [
         "cooper-invention"
@@ -7914,7 +7940,8 @@
         "Dublin"
       ],
       "kilder": [
-        "totallydublin-reparator-2017"
+        "totallydublin-reparator-2017",
+        "jewishmuseum-dublin-singer"
       ]
     },
     {
@@ -8844,7 +8871,8 @@
         "Indonesien"
       ],
       "kilder": [
-        "basabasi-skredder-2018"
+        "basabasi-skredder-2018",
+        "septiani-menjahit-2025"
       ]
     },
     {
@@ -12000,7 +12028,9 @@
       "ord": [
         "Medellín"
       ],
-      "kilder": []
+      "kilder": [
+        "mesa-modista-medellin-2014"
+      ]
     },
     {
       "id": "coro",
@@ -12918,6 +12948,1662 @@
       ],
       "kilder": [
         "bernina-manual-800"
+      ]
+    },
+    {
+      "id": "wolf-point",
+      "type": "by",
+      "navn": {
+        "no": "Wolf Point, Montana",
+        "da": "Wolf Point, Montana",
+        "sv": "Wolf Point, Montana",
+        "en": "Wolf Point, Montana",
+        "de": "Wolf Point, Montana"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 48.09,
+      "lon": -105.64,
+      "ord": [
+        "Wolf Point"
+      ],
+      "kilder": [
+        "husqvarna-modell-n4",
+        "husqvarna-modell-n16"
+      ]
+    },
+    {
+      "id": "sidney-montana",
+      "type": "by",
+      "navn": {
+        "no": "Sidney, Montana",
+        "da": "Sidney, Montana",
+        "sv": "Sidney, Montana",
+        "en": "Sidney, Montana",
+        "de": "Sidney, Montana"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 47.72,
+      "lon": -104.16,
+      "ord": [
+        "Sidney"
+      ],
+      "kilder": [
+        "husqvarna-modell-n7",
+        "husqvarna-modell-n8",
+        "husqvarna-modell-n9"
+      ]
+    },
+    {
+      "id": "st-ignatius",
+      "type": "by",
+      "navn": {
+        "no": "St. Ignatius, Montana",
+        "da": "St. Ignatius, Montana",
+        "sv": "St. Ignatius, Montana",
+        "en": "St. Ignatius, Montana",
+        "de": "St. Ignatius, Montana"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 47.32,
+      "lon": -114.09,
+      "ord": [
+        "St. Ignatius"
+      ],
+      "kilder": [
+        "husqvarna-modell-n6"
+      ]
+    },
+    {
+      "id": "poplar-montana",
+      "type": "by",
+      "navn": {
+        "no": "Poplar, Montana",
+        "da": "Poplar, Montana",
+        "sv": "Poplar, Montana",
+        "en": "Poplar, Montana",
+        "de": "Poplar, Montana"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 48.11,
+      "lon": -105.2,
+      "ord": [
+        "Poplar"
+      ],
+      "kilder": [
+        "husqvarna-modell-n11"
+      ]
+    },
+    {
+      "id": "seattle",
+      "type": "by",
+      "navn": {
+        "no": "Seattle, Washington",
+        "da": "Seattle, Washington",
+        "sv": "Seattle, Washington",
+        "en": "Seattle, Washington",
+        "de": "Seattle, Washington"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 47.61,
+      "lon": -122.33,
+      "ord": [
+        "Seattle"
+      ],
+      "kilder": [
+        "husqvarna-modell-n1"
+      ]
+    },
+    {
+      "id": "columbus-ohio",
+      "type": "by",
+      "navn": {
+        "no": "Columbus, Ohio",
+        "da": "Columbus, Ohio",
+        "sv": "Columbus, Ohio",
+        "en": "Columbus, Ohio",
+        "de": "Columbus, Ohio"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 39.96,
+      "lon": -83.0,
+      "ord": [
+        "Columbus"
+      ],
+      "kilder": [
+        "husqvarna-modell-n5"
+      ]
+    },
+    {
+      "id": "farmington-nm",
+      "type": "by",
+      "navn": {
+        "no": "Farmington, New Mexico",
+        "da": "Farmington, New Mexico",
+        "sv": "Farmington, New Mexico",
+        "en": "Farmington, New Mexico",
+        "de": "Farmington, New Mexico"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 36.73,
+      "lon": -108.21,
+      "ord": [
+        "Farmington"
+      ],
+      "kilder": [
+        "husqvarna-modell-n10"
+      ]
+    },
+    {
+      "id": "minneapolis",
+      "type": "by",
+      "navn": {
+        "no": "Minneapolis, Minnesota",
+        "da": "Minneapolis, Minnesota",
+        "sv": "Minneapolis, Minnesota",
+        "en": "Minneapolis, Minnesota",
+        "de": "Minneapolis, Minnesota"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 44.98,
+      "lon": -93.27,
+      "ord": [
+        "Minneapolis"
+      ],
+      "kilder": [
+        "husqvarna-modell-n14"
+      ]
+    },
+    {
+      "id": "oakwood-ohio",
+      "type": "by",
+      "navn": {
+        "no": "Oakwood, Ohio",
+        "da": "Oakwood, Ohio",
+        "sv": "Oakwood, Ohio",
+        "en": "Oakwood, Ohio",
+        "de": "Oakwood, Ohio"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 39.73,
+      "lon": -84.17,
+      "ord": [
+        "Oakwood"
+      ],
+      "kilder": [
+        "husqvarna-modell-n2",
+        "husqvarna-modell-n3"
+      ]
+    },
+    {
+      "id": "mentone-australia",
+      "type": "by",
+      "navn": {
+        "no": "Mentone, Victoria",
+        "da": "Mentone, Victoria",
+        "sv": "Mentone, Victoria",
+        "en": "Mentone, Victoria",
+        "de": "Mentone, Victoria"
+      },
+      "land": {
+        "no": "Australia",
+        "da": "Australien",
+        "sv": "Australien",
+        "en": "Australia",
+        "de": "Australien"
+      },
+      "lat": -37.98,
+      "lon": 145.07,
+      "ord": [
+        "Mentone"
+      ],
+      "kilder": [
+        "husqvarna-19e-manual"
+      ]
+    },
+    {
+      "id": "montana",
+      "type": "region",
+      "navn": {
+        "no": "Montana",
+        "da": "Montana",
+        "sv": "Montana",
+        "en": "Montana",
+        "de": "Montana"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 47.0,
+      "lon": -109.6,
+      "ord": [
+        "Montana"
+      ],
+      "kilder": [
+        "husqvarna-modell-n4",
+        "husqvarna-modell-n6",
+        "husqvarna-modell-n7"
+      ]
+    },
+    {
+      "id": "chicopee-falls",
+      "type": "by",
+      "navn": {
+        "no": "Chicopee Falls",
+        "da": "Chicopee Falls",
+        "sv": "Chicopee Falls",
+        "en": "Chicopee Falls",
+        "de": "Chicopee Falls"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.16,
+      "lon": -72.58,
+      "ord": [
+        "Chicopee Falls"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "new-england",
+      "type": "region",
+      "navn": {
+        "no": "New England",
+        "da": "New England",
+        "sv": "New England",
+        "en": "New England",
+        "de": "Neuengland"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 43.8,
+      "lon": -71.6,
+      "ord": [
+        "New England"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "sorstatene-usa",
+      "type": "region",
+      "navn": {
+        "no": "Sørstatene",
+        "da": "Sydstaterne",
+        "sv": "Sydstaterna",
+        "en": "The South",
+        "de": "Südstaaten"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 33.0,
+      "lon": -85.5,
+      "ord": [
+        "Sørstatene"
+      ],
+      "kilder": [
+        "gutenberg-genius-rewarded-1880"
+      ]
+    },
+    {
+      "id": "dortmund",
+      "type": "by",
+      "navn": {
+        "no": "Dortmund",
+        "da": "Dortmund",
+        "sv": "Dortmund",
+        "en": "Dortmund",
+        "de": "Dortmund"
+      },
+      "land": {
+        "no": "Tyskland",
+        "da": "Tyskland",
+        "sv": "Tyskland",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      "lat": 51.51,
+      "lon": 7.47,
+      "ord": [
+        "Dortmund"
+      ],
+      "kilder": [
+        "bielefeld-motstand-q18"
+      ]
+    },
+    {
+      "id": "ioannina",
+      "type": "by",
+      "navn": {
+        "no": "Ioannina",
+        "da": "Ioannina",
+        "sv": "Ioannina",
+        "en": "Ioannina",
+        "de": "Ioannina"
+      },
+      "land": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "lat": 39.67,
+      "lon": 20.85,
+      "ord": [
+        "Ioannina"
+      ],
+      "kilder": [
+        "bada-modistres-2015"
+      ]
+    },
+    {
+      "id": "mesolongi",
+      "type": "by",
+      "navn": {
+        "no": "Mesolongi",
+        "da": "Mesolongi",
+        "sv": "Mesolongi",
+        "en": "Mesolongi",
+        "de": "Mesolongi"
+      },
+      "land": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "lat": 38.37,
+      "lon": 21.43,
+      "ord": [
+        "Mesolongi"
+      ],
+      "kilder": [
+        "bada-modistres-2015"
+      ]
+    },
+    {
+      "id": "agrinio",
+      "type": "by",
+      "navn": {
+        "no": "Agrinio",
+        "da": "Agrinio",
+        "sv": "Agrinio",
+        "en": "Agrinio",
+        "de": "Agrinio"
+      },
+      "land": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "lat": 38.62,
+      "lon": 21.41,
+      "ord": [
+        "Agrinio"
+      ],
+      "kilder": [
+        "bada-modistres-2015"
+      ]
+    },
+    {
+      "id": "ermioni",
+      "type": "by",
+      "navn": {
+        "no": "Ermioni",
+        "da": "Ermioni",
+        "sv": "Ermioni",
+        "en": "Ermioni",
+        "de": "Ermioni"
+      },
+      "land": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "lat": 37.39,
+      "lon": 23.25,
+      "ord": [
+        "Ermioni"
+      ],
+      "kilder": [
+        "skourti-singer-ermioni-2017"
+      ]
+    },
+    {
+      "id": "kythira",
+      "type": "by",
+      "navn": {
+        "no": "Kythira",
+        "da": "Kythira",
+        "sv": "Kythira",
+        "en": "Kythira",
+        "de": "Kythira"
+      },
+      "land": {
+        "no": "Hellas",
+        "da": "Grækenland",
+        "sv": "Grekland",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      "lat": 36.15,
+      "lon": 23.0,
+      "ord": [
+        "Kythira"
+      ],
+      "kilder": [
+        "charou-singer-kythira-2008"
+      ]
+    },
+    {
+      "id": "donji-kraljevec",
+      "type": "by",
+      "navn": {
+        "no": "Donji Kraljevec",
+        "da": "Donji Kraljevec",
+        "sv": "Donji Kraljevec",
+        "en": "Donji Kraljevec",
+        "de": "Donji Kraljevec"
+      },
+      "land": {
+        "no": "Kroatia",
+        "da": "Kroatien",
+        "sv": "Kroatien",
+        "en": "Croatia",
+        "de": "Kroatien"
+      },
+      "lat": 46.37,
+      "lon": 16.65,
+      "ord": [
+        "Donji Kraljevec"
+      ],
+      "kilder": [
+        "stefok-medimurje-singer-2022"
+      ]
+    },
+    {
+      "id": "kapuvar",
+      "type": "by",
+      "navn": {
+        "no": "Kapuvár",
+        "da": "Kapuvár",
+        "sv": "Kapuvár",
+        "en": "Kapuvár",
+        "de": "Kapuvár"
+      },
+      "land": {
+        "no": "Ungarn",
+        "da": "Ungarn",
+        "sv": "Ungern",
+        "en": "Hungary",
+        "de": "Ungarn"
+      },
+      "lat": 47.6,
+      "lon": 17.03,
+      "ord": [
+        "Kapuvár"
+      ],
+      "kilder": [
+        "magyar-neprajz-szabok"
+      ]
+    },
+    {
+      "id": "tbilisi",
+      "type": "by",
+      "navn": {
+        "no": "Tbilisi",
+        "da": "Tbilisi",
+        "sv": "Tbilisi",
+        "en": "Tbilisi",
+        "de": "Tbilisi"
+      },
+      "land": {
+        "no": "Georgia",
+        "da": "Georgien",
+        "sv": "Georgien",
+        "en": "Georgia",
+        "de": "Georgien"
+      },
+      "lat": 41.72,
+      "lon": 44.79,
+      "ord": [
+        "Tbilisi"
+      ],
+      "kilder": [
+        "avdaliani-zinger-georgia-2019"
+      ]
+    },
+    {
+      "id": "sofia",
+      "type": "by",
+      "navn": {
+        "no": "Sofia",
+        "da": "Sofia",
+        "sv": "Sofia",
+        "en": "Sofia",
+        "de": "Sofia"
+      },
+      "land": {
+        "no": "Bulgaria",
+        "da": "Bulgarien",
+        "sv": "Bulgarien",
+        "en": "Bulgaria",
+        "de": "Bulgarien"
+      },
+      "lat": 42.7,
+      "lon": 23.32,
+      "ord": [
+        "Sofia"
+      ],
+      "kilder": [
+        "politekhnicheski-shevni-mashini"
+      ]
+    },
+    {
+      "id": "tainan",
+      "type": "by",
+      "navn": {
+        "no": "Tainan",
+        "da": "Tainan",
+        "sv": "Tainan",
+        "en": "Tainan",
+        "de": "Tainan"
+      },
+      "land": {
+        "no": "Taiwan",
+        "da": "Taiwan",
+        "sv": "Taiwan",
+        "en": "Taiwan",
+        "de": "Taiwan"
+      },
+      "lat": 22.99,
+      "lon": 120.21,
+      "ord": [
+        "Tainan"
+      ],
+      "kilder": [
+        "chiang-tainan-2023"
+      ]
+    },
+    {
+      "id": "bengkulu",
+      "type": "by",
+      "navn": {
+        "no": "Bengkulu",
+        "da": "Bengkulu",
+        "sv": "Bengkulu",
+        "en": "Bengkulu",
+        "de": "Bengkulu"
+      },
+      "land": {
+        "no": "Indonesia",
+        "da": "Indonesien",
+        "sv": "Indonesien",
+        "en": "Indonesia",
+        "de": "Indonesien"
+      },
+      "lat": -3.8,
+      "lon": 102.26,
+      "ord": [
+        "Bengkulu"
+      ],
+      "kilder": [
+        "safitri-fatmawati-2025"
+      ]
+    },
+    {
+      "id": "slobozia",
+      "type": "by",
+      "navn": {
+        "no": "Slobozia",
+        "da": "Slobozia",
+        "sv": "Slobozia",
+        "en": "Slobozia",
+        "de": "Slobozia"
+      },
+      "land": {
+        "no": "Romania",
+        "da": "Rumænien",
+        "sv": "Rumänien",
+        "en": "Romania",
+        "de": "Rumänien"
+      },
+      "lat": 44.56,
+      "lon": 27.36,
+      "ord": [
+        "Slobozia"
+      ],
+      "kilder": [
+        "ciuca-catalog-mna"
+      ]
+    },
+    {
+      "id": "terrassa",
+      "type": "by",
+      "navn": {
+        "no": "Terrassa",
+        "da": "Terrassa",
+        "sv": "Terrassa",
+        "en": "Terrassa",
+        "de": "Terrassa"
+      },
+      "land": {
+        "no": "Spania",
+        "da": "Spanien",
+        "sv": "Spanien",
+        "en": "Spain",
+        "de": "Spanien"
+      },
+      "lat": 41.56,
+      "lon": 2.01,
+      "ord": [
+        "Terrassa"
+      ],
+      "kilder": [
+        "escuder-terme-2008"
+      ]
+    },
+    {
+      "id": "land-kasakhstan",
+      "type": "land",
+      "navn": {
+        "no": "Kasakhstan",
+        "da": "Kasakhstan",
+        "sv": "Kazakstan",
+        "en": "Kazakhstan",
+        "de": "Kasachstan"
+      },
+      "land": null,
+      "lat": 48.0,
+      "lon": 67.0,
+      "ord": [],
+      "kilder": [
+        "hasan-zinger-kasakhstan-2020",
+        "wiedergeburt-zinger-2021"
+      ]
+    },
+    {
+      "id": "modimolle",
+      "type": "by",
+      "navn": {
+        "no": "Modimolle (Nylstroom)",
+        "da": "Modimolle (Nylstroom)",
+        "sv": "Modimolle (Nylstroom)",
+        "en": "Modimolle (Nylstroom)",
+        "de": "Modimolle (Nylstroom)"
+      },
+      "land": {
+        "no": "Sør-Afrika",
+        "da": "Sydafrika",
+        "sv": "Sydafrika",
+        "en": "South Africa",
+        "de": "Südafrika"
+      },
+      "lat": -24.7,
+      "lon": 28.41,
+      "ord": [
+        "Nylstroom",
+        "Modimolle"
+      ],
+      "kilder": [
+        "vtm-naaimasjien-2024"
+      ]
+    },
+    {
+      "id": "settlers",
+      "type": "by",
+      "navn": {
+        "no": "Settlers",
+        "da": "Settlers",
+        "sv": "Settlers",
+        "en": "Settlers",
+        "de": "Settlers"
+      },
+      "land": {
+        "no": "Sør-Afrika",
+        "da": "Sydafrika",
+        "sv": "Sydafrika",
+        "en": "South Africa",
+        "de": "Südafrika"
+      },
+      "lat": -24.96,
+      "lon": 28.54,
+      "ord": [],
+      "kilder": [
+        "afriforum-settlers-2024"
+      ]
+    },
+    {
+      "id": "douala",
+      "type": "by",
+      "navn": {
+        "no": "Douala",
+        "da": "Douala",
+        "sv": "Douala",
+        "en": "Douala",
+        "de": "Douala"
+      },
+      "land": {
+        "no": "Kamerun",
+        "da": "Cameroun",
+        "sv": "Kamerun",
+        "en": "Cameroon",
+        "de": "Kamerun"
+      },
+      "lat": 4.05,
+      "lon": 9.7,
+      "ord": [
+        "Douala"
+      ],
+      "kilder": [
+        "osidimbea-douala-tekstil"
+      ]
+    },
+    {
+      "id": "abidjan",
+      "type": "by",
+      "navn": {
+        "no": "Abidjan",
+        "da": "Abidjan",
+        "sv": "Abidjan",
+        "en": "Abidjan",
+        "de": "Abidjan"
+      },
+      "land": {
+        "no": "Elfenbenskysten",
+        "da": "Elfenbenskysten",
+        "sv": "Elfenbenskusten",
+        "en": "Côte d’Ivoire",
+        "de": "Elfenbeinküste"
+      },
+      "lat": 5.34,
+      "lon": -4.03,
+      "ord": [
+        "Abidjan"
+      ],
+      "kilder": [
+        "pressecotedivoire-toclo-2022"
+      ]
+    },
+    {
+      "id": "oodi",
+      "type": "by",
+      "navn": {
+        "no": "Oodi",
+        "da": "Oodi",
+        "sv": "Oodi",
+        "en": "Oodi",
+        "de": "Oodi"
+      },
+      "land": {
+        "no": "Botswana",
+        "da": "Botswana",
+        "sv": "Botswana",
+        "en": "Botswana",
+        "de": "Botsuana"
+      },
+      "lat": -24.58,
+      "lon": 26.03,
+      "ord": [
+        "Oodi"
+      ],
+      "kilder": [
+        "onecountry-oodi-botswana"
+      ]
+    },
+    {
+      "id": "veliko-tarnovo",
+      "type": "by",
+      "navn": {
+        "no": "Veliko Tarnovo",
+        "da": "Veliko Tarnovo",
+        "sv": "Veliko Tarnovo",
+        "en": "Veliko Tarnovo",
+        "de": "Veliko Tarnovo"
+      },
+      "land": {
+        "no": "Bulgaria",
+        "da": "Bulgarien",
+        "sv": "Bulgarien",
+        "en": "Bulgaria",
+        "de": "Bulgarien"
+      },
+      "lat": 43.08,
+      "lon": 25.63,
+      "ord": [
+        "Veliko Tarnovo"
+      ],
+      "kilder": [
+        "helios-tarnovo-178-2018"
+      ]
+    },
+    {
+      "id": "isperih",
+      "type": "by",
+      "navn": {
+        "no": "Isperih",
+        "da": "Isperih",
+        "sv": "Isperih",
+        "en": "Isperih",
+        "de": "Isperih"
+      },
+      "land": {
+        "no": "Bulgaria",
+        "da": "Bulgarien",
+        "sv": "Bulgarien",
+        "en": "Bulgaria",
+        "de": "Bulgarien"
+      },
+      "lat": 43.72,
+      "lon": 26.83,
+      "ord": [
+        "Isperih"
+      ],
+      "kilder": [
+        "ekip7-isperih-2021"
+      ]
+    },
+    {
+      "id": "sjumen",
+      "type": "by",
+      "navn": {
+        "no": "Sjumen",
+        "da": "Sjumen",
+        "sv": "Sjumen",
+        "en": "Shumen",
+        "de": "Schumen"
+      },
+      "land": {
+        "no": "Bulgaria",
+        "da": "Bulgarien",
+        "sv": "Bulgarien",
+        "en": "Bulgaria",
+        "de": "Bulgarien"
+      },
+      "lat": 43.27,
+      "lon": 26.93,
+      "ord": [
+        "Sjumen",
+        "Shumen"
+      ],
+      "kilder": [
+        "bnr-shumen-2021"
+      ]
+    },
+    {
+      "id": "bratislava",
+      "type": "by",
+      "navn": {
+        "no": "Bratislava",
+        "da": "Bratislava",
+        "sv": "Bratislava",
+        "en": "Bratislava",
+        "de": "Bratislava"
+      },
+      "land": {
+        "no": "Slovakia",
+        "da": "Slovakiet",
+        "sv": "Slovakien",
+        "en": "Slovakia",
+        "de": "Slowakei"
+      },
+      "lat": 48.15,
+      "lon": 17.11,
+      "ord": [
+        "Bratislava"
+      ],
+      "kilder": [
+        "bratislava-singer-butikk-2016"
+      ]
+    },
+    {
+      "id": "trencianska-turna",
+      "type": "by",
+      "navn": {
+        "no": "Trenčianska Turná",
+        "da": "Trenčianska Turná",
+        "sv": "Trenčianska Turná",
+        "en": "Trenčianska Turná",
+        "de": "Trenčianska Turná"
+      },
+      "land": {
+        "no": "Slovakia",
+        "da": "Slovakiet",
+        "sv": "Slovakien",
+        "en": "Slovakia",
+        "de": "Slowakei"
+      },
+      "lat": 48.85,
+      "lon": 18.02,
+      "ord": [
+        "Trenčianska Turná"
+      ],
+      "kilder": [
+        "standard-trencianska-turna-2022"
+      ]
+    },
+    {
+      "id": "hanusovce",
+      "type": "by",
+      "navn": {
+        "no": "Hanušovce nad Topľou",
+        "da": "Hanušovce nad Topľou",
+        "sv": "Hanušovce nad Topľou",
+        "en": "Hanušovce nad Topľou",
+        "de": "Hanušovce nad Topľou"
+      },
+      "land": {
+        "no": "Slovakia",
+        "da": "Slovakiet",
+        "sv": "Slovakien",
+        "en": "Slovakia",
+        "de": "Slowakei"
+      },
+      "lat": 49.03,
+      "lon": 21.5,
+      "ord": [
+        "Hanušovce"
+      ],
+      "kilder": [
+        "pravda-hanusovce-2019"
+      ]
+    },
+    {
+      "id": "novo-milosevo",
+      "type": "by",
+      "navn": {
+        "no": "Novo Miloševo",
+        "da": "Novo Miloševo",
+        "sv": "Novo Miloševo",
+        "en": "Novo Miloševo",
+        "de": "Novo Miloševo"
+      },
+      "land": {
+        "no": "Serbia",
+        "da": "Serbien",
+        "sv": "Serbien",
+        "en": "Serbia",
+        "de": "Serbien"
+      },
+      "lat": 45.72,
+      "lon": 20.3,
+      "ord": [
+        "Novo Miloševo"
+      ],
+      "kilder": [
+        "muzej-zeravica-singer-1873"
+      ]
+    },
+    {
+      "id": "gornji-milanovac",
+      "type": "by",
+      "navn": {
+        "no": "Gornji Milanovac",
+        "da": "Gornji Milanovac",
+        "sv": "Gornji Milanovac",
+        "en": "Gornji Milanovac",
+        "de": "Gornji Milanovac"
+      },
+      "land": {
+        "no": "Serbia",
+        "da": "Serbien",
+        "sv": "Serbien",
+        "en": "Serbia",
+        "de": "Serbien"
+      },
+      "lat": 44.03,
+      "lon": 20.46,
+      "ord": [
+        "Gornji Milanovac"
+      ],
+      "kilder": [
+        "muzej-gm-singer-bronn-2016"
+      ]
+    },
+    {
+      "id": "kakanj",
+      "type": "by",
+      "navn": {
+        "no": "Kakanj",
+        "da": "Kakanj",
+        "sv": "Kakanj",
+        "en": "Kakanj",
+        "de": "Kakanj"
+      },
+      "land": {
+        "no": "Bosnia-Hercegovina",
+        "da": "Bosnien-Hercegovina",
+        "sv": "Bosnien och Hercegovina",
+        "en": "Bosnia and Herzegovina",
+        "de": "Bosnien und Herzegowina"
+      },
+      "lat": 44.13,
+      "lon": 18.12,
+      "ord": [
+        "Kakanj"
+      ],
+      "kilder": [
+        "ksc-kakanj-singerica"
+      ]
+    },
+    {
+      "id": "ganja",
+      "type": "by",
+      "navn": {
+        "no": "Ganja",
+        "da": "Ganja",
+        "sv": "Ganja",
+        "en": "Ganja",
+        "de": "Gəncə"
+      },
+      "land": {
+        "no": "Aserbajdsjan",
+        "da": "Aserbajdsjan",
+        "sv": "Azerbajdzjan",
+        "en": "Azerbaijan",
+        "de": "Aserbaidschan"
+      },
+      "lat": 40.68,
+      "lon": 46.36,
+      "ord": [
+        "Ganja",
+        "Gəncə"
+      ],
+      "kilder": [
+        "xalq-singer-ganja-2024"
+      ]
+    },
+    {
+      "id": "almaty",
+      "type": "by",
+      "navn": {
+        "no": "Almaty",
+        "da": "Almaty",
+        "sv": "Almaty",
+        "en": "Almaty",
+        "de": "Almaty"
+      },
+      "land": {
+        "no": "Kasakhstan",
+        "da": "Kasakhstan",
+        "sv": "Kazakstan",
+        "en": "Kazakhstan",
+        "de": "Kasachstan"
+      },
+      "lat": 43.24,
+      "lon": 76.89,
+      "ord": [
+        "Almaty"
+      ],
+      "kilder": [
+        "abai-symaskin-2018"
+      ]
+    },
+    {
+      "id": "naushki",
+      "type": "by",
+      "navn": {
+        "no": "Nausjki",
+        "da": "Nausjki",
+        "sv": "Nausjki",
+        "en": "Naushki",
+        "de": "Nauschki"
+      },
+      "land": {
+        "no": "Russland",
+        "da": "Rusland",
+        "sv": "Ryssland",
+        "en": "Russia",
+        "de": "Russland"
+      },
+      "lat": 50.39,
+      "lon": 106.11,
+      "ord": [
+        "Nausjki",
+        "Naushki"
+      ],
+      "kilder": [
+        "zindaa-singer-toll-2022"
+      ]
+    },
+    {
+      "id": "hisor",
+      "type": "by",
+      "navn": {
+        "no": "Hisor",
+        "da": "Hisor",
+        "sv": "Hisor",
+        "en": "Hisor",
+        "de": "Hisor"
+      },
+      "land": {
+        "no": "Tadsjikistan",
+        "da": "Tadsjikistan",
+        "sv": "Tadzjikistan",
+        "en": "Tajikistan",
+        "de": "Tadschikistan"
+      },
+      "lat": 38.52,
+      "lon": 68.55,
+      "ord": [
+        "Hisor",
+        "Sharora"
+      ],
+      "kilder": [
+        "asiaplus-tika-sykurs-2026"
+      ]
+    },
+    {
+      "id": "havana",
+      "type": "by",
+      "navn": {
+        "no": "Havana",
+        "da": "Havana",
+        "sv": "Havanna",
+        "en": "Havana",
+        "de": "Havanna"
+      },
+      "land": {
+        "no": "Cuba",
+        "da": "Cuba",
+        "sv": "Kuba",
+        "en": "Cuba",
+        "de": "Kuba"
+      },
+      "lat": 23.13,
+      "lon": -82.38,
+      "ord": [
+        "Havana",
+        "Havanna"
+      ],
+      "kilder": [
+        "oncuba-singer-2025"
+      ]
+    },
+    {
+      "id": "san-jose-cr",
+      "type": "by",
+      "navn": {
+        "no": "San José",
+        "da": "San José",
+        "sv": "San José",
+        "en": "San José",
+        "de": "San José"
+      },
+      "land": {
+        "no": "Costa Rica",
+        "da": "Costa Rica",
+        "sv": "Costa Rica",
+        "en": "Costa Rica",
+        "de": "Costa Rica"
+      },
+      "lat": 9.93,
+      "lon": -84.08,
+      "ord": [],
+      "kilder": [
+        "museocostarica-new-home"
+      ]
+    },
+    {
+      "id": "santo-domingo",
+      "type": "by",
+      "navn": {
+        "no": "Santo Domingo",
+        "da": "Santo Domingo",
+        "sv": "Santo Domingo",
+        "en": "Santo Domingo",
+        "de": "Santo Domingo"
+      },
+      "land": {
+        "no": "Den dominikanske republikk",
+        "da": "Den Dominikanske Republik",
+        "sv": "Dominikanska republiken",
+        "en": "Dominican Republic",
+        "de": "Dominikanische Republik"
+      },
+      "lat": 18.49,
+      "lon": -69.93,
+      "ord": [
+        "Santo Domingo"
+      ],
+      "kilder": [
+        "centroleon-symaskin-et-an-2"
+      ]
+    },
+    {
+      "id": "kingston-jm",
+      "type": "by",
+      "navn": {
+        "no": "Kingston",
+        "da": "Kingston",
+        "sv": "Kingston",
+        "en": "Kingston",
+        "de": "Kingston"
+      },
+      "land": {
+        "no": "Jamaica",
+        "da": "Jamaica",
+        "sv": "Jamaica",
+        "en": "Jamaica",
+        "de": "Jamaika"
+      },
+      "lat": 17.97,
+      "lon": -76.79,
+      "ord": [],
+      "kilder": [
+        "singer-jamaica-historie"
+      ]
+    },
+    {
+      "id": "port-of-spain",
+      "type": "by",
+      "navn": {
+        "no": "Port of Spain",
+        "da": "Port of Spain",
+        "sv": "Port of Spain",
+        "en": "Port of Spain",
+        "de": "Port of Spain"
+      },
+      "land": {
+        "no": "Trinidad og Tobago",
+        "da": "Trinidad og Tobago",
+        "sv": "Trinidad och Tobago",
+        "en": "Trinidad and Tobago",
+        "de": "Trinidad und Tobago"
+      },
+      "lat": 10.65,
+      "lon": -61.51,
+      "ord": [
+        "Port of Spain"
+      ],
+      "kilder": [
+        "sweettnt-singer-2026"
+      ]
+    },
+    {
+      "id": "hongkong",
+      "type": "by",
+      "navn": {
+        "no": "Hongkong",
+        "da": "Hongkong",
+        "sv": "Hongkong",
+        "en": "Hong Kong",
+        "de": "Hongkong"
+      },
+      "land": {
+        "no": "Hongkong",
+        "da": "Hongkong",
+        "sv": "Hongkong",
+        "en": "Hong Kong",
+        "de": "Hongkong"
+      },
+      "lat": 22.3,
+      "lon": 114.17,
+      "ord": [
+        "Hongkong",
+        "Hong Kong"
+      ],
+      "kilder": [
+        "hk01-symaskiner-2016",
+        "master-insight-symaskin-2015",
+        "hkmemory-klesindustri"
+      ]
+    },
+    {
+      "id": "daejeon",
+      "type": "by",
+      "navn": {
+        "no": "Daejeon",
+        "da": "Daejeon",
+        "sv": "Daejeon",
+        "en": "Daejeon",
+        "de": "Daejeon"
+      },
+      "land": {
+        "no": "Sør-Korea",
+        "da": "Sydkorea",
+        "sv": "Sydkorea",
+        "en": "South Korea",
+        "de": "Südkorea"
+      },
+      "lat": 36.35,
+      "lon": 127.38,
+      "ord": [
+        "Daejeon"
+      ],
+      "kilder": [
+        "khan-symaskin-ewha-2023"
+      ]
+    },
+    {
+      "id": "iasi",
+      "type": "by",
+      "navn": {
+        "no": "Iași",
+        "da": "Iași",
+        "sv": "Iași",
+        "en": "Iași",
+        "de": "Iași"
+      },
+      "land": {
+        "no": "Romania",
+        "da": "Rumænien",
+        "sv": "Rumänien",
+        "en": "Romania",
+        "de": "Rumänien"
+      },
+      "lat": 47.16,
+      "lon": 27.59,
+      "ord": [
+        "Iași"
+      ],
+      "kilder": [
+        "cimec-ileana-iasi",
+        "bzi-singer-okser-2022"
+      ]
+    },
+    {
+      "id": "galway",
+      "type": "by",
+      "navn": {
+        "no": "Galway",
+        "da": "Galway",
+        "sv": "Galway",
+        "en": "Galway",
+        "de": "Galway"
+      },
+      "land": {
+        "no": "Irland",
+        "da": "Irland",
+        "sv": "Irland",
+        "en": "Ireland",
+        "de": "Irland"
+      },
+      "lat": 53.27,
+      "lon": -9.05,
+      "ord": [
+        "Galway"
+      ],
+      "kilder": [
+        "galway-museum-singer-1886"
+      ]
+    },
+    {
+      "id": "suva",
+      "type": "by",
+      "navn": {
+        "no": "Suva",
+        "da": "Suva",
+        "sv": "Suva",
+        "en": "Suva",
+        "de": "Suva"
+      },
+      "land": {
+        "no": "Fiji",
+        "da": "Fiji",
+        "sv": "Fiji",
+        "en": "Fiji",
+        "de": "Fidschi"
+      },
+      "lat": -18.14,
+      "lon": 178.44,
+      "ord": [
+        "Suva"
+      ],
+      "kilder": [
+        "lds-fiji-symaskiner-2011"
+      ]
+    },
+    {
+      "id": "monte-frio",
+      "type": "by",
+      "navn": {
+        "no": "Monte Frio",
+        "da": "Monte Frio",
+        "sv": "Monte Frio",
+        "en": "Monte Frio",
+        "de": "Monte Frio"
+      },
+      "land": {
+        "no": "Portugal",
+        "da": "Portugal",
+        "sv": "Portugal",
+        "en": "Portugal",
+        "de": "Portugal"
+      },
+      "lat": 40.2,
+      "lon": -7.95,
+      "ord": [
+        "Monte Frio"
+      ],
+      "kilder": [
+        "aldeias-curso-oliva-1957"
+      ]
+    },
+    {
+      "id": "land-namibia",
+      "type": "land",
+      "navn": {
+        "no": "Namibia",
+        "da": "Namibia",
+        "sv": "Namibia",
+        "en": "Namibia",
+        "de": "Namibia"
+      },
+      "land": null,
+      "lat": -22.6,
+      "lon": 17.1,
+      "ord": [],
+      "kilder": [
+        "gondwana-namibia-2017"
+      ]
+    },
+    {
+      "id": "land-algerie",
+      "type": "land",
+      "navn": {
+        "no": "Algerie",
+        "da": "Algeriet",
+        "sv": "Algeriet",
+        "en": "Algeria",
+        "de": "Algerien"
+      },
+      "land": null,
+      "lat": 28.0,
+      "lon": 2.6,
+      "ord": [],
+      "kilder": [
+        "diacritik-couture-algerie-2021"
+      ]
+    },
+    {
+      "id": "land-madagaskar",
+      "type": "land",
+      "navn": {
+        "no": "Madagaskar",
+        "da": "Madagaskar",
+        "sv": "Madagaskar",
+        "en": "Madagascar",
+        "de": "Madagaskar"
+      },
+      "land": null,
+      "lat": -19.4,
+      "lon": 46.7,
+      "ord": [],
+      "kilder": [
+        "hprints-singer-madagaskar-1954"
+      ]
+    },
+    {
+      "id": "land-mongolia",
+      "type": "land",
+      "navn": {
+        "no": "Mongolia",
+        "da": "Mongoliet",
+        "sv": "Mongoliet",
+        "en": "Mongolia",
+        "de": "Mongolei"
+      },
+      "land": null,
+      "lat": 46.9,
+      "lon": 103.8,
+      "ord": [],
+      "kilder": [
+        "zindaa-singer-toll-2022"
+      ]
+    },
+    {
+      "id": "land-cuba",
+      "type": "land",
+      "navn": {
+        "no": "Cuba",
+        "da": "Cuba",
+        "sv": "Kuba",
+        "en": "Cuba",
+        "de": "Kuba"
+      },
+      "land": null,
+      "lat": 21.6,
+      "lon": -78.9,
+      "ord": [],
+      "kilder": [
+        "adligmary-singer-cuba-2017"
+      ]
+    },
+    {
+      "id": "land-el-salvador",
+      "type": "land",
+      "navn": {
+        "no": "El Salvador",
+        "da": "El Salvador",
+        "sv": "El Salvador",
+        "en": "El Salvador",
+        "de": "El Salvador"
+      },
+      "land": null,
+      "lat": 13.7,
+      "lon": -88.9,
+      "ord": [],
+      "kilder": [
+        "menjivar-abuela-mina-2007"
+      ]
+    },
+    {
+      "id": "land-haiti",
+      "type": "land",
+      "navn": {
+        "no": "Haiti",
+        "da": "Haiti",
+        "sv": "Haiti",
+        "en": "Haiti",
+        "de": "Haiti"
+      },
+      "land": null,
+      "lat": 19.0,
+      "lon": -72.4,
+      "ord": [],
+      "kilder": [
+        "hamoc-machin-a-koud-2022",
+        "depestre-popa-singer-2016"
+      ]
+    },
+    {
+      "id": "land-samoa",
+      "type": "land",
+      "navn": {
+        "no": "Samoa",
+        "da": "Samoa",
+        "sv": "Samoa",
+        "en": "Samoa",
+        "de": "Samoa"
+      },
+      "land": null,
+      "lat": -13.75,
+      "lon": -172.1,
+      "ord": [],
+      "kilder": [
+        "lds-samoa-symaskiner-2017"
       ]
     }
   ]

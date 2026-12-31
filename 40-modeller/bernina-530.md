@@ -94,6 +94,81 @@ Første symaskin i Record-serien, med friarm og pyntesting.
 Den veier omtrent 13 kg. Tannhjulene er av plast. (405)
 
 
+## En månedslønn for en Record
+
+Hva fikk familien for pengene?
+
+Hos en bilforhandler sto det omkring 1955 en Bernina Record 530-2 til salgs. Det var forhandlerens kone som hadde tatt symaskinene inn i butikken. En far kjøpte den, moren fikk kurs hos forhandleren, og siden gikk hun på sykurs om vinteren og sydde dirndl-kjoler. (5516)
+
+Symaskinen finnes ennå. Baklengssømmen og zigzagen satt fast, men kom tilbake etter rengjøring og olje. (5516)
+
+### Billig var den ikke
+
+Omkring 1962 kostet en Bernina Record 530-2 omtrent en månedslønn, husker en leser av den samme bloggen. Det må ha vært et stort kjøp for mange hjem. (5516)
+
+En norsk reklamefilm for Bernina fra 1960 varer i 22 sekunder. Der kommer en selger på døren for å vise fram symaskinen. (1518)
+
+### Det nye i 1954
+
+Den største nyheten var pyntestingene. Du drar en spak bort til symbolet for sømmen du trenger, og symaskinen svinger nålen selv. Slike løsninger førte Gegauf i Steckborn i Sveits inn i en patentstrid med Singer. Den er fortalt i Fabrikken som måtte begynne på nytt. (163)
+
+I hverdagen var det kanskje noe mindre som gjorde størst nytte. Trykkføttene kunne nå smekkes på uten skrutrekker, og det fulgte med en halvautomatikk for knapphull. (538)
+
+Manualen lover fem års garanti på symaskinen og to på motoren. På Bernina 125 var det to år og ett. (163, 1115)
+
+### Slik kjenner du den igjen
+
+Mange er lakkert i mandelhvitt og lyst skoggrønt, med runde hjørner og brytere av bakelitt. Tilbehøret ligger i en boks bak på symaskinen, og med koffert veier den omtrent 16 kg. (3542, 5515)
+
+Den har friarm og en velger med symboler for pyntesting ved siden av spaken for zigzag. Motoren er bygd inn bak, og farten styres med knespak eller pedal. Spaken som løfter trykkfoten, har en liten kant du kan kutte tråden på. (163)
+
+### Velg et pyntesting
+
+1. Vri hjulet til nålen er helt ute av stoffet. Bytter du sting med nålen nede, kan den bøyes. (163)
+
+1. Skyv omstilleren bakover, fra zigzag til pyntesting. (163)
+
+1. Dra velgeren til høyre til streken står ved symbolet du skal ha, og slipp. Da låser den seg. (163)
+
+1. Sett zigzagbredden på 4 for full bredde. (163)
+
+1. Skal du tilbake til vanlig zigzag, setter du velgeren på null og drar omstilleren fram igjen. (163)
+
+### Sy et knapphull
+
+1. Sett på knapphullfoten, og sett stinglengden på merket for knapphull. (163)
+
+1. Sett zigzagspaken mot stopp I, og sy den venstre kanten baklengs. Stopp med nålen oppe. (163)
+
+1. Skyv spaken til stopp II, og sy noen sting på enden. (163)
+
+1. Sett den tilbake på stopp I, og sy den høyre kanten. Stopp litt før den er like lang som den venstre. (163)
+
+1. Sy den andre enden på stopp II. (163)
+
+1. Skyv spaken helt til høyre, forbi stopp I, og sy noen festesting. (163)
+
+1. Legg knapphullet på en trebit, og skjær det opp. (163)
+
+### Når tråden sitter fast i griperen
+
+1. Trekk ut støpselet, og sett nålen øverst. (163)
+
+1. Trykk på fjærspaken til venstre for griperen med tommelen, så låsebøylen svinger ned. (163)
+
+1. Ta ut spolehuset og skyttelen, og børst rent. (163)
+
+1. Sett skyttelen tilbake, og trykk låsebøylen opp til den klikker. (163)
+
+1. Sett inn spolehuset. (163)
+
+### Når den syr dårlig
+
+Se på nålen først. Den skal være av system 705, med den flate siden bak, og den skal være skjøvet helt opp. Træ så på nytt. Hopper den fortsatt over sting, kan nålen være for tynn for tråden. Rynker sømmen seg, er trådspenningen som regel for stram. (163)
+
+Noen av tannhjulene er av plast på en Bernina Record 530-1, og en tysk samler regner det som et svakt punkt. Hører du et jevnt slag for hver runde, bør du stoppe og la noen se på den. (405)
+
+
 ## Opplysninger
 
 - **Produsert:** 1954–1963 (405, 537, 538)

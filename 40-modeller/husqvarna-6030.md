@@ -60,6 +60,23 @@ Testen talte 17 mønstersømmer, 5 av dem nyttesømmer. Den veide 11,3 kg med bo
 Bladet syntes at den var den mest oversiktlige å betjene i testen. Dette er en test fra 1972 av nye symaskiner, to av hvert merke. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene. (2460)
 
 
+## Sytten mønstre og lett å betjene
+
+Kunne en symaskin med sytten mønstre være enkel å bruke?
+
+Husqvarna 6030 er en hvit symaskin i 2000-serien, og den ble testet av Forbrukerrådet i Norge i 1972. Det året hadde Husqvarna laget symaskiner i hundre år. En jubileumsutgave fikk navnet Husqvarna Centennial, og 6030 er et av numrene som oppgis for den. (503, 2460)
+
+Sytten mønstre er mye å holde orden på. Ett var bygd inn, og de andre lå i fire løse sett med fire i hvert. Likevel mente bladet at Husqvarna 6030 var den mest oversiktlige å betjene i testen. (2460)
+
+Den kunne krype av sted med 70 sting i minuttet og komme opp i 1000. Og den skulle ikke smøres, noe som ville overrasket eieren av en eldre Husqvarna. (2460)
+
+I 1972 kostet den 2590 kroner i Norge. To år før kostet Husqvarna 1020 1725 kroner. (2460, 3410)
+
+### Kort oppsummert
+
+Ja, mente forbrukerbladet: Husqvarna 6030 hadde sytten mønstre og var likevel oversiktlig. Dessuten skulle den ikke smøres. (2460)
+
+
 ## Opplysninger
 
 - **Produsert:** I salg som ny i 1972. Byggeårene er ikke bekreftet. (2460)

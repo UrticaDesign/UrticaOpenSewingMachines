@@ -131,7 +131,7 @@
     },
     "originalsprak": {
       "type": "string",
-      "pattern": "^(no|da|sv|en|de|nl|it|es|sh|fr|ru|ja|fi|pl|cs|hu|ro|tr|pt|zh|ko|is|et|lv|lt|el|ca|sl|uk|ar|fa|he|hi|ur|bn|si|vi|id|ms|th|tl|und)(, (no|da|sv|en|de|nl|it|es|sh|fr|ru|ja|fi|pl|cs|hu|ro|tr|pt|zh|ko|is|et|lv|lt|el|ca|sl|uk|ar|fa|he|hi|ur|bn|si|vi|id|ms|th|tl|und))*$"
+      "pattern": "^(no|tg|mn|az|sk|af|bg|ka|kk|da|sv|en|de|nl|it|es|sh|fr|ru|ja|fi|pl|cs|hu|ro|tr|pt|zh|ko|is|et|lv|lt|el|ca|sl|uk|ar|fa|he|hi|ur|bn|si|vi|id|ms|th|tl|und)(, (no|tg|mn|az|sk|af|bg|ka|kk|da|sv|en|de|nl|it|es|sh|fr|ru|ja|fi|pl|cs|hu|ro|tr|pt|zh|ko|is|et|lv|lt|el|ca|sl|uk|ar|fa|he|hi|ur|bn|si|vi|id|ms|th|tl|und))*$"
     },
     "utgitt": {
       "type": "string"

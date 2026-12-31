@@ -84,7 +84,7 @@ class Data(unittest.TestCase):
 
     def test_maskinene_er_med(self):
         ider = {m["id"] for m in self.d["maskiner"]}
-        self.assertGreaterEqual(len(ider), 174)
+        self.assertGreaterEqual(len(ider), 182)
         self.assertLessEqual({"elna-1-grasshopper", "singer-201k", "japansk-ha-1", "pfaff-31", "necchi-bu"}, ider)
 
     def test_historien_viser_bare_godkjente_kilder(self):
@@ -198,9 +198,15 @@ class Data(unittest.TestCase):
         ut = usm.bare_godkjent(self.d)["alfa"]["fortelling"]["avsnitt"]
         self.assertFalse(any(set(x["kilder"]) & nye for x in ut))
         self.assertEqual(len(ut), sum(not set(x["kilder"]) & nye for x in f["avsnitt"]))
-        forste = next(x for x in f["avsnitt"] if "mellomtittel" in x and not x.get("valgfri"))
-        forste["valgfri"] = True
-        self.assertTrue(any("valgfritt avsnitt" in x for x in usm.kontroller_fortellinger(self.d, {k["id"]: k for k in self.d["kilder"]})))
+
+    def test_overskriften_blir_med_naar_et_valgfritt_avsnitt_mangler(self):
+        l = [{"mellomtittel": "A", "valgfri": True}, {"nr": 2}, {"mellomtittel": "B"}]
+        self.assertEqual([x.get("mellomtittel") for x in usm.uten_valgfrie(l, lambda x: False)], ["A", "B"])
+
+    def test_stromraad_i_artiklene_er_ikke_i_utkastet(self):
+        f = lambda d: [x for m in d["maskiner"] for x in m.get("artikkel", {}).get("avsnitt", []) if x.get("strom")]
+        self.assertTrue(f(self.d))
+        self.assertEqual(f(usm.uten_stromraad(self.d)), [])
 
     def test_fortellinger_har_aar_nettverket_kan_lese(self):
         kilder = {k["id"] for k in self.d["kilder"]}
@@ -648,6 +654,30 @@ class Kommandoer(unittest.TestCase):
         self.assertEqual(usm.kontroller_fargerad("rad", rad, del_), [])
         for feil in ({"spor": "ukjent"}, {"farger": ["red"]}, {"monster": "enten", "farger": ["#ffffff"]}, {"perioder": []}, {"perioder": [{"fra": 1960, "til": 1950}]}, {"perioder": [{"fra": 1960, "til": 2020}]}, {"tekst": {"no": "Svart"}}):
             self.assertTrue(usm.kontroller_fargerad("rad", {**rad, **feil}, del_), feil)
+
+    def test_avslaatt_kilde_skjuler_bare_avsnittene_sine(self):
+        d = {"kilder": [{"id": "a", "status": "on_hold", "avvist_grunn": usm.AV_GRUNN}, {"id": "b", "status": "approved"}],
+             "maskiner": [{"artikkel": {"avsnitt": [{"kilder": ["a", "b"]}, {"kilder": ["b"], "figur": {"kilder": ["a"]}}]}}]}
+        usm.merk_avslaatte(d)
+        f = d["maskiner"][0]["artikkel"]
+        usm.uten_valgfrie_i(f, lambda x: "a" not in x["kilder"])
+        self.assertEqual(f["avsnitt"], [{"kilder": ["b"]}])
+
+    def test_oppsummering_og_trafikklys(self):
+        alle = lambda s: dict.fromkeys(usm.SPRAAK, s)
+        ok = {"resymeer": {"a": {"tekst": alle("ord " * 170), "ord_kilde": 900, "hele": False}}, "vurderinger": {"a": {"lys": "gul", "kommentar": alle("Uenige."), "dato": ""}}}
+        self.assertEqual(usm.kontroller_omtaler(ok, {"a"}), [])
+        self.assertTrue(usm.kontroller_omtaler(ok, {"b"}))
+        for d in ({"resymeer": {"a": {"tekst": alle("ord " * 181), "ord_kilde": None, "hele": False}}, "vurderinger": {}}, {"resymeer": {}, "vurderinger": {"a": {"lys": "lilla", "kommentar": alle("x")}}}):
+            self.assertTrue(usm.kontroller_omtaler(d, {"a"}))
+
+    def test_lesning_av_kilder(self):
+        k = dict.fromkeys(usm.SPRAAK, "Bare deler er lest.")
+        self.assertEqual(usm.kontroller_lesning({"kommentarer": [k], "kilder": {"a": [None, 0, 0], "b": [83, 1, 0]}}, {"a", "b"}), [])
+        for x in ([101, 0, 0], [None, 1, 0], [50, 0, 1], ["50", 0, 0]):
+            self.assertTrue(usm.kontroller_lesning({"kommentarer": [k], "kilder": {"a": x}}, {"a"}))
+        self.assertTrue(usm.kontroller_lesning({"kommentarer": [k], "kilder": {"b": [None, 0, 0]}}, {"a"}))
+        self.assertTrue(usm.kontroller_lesning({"kommentarer": [{"no": "Bare norsk."}], "kilder": {}}, {"a"}))
 
     def test_omregning_av_priser(self):
         ok = {"no": {"Den kostet 313 mark.": [[19, " (ca. 530 kr i 1949, ca. 14 000 kr i 2025)", ["a"]]]}}

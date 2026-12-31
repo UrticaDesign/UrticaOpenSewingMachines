@@ -29,9 +29,9 @@ sources:
     tittel: "Bernina Favorit 640-2 og 642-2, bruksanvisning"
     url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/640-2-642-2-Favorit_complete-manual.pdf"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisning for Bernina Favorit 640-2 og 642-2 med automatisk knapphull. Bare 640 har pyntesting. Lest i deler, for skannet er dårlig."
@@ -40,9 +40,9 @@ sources:
     tittel: "Bernina sewing machines"
     url: "https://sewalot.com/bernina_sewing_machines.htm"
     ressurstype: "nettside"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "En britisk samler går gjennom Bernina-modellene. Minimatic 807 er oppgitt fra 1970. I 1960 var 610, 640, 642 og 644 i salg. Han forklarer også hvordan serienummeret kan vise året."
@@ -59,6 +59,23 @@ Symaskin fra Bernina med flat plate.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Knapphull uten pynt
+
+Hva var viktigst å få automatisk?
+
+I rekken fra 1960 kom Bernina 642 rett etter Bernina Favorit 640. Den ene ble kalt helautomatisk, den andre en zigzagsymaskin. (5512)
+
+Forskjellen er mindre enn det høres ut som. Bernina 642-2 fra Steckborn i Sveits har også automatisk knapphull. Det den mangler, er pyntestingene. (1117)
+
+For mange var det kanskje et klokt bytte. Knapphull trengs i skjorter og sengetøy, mens en bord av små blad eller bølger hører til finstasen.
+
+Bernina 642-2 har dessuten en ekstra trådspenning som ikke er vanlig på de andre. (1117)
+
+### Tips når du syr
+
+Rådene om knapphull på siden om Bernina Favorit 640 gjelder også her. Hopp over det som handler om pyntesting.
+
 
 ## Opplysninger
 

@@ -62,9 +62,9 @@ sources:
     tittel: "История происхождения бренда CHAYKA"
     url: "https://www.chayka-company.ru/about-chayka"
     ressurstype: "nettside"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Firmaet bak merket Tsjajka i dag. Skriver at symaskinen kom i begynnelsen av 1960-årene og fikk navn til ære for Valentina Teresjkova. KI har lest et sammendrag."
@@ -87,6 +87,8 @@ Sovjetisk zigzagmaskin i skap på hjul, også skrevet Chayka og Чайка («m�
 Fabrikken i Podolsk i Russland ble bygd opp av firmaet Singer rundt 1900. Senere tok staten over, og fra slutten av 1945 ble det laget symaskiner der igjen. (438)
 
 Etter andre verdenskrig fikk fabrikken utstyr fra Singers tidligere fabrikk i Wittenberge i Tyskland. (439)
+
+Tsjajka betyr måke. Navnet kommer fra kallesignalet til Valentina Teresjkova, den første kvinnen i verdensrommet, ifølge firmaet som bruker merket i dag. (5574)
 
 
 ## Dette er spesielt

@@ -1,0 +1,225 @@
+{
+  "id": "husqvarna-2000-sl",
+  "merke": "Husqvarna",
+  "modell": "2000 SL",
+  "klasse": "2000",
+  "undermerker": [
+    "6430",
+    "6440",
+    "6460"
+  ],
+  "aar_fra": 1973,
+  "aar_til": 1982,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom",
+    "zigzag",
+    "kam_monster"
+  ],
+  "drivverk": [],
+  "betjening": [],
+  "arm": "ukjent",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1973–1982",
+        "da": "1973–1982",
+        "sv": "1973–1982",
+        "en": "1973–1982",
+        "de": "1973–1982"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm, zigzagsøm og mønstersøm",
+        "da": "Ligesøm, zigzagsøm og mønstersøm",
+        "sv": "Raksöm, sicksacksöm och mönstersöm",
+        "en": "Straight, zigzag and pattern stitches",
+        "de": "Geradstich, Zickzackstich und Musterstiche"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "heltborg-husqvarna"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Drivverket er ikke bekreftet",
+        "da": "Drivværket er ikke bekræftet",
+        "sv": "Drivningen är inte bekräftad",
+        "en": "The drive is not confirmed",
+        "de": "Der Antrieb ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spoletypen er ikke bekreftet",
+        "da": "Spoletypen er ikke bekræftet",
+        "sv": "Spoltypen är inte bekräftad",
+        "en": "The bobbin type is not confirmed",
+        "de": "Der Spulentyp ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Varierer. Les av merkeplaten på din symaskin.",
+        "da": "Varierer. Aflæs mærkepladen på din symaskine.",
+        "sv": "Varierar. Läs av märkplåten på din symaskin.",
+        "en": "Varies. Read the plate on your sewing machine.",
+        "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine ab."
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    }
+  },
+  "kjennetegn": {
+    "no": "Hvit og brun symaskin med fire til åtte løse mønsterhjul.",
+    "da": "Hvid og brun symaskine med fire til otte løse mønsterhjul.",
+    "sv": "Vit och brun symaskin med fyra till åtta lösa mönsterhjul.",
+    "en": "White and brown sewing machine with four to eight loose pattern cams.",
+    "de": "Weiß-braune Nähmaschine mit vier bis acht losen Musterscheiben."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Husqvarna 2000 SL ble laget fra 1973 til 1982. Numrene 6430 til 6460 hører til her.",
+          "da": "Husqvarna 2000 SL blev lavet fra 1973 til 1982. Numrene 6430 til 6460 hører til her.",
+          "sv": "Husqvarna 2000 SL tillverkades från 1973 till 1982. Numren 6430 till 6460 hör hit.",
+          "en": "The Husqvarna 2000 SL was made from 1973 to 1982. The numbers 6430 to 6460 belong here.",
+          "de": "Die Husqvarna 2000 SL wurde von 1973 bis 1982 gebaut. Die Nummern 6430 bis 6460 gehören dazu."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Aldri foreldet",
+      "da": "Aldrig forældet",
+      "sv": "Aldrig omodern",
+      "en": "Never obsolete",
+      "de": "Nie veraltet"
+    },
+    "sporsmal": {
+      "no": "Kunne en symaskin lages slik at den aldri ble foreldet?",
+      "da": "Kunne en symaskine laves, så den aldrig blev forældet?",
+      "sv": "Kunde en symaskin göras så att den aldrig blev omodern?",
+      "en": "Could a sewing machine be made so that it never went out of date?",
+      "de": "Ließ sich eine Nähmaschine bauen, die nie veraltet?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Husqvarna 2000 SL er en hvit og brun symaskin fra årene 1973 til 1982. Mønstrene sitter på løse hjul, fire til åtte etter utgaven. Numrene 6430 til 6460 hører til her.",
+          "da": "Husqvarna 2000 SL er en hvid og brun symaskine fra årene 1973 til 1982. Mønstrene sidder på løse hjul, fire til otte alt efter udgave. Numrene 6430 til 6460 hører til her.",
+          "sv": "Husqvarna 2000 SL är en vit och brun symaskin från åren 1973 till 1982. Mönstren sitter på lösa hjul, fyra till åtta beroende på utförande. Numren 6430 till 6460 hör hit.",
+          "en": "The Husqvarna 2000 SL is a white and brown sewing machine from the years 1973 to 1982. The patterns are on loose wheels, four to eight depending on the version. The numbers 6430 to 6460 belong here.",
+          "de": "Die Husqvarna 2000 SL ist eine weiß-braune Nähmaschine aus den Jahren 1973 bis 1982. Die Muster sitzen auf losen Rädern, je nach Ausführung vier bis acht. Die Nummern 6430 bis 6460 gehören hierher."
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den «will never become obsolete», skrev en reklameomtale i avisen The Press i Christchurch på New Zealand i oktober 1979: Den ville aldri bli foreldet. Mønstrene klikkes inn som løse programmer, så nye kunne komme til uten at symaskinen måtte byttes. Kanskje var det det løftet bygde på.",
+          "da": "Den »will never become obsolete«, skrev en reklameomtale i avisen The Press i Christchurch på New Zealand i oktober 1979: Den ville aldrig blive forældet. Mønstrene klikkes ind som løse programmer, så nye kunne komme til, uden at symaskinen skulle skiftes. Måske var det det, løftet byggede på.",
+          "sv": "Den ”will never become obsolete”, skrev en reklamtext i tidningen The Press i Christchurch på Nya Zeeland i oktober 1979: Den skulle aldrig bli omodern. Mönstren klickas in som lösa program, så nya kunde komma till utan att symaskinen behövde bytas. Kanske var det vad löftet byggde på.",
+          "en": "It “will never become obsolete”, wrote an advertising feature in the newspaper The Press in Christchurch, New Zealand, in October 1979. The patterns click in as loose programmes, so new ones could be added without replacing the sewing machine. Perhaps that was what the promise rested on.",
+          "de": "Sie „will never become obsolete“, sie werde nie veralten, schrieb ein Werbetext in der Zeitung The Press in Christchurch in Neuseeland im Oktober 1979. Die Muster werden als lose Programme eingeklickt, neue konnten also dazukommen, ohne dass man die Nähmaschine ersetzte. Vielleicht beruhte das Versprechen darauf."
+        },
+        "kilder": [
+          "husqvarna-modell-n15"
+        ],
+        "valgfri": true
+      },
+      {
+        "tekst": {
+          "no": "Omtalen nevner også en flytende skyttel, lavgir og smøring som varer. Prisen var over 700 newzealandske dollar, og teksten sier rett ut at dette ikke er en symaskin for nybegynnere.",
+          "da": "Omtalen nævner også en flydende skytte, lavgear og smøring, der holder. Prisen var over 700 newzealandske dollar, og teksten siger lige ud, at dette ikke er en symaskine for begyndere.",
+          "sv": "Texten nämner också en flytande skyttel, lågväxel och smörjning som varar. Priset var över 700 nyzeeländska dollar, och det sägs rakt ut att detta inte är en symaskin för nybörjare.",
+          "en": "The feature also mentions a floating shuttle, a low gear and lasting lubrication. The price was over 700 New Zealand dollars, and the text says plainly that this is not a sewing machine for beginners.",
+          "de": "Der Text nennt auch ein schwebendes Schiffchen, einen niedrigen Gang und eine dauerhafte Schmierung. Der Preis lag über 700 Neuseeland-Dollar, und es heißt offen, dies sei keine Nähmaschine für Anfänger."
+        },
+        "kilder": [
+          "husqvarna-modell-n15"
+        ],
+        "valgfri": true
+      },
+      {
+        "tekst": {
+          "no": "Mønstrene på Husqvarna 2000 SL er løse deler, og de kan bli borte. Kjøper du en brukt, er det derfor lurt å sjekke at alle hjulene følger med.",
+          "da": "Mønstrene på Husqvarna 2000 SL er løse dele, og de kan blive væk. Køber du en brugt, er det derfor klogt at tjekke, at alle hjulene følger med.",
+          "sv": "Mönstren på Husqvarna 2000 SL är lösa delar, och de kan försvinna. Köper du en begagnad är det därför klokt att kontrollera att alla hjul följer med.",
+          "en": "The patterns of the Husqvarna 2000 SL are loose parts, and they can go missing. If you buy one second-hand, it is wise to check that all the wheels are included.",
+          "de": "Die Muster der Husqvarna 2000 SL sind lose Teile und können verloren gehen. Prüfe daher beim Gebrauchtkauf, ob alle Räder dabei sind."
+        },
+        "mellomtittel": {
+          "no": "Kort oppsummert",
+          "da": "Kort opsummeret",
+          "sv": "Kort sammanfattat",
+          "en": "In short",
+          "de": "Kurz zusammengefasst"
+        },
+        "kilder": [
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "levetid",
+        "tekst": {
+          "no": "Hvor lenge varer en symaskin?",
+          "da": "Hvor længe holder en symaskine?",
+          "sv": "Hur länge håller en symaskin?",
+          "en": "How long does a sewing machine last?",
+          "de": "Wie lange hält eine Nähmaschine?"
+        }
+      }
+    ]
+  }
+}

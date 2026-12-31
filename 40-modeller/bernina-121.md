@@ -58,6 +58,29 @@ Rettsømsmaskin med friarm, forløperen til 125.
 Ermer og bukseben kan tres rundt friarmen. (405)
 
 
+## Den smale armen uten zigzag
+
+Hvorfor ble en symaskin som bare syr rettsøm, værende i salg?
+
+En Bernina 121 som ligger i en samling, har serienummer 5791007. Samleren tror de to første sifrene står for 1957. Stemmer det, ble den lille rettsømsymaskinen produsert lenge etter at zigzagsømmen var blitt vanlig. (5518)
+
+Den kom i 1943, midt under andre verdenskrig, og regnes som et svar på den lille Elna fra Genève i Sveits, som hadde fått friarm i 1940. Bernina 121 fra Steckborn er bærbar og syr rettsøm fram og tilbake. Armen er så smal at du kan træ et erme eller et bukseben rundt den. (405)
+
+### Hvorfor uten zigzag?
+
+Zigzagsømmen kom kort tid etter, på Bernina 125. Bortsett fra den skal de to være like. At Bernina 121 likevel ble værende, kan henge sammen med prisen. Kanskje var den et rimeligere valg for dem som mest sydde rette sømmer. (405)
+
+Den ble levert med koffert og et løst bord som gjør arbeidsflaten større. (5518)
+
+### Slik kjenner du den igjen
+
+Friarm, men ingen knapp eller spak for zigzagbredde. Inne i den går det en liten, flat rem og en snorkjede, og begge kan trenge å byttes på en gammel symaskin. (405, 5518)
+
+### Har du en Bernina 121?
+
+En manual for Bernina 121 ligger på nett, men den er ikke lest ennå. Derfor står det ingen veiledning her. Den nesten like Bernina 125 bruker nål av system 705, men sjekk nålen som sitter i din symaskin før du kjøper nye. (5518, 1115)
+
+
 ## Opplysninger
 
 - **Produsert:** Fra 1943 (405)

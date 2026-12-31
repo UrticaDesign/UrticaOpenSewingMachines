@@ -35,7 +35,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "handsom", "casas", "barthelemy-thimonnier", "elias-howe", "isaac-singer", "helen-blanchard", "ramon-casas", "georg-pfaff", "lina-pfaff", "jane-rae", "arthur-macmanus", "philipp-mees", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom", "agenten", "bevare", "stjalet", "reddet", "salgogreklame", "innkreverne", "japanusa", "oppfinnelsen", "singerstreiken", "japanskenavn", "servicetekniker", "svart", "alfa", "necchi", "wittenberge", "podolsk", "veritas", "reparasjonskafeer", "kvinnerfabrikk", "systuene", "hjemmesommen", "kjonnogsom", "modellnavnene")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "handsom", "casas", "barthelemy-thimonnier", "elias-howe", "isaac-singer", "helen-blanchard", "ramon-casas", "georg-pfaff", "lina-pfaff", "jane-rae", "arthur-macmanus", "philipp-mees", "tavaro", "bernina", "husqvarna", "viking", "vikingforhandleren", "oljekannen", "husqvarna1885", "husqvarnanumrene", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom", "agenten", "bevare", "stjalet", "reddet", "salgogreklame", "innkreverne", "japanusa", "oppfinnelsen", "singerstreiken", "japanskenavn", "servicetekniker", "svart", "alfa", "necchi", "wittenberge", "podolsk", "veritas", "reparasjonskafeer", "kvinnerfabrikk", "systuene", "hjemmesommen", "kjonnogsom", "modellnavnene", "clydebank", "elizabethport", "bridgeport", "newengland", "kayser", "duerkopp", "kochsadler", "haidneu", "phoenixanker", "naumann", "altenburg")
 # Sider som holdes utenfor det åpne til en fagperson har lest dem og står med navn og dato i data/publisering.json under «fagsjekk».
 FAGSJEKK = ("servicetekniker",)
 
@@ -284,6 +284,28 @@ def tidslinjemaal(d):
             | {"historie-" + x["id"] for x in d["historie"]["deler"]} | {s for s in TEMASIDER if s in d})
 
 
+def uten_valgfrie(l, beholdes):
+    """Tar ut avsnitt merket «valgfri» når de ikke skal være med. Mellomtittelen følger med til neste avsnitt i samme del."""
+    ut, tittel = [], None
+    for x in l:
+        if x.get("valgfri") and not beholdes(x):
+            tittel = x.get("mellomtittel", tittel)
+            continue
+        if tittel and "mellomtittel" not in x:
+            x = dict(x, mellomtittel=tittel)
+        tittel = None
+        ut.append(x)
+    return ut
+
+
+def uten_valgfrie_i(f, beholdes):
+    """Samme for en hel artikkel eller fortelling: avsnittene, tidsstripen og oppsummeringen."""
+    for x in (f, f.get("oppsummering", {})):
+        for k in ("avsnitt", "stripe"):
+            if k in x:
+                x[k] = uten_valgfrie(x[k], beholdes)
+
+
 def artikkeldeler(f):
     """Alt i en artikkel som må ha godkjente kilder før den vises: avsnitt, tidsstripe, oppsummering og figurer."""
     return f["avsnitt"] + f["stripe"] + f.get("oppsummering", {}).get("avsnitt", []) + [x["figur"] for x in f["avsnitt"] if "figur" in x]
@@ -305,13 +327,6 @@ def kontroller_fortellinger(d, kilder):
         for i, x in enumerate(artikkeldeler(f)):
             if not x["kilder"] or not set(x["kilder"]) <= set(kilder):
                 feil.append(f"fortelling {side} {i + 1}: mangler gyldig kilde")
-        # «valgfri»: avsnittet skjules alene til kildene er godkjent. Overskriften må da ikke bli borte for avsnittene under.
-        del_valgfri = False
-        for i, x in enumerate(f["avsnitt"]):
-            if "mellomtittel" in x or i == 0:
-                del_valgfri = x.get("valgfri", False)
-            if i == 0 and del_valgfri or del_valgfri and not x.get("valgfri"):
-                feil.append(f"fortelling {side} {i + 1}: overskriften står på et valgfritt avsnitt, men delen har avsnitt som alltid vises")
         if "oppsummering" in f and f["oppsummering"]["sjekksum"] != artikkelsum(f):
             feil.append(f"fortelling {side}: artikkelen er endret etter at oppsummeringen ble lest. Les den på nytt, og sett sjekksum til {artikkelsum(f)}")
         for i, x in enumerate(f["avsnitt"] + f.get("oppsummering", {}).get("avsnitt", [])):
@@ -978,6 +993,7 @@ def krev_gyldig(d):
 def bare_godkjent(d):
     """Returnerer en kopi der alt uten godkjent kilde er fjernet."""
     d = copy.deepcopy(d)
+    merk_avslaatte(d)
     god = {k["id"] for k in d["kilder"] if k["status"] == "approved"}
 
     def silt(b):
@@ -1002,8 +1018,13 @@ def bare_godkjent(d):
         if len(m["belegg"]) != antall:
             m.update(kjennetegn={"no": "", "da": "", "sv": "", "en": "", "de": ""}, undermerker=[], samme_plattform_som=[])
         m["omtale"] = {k: [x for x in v if set(x["kilder"]) <= god] for k, v in m["omtale"].items()}
-        # En artikkel er hel eller borte.
-        if "artikkel" in m and not all(set(x["kilder"]) <= god for x in m["artikkel"]["avsnitt"]):
+        if "artikkel" in m:
+            uten_valgfrie_i(m["artikkel"], lambda x: set(x["kilder"]) <= god)
+            for x in m["artikkel"]["avsnitt"]:
+                if "bilde" in x and not set(x["bilde"]["kilder"]) <= god:
+                    del x["bilde"]
+        # En artikkel er hel eller borte. Bare avsnitt merket «valgfri» kan mangle.
+        if "artikkel" in m and not (m["artikkel"]["avsnitt"] and all(set(x["kilder"]) <= god for x in m["artikkel"]["avsnitt"])):
             del m["artikkel"]
         for x in maskinavsnitt(m):
             if "bilde" in x and not set(x["bilde"]["kilder"]) <= god:
@@ -1059,11 +1080,9 @@ def bare_godkjent(d):
                 del x["bilde"]
         # Avsnitt merket «valgfri» kan mangle. Resten av fortellingen er hel eller borte.
         f = d[side].get("fortelling")
-        if f and any(x.get("valgfri") for x in f["avsnitt"]):
-            f["avsnitt"] = [x for x in f["avsnitt"] if not x.get("valgfri") or set(x["kilder"]) <= god]
-            if "oppsummering" in f:
-                f["oppsummering"]["sjekksum"] = artikkelsum(f)
-        if f and not all(set(y["kilder"]) <= god for y in artikkeldeler(f)):
+        if f:
+            uten_valgfrie_i(f, lambda x: set(x["kilder"]) <= god)
+        if f and not (f["avsnitt"] and all(set(y["kilder"]) <= god for y in artikkeldeler(f))):
             del d[side]["fortelling"]
     if "nettverk" in d:
         n = d["nettverk"]
@@ -1151,11 +1170,9 @@ def uten_stromraad(d):
     for m in d["maskiner"]:
         m["belegg"].pop("spenning", None)
         m.update(copy.deepcopy(FELT["spenning"]))
-        for start in u["strom_avsnitt"].get(m["id"], []):  # avsnitt i artikkelen med råd om strøm
-            for_ = len(m["artikkel"]["avsnitt"])
-            m["artikkel"]["avsnitt"] = [x for x in m["artikkel"]["avsnitt"] if not x["tekst"]["no"].startswith(start)]
-            if len(m["artikkel"]["avsnitt"]) == for_:
-                raise Feil(f"Fant ikke avsnittet om strøm i {m['id']}: {start}")
+    # Avsnitt i artiklene med råd om strøm er merket «strom» og «valgfri».
+    for f in [m["artikkel"] for m in d["maskiner"] if "artikkel" in m] + [d[s]["fortelling"] for s in TEMASIDER if "fortelling" in d.get(s, {})]:
+        uten_valgfrie_i(f, lambda x: not x.get("strom"))
     return d
 
 
@@ -1184,6 +1201,64 @@ def med_bilder(d, utgave):
         b["data"] = ("data:image/png;base64," if fil.suffix == ".png" else "data:image/jpeg;base64,") + base64.b64encode(fil.read_bytes()).decode()
         del b["fil"], b["aapen"]
     return d
+
+
+AV_GRUNN = "Slått av"  # kilden er godkjent, men redaktøren har slått den av
+
+
+def merk_avslaatte(d):
+    """Avsnitt som bygger på en kilde redaktøren har slått av, blir valgfrie. Da forsvinner bare de, ikke hele artikkelen."""
+    av = {k["id"] for k in d["kilder"] if k["status"] == "on_hold" and k.get("avvist_grunn") == AV_GRUNN}
+    if not av:
+        return
+    for f in [m["artikkel"] for m in d["maskiner"] if "artikkel" in m] + [d[s]["fortelling"] for s in TEMASIDER if "fortelling" in d.get(s, {})]:
+        for x in f["avsnitt"] + f.get("stripe", []) + f.get("oppsummering", {}).get("avsnitt", []):
+            if set(x["kilder"]) & av:
+                x["valgfri"] = True
+            if "figur" in x and set(x["figur"]["kilder"]) & av:
+                del x["figur"]
+    for m in d.get("merker", {}).values():
+        if "artikkel" in m:
+            m["artikkel"]["avsnitt"] = [x for x in m["artikkel"]["avsnitt"] if not set(x["kilder"]) & av]
+
+
+def kildeomtaler(d):
+    """Oppsummeringene og trafikklysene, bare for kildene som er med i utgaven."""
+    if not (ROT / "data/kildeomtaler.json").exists():
+        return {"resymeer": {}, "vurderinger": {}}
+    ids = {k["id"] for k in d["kilder"]}
+    return {n: {i: x for i, x in l.items() if i in ids} for n, l in les("data/kildeomtaler.json").items()}
+
+
+def kontroller_omtaler(o, kilder):
+    feil = [f"kildeomtaler {i}: ukjent kilde" for l in o.values() for i in l if i not in kilder]
+    for i, x in o["resymeer"].items():
+        if any(not x["tekst"].get(s) for s in SPRAAK) or not (x["ord_kilde"] is None or type(x["ord_kilde"]) is int and x["ord_kilde"] > 0):
+            feil.append(f"oppsummering {i}: mangler et språk, eller ordtallet er feil")
+        elif len(x["tekst"]["no"].split()) > 180:
+            feil.append(f"oppsummering {i}: mer enn 180 ord")
+    for i, x in o["vurderinger"].items():
+        if x["lys"] not in ("gronn", "gul", "rod") or any(not x["kommentar"].get(s) for s in SPRAAK):
+            feil.append(f"vurdering {i}: ukjent farge, eller kommentaren mangler et språk")
+    return feil
+
+
+def lesning(d):
+    """Hvor mye KI har lest av hver kilde: [prosent eller None, bekreftet, nummeret på kommentaren]. Bare kildene som er med i utgaven."""
+    if not (ROT / "data/lesning.json").exists():
+        return None
+    l = les("data/lesning.json")
+    ut, brukt = {k["id"]: l["kilder"][k["id"]] for k in d["kilder"] if k["id"] in l["kilder"]}, {}
+    for x in ut.values():
+        x[2] = brukt.setdefault(x[2], len(brukt))
+    return {"kommentarer": [l["kommentarer"][i] for i in brukt], "kilder": ut}
+
+
+def kontroller_lesning(l, kilder):
+    """Andelen er et helt tall fra 0 til 100, eller mangler når den ikke er kjent. Alle har en kommentar på fem språk."""
+    feil = [f"lesning {i}: ukjent kilde, andel eller kommentar" for i, (p, b, n) in l["kilder"].items()
+            if i not in kilder or p is not None and not (type(p) is int and 0 <= p <= 100) or b not in (0, 1) or b and p is None or not 0 <= n < len(l["kommentarer"])]
+    return feil + [f"lesning: kommentar {n} mangler et språk" for n, x in enumerate(l["kommentarer"]) if any(not x.get(s) for s in SPRAAK)]
 
 
 def omregning(d):
@@ -1228,7 +1303,7 @@ def html(d, utgave, csp=True):
     if utgave == "utkast":
         ui.update(les("web/utkast.json")["ui"])
         ui = {k: v for k, v in ui.items() if not re.match(r"(stopp_|trygg|r_|har_motor|salg_trygg|m_trygg)", k)}
-    d = dict(d, ui=ui, ord=les("web/ord.json"), salg=les("data/salg.json"), grupper=les("data/grupper.json"), begreper=les("data/begreper.json"), museer=les("data/museer.json"), aviser=les("data/aviser.json"), innsending=les("data/innsending.json"), omregning=omregning(d), utgave=utgave, bygd=datetime.date.today().isoformat(), versjon=(ROT / "VERSION").read_text().strip(),
+    d = dict(d, ui=ui, ord=les("web/ord.json"), lesning=lesning(d), kildeomtaler=kildeomtaler(d), salg=les("data/salg.json"), grupper=les("data/grupper.json"), begreper=les("data/begreper.json"), museer=les("data/museer.json"), aviser=les("data/aviser.json"), innsending=les("data/innsending.json"), omregning=omregning(d), utgave=utgave, bygd=datetime.date.today().isoformat(), versjon=(ROT / "VERSION").read_text().strip(),
              kontakt=les("data/publisering.json")["kontaktadresse"])
     grupper, per = stikkord(d)
     ref = apa.alle(d["kilder"], les("data/apa.json"))
@@ -1294,6 +1369,14 @@ def mangler_i_oversiktene(d):
 def kontroller_alt():
     d = last()
     krev_gyldig(d)
+    if (ROT / "data/kildeomtaler.json").exists():
+        feil = kontroller_omtaler(les("data/kildeomtaler.json"), {k["id"] for k in d["kilder"]})
+        if feil:
+            raise Feil("Data har feil:\n  " + "\n  ".join(feil))
+    if (ROT / "data/lesning.json").exists():
+        feil = kontroller_lesning(les("data/lesning.json"), {k["id"] for k in d["kilder"]})
+        if feil:
+            raise Feil("Data har feil:\n  " + "\n  ".join(feil))
     if (ROT / "data/omregning.json").exists():
         feil = kontroller_omregning(les("data/omregning.json"), {k["id"] for k in d["kilder"]})
         if feil:
@@ -1399,7 +1482,9 @@ def notat(m, d):
         god = [x for x in avsnitt if all(kilder[i]["status"] == "approved" for i in x["kilder"])]
         if god:
             l += ["", f"## {navn['o_' + del_][0]}", ""] + [f"{x['tekst']['no']} ({', '.join(str(kilder[i]['nr']) for i in x['kilder'])})\n" for x in god]
-    a = m.get("artikkel")
+    a = copy.deepcopy(m.get("artikkel"))
+    if a:
+        uten_valgfrie_i(a, lambda x: all(kilder[i]["status"] == "approved" for i in x["kilder"]))
     if a and all(kilder[i]["status"] == "approved" for x in a["avsnitt"] for i in x["kilder"]):
         ren = lambda s: re.sub(r"\[\[(?:maskin-)?([^|\]]+)\|([^\]]+)\]\]", r"\2", s)
         l += ["", f"## {a['tittel']['no']}", "", a["sporsmal"]["no"], ""]

@@ -97,9 +97,9 @@ sources:
     tittel: "Necchi BU Nova, Necchi BU Mira, Necchi BF"
     url: "https://www.masinskikutak.com/2021/10/necchi-bu-nova-necchi-bu-mira-necchi-bf.html"
     ressurstype: "blogg"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Forklarer bokstavene: BU er «Bobina Universale» og BF «Bobina Famiglia», som bare syr rett søm. KI har lest et sammendrag."
@@ -108,9 +108,9 @@ sources:
     tittel: "Necchi BU"
     url: "http://ilpuntoantico.blogspot.com/2013/03/necchi-bu.html"
     ressurstype: "blogg"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Italiensk blogg om Necchi BU. En leser mener i kommentarfeltet at BU betyr «bobina unica» og BF «bobina famiglia». KI har lest et sammendrag."
@@ -131,6 +131,8 @@ Tidlig husholdningssymaskin med zigzagsøm og reimdrevet motor.
 ## Historien
 
 BU kom i 1932, og bokstavene står for en symaskin med zigzagsøm. Senere fulgte Necchi BU Nova og Necchi BU Mira. De har navneskilt, mens de tidlige symaskinene mangler det. (507)
+
+Bokstavene BU skal stå for «Bobina Universale», ifølge en samler. «Bobina» er italiensk for spole. En annen forklaring er «bobina unica», én spole. (5576, 5577)
 
 
 ## Dette er spesielt

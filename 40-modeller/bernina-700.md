@@ -41,9 +41,9 @@ sources:
     tittel: "Bernina 600, 610 og 700, bruksanvisning"
     url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-vintage-700-Manual.pdf"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisning for Bernina 600 og 610, trykkode 63/7, med et tillegg om Bernina 700. Tråden legges i et spor på 700, og 610 har flat plate."
@@ -52,9 +52,9 @@ sources:
     tittel: "Vintage BERNINA sewing machines, bildealbum"
     url: "https://www.flickr.com/photos/berninainternational/sets/72177720297583518/"
     ressurstype: "nettside"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Berninas eget album med gamle modeller. Bernina 700 er oppgitt fra 1963 eller 1964 til 1968."
@@ -75,6 +75,43 @@ Symaskin fra Bernina med friarm.
 ## Historien
 
 600 og 700 er enkle husholdningssymaskiner med friarm. (405)
+
+
+## Sporet på toppen
+
+Hvorfor skulle spenningen være i fred?
+
+Før måtte tråden træs gjennom øyne og kroker på toppen av symaskinen. På Bernina 700 legger du den bare ned i et langt spor. Det sparer noen sekunder hver gang, og for den som ser dårlig, er det en stor lettelse. (1118)
+
+Heftet forklarer hva som er nytt siden «den tidligere klasse 600». Det er altså skrevet til folk som kanskje hadde en Bernina 600 fra før, eller som hadde sett en hos naboen. (1118)
+
+### Spenningen som ikke skal røres
+
+Trådspenningen er noe mange skrur på når sømmen blir stygg. Bernina i Steckborn i Sveits ville det til livs. På Bernina 700 skal overtrådspenningen aldri endres, står det i heftet. Blir sømmen dårlig, er det nålen, tråden eller træingen du skal se på. (1118)
+
+Bernina oppgir selv at Bernina 700 ble produsert fra 1963 eller 1964 til 1968. En bevart symaskin er datert 13. juni 1964. (5517, 5522)
+
+### Slik kjenner du den igjen
+
+Friarm, zigzagknapp og et langt spor på toppen. Midt i sporet stikker det opp en skive. Pyntesting har den ikke. (1118, 405)
+
+### Slik trær du Bernina 700
+
+1. Sett nålen og trådgiveren øverst. (1118)
+
+1. Sett snellen på en av pinnene bak på armen, og før tråden gjennom den lille spenningen bak. (1118)
+
+1. Legg tråden i sporet på toppen. Midt i sporet stikker det opp en skive. Med én tråd kan du gå på hvilken side du vil. (1118)
+
+1. Før tråden ned foran til trådregulatoren, og opp gjennom trådgiveren. (1118)
+
+1. Før den ned gjennom føringen på nålholderen, og træ nålen forfra og bakover. (1118)
+
+La spenningen stå. I heftet til Bernina 700 står det at den aldri skal endres. (1118)
+
+### Når den bråker eller står fast
+
+Griperen åpnes på samme måte som på Bernina 600, uten verktøy. Trinnene står der. (1118)
 
 
 ## Opplysninger

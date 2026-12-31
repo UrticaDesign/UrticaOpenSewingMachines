@@ -1,0 +1,387 @@
+{
+  "id": "husqvarna-triumf",
+  "merke": "Husqvarna",
+  "modell": "Triumf",
+  "klasse": "Triumf",
+  "undermerker": [],
+  "aar_fra": 1885,
+  "aar_til": 1931,
+  "datering_type": "produksjonsaar",
+  "dato_presisjon": "intervall",
+  "usikkerhetsintervall": "",
+  "lokaliteter": [
+    {
+      "rolle": "fabrikk",
+      "by": "Huskvarna",
+      "region": "",
+      "land": "Sverige",
+      "lat": null,
+      "lon": null,
+      "koordinat_presisjon": "by"
+    }
+  ],
+  "samme_plattform_som": [],
+  "konstruksjon_fra": "",
+  "produksjonstall": [],
+  "prisutvikling": [],
+  "stingtype": [
+    "rettsom"
+  ],
+  "drivverk": [
+    "treadle",
+    "haandsveiv"
+  ],
+  "betjening": [],
+  "arm": "flat",
+  "spoleplassering": "ukjent",
+  "gripertype": "",
+  "spolesystem": "",
+  "naalesystem": "",
+  "naal_flat_side": "ukjent",
+  "materiale": [],
+  "tilbehor": [],
+  "spenning": {
+    "volt": null,
+    "stromtype": "ukjent",
+    "merkeplate": ""
+  },
+  "belegg": {
+    "aar": {
+      "tekst": {
+        "no": "1885–1931, i flere utgaver",
+        "da": "1885–1931, i flere udgaver",
+        "sv": "1885–1931, i flera utföranden",
+        "en": "1885–1931, in several versions",
+        "de": "1885–1931, in mehreren Ausführungen"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kb-husqvarna-freja-priskurant",
+        "heltborg-husqvarna"
+      ]
+    },
+    "sted": {
+      "tekst": {
+        "no": "Huskvarna, Sverige",
+        "da": "Huskvarna, Sverige",
+        "sv": "Huskvarna, Sverige",
+        "en": "Huskvarna, Sweden",
+        "de": "Huskvarna, Schweden"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kb-husqvarna-freja-priskurant"
+      ]
+    },
+    "sting": {
+      "tekst": {
+        "no": "Rettsøm",
+        "da": "Ligesøm",
+        "sv": "Raksöm",
+        "en": "Straight stitch",
+        "de": "Geradstich"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kb-husqvarna-freja-priskurant"
+      ]
+    },
+    "drivverk": {
+      "tekst": {
+        "no": "Tråkke eller håndsveiv",
+        "da": "Trædepedal eller håndsving",
+        "sv": "Trampa eller handvev",
+        "en": "Treadle or hand crank",
+        "de": "Tretantrieb oder Handkurbel"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kb-husqvarna-freja-priskurant"
+      ]
+    },
+    "arm": {
+      "tekst": {
+        "no": "Flat plate",
+        "da": "Flad plade",
+        "sv": "Plan bädd",
+        "en": "Flat bed",
+        "de": "Flachbett"
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kb-husqvarna-freja-priskurant"
+      ]
+    },
+    "spole": {
+      "tekst": {
+        "no": "Spoletypen er ikke bekreftet",
+        "da": "Spoletypen er ikke bekræftet",
+        "sv": "Spoltypen är inte bekräftad",
+        "en": "The bobbin type is not confirmed",
+        "de": "Der Spulentyp ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "naal": {
+      "tekst": {
+        "no": "Nålesystemet er ikke bekreftet",
+        "da": "Nålesystemet er ikke bekræftet",
+        "sv": "Nålsystemet är inte bekräftat",
+        "en": "The needle system is not confirmed",
+        "de": "Das Nadelsystem ist nicht bestätigt"
+      },
+      "nivaa": "trenger_kilde",
+      "kilder": []
+    },
+    "spenning": {
+      "tekst": {
+        "no": "Ingen strøm. Er det satt på motor senere, gjelder motorens merkeplate.",
+        "da": "Ingen strøm. Er der sat motor på senere, gælder motorens mærkeplade.",
+        "sv": "Ingen ström. Har en motor satts på senare gäller motorns märkplåt.",
+        "en": "No electricity. If a motor was added later, go by the motor plate.",
+        "de": "Kein Strom. Ist später ein Motor angebaut worden, gilt dessen Typenschild."
+      },
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "kb-husqvarna-freja-priskurant"
+      ]
+    }
+  },
+  "kjennetegn": {
+    "no": "Symaskin fra 1885 uten tannhjul, for tråkke eller håndsveiv. Navnet Triumf står på armen.",
+    "da": "Symaskine fra 1885 uden tandhjul, til trædepedal eller håndsving. Navnet Triumf står på armen.",
+    "sv": "Symaskin från 1885 utan kugghjul, för trampa eller handvev. Namnet Triumf står på armen.",
+    "en": "Sewing machine from 1885 without gear wheels, for treadle or hand crank. The name Triumf is on the arm.",
+    "de": "Nähmaschine von 1885 ohne Zahnräder, für Tretantrieb oder Handkurbel. Der Name Triumf steht am Arm."
+  },
+  "omtale": {
+    "historie": [
+      {
+        "tekst": {
+          "no": "Husqvarna Triumf kom i 1885. Flere utgaver ble laget fram til 1931.",
+          "da": "Husqvarna Triumf kom i 1885. Flere udgaver blev lavet frem til 1931.",
+          "sv": "Husqvarna Triumf kom 1885. Flera utföranden tillverkades fram till 1931.",
+          "en": "The Husqvarna Triumf appeared in 1885. Several versions were made until 1931.",
+          "de": "Die Husqvarna Triumf erschien 1885. Mehrere Ausführungen wurden bis 1931 gebaut."
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant",
+          "heltborg-husqvarna"
+        ]
+      }
+    ],
+    "spesielt": []
+  },
+  "artikkel": {
+    "tittel": {
+      "no": "Symaskinen uten tannhjul",
+      "da": "Symaskinen uden tandhjul",
+      "sv": "Symaskinen utan kugghjul",
+      "en": "The sewing machine without gear wheels",
+      "de": "Die Nähmaschine ohne Zahnräder"
+    },
+    "sporsmal": {
+      "no": "Hva skulle Husqvarna Triumf gjøre bedre enn andre symaskiner?",
+      "da": "Hvad skulle Husqvarna Triumf gøre bedre end andre symaskiner?",
+      "sv": "Vad skulle Husqvarna Triumf göra bättre än andra symaskiner?",
+      "en": "What was the Husqvarna Triumf meant to do better than other sewing machines?",
+      "de": "Was sollte die Husqvarna Triumf besser können als andere Nähmaschinen?"
+    },
+    "avsnitt": [
+      {
+        "tekst": {
+          "no": "Husqvarna Triumf er en symaskin for hjem og håndverk, produsert ved Husqvarnas våpenfabrikk i Huskvarna i Sverige. Den ble drevet med føttene på et tråbord, eller med en sveiv for hånd. Den kom i 1885, og en rekke utgaver ble laget fram til 1931.",
+          "da": "Husqvarna Triumf er en symaskine til hjem og håndværk, produceret på Husqvarnas våbenfabrik i Huskvarna i Sverige. Den blev drevet med fødderne på et trædebord eller med et håndsving. Den kom i 1885, og en række udgaver blev lavet frem til 1931.",
+          "sv": "Husqvarna Triumf är en symaskin för hem och hantverk, producerad vid Husqvarnas vapenfabrik i Huskvarna i Sverige. Den drevs med fötterna på ett trampbord eller med en vev för hand. Den kom 1885, och en rad utföranden tillverkades fram till 1931.",
+          "en": "The Husqvarna Triumf is a sewing machine for homes and trades, produced at Husqvarna's weapons factory in Huskvarna, Sweden. It was driven by the feet on a treadle table, or by a hand crank. It appeared in 1885, and a number of versions were made until 1931.",
+          "de": "Die Husqvarna Triumf ist eine Nähmaschine für Haushalt und Handwerk, produziert in Husqvarnas Waffenfabrik in Huskvarna in Schweden. Angetrieben wurde sie mit den Füßen an einem Trettisch oder mit einer Handkurbel. Sie kam 1885 heraus, und mehrere Ausführungen wurden bis 1931 gebaut."
+        },
+        "kilder": [
+          "heltborg-husqvarna",
+          "kb-husqvarna-freja-priskurant"
+        ],
+        "bilde": {
+          "fil": "triumf-trakke-1885.jpg",
+          "aapen": true,
+          "alt": {
+            "no": "Tegning av symaskinen Husqvarna Triumf på tråbord med to skuffer, stort hjul og bred pedal",
+            "da": "Tegning af symaskinen Husqvarna Triumf på trædebord med to skuffer, stort hjul og bred pedal",
+            "sv": "Teckning av symaskinen Husqvarna Triumf på trampbord med två lådor, stort hjul och bred pedal",
+            "en": "Drawing of the Husqvarna Triumf sewing machine on a treadle table with two drawers, a large wheel and a wide treadle",
+            "de": "Zeichnung der Nähmaschine Husqvarna Triumf auf einem Trettisch mit zwei Schubladen, großem Rad und breitem Pedal"
+          },
+          "tekst": {
+            "no": "Husqvarna Triumf på tråbord, tegnet i Husqvarnas prisliste fra 1885. Utsnitt. Bilde: Kungliga biblioteket, Stockholm.",
+            "da": "Husqvarna Triumf på trædebord, tegnet i Husqvarnas prisliste fra 1885. Udsnit. Billede: Kungliga biblioteket, Stockholm.",
+            "sv": "Husqvarna Triumf på trampbord, tecknad i Husqvarnas priskurant från 1885. Utsnitt. Bild: Kungliga biblioteket, Stockholm.",
+            "en": "The Husqvarna Triumf on a treadle table, drawn in Husqvarna's price list of 1885. Detail. Picture: Kungliga biblioteket, Stockholm.",
+            "de": "Die Husqvarna Triumf auf dem Trettisch, gezeichnet in Husqvarnas Preisliste von 1885. Ausschnitt. Bild: Kungliga biblioteket, Stockholm."
+          },
+          "kilder": [
+            "kb-husqvarna-freja-priskurant"
+          ]
+        }
+      },
+      {
+        "tekst": {
+          "no": "Firmaet presenterte den i en prisliste trykt i Jönköping i Sverige i 1885. Der står det at Husqvarna Triumf er «af ny konstruktion», bygd på en ny måte. Den som bladde i listen, så altså trolig en helt fersk modell.",
+          "da": "Firmaet præsenterede den i en prisliste trykt i Jönköping i Sverige i 1885. Der står, at Husqvarna Triumf er »af ny konstruktion«, bygget på en ny måde. Den, der bladrede i listen, så altså nok en helt ny model.",
+          "sv": "Företaget presenterade den i en priskurant tryckt i Jönköping i Sverige 1885. Där står det att Husqvarna Triumf är ”af ny konstruktion”, byggd på ett nytt sätt. Den som bläddrade i listan såg alltså troligen en helt färsk modell.",
+          "en": "The firm presented it in a price list printed in Jönköping, Sweden, in 1885. It says that the Husqvarna Triumf is “af ny konstruktion”, of a new design. Anyone leafing through the list was therefore probably looking at a brand-new model.",
+          "de": "Die Firma stellte sie in einer Preisliste vor, die 1885 in Jönköping in Schweden gedruckt wurde. Die Husqvarna Triumf sei „af ny konstruktion“, von neuer Bauart, heißt es dort. Wer in der Liste blätterte, sah also vermutlich ein ganz neues Modell."
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Prislisten sammenligner den med andre symaskiner. Husqvarna Triumf skal ha størst plass under armen, størst spole og trykkfoten som løftes høyest. Den går stille og lett, og i parentes står grunnen: «inga kugghjul», ingen tannhjul.",
+          "da": "Prislisten sammenligner den med andre symaskiner. Husqvarna Triumf skal have størst plads under armen, størst spole og den trykfod, der løftes højest. Den går stille og let, og i parentes står grunden: »inga kugghjul«, ingen tandhjul.",
+          "sv": "Priskuranten jämför den med andra symaskiner. Husqvarna Triumf ska ha störst utrymme under armen, störst spole och pressarfoten som lyfts högst. Den går tyst och lätt, och inom parentes står orsaken: ”inga kugghjul”.",
+          "en": "The price list compares it with other sewing machines. The Husqvarna Triumf is said to have the most room under the arm, the largest bobbin and the highest presser foot lift. It runs quietly and lightly, and the reason is given in brackets: “inga kugghjul”, no gear wheels.",
+          "de": "Die Preisliste vergleicht sie mit anderen Nähmaschinen. Die Husqvarna Triumf habe den meisten Platz unter dem Arm, die größte Spule und den am höchsten hebbaren Nähfuß. Sie laufe leise und leicht, und in Klammern steht der Grund: „inga kugghjul“, keine Zahnräder."
+        },
+        "mellomtittel": {
+          "no": "Bedre plass og mindre støy",
+          "da": "Bedre plads og mindre støj",
+          "sv": "Mer plats och mindre buller",
+          "en": "More room and less noise",
+          "de": "Mehr Platz und weniger Lärm"
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den skulle passe både for verksted og hjem. Sømmen blir like pen i tykt stoff som i tynt, lover firmaet, og symaskinen kan brukes «med samma fördel», med samme fordel, av håndverkere og familier.",
+          "da": "Den skulle passe til både værksted og hjem. Sømmen bliver lige så pæn i tykt stof som i tyndt, lover firmaet, og symaskinen kan bruges »med samma fördel«, med samme fordel, af håndværkere og familier.",
+          "sv": "Den skulle passa både verkstad och hem. Sömmen blir lika vacker i tjockt tyg som i tunt, lovar företaget, och symaskinen kan användas ”med samma fördel” av hantverkare och familjer.",
+          "en": "It was meant to suit both workshop and home. The seam is just as neat in thick fabric as in thin, the firm promises, and tradespeople and families can use the sewing machine “med samma fördel”, with equal advantage.",
+          "de": "Sie sollte in die Werkstatt ebenso passen wie ins Haus. Die Naht werde in dickem Stoff so schön wie in dünnem, verspricht die Firma, und Handwerk und Familien könnten die Nähmaschine „med samma fördel“ nutzen, mit gleichem Vorteil."
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Den samme symaskinen kunne kjøpes i mange møbler: på et enkelt tråbord, på et bord med klaff, under et låsbart lokk av valnøtt eller i et skap med dører og innlegg av perlemor. En utgave uten bord sto på en treplate og ble sveivet for hånd. En annen hadde begge deler, så den kunne drives med både føtter og hånd.",
+          "da": "Den samme symaskine kunne købes i mange møbler: på et enkelt trædebord, på et bord med klap, under et aflåseligt låg af valnød eller i et skab med døre og indlæg af perlemor. En udgave uden bord stod på en træplade og blev drejet i hånden. En anden havde begge dele, så den kunne drives med både fødder og hånd.",
+          "sv": "Samma symaskin kunde köpas i många möbler: på ett enkelt trampbord, på ett bord med klaff, under ett låsbart täcklock av valnöt eller i ett skåp med dörrar och inläggningar av pärlemor. Ett utförande utan bord stod på en träplatta och vevades för hand. Ett annat hade bådadera, så det kunde drivas med både fötter och hand.",
+          "en": "The same sewing machine could be bought in many kinds of furniture: on a plain treadle table, on a table with a drop leaf, under a lockable walnut cover or in a cabinet with doors and mother-of-pearl inlay. One version without a table stood on a wooden base and was cranked by hand. Another had both, so it could be driven by feet or hand.",
+          "de": "Dieselbe Nähmaschine gab es in vielen Möbeln: auf einem einfachen Trettisch, auf einem Tisch mit Klappe, unter einem abschließbaren Deckel aus Nussbaum oder in einem Schrank mit Türen und Perlmutteinlagen. Eine Ausführung ohne Tisch stand auf einer Holzplatte und wurde von Hand gekurbelt. Eine andere konnte beides, sie ließ sich mit den Füßen und mit der Hand antreiben."
+        },
+        "mellomtittel": {
+          "no": "Fra enkelt bord til helt skap",
+          "da": "Fra enkelt bord til helt skab",
+          "sv": "Från enkelt bord till helt skåp",
+          "en": "From plain table to full cabinet",
+          "de": "Vom einfachen Tisch bis zum Schrank"
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ],
+        "bilde": {
+          "fil": "triumf-handsveiv-1885.jpg",
+          "aapen": true,
+          "alt": {
+            "no": "Tegning av Husqvarna Triumf med håndsveiv på en treplate, med navnet Triumf på armen",
+            "da": "Tegning af Husqvarna Triumf med håndsving på en træplade, med navnet Triumf på armen",
+            "sv": "Teckning av Husqvarna Triumf med handvev på en träplatta, med namnet Triumf på armen",
+            "en": "Drawing of the Husqvarna Triumf with a hand crank on a wooden base, with the name Triumf on the arm",
+            "de": "Zeichnung der Husqvarna Triumf mit Handkurbel auf einer Holzplatte, mit dem Namen Triumf am Arm"
+          },
+          "tekst": {
+            "no": "Husqvarna Triumf med håndsveiv. Navnet står på armen. Utsnitt av prislisten fra 1885. Bilde: Kungliga biblioteket, Stockholm.",
+            "da": "Husqvarna Triumf med håndsving. Navnet står på armen. Udsnit af prislisten fra 1885. Billede: Kungliga biblioteket, Stockholm.",
+            "sv": "Husqvarna Triumf med handvev. Namnet står på armen. Utsnitt ur priskuranten från 1885. Bild: Kungliga biblioteket, Stockholm.",
+            "en": "The Husqvarna Triumf with a hand crank. The name is on the arm. Detail from the price list of 1885. Picture: Kungliga biblioteket, Stockholm.",
+            "de": "Die Husqvarna Triumf mit Handkurbel. Der Name steht am Arm. Ausschnitt aus der Preisliste von 1885. Bild: Kungliga biblioteket, Stockholm."
+          },
+          "kilder": [
+            "kb-husqvarna-freja-priskurant"
+          ]
+        }
+      },
+      {
+        "tekst": {
+          "no": "Nederst på sidene med tegninger står det samme løftet: «För maskinernas varaktighet garanteras.» Firmaet garanterte at de skulle vare.",
+          "da": "Nederst på siderne med tegninger står det samme løfte: »För maskinernas varaktighet garanteras.« Firmaet garanterede, at de skulle holde.",
+          "sv": "Längst ner på sidorna med teckningar står samma löfte: ”För maskinernas varaktighet garanteras.” Företaget garanterade att de skulle hålla.",
+          "en": "At the foot of the illustrated pages stands the same promise: “För maskinernas varaktighet garanteras.” The firm guaranteed that they would last.",
+          "de": "Unten auf den Seiten mit Zeichnungen steht dasselbe Versprechen: „För maskinernas varaktighet garanteras.“ Die Firma garantierte die Haltbarkeit."
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "I listen fra 1885 er prisfeltene tomme, men året etter kom en prisliste med tall. Husqvarna Triumf kostet da 65 kroner med håndsveiv, 85 kroner på tråbord og 170 kroner i skap av valnøtt med lokk. Kjøperen betalte altså dobbelt så mye for det fineste møbelet, med den samme symaskinen inni.",
+          "da": "I listen fra 1885 er prisfelterne tomme, men året efter kom en prisliste med tal. Husqvarna Triumf kostede da 65 kroner med håndsving, 85 kroner på trædebord og 170 kroner i skab af valnød med låg. Køberen betalte altså dobbelt så meget for det fineste møbel med den samme symaskine indeni.",
+          "sv": "I listan från 1885 är prisfälten tomma, men året därpå kom en priskurant med siffror. Husqvarna Triumf kostade då 65 kronor med handvev, 85 kronor på trampbord och 170 kronor i skåp av valnöt med lock. Köparen betalade alltså dubbelt så mycket för den finaste möbeln, med samma symaskin inuti.",
+          "en": "In the 1885 list the spaces for prices are empty, but the following year came a price list with figures. The Husqvarna Triumf then cost 65 kronor with a hand crank, 85 kronor on a treadle table and 170 kronor in a walnut cabinet with a cover. The buyer thus paid twice as much for the finest furniture, with the same sewing machine inside.",
+          "de": "In der Liste von 1885 sind die Preisfelder leer, doch im Jahr darauf erschien eine Preisliste mit Zahlen. Die Husqvarna Triumf kostete damals 65 Kronen mit Handkurbel, 85 Kronen auf dem Trettisch und 170 Kronen im Nussbaumschrank mit Haube. Für das feinste Möbel zahlte man also doppelt so viel, mit derselben Nähmaschine darin."
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant",
+          "kb-husqvarna-priskurant-1886"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Navnet Triumf står på armen. Tråbordet på tegningene har buede bein og et rundt mønster med krone i midten, der navnet Husqvarna står.",
+          "da": "Navnet Triumf står på armen. Trædebordet på tegningerne har buede ben og et rundt mønster med krone i midten, hvor navnet Husqvarna står.",
+          "sv": "Namnet Triumf står på armen. Trampbordet på teckningarna har böjda ben och ett runt mönster med krona i mitten, där namnet Husqvarna står.",
+          "en": "The name Triumf is on the arm. The treadle table in the drawings has curved legs and a round, crowned design in the centre bearing the name Husqvarna.",
+          "de": "Der Name Triumf steht am Arm. Der Trettisch auf den Zeichnungen hat geschwungene Beine und in der Mitte ein rundes Muster mit Krone, in dem der Name Husqvarna steht."
+        },
+        "mellomtittel": {
+          "no": "Slik kjenner du den igjen",
+          "da": "Sådan kender du den igen",
+          "sv": "Så känner du igen den",
+          "en": "How to recognise it",
+          "de": "So erkennst du sie"
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Husqvarna Triumf skulle gå stillere og lettere enn andre symaskiner fordi den ikke hadde tannhjul, og den skulle gi bedre plass til arbeidet. Den ble solgt både til familier og håndverkere, på alt fra en treplate til et skap av valnøtt.",
+          "da": "Husqvarna Triumf skulle gå stillere og lettere end andre symaskiner, fordi den ikke havde tandhjul, og den skulle give bedre plads til arbejdet. Den blev solgt til både familier og håndværkere, på alt fra en træplade til et skab af valnød.",
+          "sv": "Husqvarna Triumf skulle gå tystare och lättare än andra symaskiner för att den saknade kugghjul, och den skulle ge mer plats för arbetet. Den såldes både till familjer och hantverkare, på allt från en träplatta till ett skåp av valnöt.",
+          "en": "The Husqvarna Triumf was meant to run more quietly and lightly than other sewing machines because it had no gear wheels, and to give more room for the work. It was sold to both families and tradespeople, on anything from a wooden base to a walnut cabinet.",
+          "de": "Die Husqvarna Triumf sollte leiser und leichter laufen als andere Nähmaschinen, weil sie keine Zahnräder hatte, und mehr Platz für die Arbeit bieten. Verkauft wurde sie an Familien und Handwerk, auf der Holzplatte ebenso wie im Nussbaumschrank."
+        },
+        "mellomtittel": {
+          "no": "Kort oppsummert",
+          "da": "Kort opsummeret",
+          "sv": "Kort sammanfattat",
+          "en": "In short",
+          "de": "Kurz zusammengefasst"
+        },
+        "kilder": [
+          "kb-husqvarna-freja-priskurant"
+        ]
+      }
+    ],
+    "veier": [
+      {
+        "slag": "samtidig",
+        "til": "maskin-husqvarna-weed",
+        "tekst": {
+          "no": "Hva fikk den som hadde mindre penger?",
+          "da": "Hvad fik den, der havde færre penge?",
+          "sv": "Vad fick den som hade mindre pengar?",
+          "en": "What did you get if you had less money?",
+          "de": "Was bekam, wer weniger Geld hatte?"
+        }
+      }
+    ]
+  }
+}

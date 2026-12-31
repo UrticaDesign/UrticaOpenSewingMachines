@@ -28,9 +28,9 @@ sources:
     tittel: "Bernina 801, 802, 811 og 812, bruksanvisning"
     url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-801-802-811-812-Manual.pdf"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisningen «My Bernina Guide» for Bernina 801, 802, 811 og 812. 801 og 811 har automatisk knapphull. Dårlig skann, delvis lest."
@@ -47,6 +47,17 @@ Symaskin fra Bernina med flat plate.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Svaret på to spørsmål
+
+Hvor i manualen skal du slå opp?
+
+Fire symaskiner, to spørsmål: friarm eller flat, og knapphull med eller uten automatikk. Bernina 812 er svaret for den som valgte flat plate og ville sy knapphullene selv. (1125)
+
+Den har de samme innebygde nyttesømmene som Bernina 802, og manualen fra fabrikken i Steckborn i Sveits viser knapphullene for de to på samme side. (1125)
+
+Den som har en Bernina 812, slår opp under Bernina 811 for spole, lampe, olje og strøm. For alt som gjelder sømmer, er det sidene for Bernina 802 som stemmer. (1125)
+
 
 ## Opplysninger
 

@@ -28,9 +28,9 @@ sources:
     tittel: "Bernina Favorit 540 og 542, bruksanvisning"
     url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-Favorit-540-and-542-Manual.pdf"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Felles bruksanvisning for Bernina Favorit 540 og 542, med trykkoden 55/11. Begge har flat plate og nål av system 130, og bare 540 har automatiske pyntesting."
@@ -47,6 +47,25 @@ Symaskin fra Bernina med flat plate.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## To navn på samme manual
+
+Hva skiller Bernina 542 fra Bernina Favorit 540?
+
+Manualen for Bernina 542 fra 1955 er også manualen for Bernina Favorit 540. Side etter side gjelder begge. Først når heftet kommer til de automatiske pyntestingene, må den som har Bernina 542, bla videre. (1116)
+
+Det var trolig meningen. Fabrikken i Steckborn i Sveits kunne produsere to symaskiner av nesten de samme delene, og kunden slapp trolig å betale for noe som ikke trengtes.
+
+Bernina 542 syr rettsøm og zigzag, og den kan både tråkkes og drives med motor. Trykkføttene smekkes på uten verktøy, slik som på de dyrere modellene. (1116)
+
+### Slik kjenner du den igjen
+
+Flat plate og zigzag, men ingen skala med stingsymboler. (1116)
+
+### Veiledninger
+
+Træing, griper og smøring er likt for de to. Trinnene står på siden om Bernina Favorit 540.
+
 
 ## Opplysninger
 

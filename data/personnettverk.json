@@ -264,6 +264,10 @@
       }
     },
     {
+      "id": "hugo-rempel",
+      "navn": "Hugo Rempel"
+    },
+    {
       "id": "nikolaus-duerkopp",
       "navn": "Nikolaus Dürkopp",
       "liv": {
@@ -466,6 +470,62 @@
     {
       "id": "odette-ueltschi-gegauf",
       "navn": "Odette Ueltschi-Gegauf"
+    },
+    {
+      "id": "john-kayser",
+      "navn": "John Kayser",
+      "liv": {
+        "fodt": null,
+        "dod": 1899,
+        "kilder": [
+          "wikipedia-kayser"
+        ]
+      }
+    },
+    {
+      "id": "friedrich-kayser",
+      "navn": "Friedrich Kayser",
+      "liv": {
+        "fodt": null,
+        "dod": 1882,
+        "kilder": [
+          "wikipedia-kayser"
+        ]
+      }
+    },
+    {
+      "id": "bruno-naumann",
+      "navn": "Bruno Naumann",
+      "liv": {
+        "fodt": null,
+        "dod": 1903,
+        "kilder": [
+          "wikipedia-seidel-naumann"
+        ]
+      }
+    },
+    {
+      "id": "seidel-dresden",
+      "navn": "Seidel"
+    },
+    {
+      "id": "oskar-dietrich",
+      "navn": "Leopold Oskar Dietrich",
+      "liv": {
+        "fodt": null,
+        "dod": 1904,
+        "kilder": [
+          "fiddlebase-vesta"
+        ]
+      }
+    },
+    {
+      "id": "hermann-koehler",
+      "navn": "Hermann Köhler"
+    },
+    {
+      "id": "gustav-winselmann",
+      "navn": "Gustav Winselmann"
     }
   ],
   "deler": [
@@ -1368,6 +1428,10 @@
         "hugo-hengstenberg": [
           82,
           76
+        ],
+        "hugo-rempel": [
+          46,
+          80
         ]
       },
       "avsnitt": [
@@ -1419,6 +1483,29 @@
             "wikipedia-phoenix"
           ],
           "slutt": true
+        },
+        {
+          "id": "baer-hugo-rempel",
+          "par": [
+            [
+              "carl-baer",
+              "hugo-rempel"
+            ]
+          ],
+          "aar": 1868,
+          "til": 1868,
+          "ar": "1868",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Da Rudolf Rempel døde, kom sønnen Hugo inn i firmaet til Baer. Hugo gikk ut igjen etter en uenighet, men kom tilbake og bygde opp fabrikken etter brannen i 1879.",
+            "da": "Da Rudolf Rempel døde, kom sønnen Hugo ind i firmaet hos Baer. Hugo gik ud igen efter en uenighed, men kom tilbage og byggede fabrikken op efter branden i 1879.",
+            "sv": "När Rudolf Rempel dog kom sonen Hugo in i företaget hos Baer. Hugo lämnade det efter en oenighet, men kom tillbaka och byggde upp fabriken efter branden 1879.",
+            "en": "When Rudolf Rempel died, his son Hugo joined Baer in the firm. Hugo left after a disagreement, but came back and rebuilt the factory after the fire of 1879.",
+            "de": "Als Rudolf Rempel starb, trat sein Sohn Hugo zu Baer in die Firma ein. Nach einer Meinungsverschiedenheit ging Hugo, kam aber zurück und baute die Fabrik nach dem Brand von 1879 wieder auf."
+          },
+          "kilder": [
+            "wikipedia-phoenix"
+          ]
         },
         {
           "id": "koch-duerkopp-schmidt",
@@ -1601,6 +1688,175 @@
           ],
           "slutt": true,
           "form": "senest"
+        }
+      ]
+    },
+    {
+      "id": "kayser",
+      "tittel": {
+        "no": "Brødrene Kayser i Kaiserslautern",
+        "da": "Brødrene Kayser i Kaiserslautern",
+        "sv": "Bröderna Kayser i Kaiserslautern",
+        "en": "The Kayser brothers in Kaiserslautern",
+        "de": "Die Brüder Kayser in Kaiserslautern"
+      },
+      "hoyde": 270,
+      "plass": {
+        "john-kayser": [
+          25,
+          36
+        ],
+        "friedrich-kayser": [
+          75,
+          36
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "john-friedrich-kayser",
+          "par": [
+            [
+              "john-kayser",
+              "friedrich-kayser"
+            ]
+          ],
+          "aar": 1864,
+          "til": 1882,
+          "ar": "1864–1882",
+          "type": "familie",
+          "tekst": {
+            "no": "Brødrene startet symaskinfabrikken Kayser sammen. John var tekniker og Friedrich kjøpmann. Da Friedrich døde, ledet John fabrikken alene.",
+            "da": "Brødrene startede symaskinefabrikken Kayser sammen. John var tekniker og Friedrich købmand. Da Friedrich døde, ledede John fabrikken alene.",
+            "sv": "Bröderna startade symaskinsfabriken Kayser tillsammans. John var tekniker och Friedrich köpman. När Friedrich dog ledde John fabriken ensam.",
+            "en": "The brothers started the Kayser sewing machine factory together. John was a technician and Friedrich a merchant. When Friedrich died, John ran the factory alone.",
+            "de": "Die Brüder gründeten die Nähmaschinenfabrik Kayser gemeinsam. John war Techniker, Friedrich Kaufmann. Als Friedrich starb, leitete John die Fabrik allein."
+          },
+          "kilder": [
+            "wikipedia-kayser"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dresden",
+      "tittel": {
+        "no": "Naumann i Dresden",
+        "da": "Naumann i Dresden",
+        "sv": "Naumann i Dresden",
+        "en": "Naumann in Dresden",
+        "de": "Naumann in Dresden"
+      },
+      "hoyde": 270,
+      "plass": {
+        "bruno-naumann": [
+          25,
+          36
+        ],
+        "seidel-dresden": [
+          75,
+          36
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "naumann-seidel",
+          "par": [
+            [
+              "bruno-naumann",
+              "seidel-dresden"
+            ]
+          ],
+          "aar": 1869,
+          "til": 1876,
+          "ar": "1869–1876",
+          "type": "penger",
+          "tekst": {
+            "no": "Kjøpmannen Seidel satset penger på verkstedet til Bruno Naumann og ble kompanjong. Han gikk ut i 1876, men firmaet beholdt navnet Seidel & Naumann.",
+            "da": "Købmanden Seidel satsede penge på Bruno Naumanns værksted og blev kompagnon. Han gik ud i 1876, men firmaet beholdt navnet Seidel & Naumann.",
+            "sv": "Köpmannen Seidel satsade pengar på Bruno Naumanns verkstad och blev kompanjon. Han lämnade den 1876, men företaget behöll namnet Seidel & Naumann.",
+            "en": "The merchant Seidel put money into Bruno Naumann's workshop and became a partner. He left in 1876, but the firm kept the name Seidel & Naumann.",
+            "de": "Der Kaufmann Seidel steckte Geld in Bruno Naumanns Werkstatt und wurde Teilhaber. Er ging 1876, aber die Firma behielt den Namen Seidel & Naumann."
+          },
+          "kilder": [
+            "wikipedia-seidel-naumann"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "altenburg",
+      "tittel": {
+        "no": "Tre låsesmeder i Altenburg",
+        "da": "Tre låsesmede i Altenburg",
+        "sv": "Tre låssmeder i Altenburg",
+        "en": "Three locksmiths in Altenburg",
+        "de": "Drei Schlosser in Altenburg"
+      },
+      "hoyde": 270,
+      "plass": {
+        "oskar-dietrich": [
+          50,
+          10
+        ],
+        "hermann-koehler": [
+          22,
+          62
+        ],
+        "gustav-winselmann": [
+          78,
+          62
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "dietrich-koehler-winselmann",
+          "par": [
+            [
+              "oskar-dietrich",
+              "hermann-koehler"
+            ],
+            [
+              "oskar-dietrich",
+              "gustav-winselmann"
+            ]
+          ],
+          "aar": 1871,
+          "til": 1873,
+          "ar": "1871–1873",
+          "type": "arbeid",
+          "tekst": {
+            "no": "De tre låsesmedene åpnet verksted sammen 1. juli 1871. Etter to år gikk Dietrich ut. Fabrikken hans produserte senere symaskinene Vesta.",
+            "da": "De tre låsesmede åbnede værksted sammen den 1. juli 1871. Efter to år gik Dietrich ud. Hans fabrik producerede senere symaskinerne Vesta.",
+            "sv": "De tre låssmederna öppnade verkstad tillsammans den 1 juli 1871. Efter två år lämnade Dietrich den. Hans fabrik tillverkade senare symaskinerna Vesta.",
+            "en": "The three locksmiths opened a workshop together on 1 July 1871. After two years Dietrich left. His factory later produced the Vesta sewing machines.",
+            "de": "Die drei Schlosser eröffneten am 1. Juli 1871 zusammen eine Werkstatt. Nach zwei Jahren ging Dietrich. Seine Fabrik stellte später die Vesta-Nähmaschinen her."
+          },
+          "kilder": [
+            "wikipedia-vesta"
+          ]
+        },
+        {
+          "id": "koehler-winselmann",
+          "par": [
+            [
+              "hermann-koehler",
+              "gustav-winselmann"
+            ]
+          ],
+          "aar": 1871,
+          "til": 1891,
+          "ar": "1871–1891",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Köhler og Winselmann fortsatte sammen etter at Dietrich hadde gått. I 1891 startet Winselmann for seg selv.",
+            "da": "Köhler og Winselmann fortsatte sammen, efter at Dietrich var gået. I 1891 startede Winselmann for sig selv.",
+            "sv": "Köhler och Winselmann fortsatte tillsammans efter att Dietrich hade gått. År 1891 började Winselmann för sig själv.",
+            "en": "Köhler and Winselmann carried on together after Dietrich had left. In 1891 Winselmann started on his own.",
+            "de": "Köhler und Winselmann machten nach Dietrichs Weggang zusammen weiter. 1891 fing Winselmann für sich allein an."
+          },
+          "kilder": [
+            "wikipedia-vesta"
+          ]
         }
       ]
     },

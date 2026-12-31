@@ -29,9 +29,9 @@ sources:
     tittel: "Bernina 840, 841 og 842, bruksanvisning"
     url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-840-841-842-Manual.pdf"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisning for Bernina 840, 841 og 842 med flat plate, kneløft og nål av system 130. 840 har tjue pyntesting og mønstervindu."
@@ -48,6 +48,17 @@ Symaskin fra Bernina med flat plate.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Symaskinen for jersey
+
+Hvilke sømmer trengte folk til vanlige klær?
+
+En stor del av manualen til Bernina 841 handler om jersey: falder, lapping, reparasjoner, sømmer og blonder på strikket stoff. Det forteller hva folk sydde da den var ny. T-skjorter, undertøy og strekkbukser krever sømmer som gir etter. (1121)
+
+Bernina i Steckborn i Sveits lot Bernina 841 beholde alt dette fra Bernina 840, men tok bort pyntestingene. Du får stretchsøm, overlock og blindsting, og kneløfteren er med. (1121)
+
+Lurer du på hvilken av de to du har, kan du telle symbolene ved velgeren. Bernina 841 har bare nyttesømmene.
+
 
 ## Opplysninger
 

@@ -28,9 +28,9 @@ sources:
     tittel: "Bernina 808, 809, 818 og 819, bruksanvisning"
     url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-808-809-818-819-Manual.pdf"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Felles bruksanvisning for Bernina 808, 809, 818 og 819, trykkode 73/7. 809 og 819 syr bare rettsøm. Farten kan halveres, og heftet har reklame for syhefter."
@@ -47,6 +47,25 @@ Symaskin fra Bernina med friarm.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Rett fram i 1973
+
+Hvem trengte en ny symaskin uten zigzag?
+
+I 1973 kunne du fortsatt kjøpe en ny Bernina som ikke sydde zigzag. Bernina 809 fra Steckborn i Sveits har friarm som Bernina 808, men knappene for zigzag og nålstilling er borte. (1120)
+
+Innholdslisten blir kort av det. Knapphull og satengsting er ikke med, men stopping, glidelås, fald, biser og rynking er det. (1120)
+
+En rettsømsymaskin med friarm var ikke noe nytt fra fabrikken. Bernina 121 var den samme ideen tretti år før. Kanskje ble Bernina 809 kjøpt av skoler og av folk som ville ha noe enkelt som varte.
+
+### Slik kjenner du den igjen
+
+Den har friarm, men ingen knapp for zigzagbredde. (1120)
+
+### Tips når du syr
+
+Når nålen alltid går rett ned på samme sted, er det lett å sy jevnt langs en kant. La stoffkanten følge kanten av trykkfoten, og se på den, ikke på nålen.
+
 
 ## Opplysninger
 

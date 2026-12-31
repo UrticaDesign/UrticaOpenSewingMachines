@@ -36,6 +36,13 @@ Symaskin fra Bernina.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
 
+## Søsteren i samme hefte
+
+Hvilken manual passer til Bernina 531?
+
+Bernina i Steckborn i Sveits har én og samme manual for Bernina 530 og Bernina 531 på nettsiden sin. Artikkelen om Bernina Record 530 forteller om symaskinen den deler hefte med. (5523)
+
+
 ## Opplysninger
 
 - **Produsert:** Årstallet er ikke bekreftet (mangler kilde)

@@ -28,9 +28,9 @@ sources:
     tittel: "Bernina 808, 809, 818 og 819, bruksanvisning"
     url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-808-809-818-819-Manual.pdf"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Felles bruksanvisning for Bernina 808, 809, 818 og 819, trykkode 73/7. 809 og 819 syr bare rettsøm. Farten kan halveres, og heftet har reklame for syhefter."
@@ -47,6 +47,17 @@ Symaskin fra Bernina med flat plate.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Tilbake til begynnelsen
+
+Hva var likt etter førti år?
+
+Bernina 819 ligner i oppsett på den aller første Bernina for hjemmet. Som Bernina 105 har den flat plate og syr bare rettsøm. Mellom dem ligger omtrent førti år. (1120)
+
+Mye er likevel nytt. Trykkføttene smekkes på, nålen er av den vanlige typen med flat side, og farten kan settes ned til det halve. Den som har slitt med å skaffe nåler til en Bernina 105, vil sette pris på det. (1120)
+
+I manualen fra Steckborn i Sveits deler Bernina 819 innholdsliste med Bernina 809: rettsøm, stopping, glidelås, fald, biser og hullsøm. (1120)
+
 
 ## Opplysninger
 

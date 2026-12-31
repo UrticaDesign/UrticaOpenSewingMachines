@@ -28,9 +28,9 @@ sources:
     tittel: "Bernina 808, 809, 818 og 819, bruksanvisning"
     url: "https://www.bernina.com/Bernina/media/Support/Sewing_Quilting_Embroidery/Out_of_Print_Manuals/BERNINA-808-809-818-819-Manual.pdf"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-31"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Felles bruksanvisning for Bernina 808, 809, 818 og 819, trykkode 73/7. 809 og 819 syr bare rettsøm. Farten kan halveres, og heftet har reklame for syhefter."
@@ -47,6 +47,33 @@ Symaskin fra Bernina med friarm.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Symaskinen som kom med syhefter
+
+Hva solgte fabrikken i tillegg til symaskinen?
+
+Midt i manualen til Bernina 808 ligger det reklame for noe helt annet enn symaskiner. Bernina ga også ut syhefter, og til sammen viser fem av dem 300 fargelagte modeller for store og små, til hverdag, sport, sommer og vinter. Snittmønstre kunne kjøpes til hver av dem. (1120)
+
+Heftene handlet om mer enn klær. Ett viser monogrammer i alle størrelser, og ett lærer bort broderi på frihånd. Fabrikken i Steckborn i Sveits solgte altså ikke bare en symaskin, men også noe å bruke den til. (1120)
+
+### Trykt sommeren 1973
+
+Koden «73/7» tyder på at heftet ble trykt i juli 1973. Reklamen er på blant annet tysk, fransk, italiensk, engelsk, nederlandsk og svensk, så symaskinen ble solgt i mange land. (1120)
+
+Fire symaskiner deler manualen. Bernina 808 har friarm og zigzag. Bernina 809 har friarm og rettsøm, Bernina 818 er flat med zigzag, og Bernina 819 er flat med rettsøm. (1120)
+
+### Slik kjenner du den igjen
+
+Den har friarm og to knapper som Bernina 809 mangler: en for zigzagbredde og en for nålstilling. (1120)
+
+### Sy med halv fart
+
+Mange arbeider går lettere når symaskinen går sakte. Skyv bryteren til venstre, så går den med halv fart. Det hjelper når du skal rundt en krage, eller når noen skal lære å sy. (1120)
+
+### Pakk den riktig
+
+Kofferten lukker seg bare når alt ligger på sin plass. Går ikke lokket igjen, bør du ikke presse. Ta ut pedalen og ledningen, og prøv på nytt. (1120)
+
 
 ## Opplysninger
 

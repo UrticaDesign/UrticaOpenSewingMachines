@@ -69,6 +69,27 @@ De tre modellene ble laget fra 1967 til 1972. Husqvarna 3310 het Combina, og Hus
 Giret lar deg sy sakte, for eksempel gjennom tykt stoff og når du lager knapphull. (142)
 
 
+## Tre symaskiner, én bok
+
+Hvorfor er heftet til Husqvarna 1310, Husqvarna 3310 og Husqvarna 4310 nyttig for flere enn eierne av dem?
+
+Husqvarna 1310, Husqvarna 3310 og Husqvarna 4310 er tre symaskiner med flat plate, laget fra 1967 til 1972. De er så like at de deler bruksanvisning. Husqvarna 3310 het også Husqvarna Combina, og Husqvarna 4310 het Husqvarna Practica. (503, 142)
+
+Ta på deg sko med lave hæler, er et av de første rådene. Pedalen er lettest å styre da, og resten av boken bygger på at foten gjør som du vil. (142)
+
+Heftet sier også at Viking og Husqvarna er teknisk like. Viking var navnet i USA og Storbritannia. Derfor kan den som eier en Viking 3310, bruke heftet til Husqvarna 3310. Mer om det står i artikkelen Samme symaskin, to navn. (142)
+
+Mye av heftet handler om å reparere. Et brent hull i duken, en slitt kant på et håndkle og en lakenkant som har gitt etter, kan alle repareres med sømmen Quick mend og en bit tarlatan, en stivet gasvev som legges under. (142)
+
+### Slik kjenner du dem igjen
+
+Alle tre har flat plate. Numrene 3310 og 4310 ble brukt igjen på senere symaskiner. Artikkelen Samme nummer, to symaskiner forklarer forskjellen. (503)
+
+### Kort oppsummert
+
+Heftet gjelder også Viking-symaskinene med samme nummer. De tre ble laget fra 1967 til 1972 og har flat plate. (142, 503)
+
+
 ## Opplysninger
 
 - **Produsert:** 1967–1972 (503)

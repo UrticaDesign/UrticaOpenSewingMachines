@@ -17,3 +17,5 @@ Tegningene er prosjektets egne. Modelltegningene er tegnet fra bunnen av etter �
 Kildene det lenkes til, står i `data/kilder.json` med rettighetsstatus, rettighetshaver og begrunnelse for hver kilde. De følger sine egne rettigheter.
 
 Merkenavn tilhører eierne og brukes bare for å beskrive maskinene. Prosjektet er ikke tilknyttet produsentene.
+
+Bildene av Husqvarna Triumf, Husqvarna Weed, Husqvarna Freja og fabrikken i Huskvarna er utsnitt av en prisliste trykt i 1885, gjengitt av Kungliga biblioteket i Stockholm. De er i det fri. `data/bilder/husqvarna-20.jpg` er fotografert av So9q, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Husqvarna_zig-zag.jpg), CC BY 4.0, og er gjort mindre.
