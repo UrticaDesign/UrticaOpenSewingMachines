@@ -6,7 +6,7 @@
   "undermerker": [
     "802 Sport"
   ],
-  "aar_fra": null,
+  "aar_fra": 1979,
   "aar_til": null,
   "datering_type": "ukjent",
   "dato_presisjon": "ukjent",
@@ -53,14 +53,16 @@
   "belegg": {
     "aar": {
       "tekst": {
-        "no": "Årstallet er ikke bekreftet",
-        "da": "Årstallet er ikke bekræftet",
-        "sv": "Årtalet är inte bekräftat",
-        "en": "The year is not confirmed",
-        "de": "Das Jahr ist nicht bestätigt"
+        "no": "I salg omkring 1979, etter trykkoden på manualen",
+        "da": "I handlen omkring 1979, efter trykkoden på manualen",
+        "sv": "I handeln omkring 1979, enligt tryckkoden på manualen",
+        "en": "On sale around 1979, judging by the printing code on the manual",
+        "de": "Um 1979 im Verkauf, nach dem Druckcode der Anleitung"
       },
-      "nivaa": "trenger_kilde",
-      "kilder": []
+      "nivaa": "kildebelagt_utkast",
+      "kilder": [
+        "bernina-manual-801-802-811-812"
+      ]
     },
     "sted": {
       "tekst": {

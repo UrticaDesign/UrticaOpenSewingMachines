@@ -583,6 +583,33 @@
     {
       "id": "paul-rutishauser",
       "navn": "Paul O. Rutishauser"
+    },
+    {
+      "id": "yosaku-ose",
+      "navn": "Yosaku Ose"
+    },
+    {
+      "id": "shigeru-kamematsu",
+      "navn": "Shigeru Kamematsu"
+    },
+    {
+      "id": "kinichi-tobimatsu",
+      "navn": "Kinichi Tobimatsu"
+    },
+    {
+      "id": "masayoshi-yasui",
+      "navn": "Masayoshi Yasui"
+    },
+    {
+      "id": "kanekichi-yasui",
+      "navn": "Kanekichi Yasui",
+      "liv": {
+        "fodt": null,
+        "dod": 1925,
+        "kilder": [
+          "shashi-brother"
+        ]
+      }
     }
   ],
   "deler": [
@@ -2629,6 +2656,129 @@
           "kilder": [
             "egoibarra-symaskinen",
             "wikipedia-alfa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tokyo",
+      "tittel": {
+        "no": "Pine i Tokyo",
+        "da": "Pine i Tokyo",
+        "sv": "Pine i Tokyo",
+        "en": "Pine in Tokyo",
+        "de": "Pine in Tokio"
+      },
+      "hoyde": 270,
+      "plass": {
+        "yosaku-ose": [
+          50,
+          10
+        ],
+        "shigeru-kamematsu": [
+          22,
+          62
+        ],
+        "kinichi-tobimatsu": [
+          78,
+          62
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "ose-pine",
+          "par": [
+            [
+              "yosaku-ose",
+              "shigeru-kamematsu"
+            ],
+            [
+              "yosaku-ose",
+              "kinichi-tobimatsu"
+            ]
+          ],
+          "aar": 1921,
+          "til": 1934,
+          "ar": "1921–1934",
+          "type": "penger",
+          "tekst": {
+            "no": "Papirhandleren Ose satte penger i symaskinverkstedet Pine. I 1933 og 1934 ble de tre uenige om produksjonen og navnet og skilte lag. Oses firma ble Janome.",
+            "da": "Papirhandleren Ose satte penge i symaskineværkstedet Pine. I 1933 og 1934 blev de tre uenige om produktionen og navnet og gik hver til sit. Oses firma blev Janome.",
+            "sv": "Pappershandlaren Ose satsade pengar i symaskinsverkstaden Pine. 1933 och 1934 blev de tre oense om tillverkningen och namnet och skildes åt. Oses företag blev Janome.",
+            "en": "The paper merchant Ose put money into the Pine sewing machine workshop. In 1933 and 1934 the three disagreed about production and the name and parted. Ose's firm became Janome.",
+            "de": "Der Papierhändler Ose steckte Geld in die Nähmaschinenwerkstatt Pine. 1933 und 1934 stritten die drei über die Herstellung und den Namen und trennten sich. Aus Oses Firma wurde Janome."
+          },
+          "kilder": [
+            "janome-100-years"
+          ]
+        },
+        {
+          "id": "kamematsu-tobimatsu",
+          "par": [
+            [
+              "shigeru-kamematsu",
+              "kinichi-tobimatsu"
+            ]
+          ],
+          "aar": 1921,
+          "til": 1934,
+          "ar": "1921–1934",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Kamematsu og Tobimatsu startet verkstedet Pine sammen. Begge har ordet for furu i navnet sitt.",
+            "da": "Kamematsu og Tobimatsu startede værkstedet Pine sammen. Begge har ordet for fyrretræ i deres navn.",
+            "sv": "Kamematsu och Tobimatsu startade verkstaden Pine tillsammans. Båda har ordet för tall i sitt namn.",
+            "en": "Kamematsu and Tobimatsu started the Pine workshop together. Both have the word for pine in their names.",
+            "de": "Kamematsu und Tobimatsu gründeten die Werkstatt Pine zusammen. Beide haben das Wort für Kiefer im Namen."
+          },
+          "kilder": [
+            "janome-100-years"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nagoya",
+      "tittel": {
+        "no": "Familien Yasui i Nagoya",
+        "da": "Familien Yasui i Nagoya",
+        "sv": "Familjen Yasui i Nagoya",
+        "en": "The Yasui family in Nagoya",
+        "de": "Familie Yasui in Nagoya"
+      },
+      "hoyde": 270,
+      "plass": {
+        "kanekichi-yasui": [
+          25,
+          36
+        ],
+        "masayoshi-yasui": [
+          75,
+          36
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "kanekichi-masayoshi",
+          "par": [
+            [
+              "kanekichi-yasui",
+              "masayoshi-yasui"
+            ]
+          ],
+          "aar": 1925,
+          "til": 1925,
+          "ar": "1925",
+          "type": "familie",
+          "tekst": {
+            "no": "Masayoshi overtok verkstedet etter faren Kanekichi. Sammen med brødrene sine gjorde han det til Brother.",
+            "da": "Masayoshi overtog værkstedet efter faderen Kanekichi. Sammen med sine brødre gjorde han det til Brother.",
+            "sv": "Masayoshi tog över verkstaden efter fadern Kanekichi. Tillsammans med sina bröder gjorde han den till Brother.",
+            "en": "Masayoshi took over the workshop from his father Kanekichi. Together with his brothers he turned it into Brother.",
+            "de": "Masayoshi übernahm die Werkstatt vom Vater Kanekichi. Zusammen mit seinen Brüdern machte er daraus Brother."
+          },
+          "kilder": [
+            "shashi-brother"
           ]
         }
       ]

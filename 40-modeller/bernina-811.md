@@ -3,7 +3,7 @@ id: "bernina-811"
 merke: "Bernina"
 modell: "811"
 klasse: "811"
-aar_fra: null
+aar_fra: 1979
 aar_til: null
 dato_presisjon: "ukjent"
 stingtype: ["rettsom", "zigzag"]
@@ -13,7 +13,7 @@ gripertype: ""
 spolesystem: ""
 naalesystem: "705 B"
 belegg:
-  aar: "trenger_kilde"
+  aar: "kildebelagt_utkast"
   sted: "trenger_kilde"
   naalretning: "kildebelagt_utkast"
   spenning: "trenger_kilde"
@@ -61,7 +61,7 @@ Den passer i et bord der symaskinen kan stå framme, og der store arbeider får 
 
 ## Opplysninger
 
-- **Produsert:** Årstallet er ikke bekreftet (mangler kilde)
+- **Produsert:** I salg omkring 1979, etter trykkoden på manualen (1125)
 - **Laget i:** Steckborn, Sveits (mangler kilde)
 - **Slik vender nålen:** Flat side bak, lang rille mot deg (1125)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)

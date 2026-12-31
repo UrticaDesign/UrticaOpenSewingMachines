@@ -66,11 +66,11 @@
     },
     "sted": {
       "tekst": {
-        "no": "Fabrikken er ikke bekreftet. Symaskinen er laget i Japan.",
-        "da": "Fabrikken er ikke bekræftet. Symaskinen er lavet i Japan.",
-        "sv": "Fabriken är inte bekräftad. Symaskinen är tillverkad i Japan.",
-        "en": "The factory is not confirmed. The sewing machine was made in Japan.",
-        "de": "Das Werk ist nicht bestätigt. Die Nähmaschine wurde in Japan gebaut."
+        "no": "Fabrikken er ikke kjent. Manualen er trykt i Japan.",
+        "da": "Fabrikken er ikke kendt. Manualen er trykt i Japan.",
+        "sv": "Fabriken är inte känd. Manualen är tryckt i Japan.",
+        "en": "The factory is not known. The manual was printed in Japan.",
+        "de": "Das Werk ist nicht bekannt. Die Anleitung wurde in Japan gedruckt."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -155,11 +155,11 @@
     },
     "drivverk": {
       "tekst": {
-        "no": "Elektrisk motor. Hvor den sitter, er ikke bekreftet.",
-        "da": "Elektrisk motor. Hvor den sidder, er ikke bekræftet.",
-        "sv": "Elektrisk motor. Var den sitter är inte bekräftat.",
-        "en": "Electric motor. Where it sits is not confirmed.",
-        "de": "Elektromotor. Wo er sitzt, ist nicht bestätigt."
+        "no": "Elektrisk motor på et feste, med rem til håndhjulet",
+        "da": "Elektrisk motor på et beslag, med rem til håndhjulet",
+        "sv": "Elektrisk motor på ett fäste, med rem till handhjulet",
+        "en": "Electric motor on a bracket, with a belt to the handwheel",
+        "de": "Elektromotor an einer Halterung, mit Riemen zum Handrad"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -178,11 +178,11 @@
     "historie": [
       {
         "tekst": {
-          "no": "Montgomery Ward var en amerikansk butikkjede og laget ikke symaskinen selv. Den kom fra Japan og ble solgt under flere navn.",
-          "da": "Montgomery Ward var en amerikansk butikskæde og lavede ikke symaskinen selv. Den kom fra Japan og blev solgt under flere navne.",
-          "sv": "Montgomery Ward var en amerikansk butikskedja och tillverkade inte symaskinen själv. Den kom från Japan och såldes under flera namn.",
-          "en": "Montgomery Ward was an American retailer and did not make the sewing machine itself. It came from Japan and was sold under several names.",
-          "de": "Montgomery Ward war ein amerikanischer Händler und baute die Nähmaschine nicht selbst. Sie kam aus Japan und wurde unter mehreren Namen verkauft."
+          "no": "Montgomery Ward var en amerikansk butikkjede som solgte symaskinen under sitt eget navn. Manualen er trykt i Japan.",
+          "da": "Montgomery Ward var en amerikansk butikskæde, der solgte symaskinen under sit eget navn. Manualen er trykt i Japan.",
+          "sv": "Montgomery Ward var en amerikansk butikskedja som sålde symaskinen under sitt eget namn. Manualen är tryckt i Japan.",
+          "en": "Montgomery Ward was an American retailer that sold the sewing machine under its own name. The manual was printed in Japan.",
+          "de": "Montgomery Ward war ein amerikanischer Händler, der die Nähmaschine unter dem eigenen Namen verkaufte. Die Anleitung wurde in Japan gedruckt."
         },
         "kilder": [
           "wards-urr-260-manual"
