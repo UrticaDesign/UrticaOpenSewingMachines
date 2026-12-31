@@ -7622,7 +7622,8 @@
       "lat": 42.26,
       "lon": -88.84,
       "ord": [
-        "Belvidere, Illinois"
+        "Belvidere, Illinois",
+        "Belvidere"
       ],
       "kilder": [
         "cooper-invention"
@@ -7674,7 +7675,8 @@
       "lat": 39.92,
       "lon": -83.81,
       "ord": [
-        "Springfield, Ohio"
+        "Springfield, Ohio",
+        "Springfield"
       ],
       "kilder": [
         "cooper-invention"
@@ -14682,6 +14684,110 @@
       ],
       "kilder": [
         "wikipedia-necchi"
+      ]
+    },
+    {
+      "id": "templeton",
+      "type": "by",
+      "navn": {
+        "no": "Templeton, Massachusetts",
+        "da": "Templeton, Massachusetts",
+        "sv": "Templeton, Massachusetts",
+        "en": "Templeton, Massachusetts",
+        "de": "Templeton, Massachusetts"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 42.56,
+      "lon": -72.07,
+      "ord": [
+        "Templeton"
+      ],
+      "kilder": [
+        "ismacs-white-historie"
+      ]
+    },
+    {
+      "id": "toledo-oh",
+      "type": "by",
+      "navn": {
+        "no": "Toledo, Ohio",
+        "da": "Toledo, Ohio",
+        "sv": "Toledo, Ohio",
+        "en": "Toledo, Ohio",
+        "de": "Toledo, Ohio"
+      },
+      "land": {
+        "no": "USA",
+        "da": "USA",
+        "sv": "USA",
+        "en": "USA",
+        "de": "USA"
+      },
+      "lat": 41.65,
+      "lon": -83.54,
+      "ord": [
+        "Toledo"
+      ],
+      "kilder": [
+        "cooper-invention"
+      ]
+    },
+    {
+      "id": "santa-fe-argentina",
+      "type": "by",
+      "navn": {
+        "no": "Santa Fe",
+        "da": "Santa Fe",
+        "sv": "Santa Fe",
+        "en": "Santa Fe",
+        "de": "Santa Fe"
+      },
+      "land": {
+        "no": "Argentina",
+        "da": "Argentina",
+        "sv": "Argentina",
+        "en": "Argentina",
+        "de": "Argentinien"
+      },
+      "lat": -31.63,
+      "lon": -60.7,
+      "ord": [
+        "Santa Fe"
+      ],
+      "kilder": [
+        "sanjusto-godeco-2020"
+      ]
+    },
+    {
+      "id": "jyvaskyla",
+      "type": "by",
+      "navn": {
+        "no": "Jyväskylä",
+        "da": "Jyväskylä",
+        "sv": "Jyväskylä",
+        "en": "Jyväskylä",
+        "de": "Jyväskylä"
+      },
+      "land": {
+        "no": "Finland",
+        "da": "Finland",
+        "sv": "Finland",
+        "en": "Finland",
+        "de": "Finnland"
+      },
+      "lat": 62.24,
+      "lon": 25.75,
+      "ord": [
+        "Jyväskylä"
+      ],
+      "kilder": [
+        "ksm-tikkakoski-bilder"
       ]
     }
   ]
