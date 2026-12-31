@@ -26,17 +26,6 @@ belegg:
   spenning: "kildebelagt_utkast"
   konstruktor: "kildebelagt_utkast"
 sources:
-  - nr: 151
-    id: "elna-sp-st-su-manual"
-    tittel: "Elna SP, ST og SU, bruksanvisning"
-    url: "https://archive.org/details/elna-sp-st-su-user-manual-en"
-    ressurstype: "user_manual"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "ukjent"
-    hva_kilden_skrev: "Nål 130/705 H med flat side mot spolen. Roterende griper og fotpedal. Finnes med friarm og flat plate. Sjekk spenningen på merkeplaten."
   - nr: 152
     id: "elna-lotus-manual-de"
     tittel: "Elna Lotus ZZ, bruksanvisning"
@@ -137,7 +126,7 @@ Pass på overtråden når du lukker lokket på toppen. Testen fant at den lett k
 - **Betjening:** Fotpedal (456)
 - **Arm:** Friarm (456)
 - **Griper:** Roterende griper (152)
-- **Spole:** Spolen legges rett i griperen (151)
+- **Spole:** Spolen legges rett i griperen (152)
 - **Nål:** 15x1 (130/705 H) (152)
 - **Slik vender nålen:** Hvilken vei nålen skal vende, er ikke bekreftet (mangler kilde)
 - **Spenning:** Voltallet står på merkeplaten. Sammenlign med strømnettet. (152)

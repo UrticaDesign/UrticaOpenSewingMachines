@@ -1,5 +1,11 @@
 # Endringslogg
 
+## 0.53.0 – 2026-12-31
+
+- Nye artikler om Frister & Rossmann, Wertheim, Mundlos, og Meister og Zündapp.
+- Flere oppsummeringer, ordtall og vurderinger av kilder.
+- Elna Lotus: spolen viser nå til bruksanvisningen for Lotus. Trykkår på to Elna-manualer.
+
 ## 0.52.0 – 2026-12-31
 
 - Nye kilder: fra land som manglet eller hadde få, om sytilbehør, om symaskinen i film, maleri og musikk, og forskning på flere språk.
