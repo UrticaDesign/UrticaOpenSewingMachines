@@ -1,5 +1,17 @@
 # Endringslogg
 
+## 0.54.0 – 2026-12-31
+
+- Nye artikler om Janome, Brother, Riccar, og Juki, Toyota og Pine.
+- Wards URR 260 er rettet etter manualen.
+- Flere oppsummeringer og vurderinger av kilder.
+
+## 0.53.1 – 2026-12-31
+
+- Navn på privatpersoner er tatt ut av kildeomtalene.
+- Bernina 802, 811 og 812 er tidfestet etter trykkoden på manualen.
+- Flere oppsummeringer, ordtall og vurderinger av kilder.
+
 ## 0.53.0 – 2026-12-31
 
 - Nye artikler om Frister & Rossmann, Wertheim, Mundlos, og Meister og Zündapp.

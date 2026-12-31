@@ -43,13 +43,6 @@
       "de": "Als vollständig gelesen verzeichnet, aber es ist nicht vermerkt, wie sie gelesen wurde."
     },
     {
-      "no": "Omtrent 15 prosent er lest i originalteksten, fordi den er blant kildene artiklene bruker mest. Lest er innledningen og delen om fagforeninger og streiken hos Singer. Resten gjenstår.",
-      "da": "Omkring 15 procent er læst i originalteksten, fordi den er blandt de kilder, artiklerne bruger mest. Læst er indledningen og delen om fagforeninger og strejken hos Singer. Resten mangler.",
-      "sv": "Omkring 15 procent är läst i originaltexten, eftersom den hör till de källor som artiklarna använder mest. Inledningen och delen om fackföreningar och strejken hos Singer är lästa. Resten återstår.",
-      "en": "About 15 percent has been read in the original text, because it is among the sources the articles use most. The opening and the part on trade unions and the Singer strike have been read. The rest remains.",
-      "de": "Etwa 15 Prozent wurden im Originaltext gelesen, weil sie zu den Quellen gehört, die in den Artikeln am häufigsten verwendet werden. Gelesen wurden der Anfang und der Teil über Gewerkschaften und den Streik bei Singer. Der Rest steht noch aus."
-    },
-    {
       "no": "Bare deler er lest. Hvor stor andel er ikke kjent. Prosjektets nettinnstillinger sperrer nettstedet for verktøyet som kan hente hele teksten.",
       "da": "Kun dele er læst. Hvor stor en andel vides ikke. Projektets netindstillinger spærrer webstedet for det værktøj, der kan hente hele teksten.",
       "sv": "Bara delar är lästa. Hur stor andel är inte känt. Projektets nätinställningar spärrar webbplatsen för verktyget som kan hämta hela texten.",
@@ -286,6 +279,13 @@
       "sv": "Bara delar är lästa. Hur stor andel är inte känt. Skanningen är för dålig för att allt ska gå att läsa.",
       "en": "Only parts have been read. How large a share is not known. The scan is too poor for everything to be read.",
       "de": "Nur Teile wurden gelesen. Wie groß der Anteil ist, ist nicht bekannt. Der Scan ist zu schlecht, um alles lesen zu können."
+    },
+    {
+      "no": "Lest fra start til slutt i originalteksten, fordi den er blant kildene artiklene bruker mest. Skanningen mangler sidene etter 54, og noen innstillinger er for utydelige til å leses.",
+      "da": "Læst fra start til slut i originalteksten, fordi den er blandt de kilder, artiklerne bruger mest. Skanningen mangler siderne efter 54, og nogle indstillinger er for utydelige til at blive læst.",
+      "sv": "Läst från början till slut i originaltexten, eftersom den hör till de källor som artiklarna använder mest. Skanningen saknar sidorna efter 54, och några inställningar är för otydliga för att läsas.",
+      "en": "Read from start to finish in the original text, because it is among the sources the articles use most. The scan lacks the pages after 54, and some settings are too unclear to read.",
+      "de": "Von Anfang bis Ende im Originaltext gelesen, weil sie zu den Quellen gehört, die in den Artikeln am häufigsten verwendet werden. Dem Scan fehlen die Seiten nach 54, und einige Einstellungen sind zu undeutlich zum Lesen."
     }
   ],
   "kilder": {
@@ -435,14 +435,14 @@
       1
     ],
     "singer-15-88-manual": [
-      null,
-      0,
-      3
+      100,
+      1,
+      0
     ],
     "ha1-manual": [
-      null,
-      0,
-      2
+      100,
+      1,
+      0
     ],
     "needlebar-badged": [
       null,
@@ -910,9 +910,9 @@
       5
     ],
     "griffin-clydeside": [
-      15,
+      100,
       1,
-      6
+      0
     ],
     "gardner-mechanising": [
       null,
@@ -952,7 +952,7 @@
     "himsl-singer-russland": [
       null,
       0,
-      7
+      6
     ],
     "singer-27-4-manual": [
       null,
@@ -1342,22 +1342,22 @@
     "wdc-arkiv-gdwd1": [
       null,
       0,
-      8
+      7
     ],
     "wdc-arkiv-gdc2": [
       null,
       0,
-      8
+      7
     ],
     "wdc-arkiv-gdc1": [
       null,
       0,
-      8
+      7
     ],
     "strathclyde-sohc2": [
       null,
       0,
-      8
+      7
     ],
     "canmore-singer-clydebank": [
       null,
@@ -1367,17 +1367,17 @@
     "bfa-singer-1934": [
       null,
       0,
-      9
+      8
     ],
     "nls-birth-sewing-machine": [
       null,
       0,
-      8
+      7
     ],
     "ssi-kilbowie": [
       null,
       0,
-      7
+      6
     ],
     "hes-sew-on": [
       null,
@@ -1387,7 +1387,7 @@
     "singer-strike-1989": [
       0,
       0,
-      10
+      9
     ],
     "maclean-justice-1911": [
       null,
@@ -1427,17 +1427,17 @@
     "loc-singer-stereo-1908": [
       null,
       0,
-      9
+      8
     ],
     "sandeen-block-62": [
       null,
       0,
-      11
+      10
     ],
     "thomson-foundations-1909": [
       null,
       0,
-      11
+      10
     ],
     "nypap-singer": [
       null,
@@ -1452,7 +1452,7 @@
     "ismacs-little-singer": [
       null,
       0,
-      7
+      6
     ],
     "brother-opus-141-manual": [
       null,
@@ -1505,9 +1505,9 @@
       2
     ],
     "wards-urr-260-manual": [
-      null,
-      0,
-      2
+      100,
+      1,
+      0
     ],
     "universal-knb-manual": [
       null,
@@ -1717,17 +1717,17 @@
     "tornvall-monster-1881-1981": [
       null,
       0,
-      7
+      6
     ],
     "tornvall-60-70-tallet": [
       null,
       0,
-      7
+      6
     ],
     "tornvall-monster-for-drommar": [
       null,
       0,
-      7
+      6
     ],
     "erudit-andre-verdenskrig": [
       null,
@@ -1747,37 +1747,37 @@
     "iversen-sunnmore": [
       null,
       0,
-      8
+      7
     ],
     "godley-routledge": [
       null,
       0,
-      8
+      7
     ],
     "godley-selling": [
       null,
       0,
-      11
+      10
     ],
     "gordon-bamboo": [
       null,
       0,
-      12
+      11
     ],
     "gordon-selling-american-way": [
       null,
       0,
-      8
+      7
     ],
     "gordon-fabricating": [
       null,
       0,
-      11
+      10
     ],
     "cesare-sewing-the-self": [
       null,
       0,
-      8
+      7
     ],
     "vincent-dressmaking": [
       null,
@@ -1787,7 +1787,7 @@
     "arnold-india": [
       null,
       0,
-      11
+      10
     ],
     "karamursel-ottoman": [
       100,
@@ -1807,7 +1807,7 @@
     "cooper-invention": [
       83,
       1,
-      13
+      12
     ],
     "snl-symaskin": [
       null,
@@ -1882,7 +1882,7 @@
     "nebraska-ec56-408": [
       null,
       0,
-      8
+      7
     ],
     "us-tariff-zigzag-1961": [
       null,
@@ -1937,17 +1937,17 @@
     "reddit-bernina-530-2": [
       0,
       0,
-      14
+      13
     ],
     "reddit-vintagesewing": [
       0,
       0,
-      14
+      13
     ],
     "substack-top-5": [
       null,
       0,
-      15
+      14
     ],
     "mermaidsden-best-vintage": [
       null,
@@ -1972,7 +1972,7 @@
     "ebata-kahaku-2022": [
       null,
       0,
-      7
+      6
     ],
     "kahaku-ha1-2023": [
       null,
@@ -2002,12 +2002,12 @@
     "us-208838": [
       null,
       0,
-      12
+      11
     ],
     "patentlaw-term-1861": [
       null,
       0,
-      12
+      11
     ],
     "victory-symaskiner-1942": [
       null,
@@ -2017,7 +2017,7 @@
     "federal-register-l98-1944": [
       null,
       0,
-      16
+      15
     ],
     "senatet-handelsavtaler-1951": [
       null,
@@ -2097,7 +2097,7 @@
     "rutgers-singer-streik-1949": [
       null,
       0,
-      9
+      8
     ],
     "hansard-singer-1934": [
       100,
@@ -2107,7 +2107,7 @@
     "stucke-durkopp-motstand": [
       null,
       0,
-      17
+      16
     ],
     "bielefeld-motstand-q18": [
       100,
@@ -2117,22 +2117,22 @@
     "zbw-durkopp": [
       null,
       0,
-      17
+      16
     ],
     "zbw-husqvarna": [
       null,
       0,
-      9
+      8
     ],
     "blha-wittenberge-1991": [
       null,
       0,
-      8
+      7
     ],
     "ssb-syersker-1906": [
       null,
       0,
-      7
+      6
     ],
     "dst-hjemmeindustri-1909": [
       null,
@@ -2147,7 +2147,7 @@
     "jensen-needle-bobbin-strike": [
       null,
       0,
-      8
+      7
     ],
     "lappin-kjope-symaskin": [
       null,
@@ -2227,7 +2227,7 @@
     "pfaff-284-297-manual": [
       0,
       0,
-      18
+      17
     ],
     "walden-motet-pa-marknaden": [
       100,
@@ -2252,17 +2252,17 @@
     "tekniska-symaskinsverkstad-laerling": [
       null,
       0,
-      19
+      18
     ],
     "tekniska-symaskinsverkstad-holmquist": [
       null,
       0,
-      19
+      18
     ],
     "tekniska-precisionsborrverk-1938": [
       null,
       0,
-      19
+      18
     ],
     "tekniska-borrmaskin-1942": [
       null,
@@ -2277,7 +2277,7 @@
     "tekniska-husqvarna-handdriven": [
       null,
       0,
-      19
+      18
     ],
     "sciencemuseum-husqvarna-8010": [
       null,
@@ -2317,7 +2317,7 @@
     "nilsson-hemsommerskor": [
       null,
       0,
-      9
+      8
     ],
     "torsson-tekoindustrin": [
       100,
@@ -2332,7 +2332,7 @@
     "veteranaktuellt-husqvarna": [
       null,
       0,
-      12
+      11
     ],
     "podolsk-1m-manual": [
       null,
@@ -2372,7 +2372,7 @@
     "fiddlebase-tula": [
       null,
       0,
-      19
+      18
     ],
     "mjh-lada-2019": [
       null,
@@ -2427,7 +2427,7 @@
     "museum-csepel-30": [
       null,
       0,
-      19
+      18
     ],
     "museum-textima-53": [
       null,
@@ -2437,7 +2437,7 @@
     "museum-textima-altenburg": [
       null,
       0,
-      19
+      18
     ],
     "museum-textima-saalfeld": [
       null,
@@ -2452,7 +2452,7 @@
     "ontario-sewing-1914": [
       null,
       0,
-      12
+      11
     ],
     "lewis-bowers-1955": [
       null,
@@ -2462,12 +2462,12 @@
     "singer-mechanics-1914": [
       null,
       0,
-      12
+      11
     ],
     "necchi-modern-home-sewing": [
       null,
       0,
-      12
+      11
     ],
     "abc-of-mending": [
       null,
@@ -2482,12 +2482,12 @@
     "iwm-make-do-and-mend": [
       null,
       0,
-      8
+      7
     ],
     "woolman-1908": [
       null,
       0,
-      12
+      11
     ],
     "air-service-1919": [
       null,
@@ -2507,12 +2507,12 @@
     "singer-teachers-textbook-1957": [
       0,
       0,
-      20
+      19
     ],
     "singer-dressmaking-course-1961": [
       0,
       0,
-      20
+      19
     ],
     "eneroth-1904": [
       null,
@@ -2567,7 +2567,7 @@
     "frus-1948-v06-d663": [
       null,
       0,
-      19
+      18
     ],
     "frus-1951-v06p1-d585": [
       null,
@@ -2587,7 +2587,7 @@
     "ftc-state-sewing-1952": [
       null,
       0,
-      12
+      11
     ],
     "ftc-standard-sewing-1955": [
       null,
@@ -2597,7 +2597,7 @@
     "federal-register-1953-royal": [
       null,
       0,
-      12
+      11
     ],
     "nilsson-taking-work-home": [
       null,
@@ -2657,7 +2657,7 @@
     "runeberg-sweden-1914-huskvarna": [
       null,
       0,
-      12
+      11
     ],
     "runeberg-meyerson-lonn-syersker": [
       null,
@@ -2812,57 +2812,57 @@
     "ssi-elizabethport": [
       null,
       0,
-      7
+      6
     ],
     "ssi-bridgeport": [
       null,
       0,
-      7
+      6
     ],
     "ssi-southbend": [
       null,
       0,
-      7
+      6
     ],
     "ssi-stjohns": [
       null,
       0,
-      7
+      6
     ],
     "ssi-thurso": [
       null,
       0,
-      7
+      6
     ],
     "ssi-bonnieres": [
       null,
       0,
-      7
+      6
     ],
     "ssi-monza": [
       null,
       0,
-      7
+      6
     ],
     "ssi-campinas": [
       null,
       0,
-      7
+      6
     ],
     "ssi-utsunomiya": [
       null,
       0,
-      7
+      6
     ],
     "ssi-istanbul": [
       null,
       0,
-      7
+      6
     ],
     "ssi-taichung": [
       null,
       0,
-      7
+      6
     ],
     "lrcrafts-singer-fabrikker": [
       null,
@@ -2887,7 +2887,7 @@
     "needlebar-australia": [
       null,
       0,
-      7
+      6
     ],
     "wikipedia-singer-nikko-ja": [
       null,
@@ -2907,12 +2907,12 @@
     "fiddlebase-singer-tyskland": [
       null,
       0,
-      7
+      6
     ],
     "fundinguniverse-singer": [
       null,
       0,
-      7
+      6
     ],
     "wikipedia-singer-bangladesh": [
       null,
@@ -2962,7 +2962,7 @@
     "aarhusarkivet-rosensgade": [
       null,
       0,
-      8
+      7
     ],
     "guldager-historie": [
       100,
@@ -2972,7 +2972,7 @@
     "arkivdk-symaskiner": [
       null,
       0,
-      9
+      8
     ],
     "lex-miraklet-paa-heden": [
       100,
@@ -3012,7 +3012,7 @@
     "singer-embroidery-1911": [
       null,
       0,
-      12
+      11
     ],
     "singer-darning-301-1953": [
       null,
@@ -3042,117 +3042,117 @@
     "greist-buttonholer-1939": [
       null,
       0,
-      12
+      11
     ],
     "wheeler-wilson-attachments-1905": [
       null,
       0,
-      12
+      11
     ],
     "lillow-1967": [
       0,
       0,
-      20
+      19
     ],
     "lillow-1975": [
       0,
       0,
-      20
+      19
     ],
     "nb-symaskinen-var-gode-venn": [
       0,
       0,
-      21
+      20
     ],
     "nb-symaskinhandbok-nkti": [
       0,
       0,
-      21
+      20
     ],
     "nb-broderi-pa-symaskin": [
       0,
       0,
-      21
+      20
     ],
     "nb-tradhemmeligheter": [
       0,
       0,
-      22
+      21
     ],
     "nb-sifo-kjop-og-bruk": [
       0,
       0,
-      23
+      22
     ],
     "nb-hastra-symaskin": [
       0,
       0,
-      23
+      22
     ],
     "nb-borsemakeren-halden": [
       0,
       0,
-      23
+      22
     ],
     "nb-folldal-symaskiner": [
       0,
       0,
-      23
+      22
     ],
     "nb-saeverud-symaskinen": [
       0,
       0,
-      23
+      22
     ],
     "nb-fra-sypiker-til-singer": [
       0,
       0,
-      23
+      22
     ],
     "nb-pedersen-foredrag": [
       0,
       0,
-      22
+      21
     ],
     "nb-sjoqvist-symaskinen": [
       0,
       0,
-      22
+      21
     ],
     "nb-husqvarna-tekniker": [
       0,
       0,
-      22
+      21
     ],
     "nb-bernina-reklamefilm-1960": [
       null,
       0,
-      24
+      23
     ],
     "nb-singer-128k-plakat": [
       0,
       0,
-      25
+      24
     ],
     "nb-singer-starlet-1974": [
       0,
       0,
-      22
+      21
     ],
     "nb-singer-symaskin-as-1959": [
       0,
       0,
-      25
+      24
     ],
     "nb-wisting-framheim-1911": [
       0,
       0,
-      25
+      24
     ],
     "nb-radio-symaskin-pa-slep-1981": [
       null,
       0,
-      24
+      23
     ],
     "ntm-clausen-christiania": [
       100,
@@ -3162,12 +3162,12 @@
     "ntm-skosalemaskinen-norge": [
       null,
       0,
-      19
+      18
     ],
     "ha-halden-symaskinfabrikant": [
       0,
       0,
-      14
+      13
     ],
     "frommel-tavaro-2020": [
       null,
@@ -3187,7 +3187,7 @@
     "ismacs-elna-historie": [
       null,
       0,
-      7
+      6
     ],
     "bernina-sangen-1937": [
       null,
@@ -3197,27 +3197,27 @@
     "stgt-bernina-overtid-1941": [
       null,
       0,
-      26
+      25
     ],
     "stgt-bernina-utvidelse-1954": [
       null,
       0,
-      26
+      25
     ],
     "stgt-bernina-bedrift-1967": [
       null,
       0,
-      26
+      25
     ],
     "nmv-helvetia-historie": [
       null,
       0,
-      7
+      6
     ],
     "fiddlebase-turissa": [
       null,
       0,
-      7
+      6
     ],
     "museum-duernten": [
       null,
@@ -3237,7 +3237,7 @@
     "fiddlebase-hj-petit": [
       null,
       0,
-      7
+      6
     ],
     "callisto-petit-janus-rumpf": [
       null,
@@ -3252,32 +3252,32 @@
     "industriemuseum-singer-skilt": [
       null,
       0,
-      12
+      11
     ],
     "ssi-serienumre": [
       null,
       0,
-      7
+      6
     ],
     "ssi-fabrikkoder": [
       null,
       0,
-      7
+      6
     ],
     "ismacs-singer-serienumre": [
       null,
       0,
-      7
+      6
     ],
     "ismacs-singer-datoer": [
       null,
       0,
-      7
+      6
     ],
     "ismacs-singer-jubileum": [
       null,
       0,
-      7
+      6
     ],
     "featherweight-datering": [
       null,
@@ -3287,12 +3287,12 @@
     "ismacs-pfaff-datoer": [
       null,
       0,
-      7
+      6
     ],
     "ismacs-elna-produksjonsaar": [
       null,
       0,
-      7
+      6
     ],
     "quiltingboard-bernina-aar": [
       null,
@@ -3307,7 +3307,7 @@
     "fiddlebase-frister-datering": [
       null,
       0,
-      7
+      6
     ],
     "porcelainmarks-drp": [
       null,
@@ -3367,7 +3367,7 @@
     "ismacs-sanders-deler": [
       null,
       0,
-      7
+      6
     ],
     "printables-bernina-730-tannhjul": [
       null,
@@ -3377,7 +3377,7 @@
     "hackaday-singer-411g": [
       null,
       0,
-      12
+      11
     ],
     "tfsr-cymru": [
       null,
@@ -3432,7 +3432,7 @@
     "svjt-avbetaling-1933": [
       null,
       0,
-      12
+      11
     ],
     "svjt-harbek-1933": [
       null,
@@ -3462,17 +3462,17 @@
     "webber-virginia-1880": [
       null,
       0,
-      7
+      6
     ],
     "singer-loog-1882": [
       null,
       0,
-      8
+      7
     ],
     "singer-jernbanen-1888": [
       null,
       0,
-      7
+      6
     ],
     "furrer-singer-1895": [
       null,
@@ -3482,7 +3482,7 @@
     "singer-june-1896": [
       null,
       0,
-      7
+      6
     ],
     "gegauf-luzern-1903": [
       null,
@@ -3562,17 +3562,17 @@
     "forbrukerrapporten-1972-7": [
       null,
       0,
-      27
+      26
     ],
     "forbrukerrapporten-1965-9": [
       0,
       0,
-      18
+      17
     ],
     "forbrukerrapporten-1958-2": [
       0,
       0,
-      18
+      17
     ],
     "warentest-historie-1966": [
       null,
@@ -3582,7 +3582,7 @@
     "van-zante-1961": [
       null,
       0,
-      9
+      8
     ],
     "time-sew-and-reap-1958": [
       100,
@@ -3592,7 +3592,7 @@
     "sep-singer-money-machine": [
       null,
       0,
-      8
+      7
     ],
     "press-french-invention-1966": [
       100,
@@ -3632,12 +3632,12 @@
     "persee-moteur-1992": [
       0,
       0,
-      14
+      13
     ],
     "perrin-charpy-2020": [
       0,
       0,
-      14
+      13
     ],
     "mitidieri-buenos-aires-2022": [
       100,
@@ -3662,7 +3662,7 @@
     "alves-cunha-livro-singer": [
       null,
       0,
-      12
+      11
     ],
     "potkina-singer-2006": [
       null,
@@ -3672,7 +3672,7 @@
     "vancova-sici-stroj-2023": [
       null,
       0,
-      12
+      11
     ],
     "yilmaz-osmanli-2025": [
       null,
@@ -3692,7 +3692,7 @@
     "sun-zhang-fengrenji-2024": [
       null,
       0,
-      8
+      7
     ],
     "lee-korea-misin-2021": [
       null,
@@ -3717,12 +3717,12 @@
     "iwamoto-utbredelse-2007": [
       0,
       0,
-      28
+      27
     ],
     "kci-koreansk-roman-symaskin": [
       0,
       0,
-      14
+      13
     ],
     "usda-pattern-alteration-1945": [
       null,
@@ -3742,12 +3742,12 @@
     "morgan-alterations-1970": [
       0,
       0,
-      20
+      19
     ],
     "johnson-restyling-1970": [
       0,
       0,
-      20
+      19
     ],
     "yen-viktoriansk-2014": [
       null,
@@ -3762,12 +3762,12 @@
     "cruz-marketing-hearth-2014": [
       null,
       0,
-      11
+      10
     ],
     "ismacs-reklamekort": [
       null,
       0,
-      7
+      6
     ],
     "wisconsin-singer-kort": [
       null,
@@ -3807,27 +3807,27 @@
     "ismacs-japanning": [
       null,
       0,
-      7
+      6
     ],
     "ismacs-singer-dekor": [
       null,
       0,
-      7
+      6
     ],
     "ismacs-singer-dekorsett": [
       null,
       0,
-      7
+      6
     ],
     "ismacs-blomsterdekor": [
       null,
       0,
-      7
+      6
     ],
     "ismacs-indisk-sfinks": [
       null,
       0,
-      7
+      6
     ],
     "vam-ward-1875": [
       null,
@@ -3852,17 +3852,17 @@
     "moma-necchi-bf-1934": [
       null,
       0,
-      12
+      11
     ],
     "moma-mirella-1956": [
       null,
       0,
-      19
+      18
     ],
     "adi-mirella": [
       null,
       0,
-      12
+      11
     ],
     "kosugi-janome": [
       null,
@@ -3872,7 +3872,7 @@
     "boijmans-logica-1981": [
       null,
       0,
-      19
+      18
     ],
     "italdesign-logica": [
       null,
@@ -3897,7 +3897,7 @@
     "dk-vejledning-haandarbejde-1974": [
       null,
       0,
-      12
+      11
     ],
     "lex-haandarbejde": [
       100,
@@ -3912,7 +3912,7 @@
     "ismacs-singer-krigen": [
       null,
       0,
-      7
+      6
     ],
     "ushmm-singer-suceava": [
       null,
@@ -3987,52 +3987,52 @@
     "halvorsen-kjolesombok-1925": [
       0,
       0,
-      28
+      27
     ],
     "handarbeidsbok-husmorskoler-1944": [
       null,
       0,
-      8
+      7
     ],
     "lund-sybok-1951": [
       0,
       0,
-      21
+      20
     ],
     "moksnes-monsterforming-1953": [
       0,
       0,
-      21
+      20
     ],
     "smedal-vi-syr-1965": [
       0,
       0,
-      21
+      20
     ],
     "andersen-tilskjaering-1969": [
       0,
       0,
-      21
+      20
     ],
     "lutterloh-gyldne-snitt-1956": [
       0,
       0,
-      23
+      22
     ],
     "butterick-dressmaker": [
       0,
       0,
-      25
+      24
     ],
     "picken-modern-dressmaking": [
       0,
       0,
-      25
+      24
     ],
     "picken-singer-childrens-clothes": [
       null,
       0,
-      7
+      6
     ],
     "npr-mckinley-2021": [
       null,
@@ -4072,7 +4072,7 @@
     "perez-morales-chile": [
       null,
       0,
-      12
+      11
     ],
     "toyminiature-tsm": [
       null,
@@ -4082,12 +4082,12 @@
     "sciencemuseum-singer-20": [
       null,
       0,
-      19
+      18
     ],
     "singersewinginfo-tyske-leker": [
       null,
       0,
-      7
+      6
     ],
     "museum-k20-tyrkia": [
       100,
@@ -4112,12 +4112,12 @@
     "boothbay-seilmaking-2018": [
       null,
       0,
-      12
+      11
     ],
     "fiddlebase-boksymaskiner": [
       null,
       0,
-      7
+      6
     ],
     "bookbindersmuseum-smyth-3": [
       100,
@@ -4127,7 +4127,7 @@
     "howardironworks-brehmer": [
       null,
       0,
-      19
+      18
     ],
     "forbrukerrapporten-1970-7": [
       null,
@@ -4142,32 +4142,32 @@
     "halvorsen-linsombog-1898": [
       0,
       0,
-      18
+      17
     ],
     "opfindelsernes-bog-4-1914": [
       0,
       0,
-      18
+      17
     ],
     "opfindelsernes-bog-7-1881": [
       0,
       0,
-      18
+      17
     ],
     "nb-skarpmoen-syersker": [
       0,
       0,
-      25
+      24
     ],
     "nb-askim-symaskin-1929": [
       0,
       0,
-      25
+      24
     ],
     "nb-symaskin-1952": [
       0,
       0,
-      29
+      28
     ],
     "bok-gilbert-1970": [
       100,
@@ -4182,42 +4182,42 @@
     "bok-brandon-1977": [
       0,
       0,
-      30
+      29
     ],
     "bok-brandon-1996": [
       0,
       0,
-      30
+      29
     ],
     "bok-brandon-pl-2006": [
       0,
       0,
-      31
+      30
     ],
     "bok-bissell-1999": [
       0,
       0,
-      20
+      19
     ],
     "bok-davies-1976": [
       0,
       0,
-      20
+      19
     ],
     "bok-eastley-1983": [
       0,
       0,
-      31
+      30
     ],
     "bok-godfrey-1982": [
       0,
       0,
-      20
+      19
     ],
     "bok-ewers-1970": [
       0,
       0,
-      31
+      30
     ],
     "bok-lewton-1930": [
       100,
@@ -4232,177 +4232,177 @@
     "bok-carlson-2003": [
       0,
       0,
-      31
+      30
     ],
     "bok-delacruz-2021": [
       0,
       0,
-      30
+      29
     ],
     "bok-corn-2011": [
       0,
       0,
-      20
+      19
     ],
     "bok-tolstukhina-2000": [
       0,
       0,
-      31
+      30
     ],
     "bok-packe-1988": [
       0,
       0,
-      31
+      30
     ],
     "bok-dickens-british": [
       0,
       0,
-      31
+      30
     ],
     "bok-head-1982": [
       0,
       0,
-      31
+      30
     ],
     "bok-bays-1993": [
       0,
       0,
-      31
+      30
     ],
     "bok-bays-2005": [
       0,
       0,
-      31
+      30
     ],
     "bok-slaten-1992": [
       0,
       0,
-      31
+      30
     ],
     "bok-jewell-1975": [
       0,
       0,
-      20
+      19
     ],
     "bok-jewell-1985": [
       0,
       0,
-      31
+      30
     ],
     "bok-law-1997": [
       0,
       0,
-      31
+      30
     ],
     "bok-law-handbook": [
       0,
       0,
-      31
+      30
     ],
     "bok-wightman-1996": [
       0,
       0,
-      31
+      30
     ],
     "bok-srebro-2001": [
       0,
       0,
-      32
+      31
     ],
     "bok-singer-recognition-1982": [
       0,
       0,
-      31
+      30
     ],
     "bok-barnett-1982": [
       0,
       0,
-      31
+      30
     ],
     "bok-askaroff-singer": [
       0,
       0,
-      30
+      29
     ],
     "bok-askaroff-brief": [
       0,
       0,
-      30
+      29
     ],
     "bok-askaroff-frister": [
       0,
       0,
-      30
+      29
     ],
     "bok-askaroff-wheeler": [
       0,
       0,
-      30
+      29
     ],
     "bok-thomas-1995": [
       0,
       0,
-      20
+      19
     ],
     "bok-thomas-1997": [
       0,
       0,
-      31
+      30
     ],
     "bok-truwe-2004": [
       0,
       0,
-      31
+      30
     ],
     "bok-matter-1995": [
       0,
       0,
-      31
+      30
     ],
     "bok-fogltance-2006": [
       0,
       0,
-      31
+      30
     ],
     "bok-koym-2003": [
       0,
       0,
-      31
+      30
     ],
     "bok-kowatsch-2000": [
       0,
       0,
-      31
+      30
     ],
     "bok-wilhelm-toys-1992": [
       0,
       0,
-      31
+      30
     ],
     "bok-reinfelder-1998": [
       0,
       0,
-      31
+      30
     ],
     "bok-landgraf-sieper-2000": [
       0,
       0,
-      31
+      30
     ],
     "bok-landgraf-muller-2000": [
       0,
       0,
-      31
+      30
     ],
     "bok-urquhart-1881": [
       null,
       0,
-      7
+      6
     ],
     "bok-hasluck-1905": [
       null,
       0,
-      7
+      6
     ],
     "bok-cook-1922": [
       100,
@@ -4412,367 +4412,367 @@
     "bok-levy-1962": [
       0,
       0,
-      20
+      19
     ],
     "bok-robinson-1958": [
       0,
       0,
-      31
+      30
     ],
     "bok-miller-1961": [
       0,
       0,
-      31
+      30
     ],
     "bok-ewers-service-1968": [
       0,
       0,
-      20
+      19
     ],
     "bok-ewers-zigzag-1970": [
       0,
       0,
-      20
+      19
     ],
     "bok-tharp-1977": [
       0,
       0,
-      31
+      30
     ],
     "bok-kiri-1979": [
       0,
       0,
-      31
+      30
     ],
     "bok-hutchison-1980": [
       0,
       0,
-      20
+      19
     ],
     "bok-smith-1984": [
       0,
       0,
-      20
+      19
     ],
     "bok-lucking-1985": [
       0,
       0,
-      20
+      19
     ],
     "bok-giordano-1997": [
       0,
       0,
-      20
+      19
     ],
     "bok-kunkel-1997": [
       0,
       0,
-      20
+      19
     ],
     "bok-tfsr-2006": [
       0,
       0,
-      31
+      30
     ],
     "bok-doyle-treadle": [
       0,
       0,
-      31
+      30
     ],
     "bok-blodget-2013": [
       0,
       0,
-      30
+      29
     ],
     "bok-tobisch-2018": [
       0,
       0,
-      31
+      30
     ],
     "bok-tobisch-2020": [
       0,
       0,
-      30
+      29
     ],
     "bok-tobisch-2025": [
       0,
       0,
-      31
+      30
     ],
     "bok-gardiner-2022": [
       0,
       0,
-      31
+      30
     ],
     "bok-knight-2011": [
       0,
       0,
-      31
+      30
     ],
     "bok-phillips-2009": [
       0,
       0,
-      31
+      30
     ],
     "bok-bednar-2001": [
       0,
       0,
-      20
+      19
     ],
     "bok-ladbury-1987": [
       0,
       0,
-      31
+      30
     ],
     "bok-kyosev-2025": [
       0,
       0,
-      33
+      32
     ],
     "bok-unionspecial-1942": [
       0,
       0,
-      31
+      30
     ],
     "bok-duncan-1980": [
       0,
       0,
-      31
+      30
     ],
     "bok-kaukinen-1995": [
       0,
       0,
-      31
+      30
     ],
     "bok-herzberg-1863": [
       0,
       0,
-      33
+      32
     ],
     "bok-thiesen-1908": [
       0,
       0,
-      31
+      30
     ],
     "bok-dmv-1912": [
       0,
       0,
-      31
+      30
     ],
     "bok-kohler-1913": [
       0,
       0,
-      31
+      30
     ],
     "bok-eulner-1913": [
       0,
       0,
-      31
+      30
     ],
     "bok-pellaton-1917": [
       0,
       0,
-      31
+      30
     ],
     "bok-lepper-1920": [
       0,
       0,
-      31
+      30
     ],
     "bok-kraft-1929": [
       0,
       0,
-      31
+      30
     ],
     "bok-schweiger-1930": [
       0,
       0,
-      31
+      30
     ],
     "bok-stockmann-1931": [
       0,
       0,
-      31
+      30
     ],
     "bok-marpurg-1935": [
       0,
       0,
-      31
+      30
     ],
     "bok-bein-1937": [
       0,
       0,
-      31
+      30
     ],
     "bok-nebel-1937": [
       0,
       0,
-      31
+      30
     ],
     "bok-tippelt-1937": [
       0,
       0,
-      31
+      30
     ],
     "bok-renters-1953": [
       0,
       0,
-      31
+      30
     ],
     "bok-beuttner-1957": [
       0,
       0,
-      31
+      30
     ],
     "bok-saalfeld-1960": [
       0,
       0,
-      31
+      30
     ],
     "bok-altenburg-1961": [
       0,
       0,
-      31
+      30
     ],
     "bok-eggert-1961": [
       0,
       0,
-      31
+      30
     ],
     "bok-koch-1963": [
       0,
       0,
-      31
+      30
     ],
     "bok-wittenberge-1978": [
       0,
       0,
-      31
+      30
     ],
     "bok-gegauf-1984": [
       0,
       0,
-      31
+      30
     ],
     "bok-wilhelm-1987": [
       0,
       0,
-      31
+      30
     ],
     "bok-landgraf-1987": [
       0,
       0,
-      31
+      30
     ],
     "bok-landgraf-en": [
       0,
       0,
-      31
+      30
     ],
     "bok-wiethuchter-1993": [
       0,
       0,
-      31
+      30
     ],
     "bok-mey-1994": [
       0,
       0,
-      31
+      30
     ],
     "bok-mai-1999": [
       0,
       0,
-      31
+      30
     ],
     "bok-muchow-1999": [
       0,
       0,
-      31
+      30
     ],
     "bok-dekorsy-2000": [
       0,
       0,
-      31
+      30
     ],
     "bok-wilhelm-2002": [
       0,
       0,
-      31
+      30
     ],
     "bok-glander-2009": [
       0,
       0,
-      31
+      30
     ],
     "bok-greis-2020": [
       0,
       0,
-      31
+      30
     ],
     "bok-reinmoller-2020": [
       0,
       0,
-      31
+      30
     ],
     "bok-greis-katalog-2021": [
       0,
       0,
-      31
+      30
     ],
     "bok-moller-2022": [
       0,
       0,
-      31
+      30
     ],
     "bok-siebigs-2022": [
       0,
       0,
-      31
+      30
     ],
     "bok-wilhelm-fransk": [
       0,
       0,
-      31
+      30
     ],
     "bok-granger-1943": [
       0,
       0,
-      31
+      30
     ],
     "bok-doyen-1960": [
       0,
       0,
-      31
+      30
     ],
     "bok-leoni-1988": [
       0,
       0,
-      31
+      30
     ],
     "bok-cano-2001": [
       0,
       0,
-      31
+      30
     ],
     "bok-hamerslag-1982": [
       0,
       0,
-      31
+      30
     ],
     "bok-wolter-1866": [
       0,
       0,
-      31
+      30
     ],
     "bok-kleen-1928": [
       0,
       0,
-      31
+      30
     ],
     "bok-husqvarna-meddelande-1942": [
       0,
       0,
-      31
+      30
     ],
     "bok-kjellander-1956": [
       100,
@@ -4782,192 +4782,192 @@
     "bok-konsument-1963": [
       0,
       0,
-      31
+      30
     ],
     "bok-konsument-1965": [
       0,
       0,
-      31
+      30
     ],
     "bok-konsument-1968": [
       0,
       0,
-      31
+      30
     ],
     "bok-konsument-1969": [
       0,
       0,
-      31
+      30
     ],
     "bok-nordiska-1970": [
       0,
       0,
-      31
+      30
     ],
     "bok-konsument-1978": [
       0,
       0,
-      31
+      30
     ],
     "bok-barber-1979": [
       0,
       0,
-      31
+      30
     ],
     "bok-spk-1979": [
       0,
       0,
-      31
+      30
     ],
     "bok-sjosten-1992": [
       0,
       0,
-      31
+      30
     ],
     "bok-segerblom-1994": [
       0,
       0,
-      31
+      30
     ],
     "bok-cyborg-1996": [
       0,
       0,
-      31
+      30
     ],
     "bok-jers-1996": [
       0,
       0,
-      31
+      30
     ],
     "bok-nkti-1979": [
       0,
       0,
-      31
+      30
     ],
     "bok-bakken-1983": [
       0,
       0,
-      31
+      30
     ],
     "bok-industrisom-1997": [
       0,
       0,
-      31
+      30
     ],
     "bok-kvellestad-2004": [
       0,
       0,
-      31
+      30
     ],
     "bok-duckert-2018": [
       0,
       0,
-      31
+      30
     ],
     "bok-miyamoto-1948": [
       0,
       0,
-      31
+      30
     ],
     "bok-yoshida-1950": [
       0,
       0,
-      31
+      30
     ],
     "bok-yushutsu-1957": [
       0,
       0,
-      31
+      30
     ],
     "bok-tokyo-1980": [
       0,
       0,
-      31
+      30
     ],
     "bok-iwamoto-2014": [
       0,
       0,
-      31
+      30
     ],
     "bok-askaroff-kings": [
       0,
       0,
-      30
+      29
     ],
     "bok-askaroff-hunt": [
       0,
       0,
-      30
+      29
     ],
     "bok-askaroff-grover": [
       0,
       0,
-      30
+      29
     ],
     "bok-askaroff-wanzer": [
       0,
       0,
-      30
+      29
     ],
     "bok-askaroff-husqvarna": [
       0,
       0,
-      31
+      30
     ],
     "bok-askaroff-tension": [
       0,
       0,
-      30
+      29
     ],
     "bok-doyle-2012": [
       0,
       0,
-      31
+      30
     ],
     "bok-doyle-2017": [
       0,
       0,
-      30
+      29
     ],
     "bok-mccaffery-2015": [
       0,
       0,
-      30
+      29
     ],
     "bok-vasbinder-2013": [
       0,
       0,
-      20
+      19
     ],
     "bok-pughgannon-1999": [
       0,
       0,
-      20
+      19
     ],
     "bok-meyssin-notice": [
       0,
       0,
-      33
+      32
     ],
     "bok-meyssin-histoire": [
       0,
       0,
-      33
+      32
     ],
     "bok-fire-oppfinnere-1884": [
       0,
       0,
-      31
+      30
     ],
     "bok-frerejean-2000": [
       0,
       0,
-      31
+      30
     ],
     "bok-heyndrickx-egem": [
       0,
       0,
-      31
+      30
     ],
     "watson-clydebank-1984": [
       null,
@@ -5262,7 +5262,7 @@
     "nla-wertheim-griffin": [
       0,
       0,
-      14
+      13
     ],
     "needlebar-bebarfald": [
       100,
@@ -5307,7 +5307,7 @@
     "mcgill-williams-fabrikk": [
       null,
       0,
-      19
+      18
     ],
     "ingenium-new-williams": [
       100,
@@ -5347,7 +5347,7 @@
     "canadiana-wanzer-katalog": [
       0,
       0,
-      25
+      24
     ],
     "continuite-singer-2010": [
       100,
@@ -5362,7 +5362,7 @@
     "ssb-timefortjeneste": [
       null,
       0,
-      7
+      6
     ],
     "statjahrb-1952-lohn": [
       null,
@@ -5382,7 +5382,7 @@
     "perkin-history-today": [
       null,
       0,
-      7
+      6
     ],
     "espectador-singer-2019": [
       100,
@@ -5407,12 +5407,12 @@
     "santisteban-canchis-2023": [
       null,
       0,
-      12
+      11
     ],
     "santisteban-canchis-2024": [
       null,
       0,
-      12
+      11
     ],
     "kom-gamarra-2026": [
       100,
@@ -5562,7 +5562,7 @@
     "asphe-costura-1950-1960": [
       0,
       0,
-      34
+      33
     ],
     "rivas-fundacion-2018": [
       null,
@@ -5572,7 +5572,7 @@
     "umsa-el-alto-drakter": [
       null,
       0,
-      8
+      7
     ],
     "kaieteur-skredder-2012": [
       100,
@@ -5637,7 +5637,7 @@
     "tikka-kayttoohje-1948": [
       0,
       0,
-      35
+      34
     ],
     "hkm-sidorow-rotary": [
       100,
@@ -5702,7 +5702,7 @@
     "hrd-1950-saumavelar": [
       null,
       0,
-      12
+      11
     ],
     "gamladaga-saumavel": [
       100,
@@ -5727,7 +5727,7 @@
     "filmarchiv-naehmaschinen-wien": [
       null,
       0,
-      8
+      7
     ],
     "hobby24-rast-gasser-zz500": [
       100,
@@ -5757,7 +5757,7 @@
     "tmw-madersperger-beschreibung": [
       0,
       0,
-      28
+      27
     ],
     "orf-jax-2016": [
       100,
@@ -5802,12 +5802,12 @@
     "digar-singer-buk-1929": [
       null,
       0,
-      24
+      23
     ],
     "digar-singer-broderi": [
       null,
       0,
-      24
+      23
     ],
     "digar-pfaff-k-l": [
       null,
@@ -5817,32 +5817,32 @@
     "digar-kohler": [
       null,
       0,
-      12
+      11
     ],
     "digar-naumann": [
       null,
       0,
-      24
+      23
     ],
     "digar-smatrykk": [
       null,
       0,
-      24
+      23
     ],
     "digar-skolebok-1979": [
       null,
       0,
-      24
+      23
     ],
     "virumaa-singer-2012": [
       null,
       0,
-      12
+      11
     ],
     "virumaa-singer-historie-2012": [
       null,
       0,
-      12
+      11
     ],
     "jalutuskaik-singer-2020": [
       null,
@@ -5877,7 +5877,7 @@
     "restaurators-singer12-2012": [
       null,
       0,
-      12
+      11
     ],
     "lemu-singer-1905": [
       null,
@@ -5922,7 +5922,7 @@
     "kedainiai-utstilling-2016": [
       null,
       0,
-      12
+      11
     ],
     "zeimelis-singer-2026": [
       null,
@@ -5947,7 +5947,7 @@
     "cmwl-singer-podolsk": [
       null,
       0,
-      12
+      11
     ],
     "krakow-klesindustri-2021": [
       null,
@@ -5962,12 +5962,12 @@
     "czarnkow-symaskiner-2020": [
       null,
       0,
-      12
+      11
     ],
     "jackiewicz-singer-1927": [
       null,
       0,
-      12
+      11
     ],
     "koryagina-kirillov-2021": [
       null,
@@ -5997,7 +5997,7 @@
     "singer-sibir-spionasje": [
       0,
       0,
-      34
+      33
     ],
     "rueckklick-tvangsarbeid-bielefeld": [
       null,
@@ -6022,12 +6022,12 @@
     "fundinguniverse-durkopp": [
       null,
       0,
-      7
+      6
     ],
     "archivportal-anker-bestand": [
       null,
       0,
-      16
+      15
     ],
     "museum-bielefeld-kochs-adler-abc": [
       null,
@@ -6057,27 +6057,27 @@
     "fiddlebase-clemens-mueller": [
       null,
       0,
-      7
+      6
     ],
     "koehler-arkiv-294": [
       null,
       0,
-      16
+      15
     ],
     "koehler-arkiv-243": [
       null,
       0,
-      16
+      15
     ],
     "koehler-arkiv-264": [
       null,
       0,
-      16
+      15
     ],
     "fiddlebase-vesta": [
       null,
       0,
-      7
+      6
     ],
     "mbl-mundlos": [
       null,
@@ -6087,7 +6087,7 @@
     "fiddlebase-mundlos": [
       null,
       0,
-      7
+      6
     ],
     "handbuch-ag-haid-neu-1949": [
       null,
@@ -6107,12 +6107,12 @@
     "ssi-wittenberge": [
       null,
       0,
-      7
+      6
     ],
     "ismacs-wittenberge": [
       null,
       0,
-      7
+      6
     ],
     "patifakte-wittenberge": [
       null,
@@ -6127,12 +6127,12 @@
     "fiddlebase-wertheim": [
       null,
       0,
-      7
+      6
     ],
     "bok-kuehne-2002": [
       0,
       0,
-      31
+      30
     ],
     "bok-schuhladen-kraemer-1997": [
       null,
@@ -6197,7 +6197,7 @@
     "uek-hug-rustung-2002": [
       null,
       0,
-      8
+      7
     ],
     "dodis-tavaro": [
       null,
@@ -6237,7 +6237,7 @@
     "ismacs-singer-spania": [
       null,
       0,
-      7
+      6
     ],
     "prada-rodriguez-2022": [
       null,
@@ -6377,7 +6377,7 @@
     "fulls-casas-2024": [
       null,
       0,
-      7
+      6
     ],
     "unitedpatterns-elna": [
       null,
@@ -6402,7 +6402,7 @@
     "patent-us4289508": [
       null,
       0,
-      19
+      18
     ],
     "mossoff-patentkrigen-2011": [
       null,
@@ -6462,7 +6462,7 @@
     "ismacs-white-historie": [
       null,
       0,
-      7
+      6
     ],
     "surplex-gronne-maskiner": [
       null,
@@ -6487,7 +6487,7 @@
     "karlsruhe-kronikk-durlach": [
       null,
       0,
-      36
+      35
     ],
     "blick-metallarbeidere-karlsruhe": [
       100,
@@ -6512,32 +6512,32 @@
     "karlsruhe-1911-industri": [
       null,
       0,
-      8
+      7
     ],
     "sander-karlsruhe-1911": [
       null,
       0,
-      8
+      7
     ],
     "blb-gritzner-firmahistorie": [
       null,
       0,
-      8
+      7
     ],
     "adressebok-gritznerstrasse": [
       null,
       0,
-      9
+      8
     ],
     "handbuch-ag-gritzner-kayser-1933": [
       null,
       0,
-      9
+      8
     ],
     "sportarchiv-turnerschaft-durlach": [
       null,
       0,
-      8
+      7
     ],
     "westpfalz-instrumenter-2025": [
       null,
@@ -6552,7 +6552,7 @@
     "kuladig-kammgarn": [
       null,
       0,
-      7
+      6
     ],
     "lutra-19-2021": [
       null,
@@ -6637,12 +6637,12 @@
     "uek-sluttrapport-2002": [
       null,
       0,
-      36
+      35
     ],
     "cdt-tavaro-intervju": [
       null,
       0,
-      8
+      7
     ],
     "grasshopper-tavaro-1": [
       null,
@@ -6677,17 +6677,17 @@
     "hls-armes-hug": [
       null,
       0,
-      7
+      6
     ],
     "heltborg-pfaff": [
       null,
       0,
-      7
+      6
     ],
     "masinskikutak-necchi-datering": [
       null,
       0,
-      7
+      6
     ],
     "tightacres-bernina-530": [
       null,
@@ -6742,7 +6742,7 @@
     "fiddlebase-tilbehor": [
       null,
       0,
-      7
+      6
     ],
     "pfaff-performance-historie": [
       null,
@@ -6752,12 +6752,12 @@
     "ismacs-diehl": [
       null,
       0,
-      7
+      6
     ],
     "newberry-singer-chicago": [
       null,
       0,
-      9
+      8
     ],
     "cruz-mexico-2015": [
       null,
@@ -6807,7 +6807,7 @@
     "ehri-singer-navnelister": [
       0,
       0,
-      14
+      13
     ],
     "bernina-thailand-2026": [
       null,
@@ -6837,12 +6837,12 @@
     "ismacs-gregory-1996": [
       null,
       0,
-      7
+      6
     ],
     "lyon-heritage-1958": [
       null,
       0,
-      7
+      6
     ],
     "quiltingboard-slegge": [
       null,
@@ -6882,12 +6882,12 @@
     "duerkopp-60-jahre-1927": [
       null,
       0,
-      8
+      7
     ],
     "ismacs-roberts-1": [
       null,
       0,
-      7
+      6
     ],
     "ismacs-jacobs-2005": [
       100,
@@ -6897,17 +6897,17 @@
     "singer-66-18-manual": [
       null,
       0,
-      7
+      6
     ],
     "singer-99-manual-1957": [
       null,
       0,
-      7
+      6
     ],
     "handelnshistoria-singer": [
       null,
       0,
-      7
+      6
     ],
     "foretagshistoria-singer-2020": [
       null,
@@ -6922,7 +6922,7 @@
     "ismacs-camden-chapman": [
       null,
       0,
-      7
+      6
     ],
     "kreisbote-weilheim-2026": [
       null,
@@ -6942,7 +6942,7 @@
     "ismacs-sears": [
       null,
       0,
-      7
+      6
     ],
     "westfalenblatt-herford-2017": [
       100,
@@ -6957,7 +6957,7 @@
     "nt-finspang-2021": [
       null,
       0,
-      15
+      14
     ],
     "wikipedia-white-en": [
       null,
@@ -6967,7 +6967,7 @@
     "fiddlebase-new-home": [
       null,
       0,
-      7
+      6
     ],
     "christian-union-1875-symaskin": [
       null,
@@ -7087,7 +7087,7 @@
     "chmielowiec-dynamikk-1993": [
       null,
       0,
-      9
+      8
     ],
     "jordan-singer-1946": [
       null,
@@ -7107,102 +7107,102 @@
     "kupferschmidt-midtosten-2004": [
       0,
       0,
-      37
+      36
     ],
     "coffin-kreditt-1994": [
       0,
       0,
-      37
+      36
     ],
     "taylor-indonesia-2012": [
       null,
       0,
-      11
+      10
     ],
     "thomson-laering-1987": [
       null,
       0,
-      11
+      10
     ],
     "casson-godley-2007": [
       null,
       0,
-      11
+      10
     ],
     "davies-bhr-1969": [
       null,
       0,
-      11
+      10
     ],
     "connolly-forsvant-1999": [
       0,
       0,
-      37
+      36
     ],
     "connolly-avhandling-1994": [
       0,
       0,
-      37
+      36
     ],
     "douglas-parlor-1982": [
       0,
       0,
-      37
+      36
     ],
     "gregory-superseding-2014": [
       null,
       0,
-      11
+      10
     ],
     "godley-global-2001": [
       null,
       0,
-      11
+      10
     ],
     "domosh-russland-2010": [
       null,
       0,
-      11
+      10
     ],
     "bently-singer-2019": [
       null,
       0,
-      11
+      10
     ],
     "kramarae-sweatshops": [
       null,
       0,
-      11
+      10
     ],
     "bok-burman-1999": [
       0,
       0,
-      37
+      36
     ],
     "bok-carstensen-1984": [
       0,
       0,
-      37
+      36
     ],
     "bok-coffin-1996": [
       0,
       0,
-      37
+      36
     ],
     "bok-wickramasinghe-2014": [
       0,
       0,
-      37
+      36
     ],
     "bok-gordon-sarah-2009": [
       0,
       0,
-      37
+      36
     ],
     "kuwahara-singer-japan-2002": [
       0,
       0,
-      38
+      37
     ],
     "iwamoto-patenter-forkrig": [
       null,
@@ -7232,32 +7232,32 @@
     "herzberg-industrie-1863": [
       0,
       0,
-      29
+      28
     ],
     "lind-naehmaschine-1898": [
       0,
       0,
-      29
+      28
     ],
     "wien-1873-naehmaschinen": [
       0,
       0,
-      29
+      28
     ],
     "howe-wien-1873": [
       0,
       0,
-      29
+      28
     ],
     "giese-reissman-1965": [
       0,
       0,
-      38
+      37
     ],
     "bacon-marketing-1946": [
       null,
       0,
-      11
+      10
     ],
     "offen-foot-1988": [
       100,
@@ -7267,12 +7267,12 @@
     "griffin-singer-streik-2025": [
       null,
       0,
-      11
+      10
     ],
     "burman-englishness-2002": [
       null,
       0,
-      11
+      10
     ],
     "ntm-freja-10968": [
       100,
@@ -7412,7 +7412,7 @@
     "geneawiki-thimonnier": [
       null,
       0,
-      8
+      7
     ],
     "wikipedia-thimonnier-en": [
       100,
@@ -7422,27 +7422,27 @@
     "forez-info-thimonnier": [
       null,
       0,
-      8
+      7
     ],
     "vallesos-eksil-1936": [
       null,
       0,
-      8
+      7
     ],
     "eltemps-companys-2020": [
       null,
       0,
-      8
+      7
     ],
     "cardesign-hispano-suiza": [
       null,
       0,
-      8
+      7
     ],
     "elna-pl-historia": [
       null,
       0,
-      8
+      7
     ],
     "patent-us2609772": [
       100,
@@ -7467,7 +7467,7 @@
     "workwomans-guide-1838": [
       null,
       0,
-      36
+      35
     ],
     "schaumburg-forsorgelse-2018": [
       null,
@@ -7492,12 +7492,12 @@
     "costume-technology-handsom": [
       null,
       0,
-      8
+      7
     ],
     "lex-udstyr": [
       null,
       0,
-      8
+      7
     ],
     "froesig-damask-drejl": [
       null,
@@ -7532,12 +7532,12 @@
     "ssb-kpi-historisk": [
       null,
       0,
-      7
+      6
     ],
     "ssb-valutakurser-oslo-bors": [
       null,
       0,
-      7
+      6
     ],
     "klovland-valutakurser-1819-2003": [
       null,
@@ -7607,17 +7607,17 @@
     "ismacs-roberts-3": [
       null,
       0,
-      7
+      6
     ],
     "fredriksstad-blad-symaskinsalg-1937": [
       null,
       0,
-      36
+      35
     ],
     "ismacs-salesgirl-1920s": [
       null,
       0,
-      7
+      6
     ],
     "arbeidets-rett-bojer-1939": [
       null,
@@ -7632,42 +7632,42 @@
     "gieseler-pfaff": [
       null,
       0,
-      8
+      7
     ],
     "lemo-industri-1914": [
       null,
       0,
-      8
+      7
     ],
     "lemo-inflasjon-1923": [
       null,
       0,
-      8
+      7
     ],
     "bundestag-heimstaetten-2020": [
       null,
       0,
-      8
+      7
     ],
     "mieterverein-bad-2016": [
       null,
       0,
-      8
+      7
     ],
     "stadt-kl-lina-pfaff-2020": [
       null,
       0,
-      8
+      7
     ],
     "podolsk-streik-1913": [
       null,
       0,
-      8
+      7
     ],
     "carc-borletti-intervju": [
       null,
       0,
-      8
+      7
     ],
     "pye-working-objects-2016": [
       null,
@@ -7712,12 +7712,12 @@
     "bandc-clan-macmaster-1923": [
       null,
       0,
-      8
+      7
     ],
     "culturevannin-cregneash-singer": [
       null,
       0,
-      9
+      8
     ],
     "san-francisco-relief-survey-1913": [
       null,
@@ -7727,22 +7727,22 @@
     "rotterdam-smeltet-symaskin": [
       null,
       0,
-      8
+      7
     ],
     "museum-rotterdam-pfaff-1940": [
       null,
       0,
-      9
+      8
     ],
     "eie-singer-odessa-1938": [
       null,
       0,
-      8
+      7
     ],
     "ushmm-singer-15-pepeni": [
       null,
       0,
-      8
+      7
     ],
     "nb-sorfold-1940": [
       null,
@@ -7772,62 +7772,62 @@
     "anadolu-rafah-sykkelpedaler-2023": [
       null,
       0,
-      8
+      7
     ],
     "reuters-rafah-2024": [
       null,
       0,
-      9
+      8
     ],
     "reuters-gaza-2024": [
       null,
       0,
-      9
+      8
     ],
     "suspilne-kramatorsk-2024": [
       null,
       0,
-      8
+      7
     ],
     "hias-kenmore-92-2023": [
       null,
       0,
-      8
+      7
     ],
     "iranwire-2026": [
       null,
       0,
-      8
+      7
     ],
     "afp-khan-yunis-2026": [
       null,
       0,
-      9
+      8
     ],
     "nawa-khan-yunis-2026": [
       null,
       0,
-      9
+      8
     ],
     "antika-syfabriken-sommarstuga-2022": [
       null,
       0,
-      9
+      8
     ],
     "wikipedia-rupi-kurs": [
       null,
       0,
-      9
+      8
     ],
     "stolperstein-georg-steiner": [
       null,
       0,
-      8
+      7
     ],
     "stolperstein-philipp-mees": [
       null,
       0,
-      9
+      8
     ],
     "wikipedia-philipp-mees": [
       100,
@@ -7837,7 +7837,7 @@
     "vvn-kl-philipp-mees": [
       null,
       0,
-      9
+      8
     ],
     "wikipedia-jane-rae": [
       100,
@@ -7847,17 +7847,17 @@
     "wdc-jane-rae": [
       null,
       0,
-      8
+      7
     ],
     "clydebankpost-jane-rae-2013": [
       null,
       0,
-      9
+      8
     ],
     "bell-pioneering-days-1941": [
       null,
       0,
-      8
+      7
     ],
     "wikipedia-arthur-macmanus": [
       100,
@@ -7867,7 +7867,7 @@
     "spartacus-mcmanus": [
       null,
       0,
-      9
+      8
     ],
     "mcilroy-campbell-core-2021": [
       null,
@@ -7877,27 +7877,27 @@
     "ndb-pfaff-georg": [
       null,
       0,
-      9
+      8
     ],
     "wikipedia-helen-blanchard": [
       null,
       0,
-      8
+      7
     ],
     "nihf-helen-blanchard": [
       null,
       0,
-      9
+      8
     ],
     "khan-maine-inventors-2022": [
       null,
       0,
-      9
+      8
     ],
     "woman-century-blanchard-1893": [
       null,
       0,
-      9
+      8
     ],
     "patent-us141987": [
       100,
@@ -7907,7 +7907,7 @@
     "wikipedia-elias-howe": [
       null,
       0,
-      9
+      8
     ],
     "sun-1887-symaskinagenter": [
       100,
@@ -7937,7 +7937,7 @@
     "rosenberg-machine-tool-1963": [
       null,
       0,
-      15
+      14
     ],
     "singer-45k21-1915": [
       100,
@@ -7962,12 +7962,12 @@
     "fitch-interchangeable-1883": [
       0,
       0,
-      28
+      27
     ],
     "bariquand-1880": [
       0,
       0,
-      38
+      37
     ],
     "musee-retrospectif-1900": [
       null,
@@ -7977,7 +7977,7 @@
     "garcin-adam-patent-1869": [
       0,
       0,
-      28
+      27
     ],
     "pmc-sewing-machines-1867": [
       100,
@@ -8002,7 +8002,7 @@
     "perrot-travail-domicile-1978": [
       0,
       0,
-      28
+      27
     ],
     "eclecticlight-slave-to-the-sewing-machine": [
       100,
@@ -8407,17 +8407,17 @@
     "hata-misin-saiho-1909": [
       0,
       0,
-      31
+      30
     ],
     "hata-misin-shishu-1912": [
       0,
       0,
-      31
+      30
     ],
     "yamamoto-hinagata-1997": [
       null,
       0,
-      9
+      8
     ],
     "ikeda-yokogawa-katagami-2013": [
       null,
@@ -8437,7 +8437,7 @@
     "olberg-elend-1896": [
       0,
       0,
-      31
+      30
     ],
     "champion-shuttle-1871": [
       100,
@@ -8467,22 +8467,22 @@
     "mcintosh-sweated-1993": [
       0,
       0,
-      14
+      13
     ],
     "novaes-costureira-2016": [
       0,
       0,
-      14
+      13
     ],
     "gamber-female-economy-1997": [
       0,
       0,
-      37
+      36
     ],
     "shackil-singer-elektronisk-1981": [
       0,
       0,
-      37
+      36
     ],
     "jensen-laeremidler-2009": [
       null,
@@ -8507,52 +8507,52 @@
     "bok-buckman-2016": [
       0,
       0,
-      37
+      36
     ],
     "bok-irmscher-2025": [
       0,
       0,
-      37
+      36
     ],
     "bok-kaiser-featherweight-2007": [
       0,
       0,
-      37
+      36
     ],
     "bok-kaiser-sewhandy-2008": [
       0,
       0,
-      37
+      36
     ],
     "bok-lincecum-2017": [
       0,
       0,
-      37
+      36
     ],
     "bok-seiffert-hansen-2009": [
       0,
       0,
-      37
+      36
     ],
     "bok-hounshell-1984": [
       0,
       0,
-      37
+      36
     ],
     "bok-arnold-2013": [
       0,
       0,
-      37
+      36
     ],
     "bok-daul-1864": [
       0,
       0,
-      33
+      32
     ],
     "bok-quel-est-linventeur-1867": [
       0,
       0,
-      33
+      32
     ],
     "bernina-manual-807-810-817": [
       100,
@@ -8572,22 +8572,22 @@
     "srf-bernina-veggmaleri-zug": [
       null,
       0,
-      9
+      8
     ],
     "bernina-blogg-veggmaleri-zug": [
       null,
       0,
-      9
+      8
     ],
     "sewalot-bernina": [
       null,
       0,
-      39
+      38
     ],
     "ashley-bernina-740": [
       null,
       0,
-      9
+      8
     ],
     "bernina-manual-117": [
       100,
@@ -8612,7 +8612,7 @@
     "bernina-manual-640-642": [
       null,
       0,
-      40
+      39
     ],
     "bernina-manual-600-610-700": [
       100,
@@ -8622,17 +8622,17 @@
     "fundinguniverse-bernina": [
       null,
       0,
-      39
+      38
     ],
     "bernina-blogg-530-2015": [
       null,
       0,
-      9
+      8
     ],
     "bernina-blogg-530-2-2018": [
       null,
       0,
-      9
+      8
     ],
     "bernina-flickr-vintage": [
       null,
@@ -8642,27 +8642,27 @@
     "eyemaozi-bernina-121": [
       null,
       0,
-      9
+      8
     ],
     "tailororfailure-bernina-640": [
       null,
       0,
-      9
+      8
     ],
     "artifiche-bernina-1945": [
       null,
       0,
-      9
+      8
     ],
     "artifiche-bernina-1950": [
       null,
       0,
-      9
+      8
     ],
     "eyemaozi-bernina": [
       null,
       0,
-      9
+      8
     ],
     "bernina-manualliste": [
       null,
@@ -8687,142 +8687,142 @@
     "boggess-modelt-lakk": [
       null,
       0,
-      9
+      8
     ],
     "epa-ap42-surface-coating": [
       null,
       0,
-      9
+      8
     ],
     "epa-ozone-basics": [
       null,
       0,
-      9
+      8
     ],
     "tuwien-bitumen-lys-2021": [
       null,
       0,
-      9
+      8
     ],
     "mullins-asphaltene-2012": [
       null,
       0,
-      9
+      8
     ],
     "depolo-drying-oil-2024": [
       null,
       0,
-      9
+      8
     ],
     "ohanlon-gloss-2021": [
       null,
       0,
-      9
+      8
     ],
     "featherweight-wrinkle": [
       null,
       0,
-      9
+      8
     ],
     "exfibar-alfa-2020": [
       null,
       0,
-      9
+      8
     ],
     "beistegi-eibar-2003": [
       null,
       0,
-      9
+      8
     ],
     "berriochoa-echevarria-2019": [
       null,
       0,
-      9
+      8
     ],
     "egoibarra-echevarria": [
       null,
       0,
-      9
+      8
     ],
     "storiedimenticate-necchi": [
       null,
       0,
-      9
+      8
     ],
     "karl-2023-symaskinverk": [
       null,
       0,
-      9
+      8
     ],
     "tagesspiegel-veritas-2015": [
       null,
       0,
-      9
+      8
     ],
     "volksstimme-wittenberge-2018": [
       null,
       0,
-      9
+      8
     ],
     "podolsk-ru-tsjajka": [
       null,
       0,
-      9
+      8
     ],
     "museum-veritas-8014-2": [
       null,
       0,
-      9
+      8
     ],
     "museum-veritas-8014-4440e": [
       null,
       0,
-      9
+      8
     ],
     "museum-veritas-1910": [
       null,
       0,
-      9
+      8
     ],
     "dhm-veritas-automatic": [
       null,
       0,
-      9
+      8
     ],
     "museum-veritas-brosjyre-1964": [
       null,
       0,
-      9
+      8
     ],
     "ddr-aarbok-1987-inntekt": [
       null,
       0,
-      9
+      8
     ],
     "hobbyschneiderin-ddr-2014": [
       null,
       0,
-      9
+      8
     ],
     "nadelei-wittenberge-2020": [
       null,
       0,
-      9
+      8
     ],
     "rubin-stitziel-2006": [
       null,
       0,
-      9
+      8
     ],
     "hahn-schmalfilm-2022": [
       null,
       0,
-      9
+      8
     ],
     "wittenberge-inwit-2025": [
       null,
       0,
-      9
+      8
     ],
     "marbach-repair-cafe-2024": [
       null,
@@ -9032,47 +9032,47 @@
     "chayka-om-navnet": [
       null,
       0,
-      9
+      8
     ],
     "janome-au-slangeoye": [
       null,
       0,
-      9
+      8
     ],
     "masinskikutak-necchi-bu": [
       null,
       0,
-      39
+      38
     ],
     "puntoantico-necchi-bu": [
       null,
       0,
-      9
+      8
     ],
     "bagat-jadranka-navnet": [
       null,
       0,
-      9
+      8
     ],
     "ifixit-bernina-730-kamaksel": [
       null,
       0,
-      9
+      8
     ],
     "hobbyschneiderin-bernina-707": [
       null,
       0,
-      9
+      8
     ],
     "etsy-bernina-708-709-718-719": [
       null,
       0,
-      9
+      8
     ],
     "bernina-manual-707-717": [
       0,
       0,
-      28
+      27
     ],
     "manualslib-bernina-707-717": [
       null,
@@ -9082,17 +9082,17 @@
     "tailororfailure-bernina-830": [
       null,
       0,
-      9
+      8
     ],
     "sewingmachineman-to-830": [
       null,
       0,
-      9
+      8
     ],
     "bernina-manual-808-809-818-819": [
       100,
-      0,
-      5
+      1,
+      0
     ],
     "bernina-manual-840-841-842": [
       100,
@@ -9115,8 +9115,8 @@
       3
     ],
     "bernina-manual-801-802-811-812": [
-      null,
-      0,
+      100,
+      1,
       40
     ],
     "bernina-manual-801-802-803-sport": [
@@ -9137,32 +9137,32 @@
     "ashley-bernina-830": [
       null,
       0,
-      9
+      8
     ],
     "weallsew-bernina-930": [
       null,
       0,
-      9
+      8
     ],
     "tightacres-bernina-900": [
       null,
       0,
-      9
+      8
     ],
     "fabricsstore-bernina-910": [
       null,
       0,
-      9
+      8
     ],
     "bernina-manual-830": [
       0,
       0,
-      28
+      27
     ],
     "alt-steckborn-bernina": [
       null,
       0,
-      9
+      8
     ],
     "husqvarna-modell-n1": [
       null,
@@ -9252,7 +9252,7 @@
     "husqvarna-modell-n18": [
       null,
       0,
-      9
+      8
     ],
     "husqvarna-modell-n19": [
       100,
@@ -9297,12 +9297,12 @@
     "karvinen-fix-this-2025": [
       null,
       0,
-      39
+      38
     ],
     "vandermeer-avoiding-waste-2024": [
       null,
       0,
-      9
+      8
     ],
     "groeger-markt-schwaben-2019": [
       null,
@@ -9357,7 +9357,7 @@
     "luukkonen-visiting-repair-cafes-2024": [
       null,
       0,
-      9
+      8
     ],
     "hjorth-nielsen-can-you-fix-it-2023": [
       null,
@@ -9407,57 +9407,57 @@
     "elna-supermatic-manual-fr": [
       null,
       0,
-      9
+      8
     ],
     "elna-supermatic-manual-de": [
       0,
       0,
-      28
+      27
     ],
     "elna-supermatic-transforma-service-1954": [
       null,
       0,
-      39
+      38
     ],
     "elna-supermatic-transforma-service-forelopig": [
       null,
       0,
-      39
+      38
     ],
     "elna-supermatic-transforma-deler-1952": [
       null,
       0,
-      39
+      38
     ],
     "elna-service-1960": [
       null,
       0,
-      39
+      38
     ],
     "elna-deler-1968": [
       null,
       0,
-      9
+      8
     ],
     "elna-zigzag-manual-de": [
       null,
       0,
-      9
+      8
     ],
     "elna-zigzag-manual-nl": [
       0,
       0,
-      28
+      27
     ],
     "elna-zigzag-manual-fr": [
       0,
       0,
-      28
+      27
     ],
     "elna-automatic-manual-nl": [
       0,
       0,
-      28
+      27
     ],
     "elna-sp-st-su-manual-1973": [
       null,
@@ -9472,7 +9472,7 @@
     "elna-star-manual-sv": [
       null,
       0,
-      9
+      8
     ],
     "elna-star-service-1977": [
       null,
@@ -9487,17 +9487,17 @@
     "elna-lotus-zz-manual-en": [
       null,
       0,
-      9
+      8
     ],
     "elna-lotus-sewing-manual-en": [
       null,
       0,
-      9
+      8
     ],
     "elna-lotus-service": [
       null,
       0,
-      9
+      8
     ],
     "elna-air-electronic-su-manual": [
       null,
@@ -9507,7 +9507,7 @@
     "elna-tsp-air-electronic-manual": [
       null,
       0,
-      9
+      8
     ],
     "elna-stella-tsp-manual": [
       null,
@@ -9592,7 +9592,7 @@
     "varyvonchyk-maskinbroderi-2018": [
       null,
       0,
-      9
+      8
     ],
     "hasan-zinger-kasakhstan-2020": [
       null,
@@ -9637,22 +9637,22 @@
     "chen-taiwan-kvinner-2014": [
       null,
       0,
-      9
+      8
     ],
     "chiang-tainan-2023": [
       null,
       0,
-      9
+      8
     ],
     "catechisme-machine-a-coudre-2019": [
       null,
       0,
-      9
+      8
     ],
     "septiani-menjahit-2025": [
       null,
       0,
-      9
+      8
     ],
     "safitri-fatmawati-2025": [
       null,
@@ -9662,22 +9662,22 @@
     "ciuca-catalog-mna": [
       0,
       0,
-      28
+      27
     ],
     "oki-taiwan-yosai-2015": [
       0,
       0,
-      28
+      27
     ],
     "escuder-terme-2008": [
       0,
       0,
-      28
+      27
     ],
     "modista-barcelona-tdx": [
       0,
       0,
-      28
+      27
     ],
     "vtm-naaimasjien-2024": [
       null,
@@ -9947,7 +9947,7 @@
     "sytil-wilson-made-to-measure": [
       null,
       0,
-      9
+      8
     ],
     "sytil-massband-leipzig": [
       null,
@@ -10037,7 +10037,7 @@
     "sytil-fafnir": [
       null,
       0,
-      7
+      6
     ],
     "sytil-ww9-naal": [
       null,
@@ -10072,7 +10072,7 @@
     "sytil-emery-monster": [
       0,
       0,
-      38
+      37
     ],
     "sytil-weant-1917": [
       null,
@@ -10157,7 +10157,7 @@
     "sytil-coats-arkiv": [
       0,
       0,
-      38
+      37
     ],
     "sytil-mundlos-spoler": [
       null,
@@ -10222,7 +10222,7 @@
     "sytil-beaudry-findings": [
       0,
       0,
-      28
+      27
     ],
     "krohg-sypigen-1880": [
       null,
@@ -10292,7 +10292,7 @@
     "strauven-sewing-machines-looms": [
       null,
       0,
-      9
+      8
     ],
     "kaganovsky-editing-womens-work": [
       null,
@@ -10307,7 +10307,7 @@
     "parker-nicolson-reel-time": [
       null,
       0,
-      9
+      8
     ],
     "fashion-in-film-reel-time": [
       null,
@@ -10407,7 +10407,7 @@
     "piriz-materialidad-maquina-coser": [
       null,
       0,
-      9
+      8
     ],
     "rosenfeld-songs-of-labor": [
       null,

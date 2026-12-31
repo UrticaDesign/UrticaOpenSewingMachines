@@ -52,7 +52,7 @@ Symaskin fra Bernina med friarm.
 
 Hva solgte fabrikken i tillegg til symaskinen?
 
-Midt i manualen til Bernina 808 ligger det reklame for noe helt annet enn symaskiner. Bernina ga også ut syhefter, og til sammen viser fem av dem 300 fargelagte modeller for store og små, til hverdag, sport, sommer og vinter. Snittmønstre kunne kjøpes til hver av dem. (1120)
+I manualen til Bernina 808 ligger det reklame for noe helt annet enn symaskiner. Bernina ga også ut syhefter, og til sammen viser fem av dem 300 fargelagte modeller for store og små, til hverdag, sport, sommer og vinter. Snittmønstre kunne kjøpes til hver av dem. (1120)
 
 Heftene handlet om mer enn klær. Ett viser monogrammer i alle størrelser, og ett lærer bort broderi på frihånd. Fabrikken i Steckborn i Sveits solgte altså ikke bare en symaskin, men også noe å bruke den til. (1120)
 
