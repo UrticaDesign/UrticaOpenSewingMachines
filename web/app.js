@@ -3375,7 +3375,7 @@
   // Trinnene står i ui.json, delt med |. Stedene i menyene er kontrollert 31. desember 2026 og kan ha andre navn i andre utgaver.
   function appdeler() { return ["ios", "android", "mac", "win", "firefox", "fil", "pv", "fjern"].map(function (k) { return { id: k, t: "app_" + k + "_t", i: "app_" + k + "_i", l: D.ui["app_" + k + "_l"] ? "app_" + k + "_l" : "" }; }); }
   function appside() {
-    return side(h("h1", {}, t("app")), h("p", {}, t("app_1")), h("p", {}, t("app_2")),
+    return side(h("h1", {}, t("app")), h("img", { class: "appikon", src: D.ikon, alt: t("app_ikon"), width: 96, height: 96 }), h("p", {}, t("app_1")), h("p", {}, t("app_2")),
       h("div", { class: "rad" }, UTKAST && !INNEBYGD ? null : h("a", { class: "knapp hoved", href: NETTUTGAVE, target: "_blank", rel: "noopener noreferrer", "data-link-type": "external" }, t("app_apne") + " ↗")),
       REDAKTOR ? h("p", { class: "nivaa" }, t("app_privat")) : null,
       appdeler().map(function (d) {

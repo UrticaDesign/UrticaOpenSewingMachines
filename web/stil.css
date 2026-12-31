@@ -276,3 +276,4 @@ mark{background:#ffe58a;color:inherit;border-radius:2px}.funnet{background:#fff3
 /* lenker på ord, steder og årstall: rolige i teksten, tydelige når de brukes */
 a.ilenke{color:inherit;text-decoration:underline dotted;text-decoration-color:#15538d;text-decoration-thickness:1.5px;text-underline-offset:3px}a.ilenke:hover,a.ilenke:focus-visible{color:#15538d;text-decoration-style:solid}
 .tidslinje li.valgtaar{background:#fff3c4}.tidslinje li{scroll-margin-top:calc(var(--ml,56px) + 12px)}
+.appikon{display:block;margin:0 0 16px}

@@ -1169,6 +1169,11 @@ def html(d, utgave, csp=True):
     logo = ROT / "data/bilder/privat/urtica-design-logo.png"
     if utgave == "redaktor" and logo.exists():
         d["logo"] = "data:image/png;base64," + base64.b64encode(logo.read_bytes()).decode()
+    ikon = {n: f"data:{t};base64," + base64.b64encode((ROT / "web/ikon" / n).read_bytes()).decode() for n, t in (("ikon.svg", "image/svg+xml"), ("ikon-192.png", "image/png"), ("apple-touch-icon.png", "image/png"))}
+    d["ikon"] = ikon["ikon.svg"]
+    # Nettutgaven har ikonet for hjemskjermen som egen fil ved siden av siden, for ikke alle nettlesere tar det fra selve siden.
+    hjem = "apple-touch-icon.png" if utgave == "utkast" else ikon["apple-touch-icon.png"]
+    lenker = f'<link rel="icon" type="image/png" sizes="192x192" href="{ikon["ikon-192.png"]}">\n<link rel="icon" type="image/svg+xml" sizes="any" href="{ikon["ikon.svg"]}">\n<link rel="apple-touch-icon" href="{hjem}">'
     mal, css, js = (ROT / "web/mal.html").read_text("utf-8"), (ROT / "web/stil.css").read_text("utf-8"), (ROT / "web/app.js").read_text("utf-8")
     ui = les("web/ui.json")
     if utgave == "redaktor":  # bare redaktøren får blyanten
@@ -1193,10 +1198,11 @@ def html(d, utgave, csp=True):
     # «<» kodes, så tekst i dataene aldri kan avslutte script-elementet.
     data = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
     sha = lambda s: "'sha256-" + base64.b64encode(hashlib.sha256(s.encode("utf-8")).digest()).decode() + "'"
-    regel = f"default-src 'none'; script-src {sha(js)}; style-src {sha(css)}; img-src data:; base-uri 'none'; form-action 'none'"
+    egen = " 'self'" if utgave == "utkast" else ""
+    regel = f"default-src 'none'; script-src {sha(js)}; style-src {sha(css)}; img-src data:{egen}; base-uri 'none'; form-action 'none'"
     meta = f'<meta http-equiv="Content-Security-Policy" content="{regel}">' if csp else ""
-    ut = {"CSP": meta, "CSS": css, "JS": js, "DATA": data}
-    return re.sub(r"\{\{(CSP|CSS|JS|DATA)\}\}", lambda m: ut[m.group(1)], mal)
+    ut = {"IKON": lenker, "CSP": meta, "CSS": css, "JS": js, "DATA": data}
+    return re.sub(r"\{\{(IKON|CSP|CSS|JS|DATA)\}\}", lambda m: ut[m.group(1)], mal)
 
 
 def kontroller_omregning(o, kilder):
