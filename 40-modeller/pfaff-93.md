@@ -63,7 +63,7 @@ Friarmsmaskin med nyttesting og strekksting.
 
 ## Historien
 
-Pfaff 93 er knyttet til fabrikken i Karlsruhe-Durlach, der Gritzner-Kayser holdt til. (130, 122)
+Pfaff 93 er knyttet til fabrikken i Karlsruhe-Durlach i Tyskland, der Gritzner-Kayser holdt til. (130, 122)
 
 
 ## Dette er spesielt

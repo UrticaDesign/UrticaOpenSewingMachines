@@ -60,7 +60,7 @@ Zigzagmaskin fra Janome, solgt med det amerikanske navnet New Home.
 
 ## Historien
 
-New Home var et gammelt amerikansk symaskinfirma. Janome i Tokyo kjøpte det i 1960, og Janome 532 er en av de første symaskinene som ble solgt med New Home-navnet etterpå. (547, 171)
+New Home var et gammelt amerikansk symaskinfirma. Janome i Tokyo i Japan kjøpte det i 1960, og Janome 532 er en av de første symaskinene som ble solgt med New Home-navnet etterpå. (547, 171)
 
 
 ## Dette er spesielt

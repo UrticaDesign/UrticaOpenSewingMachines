@@ -73,9 +73,9 @@ Sovjetisk zigzagmaskin i skap på hjul, også skrevet Chayka og Чайка («m�
 
 ## Historien
 
-Fabrikken i Podolsk ble bygd opp av firmaet Singer rundt 1900. Senere tok staten over, og fra slutten av 1945 ble det laget symaskiner der igjen. (438)
+Fabrikken i Podolsk i Russland ble bygd opp av firmaet Singer rundt 1900. Senere tok staten over, og fra slutten av 1945 ble det laget symaskiner der igjen. (438)
 
-Etter andre verdenskrig fikk fabrikken utstyr fra Singers tidligere fabrikk i Wittenberge. (439)
+Etter andre verdenskrig fikk fabrikken utstyr fra Singers tidligere fabrikk i Wittenberge i Tyskland. (439)
 
 
 ## Dette er spesielt

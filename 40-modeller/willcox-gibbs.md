@@ -71,7 +71,7 @@ Liten symaskin med håndsveiv som syr med bare én tråd.
 
 ## Historien
 
-James E. A. Gibbs patenterte mekanismen og startet firmaet sammen med James Willcox i 1857. Selve symaskinene ble laget på verkstedet til Brown & Sharpe i Providence, helt til 1948. (530)
+James E. A. Gibbs patenterte mekanismen og startet firmaet sammen med James Willcox i 1857. Selve symaskinene ble laget på verkstedet til Brown & Sharpe i Providence i USA, helt til 1948. (530)
 
 
 ## Dette er spesielt

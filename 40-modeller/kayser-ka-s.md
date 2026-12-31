@@ -63,7 +63,7 @@ Automatisk mønstersøm med doble skiver.
 
 ## Historien
 
-Firmaet Kayser ble slått sammen med firmaet Gritzner. Kayser KA-S ble produsert på fabrikken til Gritzner-Kayser i Karlsruhe-Durlach. (135, 431)
+Firmaet Kayser ble slått sammen med firmaet Gritzner. Kayser KA-S ble produsert på fabrikken til Gritzner-Kayser i Karlsruhe-Durlach i Tyskland. (135, 431)
 
 
 ## Dette er spesielt

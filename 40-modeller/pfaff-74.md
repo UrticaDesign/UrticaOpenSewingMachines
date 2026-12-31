@@ -50,7 +50,7 @@ Zigzagmaskin der mønstrene lages med løse skiver.
 
 ## Historien
 
-Pfaff 74 ble laget på Pfaffs fabrikk i Karlsruhe-Durlach. (165)
+Pfaff 74 ble laget på Pfaffs fabrikk i Karlsruhe-Durlach i Tyskland. (165)
 
 
 ## Dette er spesielt

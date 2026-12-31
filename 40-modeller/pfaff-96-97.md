@@ -73,7 +73,7 @@ Samme symaskin med flat plate eller friarm.
 
 ## Historien
 
-Pfaff 96 og Pfaff 97 ble laget i Karlsruhe-Durlach. Den ene har flat plate, den andre friarm. (167, 168)
+Pfaff 96 og Pfaff 97 ble laget i Karlsruhe-Durlach i Tyskland. Den ene har flat plate, den andre friarm. (167, 168)
 
 
 ## Dette er spesielt

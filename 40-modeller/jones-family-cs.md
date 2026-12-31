@@ -72,7 +72,7 @@ Engelsk symaskin med svingskyttel, ofte med håndsveiv.
 
 ## Historien
 
-Family CS var den første symaskinen med svingskyttel fra firmaet Jones. Den kom i 1893 og ble laget på fabrikken i Guide Bridge ved Manchester. (526, 451)
+Family CS var den første symaskinen med svingskyttel fra firmaet Jones. Den kom i 1893 og ble laget på fabrikken i Guide Bridge ved Manchester i England. (526, 451)
 
 
 ## Dette er spesielt

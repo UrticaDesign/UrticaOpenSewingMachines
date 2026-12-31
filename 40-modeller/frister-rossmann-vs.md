@@ -61,7 +61,7 @@ Tysk symaskin med svingskyttel og blomsterdekor.
 
 ## Historien
 
-Symaskinene ble laget på firmaets fabrikk i Berlin fra 1900 til 1925. Deretter overtok firmaet Gritzner. (528, 529)
+Symaskinene ble laget på firmaets fabrikk i Berlin i Tyskland fra 1900 til 1925. Deretter overtok firmaet Gritzner. (528, 529)
 
 
 ## Dette er spesielt

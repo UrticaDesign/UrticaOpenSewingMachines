@@ -51,7 +51,7 @@ Tung zigzagmaskin fra etterkrigstiden.
 
 ## Historien
 
-Meister 101 ble laget i Schweinfurt fra 1947 til omtrent 1959. Mekanikken bygger på en eldre symaskin fra Vesta. (476)
+Meister 101 ble laget i Schweinfurt i Tyskland fra 1947 til omtrent 1959. Mekanikken bygger på en eldre symaskin fra Vesta. (476)
 
 
 ## Dette er spesielt

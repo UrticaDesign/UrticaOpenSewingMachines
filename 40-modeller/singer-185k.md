@@ -60,7 +60,7 @@ Avrundet utgave av Singer 99K i lysebrunt og brunt.
 
 ## Historien
 
-Singer 185K ble laget i Kilbowie fra 1958 til 1963. Under det nye skallet sitter den samme mekanikken som i Singer 99K. (464)
+Singer 185K ble laget i Kilbowie i Skottland fra 1958 til 1963. Under det nye skallet sitter den samme mekanikken som i Singer 99K. (464)
 
 
 ## Dette er spesielt

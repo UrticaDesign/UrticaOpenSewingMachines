@@ -72,7 +72,7 @@ Zigzagmaskin med skrå nål og mange innebygde mønstre.
 
 ## Historien
 
-Singer 401A ble laget på fabrikken i Anderson fra 1957 til 1961. Navnet Slant-O-Matic viser til den skrå nålen. (470, 469)
+Singer 401A ble laget på fabrikken i Anderson i USA fra 1957 til 1961. Navnet Slant-O-Matic viser til den skrå nålen. (470, 469)
 
 
 ## Dette er spesielt

@@ -75,7 +75,7 @@ Skomakermaskin med trykkfot som kan dreies.
 
 Adler 30 kom omkring 1905. (435)
 
-Den ble produsert på fabrikken til firmaet Kochs Adler i Bielefeld, for skomakere og lærarbeid. (436)
+Den ble produsert på fabrikken til firmaet Kochs Adler i Bielefeld i Tyskland, for skomakere og lærarbeid. (436)
 
 
 ## Dette er spesielt

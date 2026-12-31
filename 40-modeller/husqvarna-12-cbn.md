@@ -109,7 +109,7 @@ Hva var den første elektriske symaskinen fra Husqvarna?
 
 Det vanlige svaret er Husqvarna 12 CB-N, som kom i 1934. Men den kunne også kjøpes uten motor. Den som ville, kunne fortsatt sy med føttene. (511, 503, 520)
 
-Tekniska museet i Stockholm har to symaskiner som viser hvor forskjellig den kunne stå i et hjem. Den ene er svart, fra 1939–1941, og står i et skap av lyst tre. Skapet er laget for både tråkke og strøm. Museet viser til en bruksanvisning for Husqvarna CB-N, så den er trolig av denne modellen. Den andre er grønn, fra 1940–1948, og er merket klasse 12. Den har motoren på utsiden og ligger i en hvit koffert av papp. Den ble brukt i Luleå, langt nord i Sverige. (4449, 4448)
+Tekniska museet i Stockholm i Sverige har to symaskiner som viser hvor forskjellig den kunne stå i et hjem. Den ene er svart, fra 1939–1941, og står i et skap av lyst tre. Skapet er laget for både tråkke og strøm. Museet viser til en bruksanvisning for Husqvarna CB-N, så den er trolig av denne modellen. Den andre er grønn, fra 1940–1948, og er merket klasse 12. Den har motoren på utsiden og ligger i en hvit koffert av papp. Den ble brukt i Luleå, langt nord i Sverige. (4449, 4448)
 
 Hvorfor laget fabrikken begge deler? Kanskje fordi strømmen ikke hadde nådd alle. I 1938 hadde omtrent 65 prosent av hjemmene på landsbygda i Sverige fått strøm. Omtrent ett av tre hjem der måtte altså klare seg uten. For dem var en symaskin med tråkke ikke gammeldags. Det var den de kunne bruke. Og kom strømmen senere, kunne en motor settes på. Slik gikk det trolig med en Husqvarna 12 CB-N som en svensk blogger kjøpte for én krone. Hjulet med eiker tyder på at den først ble tråkket, og motoren er av et annet merke, Sytrix. (3597, 520)
 

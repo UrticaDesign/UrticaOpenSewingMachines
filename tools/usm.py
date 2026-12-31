@@ -35,7 +35,7 @@ FELT = {
 GRUPPE = {"user_manual": 1, "service_manual": 2, "parts_list": 2, "patent": 3, "catalog": 3, "museum": 4, "database": 4, "laerebok": 4,
           "nettside": 5, "blogg": 5, "forum_post": 5, "video": 5, "offentlig_veiledning": 6, "forskning": 7, "bok": 8}
 # Sider som består av deler med avsnitt. Et avsnitt vises når alle kildene er godkjent.
-TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "handsom", "casas", "barthelemy-thimonnier", "ramon-casas", "lina-pfaff", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom", "agenten")
+TEMASIDER = ("alder", "reparere", "avbetaling", "arbeidstid", "nyemaskiner", "verksteder", "rettssaker", "sammenlign", "singersystemet", "organisering", "nettverk", "personnettverk", "patentkrigen", "ligner", "slekt", "utvikling", "zigzag", "handsom", "casas", "barthelemy-thimonnier", "elias-howe", "isaac-singer", "helen-blanchard", "ramon-casas", "georg-pfaff", "lina-pfaff", "jane-rae", "arthur-macmanus", "philipp-mees", "tavaro", "bernina", "husqvarna", "pfaffbyen", "gritznerbyen", "reklame", "design", "minner", "skolen", "krig", "mellomkrig", "monstre", "verden", "andrebehov", "tryggbruk", "syom", "agenten", "bevare", "stjalet", "reddet", "salgogreklame", "innkreverne")
 
 
 class Feil(Exception):
@@ -273,7 +273,7 @@ def merke_id(merke):
 
 
 # Adresser til artikler som er avtalt, men ikke ute. En lenke dit vises som vanlig tekst til siden finnes. Se artikkel-lenker/artikler.md.
-PLANLAGTE_ARTIKLER = {"georg-pfaff", "salgogreklame", "omreisende", "syerskene", "stuemobel", "singerkortene", "fortjeneste", "lovgivning", "husqvarnaskolene", "huskvarnabyen", "frihet", "verktoy", "elektrisk", "finland", "levetid", "maskin-singer-family-1858", "behovet", "opplaering", "encyclopedien", "innkreverne"}
+PLANLAGTE_ARTIKLER = {"singerstreiken", "omreisende", "syerskene", "stuemobel", "singerkortene", "fortjeneste", "lovgivning", "husqvarnaskolene", "huskvarnabyen", "frihet", "verktoy", "elektrisk", "finland", "levetid", "maskin-singer-family-1858", "behovet", "opplaering", "encyclopedien"}
 
 
 def tidslinjemaal(d):
@@ -1075,6 +1075,9 @@ def bare_godkjent(d):
     for x in s["deler"]:
         x["avsnitt"] = [y for y in x["avsnitt"] if set(y["kilder"]) <= god]
     s["deler"] = [x for x in s["deler"] if x["avsnitt"]]
+    for x in sytipsliste(s):
+        if "bilde" in x and not set(x["bilde"]["kilder"]) <= god:
+            del x["bilde"]
     s["ovelser"]["liste"] = [y for y in s["ovelser"]["liste"] if set(y["kilder"]) <= god]
     s["kursboker"]["liste"] = [y for y in s["kursboker"]["liste"] if y["kilde"] in god]
     v = d["virker"]
@@ -1128,7 +1131,8 @@ def uten_stromraad(d):
 def bildesteder(d):
     """Alt på personsidene og i artiklene som har et bilde."""
     return ([x for s in TEMASIDER if d.get(s, {}).get("person") for x in [d[s]] + [y for z in d[s]["deler"] for y in z["avsnitt"]] if "bilde" in x]
-            + [x for s in TEMASIDER for x in d.get(s, {}).get("fortelling", {}).get("avsnitt", []) if "bilde" in x])
+            + [x for s in TEMASIDER for x in d.get(s, {}).get("fortelling", {}).get("avsnitt", []) if "bilde" in x]
+            + [x for x in sytipsliste(d["sytips"]) if "bilde" in x])
 
 
 def med_bilder(d, utgave):
@@ -1161,6 +1165,10 @@ def omregning(d):
 
 def html(d, utgave, csp=True):
     d = med_bilder(d, utgave)
+    # Logoen ligger i den private bildemappen og er bare med i den private utgaven.
+    logo = ROT / "data/bilder/privat/urtica-design-logo.png"
+    if utgave == "redaktor" and logo.exists():
+        d["logo"] = "data:image/png;base64," + base64.b64encode(logo.read_bytes()).decode()
     mal, css, js = (ROT / "web/mal.html").read_text("utf-8"), (ROT / "web/stil.css").read_text("utf-8"), (ROT / "web/app.js").read_text("utf-8")
     ui = les("web/ui.json")
     if utgave == "redaktor":  # bare redaktøren får blyanten
@@ -1173,11 +1181,11 @@ def html(d, utgave, csp=True):
             d["slettet"] = les("data/slettet.json")
         d["egne"] = [{"rid": e["rid"], "spraak": e["spraak"], "ttid": e["ttid"], "kontroll": e.get("kontroll"), **({"bestilt": e["tekst"]} if e.get("bestilt") else {}), "foer": {f: x[e["spraak"]] for f, x in e.get("foer_alle", {}).items()}} for e in egne]
     else:
-        ui = {k: v for k, v in ui.items() if not re.match(r"(bl_(?!egen$)|lg_|slettet$|mine$|mineord$|gf_|forst$|til_forst$)", k)}
+        ui = {k: v for k, v in ui.items() if not re.match(r"(bl_(?!egen$)|lg_|slettet$|mine$|mineord$|gf_|kl_|app_privat$|forst$|til_forst$)", k)}
     if utgave == "utkast":
         ui.update(les("web/utkast.json")["ui"])
         ui = {k: v for k, v in ui.items() if not re.match(r"(stopp_|trygg|r_|har_motor|salg_trygg|m_trygg)", k)}
-    d = dict(d, ui=ui, ord=les("web/ord.json"), salg=les("data/salg.json"), grupper=les("data/grupper.json"), museer=les("data/museer.json"), aviser=les("data/aviser.json"), innsending=les("data/innsending.json"), omregning=omregning(d), utgave=utgave, bygd=datetime.date.today().isoformat(), versjon=(ROT / "VERSION").read_text().strip(),
+    d = dict(d, ui=ui, ord=les("web/ord.json"), salg=les("data/salg.json"), grupper=les("data/grupper.json"), begreper=les("data/begreper.json"), museer=les("data/museer.json"), aviser=les("data/aviser.json"), innsending=les("data/innsending.json"), omregning=omregning(d), utgave=utgave, bygd=datetime.date.today().isoformat(), versjon=(ROT / "VERSION").read_text().strip(),
              kontakt=les("data/publisering.json")["kontaktadresse"])
     grupper, per = stikkord(d)
     ref = apa.alle(d["kilder"], les("data/apa.json"))

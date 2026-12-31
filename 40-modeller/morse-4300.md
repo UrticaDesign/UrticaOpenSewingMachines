@@ -60,7 +60,7 @@ Tung zigzagmaskin som viser stinget på en liten skjerm.
 
 ## Historien
 
-Det amerikanske firmaet Morse solgte symaskinen, men den ble laget på Toyotas fabrikk i Nagoya. Elektriske deler, kasser og møbler ble laget i USA. (176)
+Det amerikanske firmaet Morse solgte symaskinen, men den ble laget på Toyotas fabrikk i Nagoya i Japan. Elektriske deler, kasser og møbler ble laget i USA. (176)
 
 
 ## Dette er spesielt

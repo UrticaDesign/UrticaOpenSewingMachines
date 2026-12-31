@@ -38,9 +38,9 @@ sources:
     tittel: "Łucznik KL 82/83"
     url: "https://www.mit.krakow.pl/wp-content/uploads/2023/12/086e574782fec1b41707e8cb0a82907c_maszyna-do-szycia-lucznik-kl-82-83.pdf"
     ressurstype: "museum"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "ikke_testet"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-30"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Museets symaskin er laget i Radom i 1958. Den syr rettsøm forover og bakover, omtrent 800 sting i minuttet. Den drives med fotbrett og lærreim i skap, og har feste for motor."
@@ -60,7 +60,12 @@ Polsk rettsømsmaskin fra Radom, montert i skap.
 
 ## Historien
 
-Ingeniøren Bogusław Białczak ledet gruppen som utviklet husholdningssymaskinene på fabrikken i Radom. Mellom 1954 og 1960 laget arbeiderne der 574 600 symaskiner med rettsøm. Navnet Łucznik er kjent fra 1957. (595)
+Ingeniøren Bogusław Białczak ledet gruppen som utviklet husholdningssymaskinene på fabrikken i Radom i Polen. Mellom 1954 og 1960 laget arbeiderne der 574 600 symaskiner med rettsøm. Navnet Łucznik er kjent fra 1957. (595)
+
+
+## Dette er spesielt
+
+Fotbrettet driver symaskinen med en lærreim. Den syr omtrent 800 sting i minuttet. (1460)
 
 
 ## Opplysninger

@@ -49,7 +49,7 @@ sources:
 
 ## Historien
 
-Köhler var en symaskinfabrikk i Altenburg, samme by som Vesta. Bruksanvisningen til Köhler 11-30 er oppført med året 1950. (162)
+Köhler var en symaskinfabrikk i Altenburg i Tyskland, samme by som Vesta. Bruksanvisningen til Köhler 11-30 er oppført med året 1950. (162)
 
 
 ## Dette er spesielt

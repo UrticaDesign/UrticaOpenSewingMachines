@@ -51,7 +51,7 @@ Skotsk Singer med rett skyttelbane og blomsterdekor.
 
 ## Historien
 
-Singer 48K ble laget i årene 1900–1913, og bare på Singers fabrikk Kilbowie i Clydebank. (525)
+Singer 48K ble laget i årene 1900–1913, og bare på Singers fabrikk Kilbowie i Clydebank i Skottland. (525)
 
 
 ## Dette er spesielt

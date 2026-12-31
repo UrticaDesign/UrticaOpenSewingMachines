@@ -49,7 +49,7 @@ Spansk rettsømsmaskin til hjem og lett arbeid.
 
 ## Historien
 
-Alfa 40 ble laget i Eibar i Baskerland. Den var ment både til hjemmet og til å sy klær for salg. (160)
+Alfa 40 ble laget i Eibar i Baskerland i Spania. Den var ment både til hjemmet og til å sy klær for salg. (160)
 
 
 ## Dette er spesielt

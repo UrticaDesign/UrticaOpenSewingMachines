@@ -51,7 +51,7 @@ Tung zigzagmaskin med tolv pyntesting.
 
 ## Historien
 
-Torpedo Unimatic kom mot slutten av 1950-årene, i den siste tiden Haid & Neu laget symaskiner i Karlsruhe. (474)
+Torpedo Unimatic kom mot slutten av 1950-årene, i den siste tiden Haid & Neu laget symaskiner i Karlsruhe i Tyskland. (474)
 
 
 ## Dette er spesielt

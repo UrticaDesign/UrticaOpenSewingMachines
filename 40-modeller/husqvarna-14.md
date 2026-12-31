@@ -111,7 +111,7 @@ Hvordan gikk det så fort? Den danske samleren har et svar: Husqvarna Zig-Zag bl
 
 En annen samler har en Husqvarna av denne typen og skriver at den er lik Bernina 125, bortsett fra fargen. Men samleren har bare hørt det, og har ingen Bernina 125 å sammenligne med. (3534)
 
-Tekniska museet i Stockholm forteller noe annet. Museet fikk en grønn Husqvarna Zig-Zag i juli 1952, samme år som den ble laget. Der står det at den kommer fra Husqvarnas egen fabrikk i Huskvarna. Kanskje har begge rett. De første kan ha kommet fra Sveits og de senere fra Sverige, eller delene kan ha vært laget ett sted og satt sammen et annet. Det er bare gjetning. Ingen avtale mellom firmaene er funnet. (4422)
+Tekniska museet i Stockholm i Sverige forteller noe annet. Museet fikk en grønn Husqvarna Zig-Zag i juli 1952, samme år som den ble laget. Der står det at den kommer fra Husqvarnas egen fabrikk i Huskvarna. Kanskje har begge rett. De første kan ha kommet fra Sveits og de senere fra Sverige, eller delene kan ha vært laget ett sted og satt sammen et annet. Det er bare gjetning. Ingen avtale mellom firmaene er funnet. (4422)
 
 Hvorfor skulle en fabrikk som hadde laget symaskiner siden 1872, la noen andre bygge en for seg? Også her finnes bare formodninger. I 1946 laget Husqvarna 73 000 symaskiner på ett år, nesten dobbelt så mange som før andre verdenskrig. Kanskje var det mer enn nok å gjøre med symaskinene fabrikken alt laget. Og kanskje hastet det å ha en zigzagsymaskin å selge, siden andre fabrikker hadde begynt. (511)
 

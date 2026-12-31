@@ -51,7 +51,7 @@ Tråkkemaskin med svingskyttel som også syr bakover.
 
 ## Historien
 
-Pfaff 11 ble produsert på Pfaffs fabrikk i Kaiserslautern fra omtrent 1914 til 1940. (429)
+Pfaff 11 ble produsert på Pfaffs fabrikk i Kaiserslautern i Tyskland fra omtrent 1914 til 1940. (429)
 
 
 ## Dette er spesielt
