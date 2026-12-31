@@ -526,6 +526,63 @@
     {
       "id": "gustav-winselmann",
       "navn": "Gustav Winselmann"
+    },
+    {
+      "id": "robert-frister",
+      "navn": "Robert Frister"
+    },
+    {
+      "id": "gustav-rossmann",
+      "navn": "Gustav Roßmann"
+    },
+    {
+      "id": "joseph-wertheim",
+      "navn": "Joseph Wertheim",
+      "liv": {
+        "fodt": 1834,
+        "dod": 1899,
+        "kilder": [
+          "fiddlebase-wertheim"
+        ]
+      }
+    },
+    {
+      "id": "hugo-wertheim",
+      "navn": "Hugo Wertheim",
+      "liv": {
+        "fodt": 1854,
+        "dod": 1919,
+        "kilder": [
+          "adb-wertheim"
+        ]
+      }
+    },
+    {
+      "id": "heinrich-mundlos",
+      "navn": "Heinrich Mundlos",
+      "liv": {
+        "fodt": 1836,
+        "dod": 1928,
+        "kilder": [
+          "mbl-mundlos"
+        ]
+      }
+    },
+    {
+      "id": "hermann-schulz",
+      "navn": "Hermann Schulz"
+    },
+    {
+      "id": "rudolf-arendt",
+      "navn": "Rudolf Arendt"
+    },
+    {
+      "id": "friedrich-meister",
+      "navn": "Friedrich Meister"
+    },
+    {
+      "id": "paul-rutishauser",
+      "navn": "Paul O. Rutishauser"
     }
   ],
   "deler": [
@@ -1856,6 +1913,218 @@
           },
           "kilder": [
             "wikipedia-vesta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frister",
+      "tittel": {
+        "no": "Frister & Rossmann i Berlin",
+        "da": "Frister & Rossmann i Berlin",
+        "sv": "Frister & Rossmann i Berlin",
+        "en": "Frister & Rossmann in Berlin",
+        "de": "Frister & Rossmann in Berlin"
+      },
+      "hoyde": 270,
+      "plass": {
+        "robert-frister": [
+          25,
+          36
+        ],
+        "gustav-rossmann": [
+          75,
+          36
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "frister-rossmann",
+          "par": [
+            [
+              "robert-frister",
+              "gustav-rossmann"
+            ]
+          ],
+          "aar": 1864,
+          "til": 1871,
+          "ar": "1864–1871",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Frister og Roßmann begynte sammen i Berlin i Tyskland i 1864. I 1871 ble firmaet aksjeselskap.",
+            "da": "Frister og Roßmann begyndte sammen i Berlin i Tyskland i 1864. I 1871 blev firmaet aktieselskab.",
+            "sv": "Frister och Roßmann började tillsammans i Berlin i Tyskland 1864. År 1871 blev firman aktiebolag.",
+            "en": "Frister and Roßmann began together in Berlin, Germany, in 1864. In 1871 the firm became a joint-stock company.",
+            "de": "Frister und Roßmann begannen 1864 zusammen in Berlin in Deutschland. 1871 wurde die Firma eine Aktiengesellschaft."
+          },
+          "kilder": [
+            "archivspiegel-frister"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wertheim",
+      "tittel": {
+        "no": "Wertheim i Frankfurt og Melbourne",
+        "da": "Wertheim i Frankfurt og Melbourne",
+        "sv": "Wertheim i Frankfurt och Melbourne",
+        "en": "Wertheim in Frankfurt and Melbourne",
+        "de": "Wertheim in Frankfurt und Melbourne"
+      },
+      "hoyde": 270,
+      "plass": {
+        "joseph-wertheim": [
+          25,
+          36
+        ],
+        "hugo-wertheim": [
+          75,
+          36
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "joseph-hugo-wertheim",
+          "par": [
+            [
+              "joseph-wertheim",
+              "hugo-wertheim"
+            ]
+          ],
+          "aar": 1875,
+          "til": 1899,
+          "ar": "1875–1899",
+          "type": "familie",
+          "tekst": {
+            "no": "Hugo Wertheim solgte symaskinene til slektningen Joseph i Melbourne i Australia fra 1875. I 1885 giftet han seg med Josephs datter Sophie.",
+            "da": "Hugo Wertheim solgte slægtningen Josephs symaskiner i Melbourne i Australien fra 1875. I 1885 giftede han sig med Josephs datter Sophie.",
+            "sv": "Hugo Wertheim sålde släktingen Josephs symaskiner i Melbourne i Australien från 1875. År 1885 gifte han sig med Josephs dotter Sophie.",
+            "en": "Hugo Wertheim sold the sewing machines of his relative Joseph in Melbourne, Australia, from 1875. In 1885 he married Joseph's daughter Sophie.",
+            "de": "Hugo Wertheim verkaufte ab 1875 in Melbourne in Australien die Nähmaschinen seines Verwandten Joseph. 1885 heiratete er Josephs Tochter Sophie."
+          },
+          "kilder": [
+            "adb-wertheim",
+            "fiddlebase-wertheim"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mundlos",
+      "tittel": {
+        "no": "Mundlos i Magdeburg",
+        "da": "Mundlos i Magdeburg",
+        "sv": "Mundlos i Magdeburg",
+        "en": "Mundlos in Magdeburg",
+        "de": "Mundlos in Magdeburg"
+      },
+      "hoyde": 270,
+      "plass": {
+        "heinrich-mundlos": [
+          50,
+          10
+        ],
+        "hermann-schulz": [
+          22,
+          62
+        ],
+        "rudolf-arendt": [
+          78,
+          62
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "mundlos-schulz",
+          "par": [
+            [
+              "heinrich-mundlos",
+              "hermann-schulz"
+            ]
+          ],
+          "aar": 1863,
+          "til": 1874,
+          "ar": "1863–1874",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Mundlos og Schulz startet fabrikken i Magdeburg sammen. Fra 1874 drev Mundlos den alene.",
+            "da": "Mundlos og Schulz startede fabrikken i Magdeburg sammen. Fra 1874 drev Mundlos den alene.",
+            "sv": "Mundlos och Schulz startade fabriken i Magdeburg tillsammans. Från 1874 drev Mundlos den ensam.",
+            "en": "Mundlos and Schulz started the factory in Magdeburg together. From 1874 Mundlos ran it alone.",
+            "de": "Mundlos und Schulz gründeten die Fabrik in Magdeburg gemeinsam. Ab 1874 führte Mundlos sie allein."
+          },
+          "kilder": [
+            "mbl-mundlos"
+          ]
+        },
+        {
+          "id": "mundlos-arendt",
+          "par": [
+            [
+              "heinrich-mundlos",
+              "rudolf-arendt"
+            ]
+          ],
+          "aar": 1876,
+          "til": 1876,
+          "ar": "1876",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Rudolf Arendt kom til fabrikken i 1876 og tok seg av salget til utlandet.",
+            "da": "Rudolf Arendt kom til fabrikken i 1876 og tog sig af salget til udlandet.",
+            "sv": "Rudolf Arendt kom till fabriken 1876 och skötte försäljningen till utlandet.",
+            "en": "Rudolf Arendt came to the factory in 1876 and looked after sales abroad.",
+            "de": "Rudolf Arendt kam 1876 in die Fabrik und kümmerte sich um den Verkauf ins Ausland."
+          },
+          "kilder": [
+            "mbl-mundlos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meister",
+      "tittel": {
+        "no": "Meister i Schweinfurt",
+        "da": "Meister i Schweinfurt",
+        "sv": "Meister i Schweinfurt",
+        "en": "Meister in Schweinfurt",
+        "de": "Meister in Schweinfurt"
+      },
+      "hoyde": 270,
+      "plass": {
+        "friedrich-meister": [
+          25,
+          36
+        ],
+        "paul-rutishauser": [
+          75,
+          36
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "meister-rutishauser",
+          "par": [
+            [
+              "friedrich-meister",
+              "paul-rutishauser"
+            ]
+          ],
+          "aar": 1953,
+          "til": 1956,
+          "ar": "1953–1956",
+          "type": "strid",
+          "tekst": {
+            "no": "Rutishauser ledet arbeidet med Meister R6. Han og eieren Friedrich Meister ble uenige og skilte lag i 1956.",
+            "da": "Rutishauser ledede arbejdet med Meister R6. Han og ejeren Friedrich Meister blev uenige og gik hver til sit i 1956.",
+            "sv": "Rutishauser ledde arbetet med Meister R6. Han och ägaren Friedrich Meister blev oense och skildes åt 1956.",
+            "en": "Rutishauser led the work on the Meister R6. He and the owner, Friedrich Meister, disagreed and parted in 1956.",
+            "de": "Rutishauser leitete die Arbeit an der Meister R6. Er und der Besitzer Friedrich Meister wurden sich uneinig und trennten sich 1956."
+          },
+          "kilder": [
+            "nmv-meister"
           ]
         }
       ]
