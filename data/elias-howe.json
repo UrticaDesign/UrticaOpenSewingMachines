@@ -1,0 +1,610 @@
+{
+ "tittel": {
+  "no": "Elias Howe",
+  "da": "Elias Howe",
+  "sv": "Elias Howe",
+  "en": "Elias Howe",
+  "de": "Elias Howe"
+ },
+ "ingress": {
+  "no": "Amerikansk mekaniker og oppfinner, 1819–1867",
+  "da": "Amerikansk mekaniker og opfinder, 1819–1867",
+  "sv": "Amerikansk mekaniker och uppfinnare, 1819–1867",
+  "en": "American mechanic and inventor, 1819–1867",
+  "de": "Amerikanischer Mechaniker und Erfinder, 1819–1867"
+ },
+ "person": true,
+ "bilde": {
+  "fil": "howe.png",
+  "aapen": true,
+  "alt": {
+   "no": "Maleri av Elias Howe, brystbilde i mørk jakke",
+   "da": "Maleri af Elias Howe, brystbillede i mørk jakke",
+   "sv": "Målning av Elias Howe, bröstbild i mörk rock",
+   "en": "Painting of Elias Howe, head and shoulders, in a dark jacket",
+   "de": "Gemälde von Elias Howe, Brustbild in dunkler Jacke"
+  },
+  "tekst": {
+   "no": "Elias Howe. Oljemaleri i Smithsonian Institution, gitt av barnebarnet Elias Howe Stockwell. Bildet er hentet fra Coopers bok.",
+   "da": "Elias Howe. Oliemaleri i Smithsonian Institution, skænket af barnebarnet Elias Howe Stockwell. Billedet er hentet fra Coopers bog.",
+   "sv": "Elias Howe. Oljemålning i Smithsonian Institution, skänkt av barnbarnet Elias Howe Stockwell. Bilden är hämtad från Coopers bok.",
+   "en": "Elias Howe. Oil painting in the Smithsonian Institution, given by his grandson Elias Howe Stockwell. The picture is taken from Cooper’s book.",
+   "de": "Elias Howe. Ölgemälde in der Smithsonian Institution, geschenkt vom Enkel Elias Howe Stockwell. Das Bild stammt aus Coopers Buch."
+  },
+  "kilder": [
+   "cooper-invention"
+  ]
+ },
+ "deler": [
+  {
+   "id": "fakta",
+   "tittel": {
+    "no": "Kort om",
+    "da": "Kort om",
+    "sv": "Kort om",
+    "en": "At a glance",
+    "de": "Kurz gefasst"
+   },
+   "avsnitt": [
+    {
+     "id": "fodt",
+     "tittel": {
+      "no": "Født",
+      "da": "Født",
+      "sv": "Född",
+      "en": "Born",
+      "de": "Geboren"
+     },
+     "tekst": {
+      "no": "9. juli 1819 i Spencer, Massachusetts, USA",
+      "da": "9. juli 1819 i Spencer, Massachusetts, USA",
+      "sv": "9 juli 1819 i Spencer, Massachusetts, USA",
+      "en": "9 July 1819 in Spencer, Massachusetts, USA",
+      "de": "9. Juli 1819 in Spencer, Massachusetts, USA"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "dod",
+     "tittel": {
+      "no": "Død",
+      "da": "Død",
+      "sv": "Död",
+      "en": "Died",
+      "de": "Gestorben"
+     },
+     "tekst": {
+      "no": "3. oktober 1867 i Brooklyn, New York, USA, 48 år gammel",
+      "da": "3. oktober 1867 i Brooklyn, New York, USA, 48 år gammel",
+      "sv": "3 oktober 1867 i Brooklyn, New York, USA, 48 år gammal",
+      "en": "3 October 1867 in Brooklyn, New York, USA, aged 48",
+      "de": "3. Oktober 1867 in Brooklyn, New York, USA, mit 48 Jahren"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "yrke",
+     "tittel": {
+      "no": "Yrke",
+      "da": "Erhverv",
+      "sv": "Yrke",
+      "en": "Occupation",
+      "de": "Beruf"
+     },
+     "tekst": {
+      "no": "Mekaniker",
+      "da": "Mekaniker",
+      "sv": "Mekaniker",
+      "en": "Mechanic",
+      "de": "Mechaniker"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "bodde",
+     "tittel": {
+      "no": "Bodde i",
+      "da": "Boede i",
+      "sv": "Bodde i",
+      "en": "Lived in",
+      "de": "Lebte in"
+     },
+     "tekst": {
+      "no": "Spencer, Lowell, Boston og Cambridge i USA, og London i England",
+      "da": "Spencer, Lowell, Boston og Cambridge i USA og London i England",
+      "sv": "Spencer, Lowell, Boston och Cambridge i USA samt London i England",
+      "en": "Spencer, Lowell, Boston and Cambridge in the USA, and London in England",
+      "de": "Spencer, Lowell, Boston und Cambridge in den USA sowie London in England"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "kjent",
+     "tittel": {
+      "no": "Kjent for",
+      "da": "Kendt for",
+      "sv": "Känd för",
+      "en": "Known for",
+      "de": "Bekannt für"
+     },
+     "tekst": {
+      "no": "Patentet på en symaskin med låsesting, 10. september 1846",
+      "da": "Patentet på en symaskine med låsesting, 10. september 1846",
+      "sv": "Patentet på en symaskin med låsstygn, 10 september 1846",
+      "en": "The patent for a lockstitch sewing machine, 10 September 1846",
+      "de": "Das Patent auf eine Nähmaschine mit Steppstich, 10. September 1846"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inn",
+   "tittel": {
+    "no": "Innledning",
+    "da": "Indledning",
+    "sv": "Inledning",
+    "en": "Introduction",
+    "de": "Einleitung"
+   },
+   "avsnitt": [
+    {
+     "id": "innledning-1",
+     "tekst": {
+      "no": "Elias Howe fikk i 1846 amerikansk patent på en symaskin som sydde låsesting med to tråder. Få ville kjøpe den. Formuen kom først da domstolene ga ham medhold og andre produsenter måtte betale ham for å bruke patentet.",
+      "da": "Elias Howe fik i 1846 amerikansk patent på en symaskine, der syede låsesting med to tråde. Få ville købe den. Formuen kom først, da domstolene gav ham medhold, og andre producenter måtte betale ham for at bruge patentet.",
+      "sv": "Elias Howe fick 1846 amerikanskt patent på en symaskin som sydde låsstygn med två trådar. Få ville köpa den. Förmögenheten kom först när domstolarna gav honom rätt och andra tillverkare måste betala honom för att använda patentet.",
+      "en": "In 1846 Elias Howe received an American patent for a sewing machine that made a lockstitch with two threads. Few wanted to buy it. His fortune came only when the courts ruled in his favour and other manufacturers had to pay him to use the patent.",
+      "de": "Elias Howe erhielt 1846 ein amerikanisches Patent auf eine Nähmaschine, die mit zwei Fäden einen Steppstich nähte. Kaum jemand wollte sie kaufen. Reich wurde er erst, als die Gerichte ihm recht gaben und andere Hersteller ihn für die Nutzung des Patents bezahlen mussten."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "innledning-2",
+     "tekst": {
+      "no": "Howe var ikke den første som bygde en symaskin, og han fant ikke opp nålen med øye ved spissen. Det patentet hans dekket, var måten nålen og skyttelen arbeidet sammen på.",
+      "da": "Howe var ikke den første, der byggede en symaskine, og han opfandt ikke nålen med øje ved spidsen. Det, hans patent dækkede, var måden, nålen og skytten arbejdede sammen på.",
+      "sv": "Howe var inte den förste som byggde en symaskin, och han uppfann inte nålen med öga vid spetsen. Det hans patent omfattade var sättet som nålen och skytteln arbetade tillsammans på.",
+      "en": "Howe was not the first to build a sewing machine, and he did not invent the needle with its eye near the point. What his patent covered was the way the needle and the shuttle worked together.",
+      "de": "Howe war nicht der Erste, der eine Nähmaschine baute, und er erfand auch nicht die Nadel mit dem Öhr an der Spitze. Sein Patent schützte die Art, wie Nadel und Schiffchen zusammenarbeiteten."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "liv",
+   "tittel": {
+    "no": "Liv og bakgrunn",
+    "da": "Liv og baggrund",
+    "sv": "Liv och bakgrund",
+    "en": "Life and background",
+    "de": "Leben und Herkunft"
+   },
+   "avsnitt": [
+    {
+     "id": "gaarden",
+     "tekst": {
+      "no": "Howe vokste opp på en karrig gård i Spencer. Faren drev også kvern og sagbruk og produserte karder til bomullsindustrien. Som barn festet Elias ståltråder i lærremser sammen med søsknene. En tid ble han leid ut til en nabogård, der han arbeidet for kost og losji.",
+      "da": "Howe voksede op på en karrig gård i Spencer. Faren drev også mølle og savværk og producerede karter til bomuldsindustrien. Som barn satte Elias ståltråde fast i læderstrimler sammen med sine søskende. En tid blev han lejet ud til en nabogård, hvor han arbejdede for kost og logi.",
+      "sv": "Howe växte upp på en karg gård i Spencer. Fadern drev också kvarn och sågverk och tillverkade kardor till bomullsindustrin. Som barn fäste Elias ståltrådar i läderremsor tillsammans med syskonen. En tid hyrdes han ut till en granngård, där han arbetade för mat och husrum.",
+      "en": "Howe grew up on a poor farm in Spencer. His father also ran a gristmill and a sawmill and produced cards for the cotton industry. As a child Elias set steel wires into strips of leather together with his brothers and sisters. For a time he was hired out to a neighbouring farm, where he worked for board and lodging.",
+      "de": "Howe wuchs auf einem kargen Hof in Spencer auf. Der Vater betrieb auch eine Mühle und ein Sägewerk und stellte Karden für die Baumwollindustrie her. Als Kind steckte Elias mit seinen Geschwistern Stahldrähte in Lederstreifen. Eine Zeit lang wurde er an einen Nachbarhof ausgeliehen, wo er für Kost und Unterkunft arbeitete."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "laeregutt",
+     "tekst": {
+      "no": "Seksten år gammel dro han til Lowell, mot familiens ønske, og ble læregutt på et verksted for spinnemaskiner. Han mistet arbeidet i krisen i 1837 og kom til instrumentmakeren Ari Davis i Boston. Der skal han ha overhørt en samtale om at den som laget en symaskin, ville bli rik.",
+      "da": "Seksten år gammel tog han til Lowell, mod familiens ønske, og blev lærling på et værksted for spindemaskiner. Han mistede arbejdet i krisen i 1837 og kom til instrumentmageren Ari Davis i Boston. Der skal han have overhørt en samtale om, at den, der lavede en symaskine, ville blive rig.",
+      "sv": "Sexton år gammal for han till Lowell, mot familjens vilja, och blev lärling på en verkstad för spinnmaskiner. Han förlorade arbetet i krisen 1837 och kom till instrumentmakaren Ari Davis i Boston. Där ska han ha råkat höra ett samtal om att den som gjorde en symaskin skulle bli rik.",
+      "en": "At sixteen he went to Lowell, against his family’s wishes, and became an apprentice in a workshop for spinning machines. He lost his job in the crisis of 1837 and came to the instrument maker Ari Davis in Boston. There he is said to have overheard a conversation that whoever made a sewing machine would become rich.",
+      "de": "Mit sechzehn Jahren ging er gegen den Wunsch der Familie nach Lowell und wurde Lehrling in einer Werkstatt für Spinnmaschinen. In der Krise von 1837 verlor er die Arbeit und kam zum Instrumentenmacher Ari Davis in Boston. Dort soll er ein Gespräch mitgehört haben: Wer eine Nähmaschine baue, werde reich."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "elizabeth",
+     "tekst": {
+      "no": "I 1841 giftet han seg med Elizabeth Jennings Ames, og de fikk tre barn. Howe var halt fra fødselen av, og fysisk arbeid var smertefullt. I 1843 var helsen så dårlig at han måtte være borte fra arbeidet i dagevis. Elizabeth forsørget da familien ved å sy for andre.",
+      "da": "I 1841 giftede han sig med Elizabeth Jennings Ames, og de fik tre børn. Howe var halt fra fødslen, og fysisk arbejde var smertefuldt. I 1843 var helbredet så dårligt, at han måtte være væk fra arbejdet i dagevis. Elizabeth forsørgede da familien ved at sy for andre.",
+      "sv": "1841 gifte han sig med Elizabeth Jennings Ames, och de fick tre barn. Howe var halt från födseln, och kroppsarbete var smärtsamt. 1843 var hälsan så dålig att han måste vara borta från arbetet i dagar. Elizabeth försörjde då familjen genom att sy åt andra.",
+      "en": "In 1841 he married Elizabeth Jennings Ames, and they had three children. Howe was lame from birth, and physical work was painful. In 1843 his health was so poor that he had to stay away from work for days at a time. Elizabeth then supported the family by sewing for others.",
+      "de": "1841 heiratete er Elizabeth Jennings Ames, und sie bekamen drei Kinder. Howe hinkte von Geburt an, und körperliche Arbeit bereitete ihm Schmerzen. 1843 ging es ihm so schlecht, dass er tagelang nicht arbeiten konnte. Elizabeth ernährte die Familie nun, indem sie für andere nähte."
+     },
+     "kilder": [
+      "cooper-invention",
+      "wikipedia-elias-howe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "symaskinen",
+   "tittel": {
+    "no": "Arbeidet med symaskinen",
+    "da": "Arbejdet med symaskinen",
+    "sv": "Arbetet med symaskinen",
+    "en": "Work on the sewing machine",
+    "de": "Die Arbeit an der Nähmaschine"
+   },
+   "avsnitt": [
+    {
+     "id": "ideen",
+     "tekst": {
+      "no": "Howe satt i timevis og så på at Elizabeth sydde. Først prøvde han å etterligne bevegelsene i armen hennes. Så kom han på å bruke en nål med øyet ved spissen sammen med en skyttel, så to tråder låste hverandre.",
+      "da": "Howe sad i timevis og så på, at Elizabeth syede. Først prøvede han at efterligne bevægelserne i hendes arm. Så fandt han på at bruge en nål med øjet ved spidsen sammen med en skytte, så to tråde låste hinanden.",
+      "sv": "Howe satt i timmar och såg på när Elizabeth sydde. Först försökte han efterlikna rörelserna i hennes arm. Sedan kom han på att använda en nål med ögat vid spetsen tillsammans med en skyttel, så att två trådar låste varandra.",
+      "en": "Howe sat for hours watching Elizabeth sew. At first he tried to imitate the movements of her arm. Then he hit on using a needle with its eye near the point together with a shuttle, so that two threads locked each other.",
+      "de": "Howe sah Elizabeth stundenlang beim Nähen zu. Zuerst versuchte er, die Bewegungen ihres Arms nachzuahmen. Dann kam er darauf, eine Nadel mit dem Öhr an der Spitze zusammen mit einem Schiffchen zu verwenden, sodass sich zwei Fäden verschlangen."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "fisher",
+     "tekst": {
+      "no": "Vennen George Fisher tok familien inn i huset sitt og betalte materialer og verktøy mot halvparten av patentet. I april 1845 sydde Howe den første sømmen. I juli sydde han de viktigste sømmene i to ulldresser, en til Fisher og en til seg selv.",
+      "da": "Vennen George Fisher tog familien ind i sit hus og betalte materialer og værktøj mod halvdelen af patentet. I april 1845 syede Howe den første søm. I juli syede han de vigtigste sømme i to uldne jakkesæt, et til Fisher og et til sig selv.",
+      "sv": "Vännen George Fisher tog in familjen i sitt hus och betalade material och verktyg mot hälften av patentet. I april 1845 sydde Howe den första sömmen. I juli sydde han de viktigaste sömmarna i två yllekostymer, en till Fisher och en till sig själv.",
+      "en": "His friend George Fisher took the family into his house and paid for materials and tools in return for half of the patent. In April 1845 Howe sewed his first seam. In July he sewed the main seams of two woollen suits, one for Fisher and one for himself.",
+      "de": "Der Freund George Fisher nahm die Familie in sein Haus auf und bezahlte Material und Werkzeug gegen die Hälfte des Patents. Im April 1845 nähte Howe die erste Naht. Im Juli nähte er die wichtigsten Nähte an zwei Wollanzügen, einem für Fisher und einem für sich selbst."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "patentet",
+     "tekst": {
+      "no": "[[https://patentimages.storage.googleapis.com/b7/7b/27/fde1b50e929a33/US4750.pdf|Patentet]] (US 4,750) kom 10. september 1846. Stoffet hang loddrett på pigger, og symaskinen sydde bare rette sømmer av en viss lengde. Så måtte den stanses og stoffet flyttes.",
+      "da": "[[https://patentimages.storage.googleapis.com/b7/7b/27/fde1b50e929a33/US4750.pdf|Patentet]] (US 4,750) kom 10. september 1846. Stoffet hang lodret på pigge, og symaskinen syede kun lige sømme af en vis længde. Så måtte den standses og stoffet flyttes.",
+      "sv": "[[https://patentimages.storage.googleapis.com/b7/7b/27/fde1b50e929a33/US4750.pdf|Patentet]] (US 4,750) kom den 10 september 1846. Tyget hängde lodrätt på piggar, och symaskinen sydde bara raka sömmar av en viss längd. Sedan måste den stannas och tyget flyttas.",
+      "en": "[[https://patentimages.storage.googleapis.com/b7/7b/27/fde1b50e929a33/US4750.pdf|The patent]] (US 4,750) was granted on 10 September 1846. The fabric hung vertically on pins, and the sewing machine sewed only straight seams of a certain length. Then it had to be stopped and the fabric moved.",
+      "de": "[[https://patentimages.storage.googleapis.com/b7/7b/27/fde1b50e929a33/US4750.pdf|Das Patent]] (US 4,750) wurde am 10. September 1846 erteilt. Der Stoff hing senkrecht an Stiften, und die Nähmaschine nähte nur gerade Nähte von begrenzter Länge. Dann musste sie angehalten und der Stoff versetzt werden."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "fremvisningen",
+     "tekst": {
+      "no": "Howe viste fram symaskinen på en klesfabrikk i Boston og sydde fortere enn fem raske syersker. Likevel kom det ingen bestillinger. Den var dyr, og mange var redde for at de som sydde for hånd, skulle miste arbeidet.",
+      "da": "Howe viste symaskinen frem på en tøjfabrik i Boston og syede hurtigere end fem hurtige syersker. Alligevel kom der ingen bestillinger. Den var dyr, og mange var bange for, at de, der syede i hånden, skulle miste arbejdet.",
+      "sv": "Howe visade upp symaskinen på en klädfabrik i Boston och sydde fortare än fem snabba sömmerskor. Ändå kom det inga beställningar. Den var dyr, och många var rädda att de som sydde för hand skulle förlora arbetet.",
+      "en": "Howe demonstrated the sewing machine at a clothing factory in Boston and sewed faster than five quick seamstresses. Still no orders came. It was expensive, and many feared that those who sewed by hand would lose their work.",
+      "de": "Howe führte die Nähmaschine in einer Kleiderfabrik in Boston vor und nähte schneller als fünf flinke Näherinnen. Trotzdem kamen keine Bestellungen. Sie war teuer, und viele fürchteten, dass die Handnäherinnen und Handnäher ihre Arbeit verlieren würden."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "london",
+   "tittel": {
+    "no": "Årene i London",
+    "da": "Årene i London",
+    "sv": "Åren i London",
+    "en": "The years in London",
+    "de": "Die Jahre in London"
+   },
+   "avsnitt": [
+    {
+     "id": "william-thomas",
+     "tekst": {
+      "no": "Broren Amasa solgte den britiske retten til symaskinen til William Thomas, som produserte korsetter og paraplyer i London. I februar 1847 reiste brødrene dit, og Howe skulle tilpasse symaskinen til korsettsøm for 3 pund uken. Elizabeth og de tre barna kom etter.",
+      "da": "Broren Amasa solgte den britiske ret til symaskinen til William Thomas, der producerede korsetter og paraplyer i London. I februar 1847 rejste brødrene dertil, og Howe skulle tilpasse symaskinen til korsetsyning for 3 pund om ugen. Elizabeth og de tre børn kom efter.",
+      "sv": "Brodern Amasa sålde den brittiska rätten till symaskinen till William Thomas, som tillverkade korsetter och paraplyer i London. I februari 1847 reste bröderna dit, och Howe skulle anpassa symaskinen till korsettsömnad för 3 pund i veckan. Elizabeth och de tre barnen kom efter.",
+      "en": "His brother Amasa sold the British rights to the sewing machine to William Thomas, who produced corsets and umbrellas in London. In February 1847 the brothers travelled there, and Howe was to adapt the sewing machine for corset work for 3 pounds a week. Elizabeth and the three children followed.",
+      "de": "Der Bruder Amasa verkaufte die britischen Rechte an der Nähmaschine an William Thomas, der in London Korsetts und Regenschirme produzierte. Im Februar 1847 reisten die Brüder dorthin, und Howe sollte die Nähmaschine für 3 Pfund die Woche an das Nähen von Korsetts anpassen. Elizabeth und die drei Kinder kamen nach."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "pantsatt",
+     "tekst": {
+      "no": "Arbeidet tok slutt, og pengene med det. Howe sendte familien hjem og pantsatte symaskinen og patentpapirene for å få råd til sin egen billett.",
+      "da": "Arbejdet hørte op, og pengene med det. Howe sendte familien hjem og pantsatte symaskinen og patentpapirerne for at få råd til sin egen billet.",
+      "sv": "Arbetet tog slut, och pengarna med det. Howe skickade hem familjen och pantsatte symaskinen och patenthandlingarna för att få råd med sin egen biljett.",
+      "en": "The work came to an end, and the money with it. Howe sent the family home and pawned the sewing machine and the patent papers to pay for his own ticket.",
+      "de": "Die Arbeit ging zu Ende und mit ihr das Geld. Howe schickte die Familie nach Hause und verpfändete die Nähmaschine und die Patentpapiere, um seine eigene Überfahrt bezahlen zu können."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "hjemkomsten",
+     "tekst": {
+      "no": "Han kom til New York i april 1849. Elizabeth var alvorlig syk, og han nådde fram til henne like før hun døde. Venner tok seg av barna.",
+      "da": "Han kom til New York i april 1849. Elizabeth var alvorligt syg, og han nåede frem til hende, lige før hun døde. Venner tog sig af børnene.",
+      "sv": "Han kom till New York i april 1849. Elizabeth var svårt sjuk, och han hann fram till henne strax innan hon dog. Vänner tog hand om barnen.",
+      "en": "He arrived in New York in April 1849. Elizabeth was seriously ill, and he reached her just before she died. Friends took care of the children.",
+      "de": "Im April 1849 kam er in New York an. Elizabeth war schwer krank, und er erreichte sie kurz vor ihrem Tod. Freunde kümmerten sich um die Kinder."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kampen",
+   "tittel": {
+    "no": "Kampen om patentet",
+    "da": "Kampen om patentet",
+    "sv": "Kampen om patentet",
+    "en": "The fight over the patent",
+    "de": "Der Kampf um das Patent"
+   },
+   "avsnitt": [
+    {
+     "id": "rettssakene",
+     "tekst": {
+      "no": "Mens Howe var i London, hadde andre begynt å selge symaskiner i Boston. Han mente at de brukte patentet hans, og gikk til retten. Faren pantsatte gården for å hjelpe ham, og George Bliss kjøpte halvparten av patentet og betalte for rettssakene.",
+      "da": "Mens Howe var i London, var andre begyndt at sælge symaskiner i Boston. Han mente, at de brugte hans patent, og gik til retten. Faren pantsatte gården for at hjælpe ham, og George Bliss købte halvdelen af patentet og betalte for retssagerne.",
+      "sv": "Medan Howe var i London hade andra börjat sälja symaskiner i Boston. Han ansåg att de använde hans patent och gick till domstol. Fadern pantsatte gården för att hjälpa honom, och George Bliss köpte hälften av patentet och betalade för rättegångarna.",
+      "en": "While Howe was in London, others had begun selling sewing machines in Boston. He believed they were using his patent and went to court. His father mortgaged the farm to help him, and George Bliss bought half of the patent and paid for the lawsuits.",
+      "de": "Während Howe in London war, hatten andere begonnen, in Boston Nähmaschinen zu verkaufen. Er war der Ansicht, dass sie sein Patent nutzten, und zog vor Gericht. Der Vater verpfändete den Hof, um ihm zu helfen, und George Bliss kaufte die Hälfte des Patents und bezahlte die Prozesse."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "avtalen",
+     "tekst": {
+      "no": "Den hardeste motstanderen var firmaet til [[isaac-singer|Isaac Singer]]. I 1854 måtte også det betale. To år senere samlet de største produsentene patentene sine i en felles avtale, og Howe fikk en avgift for hver symaskin som ble solgt. Hele striden står på siden [[patentkrigen|Oppfinnerne og patentkrigen]].",
+      "da": "Den hårdeste modstander var [[isaac-singer|Isaac Singers]] firma. I 1854 måtte også det betale. To år senere samlede de største producenter deres patenter i en fælles aftale, og Howe fik en afgift for hver symaskine, der blev solgt. Hele striden står på siden [[patentkrigen|Opfinderne og patentkrigen]].",
+      "sv": "Den hårdaste motståndaren var [[isaac-singer|Isaac Singers]] företag. 1854 måste även det betala. Två år senare samlade de största tillverkarna sina patent i ett gemensamt avtal, och Howe fick en avgift för varje symaskin som såldes. Hela striden finns på sidan [[patentkrigen|Uppfinnarna och patentkriget]].",
+      "en": "His toughest opponent was the firm of [[isaac-singer|Isaac Singer]]. In 1854 it too had to pay. Two years later the largest manufacturers pooled their patents in a joint agreement, and Howe received a fee for every sewing machine sold. The whole dispute is told on the page [[patentkrigen|The inventors and the patent war]].",
+      "de": "Der härteste Gegner war die Firma von [[isaac-singer|Isaac Singer]]. 1854 musste auch sie zahlen. Zwei Jahre später legten die größten Hersteller ihre Patente in einer gemeinsamen Vereinbarung zusammen, und Howe erhielt eine Gebühr für jede verkaufte Nähmaschine. Der ganze Streit steht auf der Seite [[patentkrigen|Die Erfinder und der Patentkrieg]]."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "inntektene",
+     "tekst": {
+      "no": "Da Bliss døde, kjøpte Howe tilbake halvparten for en liten sum, like før patentet begynte å gi store inntekter. I 1867 oppga han at det hadde gitt ham 1 185 000 dollar.",
+      "da": "Da Bliss døde, købte Howe halvdelen tilbage for et lille beløb, lige før patentet begyndte at give store indtægter. I 1867 oplyste han, at det havde givet ham 1.185.000 dollar.",
+      "sv": "När Bliss dog köpte Howe tillbaka hälften för en liten summa, strax innan patentet började ge stora inkomster. 1867 uppgav han att det hade gett honom 1 185 000 dollar.",
+      "en": "When Bliss died, Howe bought back the half for a small sum, just before the patent began to bring in large earnings. In 1867 he stated that it had brought him 1,185,000 dollars.",
+      "de": "Als Bliss starb, kaufte Howe die Hälfte für eine kleine Summe zurück, kurz bevor das Patent hohe Einnahmen brachte. 1867 gab er an, es habe ihm 1.185.000 Dollar eingebracht."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "borgerkrigen",
+   "tittel": {
+    "no": "Den amerikanske borgerkrigen",
+    "da": "Den amerikanske borgerkrig",
+    "sv": "Amerikanska inbördeskriget",
+    "en": "The American Civil War",
+    "de": "Der Amerikanische Bürgerkrieg"
+   },
+   "avsnitt": [
+    {
+     "id": "menig-soldat",
+     "tekst": {
+      "no": "Under borgerkrigen vervet Howe seg som menig soldat i 17. regiment fra Connecticut i USA, i august 1862. Han hadde dårlig helse og ble regimentets postmann. Da staten manglet penger til lønn, la han ut for hele regimentet.",
+      "da": "Under borgerkrigen lod Howe sig hverve som menig soldat i 17. regiment fra Connecticut i USA i august 1862. Han havde dårligt helbred og blev regimentets postbud. Da staten manglede penge til løn, lagde han ud for hele regimentet.",
+      "sv": "Under inbördeskriget tog Howe värvning som menig soldat i 17:e regementet från Connecticut i USA, i augusti 1862. Han hade dålig hälsa och blev regementets postbud. När staten saknade pengar till sold lade han ut för hela regementet.",
+      "en": "During the Civil War Howe enlisted as a private in the 17th Regiment from Connecticut, USA, in August 1862. He was in poor health and became the regiment’s postmaster. When the government lacked money for pay, he advanced it for the whole regiment.",
+      "de": "Im Bürgerkrieg meldete sich Howe im August 1862 als einfacher Soldat zum 17. Regiment aus Connecticut in den USA. Er war bei schlechter Gesundheit und wurde Postbote des Regiments. Als dem Staat das Geld für den Sold fehlte, streckte er es für das ganze Regiment vor."
+     },
+     "kilder": [
+      "cooper-invention",
+      "wikipedia-elias-howe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ettertid",
+   "tittel": {
+    "no": "Siste år og ettertid",
+    "da": "Sidste år og eftertid",
+    "sv": "Sista åren och eftermäle",
+    "en": "Last years and legacy",
+    "de": "Letzte Jahre und Nachwirkung"
+   },
+   "avsnitt": [
+    {
+     "id": "amasa",
+     "tekst": {
+      "no": "Amasa hadde produsert symaskiner med navnet Howe siden 1853. Elias begynte ikke med egen fabrikk før i 1860-årene, i Bridgeport i Connecticut i USA. Brødrene endte i retten om navnet, og Elias tapte. Firmaet hans fikk da navnet Howe Machine Company.",
+      "da": "Amasa havde produceret symaskiner med navnet Howe siden 1853. Elias begyndte først med egen fabrik i 1860’erne, i Bridgeport i Connecticut i USA. Brødrene endte i retten om navnet, og Elias tabte. Hans firma fik da navnet Howe Machine Company.",
+      "sv": "Amasa hade tillverkat symaskiner med namnet Howe sedan 1853. Elias började inte med egen fabrik förrän på 1860-talet, i Bridgeport i Connecticut i USA. Bröderna hamnade i domstol om namnet, och Elias förlorade. Hans företag fick då namnet Howe Machine Company.",
+      "en": "Amasa had produced sewing machines under the name Howe since 1853. Elias did not start a factory of his own until the 1860s, in Bridgeport, Connecticut, USA. The brothers ended up in court over the name, and Elias lost. His firm was then named the Howe Machine Company.",
+      "de": "Amasa produzierte seit 1853 Nähmaschinen unter dem Namen Howe. Elias begann erst in den 1860er-Jahren mit einer eigenen Fabrik, in Bridgeport in Connecticut in den USA. Die Brüder stritten vor Gericht um den Namen, und Elias verlor. Seine Firma hieß daraufhin Howe Machine Company."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "doed",
+     "tekst": {
+      "no": "Howe døde 3. oktober 1867 hjemme hos en svigersønn i Brooklyn. Samme år fikk symaskinen hans gullmedalje på verdensutstillingen i Paris i Frankrike. To svigersønner drev firmaet videre til det stengte midt på 1880-tallet.",
+      "da": "Howe døde 3. oktober 1867 hjemme hos en svigersøn i Brooklyn. Samme år fik hans symaskine guldmedalje på verdensudstillingen i Paris i Frankrig. To svigersønner drev firmaet videre, til det lukkede midt i 1880’erne.",
+      "sv": "Howe dog den 3 oktober 1867 hemma hos en svärson i Brooklyn. Samma år fick hans symaskin guldmedalj på världsutställningen i Paris i Frankrike. Två svärsöner drev företaget vidare tills det lades ner i mitten av 1880-talet.",
+      "en": "Howe died on 3 October 1867 at the home of a son-in-law in Brooklyn. The same year his sewing machine won a gold medal at the world exhibition in Paris, France. Two sons-in-law ran the firm until it closed in the mid-1880s.",
+      "de": "Howe starb am 3. Oktober 1867 im Haus eines Schwiegersohns in Brooklyn. Im selben Jahr erhielt seine Nähmaschine eine Goldmedaille auf der Weltausstellung in Paris in Frankreich. Zwei Schwiegersöhne führten die Firma weiter, bis sie Mitte der 1880er-Jahre schloss."
+     },
+     "kilder": [
+      "cooper-invention",
+      "wikipedia-elias-howe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usikkert",
+   "tittel": {
+    "no": "Usikkert eller ukjent",
+    "da": "Usikkert eller ukendt",
+    "sv": "Osäkert eller okänt",
+    "en": "Uncertain or unknown",
+    "de": "Ungewiss oder unbekannt"
+   },
+   "avsnitt": [
+    {
+     "id": "walter-hunt",
+     "tittel": {
+      "no": "Kjente han til Walter Hunts symaskin?",
+      "da": "Kendte han til Walter Hunts symaskine?",
+      "sv": "Kände han till Walter Hunts symaskin?",
+      "en": "Did he know of Walter Hunt’s sewing machine?",
+      "de": "Kannte er Walter Hunts Nähmaschine?"
+     },
+     "tekst": {
+      "no": "Hunt bygde en symaskin med låsesting i New York i 1830-årene, men tok ikke patent. Grace Rogers Cooper peker på likheter mellom de to og skriver at noen har ment at Howe kan ha hørt om den. Det er ikke bevist.",
+      "da": "Hunt byggede en symaskine med låsesting i New York i 1830’erne, men tog ikke patent. Grace Rogers Cooper peger på ligheder mellem de to og skriver, at nogle har ment, at Howe kan have hørt om den. Det er ikke bevist.",
+      "sv": "Hunt byggde en symaskin med låsstygn i New York på 1830-talet men tog inget patent. Grace Rogers Cooper pekar på likheter mellan de två och skriver att några har menat att Howe kan ha hört talas om den. Det är inte bevisat.",
+      "en": "Hunt built a lockstitch sewing machine in New York in the 1830s but did not patent it. Grace Rogers Cooper points to similarities between the two and writes that some have thought Howe may have heard of it. This has not been proved.",
+      "de": "Hunt baute in den 1830er-Jahren in New York eine Nähmaschine mit Steppstich, ließ sie aber nicht patentieren. Grace Rogers Cooper weist auf Ähnlichkeiten zwischen beiden hin und schreibt, einige hätten vermutet, Howe könne davon gehört haben. Bewiesen ist das nicht."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "enkel": {
+      "no": [
+       "Grace Rogers Cooper peker på likheter mellom de to og skriver at noen har ment",
+       "De to ligner på hverandre, og noen har ment"
+      ],
+      "da": [
+       "Grace Rogers Cooper peger på ligheder mellem de to og skriver, at nogle har ment",
+       "De to ligner hinanden, og nogle har ment"
+      ],
+      "sv": [
+       "Grace Rogers Cooper pekar på likheter mellan de två och skriver att några har menat",
+       "De två liknar varandra, och några har menat"
+      ],
+      "en": [
+       "Grace Rogers Cooper points to similarities between the two and writes that some have thought",
+       "The two are similar, and some have thought"
+      ],
+      "de": [
+       "Grace Rogers Cooper weist auf Ähnlichkeiten zwischen beiden hin und schreibt, einige hätten vermutet,",
+       "Die beiden ähneln sich, und einige haben vermutet,"
+      ]
+     }
+    },
+    {
+     "id": "droemmen",
+     "tittel": {
+      "no": "Så han løsningen i en drøm?",
+      "da": "Så han løsningen i en drøm?",
+      "sv": "Såg han lösningen i en dröm?",
+      "en": "Did he see the solution in a dream?",
+      "de": "Sah er die Lösung im Traum?"
+     },
+     "tekst": {
+      "no": "Fortellingen er kjent, men Cooper nevner den bare som en mulighet som noen forfattere har skrevet om.",
+      "da": "Fortællingen er kendt, men Cooper nævner den kun som en mulighed, som nogle forfattere har skrevet om.",
+      "sv": "Berättelsen är känd, men Cooper nämner den bara som en möjlighet som några författare har skrivit om.",
+      "en": "The story is well known, but Cooper mentions it only as a possibility that some authors have written about.",
+      "de": "Die Geschichte ist bekannt, doch Cooper erwähnt sie nur als eine Möglichkeit, über die einige Autoren geschrieben haben."
+     },
+     "kilder": [
+      "cooper-invention"
+     ],
+     "enkel": {
+      "no": [
+       "Cooper nevner den bare som en mulighet som noen forfattere har skrevet om.",
+       "den er bare en mulighet som noen forfattere har skrevet om."
+      ],
+      "da": [
+       "Cooper nævner den kun som en mulighed, som nogle forfattere har skrevet om.",
+       "den er kun en mulighed, som nogle forfattere har skrevet om."
+      ],
+      "sv": [
+       "Cooper nämner den bara som en möjlighet som några författare har skrivit om.",
+       "den är bara en möjlighet som några författare har skrivit om."
+      ],
+      "en": [
+       "Cooper mentions it only as a possibility that some authors have written about.",
+       "it is only a possibility that some authors have written about."
+      ],
+      "de": [
+       "doch Cooper erwähnt sie nur als eine Möglichkeit, über die einige Autoren geschrieben haben.",
+       "doch sie ist nur eine Möglichkeit, über die einige Autoren geschrieben haben."
+      ]
+     }
+    },
+    {
+     "id": "hvor-mye",
+     "tittel": {
+      "no": "Hvor mye tjente han?",
+      "da": "Hvor meget tjente han?",
+      "sv": "Hur mycket tjänade han?",
+      "en": "How much did he earn?",
+      "de": "Wie viel verdiente er?"
+     },
+     "tekst": {
+      "no": "Howe oppga 1 185 000 dollar i 1867. Andre har anslått minst 2 millioner.",
+      "da": "Howe oplyste 1.185.000 dollar i 1867. Andre har anslået mindst 2 millioner.",
+      "sv": "Howe uppgav 1 185 000 dollar 1867. Andra har uppskattat det till minst 2 miljoner.",
+      "en": "Howe stated 1,185,000 dollars in 1867. Others have estimated at least 2 million.",
+      "de": "Howe gab 1867 1.185.000 Dollar an. Andere schätzten mindestens 2 Millionen."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "elizabeths-doed",
+     "tittel": {
+      "no": "Når døde Elizabeth?",
+      "da": "Hvornår døde Elizabeth?",
+      "sv": "När dog Elizabeth?",
+      "en": "When did Elizabeth die?",
+      "de": "Wann starb Elizabeth?"
+     },
+     "tekst": {
+      "no": "Kort etter at han kom hjem i april 1849. Året er også oppgitt som 1850.",
+      "da": "Kort efter at han kom hjem i april 1849. Året er også angivet som 1850.",
+      "sv": "Kort efter att han kom hem i april 1849. Året anges också som 1850.",
+      "en": "Shortly after he came home in April 1849. The year is also given as 1850.",
+      "de": "Kurz nachdem er im April 1849 heimgekehrt war. Als Jahr wird auch 1850 genannt."
+     },
+     "kilder": [
+      "cooper-invention",
+      "wikipedia-elias-howe"
+     ]
+    }
+   ]
+  }
+ ]
+}

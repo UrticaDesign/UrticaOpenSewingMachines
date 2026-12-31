@@ -49,7 +49,7 @@ Etterfølgeren til Morse 4300, med innebygde mønstre.
 
 ## Historien
 
-Morse Fotomatic IV ble laget på Toyotas fabrikk i Nagoya og solgt i USA av Morse. Firmaet begynte å utvikle zigzagmaskiner i 1948. (177)
+Morse Fotomatic IV ble laget på Toyotas fabrikk i Nagoya i Japan og solgt i USA av Morse. Firmaet begynte å utvikle zigzagmaskiner i 1948. (177)
 
 
 ## Dette er spesielt

@@ -1,0 +1,658 @@
+{
+ "tittel": {
+  "no": "Jane Rae",
+  "da": "Jane Rae",
+  "sv": "Jane Rae",
+  "en": "Jane Rae",
+  "de": "Jane Rae"
+ },
+ "ingress": {
+  "no": "Skotsk fabrikkarbeider og folkevalgt, 1872–1959",
+  "da": "Skotsk fabriksarbejder og folkevalgt, 1872–1959",
+  "sv": "Skotsk fabriksarbetare och förtroendevald, 1872–1959",
+  "en": "Scottish factory worker and councillor, 1872–1959",
+  "de": "Schottische Fabrikarbeiterin und Stadträtin, 1872–1959"
+ },
+ "forbehold": {
+  "no": "Hennes egne ord er ikke funnet. Teksten bygger på det andre har skrevet om henne.",
+  "da": "Hendes egne ord er ikke fundet. Teksten bygger på det, andre har skrevet om hende.",
+  "sv": "Hennes egna ord har inte hittats. Texten bygger på vad andra har skrivit om henne.",
+  "en": "Her own words have not been found. The text is based on what others have written about her.",
+  "de": "Ihre eigenen Worte wurden nicht gefunden. Der Text stützt sich auf das, was andere über sie geschrieben haben."
+ },
+ "person": true,
+ "deler": [
+  {
+   "id": "fakta",
+   "tittel": {
+    "no": "Kort om",
+    "da": "Kort om",
+    "sv": "Kort om",
+    "en": "At a glance",
+    "de": "Kurz gefasst"
+   },
+   "avsnitt": [
+    {
+     "id": "fodt",
+     "tittel": {
+      "no": "Født",
+      "da": "Født",
+      "sv": "Född",
+      "en": "Born",
+      "de": "Geboren"
+     },
+     "tekst": {
+      "no": "20. desember 1872 i Denny i Skottland. En avis oppgir Bonnybridge i Skottland.",
+      "da": "20. december 1872 i Denny i Skotland. En avis oplyser Bonnybridge i Skotland.",
+      "sv": "20 december 1872 i Denny i Skottland. En tidning uppger Bonnybridge i Skottland.",
+      "en": "20 December 1872 in Denny, Scotland. A newspaper gives Bonnybridge, Scotland.",
+      "de": "20. Dezember 1872 in Denny in Schottland. Eine Zeitung nennt Bonnybridge in Schottland."
+     },
+     "kilder": [
+      "wikipedia-jane-rae",
+      "clydebankpost-jane-rae-2013"
+     ]
+    },
+    {
+     "id": "dod",
+     "tittel": {
+      "no": "Død",
+      "da": "Død",
+      "sv": "Död",
+      "en": "Died",
+      "de": "Gestorben"
+     },
+     "tekst": {
+      "no": "12. mai 1959 i Clydebank i Skottland, 86 år gammel",
+      "da": "12. maj 1959 i Clydebank i Skotland, 86 år gammel",
+      "sv": "12 maj 1959 i Clydebank i Skottland, 86 år gammal",
+      "en": "12 May 1959 in Clydebank, Scotland, aged 86",
+      "de": "12. Mai 1959 in Clydebank in Schottland, mit 86 Jahren"
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    },
+    {
+     "id": "arbeidet",
+     "tittel": {
+      "no": "Arbeidet hos",
+      "da": "Arbejdede hos",
+      "sv": "Arbetade hos",
+      "en": "Worked at",
+      "de": "Arbeitete bei"
+     },
+     "tekst": {
+      "no": "Singers symaskinfabrikk i Clydebank, til 1911",
+      "da": "Singers symaskinefabrik i Clydebank, til 1911",
+      "sv": "Singers symaskinsfabrik i Clydebank, till 1911",
+      "en": "Singer’s sewing machine factory in Clydebank, until 1911",
+      "de": "Singers Nähmaschinenfabrik in Clydebank, bis 1911"
+     },
+     "kilder": [
+      "wikipedia-jane-rae",
+      "wdc-jane-rae"
+     ]
+    },
+    {
+     "id": "avdeling",
+     "tittel": {
+      "no": "Avdeling",
+      "da": "Afdeling",
+      "sv": "Avdelning",
+      "en": "Department",
+      "de": "Abteilung"
+     },
+     "tekst": {
+      "no": "Nåleavdelingen, «Needle Flat»",
+      "da": "Nåleafdelingen, »Needle Flat«",
+      "sv": "Nålavdelningen, ”Needle Flat”",
+      "en": "The needle department, the “Needle Flat”",
+      "de": "Die Nadelabteilung, „Needle Flat“"
+     },
+     "kilder": [
+      "wikipedia-jane-rae",
+      "clydebankpost-jane-rae-2013"
+     ]
+    },
+    {
+     "id": "kjent",
+     "tittel": {
+      "no": "Kjent for",
+      "da": "Kendt for",
+      "sv": "Känd för",
+      "en": "Known for",
+      "de": "Bekannt für"
+     },
+     "tekst": {
+      "no": "En av lederne i [[singerstreiken|streiken i 1911]]",
+      "da": "En af lederne i [[singerstreiken|strejken i 1911]]",
+      "sv": "En av ledarna i [[singerstreiken|strejken 1911]]",
+      "en": "One of the leaders of [[singerstreiken|the strike of 1911]]",
+      "de": "Als eine der Führenden im [[singerstreiken|Streik von 1911]]"
+     },
+     "kilder": [
+      "griffin-clydeside"
+     ]
+    },
+    {
+     "id": "folkevalgt",
+     "tittel": {
+      "no": "Folkevalgt",
+      "da": "Folkevalgt",
+      "sv": "Förtroendevald",
+      "en": "Councillor",
+      "de": "Stadträtin"
+     },
+     "tekst": {
+      "no": "Bystyret i Clydebank, 1922–1928",
+      "da": "Byrådet i Clydebank, 1922–1928",
+      "sv": "Stadsfullmäktige i Clydebank, 1922–1928",
+      "en": "Clydebank Town Council, 1922–1928",
+      "de": "Stadtrat von Clydebank, 1922–1928"
+     },
+     "kilder": [
+      "wikipedia-jane-rae",
+      "wdc-jane-rae"
+     ]
+    },
+    {
+     "id": "symaskiner",
+     "tittel": {
+      "no": "Symaskiner fra fabrikken i hennes tid",
+      "da": "Symaskiner fra fabrikken i hendes tid",
+      "sv": "Symaskiner från fabriken på hennes tid",
+      "en": "Sewing machines from the factory in her time",
+      "de": "Nähmaschinen aus der Fabrik zu ihrer Zeit"
+     },
+     "tekst": {
+      "no": "Singer 48K og Singer 66K",
+      "da": "Singer 48K og Singer 66K",
+      "sv": "Singer 48K och Singer 66K",
+      "en": "Singer 48K and Singer 66K",
+      "de": "Singer 48K und Singer 66K"
+     },
+     "kilder": [
+      "ssi-48",
+      "ssi-66"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inn",
+   "tittel": {
+    "no": "Innledning",
+    "da": "Indledning",
+    "sv": "Inledning",
+    "en": "Introduction",
+    "de": "Einleitung"
+   },
+   "avsnitt": [
+    {
+     "id": "innledning-1",
+     "tekst": {
+      "no": "Jane Rae produserte ikke hele symaskiner. Hun arbeidet i avdelingen for nåler på Singers fabrikk i Clydebank. I 1911 ble hun en av lederne i den store streiken på fabrikken, og mistet arbeidet. Elleve år senere ble hun valgt inn i byens styre.",
+      "da": "Jane Rae producerede ikke hele symaskiner. Hun arbejdede i afdelingen for nåle på Singers fabrik i Clydebank. I 1911 blev hun en af lederne i den store strejke på fabrikken og mistede arbejdet. Elleve år senere blev hun valgt ind i byens råd.",
+      "sv": "Jane Rae tillverkade inte hela symaskiner. Hon arbetade på avdelningen för nålar på Singers fabrik i Clydebank. 1911 blev hon en av ledarna i den stora strejken på fabriken och förlorade arbetet. Elva år senare valdes hon in i stadens styrelse.",
+      "en": "Jane Rae did not produce whole sewing machines. She worked in the needle department of Singer’s factory in Clydebank. In 1911 she became one of the leaders of the great strike at the factory, and lost her job. Eleven years later she was elected to the town council.",
+      "de": "Jane Rae stellte keine ganzen Nähmaschinen her. Sie arbeitete in der Nadelabteilung von Singers Fabrik in Clydebank. 1911 wurde sie eine der Führenden im großen Streik der Fabrik und verlor ihre Arbeit. Elf Jahre später wurde sie in den Rat der Stadt gewählt."
+     },
+     "kilder": [
+      "wikipedia-jane-rae",
+      "griffin-clydeside"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bakgrunn",
+   "tittel": {
+    "no": "Bakgrunn",
+    "da": "Baggrund",
+    "sv": "Bakgrund",
+    "en": "Background",
+    "de": "Herkunft"
+   },
+   "avsnitt": [
+    {
+     "id": "foreldrene",
+     "tekst": {
+      "no": "Rae var datter av Elizabeth Cossens og jernvarehandleren Livingston Rae. Familien flyttet senere til Clydebank. Når det var, og når hun begynte på fabrikken, er ikke kjent.",
+      "da": "Rae var datter af Elizabeth Cossens og isenkræmmeren Livingston Rae. Familien flyttede senere til Clydebank. Hvornår det var, og hvornår hun begyndte på fabrikken, vides ikke.",
+      "sv": "Rae var dotter till Elizabeth Cossens och järnhandlaren Livingston Rae. Familjen flyttade senare till Clydebank. När det var, och när hon började på fabriken, är inte känt.",
+      "en": "Rae was the daughter of Elizabeth Cossens and the ironmonger Livingston Rae. The family later moved to Clydebank. When that was, and when she started at the factory, is not known.",
+      "de": "Rae war die Tochter von Elizabeth Cossens und dem Eisenwarenhändler Livingston Rae. Die Familie zog später nach Clydebank. Wann das war und wann sie in der Fabrik anfing, ist nicht bekannt."
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naalene",
+   "tittel": {
+    "no": "Blant nålene",
+    "da": "Blandt nålene",
+    "sv": "Bland nålarna",
+    "en": "Among the needles",
+    "de": "Zwischen den Nadeln"
+   },
+   "avsnitt": [
+    {
+     "id": "avdelingen",
+     "tekst": {
+      "no": "I nåleavdelingen ble symaskinnåler produsert, sortert og kontrollert. Hvilken av oppgavene Rae hadde, er ikke kjent.",
+      "da": "I nåleafdelingen blev symaskinenåle produceret, sorteret og kontrolleret. Hvilken af opgaverne Rae havde, vides ikke.",
+      "sv": "På nålavdelningen tillverkades, sorterades och kontrollerades symaskinsnålar. Vilken av uppgifterna Rae hade är inte känt.",
+      "en": "In the needle department, sewing machine needles were made, sorted and checked. Which of these tasks Rae had is not known.",
+      "de": "In der Nadelabteilung wurden Nähmaschinennadeln hergestellt, sortiert und geprüft. Welche dieser Aufgaben Rae hatte, ist nicht bekannt."
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    },
+    {
+     "id": "flere-avdelinger",
+     "tekst": {
+      "no": "Kommunen skriver at hun arbeidet i flere avdelinger, og at hun ble sagt opp sammen med kollegene i avdelingen for polering. Begge deler kan være riktig: Hun kan ha byttet avdeling.",
+      "da": "Kommunen skriver, at hun arbejdede i flere afdelinger, og at hun blev fyret sammen med kollegerne i afdelingen for polering. Begge dele kan være rigtigt: Hun kan have skiftet afdeling.",
+      "sv": "Kommunen skriver att hon arbetade på flera avdelningar och att hon sades upp tillsammans med kollegerna på avdelningen för polering. Båda delarna kan stämma: Hon kan ha bytt avdelning.",
+      "en": "The local council writes that she worked in several departments, and that she was dismissed along with her colleagues in the polishing department. Both may be right: she may have changed departments.",
+      "de": "Die Gemeinde schreibt, sie habe in mehreren Abteilungen gearbeitet und sei zusammen mit den Kolleginnen und Kollegen der Polierabteilung entlassen worden. Beides kann stimmen: Sie kann die Abteilung gewechselt haben."
+     },
+     "kilder": [
+      "wikipedia-jane-rae",
+      "wdc-jane-rae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "streiken",
+   "tittel": {
+    "no": "Streiken",
+    "da": "Strejken",
+    "sv": "Strejken",
+    "en": "The strike",
+    "de": "Der Streik"
+   },
+   "avsnitt": [
+    {
+     "id": "de-tolv",
+     "tekst": {
+      "no": "I mars 1911 la tolv kvinner som polerte symaskinskap, ned arbeidet, og det meste av fabrikken fulgte etter. Rae var 38 år.",
+      "da": "I marts 1911 nedlagde tolv kvinder, der polerede symaskineskabe, arbejdet, og det meste af fabrikken fulgte efter. Rae var 38 år.",
+      "sv": "I mars 1911 lade tolv kvinnor som polerade symaskinsskåp ned arbetet, och det mesta av fabriken följde efter. Rae var 38 år.",
+      "en": "In March 1911 twelve women who polished sewing machine cabinets stopped work, and most of the factory followed. Rae was 38.",
+      "de": "Im März 1911 legten zwölf Frauen, die Nähmaschinenschränke polierten, die Arbeit nieder, und der größte Teil der Fabrik folgte. Rae war 38 Jahre alt."
+     },
+     "kilder": [
+      "maguiness-singer-1911",
+      "wikipedia-jane-rae"
+     ]
+    },
+    {
+     "id": "lederne",
+     "tekst": {
+      "no": "Hun arbeidet ikke sammen med de tolv, etter det kildene forteller, men er regnet blant lederne som sto fram i streiken, sammen med Fanny Abbott, [[arthur-macmanus|Arthur MacManus]] og Tom Bell.",
+      "da": "Hun arbejdede ikke sammen med de tolv, efter hvad kilderne fortæller, men regnes blandt de ledere, der trådte frem i strejken, sammen med Fanny Abbott, [[arthur-macmanus|Arthur MacManus]] og Tom Bell.",
+      "sv": "Hon arbetade inte tillsammans med de tolv, enligt vad källorna berättar, men räknas till de ledare som trädde fram i strejken, tillsammans med Fanny Abbott, [[arthur-macmanus|Arthur MacManus]] och Tom Bell.",
+      "en": "She did not work with the twelve, as far as the sources tell, but is counted among the leaders who came forward in the strike, together with Fanny Abbott, [[arthur-macmanus|Arthur MacManus]] and Tom Bell.",
+      "de": "Sie arbeitete nicht mit den zwölf zusammen, soweit die Quellen berichten, zählt aber mit Fanny Abbott, [[arthur-macmanus|Arthur MacManus]] und Tom Bell zu den Führenden, die im Streik hervortraten."
+     },
+     "enkel": {
+      "no": [
+       "etter det kildene forteller",
+       "etter det som er kjent"
+      ],
+      "da": [
+       "efter hvad kilderne fortæller",
+       "efter hvad der vides"
+      ],
+      "sv": [
+       "enligt vad källorna berättar",
+       "såvitt känt"
+      ],
+      "en": [
+       "as far as the sources tell",
+       "as far as is known"
+      ],
+      "de": [
+       "soweit die Quellen berichten",
+       "soweit bekannt"
+      ]
+     },
+     "kilder": [
+      "griffin-clydeside"
+     ]
+    },
+    {
+     "id": "mistet-arbeidet",
+     "tekst": {
+      "no": "Hva hun gjorde fra dag til dag i de tre ukene, er ikke funnet beskrevet. Etterpå mistet omtrent 400 arbeidet, og Rae var en av dem. Hele forløpet står i artikkelen om [[singerstreiken|de tolv som polerte skapene]].",
+      "da": "Hvad hun gjorde fra dag til dag i de tre uger, er ikke fundet beskrevet. Bagefter mistede omkring 400 arbejdet, og Rae var en af dem. Hele forløbet står i artiklen om [[singerstreiken|de tolv, der polerede skabene]].",
+      "sv": "Vad hon gjorde från dag till dag under de tre veckorna har inte hittats beskrivet. Efteråt förlorade omkring 400 arbetet, och Rae var en av dem. Hela förloppet finns i artikeln om [[singerstreiken|de tolv som polerade skåpen]].",
+      "en": "No description has been found of what she did from day to day in those three weeks. Afterwards about 400 people lost their jobs, and Rae was one of them. The whole course of events is told in the article on [[singerstreiken|the twelve who polished the cabinets]].",
+      "de": "Was sie in den drei Wochen Tag für Tag tat, ist nirgends beschrieben gefunden worden. Danach verloren etwa 400 Menschen ihre Arbeit, und Rae war eine von ihnen. Der ganze Verlauf steht im Artikel über [[singerstreiken|die zwölf, die die Schränke polierten]]."
+     },
+     "kilder": [
+      "griffin-clydeside",
+      "wikipedia-jane-rae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "politikken",
+   "tittel": {
+    "no": "Politikken",
+    "da": "Politikken",
+    "sv": "Politiken",
+    "en": "Politics",
+    "de": "Die Politik"
+   },
+   "avsnitt": [
+    {
+     "id": "partiet",
+     "tekst": {
+      "no": "Rae hadde hørt sosialisten Keir Hardie tale og meldte seg inn i Independent Labour Party. I 1913 ble hun sekretær for partiets avdeling i Clydebank.",
+      "da": "Rae havde hørt socialisten Keir Hardie tale og meldte sig ind i Independent Labour Party. I 1913 blev hun sekretær for partiets afdeling i Clydebank.",
+      "sv": "Rae hade hört socialisten Keir Hardie tala och gick med i Independent Labour Party. 1913 blev hon sekreterare för partiets avdelning i Clydebank.",
+      "en": "Rae had heard the socialist Keir Hardie speak and joined the Independent Labour Party. In 1913 she became secretary of the party’s Clydebank branch.",
+      "de": "Rae hatte den Sozialisten Keir Hardie reden gehört und trat der Independent Labour Party bei. 1913 wurde sie Sekretärin der Ortsgruppe in Clydebank."
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    },
+    {
+     "id": "stemmerett",
+     "tekst": {
+      "no": "Hun arbeidet også for stemmerett for kvinner, mot krig, for avhold og for samvirke, og ledet et møte i rådhuset der Emmeline Pankhurst talte.",
+      "da": "Hun arbejdede også for stemmeret til kvinder, mod krig, for afholdenhed og for andelsbevægelsen, og hun ledede et møde på rådhuset, hvor Emmeline Pankhurst talte.",
+      "sv": "Hon arbetade också för kvinnlig rösträtt, mot krig, för nykterhet och för kooperationen, och ledde ett möte i stadshuset där Emmeline Pankhurst talade.",
+      "en": "She also worked for votes for women, against war, for temperance and for the co-operative movement, and chaired a meeting in the town hall at which Emmeline Pankhurst spoke.",
+      "de": "Sie setzte sich auch für das Frauenwahlrecht, gegen den Krieg, für Abstinenz und für die Genossenschaften ein und leitete eine Versammlung im Rathaus, auf der Emmeline Pankhurst sprach."
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    },
+    {
+     "id": "bystyret",
+     "tekst": {
+      "no": "I 1922 ble hun valgt inn i bystyret for Labour og satt til 1928. Hun ledet også skolestyret i Dunbartonshire i Skottland.",
+      "da": "I 1922 blev hun valgt ind i byrådet for Labour og sad til 1928. Hun ledede også skolestyrelsen i Dunbartonshire i Skotland.",
+      "sv": "1922 valdes hon in i stadsfullmäktige för Labour och satt till 1928. Hon ledde också skolstyrelsen i Dunbartonshire i Skottland.",
+      "en": "In 1922 she was elected to the town council for Labour and served until 1928. She also chaired the education authority in Dunbartonshire, Scotland.",
+      "de": "1922 wurde sie für Labour in den Stadtrat gewählt, dem sie bis 1928 angehörte. Sie leitete auch die Schulbehörde von Dunbartonshire in Schottland."
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    },
+    {
+     "id": "motstanderen",
+     "tekst": {
+      "no": "Da hun sluttet, sa en politisk motstander at hun hadde gruet seg til å arbeide med Rae, men at de respekterte hverandre: Barnas skolegang sto over politikken.",
+      "da": "Da hun holdt op, sagde en politisk modstander, at hun havde gruet for at arbejde sammen med Rae, men at de respekterede hinanden: Børnenes skolegang stod over politikken.",
+      "sv": "När hon slutade sade en politisk motståndare att hon hade bävat för att arbeta med Rae, men att de respekterade varandra: Barnens skolgång stod över politiken.",
+      "en": "When she stepped down, a political opponent said that she had dreaded working with Rae, but that they respected each other: the children’s education stood above politics.",
+      "de": "Als sie ausschied, sagte eine politische Gegnerin, sie habe sich vor der Zusammenarbeit mit Rae gefürchtet, doch sie hätten einander geachtet: Die Bildung der Kinder stehe über der Politik."
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    },
+    {
+     "id": "fredsdommer",
+     "tekst": {
+      "no": "Rae var dessuten fredsdommer. Hun var kjent for å dømme menn som mishandlet kvinner, til de strengeste straffene loven ga.",
+      "da": "Rae var desuden fredsdommer. Hun var kendt for at idømme mænd, der mishandlede kvinder, de strengeste straffe, loven gav.",
+      "sv": "Rae var dessutom fredsdomare. Hon var känd för att döma män som misshandlade kvinnor till de strängaste straff lagen medgav.",
+      "en": "Rae was also a justice of the peace. She was known for giving men who abused women the harshest sentences the law allowed.",
+      "de": "Rae war außerdem Friedensrichterin. Sie war dafür bekannt, Männer, die Frauen misshandelten, zu den härtesten Strafen zu verurteilen, die das Gesetz zuließ."
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "senere",
+   "tittel": {
+    "no": "Senere år",
+    "da": "Senere år",
+    "sv": "Senare år",
+    "en": "Later years",
+    "de": "Spätere Jahre"
+   },
+   "avsnitt": [
+    {
+     "id": "australia",
+     "tekst": {
+      "no": "I 1929 giftet Rae seg med Alfred Coates, en venn gjennom mange år, og flyttet med ham til Australia.",
+      "da": "I 1929 giftede Rae sig med Alfred Coates, en ven gennem mange år, og flyttede med ham til Australien.",
+      "sv": "1929 gifte sig Rae med Alfred Coates, en vän sedan många år, och flyttade med honom till Australien.",
+      "en": "In 1929 Rae married Alfred Coates, a friend of many years, and moved with him to Australia.",
+      "de": "1929 heiratete Rae Alfred Coates, einen langjährigen Freund, und zog mit ihm nach Australien."
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    },
+    {
+     "id": "kanaloyene",
+     "tekst": {
+      "no": "I 1938 dro de til de britiske Kanaløyene. Under andre verdenskrig ble øyene okkupert av Tyskland. Rae så hvordan sovjetiske krigsfanger ble mishandlet der, og ødela sine egne sosialistiske bøker og papirer av forsiktighet.",
+      "da": "I 1938 tog de til de britiske Kanaløer. Under anden verdenskrig blev øerne besat af Tyskland. Rae så, hvordan sovjetiske krigsfanger blev mishandlet der, og ødelagde sine egne socialistiske bøger og papirer af forsigtighed.",
+      "sv": "1938 for de till de brittiska Kanalöarna. Under andra världskriget ockuperades öarna av Tyskland. Rae såg hur sovjetiska krigsfångar misshandlades där och förstörde sina egna socialistiska böcker och papper av försiktighet.",
+      "en": "In 1938 they went to the British Channel Islands. During the Second World War the islands were occupied by Germany. Rae saw how Soviet prisoners of war were ill-treated there, and destroyed her own socialist books and papers as a precaution.",
+      "de": "1938 gingen sie auf die britischen Kanalinseln. Im Zweiten Weltkrieg wurden die Inseln von Deutschland besetzt. Rae sah, wie dort sowjetische Kriegsgefangene misshandelt wurden, und vernichtete vorsichtshalber ihre eigenen sozialistischen Bücher und Papiere."
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    },
+    {
+     "id": "tilbake",
+     "tekst": {
+      "no": "Etter at Coates var død, flyttet hun tilbake til Clydebank. Der bodde hun til hun døde i 1959.",
+      "da": "Efter at Coates var død, flyttede hun tilbage til Clydebank. Der boede hun, til hun døde i 1959.",
+      "sv": "Efter att Coates hade dött flyttade hon tillbaka till Clydebank. Där bodde hon till sin död 1959.",
+      "en": "After Coates had died, she moved back to Clydebank. She lived there until her death in 1959.",
+      "de": "Nach dem Tod von Coates zog sie zurück nach Clydebank. Dort lebte sie bis zu ihrem Tod 1959."
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ettertid",
+   "tittel": {
+    "no": "Ettertid",
+    "da": "Eftertid",
+    "sv": "Eftervärld",
+    "en": "Legacy",
+    "de": "Nachwirkung"
+   },
+   "avsnitt": [
+    {
+     "id": "minneplate",
+     "tekst": {
+      "no": "I 2013 fikk Rae en minneplate i hagen ved rådhuset i Clydebank.",
+      "da": "I 2013 fik Rae en mindeplade i haven ved rådhuset i Clydebank.",
+      "sv": "2013 fick Rae en minnestavla i trädgården vid stadshuset i Clydebank.",
+      "en": "In 2013 a memorial plaque to Rae was placed in the gardens of Clydebank Town Hall.",
+      "de": "2013 erhielt Rae eine Gedenktafel im Garten des Rathauses von Clydebank."
+     },
+     "kilder": [
+      "wikipedia-jane-rae",
+      "clydebankpost-jane-rae-2013"
+     ]
+    },
+    {
+     "id": "gardens",
+     "tekst": {
+      "no": "Et boligområde i byen har også et sted oppkalt etter henne, Jane Rae Gardens.",
+      "da": "Et boligområde i byen har også et sted opkaldt efter hende, Jane Rae Gardens.",
+      "sv": "Ett bostadsområde i staden har också en plats uppkallad efter henne, Jane Rae Gardens.",
+      "en": "A housing estate in the town also has a place named after her, Jane Rae Gardens.",
+      "de": "Auch in einer Wohnsiedlung der Stadt trägt ein Ort ihren Namen: Jane Rae Gardens."
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usikkert",
+   "tittel": {
+    "no": "Usikkert eller ukjent",
+    "da": "Usikkert eller ukendt",
+    "sv": "Osäkert eller okänt",
+    "en": "Uncertain or unknown",
+    "de": "Ungewiss oder unbekannt"
+   },
+   "avsnitt": [
+    {
+     "id": "egne-ord",
+     "tittel": {
+      "no": "Hennes egne ord",
+      "da": "Hendes egne ord",
+      "sv": "Hennes egna ord",
+      "en": "Her own words",
+      "de": "Ihre eigenen Worte"
+     },
+     "tekst": {
+      "no": "Er ikke funnet. At hun selv ødela papirene sine, kan være noe av grunnen.",
+      "da": "Er ikke fundet. At hun selv ødelagde sine papirer, kan være en del af grunden.",
+      "sv": "Har inte hittats. Att hon själv förstörde sina papper kan vara en del av förklaringen.",
+      "en": "Have not been found. That she destroyed her own papers may be part of the reason.",
+      "de": "Wurden nicht gefunden. Dass sie ihre Papiere selbst vernichtete, kann einer der Gründe sein."
+     },
+     "kilder": [
+      "wikipedia-jane-rae"
+     ]
+    },
+    {
+     "id": "fodested",
+     "tittel": {
+      "no": "Fødested",
+      "da": "Fødested",
+      "sv": "Födelseort",
+      "en": "Place of birth",
+      "de": "Geburtsort"
+     },
+     "tekst": {
+      "no": "Denny eller Bonnybridge.",
+      "da": "Denny eller Bonnybridge.",
+      "sv": "Denny eller Bonnybridge.",
+      "en": "Denny or Bonnybridge.",
+      "de": "Denny oder Bonnybridge."
+     },
+     "kilder": [
+      "wikipedia-jane-rae",
+      "clydebankpost-jane-rae-2013"
+     ]
+    },
+    {
+     "id": "tilbake-aar",
+     "tittel": {
+      "no": "Året hun kom tilbake til Clydebank",
+      "da": "Året, hun kom tilbage til Clydebank",
+      "sv": "Året hon kom tillbaka till Clydebank",
+      "en": "The year she returned to Clydebank",
+      "de": "Das Jahr ihrer Rückkehr nach Clydebank"
+     },
+     "tekst": {
+      "no": "1946 eller 1947.",
+      "da": "1946 eller 1947.",
+      "sv": "1946 eller 1947.",
+      "en": "1946 or 1947.",
+      "de": "1946 oder 1947."
+     },
+     "kilder": [
+      "wikipedia-jane-rae",
+      "wdc-jane-rae",
+      "clydebankpost-jane-rae-2013"
+     ]
+    },
+    {
+     "id": "husleiestreiken",
+     "tittel": {
+      "no": "Husleiestreiken",
+      "da": "Huslejestrejken",
+      "sv": "Hyresstrejken",
+      "en": "The rent strike",
+      "de": "Der Mietstreik"
+     },
+     "tekst": {
+      "no": "Kildene er enige om at hun var med, men kommunen tidfester den til 1920-årene.",
+      "da": "Kilderne er enige om, at hun var med, men kommunen tidsfæster den til 1920’erne.",
+      "sv": "Källorna är eniga om att hon var med, men kommunen tidsbestämmer den till 1920-talet.",
+      "en": "The sources agree that she took part, but the local council dates it to the 1920s.",
+      "de": "Die Quellen sind sich einig, dass sie dabei war, doch die Gemeinde datiert ihn auf die 1920er-Jahre."
+     },
+     "enkel": {
+      "no": [
+       "Kildene er enige om at",
+       "Det er enighet om at"
+      ],
+      "da": [
+       "Kilderne er enige om, at",
+       "Der er enighed om, at"
+      ],
+      "sv": [
+       "Källorna är eniga om att",
+       "Det råder enighet om att"
+      ],
+      "en": [
+       "The sources agree that",
+       "It is agreed that"
+      ],
+      "de": [
+       "Die Quellen sind sich einig, dass",
+       "Einigkeit besteht darüber, dass"
+      ]
+     },
+     "kilder": [
+      "wikipedia-jane-rae",
+      "wdc-jane-rae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "videre",
+   "tittel": {
+    "no": "Les videre",
+    "da": "Læs videre",
+    "sv": "Läs vidare",
+    "en": "Read on",
+    "de": "Weiterlesen"
+   },
+   "avsnitt": [
+    {
+     "id": "neste",
+     "tekst": {
+      "no": "Hva slags arbeid var det å spisse nålene? Les om [[arthur-macmanus|Arthur MacManus]].",
+      "da": "Hvad var det for et arbejde at spidse nålene? Læs om [[arthur-macmanus|Arthur MacManus]].",
+      "sv": "Vad var det för arbete att spetsa nålarna? Läs om [[arthur-macmanus|Arthur MacManus]].",
+      "en": "What kind of work was it to point the needles? Read about [[arthur-macmanus|Arthur MacManus]].",
+      "de": "Was war das für eine Arbeit, die Nadeln zu spitzen? Lesen Sie über [[arthur-macmanus|Arthur MacManus]]."
+     },
+     "kilder": [
+      "griffin-clydeside"
+     ]
+    }
+   ]
+  }
+ ]
+}

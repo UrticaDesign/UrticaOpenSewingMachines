@@ -60,7 +60,7 @@ Jugoslavisk rettsømsmaskin fra Zadar.
 
 ## Historien
 
-Mekanikeren Šime Pavić gjorde konstruksjonen ferdig i Zadar i 1955. Serieproduksjonen på fabrikken begynte i 1958, med lisens fra Necchi. I 1969 var over 100 000 symaskiner laget. (596)
+Mekanikeren Šime Pavić gjorde konstruksjonen ferdig i Zadar i Kroatia i 1955. Serieproduksjonen på fabrikken begynte i 1958, med lisens fra Necchi. I 1969 var over 100 000 symaskiner laget. (596)
 
 
 ## Dette er spesielt

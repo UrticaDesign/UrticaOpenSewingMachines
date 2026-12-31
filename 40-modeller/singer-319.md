@@ -50,7 +50,7 @@ Zigzagmaskin med taster på toppen for mønstrene.
 
 ## Historien
 
-Singer 319K ble laget i Kilbowie fra 1956 til 1961. Singer 320K er samme symaskin med friarm og kom i 1958. (468)
+Singer 319K ble laget i Kilbowie i Skottland fra 1956 til 1961. Singer 320K er samme symaskin med friarm og kom i 1958. (468)
 
 
 ## Dette er spesielt

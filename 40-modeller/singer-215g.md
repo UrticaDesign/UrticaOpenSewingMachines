@@ -74,7 +74,7 @@ Tysk Singer i støpejern. Serienummeret begynner med PA.
 
 ## Historien
 
-Firmaet Singer overtok symaskinfabrikken Haid und Neu i Karlsruhe i 1954 og drev den til 1982. (434)
+Firmaet Singer overtok symaskinfabrikken Haid und Neu i Karlsruhe i Tyskland i 1954 og drev den til 1982. (434)
 
 Singer 215G ble produsert på denne fabrikken i Karlsruhe. (433)
 

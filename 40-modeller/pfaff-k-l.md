@@ -62,7 +62,7 @@ Pfaff med svingskyttel, for tråkke, hånd eller begge deler.
 
 ## Historien
 
-Pfaff K er kjent fra omtrent 1901, og en bruksanvisning for K og L er fra omtrent 1908. Symaskinene ble produsert på Pfaffs fabrikk i Kaiserslautern. (429, 149)
+Pfaff K er kjent fra omtrent 1901, og en bruksanvisning for K og L er fra omtrent 1908. Symaskinene ble produsert på Pfaffs fabrikk i Kaiserslautern i Tyskland. (429, 149)
 
 
 ## Dette er spesielt

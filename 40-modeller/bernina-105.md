@@ -73,7 +73,7 @@ Den første husholdningssymaskinen med navnet Bernina.
 
 ## Historien
 
-105 var den første husholdningssymaskinen som ble solgt som Bernina. Wilhelm Brütsch konstruerte den, og den ble laget på Fritz Gegaufs fabrikk i Steckborn fra 1932. (537, 538)
+105 var den første husholdningssymaskinen som ble solgt som Bernina. Wilhelm Brütsch konstruerte den, og den ble laget på Fritz Gegaufs fabrikk i Steckborn i Sveits fra 1932. (537, 538)
 
 
 ## Dette er spesielt

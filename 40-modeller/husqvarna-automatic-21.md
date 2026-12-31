@@ -76,9 +76,9 @@ sources:
     tittel: "Husqvarna 21 Automatic"
     url: "https://web.archive.org/web/20240713053310/http://ermanarik.therealviking.com/hva21.htm"
     ressurstype: "nettside"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2026-12-30"
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Oppgir tidlig 21 til 1955–58, 21A til 1958–61 og 21E til 1961–66. Friarm, roterende griper, rettsøm, zigzagsøm og mønstersøm. 9 kg uten koffert."

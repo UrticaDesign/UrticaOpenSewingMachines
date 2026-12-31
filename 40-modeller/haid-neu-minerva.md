@@ -50,7 +50,7 @@ Tråkkemaskin med skyttel og lang spole.
 
 ## Historien
 
-Minerva ble laget av Haid & Neu i Karlsruhe. Et kjent eksemplar er fra 1927. (474)
+Minerva ble laget av Haid & Neu i Karlsruhe i Tyskland. Et kjent eksemplar er fra 1927. (474)
 
 
 ## Dette er spesielt

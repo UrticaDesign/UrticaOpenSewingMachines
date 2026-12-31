@@ -27,6 +27,7 @@ label.kryss{display:flex;gap:10px;align-items:flex-start;min-height:32px;padding
 .varsel{background:#fdf0b5;color:#2a2200;padding:9px 0;font-size:15px}
 .toppfelt{background:var(--topp);color:var(--ink)}
 .toppfelt a{color:inherit}
+.medlogo>.bredde{position:relative}.logo{position:absolute;top:10px;right:20px;width:52px;height:auto;opacity:.85;pointer-events:none}@media(min-width:701px){.medlogo nav{padding-right:70px}}
 nav{display:flex;flex-wrap:wrap;gap:0 14px;align-items:center;padding:10px 0;font-size:16px}
 nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 nav a:hover,nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px}
@@ -121,16 +122,22 @@ ul.grupper{list-style:none;padding:0;margin:0 0 20px;display:grid;grid-template-
 h1, h2, h3, .knapp, button, label, dt, dd { overflow-wrap: anywhere; hyphens: auto; }
 /* Slik virker symaskinen */
 .figur{display:block;width:100%;height:auto}.virker{margin-top:36px}.virker h2:focus,.ord h2:focus{outline:0}
-.vviser{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 36px;align-items:start;margin-bottom:16px}.vsting{background:var(--flate);border-radius:8px}
-.vforklar{min-height:9.5em}.vforklar h3{margin-bottom:.3em}.vforklar p{margin:0}
-.vdeler{list-style:none;margin:0;padding:0}.vdeler li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:5px 0}.vnr{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--felt);color:var(--paafelt);font-size:14px;font-weight:700}
+.vviser,.vfilm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 36px;align-items:start;margin-bottom:16px}.vsting{background:var(--flate);border-radius:8px}.virker.foerst{margin-top:20px}
+.vforklar{min-height:9.5em}.vforklar h3{margin-bottom:.3em}.vforklar h3::first-letter{text-transform:uppercase}.vforklar p{margin:0}
+.vtrykk{position:relative}.vpunkt{position:absolute;width:44px;height:44px;min-height:0;margin:-22px 0 0 -22px;padding:0;border:0;background:none;display:grid;place-items:center}.vpunkt span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--felt);color:var(--paafelt);font-size:15px;font-weight:700;line-height:1;box-shadow:0 0 0 2px #fff}.vpunkt[aria-pressed=true]{background:none;color:inherit}.vpunkt[aria-pressed=true] span{background:var(--ink);box-shadow:0 0 0 2px #fff,0 0 0 5px var(--ink)}
+.vende{fill:var(--ink)}.vende.stor{fill:var(--stopp);stroke:#fff;stroke-width:2}
+.vspill{display:inline-flex;align-items:center;gap:8px;margin-top:10px}.vspill path{fill:currentColor}.vtrykk>.vspill{position:absolute;left:8px;top:8px;margin:0;background:var(--felt);color:var(--paafelt);border-color:var(--felt)}
+.vlevende{margin:0 0 12px}.vlevende>.vkort{margin-bottom:0}
+.vsteg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px 36px}.vsteg+.nivaa{margin-top:24px}.vsteg>li{display:flex;flex-direction:column}.vsteg h3{margin:0 0 4px}.vsteg>li>p{margin:0 0 10px;flex:1 0 auto}.vboks{min-height:6.5em;margin-top:8px;padding:10px 12px;border-left:4px solid var(--felt);background:var(--flate)}.vboks p{margin:0}
+.vdeler{list-style:none;margin:0;padding:0}.vdeler li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:5px 6px;border-radius:6px}.vdeler li.valgt{background:var(--flate);box-shadow:inset 4px 0 0 var(--felt)}.vnr{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--felt);color:var(--paafelt);font-size:14px;font-weight:700}
 .vtraader{display:flex;flex-wrap:wrap;gap:4px 22px;margin:10px 0 0}.vtraader span{display:inline-flex;align-items:center;gap:8px}
+.veike{stroke:#c9d6e1;stroke-width:3}.vhjuleike{stroke:#17324a;stroke-width:3;fill:none}.vnaalpunkt{fill:#17324a;stroke:#fff;stroke-width:1.5}.vpil.bane{stroke-width:2;stroke-dasharray:4 4}
 .vkort{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:22px 28px;margin:14px 0 18px}.vkort.en{max-width:30em}.vkort figure{margin:0}.vkort figcaption{margin-top:8px;font-size:16px;color:var(--ink)}.vkort figcaption p{margin:0 0 6px}.vkort h3{margin-bottom:4px}.vkort .vtraader{grid-column:1/-1;margin:0}.vkort .figur{max-width:300px}.vkort.en .figur{max-width:none}
 .overtraad{fill:none;stroke:#c2410c;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.undertraad{fill:none;stroke:#15538d;stroke-width:3;stroke-dasharray:7 4;stroke-linejoin:round}.bak{opacity:.6}
 .vstoff{fill:#f6e7c1}.vstoff.to{fill:#ecd39a}.vtenner{fill:#5b7288}.vgriper{fill:#5f97c6;stroke:#2d608e;stroke-width:1.5}.vhus{fill:#eef4f9;stroke:#7f9bb3;stroke-width:1.5}.vspole{fill:#b9d3e8;stroke:#7f9bb3}.vnaal{fill:#7d92a5}.voye{fill:#fff;stroke:#17324a}.vfot{fill:#9fb3c4}
 .vgiver{fill:none;stroke:#46596c;stroke-width:6;stroke-linecap:round}.vspor{fill:none;stroke:#17324a;stroke-width:5;stroke-linecap:round}.vben{fill:none;stroke:#46596c;stroke-width:7}.vhjul{fill:none;stroke:#17324a;stroke-width:6}.vrem{fill:none;stroke:#7c5229;stroke-width:4}
 .vpil{fill:none;stroke:#15538d;stroke-width:3}.vpilspiss{fill:#15538d}.vmerke{fill:var(--felt)}svg:not(.modell) text.vtall:not(.kort){fill:#fff;font-weight:700}
-@media(max-width:760px){.vviser{grid-template-columns:minmax(0,1fr)}.vsting{max-width:420px}.vforklar{min-height:8.5em}}
+@media(max-width:760px){.vviser,.vfilm{grid-template-columns:minmax(0,1fr)}.vfilm .vtrykk{max-width:520px}.vforklar{min-height:7.5em}}
 .kart{position:relative;overflow:hidden;height:clamp(300px,58vh,560px);background:#d5e8f7;border:1.5px solid var(--linje);border-radius:6px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:default}.kart.naer{touch-action:none;cursor:grab}.kart>svg{position:absolute;inset:0;width:100%;height:100%}.kart path{fill:#fbfdff;stroke:#9db7cd;stroke-width:1}
 .prikk{position:absolute;width:44px;height:44px;min-height:0;margin:-22px 0 0 -22px;padding:0;border:0;background:none}.prikk>span:first-child{display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--felt);border:2px solid #fff;box-shadow:0 0 0 1px var(--felt);color:var(--paafelt);font-size:14px;font-weight:700;line-height:1}.prikk.omraade>span:first-child{border-radius:3px;background:#fff;border:4px solid var(--felt);box-shadow:0 0 0 1px #fff}.prikk.flere>span:first-child{width:34px;height:34px}.prikk.valgt>span:first-child{background:var(--ink);box-shadow:0 0 0 3px var(--ink)}
 .prikk.omraade.valgt>span:first-child{background:#fff;border-color:var(--ink)}.stedsnavn{position:absolute;left:36px;top:12px;font-size:14px;font-weight:600;line-height:20px;white-space:nowrap;pointer-events:none;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff}.stedsnavn.venstre{left:auto;right:36px}
@@ -222,7 +229,7 @@ h1, h2, h3, .knapp, button, label, dt, dd { overflow-wrap: anywhere; hyphens: au
 .personboks{float:right;width:320px;margin:0 0 20px 32px;padding:18px;background:var(--flate);border-radius:8px}.personboks dl{margin:0}.personboks dl>div{border-top:1px solid var(--linje);padding:8px 0}.personboks dl>div:first-child{border-top:0}.personboks dt{font-weight:600;font-size:15px}.personboks dd{margin:0;overflow-wrap:anywhere}
 .person figure{margin:0 0 16px}.person figure img{display:block;max-width:100%;height:auto;border-radius:4px}.person section figure{max-width:460px;margin:8px 0 24px}.person section figure img{background:#fff;border:1px solid var(--linje)}
 @media(max-width:760px){.person{display:flex;flex-direction:column}.person>*{order:2}.person>h1,.person>h1+p{order:0}.person>.personinn{order:1}.personboks{float:none;width:auto;margin:0 0 8px}}
-.fobilde{margin:20px 0 24px}.fobilde img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;border-radius:4px;border:1px solid var(--linje);background:#fff}.fobilde figcaption{margin-top:8px;font-size:15px}
+.fobilde.sybilde img{max-width:min(100%,460px);max-height:420px}.fobilde{margin:20px 0 24px}.fobilde img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;border-radius:4px;border:1px solid var(--linje);background:#fff}.fobilde figcaption{margin-top:8px;font-size:15px}
 /* Priser regnet om til leserens valuta. */
 .pris{color:var(--svak)}
 /* Forsiden med én artikkel øverst */
@@ -231,6 +238,7 @@ h1, h2, h3, .knapp, button, label, dt, dd { overflow-wrap: anywhere; hyphens: au
 .fsstor h1{hyphens:manual}.fsbilde{border-radius:8px;overflow:hidden;background:#e2eef8}.fsbilde svg,.fsbilde img{display:block;width:100%;height:auto}.fsstor img{max-height:400px;object-fit:cover;object-position:50% 20%}.fsstor figcaption{margin-top:6px}
 .fsliste{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr));gap:0 36px}.fsliste li{position:relative;display:grid;grid-template-columns:128px minmax(0,1fr);gap:18px;padding:16px 0;border-top:1.5px solid var(--linje);align-items:start}.fsliste .fsbilde svg,.fsliste .fsbilde img{height:88px;object-fit:cover;object-position:50% 20%}.fsliste .nivaa{display:block}.fsliste a{font-weight:700;font-size:19px;line-height:1.25}.fsliste a::after{content:"";position:absolute;inset:0}.fsliste p{margin:4px 0 0;font-size:16px}.fsvidere{margin:16px 0 40px}
 .fsvelger{border:0;padding:0;margin-left:auto}.fsvelger summary{font-weight:400;text-decoration:underline;text-underline-offset:3px}.fsvelger[open]{flex:1 0 100%;margin:0;padding:4px 18px 10px;background:var(--bg);border-radius:8px}.fsvelger .rad{margin:4px 0 8px}.fsvelger select{width:auto;max-width:100%;flex:0 1 330px}.fsvelger p{margin:0}
+.fshistorie{border-top:1px solid var(--linje)}.fshistorie a{display:flex;align-items:center;gap:10px;min-height:48px;font-size:19px;font-weight:700;text-underline-offset:4px}
 .fsdin{border-top:1px solid var(--linje);padding:2px 0}.fsdin .bredde{display:flex;flex-wrap:wrap;gap:0 18px;align-items:center}
 .fstid{padding:16px 0 0}.fsaar{display:flex;gap:8px;overflow-x:auto;padding:4px 20px 14px;max-width:1160px;margin:auto}.fsaar button{flex:none;padding:6px 14px}
 .fsrekke{position:relative;display:flex;gap:14px;overflow-x:auto;padding:4px max(20px,calc((100vw - 1120px)/2)) 0;background:linear-gradient(transparent 0 148px,#a8743f 148px 158px,#7c5229 158px 166px,var(--bg) 166px)}
@@ -238,3 +246,33 @@ h1, h2, h3, .knapp, button, label, dt, dd { overflow-wrap: anywhere; hyphens: au
 .toppfelt .fsart{flex:none;width:262px;display:flex;flex-direction:column;gap:4px;margin-bottom:16px;padding:14px 16px;border-radius:8px;background:var(--felt);color:var(--paafelt);text-decoration:none;line-height:1.3}.fsart strong{font-size:19px;line-height:1.2}.fsart i{margin-top:auto;font-style:normal;text-decoration:underline;text-underline-offset:3px}
 .fspanel{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px 36px;align-items:start;padding-top:36px}.fssam{list-style:none;margin:0 0 20px;padding:0}.fssam li{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--linje)}
 @media(max-width:620px){.fspanel{grid-template-columns:minmax(0,1fr)}.fsprak .fsvelger{grid-column:1/-1;margin:0}.fsprak{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fsprak strong,.fsprak .hoved{grid-column:1/-1}.fsprak .knapp{padding:9px 10px;text-align:center}.fsstor{grid-template-columns:minmax(0,1fr)}.fsstor figure{order:-1}.fsliste li{grid-template-columns:100px minmax(0,1fr);gap:14px}.fsliste .fsbilde svg,.fsliste .fsbilde img{height:70px}}
+/* Menylinjen: alltid øverst, også når siden rulles. --ml er høyden på linjen. */
+:root{--ml:58px}html{scroll-padding-top:calc(var(--ml) + 14px)}
+#linje{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1.5px solid var(--linje);box-shadow:0 2px 6px rgba(16,38,59,.08)}
+#linje>nav{display:block;padding-top:0;padding-bottom:0;position:relative}
+.mlrad{display:flex;gap:6px;align-items:center;padding:6px 0}
+.mlrad>button,.mlrad>a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:4px 14px;border:0;border-radius:6px;background:none;color:var(--ink);font-size:16px;font-weight:600;text-decoration:none;hyphens:none}
+.mlrad>[hidden]{display:none}.mlrad>#menyknapp{margin-left:auto}.mlrad>button:hover,.mlrad>a:hover,.mlrad>[aria-expanded=true],.mlrad>[aria-current=page]{background:var(--flate);text-decoration:none}
+.mlikon{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#menyliste.aapen{position:absolute;left:0;right:0;top:100%;columns:2;column-gap:36px;max-height:calc(100vh - var(--ml) - 12px);max-height:calc(100dvh - var(--ml) - 12px);overflow:auto;overscroll-behavior:contain;padding:14px 20px 24px;background:var(--bg);border:1.5px solid var(--linje);border-top:0;border-radius:0 0 8px 8px;box-shadow:0 10px 24px rgba(16,38,59,.18)}
+@media(max-width:700px){#menyliste.aapen{columns:1;border-width:0 0 1.5px;border-radius:0}.mlrad{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:2px;padding:4px 0}.mlrad>button,.mlrad>a{flex-direction:column;gap:1px;padding:4px 0;min-height:48px;font-size:13px;line-height:1.2}.mlrad>#menyknapp{margin-left:0}#linje>nav{padding-left:8px;padding-right:8px}#topp nav{padding:8px 0}}
+.nvstyr{top:var(--ml)}.plakse{top:calc(var(--ml) + var(--nvh,118px))}
+/* Innholdslisten øverst på lange sider */
+#innholdsliste{margin:4px 0 26px;padding:2px 18px 4px;border:1.5px solid var(--linje);border-radius:8px;background:var(--flate);max-width:46em}#innholdsliste>summary{font-size:17px}
+#innholdsliste ul{list-style:none;margin:0 0 10px;padding:0}#innholdsliste li button{display:block;width:100%;min-height:40px;padding:7px 0;border:0;border-radius:0;background:none;color:var(--lenke);text-align:left;text-decoration:underline;text-underline-offset:3px;hyphens:none}#innholdsliste li.under button{padding-left:22px}
+.innhbokstav{margin:4px 0 12px}.innhbokstav button{min-width:44px;padding:6px}
+/* Løpende tekst står i én spalte. Bare lenkelister og kort med bilder kan stå ved siden av hverandre. */
+.syrutenett,.kolonner,.ordliste,ul.grupper,dl.salg{display:block;max-width:46em}.ordliste{max-width:none}.kolonner>div,ul.grupper li,dl.salg>div{margin-bottom:18px}
+.stopp ol{columns:auto}.maskiner{grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr))}.innganger{grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr))}.skyliste{columns:2 220px}
+.vkort{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.vsteg{grid-template-columns:minmax(0,1fr);max-width:34em}
+/* Søk */
+mark{background:#ffe58a;color:inherit;border-radius:2px}.funnet{background:#fff3c4;box-shadow:0 0 0 6px #fff3c4;border-radius:2px}
+.sidetreff{max-width:46em;margin-bottom:14px}.sidetreff li{border-top:1px solid var(--linje);padding:12px 0}.sidetreff a{font-weight:650;font-size:18px}.sidetreff p{margin:3px 0 0}#resultat h2{margin-top:26px}
+/* Be KI lese en kilde først */
+.kiles{min-height:40px;padding:5px 12px;font-size:15px;margin:6px 0 2px}.kiliste{margin:0 0 18px}
+@media(max-width:360px){#topp nav select{max-width:100%}.maskiner li{grid-template-columns:100px minmax(0,1fr);gap:12px}.maskiner svg{width:100px}}
+@media print{#linje,#innholdsliste,.kiles{display:none!important}}
+/* lenker på ord, steder og årstall: rolige i teksten, tydelige når de brukes */
+a.ilenke{color:inherit;text-decoration:underline dotted;text-decoration-color:#15538d;text-decoration-thickness:1.5px;text-underline-offset:3px}a.ilenke:hover,a.ilenke:focus-visible{color:#15538d;text-decoration-style:solid}
+.tidslinje li.valgtaar{background:#fff3c4}.tidslinje li{scroll-margin-top:calc(var(--ml,56px) + 12px)}

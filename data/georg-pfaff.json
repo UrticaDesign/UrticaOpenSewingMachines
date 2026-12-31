@@ -1,0 +1,1173 @@
+{
+ "tittel": {
+  "no": "Georg Pfaff",
+  "da": "Georg Pfaff",
+  "sv": "Georg Pfaff",
+  "en": "Georg Pfaff",
+  "de": "Georg Pfaff"
+ },
+ "ingress": {
+  "no": "Tysk symaskinfabrikant, 1853–1917",
+  "da": "Tysk symaskinefabrikant, 1853–1917",
+  "sv": "Tysk symaskinsfabrikant, 1853–1917",
+  "en": "German sewing machine manufacturer, 1853–1917",
+  "de": "Deutscher Nähmaschinenfabrikant, 1853–1917"
+ },
+ "forbehold": {
+  "no": "Dødsårsaken er oppgitt bare ett sted. Hvordan han var som leder, er ikke kjent.",
+  "da": "Dødsårsagen er kun angivet ét sted. Hvordan han var som leder, vides ikke.",
+  "sv": "Dödsorsaken anges bara på ett ställe. Hur han var som chef är inte känt.",
+  "en": "The cause of death is given in only one place. What he was like as head of the company is not known.",
+  "de": "Die Todesursache ist nur an einer Stelle angegeben. Wie er als Chef war, ist nicht bekannt."
+ },
+ "person": true,
+ "deler": [
+  {
+   "id": "fakta",
+   "tittel": {
+    "no": "Kort om",
+    "da": "Kort om",
+    "sv": "Kort om",
+    "en": "At a glance",
+    "de": "Kurz gefasst"
+   },
+   "avsnitt": [
+    {
+     "id": "fodt",
+     "tittel": {
+      "no": "Født",
+      "da": "Født",
+      "sv": "Född",
+      "en": "Born",
+      "de": "Geboren"
+     },
+     "tekst": {
+      "no": "11. mai 1853 i Kaiserslautern, Tyskland",
+      "da": "11. maj 1853 i Kaiserslautern, Tyskland",
+      "sv": "11 maj 1853 i Kaiserslautern, Tyskland",
+      "en": "11 May 1853 in Kaiserslautern, Germany",
+      "de": "11. Mai 1853 in Kaiserslautern, Deutschland"
+     },
+     "kilder": [
+      "ndb-pfaff-georg",
+      "wikipedia-georg-pfaff"
+     ]
+    },
+    {
+     "id": "dod",
+     "tittel": {
+      "no": "Død",
+      "da": "Død",
+      "sv": "Död",
+      "en": "Died",
+      "de": "Gestorben"
+     },
+     "tekst": {
+      "no": "21. april 1917 i Kaiserslautern, 63 år gammel",
+      "da": "21. april 1917 i Kaiserslautern, 63 år gammel",
+      "sv": "21 april 1917 i Kaiserslautern, 63 år gammal",
+      "en": "21 April 1917 in Kaiserslautern, aged 63",
+      "de": "21. April 1917 in Kaiserslautern, mit 63 Jahren"
+     },
+     "kilder": [
+      "ndb-pfaff-georg",
+      "wikipedia-lina-pfaff"
+     ]
+    },
+    {
+     "id": "dodsaarsak",
+     "tittel": {
+      "no": "Dødsårsak",
+      "da": "Dødsårsag",
+      "sv": "Dödsorsak",
+      "en": "Cause of death",
+      "de": "Todesursache"
+     },
+     "tekst": {
+      "no": "Hjerteinfarkt, ifølge én kilde",
+      "da": "Hjerteinfarkt, ifølge én kilde",
+      "sv": "Hjärtinfarkt, enligt en källa",
+      "en": "Heart attack, according to one source",
+      "de": "Herzinfarkt, laut einer Quelle"
+     },
+     "kilder": [
+      "peg-kl-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "ifølge én kilde",
+       "oppgitt bare ett sted"
+      ],
+      "da": [
+       "ifølge én kilde",
+       "kun angivet ét sted"
+      ],
+      "sv": [
+       "enligt en källa",
+       "uppgivet bara på ett ställe"
+      ],
+      "en": [
+       "according to one source",
+       "given in only one place"
+      ],
+      "de": [
+       "laut einer Quelle",
+       "nur an einer Stelle angegeben"
+      ]
+     }
+    },
+    {
+     "id": "fullt-navn",
+     "tittel": {
+      "no": "Fullt navn",
+      "da": "Fulde navn",
+      "sv": "Fullständigt namn",
+      "en": "Full name",
+      "de": "Vollständiger Name"
+     },
+     "tekst": {
+      "no": "Georg Michael Pfaff, det samme som faren",
+      "da": "Georg Michael Pfaff, det samme som faren",
+      "sv": "Georg Michael Pfaff, samma som fadern",
+      "en": "Georg Michael Pfaff, the same as his father",
+      "de": "Georg Michael Pfaff, wie der Vater"
+     },
+     "kilder": [
+      "wikipedia-georg-pfaff"
+     ]
+    },
+    {
+     "id": "kalles",
+     "tittel": {
+      "no": "Omtalt som",
+      "da": "Omtalt som",
+      "sv": "Omtalad som",
+      "en": "Described as",
+      "de": "Bezeichnet als"
+     },
+     "tekst": {
+      "no": "Symaskinfabrikant («Nähmaschinenfabrikant»)",
+      "da": "Symaskinefabrikant (»Nähmaschinenfabrikant«)",
+      "sv": "Symaskinsfabrikant (”Nähmaschinenfabrikant”)",
+      "en": "Sewing machine manufacturer (“Nähmaschinenfabrikant”)",
+      "de": "„Nähmaschinenfabrikant“"
+     },
+     "kilder": [
+      "ndb-pfaff-georg"
+     ]
+    },
+    {
+     "id": "ledet",
+     "tittel": {
+      "no": "Ledet fabrikken",
+      "da": "Ledede fabrikken",
+      "sv": "Ledde fabriken",
+      "en": "Led the factory",
+      "de": "Leitete die Fabrik"
+     },
+     "tekst": {
+      "no": "1893–1917, som fabrikkeier og øverste leder («Gesamtleitung»)",
+      "da": "1893–1917, som fabriksejer og øverste leder (»Gesamtleitung«)",
+      "sv": "1893–1917, som fabriksägare och högsta chef (”Gesamtleitung”)",
+      "en": "1893–1917, as factory owner and head of the company (“Gesamtleitung”)",
+      "de": "1893–1917, als Fabrikbesitzer und oberster Leiter („Gesamtleitung“)"
+     },
+     "kilder": [
+      "pfaff-quartier-historie",
+      "wikipedia-pfaff-firma",
+      "peg-kl-pfaff",
+      "gieseler-pfaff"
+     ]
+    },
+    {
+     "id": "symaskiner",
+     "tittel": {
+      "no": "Symaskiner fra hans tid",
+      "da": "Symaskiner fra hans tid",
+      "sv": "Symaskiner från hans tid",
+      "en": "Sewing machines from his time",
+      "de": "Nähmaschinen aus seiner Zeit"
+     },
+     "tekst": {
+      "no": "Pfaff K og L, Pfaff H",
+      "da": "Pfaff K og L, Pfaff H",
+      "sv": "Pfaff K och L, Pfaff H",
+      "en": "Pfaff K and L, Pfaff H",
+      "de": "Pfaff K und L, Pfaff H"
+     },
+     "kilder": [
+      "nmv-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inn",
+   "tittel": {
+    "no": "Innledning",
+    "da": "Indledning",
+    "sv": "Inledning",
+    "en": "Introduction",
+    "de": "Einleitung"
+   },
+   "avsnitt": [
+    {
+     "id": "innledning-1",
+     "tekst": {
+      "no": "Georg Pfaff ledet symaskinfabrikken Pfaff i Kaiserslautern fra 1893 til 1917. Han var sønn av grunnleggeren og hadde samme navn som ham. I hans tid flyttet fabrikken ut av sentrum, og symaskin nummer én million ble produsert.",
+      "da": "Georg Pfaff ledede symaskinefabrikken Pfaff i Kaiserslautern fra 1893 til 1917. Han var søn af grundlæggeren og havde samme navn som ham. I hans tid flyttede fabrikken ud af centrum, og symaskine nummer en million blev produceret.",
+      "sv": "Georg Pfaff ledde symaskinsfabriken Pfaff i Kaiserslautern från 1893 till 1917. Han var son till grundaren och hade samma namn som han. Under hans tid flyttade fabriken ut från centrum, och symaskin nummer en miljon tillverkades.",
+      "en": "Georg Pfaff led the Pfaff sewing machine factory in Kaiserslautern from 1893 to 1917. He was the son of the founder and had the same name. In his time the factory moved out of the town centre, and sewing machine number one million was produced.",
+      "de": "Georg Pfaff leitete die Nähmaschinenfabrik Pfaff in Kaiserslautern von 1893 bis 1917. Er war der Sohn des Gründers und trug denselben Namen. In seiner Zeit zog die Fabrik aus der Innenstadt weg, und die einmillionste Nähmaschine wurde produziert."
+     },
+     "kilder": [
+      "wikipedia-pfaff-firma",
+      "pfaff-quartier-historie",
+      "ndb-pfaff-karl"
+     ]
+    },
+    {
+     "id": "innledning-2",
+     "tekst": {
+      "no": "Han var fabrikkeier og øverste leder. Kildene kaller ham symaskinfabrikant, «Nähmaschinenfabrikant», og sier at han overtok «Gesamtleitung», den samlede ledelsen. Ordet direktør er ikke funnet om ham. [[lina-pfaff|Lina Pfaff]] var medeier, «Teilhaberin», så lenge han levde.",
+      "da": "Han var fabriksejer og øverste leder. Kilderne kalder ham symaskinefabrikant, »Nähmaschinenfabrikant«, og siger, at han overtog »Gesamtleitung«, den samlede ledelse. Ordet direktør er ikke fundet om ham. [[lina-pfaff|Lina Pfaff]] var medejer, »Teilhaberin«, så længe han levede.",
+      "sv": "Han var fabriksägare och högsta chef. Källorna kallar honom symaskinsfabrikant, ”Nähmaschinenfabrikant”, och säger att han tog över ”Gesamtleitung”, hela ledningen. Ordet direktör har inte hittats om honom. [[lina-pfaff|Lina Pfaff]] var delägare, ”Teilhaberin”, så länge han levde.",
+      "en": "He was the factory owner and head of the company. The sources call him a sewing machine manufacturer, “Nähmaschinenfabrikant”, and say that he took over the “Gesamtleitung”, the overall management. The word director has not been found used about him. [[lina-pfaff|Lina Pfaff]] was a part-owner, “Teilhaberin”, as long as he lived.",
+      "de": "Er war Fabrikbesitzer und oberster Leiter. Die Quellen nennen ihn „Nähmaschinenfabrikant“ und sagen, dass er die „Gesamtleitung“ übernahm. Die Bezeichnung Direktor wurde für ihn nicht gefunden. [[lina-pfaff|Lina Pfaff]] war „Teilhaberin“, solange er lebte."
+     },
+     "kilder": [
+      "ndb-pfaff-georg",
+      "gieseler-pfaff",
+      "peg-kl-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "Kildene kaller ham symaskinfabrikant, «Nähmaschinenfabrikant», og sier at han overtok",
+       "Han omtales som symaskinfabrikant, «Nähmaschinenfabrikant», og overtok"
+      ],
+      "da": [
+       "Kilderne kalder ham symaskinefabrikant, »Nähmaschinenfabrikant«, og siger, at han overtog",
+       "Han omtales som symaskinefabrikant, »Nähmaschinenfabrikant«, og overtog"
+      ],
+      "sv": [
+       "Källorna kallar honom symaskinsfabrikant, ”Nähmaschinenfabrikant”, och säger att han tog över",
+       "Han omtalas som symaskinsfabrikant, ”Nähmaschinenfabrikant”, och tog över"
+      ],
+      "en": [
+       "The sources call him a sewing machine manufacturer, “Nähmaschinenfabrikant”, and say that he took over",
+       "He is described as a sewing machine manufacturer, “Nähmaschinenfabrikant”, and took over"
+      ],
+      "de": [
+       "Die Quellen nennen ihn „Nähmaschinenfabrikant“ und sagen, dass er die „Gesamtleitung“ übernahm.",
+       "Er wird „Nähmaschinenfabrikant“ genannt und übernahm die „Gesamtleitung“."
+      ]
+     }
+    },
+    {
+     "id": "innledning-3",
+     "tekst": {
+      "no": "Han døde under første verdenskrig, 63 år gammel. Selskapet som bygger ut det gamle fabrikkområdet, oppgir at han fikk hjerteinfarkt.",
+      "da": "Han døde under første verdenskrig, 63 år gammel. Selskabet, der udvikler det gamle fabriksområde, oplyser, at han fik et hjerteinfarkt.",
+      "sv": "Han dog under första världskriget, 63 år gammal. Bolaget som bygger ut det gamla fabriksområdet uppger att han fick en hjärtinfarkt.",
+      "en": "He died during the First World War, aged 63. The company developing the old factory site states that he had a heart attack.",
+      "de": "Er starb während des Ersten Weltkriegs mit 63 Jahren. Die Gesellschaft, die das alte Fabrikgelände entwickelt, gibt einen Herzinfarkt an."
+     },
+     "kilder": [
+      "ndb-pfaff-georg",
+      "peg-kl-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "liv",
+   "tittel": {
+    "no": "Liv og bakgrunn",
+    "da": "Liv og baggrund",
+    "sv": "Liv och bakgrund",
+    "en": "Life and background",
+    "de": "Leben und Herkunft"
+   },
+   "avsnitt": [
+    {
+     "id": "familien",
+     "tekst": {
+      "no": "Pfaff var eldste sønn av Johanna Crusius og Georg Michael Pfaff. Faren bygde blåseinstrumenter og produserte sin første symaskin i 1862, da sønnen var ni år. Søsteren [[lina-pfaff|Lina]] ble født i 1854 og broren Jakob i 1856.",
+      "da": "Pfaff var den ældste søn af Johanna Crusius og Georg Michael Pfaff. Faren byggede blæseinstrumenter og producerede sin første symaskine i 1862, da sønnen var ni år. Søsteren [[lina-pfaff|Lina]] blev født i 1854 og broren Jakob i 1856.",
+      "sv": "Pfaff var äldste son till Johanna Crusius och Georg Michael Pfaff. Fadern byggde blåsinstrument och tillverkade sin första symaskin 1862, när sonen var nio år. Systern [[lina-pfaff|Lina]] föddes 1854 och brodern Jakob 1856.",
+      "en": "Pfaff was the eldest son of Johanna Crusius and Georg Michael Pfaff. His father built wind instruments and produced his first sewing machine in 1862, when his son was nine. His sister [[lina-pfaff|Lina]] was born in 1854 and his brother Jakob in 1856.",
+      "de": "Pfaff war der älteste Sohn von Johanna Crusius und Georg Michael Pfaff. Der Vater baute Blasinstrumente und stellte 1862 seine erste Nähmaschine her, als der Sohn neun Jahre alt war. Die Schwester [[lina-pfaff|Lina]] wurde 1854 geboren, der Bruder Jakob 1856."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "wikipedia-pfaff-firma",
+      "peg-kl-pfaff"
+     ]
+    },
+    {
+     "id": "utdanning",
+     "tekst": {
+      "no": "Han studerte maskinbygging ved industriskolen i Kaiserslautern og fikk praktisk opplæring i farens verksted. Fra 1871 arbeidet han i firmaet.",
+      "da": "Han studerede maskinbygning ved industriskolen i Kaiserslautern og fik praktisk oplæring i farens værksted. Fra 1871 arbejdede han i firmaet.",
+      "sv": "Han studerade maskinbyggnad vid industriskolan i Kaiserslautern och fick praktisk utbildning i faderns verkstad. Från 1871 arbetade han i företaget.",
+      "en": "He studied mechanical engineering at the industrial school in Kaiserslautern and had practical training in his father’s workshop. From 1871 he worked in the firm.",
+      "de": "Er studierte Maschinenbau an der Industrieschule Kaiserslautern und wurde in der Werkstatt des Vaters praktisch ausgebildet. Ab 1871 arbeitete er in der Firma."
+     },
+     "kilder": [
+      "ndb-pfaff-karl"
+     ]
+    },
+    {
+     "id": "ugift",
+     "tekst": {
+      "no": "Pfaff giftet seg ikke og hadde ingen barn.",
+      "da": "Pfaff giftede sig ikke og havde ingen børn.",
+      "sv": "Pfaff gifte sig inte och hade inga barn.",
+      "en": "Pfaff never married and had no children.",
+      "de": "Pfaff blieb unverheiratet und hatte keine Kinder."
+     },
+     "kilder": [
+      "ndb-pfaff-georg",
+      "pfaff-quartier-historie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reisene",
+   "tittel": {
+    "no": "Reisene",
+    "da": "Rejserne",
+    "sv": "Resorna",
+    "en": "The journeys",
+    "de": "Die Reisen"
+   },
+   "avsnitt": [
+    {
+     "id": "kunder",
+     "tekst": {
+      "no": "Som ung mann reiste Pfaff for å finne kunder. Den første forretningsreisen gikk til Rheinland i Tyskland i 1872, og året etter dro han til Sveits.",
+      "da": "Som ung mand rejste Pfaff for at finde kunder. Den første forretningsrejse gik til Rheinland i Tyskland i 1872, og året efter tog han til Schweiz.",
+      "sv": "Som ung man reste Pfaff för att hitta kunder. Den första affärsresan gick till Rheinland i Tyskland 1872, och året därpå for han till Schweiz.",
+      "en": "As a young man Pfaff travelled to find customers. His first business trip went to the Rhineland in Germany in 1872, and the following year he went to Switzerland.",
+      "de": "Als junger Mann reiste Pfaff, um Kunden zu finden. Die erste Geschäftsreise führte ihn 1872 ins Rheinland in Deutschland, im Jahr darauf fuhr er in die Schweiz."
+     },
+     "kilder": [
+      "gieseler-pfaff"
+     ]
+    },
+    {
+     "id": "prokura",
+     "tekst": {
+      "no": "I 1874 ga faren en sønn prokura, altså fullmakt til å handle for firmaet. Navnet står ikke, men det var trolig Georg, for Jakob er først nevnt som prokurist i 1878.",
+      "da": "I 1874 gav faren en søn prokura, altså fuldmagt til at handle for firmaet. Navnet står ikke, men det var sandsynligvis Georg, for Jakob er først nævnt som prokurist i 1878.",
+      "sv": "1874 gav fadern en son prokura, alltså fullmakt att handla för företaget. Namnet anges inte, men det var troligen Georg, för Jakob nämns som prokurist först 1878.",
+      "en": "In 1874 the father gave a son “Prokura”, the authority to act for the firm. The name is not given, but it was probably Georg, as Jakob is first mentioned as holding it in 1878.",
+      "de": "1874 erteilte der Vater einem Sohn Prokura, also die Vollmacht, für die Firma zu handeln. Der Name wird nicht genannt, aber es war vermutlich Georg, denn Jakob wird erst 1878 als Prokurist erwähnt."
+     },
+     "kilder": [
+      "gieseler-pfaff"
+     ]
+    },
+    {
+     "id": "usa",
+     "tekst": {
+      "no": "Den lengste reisen gikk til USA. Der var han i to år fra 1876, for å lære om produksjon og kjøpe verktøymaskiner. Han bestilte dreiebenker, freser og boremaskiner, og kom hjem i juli 1878.",
+      "da": "Den længste rejse gik til USA. Der var han i to år fra 1876 for at lære om produktion og købe værktøjsmaskiner. Han bestilte drejebænke, fræsere og boremaskiner og kom hjem i juli 1878.",
+      "sv": "Den längsta resan gick till USA. Där var han i två år från 1876 för att lära sig om tillverkning och köpa verktygsmaskiner. Han beställde svarvar, fräsar och borrmaskiner och kom hem i juli 1878.",
+      "en": "The longest journey was to the USA. He spent two years there from 1876, to learn about production and buy machine tools. He ordered lathes, milling machines and drilling machines, and came home in July 1878.",
+      "de": "Die längste Reise führte in die USA. Dort war er ab 1876 zwei Jahre, um die Produktion kennenzulernen und Werkzeugmaschinen zu kaufen. Er bestellte Drehbänke, Fräs- und Bohrmaschinen und kehrte im Juli 1878 zurück."
+     },
+     "kilder": [
+      "peg-kl-pfaff",
+      "gieseler-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leder",
+   "tittel": {
+    "no": "Leder for fabrikken",
+    "da": "Leder af fabrikken",
+    "sv": "Chef för fabriken",
+    "en": "Head of the factory",
+    "de": "An der Spitze der Fabrik"
+   },
+   "avsnitt": [
+    {
+     "id": "overtar-1893",
+     "tekst": {
+      "no": "Faren døde 30. oktober 1893, og Pfaff overtok ledelsen. Da arbeidet 700 mennesker i fabrikken, og de produserte 30 000 symaskiner i året.",
+      "da": "Faren døde 30. oktober 1893, og Pfaff overtog ledelsen. Da arbejdede 700 mennesker på fabrikken, og de producerede 30.000 symaskiner om året.",
+      "sv": "Fadern dog den 30 oktober 1893, och Pfaff tog över ledningen. Då arbetade 700 människor i fabriken, och de tillverkade 30 000 symaskiner om året.",
+      "en": "His father died on 30 October 1893, and Pfaff took over the leadership. At that time 700 people worked in the factory, and they produced 30,000 sewing machines a year.",
+      "de": "Der Vater starb am 30. Oktober 1893, und Pfaff übernahm die Leitung. Damals arbeiteten 700 Menschen in der Fabrik und produzierten 30.000 Nähmaschinen im Jahr."
+     },
+     "kilder": [
+      "pfaff-quartier-historie",
+      "peg-kl-pfaff"
+     ]
+    },
+    {
+     "id": "galgenberg",
+     "tekst": {
+      "no": "Verkstedene i Mozartstraße var blitt for små. Fra 1894 ble en ny fabrikk bygd på Galgenberg, i utkanten av byen. Flyttingen var ferdig i 1906.",
+      "da": "Værkstederne i Mozartstraße var blevet for små. Fra 1894 blev en ny fabrik bygget på Galgenberg i udkanten af byen. Flytningen var færdig i 1906.",
+      "sv": "Verkstäderna på Mozartstraße hade blivit för små. Från 1894 byggdes en ny fabrik på Galgenberg, i utkanten av staden. Flytten var klar 1906.",
+      "en": "The workshops in Mozartstraße had become too small. From 1894 a new factory was built on the Galgenberg, on the edge of the town. The move was completed in 1906.",
+      "de": "Die Werkstätten in der Mozartstraße waren zu klein geworden. Ab 1894 entstand auf dem Galgenberg am Stadtrand eine neue Fabrik. 1906 war der Umzug abgeschlossen."
+     },
+     "kilder": [
+      "wikipedia-pfaff-firma",
+      "peg-kl-pfaff"
+     ]
+    },
+    {
+     "id": "modellene",
+     "tekst": {
+      "no": "Blant symaskinene fra disse årene er Pfaff K og L, som er kjent fra omtrent 1901. De har en lang, smal spole i en skyttel som svinger. Pfaff H, fra omtrent 1907, har i stedet en rund spole i et løst spolehus. Hvem på fabrikken som konstruerte dem, er ikke funnet.",
+      "da": "Blandt symaskinerne fra disse år er Pfaff K og L, som er kendt fra omkring 1901. De har en lang, smal spole i en skyttel, der svinger. Pfaff H, fra omkring 1907, har i stedet en rund spole i et løst spolehus. Hvem på fabrikken der konstruerede dem, er ikke fundet.",
+      "sv": "Bland symaskinerna från dessa år finns Pfaff K och L, som är kända från omkring 1901. De har en lång, smal spole i en skyttel som svänger. Pfaff H, från omkring 1907, har i stället en rund spole i ett löst spolhus. Vem på fabriken som konstruerade dem har inte hittats.",
+      "en": "Among the sewing machines from these years are the Pfaff K and L, known from about 1901. They have a long, narrow bobbin in a shuttle that swings. The Pfaff H, from about 1907, has instead a round bobbin in a removable bobbin case. Who at the factory designed them has not been found.",
+      "de": "Zu den Nähmaschinen dieser Jahre gehören Pfaff K und L, die ab etwa 1901 bekannt sind. Sie haben eine lange, schmale Spule in einem schwingenden Schiffchen. Pfaff H, etwa von 1907, hat stattdessen eine runde Spule in einer herausnehmbaren Spulenkapsel. Wer in der Fabrik sie konstruierte, wurde nicht gefunden."
+     },
+     "kilder": [
+      "nmv-pfaff",
+      "pfaff-k-l-manual"
+     ]
+    },
+    {
+     "id": "elektrisk",
+     "tekst": {
+      "no": "I 1907 kom den første symaskinen fra Pfaff med elektrisk drift.",
+      "da": "I 1907 kom den første symaskine fra Pfaff med elektrisk drift.",
+      "sv": "1907 kom den första symaskinen från Pfaff med elektrisk drift.",
+      "en": "In 1907 came the first Pfaff sewing machine with electric drive.",
+      "de": "1907 kam die erste Nähmaschine von Pfaff mit elektrischem Antrieb."
+     },
+     "kilder": [
+      "pfaff-quartier-historie"
+     ]
+    },
+    {
+     "id": "en-million",
+     "tekst": {
+      "no": "Symaskin nummer én million var ferdig i 1910. Pfaff ga den til det historiske museet i Speyer i Tyskland. Da arbeidet 1356 mennesker i fabrikken, og tre år senere var de 1650.",
+      "da": "Symaskine nummer en million var færdig i 1910. Pfaff gav den til det historiske museum i Speyer i Tyskland. Da arbejdede 1356 mennesker på fabrikken, og tre år senere var de 1650.",
+      "sv": "Symaskin nummer en miljon var färdig 1910. Pfaff gav den till det historiska museet i Speyer i Tyskland. Då arbetade 1356 människor i fabriken, och tre år senare var de 1650.",
+      "en": "Sewing machine number one million was finished in 1910. Pfaff gave it to the historical museum in Speyer, Germany. At that time 1,356 people worked in the factory, and three years later there were 1,650.",
+      "de": "Die einmillionste Nähmaschine war 1910 fertig. Pfaff schenkte sie dem Historischen Museum in Speyer in Deutschland. Damals arbeiteten 1356 Menschen in der Fabrik, drei Jahre später waren es 1650."
+     },
+     "kilder": [
+      "wikipedia-pfaff-firma",
+      "peg-kl-pfaff"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ordene",
+   "tittel": {
+    "no": "Hva Georg og Lina Pfaff blir kalt",
+    "da": "Hvad Georg og Lina Pfaff bliver kaldt",
+    "sv": "Vad Georg och Lina Pfaff kallas",
+    "en": "What Georg and Lina Pfaff are called",
+    "de": "Wie Georg und Lina Pfaff genannt werden"
+   },
+   "avsnitt": [
+    {
+     "id": "ulike-ord",
+     "tekst": {
+      "no": "Georg og Lina Pfaff ledet den samme fabrikken etter hverandre, men blir omtalt med ulike ord. På tysk Wikipedia er han «Nähmaschinenfabrikant», symaskinfabrikant, mens hun er «Unternehmerin und Wohltäterin», næringsdrivende og velgjører. I et brev fra 1924 omtaler handelsministeren i Bayern i Tyskland henne som «Alleininhaberin», eneeier.",
+      "da": "Georg og Lina Pfaff ledede den samme fabrik efter hinanden, men bliver omtalt med forskellige ord. På tysk Wikipedia er han »Nähmaschinenfabrikant«, symaskinefabrikant, mens hun er »Unternehmerin und Wohltäterin«, erhvervsdrivende og velgører. I et brev fra 1924 omtaler handelsministeren i Bayern i Tyskland hende som »Alleininhaberin«, eneejer.",
+      "sv": "Georg och Lina Pfaff ledde samma fabrik efter varandra men beskrivs med olika ord. På tyska Wikipedia är han ”Nähmaschinenfabrikant”, symaskinsfabrikant, medan hon är ”Unternehmerin und Wohltäterin”, företagare och välgörare. I ett brev från 1924 kallar handelsministern i Bayern i Tyskland henne ”Alleininhaberin”, ensam ägare.",
+      "en": "Georg and Lina Pfaff led the same factory one after the other, but are described in different words. On German Wikipedia he is a “Nähmaschinenfabrikant”, a sewing machine manufacturer, while she is an “Unternehmerin und Wohltäterin”, a businesswoman and benefactor. In a letter from 1924 the trade minister of Bavaria, Germany, calls her “Alleininhaberin”, the sole owner.",
+      "de": "Georg und Lina Pfaff leiteten nacheinander dieselbe Fabrik, werden aber mit unterschiedlichen Wörtern beschrieben. In der deutschsprachigen Wikipedia ist er „Nähmaschinenfabrikant“, sie dagegen „Unternehmerin und Wohltäterin“. In einem Brief von 1924 nennt der Handelsminister von Bayern in Deutschland sie „Alleininhaberin“."
+     },
+     "kilder": [
+      "wikipedia-georg-pfaff",
+      "wikipedia-lina-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "På tysk Wikipedia er",
+       "I nyere omtaler på tysk er"
+      ],
+      "da": [
+       "På tysk Wikipedia er",
+       "I nyere omtaler på tysk er"
+      ],
+      "sv": [
+       "På tyska Wikipedia är",
+       "I nyare beskrivningar på tyska är"
+      ],
+      "en": [
+       "On German Wikipedia",
+       "In recent descriptions in German"
+      ],
+      "de": [
+       "In der deutschsprachigen Wikipedia",
+       "In neueren deutschen Beschreibungen"
+      ]
+     }
+    },
+    {
+     "id": "titlene",
+     "tekst": {
+      "no": "Også ærestitlene skiller dem. Faren ble Kommerzienrat i 1888 og Lina Pfaff i 1924. For Georg Pfaff er ingen slik tittel kjent. Kildene forklarer ikke forskjellen.",
+      "da": "Også ærestitlerne skiller dem. Faren blev Kommerzienrat i 1888 og Lina Pfaff i 1924. For Georg Pfaff kendes ingen sådan titel. Kilderne forklarer ikke forskellen.",
+      "sv": "Även hederstitlarna skiljer dem åt. Fadern blev Kommerzienrat 1888 och Lina Pfaff 1924. För Georg Pfaff är ingen sådan titel känd. Källorna förklarar inte skillnaden.",
+      "en": "Honorary titles also set them apart. Their father became Kommerzienrat in 1888 and Lina Pfaff in 1924. No such title is known for Georg Pfaff. The sources do not explain the difference.",
+      "de": "Auch die Ehrentitel unterscheiden sie. Der Vater wurde 1888 Kommerzienrat, Lina Pfaff 1924. Für Georg Pfaff ist kein solcher Titel bekannt. Die Quellen erklären den Unterschied nicht."
+     },
+     "kilder": [
+      "peg-kl-pfaff",
+      "wikipedia-lina-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "Kildene forklarer ikke forskjellen.",
+       "Hvorfor det er slik, er ikke kjent."
+      ],
+      "da": [
+       "Kilderne forklarer ikke forskellen.",
+       "Hvorfor det er sådan, vides ikke."
+      ],
+      "sv": [
+       "Källorna förklarar inte skillnaden.",
+       "Varför det är så är inte känt."
+      ],
+      "en": [
+       "The sources do not explain the difference.",
+       "Why this is so is not known."
+      ],
+      "de": [
+       "Die Quellen erklären den Unterschied nicht.",
+       "Warum das so ist, ist nicht bekannt."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "badehuset",
+   "tittel": {
+    "no": "Badehuset og kongen",
+    "da": "Badehuset og kongen",
+    "sv": "Badhuset och kungen",
+    "en": "The baths and the king",
+    "de": "Das Bad und der König"
+   },
+   "avsnitt": [
+    {
+     "id": "ideen",
+     "tekst": {
+      "no": "Pfaff ville gi byen et folkebad. Ideen er datert til 1910, og byggingen begynte i 1913. Under første verdenskrig manglet det penger og materialer, og arbeidet stanset i 1916.",
+      "da": "Pfaff ville give byen et folkebad. Ideen er dateret til 1910, og byggeriet begyndte i 1913. Under første verdenskrig manglede der penge og materialer, og arbejdet standsede i 1916.",
+      "sv": "Pfaff ville ge staden ett folkbad. Idén är daterad till 1910, och bygget började 1913. Under första världskriget saknades pengar och material, och arbetet avbröts 1916.",
+      "en": "Pfaff wanted to give the town public baths. The idea is dated to 1910, and building began in 1913. During the First World War money and materials were short, and work stopped in 1916.",
+      "de": "Pfaff wollte der Stadt ein Volksbad geben. Die Idee wird auf 1910 datiert, 1913 begann der Bau. Im Ersten Weltkrieg fehlten Geld und Material, und 1916 ruhte die Arbeit."
+     },
+     "kilder": [
+      "peg-kl-pfaff"
+     ]
+    },
+    {
+     "id": "ferdig-1924",
+     "tekst": {
+      "no": "Han fikk aldri se badet ferdig. Lina Pfaff fullførte det, og det åpnet i mai 1924.",
+      "da": "Han fik aldrig badet at se færdigt. Lina Pfaff fuldførte det, og det åbnede i maj 1924.",
+      "sv": "Han fick aldrig se badet färdigt. Lina Pfaff fullbordade det, och det öppnade i maj 1924.",
+      "en": "He never saw the baths finished. Lina Pfaff completed them, and they opened in May 1924.",
+      "de": "Er erlebte die Fertigstellung nicht mehr. Lina Pfaff vollendete das Bad, das im Mai 1924 eröffnet wurde."
+     },
+     "kilder": [
+      "peg-kl-pfaff",
+      "wikipedia-lina-pfaff"
+     ]
+    },
+    {
+     "id": "kongen",
+     "tekst": {
+      "no": "Nettstedet til Albert Gieseler gjengir også en fortelling om kongen av Bayern, som Kaiserslautern hørte til. Pfaff skal ha fått høre at kongens døtre brukte symaskiner som ikke var fra Bayern. Da ville han ikke ta imot kongen på fabrikken.",
+      "da": "Albert Gieselers netsted gengiver også en fortælling om kongen af Bayern, som Kaiserslautern hørte til. Pfaff skal have hørt, at kongens døtre brugte symaskiner, der ikke var fra Bayern. Så ville han ikke tage imod kongen på fabrikken.",
+      "sv": "Albert Gieselers webbplats återger också en berättelse om kungen av Bayern, som Kaiserslautern hörde till. Pfaff ska ha fått höra att kungens döttrar använde symaskiner som inte kom från Bayern. Då ville han inte ta emot kungen på fabriken.",
+      "en": "Albert Gieseler’s website also tells a story about the King of Bavaria, to which Kaiserslautern belonged. Pfaff is said to have heard that the king’s daughters used sewing machines that were not from Bavaria. He then refused to receive the king at the factory.",
+      "de": "Die Website von Albert Gieseler erzählt auch eine Geschichte über den König von Bayern, zu dem Kaiserslautern gehörte. Pfaff soll gehört haben, dass die Töchter des Königs Nähmaschinen benutzten, die nicht aus Bayern stammten. Daraufhin wollte er den König nicht in der Fabrik empfangen."
+     },
+     "kilder": [
+      "gieseler-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "Nettstedet til Albert Gieseler gjengir også en fortelling",
+       "Det finnes også en fortelling"
+      ],
+      "da": [
+       "Albert Gieselers netsted gengiver også en fortælling",
+       "Der findes også en fortælling"
+      ],
+      "sv": [
+       "Albert Gieselers webbplats återger också en berättelse",
+       "Det finns också en berättelse"
+      ],
+      "en": [
+       "Albert Gieseler’s website also tells a story",
+       "There is also a story"
+      ],
+      "de": [
+       "Die Website von Albert Gieseler erzählt auch eine Geschichte",
+       "Es gibt auch eine Geschichte"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "doed",
+   "tittel": {
+    "no": "Død",
+    "da": "Død",
+    "sv": "Död",
+    "en": "Death",
+    "de": "Tod"
+   },
+   "avsnitt": [
+    {
+     "id": "militaeret",
+     "tekst": {
+      "no": "Under første verdenskrig ble fabrikken lagt om til å produsere for militæret. Mange av mennene ble innkalt, og de fleste som var igjen, var kvinner uten fagutdanning. Fabrikken skal blant annet ha produsert låser til maskingevær, og det ble produsert færre symaskiner enn før.",
+      "da": "Under første verdenskrig blev fabrikken omstillet til at producere for militæret. Mange af mændene blev indkaldt, og de fleste, der var tilbage, var kvinder uden faglig uddannelse. Fabrikken skal blandt andet have produceret låse til maskingeværer, og der blev produceret færre symaskiner end før.",
+      "sv": "Under första världskriget ställdes fabriken om för att tillverka åt militären. Många av männen kallades in, och de flesta som var kvar var kvinnor utan yrkesutbildning. Fabriken ska bland annat ha tillverkat slutstycken till kulsprutor, och det tillverkades färre symaskiner än tidigare.",
+      "en": "During the First World War the factory was converted to produce for the military. Many of the men were called up, and most of those who remained were women without trade training. The factory is said to have produced machine gun breech blocks, among other things, and fewer sewing machines were produced than before.",
+      "de": "Im Ersten Weltkrieg wurde die Fabrik auf Produktion für das Militär umgestellt. Viele Männer wurden eingezogen, und die meisten, die blieben, waren Frauen ohne Berufsausbildung. Die Fabrik soll unter anderem Verschlüsse für Maschinengewehre hergestellt haben, und es entstanden weniger Nähmaschinen als zuvor."
+     },
+     "kilder": [
+      "pfaff-quartier-historie",
+      "kuladig-pfaff"
+     ]
+    },
+    {
+     "id": "dodsfallet",
+     "tekst": {
+      "no": "Mens første verdenskrig ennå pågikk, 21. april 1917, døde Pfaff i Kaiserslautern. Dødsårsaken er oppgitt som hjerteinfarkt på nettsiden til selskapet som bygger ut fabrikkområdet. Den sier ikke hvor opplysningen kommer fra, og ingen av de andre kildene nevner noen årsak.",
+      "da": "Mens første verdenskrig endnu stod på, 21. april 1917, døde Pfaff i Kaiserslautern. Dødsårsagen er angivet som hjerteinfarkt på hjemmesiden for selskabet, der udvikler fabriksområdet. Den siger ikke, hvor oplysningen kommer fra, og ingen af de andre kilder nævner nogen årsag.",
+      "sv": "Medan första världskriget ännu pågick, den 21 april 1917, dog Pfaff i Kaiserslautern. Dödsorsaken anges som hjärtinfarkt på webbplatsen för bolaget som bygger ut fabriksområdet. Den säger inte var uppgiften kommer ifrån, och ingen av de andra källorna nämner någon orsak.",
+      "en": "While the First World War was still going on, on 21 April 1917, Pfaff died in Kaiserslautern. The cause of death is given as a heart attack on the website of the company developing the factory site. It does not say where the information comes from, and none of the other sources mentions a cause.",
+      "de": "Noch während des Ersten Weltkriegs, am 21. April 1917, starb Pfaff in Kaiserslautern. Als Todesursache nennt die Website der Gesellschaft, die das Fabrikgelände entwickelt, einen Herzinfarkt. Sie sagt nicht, woher die Angabe stammt, und keine der anderen Quellen nennt eine Ursache."
+     },
+     "kilder": [
+      "ndb-pfaff-georg",
+      "peg-kl-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "ingen av de andre kildene nevner noen årsak",
+       "årsaken er ikke funnet andre steder"
+      ],
+      "da": [
+       "ingen af de andre kilder nævner nogen årsag",
+       "årsagen er ikke fundet andre steder"
+      ],
+      "sv": [
+       "ingen av de andra källorna nämner någon orsak",
+       "orsaken har inte hittats någon annanstans"
+      ],
+      "en": [
+       "none of the other sources mentions a cause",
+       "the cause has not been found anywhere else"
+      ],
+      "de": [
+       "keine der anderen Quellen nennt eine Ursache",
+       "die Ursache wurde sonst nirgends gefunden"
+      ]
+     }
+    },
+    {
+     "id": "graven",
+     "tekst": {
+      "no": "Gieseler skriver at hele byen sørget over ham. Pfaff er gravlagt på Waldfriedhof i Kaiserslautern.",
+      "da": "Gieseler skriver, at hele byen sørgede over ham. Pfaff er begravet på Waldfriedhof i Kaiserslautern.",
+      "sv": "Gieseler skriver att hela staden sörjde honom. Pfaff är begravd på Waldfriedhof i Kaiserslautern.",
+      "en": "Gieseler writes that the whole town mourned him. Pfaff is buried in the Waldfriedhof cemetery in Kaiserslautern.",
+      "de": "Gieseler schreibt, dass die ganze Stadt um ihn trauerte. Pfaff ist auf dem Waldfriedhof in Kaiserslautern begraben."
+     },
+     "kilder": [
+      "gieseler-pfaff",
+      "wikipedia-georg-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "Gieseler skriver at hele byen sørget over ham.",
+       "Hele byen skal ha sørget over ham."
+      ],
+      "da": [
+       "Gieseler skriver, at hele byen sørgede over ham.",
+       "Hele byen skal have sørget over ham."
+      ],
+      "sv": [
+       "Gieseler skriver att hela staden sörjde honom.",
+       "Hela staden ska ha sörjt honom."
+      ],
+      "en": [
+       "Gieseler writes that the whole town mourned him.",
+       "The whole town is said to have mourned him."
+      ],
+      "de": [
+       "Gieseler schreibt, dass die ganze Stadt um ihn trauerte.",
+       "Die ganze Stadt soll um ihn getrauert haben."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ettertid",
+   "tittel": {
+    "no": "Ettertid",
+    "da": "Eftertid",
+    "sv": "Eftermäle",
+    "en": "Legacy",
+    "de": "Nachwirkung"
+   },
+   "avsnitt": [
+    {
+     "id": "lina-overtok",
+     "tekst": {
+      "no": "Lina Pfaff overtok fabrikken. Georg Himmer, som hadde vært venn og medarbeider av Georg Pfaff i mange år, ledet firmaet i det daglige til han selv døde i 1918.",
+      "da": "Lina Pfaff overtog fabrikken. Georg Himmer, som havde været Georg Pfaffs ven og medarbejder i mange år, ledede firmaet i det daglige, til han selv døde i 1918.",
+      "sv": "Lina Pfaff tog över fabriken. Georg Himmer, som hade varit Georg Pfaffs vän och medarbetare i många år, ledde företaget i det dagliga tills han själv dog 1918.",
+      "en": "Lina Pfaff took over the factory. Georg Himmer, who had been a friend and colleague of Georg Pfaff for many years, ran the firm day to day until he himself died in 1918.",
+      "de": "Lina Pfaff übernahm die Fabrik. Georg Himmer, ein Freund und langjähriger Mitarbeiter von Georg Pfaff, führte im Alltag die Geschäfte, bis er 1918 selbst starb."
+     },
+     "kilder": [
+      "wikipedia-lina-pfaff",
+      "peg-kl-pfaff"
+     ]
+    },
+    {
+     "id": "minnegaven",
+     "tekst": {
+      "no": "Til minne om broren ga Lina Pfaff 150 000 mark til de ansatte. Gaven fikk navnet «Georg-Pfaff-Gedächtnis-Spende».",
+      "da": "Til minde om broren gav Lina Pfaff 150.000 mark til de ansatte. Gaven fik navnet »Georg-Pfaff-Gedächtnis-Spende«.",
+      "sv": "Till minne av brodern gav Lina Pfaff 150 000 mark till de anställda. Gåvan fick namnet ”Georg-Pfaff-Gedächtnis-Spende”.",
+      "en": "In memory of her brother, Lina Pfaff gave 150,000 marks to the employees. The gift was named the “Georg-Pfaff-Gedächtnis-Spende”.",
+      "de": "Zum Andenken an ihren Bruder stiftete Lina Pfaff 150.000 Mark für die Belegschaft. Die Stiftung hieß „Georg-Pfaff-Gedächtnis-Spende“."
+     },
+     "kilder": [
+      "gieseler-pfaff"
+     ]
+    },
+    {
+     "id": "karl",
+     "tekst": {
+      "no": "Nevøen Karl Pfaff, sønn av Jakob, overtok den daglige ledelsen i 1926. Mer om fabrikken og byen står på siden [[pfaffbyen|Pfaff og Kaiserslautern]].",
+      "da": "Nevøen Karl Pfaff, søn af Jakob, overtog den daglige ledelse i 1926. Mere om fabrikken og byen står på siden [[pfaffbyen|Pfaff og Kaiserslautern]].",
+      "sv": "Brorsonen Karl Pfaff, son till Jakob, tog över den dagliga ledningen 1926. Mer om fabriken och staden finns på sidan [[pfaffbyen|Pfaff och Kaiserslautern]].",
+      "en": "His nephew Karl Pfaff, son of Jakob, took over the daily management in 1926. More about the factory and the town is on the page [[pfaffbyen|Pfaff and Kaiserslautern]].",
+      "de": "Der Neffe Karl Pfaff, Jakobs Sohn, übernahm 1926 die Geschäftsleitung. Mehr über die Fabrik und die Stadt steht auf der Seite [[pfaffbyen|Pfaff und Kaiserslautern]]."
+     },
+     "kilder": [
+      "wikipedia-pfaff-firma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usikkert",
+   "tittel": {
+    "no": "Usikkert eller ukjent",
+    "da": "Usikkert eller ukendt",
+    "sv": "Osäkert eller okänt",
+    "en": "Uncertain or unknown",
+    "de": "Ungewiss oder unbekannt"
+   },
+   "avsnitt": [
+    {
+     "id": "dodsaarsaken",
+     "tittel": {
+      "no": "Hva døde han av?",
+      "da": "Hvad døde han af?",
+      "sv": "Vad dog han av?",
+      "en": "What did he die of?",
+      "de": "Woran starb er?"
+     },
+     "tekst": {
+      "no": "Hjerteinfarkt er oppgitt i bare én kilde. En dødsannonse, et minneord eller en dødsattest fra 1917 er ikke funnet.",
+      "da": "Hjerteinfarkt er kun angivet i én kilde. En dødsannonce, et mindeord eller en dødsattest fra 1917 er ikke fundet.",
+      "sv": "Hjärtinfarkt anges i bara en källa. Någon dödsannons, minnesruna eller dödsattest från 1917 har inte hittats.",
+      "en": "A heart attack is given in only one source. No death notice, obituary or death certificate from 1917 has been found.",
+      "de": "Ein Herzinfarkt wird nur in einer Quelle genannt. Eine Todesanzeige, ein Nachruf oder eine Sterbeurkunde von 1917 wurde nicht gefunden."
+     },
+     "kilder": [
+      "peg-kl-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "i bare én kilde",
+       "bare ett sted"
+      ],
+      "da": [
+       "kun angivet i én kilde",
+       "kun angivet ét sted"
+      ],
+      "sv": [
+       "i bara en källa",
+       "bara på ett ställe"
+      ],
+      "en": [
+       "in only one source",
+       "in only one place"
+      ],
+      "de": [
+       "nur in einer Quelle",
+       "nur an einer Stelle"
+      ]
+     }
+    },
+    {
+     "id": "dodsdagen",
+     "tittel": {
+      "no": "Hvilken dag døde han?",
+      "da": "Hvilken dag døde han?",
+      "sv": "Vilken dag dog han?",
+      "en": "On which day did he die?",
+      "de": "An welchem Tag starb er?"
+     },
+     "tekst": {
+      "no": "De fleste oppgir 21. april. Gieseler skriver «17. eller 21. april».",
+      "da": "De fleste angiver 21. april. Gieseler skriver »17. eller 21. april«.",
+      "sv": "De flesta anger den 21 april. Gieseler skriver ”den 17 eller 21 april”.",
+      "en": "Most give 21 April. Gieseler writes “17 or 21 April”.",
+      "de": "Die meisten nennen den 21. April. Gieseler schreibt „am 17. oder 21. April“."
+     },
+     "kilder": [
+      "ndb-pfaff-georg",
+      "wikipedia-lina-pfaff",
+      "gieseler-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "Gieseler skriver «17. eller 21. april».",
+       "17. april er også nevnt."
+      ],
+      "da": [
+       "Gieseler skriver »17. eller 21. april«.",
+       "17. april er også nævnt."
+      ],
+      "sv": [
+       "Gieseler skriver ”den 17 eller 21 april”.",
+       "Även den 17 april nämns."
+      ],
+      "en": [
+       "Gieseler writes “17 or 21 April”.",
+       "17 April is also mentioned."
+      ],
+      "de": [
+       "Gieseler schreibt „am 17. oder 21. April“.",
+       "Auch der 17. April wird erwähnt."
+      ]
+     }
+    },
+    {
+     "id": "naar-usa",
+     "tittel": {
+      "no": "Når var han i USA?",
+      "da": "Hvornår var han i USA?",
+      "sv": "När var han i USA?",
+      "en": "When was he in the USA?",
+      "de": "Wann war er in den USA?"
+     },
+     "tekst": {
+      "no": "Wikipedia oppgir 1871. To andre oppgir 1876, og Gieseler lar oppholdet vare til juli 1878. Neue Deutsche Biographie skriver om lengre opphold, uten årstall.",
+      "da": "Wikipedia angiver 1871. To andre angiver 1876, og Gieseler lader opholdet vare til juli 1878. Neue Deutsche Biographie skriver om længere ophold uden årstal.",
+      "sv": "Wikipedia anger 1871. Två andra anger 1876, och Gieseler låter vistelsen vara till juli 1878. Neue Deutsche Biographie skriver om längre vistelser, utan årtal.",
+      "en": "Wikipedia gives 1871. Two others give 1876, and Gieseler has the stay last until July 1878. Neue Deutsche Biographie writes of longer stays, without years.",
+      "de": "Wikipedia nennt 1871. Zwei andere nennen 1876, und bei Gieseler dauert der Aufenthalt bis Juli 1878. Die Neue Deutsche Biographie schreibt von längeren Aufenthalten, ohne Jahreszahlen."
+     },
+     "kilder": [
+      "wikipedia-georg-pfaff",
+      "peg-kl-pfaff",
+      "gieseler-pfaff",
+      "ndb-pfaff-karl"
+     ],
+     "enkel": {
+      "no": [
+       "Wikipedia oppgir 1871. To andre oppgir 1876, og Gieseler lar oppholdet vare til juli 1878. Neue Deutsche Biographie skriver om lengre opphold, uten årstall.",
+       "Både 1871 og 1876 til 1878 er oppgitt."
+      ],
+      "da": [
+       "Wikipedia angiver 1871. To andre angiver 1876, og Gieseler lader opholdet vare til juli 1878. Neue Deutsche Biographie skriver om længere ophold uden årstal.",
+       "Både 1871 og 1876 til 1878 er angivet."
+      ],
+      "sv": [
+       "Wikipedia anger 1871. Två andra anger 1876, och Gieseler låter vistelsen vara till juli 1878. Neue Deutsche Biographie skriver om längre vistelser, utan årtal.",
+       "Både 1871 och 1876 till 1878 anges."
+      ],
+      "en": [
+       "Wikipedia gives 1871. Two others give 1876, and Gieseler has the stay last until July 1878. Neue Deutsche Biographie writes of longer stays, without years.",
+       "Both 1871 and 1876 to 1878 are given."
+      ],
+      "de": [
+       "Wikipedia nennt 1871. Zwei andere nennen 1876, und bei Gieseler dauert der Aufenthalt bis Juli 1878. Die Neue Deutsche Biographie schreibt von längeren Aufenthalten, ohne Jahreszahlen.",
+       "Sowohl 1871 als auch 1876 bis 1878 werden genannt."
+      ]
+     }
+    },
+    {
+     "id": "naar-firmaet",
+     "tittel": {
+      "no": "Når begynte han i firmaet?",
+      "da": "Hvornår begyndte han i firmaet?",
+      "sv": "När började han i företaget?",
+      "en": "When did he join the firm?",
+      "de": "Wann trat er in die Firma ein?"
+     },
+     "tekst": {
+      "no": "1870 eller 1871.",
+      "da": "1870 eller 1871.",
+      "sv": "1870 eller 1871.",
+      "en": "1870 or 1871.",
+      "de": "1870 oder 1871."
+     },
+     "kilder": [
+      "peg-kl-pfaff",
+      "ndb-pfaff-karl"
+     ]
+    },
+    {
+     "id": "standardnaalen",
+     "tittel": {
+      "no": "Innførte han standardnålen?",
+      "da": "Indførte han standardnålen?",
+      "sv": "Införde han standardnålen?",
+      "en": "Did he introduce the standard needle?",
+      "de": "Führte er die Standardnadel ein?"
+     },
+     "tekst": {
+      "no": "En artikkel fra 2025 skriver at han innførte en symaskinnål med faste mål i 1887. Det er ikke bekreftet andre steder.",
+      "da": "En artikel fra 2025 skriver, at han indførte en symaskinenål med faste mål i 1887. Det er ikke bekræftet andre steder.",
+      "sv": "En artikel från 2025 skriver att han införde en symaskinsnål med fasta mått 1887. Det är inte bekräftat någon annanstans.",
+      "en": "An article from 2025 says that he introduced a sewing machine needle with fixed dimensions in 1887. This is not confirmed elsewhere.",
+      "de": "Ein Artikel von 2025 schreibt, dass er 1887 eine genormte Nähmaschinennadel einführte. Das ist sonst nirgends bestätigt."
+     },
+     "kilder": [
+      "westpfalz-instrumenter-2025"
+     ]
+    },
+    {
+     "id": "storst",
+     "tittel": {
+      "no": "Var fabrikken størst i Europa?",
+      "da": "Var fabrikken størst i Europa?",
+      "sv": "Var fabriken störst i Europa?",
+      "en": "Was the factory the largest in Europe?",
+      "de": "War die Fabrik die größte Europas?"
+     },
+     "tekst": {
+      "no": "Wikipedia skriver det, men uten tall å sammenligne med.",
+      "da": "Wikipedia skriver det, men uden tal at sammenligne med.",
+      "sv": "Wikipedia skriver det, men utan siffror att jämföra med.",
+      "en": "Wikipedia says so, but gives no figures for comparison.",
+      "de": "Wikipedia schreibt das, aber ohne Vergleichszahlen."
+     },
+     "kilder": [
+      "wikipedia-georg-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "Wikipedia skriver det, men",
+       "Det er skrevet, men"
+      ],
+      "da": [
+       "Wikipedia skriver det, men",
+       "Det er skrevet, men"
+      ],
+      "sv": [
+       "Wikipedia skriver det, men",
+       "Det har skrivits, men"
+      ],
+      "en": [
+       "Wikipedia says so, but gives no",
+       "This has been written, but with no"
+      ],
+      "de": [
+       "Wikipedia schreibt das, aber",
+       "So wurde es geschrieben, aber"
+      ]
+     }
+    },
+    {
+     "id": "naar-modellene",
+     "tittel": {
+      "no": "Når kom symaskinene?",
+      "da": "Hvornår kom symaskinerne?",
+      "sv": "När kom symaskinerna?",
+      "en": "When did the sewing machines appear?",
+      "de": "Wann kamen die Nähmaschinen heraus?"
+     },
+     "tekst": {
+      "no": "Gieseler oppgir 1894 for Pfaff L, 1895 for Pfaff K og 1901 for Pfaff H. Det er tidligere enn årene på symaskinsidene. Han setter også Pfaff 31 til 1910, mens siden om den oppgir omtrent 1916.",
+      "da": "Gieseler angiver 1894 for Pfaff L, 1895 for Pfaff K og 1901 for Pfaff H. Det er tidligere end årene på symaskinesiderne. Han sætter også Pfaff 31 til 1910, mens siden om den angiver omkring 1916.",
+      "sv": "Gieseler anger 1894 för Pfaff L, 1895 för Pfaff K och 1901 för Pfaff H. Det är tidigare än åren på symaskinssidorna. Han sätter också Pfaff 31 till 1910, medan sidan om den anger omkring 1916.",
+      "en": "Gieseler gives 1894 for the Pfaff L, 1895 for the Pfaff K and 1901 for the Pfaff H. That is earlier than the years on the sewing machine pages. He also puts the Pfaff 31 at 1910, while the page about it gives about 1916.",
+      "de": "Gieseler nennt 1894 für Pfaff L, 1895 für Pfaff K und 1901 für Pfaff H. Das ist früher als die Jahre auf den Nähmaschinenseiten. Pfaff 31 setzt er auf 1910, während die Seite dazu etwa 1916 angibt."
+     },
+     "kilder": [
+      "gieseler-pfaff",
+      "nmv-pfaff",
+      "wikipedia-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "Gieseler oppgir 1894 for Pfaff L, 1895 for Pfaff K og 1901 for Pfaff H. Det er tidligere enn årene på symaskinsidene. Han setter også Pfaff 31 til 1910, mens",
+       "Det er også oppgitt 1894 for Pfaff L, 1895 for Pfaff K og 1901 for Pfaff H. Det er tidligere enn årene på symaskinsidene. For Pfaff 31 er 1910 oppgitt, mens"
+      ],
+      "da": [
+       "Gieseler angiver 1894 for Pfaff L, 1895 for Pfaff K og 1901 for Pfaff H. Det er tidligere end årene på symaskinesiderne. Han sætter også Pfaff 31 til 1910, mens",
+       "Der er også angivet 1894 for Pfaff L, 1895 for Pfaff K og 1901 for Pfaff H. Det er tidligere end årene på symaskinesiderne. For Pfaff 31 er 1910 angivet, mens"
+      ],
+      "sv": [
+       "Gieseler anger 1894 för Pfaff L, 1895 för Pfaff K och 1901 för Pfaff H. Det är tidigare än åren på symaskinssidorna. Han sätter också Pfaff 31 till 1910, medan",
+       "Det anges också 1894 för Pfaff L, 1895 för Pfaff K och 1901 för Pfaff H. Det är tidigare än åren på symaskinssidorna. För Pfaff 31 anges 1910, medan"
+      ],
+      "en": [
+       "Gieseler gives 1894 for the Pfaff L, 1895 for the Pfaff K and 1901 for the Pfaff H. That is earlier than the years on the sewing machine pages. He also puts the Pfaff 31 at 1910, while",
+       "Other years given are 1894 for the Pfaff L, 1895 for the Pfaff K and 1901 for the Pfaff H. That is earlier than the years on the sewing machine pages. For the Pfaff 31, 1910 is given, while"
+      ],
+      "de": [
+       "Gieseler nennt 1894 für Pfaff L, 1895 für Pfaff K und 1901 für Pfaff H. Das ist früher als die Jahre auf den Nähmaschinenseiten. Pfaff 31 setzt er auf 1910, während",
+       "Genannt werden auch 1894 für Pfaff L, 1895 für Pfaff K und 1901 für Pfaff H. Das ist früher als die Jahre auf den Nähmaschinenseiten. Für Pfaff 31 wird 1910 genannt, während"
+      ]
+     }
+    },
+    {
+     "id": "kalte-seg",
+     "tittel": {
+      "no": "Hva kalte han seg selv?",
+      "da": "Hvad kaldte han sig selv?",
+      "sv": "Vad kallade han sig själv?",
+      "en": "What did he call himself?",
+      "de": "Wie nannte er sich selbst?"
+     },
+     "tekst": {
+      "no": "Et brevhode, en adressebok eller en annonse fra hans egen tid er ikke funnet, så det er ikke kjent hvilken tittel han brukte.",
+      "da": "Et brevhoved, en adressebog eller en annonce fra hans egen tid er ikke fundet, så det vides ikke, hvilken titel han brugte.",
+      "sv": "Något brevhuvud, någon adressbok eller annons från hans egen tid har inte hittats, så det är inte känt vilken titel han använde.",
+      "en": "No letterhead, directory or advertisement from his own time has been found, so it is not known what title he used.",
+      "de": "Ein Briefkopf, ein Adressbuch oder eine Anzeige aus seiner Zeit wurde nicht gefunden, daher ist nicht bekannt, welchen Titel er führte."
+     },
+     "kilder": [
+      "ndb-pfaff-georg"
+     ]
+    },
+    {
+     "id": "aerestittel",
+     "tittel": {
+      "no": "Hadde han en ærestittel?",
+      "da": "Havde han en ærestitel?",
+      "sv": "Hade han någon hederstitel?",
+      "en": "Did he have an honorary title?",
+      "de": "Hatte er einen Ehrentitel?"
+     },
+     "tekst": {
+      "no": "Ingen av kildene her nevner noen. Boken «Die bayerischen Kommerzienräte» (Marita Krauss, 2016) har korte biografier om dem som fikk tittelen Kommerzienrat i Bayern. Den er ikke lest, og kan gi svaret.",
+      "da": "Ingen af kilderne her nævner nogen. Bogen »Die bayerischen Kommerzienräte« (Marita Krauss, 2016) har korte biografier om dem, der fik titlen Kommerzienrat i Bayern. Den er ikke læst og kan give svaret.",
+      "sv": "Ingen av källorna här nämner någon. Boken ”Die bayerischen Kommerzienräte” (Marita Krauss, 2016) har korta biografier över dem som fick titeln Kommerzienrat i Bayern. Den har inte lästs och kan ge svaret.",
+      "en": "None of the sources here mentions one. The book “Die bayerischen Kommerzienräte” (Marita Krauss, 2016) has short biographies of those given the title Kommerzienrat in Bavaria. It has not been read and may give the answer.",
+      "de": "Keine der Quellen hier erwähnt einen. Das Buch „Die bayerischen Kommerzienräte“ (Marita Krauss, 2016) enthält Kurzbiografien derer, die in Bayern den Titel Kommerzienrat erhielten. Es wurde nicht gelesen und könnte die Antwort geben."
+     },
+     "kilder": [
+      "ndb-pfaff-georg",
+      "wikipedia-lina-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "Ingen av kildene her nevner noen.",
+       "Ingen er kjent."
+      ],
+      "da": [
+       "Ingen af kilderne her nævner nogen.",
+       "Der kendes ingen."
+      ],
+      "sv": [
+       "Ingen av källorna här nämner någon.",
+       "Ingen är känd."
+      ],
+      "en": [
+       "None of the sources here mentions one.",
+       "None is known."
+      ],
+      "de": [
+       "Keine der Quellen hier erwähnt einen.",
+       "Es ist keiner bekannt."
+      ]
+     }
+    },
+    {
+     "id": "hva-for-militaeret",
+     "tittel": {
+      "no": "Hva ble produsert for militæret?",
+      "da": "Hvad blev produceret til militæret?",
+      "sv": "Vad tillverkades åt militären?",
+      "en": "What was produced for the military?",
+      "de": "Was wurde für das Militär produziert?"
+     },
+     "tekst": {
+      "no": "KuLaDig nevner låser til maskingevær under begge verdenskrigene samlet. Hva som gjelder den første, er ikke skilt ut.",
+      "da": "KuLaDig nævner låse til maskingeværer under begge verdenskrige samlet. Hvad der gælder den første, er ikke skilt ud.",
+      "sv": "KuLaDig nämner slutstycken till kulsprutor under båda världskrigen tillsammans. Vad som gäller det första är inte urskilt.",
+      "en": "KuLaDig mentions machine gun breech blocks for both world wars together. What applies to the first is not separated out.",
+      "de": "KuLaDig nennt Verschlüsse für Maschinengewehre für beide Weltkriege gemeinsam. Was für den Ersten gilt, ist nicht getrennt aufgeführt."
+     },
+     "kilder": [
+      "kuladig-pfaff"
+     ],
+     "enkel": {
+      "no": [
+       "KuLaDig nevner låser til maskingevær under begge verdenskrigene samlet.",
+       "Låser til maskingevær er nevnt for begge verdenskrigene samlet."
+      ],
+      "da": [
+       "KuLaDig nævner låse til maskingeværer under begge verdenskrige samlet.",
+       "Låse til maskingeværer er nævnt for begge verdenskrige samlet."
+      ],
+      "sv": [
+       "KuLaDig nämner slutstycken till kulsprutor under båda världskrigen tillsammans.",
+       "Slutstycken till kulsprutor nämns för båda världskrigen tillsammans."
+      ],
+      "en": [
+       "KuLaDig mentions machine gun breech blocks for both world wars together.",
+       "Machine gun breech blocks are mentioned for both world wars together."
+      ],
+      "de": [
+       "KuLaDig nennt Verschlüsse für Maschinengewehre für beide Weltkriege gemeinsam.",
+       "Verschlüsse für Maschinengewehre werden für beide Weltkriege gemeinsam genannt."
+      ]
+     }
+    },
+    {
+     "id": "ikke-kjent",
+     "tittel": {
+      "no": "Hva er ikke kjent?",
+      "da": "Hvad vides ikke?",
+      "sv": "Vad är inte känt?",
+      "en": "What is not known?",
+      "de": "Was ist nicht bekannt?"
+     },
+     "tekst": {
+      "no": "Hvordan han var som leder, og hva arbeiderne mente om ham, er ikke funnet.",
+      "da": "Hvordan han var som leder, og hvad arbejderne mente om ham, er ikke fundet.",
+      "sv": "Hur han var som chef och vad arbetarna tyckte om honom har inte hittats.",
+      "en": "What he was like as head of the company, and what the workers thought of him, has not been found.",
+      "de": "Wie er als Chef war und was die Beschäftigten über ihn dachten, wurde nicht gefunden."
+     },
+     "kilder": [
+      "peg-kl-pfaff"
+     ]
+    }
+   ]
+  }
+ ]
+}

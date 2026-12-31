@@ -32,6 +32,48 @@
    "kilder": [
     "pfaff-260-360-service",
     "lex-symaskine"
+   ],
+   "punkter": [
+    {
+     "del": "naal",
+     "tekst": {
+      "no": "Nålen stikker hull i stoffet. Øyet sitter nede ved spissen, så tråden følger med ned.",
+      "da": "Nålen stikker hul i stoffet. Øjet sidder nede ved spidsen, så tråden følger med ned.",
+      "sv": "Nålen sticker hål i tyget. Ögat sitter nere vid spetsen, så tråden följer med ner.",
+      "en": "The needle makes a hole in the fabric. The eye is down by the point, so the thread goes down with it.",
+      "de": "Die Nadel sticht ein Loch in den Stoff. Das Öhr sitzt unten an der Spitze, deshalb geht der Faden mit nach unten."
+     }
+    },
+    {
+     "del": "overtraad",
+     "tekst": {
+      "no": "Overtråden går gjennom nåløyet og blir med ned gjennom hullet.",
+      "da": "Overtråden går gennem nåleøjet og kommer med ned gennem hullet.",
+      "sv": "Övertråden går genom nålsögat och följer med ner genom hålet.",
+      "en": "The upper thread runs through the eye of the needle and is carried down through the hole.",
+      "de": "Der Oberfaden läuft durch das Nadelöhr und wird mit durch das Loch nach unten genommen."
+     }
+    },
+    {
+     "del": "traadgiver",
+     "tekst": {
+      "no": "Trådgiveren er på vei ned. Da blir det tråd nok til løkken som kommer.",
+      "da": "Trådgiveren er på vej ned. Så bliver der tråd nok til den løkke, der kommer.",
+      "sv": "Trådgivaren är på väg ner. Då blir det tillräckligt med tråd till öglan som kommer.",
+      "en": "The take-up lever is on its way down. That gives enough thread for the loop to come.",
+      "de": "Der Fadenhebel ist auf dem Weg nach unten. So gibt es genug Faden für die Schlinge, die gleich entsteht."
+     }
+    },
+    {
+     "del": "undertraad",
+     "tekst": {
+      "no": "Undertråden ligger på spolen under stoffet. Den venter på overtråden.",
+      "da": "Undertråden ligger på spolen under stoffet. Den venter på overtråden.",
+      "sv": "Undertråden ligger på spolen under tyget. Den väntar på övertråden.",
+      "en": "The lower thread is on the bobbin under the fabric. It is waiting for the upper thread.",
+      "de": "Der Unterfaden liegt auf der Spule unter dem Stoff. Er wartet auf den Oberfaden."
+     }
+    }
    ]
   },
   {
@@ -51,6 +93,38 @@
    },
    "kilder": [
     "pfaff-260-360-service"
+   ],
+   "punkter": [
+    {
+     "del": "overtraad",
+     "tekst": {
+      "no": "Nålen går opp, men litt av tråden blir igjen. Den buler ut ved nåløyet og blir en løkke.",
+      "da": "Nålen går op, men lidt af tråden bliver tilbage. Den buler ud ved nåleøjet og bliver en løkke.",
+      "sv": "Nålen går upp, men lite av tråden blir kvar. Den buktar ut vid nålsögat och blir en ögla.",
+      "en": "The needle goes up, but a little of the thread stays behind. It bulges out by the eye and becomes a loop.",
+      "de": "Die Nadel geht hoch, aber etwas Faden bleibt zurück. Er wölbt sich am Nadelöhr heraus und wird zur Schlinge."
+     }
+    },
+    {
+     "del": "naal",
+     "tekst": {
+      "no": "Nålen har vært helt nede og har så vidt begynt å gå opp igjen.",
+      "da": "Nålen har været helt nede og er lige begyndt at gå op igen.",
+      "sv": "Nålen har varit längst ner och har precis börjat gå upp igen.",
+      "en": "The needle has been all the way down and has only just started to rise again.",
+      "de": "Die Nadel war ganz unten und hat gerade erst begonnen, wieder hochzugehen."
+     }
+    },
+    {
+     "del": "griper",
+     "tekst": {
+      "no": "Griperen er på vei rundt. Spissen nærmer seg løkken.",
+      "da": "Griberen er på vej rundt. Spidsen nærmer sig løkken.",
+      "sv": "Griparen är på väg runt. Spetsen närmar sig öglan.",
+      "en": "The hook is on its way round. Its point is approaching the loop.",
+      "de": "Der Greifer ist auf dem Weg herum. Seine Spitze nähert sich der Schlinge."
+     }
+    }
    ]
   },
   {
@@ -71,6 +145,38 @@
    "kilder": [
     "pfaff-260-360-service",
     "necchi-service"
+   ],
+   "punkter": [
+    {
+     "del": "griper",
+     "tekst": {
+      "no": "Spissen på griperen går inn i løkken, like ved nåløyet.",
+      "da": "Spidsen på griberen går ind i løkken, lige ved nåleøjet.",
+      "sv": "Griparens spets går in i öglan, alldeles vid nålsögat.",
+      "en": "The point of the hook enters the loop, right by the eye of the needle.",
+      "de": "Die Greiferspitze geht in die Schlinge, direkt am Nadelöhr."
+     }
+    },
+    {
+     "del": "overtraad",
+     "tekst": {
+      "no": "Løkken må være åpen når griperen kommer. Derfor må nålen og griperen være stilt inn etter hverandre.",
+      "da": "Løkken skal være åben, når griberen kommer. Derfor skal nålen og griberen være indstillet efter hinanden.",
+      "sv": "Öglan måste vara öppen när griparen kommer. Därför måste nålen och griparen vara inställda efter varandra.",
+      "en": "The loop must be open when the hook arrives. That is why the needle and the hook must be timed to each other.",
+      "de": "Die Schlinge muss offen sein, wenn der Greifer kommt. Deshalb müssen Nadel und Greifer aufeinander eingestellt sein."
+     }
+    },
+    {
+     "del": "naal",
+     "tekst": {
+      "no": "Nålen er på vei opp. På Pfaff 260 og 360 er løkken stor nok når nålen har steget omtrent 2 millimeter.",
+      "da": "Nålen er på vej op. På Pfaff 260 og 360 er løkken stor nok, når nålen er steget omkring 2 millimeter.",
+      "sv": "Nålen är på väg upp. På Pfaff 260 och 360 är öglan stor nog när nålen har stigit ungefär 2 millimeter.",
+      "en": "The needle is on its way up. On the Pfaff 260 and 360, the loop is large enough when the needle has risen about 2 millimetres.",
+      "de": "Die Nadel ist auf dem Weg nach oben. Bei der Pfaff 260 und 360 ist die Schlinge groß genug, wenn die Nadel etwa 2 Millimeter gestiegen ist."
+     }
+    }
    ]
   },
   {
@@ -91,6 +197,48 @@
    "kilder": [
     "pfaff-260-360-service",
     "necchi-service"
+   ],
+   "punkter": [
+    {
+     "del": "griper",
+     "tekst": {
+      "no": "Griperen drar løkken større og fører den rundt spolehuset.",
+      "da": "Griberen trækker løkken større og fører den rundt om spolekapslen.",
+      "sv": "Griparen drar öglan större och för den runt spolkapseln.",
+      "en": "The hook pulls the loop larger and takes it round the bobbin case.",
+      "de": "Der Greifer zieht die Schlinge größer und führt sie um die Spulenkapsel."
+     }
+    },
+    {
+     "del": "traadgiver",
+     "tekst": {
+      "no": "Trådgiveren er nede og slipper fram den tråden løkken trenger.",
+      "da": "Trådgiveren er nede og giver den tråd fri, som løkken har brug for.",
+      "sv": "Trådgivaren är nere och släpper fram den tråd som öglan behöver.",
+      "en": "The take-up lever is down and lets out the thread the loop needs.",
+      "de": "Der Fadenhebel ist unten und gibt den Faden frei, den die Schlinge braucht."
+     }
+    },
+    {
+     "del": "spolehus",
+     "tekst": {
+      "no": "Spolehuset går ikke rundt. Løkken passerer utenpå det.",
+      "da": "Spolekapslen drejer ikke rundt. Løkken passerer uden om den.",
+      "sv": "Spolkapseln går inte runt. Öglan passerar utanpå den.",
+      "en": "The bobbin case does not turn. The loop passes around the outside of it.",
+      "de": "Die Spulenkapsel dreht sich nicht mit. Die Schlinge läuft außen um sie herum."
+     }
+    },
+    {
+     "del": "undertraad",
+     "tekst": {
+      "no": "Når løkken har gått rundt spolehuset, ligger undertråden inni løkken.",
+      "da": "Når løkken er gået rundt om spolekapslen, ligger undertråden inde i løkken.",
+      "sv": "När öglan har gått runt spolkapseln ligger undertråden inuti öglan.",
+      "en": "Once the loop has gone round the bobbin case, the lower thread lies inside the loop.",
+      "de": "Wenn die Schlinge um die Spulenkapsel gelaufen ist, liegt der Unterfaden in der Schlinge."
+     }
+    }
    ]
   },
   {
@@ -110,6 +258,48 @@
    },
    "kilder": [
     "pfaff-260-360-service"
+   ],
+   "punkter": [
+    {
+     "del": "traadgiver",
+     "tekst": {
+      "no": "Trådgiveren går opp og trekker tilbake tråden som er til overs. Nær toppen strammer den stinget.",
+      "da": "Trådgiveren går op og trækker den overskydende tråd tilbage. Nær toppen strammer den stinget.",
+      "sv": "Trådgivaren går upp och drar tillbaka tråden som är över. Nära toppen drar den åt stygnet.",
+      "en": "The take-up lever goes up and draws back the spare thread. Near the top it pulls the stitch tight.",
+      "de": "Der Fadenhebel geht hoch und zieht den überschüssigen Faden zurück. Kurz vor dem höchsten Punkt zieht er den Stich fest."
+     }
+    },
+    {
+     "del": "traadspenning",
+     "tekst": {
+      "no": "Samtidig kommer ny tråd gjennom trådspenningen, til neste sting.",
+      "da": "Samtidig kommer der ny tråd gennem trådspændingen, til næste sting.",
+      "sv": "Samtidigt kommer ny tråd genom trådspänningen, till nästa stygn.",
+      "en": "At the same time, new thread comes through the tension for the next stitch.",
+      "de": "Gleichzeitig kommt neuer Faden durch die Fadenspannung, für den nächsten Stich."
+     }
+    },
+    {
+     "del": "overtraad",
+     "tekst": {
+      "no": "Løkken blir mindre og mindre til den er borte.",
+      "da": "Løkken bliver mindre og mindre, til den er væk.",
+      "sv": "Öglan blir mindre och mindre tills den är borta.",
+      "en": "The loop gets smaller and smaller until it is gone.",
+      "de": "Die Schlinge wird immer kleiner, bis sie weg ist."
+     }
+    },
+    {
+     "del": "undertraad",
+     "tekst": {
+      "no": "Undertråden blir med opp i stoffet. Der låser de to trådene hverandre.",
+      "da": "Undertråden kommer med op i stoffet. Der låser de to tråde hinanden.",
+      "sv": "Undertråden följer med upp i tyget. Där låser de två trådarna varandra.",
+      "en": "The lower thread is drawn up into the fabric. There the two threads lock each other.",
+      "de": "Der Unterfaden wird mit in den Stoff gezogen. Dort verriegeln sich die beiden Fäden."
+     }
+    }
    ]
   },
   {
@@ -131,6 +321,38 @@
     "necchi-service",
     "lex-symaskine",
     "snl-symaskin"
+   ],
+   "punkter": [
+    {
+     "del": "transportor",
+     "tekst": {
+      "no": "Tennene er oppe og skyver stoffet ett sting videre. Etterpå går de ned og tilbake.",
+      "da": "Tænderne er oppe og skubber stoffet ét sting videre. Bagefter går de ned og tilbage.",
+      "sv": "Tänderna är uppe och skjuter tyget ett stygn framåt. Sedan går de ner och tillbaka.",
+      "en": "The teeth are up and push the fabric on by one stitch. Then they go down and back.",
+      "de": "Die Zähne sind oben und schieben den Stoff einen Stich weiter. Danach gehen sie nach unten und zurück."
+     }
+    },
+    {
+     "del": "trykkfot",
+     "tekst": {
+      "no": "Trykkfoten holder stoffet ned mot tennene, så de får tak i det.",
+      "da": "Trykfoden holder stoffet ned mod tænderne, så de får fat i det.",
+      "sv": "Pressarfoten håller tyget ner mot tänderna så att de får grepp.",
+      "en": "The presser foot holds the fabric down against the teeth, so that they can grip it.",
+      "de": "Der Nähfuß hält den Stoff unten auf den Zähnen, damit sie ihn greifen können."
+     }
+    },
+    {
+     "del": "naal",
+     "tekst": {
+      "no": "Nålen er over stoffet. Transportøren må være ferdig med å skyve før nålen går ned igjen.",
+      "da": "Nålen er over stoffet. Transportøren skal være færdig med at skubbe, før nålen går ned igen.",
+      "sv": "Nålen är ovanför tyget. Mataren måste ha skjutit klart innan nålen går ner igen.",
+      "en": "The needle is above the fabric. The feed dog must finish pushing before the needle comes down again.",
+      "de": "Die Nadel ist über dem Stoff. Der Transporteur muss mit dem Schieben fertig sein, bevor die Nadel wieder nach unten geht."
+     }
+    }
    ]
   }
  ],
@@ -156,44 +378,6 @@
      },
      "kilder": [
       "pfaff-260-360-service"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "spenning",
-   "figur": "spenning",
-   "tittel": {
-    "no": "Trådspenning",
-    "da": "Trådspænding",
-    "sv": "Trådspänning",
-    "en": "Thread tension",
-    "de": "Fadenspannung"
-   },
-   "avsnitt": [
-    {
-     "tekst": {
-      "no": "Begge trådene bremses litt, så stinget blir fast. Overtråden går mellom små skiver på symaskinen. Undertråden går under en fjær på spolehuset. Når de er i balanse, møtes trådene midt i stoffet, og sømmen er lik på begge sider.",
-      "da": "Begge tråde bremses lidt, så stinget bliver fast. Overtråden går mellem små skiver på symaskinen. Undertråden går under en fjeder på spolekapslen. Når de er i balance, mødes trådene midt i stoffet, og sømmen er ens på begge sider.",
-      "sv": "Båda trådarna bromsas lite så att stygnet blir fast. Övertråden går mellan små skivor på symaskinen. Undertråden går under en fjäder på spolkapseln. När de är i balans möts trådarna mitt i tyget och sömmen ser likadan ut på båda sidor.",
-      "en": "Both threads are held back slightly to make the stitch firm. The upper thread runs between small discs on the sewing machine. The lower thread runs under a spring on the bobbin case. When they are balanced, the threads meet in the middle of the fabric and the seam looks the same on both sides.",
-      "de": "Beide Fäden werden leicht gebremst, damit der Stich fest wird. Der Oberfaden läuft zwischen kleinen Scheiben an der Nähmaschine. Der Unterfaden läuft unter einer Feder an der Spulenkapsel. Sind sie im Gleichgewicht, treffen sich die Fäden in der Mitte des Stoffs, und die Naht sieht auf beiden Seiten gleich aus."
-     },
-     "kilder": [
-      "pfaff-260-360-service",
-      "singer-15-88-manual"
-     ]
-    },
-    {
-     "tekst": {
-      "no": "Slik kan du prøve: Brett en stoffbit dobbelt og sy på skrå over den. Dra i stoffet til tråden ryker. Ryker bare overtråden, er den strammere enn undertråden. Ryker bare undertråden, er det omvendt. Ryker begge, er de i balanse. Skrur du på overtråden, så ta bare en kvart omdreining om gangen.",
-      "da": "Sådan kan du prøve: Fold et stykke stof dobbelt og sy på skrå over det. Træk i stoffet, til tråden knækker. Knækker kun overtråden, er den strammere end undertråden. Knækker kun undertråden, er det omvendt. Knækker begge, er de i balance. Skruer du på overtråden, så tag kun en kvart omgang ad gangen.",
-      "sv": "Så kan du prova: Vik en tygbit dubbel och sy snett över den. Dra i tyget tills tråden går av. Går bara övertråden av är den hårdare spänd än undertråden. Går bara undertråden av är det tvärtom. Går båda av är de i balans. Skruvar du på övertråden, ta bara ett kvarts varv i taget.",
-      "en": "Here is how to test it: fold a piece of fabric double and sew diagonally across it. Pull the fabric until the thread breaks. If only the upper thread breaks, it is tighter than the lower one. If only the lower thread breaks, it is the other way round. If both break, they are balanced. When you adjust the upper thread, turn only a quarter turn at a time.",
-      "de": "So kannst du es prüfen: Falte ein Stück Stoff doppelt und nähe schräg darüber. Zieh am Stoff, bis der Faden reißt. Reißt nur der Oberfaden, ist er straffer als der Unterfaden. Reißt nur der Unterfaden, ist es umgekehrt. Reißen beide, sind sie im Gleichgewicht. Verstellst du den Oberfaden, dann nur eine Vierteldrehung auf einmal."
-     },
-     "kilder": [
-      "nebraska-ec791"
      ]
     }
    ]
@@ -346,6 +530,44 @@
      },
      "kilder": [
       "pfaff-260-360-service"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spenning",
+   "figur": "spenning",
+   "tittel": {
+    "no": "Trådspenning",
+    "da": "Trådspænding",
+    "sv": "Trådspänning",
+    "en": "Thread tension",
+    "de": "Fadenspannung"
+   },
+   "avsnitt": [
+    {
+     "tekst": {
+      "no": "Begge trådene bremses litt, så stinget blir fast. Overtråden går mellom små skiver på symaskinen. Undertråden går under en fjær på spolehuset. Når de er i balanse, møtes trådene midt i stoffet, og sømmen er lik på begge sider.",
+      "da": "Begge tråde bremses lidt, så stinget bliver fast. Overtråden går mellem små skiver på symaskinen. Undertråden går under en fjeder på spolekapslen. Når de er i balance, mødes trådene midt i stoffet, og sømmen er ens på begge sider.",
+      "sv": "Båda trådarna bromsas lite så att stygnet blir fast. Övertråden går mellan små skivor på symaskinen. Undertråden går under en fjäder på spolkapseln. När de är i balans möts trådarna mitt i tyget och sömmen ser likadan ut på båda sidor.",
+      "en": "Both threads are held back slightly to make the stitch firm. The upper thread runs between small discs on the sewing machine. The lower thread runs under a spring on the bobbin case. When they are balanced, the threads meet in the middle of the fabric and the seam looks the same on both sides.",
+      "de": "Beide Fäden werden leicht gebremst, damit der Stich fest wird. Der Oberfaden läuft zwischen kleinen Scheiben an der Nähmaschine. Der Unterfaden läuft unter einer Feder an der Spulenkapsel. Sind sie im Gleichgewicht, treffen sich die Fäden in der Mitte des Stoffs, und die Naht sieht auf beiden Seiten gleich aus."
+     },
+     "kilder": [
+      "pfaff-260-360-service",
+      "singer-15-88-manual"
+     ]
+    },
+    {
+     "tekst": {
+      "no": "Slik kan du prøve: Brett en stoffbit dobbelt og sy på skrå over den. Dra i stoffet til tråden ryker. Ryker bare overtråden, er den strammere enn undertråden. Ryker bare undertråden, er det omvendt. Ryker begge, er de i balanse. Skrur du på overtråden, så ta bare en kvart omdreining om gangen.",
+      "da": "Sådan kan du prøve: Fold et stykke stof dobbelt og sy på skrå over det. Træk i stoffet, til tråden knækker. Knækker kun overtråden, er den strammere end undertråden. Knækker kun undertråden, er det omvendt. Knækker begge, er de i balance. Skruer du på overtråden, så tag kun en kvart omgang ad gangen.",
+      "sv": "Så kan du prova: Vik en tygbit dubbel och sy snett över den. Dra i tyget tills tråden går av. Går bara övertråden av är den hårdare spänd än undertråden. Går bara undertråden av är det tvärtom. Går båda av är de i balans. Skruvar du på övertråden, ta bara ett kvarts varv i taget.",
+      "en": "Here is how to test it: fold a piece of fabric double and sew diagonally across it. Pull the fabric until the thread breaks. If only the upper thread breaks, it is tighter than the lower one. If only the lower thread breaks, it is the other way round. If both break, they are balanced. When you adjust the upper thread, turn only a quarter turn at a time.",
+      "de": "So kannst du es prüfen: Falte ein Stück Stoff doppelt und nähe schräg darüber. Zieh am Stoff, bis der Faden reißt. Reißt nur der Oberfaden, ist er straffer als der Unterfaden. Reißt nur der Unterfaden, ist es umgekehrt. Reißen beide, sind sie im Gleichgewicht. Verstellst du den Oberfaden, dann nur eine Vierteldrehung auf einmal."
+     },
+     "kilder": [
+      "nebraska-ec791"
      ]
     }
    ]

@@ -51,7 +51,7 @@ Symaskin med nyttesting for elastiske stoffer.
 
 ## Historien
 
-Pfaff 92 ble laget i Karlsruhe-Durlach og er beregnet på både faste og elastiske stoffer. (166)
+Pfaff 92 ble laget i Karlsruhe-Durlach i Tyskland og er beregnet på både faste og elastiske stoffer. (166)
 
 
 ## Dette er spesielt

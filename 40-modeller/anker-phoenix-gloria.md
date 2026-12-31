@@ -74,7 +74,7 @@ Lett symaskin i aluminium, i utgavene Automatic og ZZ.
 
 ## Historien
 
-Anker og Phoenix i Bielefeld slo seg sammen i 1958–59. Symaskinene tok slutt i 1969. (512)
+Anker og Phoenix i Bielefeld i Tyskland slo seg sammen i 1958–59. Symaskinene tok slutt i 1969. (512)
 
 
 ## Dette er spesielt

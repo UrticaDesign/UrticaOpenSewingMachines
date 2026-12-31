@@ -761,6 +761,28 @@
             "de": "Segel und Zelte"
           },
           "finn": "seilmak|seilloft|sail ?maker|sailmaking|\\btelt\\b"
+        },
+        {
+          "id": "tilpasset",
+          "navn": {
+            "no": "tilpasset symaskin",
+            "da": "tilpasset symaskine",
+            "sv": "anpassad symaskin",
+            "en": "adapted sewing machine",
+            "de": "angepasste Nähmaschine"
+          },
+          "finn": "håndstyring|funksjonsnedsettelse|svaksynt|\\bblinde? |kan drives med hånden|lammelse|ikke bruke pedalen"
+        },
+        {
+          "id": "visningsmodell",
+          "navn": {
+            "no": "visningsmodell",
+            "da": "demonstrationsmodel",
+            "sv": "visningsmodell",
+            "en": "demonstration model",
+            "de": "Vorführmodell"
+          },
+          "finn": "gjennomskåret|snittmodell|gjennomsiktig|skåret opp|laget for utstilling|beveger seg sammen"
         }
       ]
     },
@@ -983,6 +1005,17 @@
             "de": "Sammler und Gruppen"
           },
           "finn": "diskusjonsgruppe|\\bsamler|collectors|medlemm?er i gruppen|en eier|\\beieren hadde|\\beier av|collector'?s guide|für sammler|colección|value guide|antique (american )?sewing|veteran sewing"
+        },
+        {
+          "id": "kunst",
+          "navn": {
+            "no": "kunst",
+            "da": "kunst",
+            "sv": "konst",
+            "en": "art",
+            "de": "Kunst"
+          },
+          "finn": "oljemaleri|akvarell av|silketrykk|surrealis|skulptur i new york|symaskin, ull og hyssing|innpakkede symaskin"
         }
       ]
     },
@@ -1846,6 +1879,128 @@
     "arbeidets-rett-bojer-1939": [
       "forhandler",
       "avis"
+    ],
+    "pye-working-objects-2016": [
+      "museer",
+      "reparasjon"
+    ],
+    "ismacs-care-of-machines": [
+      "reparasjon"
+    ],
+    "dunstan-ingenious-swindling-1883": [
+      "historie"
+    ],
+    "manawatu-new-game-1883": [
+      "historie"
+    ],
+    "temuka-symaskintyveri-1883": [
+      "historie"
+    ],
+    "chicago-tribune-symaskintyveri-1862": [
+      "historie"
+    ],
+    "savannah-symaskin-pantelaner-1893": [
+      "historie"
+    ],
+    "newhaven-singer-deler-1905": [
+      "historie"
+    ],
+    "bandc-clan-macmaster-1923": [
+      "historie"
+    ],
+    "culturevannin-cregneash-singer": [
+      "historie"
+    ],
+    "san-francisco-relief-survey-1913": [
+      "historie"
+    ],
+    "nb-sorfold-1940": [
+      "historie",
+      "krig2"
+    ],
+    "nb-tjotta-brann-1917": [
+      "historie"
+    ],
+    "nb-wilton-brann-1917": [
+      "historie"
+    ],
+    "nb-farsund-dom-1905": [
+      "historie"
+    ],
+    "nb-trondheim-tyverier-1892": [
+      "historie"
+    ],
+    "eie-singer-odessa-1938": [
+      "historie"
+    ],
+    "suspilne-kramatorsk-2024": [
+      "historie"
+    ],
+    "hias-kenmore-92-2023": [
+      "historie"
+    ],
+    "rotterdam-smeltet-symaskin": [
+      "krig2"
+    ],
+    "museum-rotterdam-pfaff-1940": [
+      "krig2"
+    ],
+    "ushmm-singer-15-pepeni": [
+      "krig2"
+    ],
+    "wikipedia-arthur-macmanus": [
+      "arbeidere"
+    ],
+    "ndb-pfaff-georg": [
+      "leksikon"
+    ],
+    "sun-1887-symaskinagenter": [
+      "avis",
+      "avbetaling",
+      "forhandler"
+    ],
+    "journal-1896-symaskinagent": [
+      "avis",
+      "avbetaling",
+      "forhandler"
+    ],
+    "sun-1883-defending-symaskiner": [
+      "avis",
+      "avbetaling",
+      "forhandler"
+    ],
+    "sun-1883-domestic-svar": [
+      "avis",
+      "avbetaling",
+      "forhandler"
+    ],
+    "rosenberg-machine-tool-1963": [
+      "historie"
+    ],
+    "pmc-sewing-machines-1867": [
+      "kvinneliv",
+      "historie"
+    ],
+    "bok-buckman-2016": [
+      "firmahistorie"
+    ],
+    "bok-lincecum-2017": [
+      "deler"
+    ],
+    "bok-hounshell-1984": [
+      "fabrikk",
+      "historie"
+    ],
+    "bok-arnold-2013": [
+      "historie",
+      "utbredelse"
+    ],
+    "bok-daul-1864": [
+      "virkemaate",
+      "historie"
+    ],
+    "bok-quel-est-linventeur-1867": [
+      "oppfinnelse"
     ]
   },
   "fjern": {

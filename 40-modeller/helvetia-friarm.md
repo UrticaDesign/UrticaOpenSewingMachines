@@ -62,7 +62,7 @@ Liten rettsømsmaskin med friarm.
 
 ## Historien
 
-Helvetias første symaskin med friarm kom i 1947 og ble laget i Luzern. (477)
+Helvetias første symaskin med friarm kom i 1947 og ble laget i Luzern i Sveits. (477)
 
 
 ## Dette er spesielt

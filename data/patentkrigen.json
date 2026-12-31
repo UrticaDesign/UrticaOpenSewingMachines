@@ -15,195 +15,90 @@
  },
  "deler": [
   {
-   "id": "deler",
+   "id": "foer",
    "tittel": {
-    "no": "Hvem fant opp hva?",
-    "da": "Hvem opfandt hvad?",
-    "sv": "Vem uppfann vad?",
-    "en": "Who invented what?",
-    "de": "Wer hat was erfunden?"
+    "no": "1755–1834: De første forsøkene",
+    "da": "1755–1834: De første forsøg",
+    "sv": "1755–1834: De första försöken",
+    "en": "1755–1834: The first attempts",
+    "de": "1755–1834: Die ersten Versuche"
    },
    "avsnitt": [
+    {
+     "id": "foerste-patenter",
+     "tittel": {
+      "no": "1755–1790: De første patentene",
+      "da": "1755–1790: De første patenter",
+      "sv": "1755–1790: De första patenten",
+      "en": "1755–1790: The first patents",
+      "de": "1755–1790: Die ersten Patente"
+     },
+     "tekst": {
+      "no": "Charles Weisenthal fikk britisk patent på en nål med to spisser i 1755. Snekkeren Thomas Saint fikk patent på en symaskin i 1790, men ingen vet om den ble bygd.",
+      "da": "Charles Weisenthal fik britisk patent på en nål med to spidser i 1755. Snedkeren Thomas Saint fik patent på en symaskine i 1790, men ingen ved, om den blev bygget.",
+      "sv": "Charles Weisenthal fick brittiskt patent på en nål med två spetsar 1755. Snickaren Thomas Saint fick patent på en symaskin 1790, men ingen vet om den byggdes.",
+      "en": "Charles Weisenthal received a British patent for a needle with two points in 1755. The cabinetmaker Thomas Saint patented a sewing machine in 1790, but nobody knows whether it was built.",
+      "de": "Charles Weisenthal erhielt 1755 ein britisches Patent auf eine Nadel mit zwei Spitzen. Der Tischler Thomas Saint ließ 1790 eine Nähmaschine patentieren, aber niemand weiß, ob sie gebaut wurde."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
     {
      "id": "naal",
      "tittel": {
-      "no": "Nålen med øyet ved spissen",
-      "da": "Nålen med øjet ved spidsen",
-      "sv": "Nålen med ögat vid spetsen",
-      "en": "The needle with its eye at the point",
-      "de": "Die Nadel mit dem Öhr an der Spitze"
+      "no": "1807: Nålen med øyet ved spissen",
+      "da": "1807: Nålen med øjet ved spidsen",
+      "sv": "1807: Nålen med ögat vid spetsen",
+      "en": "1807: The needle with its eye at the point",
+      "de": "1807: Die Nadel mit dem Öhr an der Spitze"
      },
      "tekst": {
-      "no": "På en synål for hånd sitter øyet i den tykke enden. Symaskinen trenger det ved spissen, så nålen slipper å gå helt gjennom stoffet. Balthasar Krems i Mayen i Tyskland brukte en slik nål til å sy luer. I England fikk Edward Walter Chapman og William Chapman patent i 1807 på en symaskin som sydde sammen tau med en slik nål. Elias Howe får ofte æren, men patentet hans krevde aldri nålen alene.",
-      "da": "På en synål til håndsyning sidder øjet i den tykke ende. Symaskinen skal have det ved spidsen, så nålen ikke behøver at gå helt gennem stoffet. Balthasar Krems i Mayen i Tyskland brugte sådan en nål til at sy huer. I England fik Edward Walter Chapman og William Chapman patent i 1807 på en symaskine, der syede reb sammen med sådan en nål. Elias Howe får ofte æren, men hans patent gjorde aldrig krav på nålen alene.",
-      "sv": "På en synål för handsömnad sitter ögat i den tjocka änden. Symaskinen behöver det vid spetsen, så att nålen slipper gå hela vägen genom tyget. Balthasar Krems i Mayen i Tyskland använde en sådan nål för att sy mössor. I England fick Edward Walter Chapman och William Chapman patent 1807 på en symaskin som sydde ihop rep med en sådan nål. Elias Howe får ofta äran, men hans patent gjorde aldrig anspråk på nålen ensam.",
-      "en": "A hand-sewing needle has its eye at the thick end. A sewing machine needs it at the point, so that the needle does not have to pass all the way through the cloth. Balthasar Krems in Mayen, Germany, used such a needle to sew caps. In England, Edward Walter Chapman and William Chapman received a patent in 1807 for a sewing machine that stitched ropes together with a needle of this kind. Elias Howe is often given the credit, but his patent never claimed the needle on its own.",
-      "de": "Bei einer Handnähnadel sitzt das Öhr am dicken Ende. Die Nähmaschine braucht es an der Spitze, damit die Nadel nicht ganz durch den Stoff gehen muss. Balthasar Krems in Mayen nähte mit einer solchen Nadel Mützen. In England erhielten Edward Walter Chapman und William Chapman 1807 ein Patent auf eine Nähmaschine, die mit einer solchen Nadel Seile zusammennähte. Oft gilt Elias Howe als Erfinder, doch sein Patent beanspruchte nie die Nadel allein."
+      "no": "På en synål for hånd sitter øyet i den tykke enden. Symaskinen trenger det ved spissen, så nålen slipper å gå helt gjennom stoffet. I England fikk Edward Walter Chapman og William Chapman patent i 1807 på en symaskin som sydde sammen tau med en slik nål. Omkring 1810 brukte Balthasar Krems i Mayen i Tyskland en slik nål til å sy luer.",
+      "da": "På en synål til håndsyning sidder øjet i den tykke ende. Symaskinen skal have det ved spidsen, så nålen ikke behøver at gå helt gennem stoffet. I England fik Edward Walter Chapman og William Chapman patent i 1807 på en symaskine, der syede reb sammen med sådan en nål. Omkring 1810 brugte Balthasar Krems i Mayen i Tyskland sådan en nål til at sy huer.",
+      "sv": "På en synål för handsömnad sitter ögat i den tjocka änden. Symaskinen behöver det vid spetsen, så att nålen slipper gå hela vägen genom tyget. I England fick Edward Walter Chapman och William Chapman patent 1807 på en symaskin som sydde ihop rep med en sådan nål. Omkring 1810 använde Balthasar Krems i Mayen i Tyskland en sådan nål för att sy mössor.",
+      "en": "A hand-sewing needle has its eye at the thick end. A sewing machine needs it at the point, so that the needle does not have to pass all the way through the cloth. In England, Edward Walter Chapman and William Chapman received a patent in 1807 for a sewing machine that stitched ropes together with a needle of this kind. Around 1810 Balthasar Krems in Mayen, Germany, used such a needle to sew caps.",
+      "de": "Bei einer Handnähnadel sitzt das Öhr am dicken Ende. Die Nähmaschine braucht es an der Spitze, damit die Nadel nicht ganz durch den Stoff gehen muss. In England erhielten Edward Walter Chapman und William Chapman 1807 ein Patent auf eine Nähmaschine, die mit einer solchen Nadel Seile zusammennähte. Um 1810 nähte Balthasar Krems in Mayen in Deutschland mit einer solchen Nadel Mützen."
      },
      "kilder": [
       "cooper-invention"
      ]
     },
     {
-     "id": "laasesting",
+     "id": "madersperger",
      "tittel": {
-      "no": "Låsestinget",
-      "da": "Låsestinget",
-      "sv": "Låsstygnet",
-      "en": "The lockstitch",
-      "de": "Der Steppstich"
+      "no": "1814: En skredder i Wien",
+      "da": "1814: En skrædder i Wien",
+      "sv": "1814: En skräddare i Wien",
+      "en": "1814: A tailor in Vienna",
+      "de": "1814: Ein Schneider in Wien"
      },
      "tekst": {
-      "no": "Walter Hunt i New York laget en symaskin med låsesting en gang mellom 1832 og 1834. Nålen dannet en løkke, og en skyttel førte en annen tråd gjennom den. For første gang prøvde ikke en oppfinner å etterligne sying for hånd. Symaskinen sydde bare korte, rette sømmer. Hunt solgte den for en liten sum og tok ikke patent.",
-      "da": "Walter Hunt i New York lavede en symaskine med låsesting engang mellem 1832 og 1834. Nålen dannede en løkke, og en skytte førte en anden tråd gennem den. For første gang forsøgte en opfinder ikke at efterligne syning i hånden. Symaskinen syede kun korte, lige sømme. Hunt solgte den for et lille beløb og tog ikke patent.",
-      "sv": "Walter Hunt i New York byggde en symaskin med låsstygn någon gång mellan 1832 och 1834. Nålen bildade en ögla, och en skyttel förde en annan tråd genom den. För första gången försökte en uppfinnare inte härma sömnad för hand. Symaskinen sydde bara korta, raka sömmar. Hunt sålde den för en liten summa och tog inte patent.",
-      "en": "Walter Hunt in New York built a lockstitch sewing machine some time between 1832 and 1834. The needle formed a loop, and a shuttle carried a second thread through it. For the first time an inventor was not trying to imitate hand sewing. The sewing machine could only sew short, straight seams. Hunt sold it for a small sum and did not patent it.",
-      "de": "Walter Hunt in New York baute irgendwann zwischen 1832 und 1834 eine Nähmaschine mit Steppstich. Die Nadel bildete eine Schlinge, und ein Schiffchen führte einen zweiten Faden hindurch. Zum ersten Mal versuchte ein Erfinder nicht, das Nähen von Hand nachzuahmen. Die Nähmaschine nähte nur kurze, gerade Nähte. Hunt verkaufte sie für eine kleine Summe und ließ sie nicht patentieren."
+      "no": "Skredderen Josef Madersperger i Wien i Østerrike fikk patent på sin symaskin i 1814. I 1839 fikk han patent på en ny og helt annerledes symaskin. Han tjente ikke penger på noen av dem og døde i et fattighus i 1850.",
+      "da": "Skrædderen Josef Madersperger i Wien i Østrig fik patent på sin symaskine i 1814. I 1839 fik han patent på en ny og helt anderledes symaskine. Han tjente ikke penge på nogen af dem og døde i et fattighus i 1850.",
+      "sv": "Skräddaren Josef Madersperger i Wien i Österrike fick patent på sin symaskin 1814. 1839 fick han patent på en ny och helt annorlunda symaskin. Han tjänade inga pengar på någon av dem och dog i ett fattighus 1850.",
+      "en": "The tailor Josef Madersperger in Vienna, Austria, received a patent for his sewing machine in 1814. In 1839 he patented a new and entirely different one. He made no money from either and died in a poorhouse in 1850.",
+      "de": "Der Schneider Josef Madersperger in Wien in Österreich erhielt 1814 ein Patent auf seine Nähmaschine. 1839 ließ er eine neue, völlig andere patentieren. Er verdiente an keiner von beiden und starb 1850 in einem Armenhaus."
      },
      "kilder": [
       "cooper-invention"
      ]
     },
-    {
-     "id": "howe",
-     "tittel": {
-      "no": "Nål og skyttel sammen",
-      "da": "Nål og skytte sammen",
-      "sv": "Nål och skyttel tillsammans",
-      "en": "Needle and shuttle together",
-      "de": "Nadel und Schiffchen zusammen"
-     },
-     "tekst": {
-      "no": "Elias Howe hadde lært å bygge maskiner på verksted. Vennen George Fisher ga ham husrom, mat og 500 dollar mot halvparten av patentet. Patentet kom 10. september 1846. Det gjaldt en buet nål som arbeidet sammen med en skyttel. Stoffet hang loddrett på pigger, så symaskinen måtte stanses og stilles tilbake for hver sømlengde.",
-      "da": "Elias Howe havde lært at bygge maskiner på værksted. Vennen George Fisher gav ham husly, mad og 500 dollar mod halvdelen af patentet. Patentet kom 10. september 1846. Det gjaldt en buet nål, der arbejdede sammen med en skytte. Stoffet hang lodret på pigge, så symaskinen skulle standses og stilles tilbage for hver sømlængde.",
-      "sv": "Elias Howe hade lärt sig bygga maskiner på verkstad. Vännen George Fisher gav honom husrum, mat och 500 dollar mot halva patentet. Patentet kom den 10 september 1846. Det gällde en böjd nål som arbetade ihop med en skyttel. Tyget hängde lodrätt på piggar, så symaskinen måste stannas och ställas tillbaka för varje sömlängd.",
-      "en": "Elias Howe had trained as a machinist. His friend George Fisher gave him a place to live, food and 500 dollars in return for half the patent. The patent was issued on 10 September 1846. It covered a curved needle working together with a shuttle. The cloth hung upright on pins, so the sewing machine had to be stopped and set back after each length of seam.",
-      "de": "Elias Howe hatte in Werkstätten den Maschinenbau gelernt. Sein Freund George Fisher gab ihm Unterkunft, Essen und 500 Dollar gegen das halbe Patent. Es wurde am 10. September 1846 erteilt und galt für eine gebogene Nadel, die mit einem Schiffchen zusammenarbeitete. Der Stoff hing senkrecht an Stiften, sodass man die Nähmaschine nach jeder Nahtlänge anhalten und zurückstellen musste."
-     },
-     "kilder": [
-      "cooper-invention"
-     ]
-    },
-    {
-     "id": "bachelder",
-     "tittel": {
-      "no": "Stoffet som flytter seg selv",
-      "da": "Stoffet, der flytter sig selv",
-      "sv": "Tyget som flyttar sig självt",
-      "en": "Cloth that moves by itself",
-      "de": "Stoff, der sich von selbst bewegt"
-     },
-     "tekst": {
-      "no": "John Bachelder fikk patent 8. mai 1849 på et belte med pigger som gikk i ring og førte stoffet fram for hvert sting. Dermed kunne sømmen fortsette uten stans. Symaskinen hans hadde også et vannrett underlag og en rett nål som gikk opp og ned. Bachelder laget ikke symaskiner for salg. Patentet hans skulle likevel bli et av de viktigste.",
-      "da": "John Bachelder fik patent 8. maj 1849 på et bælte med pigge, der kørte i ring og førte stoffet frem for hvert sting. Dermed kunne sømmen fortsætte uden stop. Hans symaskine havde også et vandret underlag og en lige nål, der gik op og ned. Bachelder lavede ikke symaskiner til salg. Alligevel skulle hans patent blive et af de vigtigste.",
-      "sv": "John Bachelder fick patent den 8 maj 1849 på ett bälte med piggar som gick runt och förde fram tyget för varje stygn. Därmed kunde sömmen fortsätta utan stopp. Hans symaskin hade också ett vågrätt underlag och en rak nål som gick upp och ner. Bachelder tillverkade inga symaskiner för försäljning. Ändå skulle hans patent bli ett av de viktigaste.",
-      "en": "On 8 May 1849 John Bachelder received a patent for a looped belt with pins that moved the cloth forward for each stitch. The seam could now go on without stopping. His sewing machine also had a flat work surface and a straight needle that moved up and down. Bachelder did not make sewing machines for sale. Even so, his patent was to become one of the most important.",
-      "de": "John Bachelder erhielt am 8. Mai 1849 ein Patent auf ein umlaufendes Band mit Stiften, das den Stoff bei jedem Stich weiterschob. So konnte die Naht ohne Halt weiterlaufen. Seine Nähmaschine hatte auch eine waagerechte Auflage und eine gerade Nadel, die sich auf und ab bewegte. Bachelder baute keine Nähmaschinen für den Verkauf. Trotzdem wurde sein Patent eines der wichtigsten."
-     },
-     "kilder": [
-      "cooper-invention"
-     ]
-    },
-    {
-     "id": "wilson",
-     "tittel": {
-      "no": "Griperen og transportøren",
-      "da": "Griberen og transportøren",
-      "sv": "Griparen och mataren",
-      "en": "The rotary hook and the feed dog",
-      "de": "Greifer und Transporteur"
-     },
-     "tekst": {
-      "no": "Allen B. Wilson var møbelsnekker. Han fant opp en roterende griper som fører overtråden rundt en spole som ligger stille. I 1854 fikk han patent på en tannet plate som beveger seg i fire trinn: opp, fram, ned og tilbake. Prinsippet brukes i nesten alle symaskiner. Fabrikken bygde han opp sammen med Nathaniel Wheeler og to andre partnere.",
-      "da": "Allen B. Wilson var møbelsnedker. Han opfandt en roterende griber, der fører overtråden rundt om en spole, som ligger stille. I 1854 fik han patent på en tandet plade, der bevæger sig i fire trin: op, frem, ned og tilbage. Princippet bruges i næsten alle symaskiner. Fabrikken byggede han op sammen med Nathaniel Wheeler og to andre partnere.",
-      "sv": "Allen B. Wilson var möbelsnickare. Han uppfann en roterande gripare som för övertråden runt en spole som ligger stilla. 1854 fick han patent på en tandad platta som rör sig i fyra steg: upp, fram, ner och tillbaka. Principen används i nästan alla symaskiner. Fabriken byggde han upp tillsammans med Nathaniel Wheeler och två andra delägare.",
-      "en": "Allen B. Wilson was a cabinetmaker. He invented a rotary hook that carries the top thread around a bobbin that stays still. In 1854 he patented a toothed plate that moves in four steps: up, forward, down and back. The principle is used in almost every sewing machine. He built up the factory with Nathaniel Wheeler and two other partners.",
-      "de": "Allen B. Wilson war Möbeltischler. Er erfand einen umlaufenden Greifer, der den Oberfaden um eine stillstehende Spule führt. 1854 erhielt er ein Patent auf eine gezahnte Platte, die sich in vier Schritten bewegt: hoch, vor, runter und zurück. Das Prinzip steckt in fast jeder Nähmaschine. Die Fabrik baute er mit Nathaniel Wheeler und zwei weiteren Partnern auf."
-     },
-     "kilder": [
-      "cooper-invention"
-     ]
-    },
-    {
-     "id": "singer",
-     "tittel": {
-      "no": "Rett nål, trykkfot og pedal",
-      "da": "Lige nål, trykfod og pedal",
-      "sv": "Rak nål, pressarfot och trampa",
-      "en": "Straight needle, presser foot and treadle",
-      "de": "Gerade Nadel, Nähfuß und Fußantrieb"
-     },
-     "tekst": {
-      "no": "Isaac Singer kom til verkstedet til Orson Phelps i Boston i 1850. Der ble det laget symaskiner som stadig kom tilbake til reparasjon. Singer foreslo rett nål, skyttel i rett bane, vannrett bord og en fot som holder stoffet nede. George Zieber betalte, og Phelps og arbeiderne hans bygde symaskinen sammen med Singer på elleve dager. Flere av delene var kjent fra før. Fotpedalen tok firmaet aldri patent på, og da de tenkte på det, var det for sent.",
-      "da": "Isaac Singer kom til Orson Phelps' værksted i Boston i 1850. Der blev der lavet symaskiner, som hele tiden kom tilbage til reparation. Singer foreslog lige nål, skytte i lige bane, vandret bord og en fod, der holder stoffet nede. George Zieber betalte, og Phelps og hans arbejdere byggede symaskinen sammen med Singer på elleve dage. Flere af delene var kendt i forvejen. Fodpedalen tog firmaet aldrig patent på, og da de kom i tanke om det, var det for sent.",
-      "sv": "Isaac Singer kom till Orson Phelps verkstad i Boston 1850. Där tillverkades symaskiner som ständigt kom tillbaka för reparation. Singer föreslog rak nål, skyttel i rak bana, vågrätt bord och en fot som håller ner tyget. George Zieber betalade, och Phelps och hans arbetare byggde symaskinen ihop med Singer på elva dagar. Flera av delarna var kända sedan tidigare. Trampan tog företaget aldrig patent på, och när de kom att tänka på det var det för sent.",
-      "en": "Isaac Singer came to Orson Phelps's workshop in Boston in 1850. The sewing machines made there kept coming back for repair. Singer suggested a straight needle, a shuttle moving in a straight line, a flat table and a foot to hold the cloth down. George Zieber paid, and Phelps and his workmen built the sewing machine with Singer in eleven days. Several of the parts were already known. The company never patented the treadle, and by the time they thought of it, it was too late.",
-      "de": "Isaac Singer kam 1850 in die Werkstatt von Orson Phelps in Boston. Die dort gebauten Nähmaschinen kamen ständig zur Reparatur zurück. Singer schlug eine gerade Nadel, ein geradeaus laufendes Schiffchen, einen waagerechten Tisch und einen Fuß vor, der den Stoff niederhält. George Zieber bezahlte, und Phelps und seine Arbeiter bauten die Nähmaschine mit Singer in elf Tagen. Mehrere Teile waren schon bekannt. Den Fußantrieb ließ die Firma nie patentieren, und als sie daran dachte, war es zu spät."
-     },
-     "kilder": [
-      "cooper-invention"
-     ]
-    },
-    {
-     "id": "grover-baker",
-     "tittel": {
-      "no": "To tråder rett fra snellen",
-      "da": "To tråde direkte fra trådrullen",
-      "sv": "Två trådar direkt från rullen",
-      "en": "Two threads straight from the reel",
-      "de": "Zwei Fäden direkt von der Rolle"
-     },
-     "tekst": {
-      "no": "Skredderne William O. Grover og William E. Baker i Boston ville slippe å spole tråd. I 1851 fikk de patent på dobbelt kjedesting, med to tråder rett fra vanlige sneller. Sømmen var elastisk, men tykk, og brukte tre ganger så mye tråd som låsesting. I 1856 kom Grovers patent på en kasse som også var bord for symaskinen. Det var den første bærbare symaskinen.",
-      "da": "Skrædderne William O. Grover og William E. Baker i Boston ville slippe for at spole tråd. I 1851 fik de patent på dobbelt kædesting med to tråde direkte fra almindelige trådruller. Sømmen var elastisk, men tyk, og brugte tre gange så meget tråd som låsesting. I 1856 kom Grovers patent på en kasse, der også var bord for symaskinen. Det var den første bærbare symaskine.",
-      "sv": "Skräddarna William O. Grover och William E. Baker i Boston ville slippa spola tråd. 1851 fick de patent på dubbelt kedjestygn, med två trådar direkt från vanliga trådrullar. Sömmen var elastisk men tjock och drog tre gånger så mycket tråd som låsstygn. 1856 kom Grovers patent på en låda som också var bord åt symaskinen. Det var den första bärbara symaskinen.",
-      "en": "The Boston tailors William O. Grover and William E. Baker wanted to do away with winding bobbins. In 1851 they patented a double chain stitch, with two threads straight from ordinary reels. The seam was elastic but bulky, and used three times as much thread as a lockstitch. In 1856 came Grover's patent for a case that also served as the sewing machine's table. It was the first portable sewing machine.",
-      "de": "Die Schneider William O. Grover und William E. Baker in Boston wollten sich das Aufspulen sparen. 1851 erhielten sie ein Patent auf den Doppelkettenstich mit zwei Fäden direkt von gewöhnlichen Garnrollen. Die Naht war elastisch, aber dick, und brauchte dreimal so viel Garn wie der Steppstich. 1856 folgte Grovers Patent auf einen Kasten, der zugleich als Tisch diente. Das war die erste tragbare Nähmaschine."
-     },
-     "kilder": [
-      "cooper-invention"
-     ]
-    },
-    {
-     "id": "gibbs",
-     "tittel": {
-      "no": "Én tråd og en krok",
-      "da": "Én tråd og en krog",
-      "sv": "En tråd och en krok",
-      "en": "One thread and a hook",
-      "de": "Ein Faden und ein Haken"
-     },
-     "tekst": {
-      "no": "James Gibbs bodde langt fra jernbanen i Virginia. I 1855 så han en tegning av en symaskin, men bare den øvre halvdelen. Han gjettet hvordan resten virket, og kom fram til en roterende krok som laget kjedesting med én tråd. Modellen bygde han mest av tre, og nålene måtte han lage selv. Patentet kom i 1857.",
-      "da": "James Gibbs boede langt fra jernbanen i Virginia. I 1855 så han en tegning af en symaskine, men kun den øverste halvdel. Han gættede, hvordan resten virkede, og nåede frem til en roterende krog, der lavede kædesting med én tråd. Modellen byggede han mest af træ, og nålene måtte han selv lave. Patentet kom i 1857.",
-      "sv": "James Gibbs bodde långt från järnvägen i Virginia. 1855 såg han en teckning av en symaskin, men bara den övre halvan. Han gissade hur resten fungerade och kom fram till en roterande krok som gjorde kedjestygn med en tråd. Modellen byggde han mest av trä, och nålarna fick han göra själv. Patentet kom 1857.",
-      "en": "James Gibbs lived far from the railway in Virginia. In 1855 he saw a picture of a sewing machine, but only the upper half. He guessed how the rest worked and arrived at a rotating hook that made a chain stitch with a single thread. He built his model mostly of wood and had to make his own needles. The patent came in 1857.",
-      "de": "James Gibbs lebte in Virginia weitab von der Eisenbahn. 1855 sah er das Bild einer Nähmaschine, aber nur die obere Hälfte. Er überlegte sich, wie der Rest funktionierte, und kam auf einen umlaufenden Haken, der mit einem einzigen Faden Kettenstiche bildete. Sein Modell baute er größtenteils aus Holz, die Nadeln musste er selbst herstellen. Das Patent kam 1857."
-     },
-     "kilder": [
-      "cooper-invention"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "foer",
-   "tittel": {
-    "no": "Oppfinnelser ingen ville ha",
-    "da": "Opfindelser ingen ville have",
-    "sv": "Uppfinningar ingen ville ha",
-    "en": "Inventions nobody wanted",
-    "de": "Erfindungen, die niemand wollte"
-   },
-   "avsnitt": [
     {
      "id": "thimonnier",
+     "tittel": {
+      "no": "1830–1831: 80 symaskiner i Paris",
+      "da": "1830–1831: 80 symaskiner i Paris",
+      "sv": "1830–1831: 80 symaskiner i Paris",
+      "en": "1830–1831: 80 sewing machines in Paris",
+      "de": "1830–1831: 80 Nähmaschinen in Paris"
+     },
      "tekst": {
-      "no": "De første symaskinene møtte motstand. Skredderen Barthélemy Thimonnier hadde 80 symaskiner i gang med å sy uniformer i Paris da skreddere som fryktet for arbeidet sitt, ødela dem. Han flyktet hjem uten penger. Senere fikk han hjelp av ingeniøren Jean Marie Magnin, og de startet det første franske symaskinfirmaet. Thimonnier døde likevel fattig i 1857.",
-      "da": "De første symaskiner mødte modstand. Skrædderen Barthélemy Thimonnier havde 80 symaskiner i gang med at sy uniformer i Paris, da skræddere, der frygtede for deres arbejde, ødelagde dem. Han flygtede hjem uden penge. Senere fik han hjælp af ingeniøren Jean Marie Magnin, og de startede det første franske symaskinefirma. Alligevel døde Thimonnier fattig i 1857.",
-      "sv": "De första symaskinerna mötte motstånd. Skräddaren Barthélemy Thimonnier hade 80 symaskiner i gång med att sy uniformer i Paris när skräddare som var rädda för sitt arbete förstörde dem. Han flydde hem utan pengar. Senare fick han hjälp av ingenjören Jean Marie Magnin, och de startade det första franska symaskinsföretaget. Ändå dog Thimonnier fattig 1857.",
-      "en": "The first sewing machines met resistance. The tailor Barthélemy Thimonnier had 80 machines sewing uniforms in Paris when tailors who feared for their work destroyed them. He fled home without money. Later the engineer Jean Marie Magnin helped him, and they started the first French sewing machine company. Even so, Thimonnier died poor in 1857.",
-      "de": "Die ersten Nähmaschinen stießen auf Widerstand. Der Schneider Barthélemy Thimonnier ließ in Paris auf 80 Nähmaschinen Uniformen nähen, als Schneider sie aus Angst um ihre Arbeit zerstörten. Er floh mittellos nach Hause. Später half ihm der Ingenieur Jean Marie Magnin, und sie gründeten die erste französische Nähmaschinenfirma. Dennoch starb Thimonnier 1857 arm."
+      "no": "I 1830 fikk skredderen Barthélemy Thimonnier fransk patent på en symaskin som sydde kjedesting. Snart sydde 80 slike symaskiner uniformer i et verksted i Paris i Frankrike. Skreddere som fryktet for arbeidet sitt, ødela dem. Thimonnier måtte dra hjem uten penger.",
+      "da": "I 1830 fik skrædderen Barthélemy Thimonnier fransk patent på en symaskine, der syede kædesting. Snart syede 80 af disse symaskiner uniformer på et værksted i Paris i Frankrig. Skræddere, der frygtede for deres arbejde, ødelagde dem. Thimonnier måtte rejse hjem uden penge.",
+      "sv": "1830 fick skräddaren Barthélemy Thimonnier franskt patent på en symaskin som sydde kedjestygn. Snart sydde 80 sådana symaskiner uniformer i en verkstad i Paris i Frankrike. Skräddare som var rädda för sitt arbete förstörde dem. Thimonnier fick resa hem utan pengar.",
+      "en": "In 1830 the tailor Barthélemy Thimonnier received a French patent for a sewing machine that made a chain stitch. Soon 80 of them were sewing uniforms in a workshop in Paris, France. Tailors who feared for their work destroyed them. Thimonnier had to go home without money.",
+      "de": "1830 erhielt der Schneider Barthélemy Thimonnier ein französisches Patent auf eine Nähmaschine, die Kettenstiche nähte. Bald nähten 80 solche Nähmaschinen in einer Werkstatt in Paris in Frankreich Uniformen. Schneider, die um ihre Arbeit fürchteten, zerstörten sie. Thimonnier musste ohne Geld nach Hause zurückkehren."
      },
      "kilder": [
       "cooper-invention"
@@ -224,6 +119,26 @@
      ]
     },
     {
+     "id": "laasesting",
+     "tittel": {
+      "no": "1832–1834: Låsestinget",
+      "da": "1832–1834: Låsestinget",
+      "sv": "1832–1834: Låsstygnet",
+      "en": "1832–1834: The lockstitch",
+      "de": "1832–1834: Der Steppstich"
+     },
+     "tekst": {
+      "no": "Walter Hunt i New York i USA laget en symaskin med låsesting en gang mellom 1832 og 1834. Nålen dannet en løkke, og en skyttel førte en annen tråd gjennom den. For første gang prøvde ikke en oppfinner å etterligne sying for hånd. Symaskinen sydde bare korte, rette sømmer. Hunt solgte den for en liten sum og tok ikke patent.",
+      "da": "Walter Hunt i New York i USA lavede en symaskine med låsesting engang mellem 1832 og 1834. Nålen dannede en løkke, og en skytte førte en anden tråd gennem den. For første gang forsøgte en opfinder ikke at efterligne syning i hånden. Symaskinen syede kun korte, lige sømme. Hunt solgte den for et lille beløb og tog ikke patent.",
+      "sv": "Walter Hunt i New York i USA byggde en symaskin med låsstygn någon gång mellan 1832 och 1834. Nålen bildade en ögla, och en skyttel förde en annan tråd genom den. För första gången försökte en uppfinnare inte härma sömnad för hand. Symaskinen sydde bara korta, raka sömmar. Hunt sålde den för en liten summa och tog inte patent.",
+      "en": "Walter Hunt in New York, USA, built a lockstitch sewing machine some time between 1832 and 1834. The needle formed a loop, and a shuttle carried a second thread through it. For the first time an inventor was not trying to imitate hand sewing. The sewing machine could only sew short, straight seams. Hunt sold it for a small sum and did not patent it.",
+      "de": "Walter Hunt in New York in den USA baute irgendwann zwischen 1832 und 1834 eine Nähmaschine mit Steppstich. Die Nadel bildete eine Schlinge, und ein Schiffchen führte einen zweiten Faden hindurch. Zum ersten Mal versuchte ein Erfinder nicht, das Nähen von Hand nachzuahmen. Die Nähmaschine nähte nur kurze, gerade Nähte. Hunt verkaufte sie für eine kleine Summe und ließ sie nicht patentieren."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
      "id": "hunts-datter",
      "tekst": {
       "no": "Walter Hunt foreslo at datteren skulle starte korsettsøm med symaskinen hans. Hun snakket med venninnene sine og sa nei. Den ville skade dem som levde av å sy for hånd, forklarte hun senere under ed.",
@@ -235,15 +150,87 @@
      "kilder": [
       "gutenberg-genius-rewarded-1880"
      ]
+    }
+   ]
+  },
+  {
+   "id": "deler",
+   "tittel": {
+    "no": "1845–1851: Delene faller på plass",
+    "da": "1845–1851: Delene falder på plads",
+    "sv": "1845–1851: Delarna faller på plats",
+    "en": "1845–1851: The parts come together",
+    "de": "1845–1851: Die Teile fügen sich zusammen"
+   },
+   "avsnitt": [
+    {
+     "id": "howe-fisher",
+     "tittel": {
+      "no": "1845: Howe syr den første sømmen",
+      "da": "1845: Howe syr den første søm",
+      "sv": "1845: Howe syr den första sömmen",
+      "en": "1845: Howe sews his first seam",
+      "de": "1845: Howe näht die erste Naht"
+     },
+     "tekst": {
+      "no": "Elias Howe hadde lært å bygge maskiner på verksted. Vennen George Fisher ga ham husrom, mat og 500 dollar mot halvparten av patentet han håpet å få. I april 1845 sydde Howe den første sømmen.",
+      "da": "Elias Howe havde lært at bygge maskiner på værksted. Vennen George Fisher gav ham husly, mad og 500 dollar mod halvdelen af det patent, han håbede at få. I april 1845 syede Howe den første søm.",
+      "sv": "Elias Howe hade lärt sig bygga maskiner på verkstad. Vännen George Fisher gav honom husrum, mat och 500 dollar mot halva det patent han hoppades få. I april 1845 sydde Howe den första sömmen.",
+      "en": "Elias Howe had trained as a machinist. His friend George Fisher gave him a place to live, food and 500 dollars in return for half the patent he hoped to get. In April 1845 Howe sewed his first seam.",
+      "de": "Elias Howe hatte in Werkstätten den Maschinenbau gelernt. Sein Freund George Fisher gab ihm Unterkunft, Essen und 500 Dollar gegen die Hälfte des Patents, auf das er hoffte. Im April 1845 nähte Howe die erste Naht."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
     },
     {
      "id": "kappsoem",
      "tekst": {
-      "no": "Howe viste symaskinen sin på en klesfabrikk i Boston og utfordret de fem raskeste syerskene. De fikk én søm hver, han fikk fem, og han ble ferdig litt før dem. Likevel kom det ingen bestillinger. Symaskinen var for dyr, og folk var redde for at syersker skulle miste arbeidet.",
-      "da": "Howe viste sin symaskine på en tøjfabrik i Boston og udfordrede de fem hurtigste syersker. De fik én søm hver, han fik fem, og han blev færdig lidt før dem. Alligevel kom der ingen bestillinger. Symaskinen var for dyr, og folk var bange for, at syersker skulle miste arbejdet.",
-      "sv": "Howe visade sin symaskin på en klädfabrik i Boston och utmanade de fem snabbaste sömmerskorna. De fick en söm var, han fick fem, och han blev klar lite före dem. Ändå kom inga beställningar. Symaskinen var för dyr, och folk var rädda att sömmerskor skulle förlora arbetet.",
-      "en": "Howe demonstrated his sewing machine at a clothing factory in Boston and challenged the five fastest seamstresses. They had one seam each, he had five, and he finished slightly before them. Still no orders came. The sewing machine cost too much, and people feared that seamstresses would lose their work.",
-      "de": "Howe führte seine Nähmaschine in einer Bostoner Kleiderfabrik vor und forderte die fünf schnellsten Näherinnen heraus. Sie bekamen je eine Naht, er fünf, und er war etwas früher fertig. Trotzdem gab es keine Bestellung. Die Nähmaschine war zu teuer, und man fürchtete, dass Näherinnen ihre Arbeit verlieren würden."
+      "no": "Howe viste symaskinen sin på en klesfabrikk i Boston i USA og utfordret de fem raskeste syerskene. De fikk én søm hver, han fikk fem, og han ble ferdig litt før dem. Likevel kom det ingen bestillinger. Symaskinen var for dyr, og folk var redde for at syersker skulle miste arbeidet.",
+      "da": "Howe viste sin symaskine på en tøjfabrik i Boston i USA og udfordrede de fem hurtigste syersker. De fik én søm hver, han fik fem, og han blev færdig lidt før dem. Alligevel kom der ingen bestillinger. Symaskinen var for dyr, og folk var bange for, at syersker skulle miste arbejdet.",
+      "sv": "Howe visade sin symaskin på en klädfabrik i Boston i USA och utmanade de fem snabbaste sömmerskorna. De fick en söm var, han fick fem, och han blev klar lite före dem. Ändå kom inga beställningar. Symaskinen var för dyr, och folk var rädda att sömmerskor skulle förlora arbetet.",
+      "en": "Howe demonstrated his sewing machine at a clothing factory in Boston, USA, and challenged the five fastest seamstresses. They had one seam each, he had five, and he finished slightly before them. Still no orders came. The sewing machine cost too much, and people feared that seamstresses would lose their work.",
+      "de": "Howe führte seine Nähmaschine in einer Kleiderfabrik in Boston in den USA vor und forderte die fünf schnellsten Näherinnen heraus. Sie bekamen je eine Naht, er fünf, und er war etwas früher fertig. Trotzdem gab es keine Bestellung. Die Nähmaschine war zu teuer, und man fürchtete, dass Näherinnen ihre Arbeit verlieren würden."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "thimonnier-magnin",
+     "tittel": {
+      "no": "1845: Thimonnier prøver igjen",
+      "da": "1845: Thimonnier prøver igen",
+      "sv": "1845: Thimonnier försöker igen",
+      "en": "1845: Thimonnier tries again",
+      "de": "1845: Thimonnier versucht es erneut"
+     },
+     "tekst": {
+      "no": "Samme år fikk Thimonnier hjelp av ingeniøren Jean Marie Magnin, og de startet det første franske symaskinfirmaet. Revolusjonen i 1848 gjorde det vanskelig å produsere og selge symaskinene. Thimonnier døde fattig i 1857.",
+      "da": "Samme år fik Thimonnier hjælp af ingeniøren Jean Marie Magnin, og de startede det første franske symaskinefirma. Revolutionen i 1848 gjorde det svært at producere og sælge symaskinerne. Thimonnier døde fattig i 1857.",
+      "sv": "Samma år fick Thimonnier hjälp av ingenjören Jean Marie Magnin, och de startade det första franska symaskinsföretaget. Revolutionen 1848 gjorde det svårt att tillverka och sälja symaskinerna. Thimonnier dog fattig 1857.",
+      "en": "That same year the engineer Jean Marie Magnin helped Thimonnier, and they started the first French sewing machine company. The revolution of 1848 made it hard to produce and sell the machines. Thimonnier died poor in 1857.",
+      "de": "Im selben Jahr half der Ingenieur Jean Marie Magnin Thimonnier, und sie gründeten die erste französische Nähmaschinenfirma. Die Revolution von 1848 erschwerte Herstellung und Verkauf. Thimonnier starb 1857 arm."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "howe",
+     "tittel": {
+      "no": "1846: Nål og skyttel sammen",
+      "da": "1846: Nål og skytte sammen",
+      "sv": "1846: Nål och skyttel tillsammans",
+      "en": "1846: Needle and shuttle together",
+      "de": "1846: Nadel und Schiffchen zusammen"
+     },
+     "tekst": {
+      "no": "Howe fikk patentet 10. september 1846. Det gjaldt en buet nål som arbeidet sammen med en skyttel. Han får ofte æren for nålen med øyet ved spissen, men patentet krevde den aldri alene. Stoffet hang loddrett på pigger, så symaskinen måtte stanses og stilles tilbake for hver sømlengde.",
+      "da": "Howe fik patentet 10. september 1846. Det gjaldt en buet nål, der arbejdede sammen med en skytte. Han får ofte æren for nålen med øjet ved spidsen, men patentet gjorde aldrig krav på den alene. Stoffet hang lodret på pigge, så symaskinen skulle standses og stilles tilbage for hver sømlængde.",
+      "sv": "Howe fick patentet den 10 september 1846. Det gällde en böjd nål som arbetade ihop med en skyttel. Han får ofta äran för nålen med ögat vid spetsen, men patentet gjorde aldrig anspråk på den ensam. Tyget hängde lodrätt på piggar, så symaskinen måste stannas och ställas tillbaka för varje sömlängd.",
+      "en": "Howe received his patent on 10 September 1846. It covered a curved needle working together with a shuttle. He is often given the credit for the needle with its eye at the point, but the patent never claimed it on its own. The cloth hung upright on pins, so the sewing machine had to be stopped and set back after each length of seam.",
+      "de": "Howe erhielt das Patent am 10. September 1846. Es galt für eine gebogene Nadel, die mit einem Schiffchen zusammenarbeitete. Oft gilt er als Erfinder der Nadel mit dem Öhr an der Spitze, doch das Patent beanspruchte sie nie allein. Der Stoff hing senkrecht an Stiften, sodass man die Nähmaschine nach jeder Nahtlänge anhalten und zurückstellen musste."
      },
      "kilder": [
       "cooper-invention"
@@ -251,31 +238,53 @@
     },
     {
      "id": "london",
+     "tittel": {
+      "no": "1847–1849: Howe i London",
+      "da": "1847–1849: Howe i London",
+      "sv": "1847–1849: Howe i London",
+      "en": "1847–1849: Howe in London",
+      "de": "1847–1849: Howe in London"
+     },
      "tekst": {
-      "no": "Howe solgte de britiske rettighetene til korsett- og paraplyfabrikanten William Thomas i London for 250 pund og arbeidet en tid for ham. Det gikk dårlig. Han pantsatte både symaskinen og patentpapirene for å komme hjem i 1849. Kort etter døde kona hans, som hadde sydd for andre for å forsørge familien.",
-      "da": "Howe solgte de britiske rettigheder til korset- og paraplyfabrikanten William Thomas i London for 250 pund og arbejdede en tid for ham. Det gik dårligt. Han pantsatte både symaskinen og patentpapirerne for at komme hjem i 1849. Kort efter døde hans kone, som havde syet for andre for at forsørge familien.",
-      "sv": "Howe sålde de brittiska rättigheterna till korsett- och paraplyfabrikören William Thomas i London för 250 pund och arbetade en tid för honom. Det gick dåligt. Han pantsatte både symaskinen och patentpapperen för att komma hem 1849. Kort därefter dog hans hustru, som hade sytt åt andra för att försörja familjen.",
-      "en": "Howe sold the British rights to William Thomas, a London maker of corsets and umbrellas, for 250 pounds and worked for him for a while. It went badly. He pawned both his sewing machine and his patent papers to get home in 1849. Soon afterwards his wife died. She had taken in sewing to support the family.",
-      "de": "Howe verkaufte die britischen Rechte für 250 Pfund an William Thomas, der in London Korsetts und Schirme herstellte, und arbeitete eine Zeit lang für ihn. Es ging schlecht. Um 1849 heimzukommen, versetzte er seine Nähmaschine und die Patentpapiere. Kurz darauf starb seine Frau, die für andere genäht hatte, um die Familie zu ernähren."
+      "no": "Howe solgte de britiske rettighetene til korsett- og paraplyfabrikanten William Thomas i London i England for 250 pund og arbeidet en tid for ham. Det gikk dårlig. Han pantsatte både symaskinen og patentpapirene for å komme hjem i 1849. Kort etter døde kona hans, som hadde sydd for andre for å forsørge familien.",
+      "da": "Howe solgte de britiske rettigheder til korset- og paraplyfabrikanten William Thomas i London i England for 250 pund og arbejdede en tid for ham. Det gik dårligt. Han pantsatte både symaskinen og patentpapirerne for at komme hjem i 1849. Kort efter døde hans kone, som havde syet for andre for at forsørge familien.",
+      "sv": "Howe sålde de brittiska rättigheterna till korsett- och paraplyfabrikören William Thomas i London i England för 250 pund och arbetade en tid för honom. Det gick dåligt. Han pantsatte både symaskinen och patentpapperen för att komma hem 1849. Kort därefter dog hans hustru, som hade sytt åt andra för att försörja familjen.",
+      "en": "Howe sold the British rights to William Thomas, a maker of corsets and umbrellas in London, England, for 250 pounds and worked for him for a while. It went badly. He pawned both his sewing machine and his patent papers to get home in 1849. Soon afterwards his wife died. She had taken in sewing to support the family.",
+      "de": "Howe verkaufte die britischen Rechte für 250 Pfund an William Thomas, der in London in England Korsetts und Schirme herstellte, und arbeitete eine Zeit lang für ihn. Es ging schlecht. Um 1849 heimzukommen, versetzte er seine Nähmaschine und die Patentpapiere. Kurz darauf starb seine Frau, die für andere genäht hatte, um die Familie zu ernähren."
      },
      "kilder": [
       "cooper-invention"
      ]
-    }
-   ]
-  },
-  {
-   "id": "krigen",
-   "tittel": {
-    "no": "Patentkrigen",
-    "da": "Patentkrigen",
-    "sv": "Patentkriget",
-    "en": "The patent war",
-    "de": "Der Patentkrieg"
-   },
-   "avsnitt": [
+    },
+    {
+     "id": "bachelder",
+     "tittel": {
+      "no": "1849: Stoffet som flytter seg selv",
+      "da": "1849: Stoffet, der flytter sig selv",
+      "sv": "1849: Tyget som flyttar sig självt",
+      "en": "1849: Cloth that moves by itself",
+      "de": "1849: Stoff, der sich von selbst bewegt"
+     },
+     "tekst": {
+      "no": "John Bachelder fikk patent 8. mai 1849 på et belte med pigger som gikk i ring og førte stoffet fram for hvert sting. Dermed kunne sømmen fortsette uten stans. Symaskinen hans hadde også et vannrett underlag og en rett nål som gikk opp og ned. Bachelder laget ikke symaskiner for salg. Patentet hans skulle likevel bli et av de viktigste.",
+      "da": "John Bachelder fik patent 8. maj 1849 på et bælte med pigge, der kørte i ring og førte stoffet frem for hvert sting. Dermed kunne sømmen fortsætte uden stop. Hans symaskine havde også et vandret underlag og en lige nål, der gik op og ned. Bachelder lavede ikke symaskiner til salg. Alligevel skulle hans patent blive et af de vigtigste.",
+      "sv": "John Bachelder fick patent den 8 maj 1849 på ett bälte med piggar som gick runt och förde fram tyget för varje stygn. Därmed kunde sömmen fortsätta utan stopp. Hans symaskin hade också ett vågrätt underlag och en rak nål som gick upp och ner. Bachelder tillverkade inga symaskiner för försäljning. Ändå skulle hans patent bli ett av de viktigaste.",
+      "en": "On 8 May 1849 John Bachelder received a patent for a looped belt with pins that moved the cloth forward for each stitch. The seam could now go on without stopping. His sewing machine also had a flat work surface and a straight needle that moved up and down. Bachelder did not make sewing machines for sale. Even so, his patent was to become one of the most important.",
+      "de": "John Bachelder erhielt am 8. Mai 1849 ein Patent auf ein umlaufendes Band mit Stiften, das den Stoff bei jedem Stich weiterschob. So konnte die Naht ohne Halt weiterlaufen. Seine Nähmaschine hatte auch eine waagerechte Auflage und eine gerade Nadel, die sich auf und ab bewegte. Bachelder baute keine Nähmaschinen für den Verkauf. Trotzdem wurde sein Patent eines der wichtigsten."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
     {
      "id": "hjem-igjen",
+     "tittel": {
+      "no": "1849: Howe krever betaling",
+      "da": "1849: Howe kræver betaling",
+      "sv": "1849: Howe kräver betalt",
+      "en": "1849: Howe demands payment",
+      "de": "1849: Howe fordert Geld"
+     },
      "tekst": {
       "no": "Da Howe kom hjem, ble symaskiner laget og solgt i Boston. Han mente de brukte oppfinnelsen hans, løste ut patentet fra pantelåneren og skrev til produsentene. De kunne betale eller slutte. Noen var villige, men ble overtalt til å stå imot sammen med de andre. Da gikk Howe til retten. Faren pantsatte gården for å skaffe penger.",
       "da": "Da Howe kom hjem, blev symaskiner lavet og solgt i Boston. Han mente, at de brugte hans opfindelse, indløste patentet hos pantelåneren og skrev til producenterne. De kunne betale eller holde op. Nogle var villige, men blev overtalt til at stå imod sammen med de andre. Så gik Howe til retten. Faderen pantsatte gården for at skaffe penge.",
@@ -288,7 +297,86 @@
      ]
     },
     {
+     "id": "singer",
+     "tittel": {
+      "no": "1850: Rett nål, trykkfot og pedal",
+      "da": "1850: Lige nål, trykfod og pedal",
+      "sv": "1850: Rak nål, pressarfot och trampa",
+      "en": "1850: Straight needle, presser foot and treadle",
+      "de": "1850: Gerade Nadel, Nähfuß und Fußantrieb"
+     },
+     "tekst": {
+      "no": "Isaac Singer kom til verkstedet til Orson Phelps i Boston i USA i 1850. Der ble det laget symaskiner som stadig kom tilbake til reparasjon. Singer foreslo rett nål, skyttel i rett bane, vannrett bord og en fot som holder stoffet nede. George Zieber betalte, og Phelps og arbeiderne hans bygde symaskinen sammen med Singer på elleve dager. Flere av delene var kjent fra før. Fotpedalen tok firmaet aldri patent på, og da de tenkte på det, var det for sent.",
+      "da": "Isaac Singer kom til Orson Phelps' værksted i Boston i USA i 1850. Der blev der lavet symaskiner, som hele tiden kom tilbage til reparation. Singer foreslog lige nål, skytte i lige bane, vandret bord og en fod, der holder stoffet nede. George Zieber betalte, og Phelps og hans arbejdere byggede symaskinen sammen med Singer på elleve dage. Flere af delene var kendt i forvejen. Fodpedalen tog firmaet aldrig patent på, og da de kom i tanke om det, var det for sent.",
+      "sv": "Isaac Singer kom till Orson Phelps verkstad i Boston i USA 1850. Där tillverkades symaskiner som ständigt kom tillbaka för reparation. Singer föreslog rak nål, skyttel i rak bana, vågrätt bord och en fot som håller ner tyget. George Zieber betalade, och Phelps och hans arbetare byggde symaskinen ihop med Singer på elva dagar. Flera av delarna var kända sedan tidigare. Trampan tog företaget aldrig patent på, och när de kom att tänka på det var det för sent.",
+      "en": "Isaac Singer came to Orson Phelps's workshop in Boston, USA, in 1850. The sewing machines made there kept coming back for repair. Singer suggested a straight needle, a shuttle moving in a straight line, a flat table and a foot to hold the cloth down. George Zieber paid, and Phelps and his workmen built the sewing machine with Singer in eleven days. Several of the parts were already known. The company never patented the treadle, and by the time they thought of it, it was too late.",
+      "de": "Isaac Singer kam 1850 in die Werkstatt von Orson Phelps in Boston in den USA. Die dort gebauten Nähmaschinen kamen ständig zur Reparatur zurück. Singer schlug eine gerade Nadel, ein geradeaus laufendes Schiffchen, einen waagerechten Tisch und einen Fuß vor, der den Stoff niederhält. George Zieber bezahlte, und Phelps und seine Arbeiter bauten die Nähmaschine mit Singer in elf Tagen. Mehrere Teile waren schon bekannt. Den Fußantrieb ließ die Firma nie patentieren, und als sie daran dachte, war es zu spät."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "grover-baker",
+     "tittel": {
+      "no": "Februar 1851: To tråder rett fra snellen",
+      "da": "Februar 1851: To tråde direkte fra trådrullen",
+      "sv": "Februari 1851: Två trådar direkt från rullen",
+      "en": "February 1851: Two threads straight from the reel",
+      "de": "Februar 1851: Zwei Fäden direkt von der Rolle"
+     },
+     "tekst": {
+      "no": "Skredderne William O. Grover og William E. Baker i Boston ville slippe å spole tråd. 11. februar 1851 fikk de patent på dobbelt kjedesting, med to tråder rett fra vanlige sneller. Sømmen var elastisk, men tykk, og brukte tre ganger så mye tråd som låsesting.",
+      "da": "Skrædderne William O. Grover og William E. Baker i Boston ville slippe for at spole tråd. 11. februar 1851 fik de patent på dobbelt kædesting med to tråde direkte fra almindelige trådruller. Sømmen var elastisk, men tyk, og brugte tre gange så meget tråd som låsesting.",
+      "sv": "Skräddarna William O. Grover och William E. Baker i Boston ville slippa spola tråd. Den 11 februari 1851 fick de patent på dubbelt kedjestygn, med två trådar direkt från vanliga trådrullar. Sömmen var elastisk men tjock och drog tre gånger så mycket tråd som låsstygn.",
+      "en": "The Boston tailors William O. Grover and William E. Baker wanted to do away with winding bobbins. On 11 February 1851 they patented a double chain stitch, with two threads straight from ordinary reels. The seam was elastic but bulky, and used three times as much thread as a lockstitch.",
+      "de": "Die Schneider William O. Grover und William E. Baker in Boston wollten sich das Aufspulen sparen. Am 11. Februar 1851 erhielten sie ein Patent auf den Doppelkettenstich mit zwei Fäden direkt von gewöhnlichen Garnrollen. Die Naht war elastisch, aber dick, und brauchte dreimal so viel Garn wie der Steppstich."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "wilson",
+     "tittel": {
+      "no": "August 1851: Griperen",
+      "da": "August 1851: Griberen",
+      "sv": "Augusti 1851: Griparen",
+      "en": "August 1851: The rotary hook",
+      "de": "August 1851: Der Greifer"
+     },
+     "tekst": {
+      "no": "12. august 1851 fikk både Isaac Singer og Allen B. Wilson patent. Wilson var møbelsnekker. Han hadde funnet opp en roterende griper, som tok skyttelens plass. Året etter fikk han patent på en spole som ligger stille mens griperen fører overtråden rundt den. Fabrikken bygde han opp sammen med Nathaniel Wheeler og to andre partnere.",
+      "da": "12. august 1851 fik både Isaac Singer og Allen B. Wilson patent. Wilson var møbelsnedker. Han havde opfundet en roterende griber, som tog skyttens plads. Året efter fik han patent på en spole, der ligger stille, mens griberen fører overtråden rundt om den. Fabrikken byggede han op sammen med Nathaniel Wheeler og to andre partnere.",
+      "sv": "Den 12 augusti 1851 fick både Isaac Singer och Allen B. Wilson patent. Wilson var möbelsnickare. Han hade uppfunnit en roterande gripare som tog skyttelns plats. Året därpå fick han patent på en spole som ligger stilla medan griparen för övertråden runt den. Fabriken byggde han upp tillsammans med Nathaniel Wheeler och två andra delägare.",
+      "en": "On 12 August 1851 both Isaac Singer and Allen B. Wilson received patents. Wilson was a cabinetmaker. He had invented a rotary hook that took the place of the shuttle. The next year he patented a bobbin that stays still while the hook carries the top thread around it. He built up the factory with Nathaniel Wheeler and two other partners.",
+      "de": "Am 12. August 1851 erhielten sowohl Isaac Singer als auch Allen B. Wilson Patente. Wilson war Möbeltischler. Er hatte einen umlaufenden Greifer erfunden, der das Schiffchen ersetzte. Im Jahr darauf ließ er eine Spule patentieren, die stillsteht, während der Greifer den Oberfaden um sie herumführt. Die Fabrik baute er mit Nathaniel Wheeler und zwei weiteren Partnern auf."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "krigen",
+   "tittel": {
+    "no": "1852–1856: Patentkrigen",
+    "da": "1852–1856: Patentkrigen",
+    "sv": "1852–1856: Patentkriget",
+    "en": "1852–1856: The patent war",
+    "de": "1852–1856: Der Patentkrieg"
+   },
+   "avsnitt": [
+    {
      "id": "foerste-dom",
+     "tittel": {
+      "no": "1852–1853: Den første dommen",
+      "da": "1852–1853: Den første dom",
+      "sv": "1852–1853: Den första domen",
+      "en": "1852–1853: The first judgment",
+      "de": "1852–1853: Das erste Urteil"
+     },
      "tekst": {
       "no": "Den første saken gjaldt symaskinen til Lerow og Blodgett. Howe vant i Boston 12. juli 1852. Året etter tok firmaet bak Wheeler og Wilson den første lisensen, og flere fulgte. Prisen var 25 dollar for hver symaskin.",
       "da": "Den første sag gjaldt Lerow og Blodgetts symaskine. Howe vandt i Boston 12. juli 1852. Året efter tog Wheeler og Wilsons firma den første licens, og flere fulgte. Prisen var 25 dollar for hver symaskine.",
@@ -301,7 +389,34 @@
      ]
     },
     {
+     "id": "tyskland",
+     "tittel": {
+      "no": "1853: Symaskiner i Leipzig",
+      "da": "1853: Symaskiner i Leipzig",
+      "sv": "1853: Symaskiner i Leipzig",
+      "en": "1853: Sewing machines in Leipzig",
+      "de": "1853: Nähmaschinen in Leipzig"
+     },
+     "tekst": {
+      "no": "Også i Tyskland ble det bygd symaskiner. I Leipzig bygde mekanikeren Christian Hoffmann en forbedret symaskin allerede i 1853. Et tysk ukeblad viste den fram i tegninger og skrev at alle fritt kunne bygge den etter.",
+      "da": "Også i Tyskland blev der bygget symaskiner. I Leipzig byggede mekanikeren Christian Hoffmann en forbedret symaskine allerede i 1853. Et tysk ugeblad viste den frem i tegninger og skrev, at alle frit kunne bygge den efter.",
+      "sv": "Även i Tyskland byggdes symaskiner. I Leipzig byggde mekanikern Christian Hoffmann en förbättrad symaskin redan 1853. En tysk veckotidning visade den i teckningar och skrev att alla fritt kunde bygga efter den.",
+      "en": "Sewing machines were being built in Germany too. In Leipzig the mechanic Christian Hoffmann built an improved sewing machine as early as 1853. A German weekly showed it in drawings and wrote that anyone was free to build it.",
+      "de": "Auch in Deutschland wurden Nähmaschinen gebaut. In Leipzig baute der Mechaniker Christian Hoffmann schon 1853 eine verbesserte Nähmaschine. Eine deutsche Wochenzeitschrift zeigte sie in Zeichnungen und schrieb, jeder könne sie frei nachbauen."
+     },
+     "kilder": [
+      "wikisource-gartenlaube-1853"
+     ]
+    },
+    {
      "id": "singer-nekter",
+     "tittel": {
+      "no": "Singer nekter å betale",
+      "da": "Singer nægter at betale",
+      "sv": "Singer vägrar betala",
+      "en": "Singer refuses to pay",
+      "de": "Singer weigert sich zu zahlen"
+     },
      "tekst": {
       "no": "Av firmaet til Singer krevde Howe 25 000 dollar. De nektet, og hentet inn advokaten Edward Clark, som ble medeier. De lette opp Walter Hunt og fikk ham til å bygge opp igjen den glemte symaskinen. Hvis Hunt var først, mente de, kunne ikke Howe eie oppfinnelsen.",
       "da": "Af Singers firma krævede Howe 25.000 dollar. De nægtede og hentede advokaten Edward Clark ind, som blev medejer. De opsøgte Walter Hunt og fik ham til at genopbygge den glemte symaskine. Hvis Hunt var først, mente de, kunne Howe ikke eje opfindelsen.",
@@ -315,12 +430,19 @@
     },
     {
      "id": "hunt-taper",
+     "tittel": {
+      "no": "Mai 1854: Walter Hunt taper",
+      "da": "Maj 1854: Walter Hunt taber",
+      "sv": "Maj 1854: Walter Hunt förlorar",
+      "en": "May 1854: Walter Hunt loses",
+      "de": "Mai 1854: Walter Hunt verliert"
+     },
      "tekst": {
-      "no": "24. mai 1854 kom svaret fra patentkommissæren, Charles Mason. Han godtok at Hunt hadde laget en symaskin som sydde, i 1834 eller 1835. Men Hunt hadde latt den ligge i atten år. Retten til oppfinnelsen skulle derfor ligge hos den som hadde gitt den til verden, og det var Howe.",
-      "da": "24. maj 1854 kom svaret fra patentkommissæren, Charles Mason. Han accepterede, at Hunt havde lavet en symaskine, der syede, i 1834 eller 1835. Men Hunt havde ladet den ligge i atten år. Retten til opfindelsen skulle derfor ligge hos den, der havde givet den til verden, og det var Howe.",
-      "sv": "Den 24 maj 1854 kom svaret från patentkommissarien Charles Mason. Han godtog att Hunt hade gjort en symaskin som sydde, 1834 eller 1835. Men Hunt hade låtit den ligga i arton år. Rätten till uppfinningen skulle därför tillhöra den som hade gett den till världen, och det var Howe.",
-      "en": "On 24 May 1854 the Commissioner of Patents, Charles Mason, gave his answer. He accepted that Hunt had made a sewing machine that sewed, in 1834 or 1835. But Hunt had let it lie for eighteen years. The right to the invention should therefore belong to the person who had given it to the world, and that was Howe.",
-      "de": "Am 24. Mai 1854 entschied der Leiter des Patentamts, Charles Mason. Er erkannte an, dass Hunt 1834 oder 1835 eine nähende Nähmaschine gebaut hatte. Doch Hunt hatte sie achtzehn Jahre lang liegen lassen. Das Recht an der Erfindung sollte daher dem gehören, der sie der Welt gegeben hatte, und das war Howe."
+      "no": "24. mai 1854 kom svaret fra patentkommissæren, Charles Mason. Han godtok at Hunt hadde laget en symaskin som sydde, i 1834 eller 1835. Men Hunt hadde latt den ligge i atten år. Retten til oppfinnelsen skulle derfor ligge hos den som hadde gitt den til verden, og det var Howe. Hunt fikk aldri patent på symaskinen med låsesting. Det fikk han derimot på sikkerhetsnålen.",
+      "da": "24. maj 1854 kom svaret fra patentkommissæren, Charles Mason. Han accepterede, at Hunt havde lavet en symaskine, der syede, i 1834 eller 1835. Men Hunt havde ladet den ligge i atten år. Retten til opfindelsen skulle derfor ligge hos den, der havde givet den til verden, og det var Howe. Hunt fik aldrig patent på symaskinen med låsesting. Det fik han derimod på sikkerhedsnålen.",
+      "sv": "Den 24 maj 1854 kom svaret från patentkommissarien Charles Mason. Han godtog att Hunt hade gjort en symaskin som sydde, 1834 eller 1835. Men Hunt hade låtit den ligga i arton år. Rätten till uppfinningen skulle därför tillhöra den som hade gett den till världen, och det var Howe. Hunt fick aldrig patent på symaskinen med låsstygn. Det fick han däremot på säkerhetsnålen.",
+      "en": "On 24 May 1854 the Commissioner of Patents, Charles Mason, gave his answer. He accepted that Hunt had made a sewing machine that sewed, in 1834 or 1835. But Hunt had let it lie for eighteen years. The right to the invention should therefore belong to the person who had given it to the world, and that was Howe. Hunt never got a patent for his lockstitch sewing machine. He did get one for the safety pin.",
+      "de": "Am 24. Mai 1854 entschied der Leiter des Patentamts, Charles Mason. Er erkannte an, dass Hunt 1834 oder 1835 eine nähende Nähmaschine gebaut hatte. Doch Hunt hatte sie achtzehn Jahre lang liegen lassen. Das Recht an der Erfindung sollte daher dem gehören, der sie der Welt gegeben hatte, und das war Howe. Hunt bekam nie ein Patent auf seine Steppstichmaschine, wohl aber auf die Sicherheitsnadel."
      },
      "kilder": [
       "cooper-invention"
@@ -328,6 +450,13 @@
     },
     {
      "id": "singer-betaler",
+     "tittel": {
+      "no": "Juli 1854: Singer betaler",
+      "da": "Juli 1854: Singer betaler",
+      "sv": "Juli 1854: Singer betalar",
+      "en": "July 1854: Singer pays",
+      "de": "Juli 1854: Singer zahlt"
+     },
      "tekst": {
       "no": "Imens hadde Howe også saksøkt tre firmaer som solgte og brukte symaskinene fra Singer. Retten stanset salget deres mens saken gikk. Konkurrentene hadde lisens og reklamerte med at deres symaskiner kunne kjøpes uten frykt for rettssak. 1. juli 1854 ga Singer og Clark opp. De betalte 15 000 dollar og tok lisens.",
       "da": "Imens havde Howe også sagsøgt tre firmaer, der solgte og brugte Singers symaskiner. Retten standsede deres salg, mens sagen kørte. Konkurrenterne havde licens og reklamerede med, at deres symaskiner kunne købes uden frygt for retssag. 1. juli 1854 gav Singer og Clark op. De betalte 15.000 dollar og tog licens.",
@@ -340,26 +469,40 @@
      ]
     },
     {
-     "id": "singers-syn",
+     "id": "wilson-mating",
+     "tittel": {
+      "no": "Desember 1854: Transportøren",
+      "da": "December 1854: Transportøren",
+      "sv": "December 1854: Mataren",
+      "en": "December 1854: The feed dog",
+      "de": "Dezember 1854: Der Transporteur"
+     },
      "tekst": {
-      "no": "Partene fortalte historien helt ulikt. I et reklameskrift fra 1880 het det at Howe bare hadde tatt patent på en annen manns oppfinnelse. Singer sto der som den som kjempet alene mot et monopol, for billige symaskiner til slitne syersker. Firmaet ble bare med i patentsamarbeidet for å berge seg selv, sto det.",
-      "da": "Parterne fortalte historien helt forskelligt. I et reklameskrift fra 1880 hed det, at Howe blot havde taget patent på en anden mands opfindelse. Singer stod der som den, der kæmpede alene mod et monopol, for billige symaskiner til trætte syersker. Firmaet gik kun med i patentsamarbejdet for at redde sig selv, stod der.",
-      "sv": "Parterna berättade historien helt olika. I en reklamskrift från 1880 hette det att Howe bara hade tagit patent på en annan mans uppfinning. Singer framställdes som den som ensam kämpade mot ett monopol, för billiga symaskiner åt trötta sömmerskor. Företaget gick med i patentsamarbetet bara för att rädda sig självt, stod det.",
-      "en": "The two sides told very different stories. A promotional booklet from 1880 said that Howe had merely patented another man's invention. Singer appeared as the lone fighter against a monopoly, wanting cheap sewing machines for weary seamstresses. The company joined the patent agreement only to save itself, it said.",
-      "de": "Beide Seiten erzählten die Geschichte ganz verschieden. In einer Werbeschrift von 1880 hieß es, Howe habe nur die Erfindung eines anderen patentieren lassen. Singer erschien als einsamer Kämpfer gegen ein Monopol, für billige Nähmaschinen für müde Näherinnen. Der Patentgemeinschaft sei die Firma nur beigetreten, um sich selbst zu retten."
+      "no": "19. desember 1854 fikk Wilson patent på en tannet plate som beveger seg i fire trinn: opp, fram, ned og tilbake. Slik flyttes stoffet i nesten alle symaskiner.",
+      "da": "19. december 1854 fik Wilson patent på en tandet plade, der bevæger sig i fire trin: op, frem, ned og tilbage. Sådan flyttes stoffet i næsten alle symaskiner.",
+      "sv": "Den 19 december 1854 fick Wilson patent på en tandad platta som rör sig i fyra steg: upp, fram, ner och tillbaka. Så flyttas tyget i nästan alla symaskiner.",
+      "en": "On 19 December 1854 Wilson patented a toothed plate that moves in four steps: up, forward, down and back. This is how the cloth is moved in almost every sewing machine.",
+      "de": "Am 19. Dezember 1854 erhielt Wilson ein Patent auf eine gezahnte Platte, die sich in vier Schritten bewegt: hoch, vor, runter und zurück. So wird der Stoff in fast jeder Nähmaschine bewegt."
      },
      "kilder": [
-      "gutenberg-genius-rewarded-1880"
+      "cooper-invention"
      ]
     },
     {
      "id": "alle-mot-alle",
+     "tittel": {
+      "no": "1854–1856: Alle mot alle",
+      "da": "1854–1856: Alle mod alle",
+      "sv": "1854–1856: Alla mot alla",
+      "en": "1854–1856: Everyone against everyone",
+      "de": "1854–1856: Jeder gegen jeden"
+     },
      "tekst": {
-      "no": "Freden varte ikke. Nå saksøkte firmaene hverandre. Singer var part i mer enn tjue saker i Philadelphia og New York, blant annet mot Grover & Baker og Wheeler & Wilson. Bare ett av vitneforklaringsdokumentene var på 3575 sider.",
-      "da": "Freden varede ikke. Nu sagsøgte firmaerne hinanden. Singer var part i mere end tyve sager i Philadelphia og New York, blandt andet mod Grover & Baker og Wheeler & Wilson. Alene ét af dokumenterne med vidneforklaringer var på 3575 sider.",
-      "sv": "Freden varade inte. Nu stämde företagen varandra. Singer var part i mer än tjugo mål i Philadelphia och New York, bland annat mot Grover & Baker och Wheeler & Wilson. Bara ett av dokumenten med vittnesmål var på 3575 sidor.",
-      "en": "The peace did not last. Now the companies sued one another. Singer was a party to more than twenty cases in Philadelphia and New York, some of them against Grover & Baker and Wheeler & Wilson. A single file of testimony ran to 3,575 pages.",
-      "de": "Der Frieden hielt nicht. Nun verklagten sich die Firmen untereinander. Singer war an mehr als zwanzig Verfahren in Philadelphia und New York beteiligt, unter anderem gegen Grover & Baker und Wheeler & Wilson. Allein eine Akte mit Zeugenaussagen umfasste 3575 Seiten."
+      "no": "Freden varte ikke. Nå saksøkte firmaene hverandre. Singer var part i mer enn tjue saker i Philadelphia og New York i USA, blant annet mot Grover & Baker og Wheeler & Wilson. Bare ett av vitneforklaringsdokumentene var på 3575 sider.",
+      "da": "Freden varede ikke. Nu sagsøgte firmaerne hinanden. Singer var part i mere end tyve sager i Philadelphia og New York i USA, blandt andet mod Grover & Baker og Wheeler & Wilson. Alene ét af dokumenterne med vidneforklaringer var på 3575 sider.",
+      "sv": "Freden varade inte. Nu stämde företagen varandra. Singer var part i mer än tjugo mål i Philadelphia och New York i USA, bland annat mot Grover & Baker och Wheeler & Wilson. Bara ett av dokumenten med vittnesmål var på 3575 sidor.",
+      "en": "The peace did not last. Now the companies sued one another. Singer was a party to more than twenty cases in Philadelphia and New York, USA, some of them against Grover & Baker and Wheeler & Wilson. A single file of testimony ran to 3,575 pages.",
+      "de": "Der Frieden hielt nicht. Nun verklagten sich die Firmen untereinander. Singer war an mehr als zwanzig Verfahren in Philadelphia und New York in den USA beteiligt, unter anderem gegen Grover & Baker und Wheeler & Wilson. Allein eine Akte mit Zeugenaussagen umfasste 3575 Seiten."
      },
      "kilder": [
       "mossoff-patentkrigen-2011"
@@ -367,6 +510,13 @@
     },
     {
      "id": "fastlaast",
+     "tittel": {
+      "no": "1854–1856: Ingen kommer videre alene",
+      "da": "1854–1856: Ingen kommer videre alene",
+      "sv": "1854–1856: Ingen kommer vidare ensam",
+      "en": "1854–1856: No one can go it alone",
+      "de": "1854–1856: Allein kommt keiner weiter"
+     },
      "tekst": {
       "no": "Problemet var at ingen kunne lage en god symaskin uten å bruke de andres patenter. Heller ikke Howe. Singers firma hadde kjøpt patentene til Bachelder og til Morey og Johnson. Wheeler & Wilson satt på Wilsons mating. Rettssakene holdt på å ødelegge hele næringen.",
       "da": "Problemet var, at ingen kunne lave en god symaskine uden at bruge de andres patenter. Heller ikke Howe. Singers firma havde købt patenterne fra Bachelder og fra Morey og Johnson. Wheeler & Wilson sad på Wilsons fremføring. Retssagerne var ved at ødelægge hele branchen.",
@@ -379,30 +529,23 @@
      ]
     },
     {
-     "id": "england",
+     "id": "grover-kasse",
+     "tittel": {
+      "no": "Mai 1856: Den første bærbare",
+      "da": "Maj 1856: Den første bærbare",
+      "sv": "Maj 1856: Den första bärbara",
+      "en": "May 1856: The first portable",
+      "de": "Mai 1856: Die erste tragbare"
+     },
      "tekst": {
-      "no": "I Storbritannia gikk det en egen strid. Der hadde William Thomas patent på Howes symaskin. I 1858 vant han over Foxwell, som laget en symaskin med kjedesting. Juryen mente at den likevel brukte en vesentlig del av oppfinnelsen. Erstatningen ble på bare 40 shilling.",
-      "da": "I Storbritannien var der en særskilt strid. Der havde William Thomas patent på Howes symaskine. I 1858 vandt han over Foxwell, som lavede en symaskine med kædesting. Juryen mente, at den alligevel brugte en væsentlig del af opfindelsen. Erstatningen blev på kun 40 shilling.",
-      "sv": "I Storbritannien pågick en egen strid. Där hade William Thomas patent på Howes symaskin. 1858 vann han över Foxwell, som gjorde en symaskin med kedjestygn. Juryn ansåg att den ändå använde en väsentlig del av uppfinningen. Skadeståndet blev bara 40 shilling.",
-      "en": "Britain had a fight of its own. There William Thomas held the patent on Howe's sewing machine. In 1858 he won against Foxwell, who made a chain-stitch sewing machine. The jury found that it still used a substantial part of the invention. The damages were only 40 shillings.",
-      "de": "In Großbritannien gab es einen eigenen Streit. Dort hielt William Thomas das Patent auf Howes Nähmaschine. 1858 gewann er gegen Foxwell, der eine Kettenstichmaschine herstellte. Die Geschworenen fanden, sie nutze trotzdem einen wesentlichen Teil der Erfindung. Der Schadenersatz betrug nur 40 Schilling."
+      "no": "Midt i striden kom det fortsatt nye oppfinnelser. 27. mai 1856 fikk Grover patent på en kasse som også var bord for symaskinen. Det var den første bærbare symaskinen.",
+      "da": "Midt i striden kom der stadig nye opfindelser. 27. maj 1856 fik Grover patent på en kasse, der også var bord for symaskinen. Det var den første bærbare symaskine.",
+      "sv": "Mitt i striden kom det fortfarande nya uppfinningar. Den 27 maj 1856 fick Grover patent på en låda som också var bord åt symaskinen. Det var den första bärbara symaskinen.",
+      "en": "New inventions kept coming in the middle of the fight. On 27 May 1856 Grover patented a case that also served as the sewing machine's table. It was the first portable sewing machine.",
+      "de": "Mitten im Streit kamen weiter neue Erfindungen. Am 27. Mai 1856 erhielt Grover ein Patent auf einen Kasten, der zugleich als Tisch diente. Das war die erste tragbare Nähmaschine."
      },
      "kilder": [
-      "fiddlebase-thomas-foxwell",
-      "sciencemuseum-howe-1846"
-     ]
-    },
-    {
-     "id": "tyskland",
-     "tekst": {
-      "no": "Også i Tyskland ble det bygd symaskiner. I Leipzig bygde mekanikeren Christian Hoffmann en forbedret symaskin allerede i 1853. Et tysk ukeblad viste den fram i tegninger og skrev at alle fritt kunne bygge den etter.",
-      "da": "Også i Tyskland blev der bygget symaskiner. I Leipzig byggede mekanikeren Christian Hoffmann en forbedret symaskine allerede i 1853. Et tysk ugeblad viste den frem i tegninger og skrev, at alle frit kunne bygge den efter.",
-      "sv": "Även i Tyskland byggdes symaskiner. I Leipzig byggde mekanikern Christian Hoffmann en förbättrad symaskin redan 1853. En tysk veckotidning visade den i teckningar och skrev att alla fritt kunde bygga efter den.",
-      "en": "Sewing machines were being built in Germany too. In Leipzig the mechanic Christian Hoffmann built an improved sewing machine as early as 1853. A German weekly showed it in drawings and wrote that anyone was free to build it.",
-      "de": "Auch in Deutschland wurden Nähmaschinen gebaut. In Leipzig baute der Mechaniker Christian Hoffmann schon 1853 eine verbesserte Nähmaschine. Eine deutsche Wochenzeitschrift zeigte sie in Zeichnungen und schrieb, jeder könne sie frei nachbauen."
-     },
-     "kilder": [
-      "wikisource-gartenlaube-1853"
+      "cooper-invention"
      ]
     }
    ]
@@ -410,15 +553,22 @@
   {
    "id": "avtalen",
    "tittel": {
-    "no": "Avtalen i 1856",
-    "da": "Aftalen i 1856",
-    "sv": "Avtalet 1856",
-    "en": "The agreement of 1856",
-    "de": "Die Einigung von 1856"
+    "no": "1856: Avtalen",
+    "da": "1856: Aftalen",
+    "sv": "1856: Avtalet",
+    "en": "1856: The agreement",
+    "de": "1856: Die Einigung"
    },
    "avsnitt": [
     {
      "id": "potter",
+     "tittel": {
+      "no": "1856: Forslaget fra Potter",
+      "da": "1856: Potters forslag",
+      "sv": "1856: Potters förslag",
+      "en": "1856: Potter's proposal",
+      "de": "1856: Potters Vorschlag"
+     },
      "tekst": {
       "no": "Løsningen kom fra Orlando B. Potter, advokat og president i Grover & Baker. I 1856 foreslo han at de skulle slutte å skade hverandre og heller dele patentene. Singer og Wheeler & Wilson likte tanken. Howe var imot, for han mente at han hadde mest å tape.",
       "da": "Løsningen kom fra Orlando B. Potter, advokat og direktør for Grover & Baker. I 1856 foreslog han, at de skulle holde op med at skade hinanden og i stedet dele patenterne. Singer og Wheeler & Wilson kunne lide tanken. Howe var imod, for han mente, at han havde mest at miste.",
@@ -486,19 +636,7 @@
        "de": "Grover & Baker: einige weniger wichtige Patente und Potters Idee."
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "samarbeidet",
-   "tittel": {
-    "no": "Tjue år med felles patenter",
-    "da": "Tyve år med fælles patenter",
-    "sv": "Tjugo år med gemensamma patent",
-    "en": "Twenty years of shared patents",
-    "de": "Zwanzig Jahre gemeinsame Patente"
-   },
-   "avsnitt": [
+    },
     {
      "id": "avgift",
      "tekst": {
@@ -524,9 +662,162 @@
      "kilder": [
       "lampe-moser-2009"
      ]
+    }
+   ]
+  },
+  {
+   "id": "samarbeidet",
+   "tittel": {
+    "no": "1857–1876: Felles patenter",
+    "da": "1857–1876: Fælles patenter",
+    "sv": "1857–1876: Gemensamma patent",
+    "en": "1857–1876: Shared patents",
+    "de": "1857–1876: Gemeinsame Patente"
+   },
+   "avsnitt": [
+    {
+     "id": "gibbs",
+     "tittel": {
+      "no": "1855–1857: Én tråd og en krok",
+      "da": "1855–1857: Én tråd og en krog",
+      "sv": "1855–1857: En tråd och en krok",
+      "en": "1855–1857: One thread and a hook",
+      "de": "1855–1857: Ein Faden und ein Haken"
+     },
+     "tekst": {
+      "no": "James Gibbs bodde langt fra jernbanen i Virginia i USA. I 1855 så han en tegning av en symaskin, men bare den øvre halvdelen. Han gjettet hvordan resten virket, og kom fram til en roterende krok som laget kjedesting med én tråd. Modellen bygde han mest av tre, og nålene måtte han lage selv. Patentet kom i 1857.",
+      "da": "James Gibbs boede langt fra jernbanen i Virginia i USA. I 1855 så han en tegning af en symaskine, men kun den øverste halvdel. Han gættede, hvordan resten virkede, og nåede frem til en roterende krog, der lavede kædesting med én tråd. Modellen byggede han mest af træ, og nålene måtte han selv lave. Patentet kom i 1857.",
+      "sv": "James Gibbs bodde långt från järnvägen i Virginia i USA. 1855 såg han en teckning av en symaskin, men bara den övre halvan. Han gissade hur resten fungerade och kom fram till en roterande krok som gjorde kedjestygn med en tråd. Modellen byggde han mest av trä, och nålarna fick han göra själv. Patentet kom 1857.",
+      "en": "James Gibbs lived far from the railway in Virginia, USA. In 1855 he saw a picture of a sewing machine, but only the upper half. He guessed how the rest worked and arrived at a rotating hook that made a chain stitch with a single thread. He built his model mostly of wood and had to make his own needles. The patent came in 1857.",
+      "de": "James Gibbs lebte in Virginia in den USA weitab von der Eisenbahn. 1855 sah er das Bild einer Nähmaschine, aber nur die obere Hälfte. Er überlegte sich, wie der Rest funktionierte, und kam auf einen umlaufenden Haken, der mit einem einzigen Faden Kettenstiche bildete. Sein Modell baute er größtenteils aus Holz, die Nadeln musste er selbst herstellen. Das Patent kam 1857."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "england",
+     "tittel": {
+      "no": "1858: Dom i Storbritannia",
+      "da": "1858: Dom i Storbritannien",
+      "sv": "1858: Dom i Storbritannien",
+      "en": "1858: A verdict in Britain",
+      "de": "1858: Urteil in Großbritannien"
+     },
+     "tekst": {
+      "no": "I Storbritannia gikk det en egen strid. Der hadde William Thomas patent på Howes symaskin. I 1858 vant han over Foxwell, som laget en symaskin med kjedesting. Juryen mente at den likevel brukte en vesentlig del av oppfinnelsen. Erstatningen ble på bare 40 shilling.",
+      "da": "I Storbritannien var der en særskilt strid. Der havde William Thomas patent på Howes symaskine. I 1858 vandt han over Foxwell, som lavede en symaskine med kædesting. Juryen mente, at den alligevel brugte en væsentlig del af opfindelsen. Erstatningen blev på kun 40 shilling.",
+      "sv": "I Storbritannien pågick en egen strid. Där hade William Thomas patent på Howes symaskin. 1858 vann han över Foxwell, som gjorde en symaskin med kedjestygn. Juryn ansåg att den ändå använde en väsentlig del av uppfinningen. Skadeståndet blev bara 40 shilling.",
+      "en": "Britain had a fight of its own. There William Thomas held the patent on Howe's sewing machine. In 1858 he won against Foxwell, who made a chain-stitch sewing machine. The jury found that it still used a substantial part of the invention. The damages were only 40 shillings.",
+      "de": "In Großbritannien gab es einen eigenen Streit. Dort hielt William Thomas das Patent auf Howes Nähmaschine. 1858 gewann er gegen Foxwell, der eine Kettenstichmaschine herstellte. Die Geschworenen fanden, sie nutze trotzdem einen wesentlichen Teil der Erfindung. Der Schadenersatz betrug nur 40 Schilling."
+     },
+     "kilder": [
+      "fiddlebase-thomas-foxwell",
+      "sciencemuseum-howe-1846"
+     ]
+    },
+    {
+     "id": "howe-1860",
+     "tittel": {
+      "no": "1860: Howe får sju år til",
+      "da": "1860: Howe får syv år mere",
+      "sv": "1860: Howe får sju år till",
+      "en": "1860: Seven more years for Howe",
+      "de": "1860: Sieben weitere Jahre für Howe"
+     },
+     "tekst": {
+      "no": "Howe fikk patentet forlenget med sju år i 1860. Samtidig sank avgiften til 7 dollar, og hans egen andel til 1 dollar.",
+      "da": "Howe fik patentet forlænget med syv år i 1860. Samtidig faldt afgiften til 7 dollar og hans egen andel til 1 dollar.",
+      "sv": "Howe fick patentet förlängt med sju år 1860. Samtidigt sjönk avgiften till 7 dollar och hans egen andel till 1 dollar.",
+      "en": "Howe's patent was extended by seven years in 1860. At the same time the fee fell to 7 dollars and his own share to 1 dollar.",
+      "de": "Howes Patent wurde 1860 um sieben Jahre verlängert. Zugleich sank die Gebühr auf 7 Dollar und sein eigener Anteil auf 1 Dollar."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "skjorter",
+     "tittel": {
+      "no": "1860: 400 syersker i stedet for 2000",
+      "da": "1860: 400 syersker i stedet for 2000",
+      "sv": "1860: 400 sömmerskor i stället för 2000",
+      "en": "1860: 400 operators instead of 2,000",
+      "de": "1860: 400 Näherinnen statt 2000"
+     },
+     "tekst": {
+      "no": "For dem som sydde, betydde symaskinen både mer og mindre. En skjortefabrikk i New Haven i USA oppga i 1860 at 400 syersker med symaskin gjorde arbeidet til 2000 som sydde for hånd. Ukelønnen gikk opp fra 3 til 4 dollar, men det trengtes langt færre.",
+      "da": "For dem, der syede, betød symaskinen både mere og mindre. En skjortefabrik i New Haven i USA oplyste i 1860, at 400 syersker med symaskine gjorde arbejdet for 2000, der syede i hånden. Ugelønnen steg fra 3 til 4 dollar, men der var brug for langt færre.",
+      "sv": "För dem som sydde innebar symaskinen både mer och mindre. En skjortfabrik i New Haven i USA uppgav 1860 att 400 sömmerskor med symaskin gjorde samma arbete som 2000 som sydde för hand. Veckolönen steg från 3 till 4 dollar, men det behövdes långt färre.",
+      "en": "For those who sewed, the sewing machine meant both more and less. In 1860 a shirt factory in New Haven, USA, said that 400 sewing machine operators did the work of 2,000 hand sewers. Weekly pay rose from 3 to 4 dollars, but far fewer people were needed.",
+      "de": "Für die Näherinnen bedeutete die Nähmaschine mehr und weniger zugleich. Eine Hemdenfabrik in New Haven in den USA gab 1860 an, dass 400 Näherinnen an Nähmaschinen die Arbeit von 2000 Handnäherinnen schafften. Der Wochenlohn stieg von 3 auf 4 Dollar, aber es wurden weit weniger gebraucht."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "kritikk",
+     "tekst": {
+      "no": "Mange var sinte på samarbeidet. I 1860 skrev en som kalte seg «Syerske», til New York Times at slike sammenslutninger måtte stanses.",
+      "da": "Mange var vrede over samarbejdet. I 1860 skrev en, der kaldte sig »Syerske«, til New York Times, at den slags sammenslutninger måtte standses.",
+      "sv": "Många var arga på samarbetet. 1860 skrev någon som kallade sig ”Sömmerska” till New York Times att sådana sammanslutningar måste stoppas.",
+      "en": "Many people were angry about the arrangement. In 1860 someone signing as “Seamstress” wrote to the New York Times that such combinations must be put down.",
+      "de": "Viele waren wütend über die Zusammenarbeit. 1860 schrieb jemand unter dem Namen „Näherin“ an die New York Times, solche Zusammenschlüsse müssten gestoppt werden."
+     },
+     "kilder": [
+      "mossoff-patentkrigen-2011"
+     ]
+    },
+    {
+     "id": "howe-rik",
+     "tittel": {
+      "no": "1867: Howe blir rik og dør",
+      "da": "1867: Howe bliver rig og dør",
+      "sv": "1867: Howe blir rik och dör",
+      "en": "1867: Howe grows rich and dies",
+      "de": "1867: Howe wird reich und stirbt"
+     },
+     "tekst": {
+      "no": "I 1867 oppga Howe at patentet hadde gitt ham 1 185 000 dollar. Andre har anslått minst to millioner. Han søkte om å få beholde det enda lenger, men fikk nei. 3. oktober samme år døde han, 48 år gammel. De tre andre fortsatte samarbeidet.",
+      "da": "I 1867 oplyste Howe, at patentet havde givet ham 1.185.000 dollar. Andre har anslået mindst to millioner. Han søgte om at beholde det endnu længere, men fik nej. 3. oktober samme år døde han, 48 år gammel. De tre andre fortsatte samarbejdet.",
+      "sv": "1867 uppgav Howe att patentet hade gett honom 1 185 000 dollar. Andra har uppskattat minst två miljoner. Han ansökte om att få behålla det ännu längre men fick nej. Den 3 oktober samma år dog han, 48 år gammal. De tre andra fortsatte samarbetet.",
+      "en": "In 1867 Howe stated that the patent had brought him 1,185,000 dollars. Others have estimated at least two million. He asked to keep it even longer, but was refused. On 3 October that year he died, aged 48. The other three carried on the arrangement.",
+      "de": "1867 gab Howe an, das Patent habe ihm 1 185 000 Dollar eingebracht. Andere schätzen mindestens zwei Millionen. Er wollte es noch länger behalten, doch das wurde abgelehnt. Am 3. Oktober desselben Jahres starb er mit 48 Jahren. Die drei anderen setzten die Zusammenarbeit fort."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "bachelder-1870",
+     "tittel": {
+      "no": "1870–1873: Nye protester",
+      "da": "1870–1873: Nye protester",
+      "sv": "1870–1873: Nya protester",
+      "en": "1870–1873: New protests",
+      "de": "1870–1873: Neue Proteste"
+     },
+     "tekst": {
+      "no": "Da Bachelders patent ble forlenget i 1870, protesterte flere igjen. I 1873 sto det i et brev til et teknisk blad at samarbeidet var et «nådeløst monopol».",
+      "da": "Da Bachelders patent blev forlænget i 1870, protesterede flere igen. I 1873 stod der i et brev til et teknisk blad, at samarbejdet var et »nådesløst monopol«.",
+      "sv": "När Bachelders patent förlängdes 1870 protesterade flera igen. 1873 stod det i ett brev till en teknisk tidskrift att samarbetet var ett ”skoningslöst monopol”.",
+      "en": "When Bachelder's patent was extended in 1870, there were new protests. In 1873 a letter to a technical magazine called the arrangement a “pitiless monopoly”.",
+      "de": "Als Bachelders Patent 1870 verlängert wurde, gab es erneut Proteste. 1873 nannte ein Brief an eine technische Zeitschrift die Zusammenarbeit ein „erbarmungsloses Monopol“."
+     },
+     "kilder": [
+      "mossoff-patentkrigen-2011"
+     ]
     },
     {
      "id": "vekst",
+     "tittel": {
+      "no": "1853–1876: Salget vokser",
+      "da": "1853–1876: Salget vokser",
+      "sv": "1853–1876: Försäljningen växer",
+      "en": "1853–1876: Sales grow",
+      "de": "1853–1876: Der Absatz wächst"
+     },
      "tekst": {
       "no": "Salget vokste fort. I 1853 ble det betalt lisens for 810 symaskiner fra Singer, i 1876 for 262 316. Lenge var Wheeler & Wilson størst, men rundt 1870 gikk Singer forbi. Bak tallene sto arbeiderne i fabrikkene, som sjelden er nevnt ved navn.",
       "da": "Salget voksede hurtigt. I 1853 blev der betalt licens for 810 symaskiner fra Singer, i 1876 for 262.316. Længe var Wheeler & Wilson størst, men omkring 1870 gik Singer forbi. Bag tallene stod arbejderne i fabrikkerne, som sjældent nævnes ved navn.",
@@ -539,46 +830,14 @@
      ]
     },
     {
-     "id": "skjorter",
-     "tekst": {
-      "no": "For dem som sydde, betydde symaskinen både mer og mindre. En skjortefabrikk i New Haven oppga i 1860 at 400 syersker med symaskin gjorde arbeidet til 2000 som sydde for hånd. Ukelønnen gikk opp fra 3 til 4 dollar, men det trengtes langt færre.",
-      "da": "For dem, der syede, betød symaskinen både mere og mindre. En skjortefabrik i New Haven oplyste i 1860, at 400 syersker med symaskine gjorde arbejdet for 2000, der syede i hånden. Ugelønnen steg fra 3 til 4 dollar, men der var brug for langt færre.",
-      "sv": "För dem som sydde innebar symaskinen både mer och mindre. En skjortfabrik i New Haven uppgav 1860 att 400 sömmerskor med symaskin gjorde samma arbete som 2000 som sydde för hand. Veckolönen steg från 3 till 4 dollar, men det behövdes långt färre.",
-      "en": "For those who sewed, the sewing machine meant both more and less. In 1860 a shirt factory in New Haven said that 400 sewing machine operators did the work of 2,000 hand sewers. Weekly pay rose from 3 to 4 dollars, but far fewer people were needed.",
-      "de": "Für die Näherinnen bedeutete die Nähmaschine mehr und weniger zugleich. Eine Hemdenfabrik in New Haven gab 1860 an, dass 400 Näherinnen an Nähmaschinen die Arbeit von 2000 Handnäherinnen schafften. Der Wochenlohn stieg von 3 auf 4 Dollar, aber es wurden weit weniger gebraucht."
-     },
-     "kilder": [
-      "cooper-invention"
-     ]
-    },
-    {
-     "id": "howe-rik",
-     "tekst": {
-      "no": "Howe fikk patentet forlenget i 1860. Samtidig sank avgiften til 7 dollar, og hans egen andel til 1 dollar. I 1867 oppga han at patentet hadde gitt ham 1 185 000 dollar. Andre har anslått minst to millioner. Han søkte om å få beholde det enda lenger, men fikk nei. Samme høst døde han, 48 år gammel.",
-      "da": "Howe fik patentet forlænget i 1860. Samtidig faldt afgiften til 7 dollar og hans egen andel til 1 dollar. I 1867 oplyste han, at patentet havde givet ham 1.185.000 dollar. Andre har anslået mindst to millioner. Han søgte om at beholde det endnu længere, men fik nej. Samme efterår døde han, 48 år gammel.",
-      "sv": "Howe fick patentet förlängt 1860. Samtidigt sjönk avgiften till 7 dollar och hans egen andel till 1 dollar. 1867 uppgav han att patentet hade gett honom 1 185 000 dollar. Andra har uppskattat minst två miljoner. Han ansökte om att få behålla det ännu längre men fick nej. Samma höst dog han, 48 år gammal.",
-      "en": "Howe's patent was extended in 1860. At the same time the fee fell to 7 dollars and his own share to 1 dollar. In 1867 he stated that the patent had brought him 1,185,000 dollars. Others have estimated at least two million. He asked to keep it even longer, but was refused. That autumn he died, aged 48.",
-      "de": "Howes Patent wurde 1860 verlängert. Zugleich sank die Gebühr auf 7 Dollar und sein eigener Anteil auf 1 Dollar. 1867 gab er an, das Patent habe ihm 1 185 000 Dollar eingebracht. Andere schätzen mindestens zwei Millionen. Er wollte es noch länger behalten, doch das wurde abgelehnt. Im selben Herbst starb er mit 48 Jahren."
-     },
-     "kilder": [
-      "cooper-invention"
-     ]
-    },
-    {
-     "id": "kritikk",
-     "tekst": {
-      "no": "Mange var sinte. Aviser og blader fikk brev om et «nådeløst monopol». I 1860 skrev en som kalte seg «Syerske», til New York Times at slike sammenslutninger måtte stanses. Da Bachelders patent ble forlenget i 1870, protesterte flere igjen.",
-      "da": "Mange var vrede. Aviser og blade fik breve om et »nådesløst monopol«. I 1860 skrev en, der kaldte sig »Syerske«, til New York Times, at den slags sammenslutninger måtte standses. Da Bachelders patent blev forlænget i 1870, protesterede flere igen.",
-      "sv": "Många var arga. Tidningar och tidskrifter fick brev om ett ”skoningslöst monopol”. 1860 skrev någon som kallade sig ”Sömmerska” till New York Times att sådana sammanslutningar måste stoppas. När Bachelders patent förlängdes 1870 protesterade flera igen.",
-      "en": "Many people were angry. Newspapers and magazines received letters about a “pitiless monopoly”. In 1860 someone signing as “Seamstress” wrote to the New York Times that such combinations must be put down. When Bachelder's patent was extended in 1870, there were new protests.",
-      "de": "Viele waren wütend. Zeitungen und Zeitschriften erhielten Briefe über ein „erbarmungsloses Monopol“. 1860 schrieb jemand unter dem Namen „Näherin“ an die New York Times, solche Zusammenschlüsse müssten gestoppt werden. Als Bachelders Patent 1870 verlängert wurde, gab es erneut Proteste."
-     },
-     "kilder": [
-      "mossoff-patentkrigen-2011"
-     ]
-    },
-    {
      "id": "wilson-kongressen",
+     "tittel": {
+      "no": "1874–1876: Wilson får nei",
+      "da": "1874–1876: Wilson får nej",
+      "sv": "1874–1876: Wilson får nej",
+      "en": "1874–1876: Wilson is refused",
+      "de": "1874–1876: Wilson wird abgewiesen"
+     },
      "tekst": {
       "no": "I 1874 ba Allen B. Wilson Kongressen om å forlenge patentene hans for andre gang. Han hadde vært fattig og måttet selge halve det første patentet for 200 dollar. En avis svarte at sju år til ville koste folket mange millioner. Kongresskomiteen sa nei i 1874, 1875 og 1876.",
       "da": "I 1874 bad Allen B. Wilson Kongressen om at forlænge hans patenter for anden gang. Han havde været fattig og måttet sælge det halve af det første patent for 200 dollar. En avis svarede, at syv år mere ville koste folket mange millioner. Kongressens udvalg sagde nej i 1874, 1875 og 1876.",
@@ -589,48 +848,28 @@
      "kilder": [
       "cooper-invention"
      ]
-    },
-    {
-     "id": "nyskaping",
-     "tekst": {
-      "no": "Ble symaskinene bedre av samarbeidet? To økonomer har talt patenter og sting per minutt. De fant at utviklingen bremset så lenge avtalen varte, både hos medlemmene og de andre. Nye firmaer valgte ofte kjedesting for å slippe unna de viktigste patentene.",
-      "da": "Blev symaskinerne bedre af samarbejdet? To økonomer har talt patenter og sting i minuttet. De fandt, at udviklingen gik langsommere, så længe aftalen varede, både hos medlemmerne og de andre. Nye firmaer valgte ofte kædesting for at slippe uden om de vigtigste patenter.",
-      "sv": "Blev symaskinerna bättre av samarbetet? Två ekonomer har räknat patent och stygn per minut. De fann att utvecklingen bromsades så länge avtalet varade, både hos medlemmarna och hos andra. Nya företag valde ofta kedjestygn för att komma runt de viktigaste patenten.",
-      "en": "Did sharing make the sewing machines better? Two economists have counted patents and stitches per minute. They found that progress slowed for as long as the agreement lasted, both among members and outsiders. New companies often chose chain stitch to get around the most important patents.",
-      "de": "Wurden die Nähmaschinen durch die Zusammenarbeit besser? Zwei Wirtschaftsforschende zählten Patente und Stiche pro Minute. Ihr Ergebnis: Solange die Vereinbarung galt, verlangsamte sich die Entwicklung, bei Mitgliedern wie bei anderen. Neue Firmen wählten oft den Kettenstich, um die wichtigsten Patente zu umgehen."
-     },
-     "kilder": [
-      "lampe-moser-2009",
-      "lampe-moser-2011"
-     ]
-    },
-    {
-     "id": "nyskaping-cooper",
-     "tekst": {
-      "no": "Andre ser annerledes på det. De peker på at det kom få viktige forbedringer også rett etter at avtalen var slutt, og at de fleste av dem kom fra de gamle medlemmene.",
-      "da": "Andre ser anderledes på det. De peger på, at der også lige efter aftalens ophør kom få vigtige forbedringer, og at de fleste af dem kom fra de gamle medlemmer.",
-      "sv": "Andra ser annorlunda på saken. De pekar på att det kom få viktiga förbättringar även strax efter att avtalet upphört, och att de flesta kom från de gamla medlemmarna.",
-      "en": "Others see it differently. They point out that there were few important improvements just after the agreement ended too, and that most of those came from the old members.",
-      "de": "Andere sehen das anders. Sie weisen darauf hin, dass es auch direkt nach dem Ende der Vereinbarung nur wenige wichtige Verbesserungen gab und dass die meisten von den alten Mitgliedern kamen."
-     },
-     "kilder": [
-      "cooper-invention"
-     ]
     }
    ]
   },
   {
    "id": "slutten",
    "tittel": {
-    "no": "Da patentene gikk ut",
-    "da": "Da patenterne udløb",
-    "sv": "När patenten gick ut",
-    "en": "When the patents ran out",
-    "de": "Als die Patente ausliefen"
+    "no": "1877 og etterpå: Patentene går ut",
+    "da": "1877 og derefter: Patenterne udløber",
+    "sv": "1877 och därefter: Patenten går ut",
+    "en": "1877 and after: The patents run out",
+    "de": "1877 und danach: Die Patente laufen aus"
    },
    "avsnitt": [
     {
      "id": "slutt-1877",
+     "tittel": {
+      "no": "1877: Det siste patentet",
+      "da": "1877: Det sidste patent",
+      "sv": "1877: Det sista patentet",
+      "en": "1877: The last patent",
+      "de": "1877: Das letzte Patent"
+     },
      "tekst": {
       "no": "Bachelders patent var det siste. Det var blitt forlenget to ganger og gikk ut i 1877. Dermed var avtalen over. Nå kunne alle bruke det grunnleggende i symaskinen, og mange nye firmaer startet. De fleste av dem varte ikke lenge.",
       "da": "Bachelders patent var det sidste. Det var blevet forlænget to gange og udløb i 1877. Dermed var aftalen forbi. Nu kunne alle bruge det grundlæggende i symaskinen, og mange nye firmaer startede. De fleste af dem varede ikke længe.",
@@ -644,12 +883,19 @@
     },
     {
      "id": "priser",
+     "tittel": {
+      "no": "Mai 1877: Hva symaskinen egentlig kostet",
+      "da": "Maj 1877: Hvad symaskinen egentlig kostede",
+      "sv": "Maj 1877: Vad symaskinen egentligen kostade",
+      "en": "May 1877: What the sewing machine really cost",
+      "de": "Mai 1877: Was die Nähmaschine wirklich kostete"
+     },
      "tekst": {
-      "no": "En avis i Ohio regnet i mai 1877 på hva kundene hadde betalt for. De store firmaene tok 60 til 70 dollar for en symaskin som ifølge deres egne folk kostet 11 til 15 dollar å lage. Selgeren fikk ofte 20. Samme dag som patentet gikk ut, 8. mai, skal Singer ha halvert prisen.",
-      "da": "En avis i Ohio regnede i maj 1877 på, hvad kunderne havde betalt for. De store firmaer tog 60 til 70 dollar for en symaskine, der ifølge deres egne folk kostede 11 til 15 dollar at lave. Sælgeren fik ofte 20. Samme dag som patentet udløb, 8. maj, skal Singer have halveret prisen.",
-      "sv": "En tidning i Ohio räknade i maj 1877 på vad kunderna hade betalat för. De stora företagen tog 60 till 70 dollar för en symaskin som enligt deras eget folk kostade 11 till 15 dollar att tillverka. Försäljaren fick ofta 20. Samma dag som patentet gick ut, den 8 maj, ska Singer ha halverat priset.",
-      "en": "In May 1877 an Ohio newspaper worked out what customers had been paying for. The big companies charged 60 to 70 dollars for a sewing machine that, by their own officers' account, cost 11 to 15 dollars to make. The salesman often got 20. On the day the patent ran out, 8 May, Singer is said to have halved its price.",
-      "de": "Eine Zeitung in Ohio rechnete im Mai 1877 vor, wofür die Kundschaft bezahlt hatte. Die großen Firmen verlangten 60 bis 70 Dollar für eine Nähmaschine, deren Herstellung nach eigenen Angaben 11 bis 15 Dollar kostete. Der Vertreter bekam oft 20. Am Tag, an dem das Patent auslief, dem 8. Mai, soll Singer den Preis halbiert haben."
+      "no": "En avis i Ohio i USA regnet i mai 1877 på hva kundene hadde betalt for. De store firmaene tok 60 til 70 dollar for en symaskin som ifølge deres egne folk kostet 11 til 15 dollar å lage. Selgeren fikk ofte 20. Samme dag som patentet gikk ut, 8. mai, skal Singer ha halvert prisen.",
+      "da": "En avis i Ohio i USA regnede i maj 1877 på, hvad kunderne havde betalt for. De store firmaer tog 60 til 70 dollar for en symaskine, der ifølge deres egne folk kostede 11 til 15 dollar at lave. Sælgeren fik ofte 20. Samme dag som patentet udløb, 8. maj, skal Singer have halveret prisen.",
+      "sv": "En tidning i Ohio i USA räknade i maj 1877 på vad kunderna hade betalat för. De stora företagen tog 60 till 70 dollar för en symaskin som enligt deras eget folk kostade 11 till 15 dollar att tillverka. Försäljaren fick ofta 20. Samma dag som patentet gick ut, den 8 maj, ska Singer ha halverat priset.",
+      "en": "In May 1877 a newspaper in Ohio, USA, worked out what customers had been paying for. The big companies charged 60 to 70 dollars for a sewing machine that, by their own officers' account, cost 11 to 15 dollars to make. The salesman often got 20. On the day the patent ran out, 8 May, Singer is said to have halved its price.",
+      "de": "Eine Zeitung in Ohio in den USA rechnete im Mai 1877 vor, wofür die Kundschaft bezahlt hatte. Die großen Firmen verlangten 60 bis 70 Dollar für eine Nähmaschine, deren Herstellung nach eigenen Angaben 11 bis 15 Dollar kostete. Der Vertreter bekam oft 20. Am Tag, an dem das Patent auslief, dem 8. Mai, soll Singer den Preis halbiert haben."
      },
      "kilder": [
       "ohio-liberal-1877",
@@ -670,19 +916,88 @@
      ]
     },
     {
-     "id": "hvem-ble-igjen",
+     "id": "nyskaping-cooper",
+     "tittel": {
+      "no": "Etter 1877: Få nye forbedringer",
+      "da": "Efter 1877: Få nye forbedringer",
+      "sv": "Efter 1877: Få nya förbättringar",
+      "en": "After 1877: Few new improvements",
+      "de": "Nach 1877: Wenige neue Verbesserungen"
+     },
      "tekst": {
-      "no": "De fire gikk hver sin vei. Grover & Baker solgte alt mens det ennå var verdt noe. Howes firma stengte midt på 1880-tallet. Wheeler & Wilson ble kjøpt av Singer i 1905. Singer ble igjen som den største. Walter Hunt fikk aldri patent på symaskinen med låsesting. Det fikk han derimot på sikkerhetsnålen.",
-      "da": "De fire gik hver sin vej. Grover & Baker solgte alt, mens det endnu var noget værd. Howes firma lukkede midt i 1880'erne. Wheeler & Wilson blev købt af Singer i 1905. Singer stod tilbage som den største. Walter Hunt fik aldrig patent på symaskinen med låsesting. Det fik han derimod på sikkerhedsnålen.",
-      "sv": "De fyra gick skilda vägar. Grover & Baker sålde allt medan det ännu var värt något. Howes företag lades ner i mitten av 1880-talet. Wheeler & Wilson köptes av Singer 1905. Singer blev kvar som störst. Walter Hunt fick aldrig patent på symaskinen med låsstygn. Det fick han däremot på säkerhetsnålen.",
-      "en": "The four went their separate ways. Grover & Baker sold everything while it was still worth something. Howe's company closed in the mid-1880s. Wheeler & Wilson was bought by Singer in 1905. Singer remained as the largest. Walter Hunt never got a patent for his lockstitch sewing machine. He did get one for the safety pin.",
-      "de": "Die vier gingen getrennte Wege. Grover & Baker verkaufte alles, solange es noch etwas wert war. Howes Firma schloss Mitte der 1880er Jahre. Wheeler & Wilson wurde 1905 von Singer übernommen. Singer blieb als größte Firma übrig. Walter Hunt bekam nie ein Patent auf seine Steppstichmaschine, wohl aber auf die Sicherheitsnadel."
+      "no": "Rett etter at avtalen var slutt, kom det få viktige forbedringer. De fleste av dem kom fra de gamle medlemmene.",
+      "da": "Lige efter at aftalen var slut, kom der få vigtige forbedringer. De fleste af dem kom fra de gamle medlemmer.",
+      "sv": "Direkt efter att avtalet hade upphört kom få viktiga förbättringar. De flesta av dem kom från de gamla medlemmarna.",
+      "en": "Few important improvements appeared right after the agreement ended. Most of them came from the former members.",
+      "de": "Unmittelbar nach dem Ende der Vereinbarung gab es nur wenige wichtige Verbesserungen. Die meisten kamen von den früheren Mitgliedern."
      },
      "kilder": [
       "cooper-invention"
      ]
+    },
+    {
+     "id": "singers-syn",
+     "tittel": {
+      "no": "1880: Singers versjon",
+      "da": "1880: Singers version",
+      "sv": "1880: Singers version",
+      "en": "1880: Singer's version",
+      "de": "1880: Singers Sicht"
+     },
+     "tekst": {
+      "no": "Partene fortalte historien helt ulikt. I et reklameskrift fra 1880 het det at Howe bare hadde tatt patent på en annen manns oppfinnelse. Singer sto der som den som kjempet alene mot et monopol, for billige symaskiner til slitne syersker. Firmaet ble bare med i patentsamarbeidet for å berge seg selv, sto det.",
+      "da": "Parterne fortalte historien helt forskelligt. I et reklameskrift fra 1880 hed det, at Howe blot havde taget patent på en anden mands opfindelse. Singer stod der som den, der kæmpede alene mod et monopol, for billige symaskiner til trætte syersker. Firmaet gik kun med i patentsamarbejdet for at redde sig selv, stod der.",
+      "sv": "Parterna berättade historien helt olika. I en reklamskrift från 1880 hette det att Howe bara hade tagit patent på en annan mans uppfinning. Singer framställdes som den som ensam kämpade mot ett monopol, för billiga symaskiner åt trötta sömmerskor. Företaget gick med i patentsamarbetet bara för att rädda sig självt, stod det.",
+      "en": "The two sides told very different stories. A promotional booklet from 1880 said that Howe had merely patented another man's invention. Singer appeared as the lone fighter against a monopoly, wanting cheap sewing machines for weary seamstresses. The company joined the patent agreement only to save itself, it said.",
+      "de": "Beide Seiten erzählten die Geschichte ganz verschieden. In einer Werbeschrift von 1880 hieß es, Howe habe nur die Erfindung eines anderen patentieren lassen. Singer erschien als einsamer Kämpfer gegen ein Monopol, für billige Nähmaschinen für müde Näherinnen. Der Patentgemeinschaft sei die Firma nur beigetreten, um sich selbst zu retten."
+     },
+     "kilder": [
+      "gutenberg-genius-rewarded-1880"
+     ]
+    },
+    {
+     "id": "hvem-ble-igjen",
+     "tittel": {
+      "no": "1880-årene til 1905: Singer blir igjen",
+      "da": "1880'erne til 1905: Singer bliver tilbage",
+      "sv": "1880-talet till 1905: Singer blir kvar",
+      "en": "1880s to 1905: Singer remains",
+      "de": "1880er Jahre bis 1905: Singer bleibt übrig"
+     },
+     "tekst": {
+      "no": "Grover & Baker hadde solgt alt mens det ennå var verdt noe. Howes firma stengte midt på 1880-tallet. Wheeler & Wilson ble kjøpt av Singer i 1905. Av de fire var det bare Singer igjen.",
+      "da": "Grover & Baker havde solgt alt, mens det endnu var noget værd. Howes firma lukkede midt i 1880'erne. Wheeler & Wilson blev købt af Singer i 1905. Af de fire var kun Singer tilbage.",
+      "sv": "Grover & Baker hade sålt allt medan det ännu var värt något. Howes företag lades ner i mitten av 1880-talet. Wheeler & Wilson köptes av Singer 1905. Av de fyra fanns bara Singer kvar.",
+      "en": "Grover & Baker had sold everything while it was still worth something. Howe's company closed in the mid-1880s. Wheeler & Wilson was bought by Singer in 1905. Of the four, only Singer was left.",
+      "de": "Grover & Baker hatte alles verkauft, solange es noch etwas wert war. Howes Firma schloss Mitte der 1880er Jahre. Wheeler & Wilson wurde 1905 von Singer übernommen. Von den vieren blieb nur Singer übrig."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "nyskaping",
+     "tittel": {
+      "no": "I ettertid: Hjalp samarbeidet?",
+      "da": "I eftertiden: Hjalp samarbejdet?",
+      "sv": "I efterhand: Hjälpte samarbetet?",
+      "en": "Looking back: Did sharing help?",
+      "de": "Im Rückblick: Hat die Zusammenarbeit geholfen?"
+     },
+     "tekst": {
+      "no": "Ble symaskinene bedre av samarbeidet? To økonomer har talt patenter og sting per minutt. De fant at utviklingen bremset så lenge avtalen varte, både hos medlemmene og de andre. Nye firmaer valgte ofte kjedesting for å slippe unna de viktigste patentene.",
+      "da": "Blev symaskinerne bedre af samarbejdet? To økonomer har talt patenter og sting i minuttet. De fandt, at udviklingen gik langsommere, så længe aftalen varede, både hos medlemmerne og de andre. Nye firmaer valgte ofte kædesting for at slippe uden om de vigtigste patenter.",
+      "sv": "Blev symaskinerna bättre av samarbetet? Två ekonomer har räknat patent och stygn per minut. De fann att utvecklingen bromsades så länge avtalet varade, både hos medlemmarna och hos andra. Nya företag valde ofta kedjestygn för att komma runt de viktigaste patenten.",
+      "en": "Did sharing make the sewing machines better? Two economists have counted patents and stitches per minute. They found that progress slowed for as long as the agreement lasted, both among members and outsiders. New companies often chose chain stitch to get around the most important patents.",
+      "de": "Wurden die Nähmaschinen durch die Zusammenarbeit besser? Zwei Wirtschaftsforschende zählten Patente und Stiche pro Minute. Ihr Ergebnis: Solange die Vereinbarung galt, verlangsamte sich die Entwicklung, bei Mitgliedern wie bei anderen. Neue Firmen wählten oft den Kettenstich, um die wichtigsten Patente zu umgehen."
+     },
+     "kilder": [
+      "lampe-moser-2009",
+      "lampe-moser-2011"
+     ]
     }
    ]
   }
- ]
+ ],
+ "kronologisk": true
 }

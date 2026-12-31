@@ -71,7 +71,7 @@ Zigzagmaskin der du lager mønstrene selv med en knapp.
 
 ## Historien
 
-Riccar laget symaskiner i Tachikawa ved Tokyo fra 1948. Firmaet lot folk betale litt hver måned, så flere fikk råd til en symaskin. (496, 548)
+Riccar laget symaskiner i Tachikawa ved Tokyo i Japan fra 1948. Firmaet lot folk betale litt hver måned, så flere fikk råd til en symaskin. (496, 548)
 
 
 ## Dette er spesielt

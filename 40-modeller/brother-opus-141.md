@@ -60,7 +60,7 @@ Japansk zigzagmaskin fra Brother med to stoppere for bredden.
 
 ## Historien
 
-Brother begynte med et lite verksted i Nagoya som reparerte importerte symaskiner. Da Brother Opus 141 kom, solgte firmaet selv symaskiner til utlandet. (546, 170)
+Brother begynte med et lite verksted i Nagoya i Japan som reparerte importerte symaskiner. Da Brother Opus 141 kom, solgte firmaet selv symaskiner til utlandet. (546, 170)
 
 
 ## Dette er spesielt

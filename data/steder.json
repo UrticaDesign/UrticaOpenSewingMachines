@@ -337,7 +337,8 @@
       "kilder": [
         "jensen-needle-bobbin-strike",
         "wisconsin-singer-kort",
-        "cooper-invention"
+        "cooper-invention",
+        "chicago-tribune-symaskintyveri-1862"
       ]
     },
     {
@@ -428,7 +429,8 @@
         "wikipedia-singer-27",
         "watson-clydebank-1984",
         "hansard-singer-1930-juli-8",
-        "kalavryta-singer-1913"
+        "kalavryta-singer-1913",
+        "ushmm-singer-15-pepeni"
       ]
     },
     {
@@ -632,7 +634,8 @@
         "ssi-elizabethport",
         "wikipedia-featherweight",
         "ingenium-singer-27-1906",
-        "sciencemuseum-singer-20"
+        "sciencemuseum-singer-20",
+        "newhaven-singer-deler-1905"
       ]
     },
     {
@@ -1444,7 +1447,11 @@
         "moma-necchi-bf-1934",
         "moma-mirella-1956",
         "mv-singer-1859",
-        "cooper-invention"
+        "cooper-invention",
+        "sun-1887-symaskinagenter",
+        "journal-1896-symaskinagent",
+        "sun-1883-defending-symaskiner",
+        "sun-1883-domestic-svar"
       ]
     },
     {
@@ -2575,7 +2582,9 @@
         "sawai-kikkert-2013",
         "shashi-brother",
         "singer301-om",
-        "ismacs-white-historie"
+        "ismacs-white-historie",
+        "savannah-symaskin-pantelaner-1893",
+        "san-francisco-relief-survey-1913"
       ]
     },
     {
@@ -2629,7 +2638,8 @@
         "svjt-avbetaling-1933",
         "fredriksson-textilslojd-2024",
         "synvinkeln-husqvarna",
-        "furst-symaskinens-verdener"
+        "furst-symaskinens-verdener",
+        "antika-syfabriken-sommarstuga-2022"
       ]
     },
     {
@@ -2649,7 +2659,9 @@
       "kilder": [
         "cbs-huishoudonderwijs",
         "techniek-in-nederland-huishouden",
-        "boijmans-logica-1981"
+        "boijmans-logica-1981",
+        "rotterdam-smeltet-symaskin",
+        "museum-rotterdam-pfaff-1940"
       ]
     },
     {
@@ -2671,7 +2683,8 @@
         "ssi-48",
         "ismacs-indisk-sfinks",
         "material-memory-singer-15k",
-        "ndb-pfaff-karl"
+        "ndb-pfaff-karl",
+        "ravivar-silai"
       ]
     },
     {
@@ -2797,7 +2810,11 @@
       "ord": [],
       "kilder": [
         "gamlesymaskiner-historie",
-        "svjt-harbek-1933"
+        "svjt-harbek-1933",
+        "nb-sorfold-1940",
+        "nb-tjotta-brann-1917",
+        "nb-farsund-dom-1905",
+        "nb-trondheim-tyverier-1892"
       ]
     },
     {
@@ -2815,7 +2832,8 @@
       "lon": 101.0,
       "ord": [],
       "kilder": [
-        "hls-bernina"
+        "hls-bernina",
+        "longtunman-singer-2021"
       ]
     },
     {
@@ -2851,7 +2869,10 @@
       "lon": 173.0,
       "ord": [],
       "kilder": [
-        "vincent-dressmaking"
+        "vincent-dressmaking",
+        "dunstan-ingenious-swindling-1883",
+        "manawatu-new-game-1883",
+        "temuka-symaskintyveri-1883"
       ]
     },
     {
@@ -2913,7 +2934,8 @@
       "ord": [],
       "kilder": [
         "zimmermann-ostarbeiter",
-        "ushmm-singer-suceava"
+        "ushmm-singer-suceava",
+        "suspilne-kramatorsk-2024"
       ]
     },
     {
@@ -6317,7 +6339,9 @@
       ],
       "kilder": [
         "bm-nefertiti",
-        "mplus-nefertiti"
+        "mplus-nefertiti",
+        "hias-kenmore-92-2023",
+        "masrawy-singer-2023"
       ]
     },
     {
@@ -7241,7 +7265,8 @@
         "Hellas"
       ],
       "kilder": [
-        "papastefanaki-hellas-2021"
+        "papastefanaki-hellas-2021",
+        "eie-singer-odessa-1938"
       ]
     },
     {
@@ -8076,6 +8101,966 @@
       ],
       "kilder": [
         "henig-miscic-slovenia-2024"
+      ]
+    },
+    {
+      "id": "amman",
+      "type": "by",
+      "navn": {
+        "no": "Amman",
+        "da": "Amman",
+        "sv": "Amman",
+        "en": "Amman",
+        "de": "Amman"
+      },
+      "land": {
+        "no": "Jordan",
+        "da": "Jordan",
+        "sv": "Jordanien",
+        "en": "Jordan",
+        "de": "Jordanien"
+      },
+      "lat": 31.95,
+      "lon": 35.93,
+      "ord": [
+        "Amman"
+      ],
+      "kilder": [
+        "alrai-brudegave-2010"
+      ]
+    },
+    {
+      "id": "land-saudi-arabia",
+      "type": "land",
+      "navn": {
+        "no": "Saudi-Arabia",
+        "da": "Saudi-Arabien",
+        "sv": "Saudiarabien",
+        "en": "Saudi Arabia",
+        "de": "Saudi-Arabien"
+      },
+      "land": {
+        "no": "Saudi-Arabia",
+        "da": "Saudi-Arabien",
+        "sv": "Saudiarabien",
+        "en": "Saudi Arabia",
+        "de": "Saudi-Arabien"
+      },
+      "lat": 24,
+      "lon": 45,
+      "ord": [
+        "Saudi Arabia",
+        "Saudi-Arabia",
+        "Saudi-Arabien",
+        "Saudiarabien"
+      ],
+      "kilder": [
+        "alwatanvoice-rykte-2009"
+      ]
+    },
+    {
+      "id": "land-jemen",
+      "type": "land",
+      "navn": {
+        "no": "Jemen",
+        "da": "Yemen",
+        "sv": "Jemen",
+        "en": "Yemen",
+        "de": "Jemen"
+      },
+      "land": {
+        "no": "Jemen",
+        "da": "Yemen",
+        "sv": "Jemen",
+        "en": "Yemen",
+        "de": "Jemen"
+      },
+      "lat": 15.5,
+      "lon": 47.5,
+      "ord": [
+        "Jemen",
+        "Yemen"
+      ],
+      "kilder": [
+        "almushahid-jemen-2020"
+      ]
+    },
+    {
+      "id": "land-syria",
+      "type": "land",
+      "navn": {
+        "no": "Syria",
+        "da": "Syrien",
+        "sv": "Syrien",
+        "en": "Syria",
+        "de": "Syrien"
+      },
+      "land": {
+        "no": "Syria",
+        "da": "Syrien",
+        "sv": "Syrien",
+        "en": "Syria",
+        "de": "Syrien"
+      },
+      "lat": 35,
+      "lon": 38.5,
+      "ord": [
+        "Syria",
+        "Syrien"
+      ],
+      "kilder": [
+        "ultrasawt-syria-2024"
+      ]
+    },
+    {
+      "id": "land-kuwait",
+      "type": "land",
+      "navn": {
+        "no": "Kuwait",
+        "da": "Kuwait",
+        "sv": "Kuwait",
+        "en": "Kuwait",
+        "de": "Kuwait"
+      },
+      "land": {
+        "no": "Kuwait",
+        "da": "Kuwait",
+        "sv": "Kuwait",
+        "en": "Kuwait",
+        "de": "Kuwait"
+      },
+      "lat": 29.3,
+      "lon": 47.6,
+      "ord": [
+        "Kuwait"
+      ],
+      "kilder": [
+        "kuwait-history-amin-2009",
+        "alraimedia-symaskinstol"
+      ]
+    },
+    {
+      "id": "raqqa",
+      "type": "by",
+      "navn": {
+        "no": "Raqqa",
+        "da": "Raqqa",
+        "sv": "Raqqa",
+        "en": "Raqqa",
+        "de": "Raqqa"
+      },
+      "land": {
+        "no": "Syria",
+        "da": "Syrien",
+        "sv": "Syrien",
+        "en": "Syria",
+        "de": "Syrien"
+      },
+      "lat": 35.95,
+      "lon": 39.01,
+      "ord": [
+        "Raqqa"
+      ],
+      "kilder": [
+        "esyria-raqqa-2008"
+      ]
+    },
+    {
+      "id": "gaza",
+      "type": "by",
+      "navn": {
+        "no": "Gaza",
+        "da": "Gaza",
+        "sv": "Gaza",
+        "en": "Gaza",
+        "de": "Gaza"
+      },
+      "land": {
+        "no": "Palestina",
+        "da": "Palæstina",
+        "sv": "Palestina",
+        "en": "Palestine",
+        "de": "Palästina"
+      },
+      "lat": 31.5,
+      "lon": 34.47,
+      "ord": [
+        "Gaza"
+      ],
+      "kilder": [
+        "laststory-gaza-2023",
+        "untoldpalestine-reparator",
+        "aljazeera-gaza-2026"
+      ]
+    },
+    {
+      "id": "khan-yunis",
+      "type": "by",
+      "navn": {
+        "no": "Khan Yunis",
+        "da": "Khan Yunis",
+        "sv": "Khan Yunis",
+        "en": "Khan Yunis",
+        "de": "Chan Yunis"
+      },
+      "land": {
+        "no": "Palestina",
+        "da": "Palæstina",
+        "sv": "Palestina",
+        "en": "Palestine",
+        "de": "Palästina"
+      },
+      "lat": 31.34,
+      "lon": 34.3,
+      "ord": [
+        "Chan Yunis",
+        "Khan Yunis"
+      ],
+      "kilder": [
+        "shms-khan-yunis-2026"
+      ]
+    },
+    {
+      "id": "land-libanon",
+      "type": "land",
+      "navn": {
+        "no": "Libanon",
+        "da": "Libanon",
+        "sv": "Libanon",
+        "en": "Lebanon",
+        "de": "Libanon"
+      },
+      "land": {
+        "no": "Libanon",
+        "da": "Libanon",
+        "sv": "Libanon",
+        "en": "Lebanon",
+        "de": "Libanon"
+      },
+      "lat": 33.9,
+      "lon": 35.8,
+      "ord": [
+        "Lebanon",
+        "Libanon"
+      ],
+      "kilder": [
+        "manateq-libanon-2025"
+      ]
+    },
+    {
+      "id": "jerusalem",
+      "type": "by",
+      "navn": {
+        "no": "Jerusalem",
+        "da": "Jerusalem",
+        "sv": "Jerusalem",
+        "en": "Jerusalem",
+        "de": "Jerusalem"
+      },
+      "land": null,
+      "lat": 31.78,
+      "lon": 35.22,
+      "ord": [
+        "Jerusalem"
+      ],
+      "kilder": [
+        "onegshabbat-singer-2016"
+      ]
+    },
+    {
+      "id": "land-iran",
+      "type": "land",
+      "navn": {
+        "no": "Iran",
+        "da": "Iran",
+        "sv": "Iran",
+        "en": "Iran",
+        "de": "Iran"
+      },
+      "land": {
+        "no": "Iran",
+        "da": "Iran",
+        "sv": "Iran",
+        "en": "Iran",
+        "de": "Iran"
+      },
+      "lat": 32.5,
+      "lon": 54,
+      "ord": [
+        "Iran"
+      ],
+      "kilder": [
+        "beytoote-iran"
+      ]
+    },
+    {
+      "id": "qazvin",
+      "type": "by",
+      "navn": {
+        "no": "Qazvin",
+        "da": "Qazvin",
+        "sv": "Qazvin",
+        "en": "Qazvin",
+        "de": "Qazvin"
+      },
+      "land": {
+        "no": "Iran",
+        "da": "Iran",
+        "sv": "Iran",
+        "en": "Iran",
+        "de": "Iran"
+      },
+      "lat": 36.27,
+      "lon": 50.0,
+      "ord": [
+        "Qazvin"
+      ],
+      "kilder": [
+        "blogfa-kachiran-2021"
+      ]
+    },
+    {
+      "id": "kabul",
+      "type": "by",
+      "navn": {
+        "no": "Kabul",
+        "da": "Kabul",
+        "sv": "Kabul",
+        "en": "Kabul",
+        "de": "Kabul"
+      },
+      "land": {
+        "no": "Afghanistan",
+        "da": "Afghanistan",
+        "sv": "Afghanistan",
+        "en": "Afghanistan",
+        "de": "Afghanistan"
+      },
+      "lat": 34.53,
+      "lon": 69.17,
+      "ord": [
+        "Kabul"
+      ],
+      "kilder": [
+        "nimrokh-kabul-2023"
+      ]
+    },
+    {
+      "id": "land-tyrkia",
+      "type": "land",
+      "navn": {
+        "no": "Tyrkia",
+        "da": "Tyrkiet",
+        "sv": "Turkiet",
+        "en": "Turkey",
+        "de": "Türkei"
+      },
+      "land": {
+        "no": "Tyrkia",
+        "da": "Tyrkiet",
+        "sv": "Turkiet",
+        "en": "Turkey",
+        "de": "Türkei"
+      },
+      "lat": 39,
+      "lon": 35,
+      "ord": [
+        "Turkey",
+        "Turkiet",
+        "Tyrkia",
+        "Tyrkiet",
+        "Türkei"
+      ],
+      "kilder": [
+        "yilmaz-osmansk-teknologi-2024",
+        "dunya-halil-usta-2019"
+      ]
+    },
+    {
+      "id": "eskisehir",
+      "type": "by",
+      "navn": {
+        "no": "Eskişehir",
+        "da": "Eskişehir",
+        "sv": "Eskişehir",
+        "en": "Eskişehir",
+        "de": "Eskişehir"
+      },
+      "land": {
+        "no": "Tyrkia",
+        "da": "Tyrkiet",
+        "sv": "Turkiet",
+        "en": "Turkey",
+        "de": "Türkei"
+      },
+      "lat": 39.78,
+      "lon": 30.52,
+      "ord": [
+        "Eskişehir"
+      ],
+      "kilder": [
+        "vatan-eskisehir-2025"
+      ]
+    },
+    {
+      "id": "sanliurfa",
+      "type": "by",
+      "navn": {
+        "no": "Şanlıurfa",
+        "da": "Şanlıurfa",
+        "sv": "Şanlıurfa",
+        "en": "Şanlıurfa",
+        "de": "Şanlıurfa"
+      },
+      "land": {
+        "no": "Tyrkia",
+        "da": "Tyrkiet",
+        "sv": "Turkiet",
+        "en": "Turkey",
+        "de": "Türkei"
+      },
+      "lat": 37.16,
+      "lon": 38.79,
+      "ord": [
+        "Şanlıurfa"
+      ],
+      "kilder": [
+        "trthaber-sanliurfa-2019"
+      ]
+    },
+    {
+      "id": "land-pakistan",
+      "type": "land",
+      "navn": {
+        "no": "Pakistan",
+        "da": "Pakistan",
+        "sv": "Pakistan",
+        "en": "Pakistan",
+        "de": "Pakistan"
+      },
+      "land": {
+        "no": "Pakistan",
+        "da": "Pakistan",
+        "sv": "Pakistan",
+        "en": "Pakistan",
+        "de": "Pakistan"
+      },
+      "lat": 30.5,
+      "lon": 69.5,
+      "ord": [
+        "Pakistan"
+      ],
+      "kilder": [
+        "qalamkarwan-ammi-2015",
+        "dawn-symaskiner-2006"
+      ]
+    },
+    {
+      "id": "delhi",
+      "type": "by",
+      "navn": {
+        "no": "Delhi",
+        "da": "Delhi",
+        "sv": "Delhi",
+        "en": "Delhi",
+        "de": "Delhi"
+      },
+      "land": {
+        "no": "India",
+        "da": "Indien",
+        "sv": "Indien",
+        "en": "India",
+        "de": "Indien"
+      },
+      "lat": 28.65,
+      "lon": 77.2,
+      "ord": [
+        "Delhi"
+      ],
+      "kilder": [
+        "jang-hijrat-2018"
+      ]
+    },
+    {
+      "id": "faisalabad",
+      "type": "by",
+      "navn": {
+        "no": "Faisalabad",
+        "da": "Faisalabad",
+        "sv": "Faisalabad",
+        "en": "Faisalabad",
+        "de": "Faisalabad"
+      },
+      "land": {
+        "no": "Pakistan",
+        "da": "Pakistan",
+        "sv": "Pakistan",
+        "en": "Pakistan",
+        "de": "Pakistan"
+      },
+      "lat": 31.42,
+      "lon": 73.08,
+      "ord": [
+        "Faisalabad"
+      ],
+      "kilder": [
+        "jang-hijrat-2018",
+        "dawn-symaskiner-2006"
+      ]
+    },
+    {
+      "id": "mansehra",
+      "type": "by",
+      "navn": {
+        "no": "Mansehra",
+        "da": "Mansehra",
+        "sv": "Mansehra",
+        "en": "Mansehra",
+        "de": "Mansehra"
+      },
+      "land": {
+        "no": "Pakistan",
+        "da": "Pakistan",
+        "sv": "Pakistan",
+        "en": "Pakistan",
+        "de": "Pakistan"
+      },
+      "lat": 34.33,
+      "lon": 73.2,
+      "ord": [
+        "Mansehra"
+      ],
+      "kilder": [
+        "hazara-mansehra-2026"
+      ]
+    },
+    {
+      "id": "land-bangladesh",
+      "type": "land",
+      "navn": {
+        "no": "Bangladesh",
+        "da": "Bangladesh",
+        "sv": "Bangladesh",
+        "en": "Bangladesh",
+        "de": "Bangladesch"
+      },
+      "land": {
+        "no": "Bangladesh",
+        "da": "Bangladesh",
+        "sv": "Bangladesh",
+        "en": "Bangladesh",
+        "de": "Bangladesch"
+      },
+      "lat": 24,
+      "lon": 90,
+      "ord": [
+        "Bangladesch",
+        "Bangladesh"
+      ],
+      "kilder": [
+        "ajkerpatrika-symaskin-2022"
+      ]
+    },
+    {
+      "id": "land-sri-lanka",
+      "type": "land",
+      "navn": {
+        "no": "Sri Lanka",
+        "da": "Sri Lanka",
+        "sv": "Sri Lanka",
+        "en": "Sri Lanka",
+        "de": "Sri Lanka"
+      },
+      "land": {
+        "no": "Sri Lanka",
+        "da": "Sri Lanka",
+        "sv": "Sri Lanka",
+        "en": "Sri Lanka",
+        "de": "Sri Lanka"
+      },
+      "lat": 7.8,
+      "lon": 80.7,
+      "ord": [
+        "Sri Lanka"
+      ],
+      "kilder": [
+        "lankadeepa-singer-2021"
+      ]
+    },
+    {
+      "id": "land-vietnam",
+      "type": "land",
+      "navn": {
+        "no": "Vietnam",
+        "da": "Vietnam",
+        "sv": "Vietnam",
+        "en": "Vietnam",
+        "de": "Vietnam"
+      },
+      "land": {
+        "no": "Vietnam",
+        "da": "Vietnam",
+        "sv": "Vietnam",
+        "en": "Vietnam",
+        "de": "Vietnam"
+      },
+      "lat": 16,
+      "lon": 107,
+      "ord": [
+        "Vietnam"
+      ],
+      "kilder": [
+        "nhandan-standard-2025",
+        "phunumoi-mor-2026"
+      ]
+    },
+    {
+      "id": "long-an",
+      "type": "by",
+      "navn": {
+        "no": "Long An",
+        "da": "Long An",
+        "sv": "Long An",
+        "en": "Long An",
+        "de": "Long An"
+      },
+      "land": {
+        "no": "Vietnam",
+        "da": "Vietnam",
+        "sv": "Vietnam",
+        "en": "Vietnam",
+        "de": "Vietnam"
+      },
+      "lat": 10.54,
+      "lon": 106.41,
+      "ord": [
+        "Long An"
+      ],
+      "kilder": [
+        "vnexpress-samler-2019"
+      ]
+    },
+    {
+      "id": "hanoi",
+      "type": "by",
+      "navn": {
+        "no": "Hanoi",
+        "da": "Hanoi",
+        "sv": "Hanoi",
+        "en": "Hanoi",
+        "de": "Hanoi"
+      },
+      "land": {
+        "no": "Vietnam",
+        "da": "Vietnam",
+        "sv": "Vietnam",
+        "en": "Vietnam",
+        "de": "Vietnam"
+      },
+      "lat": 21.03,
+      "lon": 105.85,
+      "ord": [
+        "Hanoi"
+      ],
+      "kilder": [
+        "baotanghanoi-bao-cap",
+        "hanoionline-mor-2025",
+        "nguoihanoi-singer-2024"
+      ]
+    },
+    {
+      "id": "land-indonesia",
+      "type": "land",
+      "navn": {
+        "no": "Indonesia",
+        "da": "Indonesien",
+        "sv": "Indonesien",
+        "en": "Indonesia",
+        "de": "Indonesien"
+      },
+      "land": {
+        "no": "Indonesia",
+        "da": "Indonesien",
+        "sv": "Indonesien",
+        "en": "Indonesia",
+        "de": "Indonesien"
+      },
+      "lat": -2.5,
+      "lon": 118,
+      "ord": [
+        "Indonesia",
+        "Indonesien"
+      ],
+      "kilder": [
+        "basabasi-skredder-2018"
+      ]
+    },
+    {
+      "id": "jakarta",
+      "type": "by",
+      "navn": {
+        "no": "Jakarta",
+        "da": "Jakarta",
+        "sv": "Jakarta",
+        "en": "Jakarta",
+        "de": "Jakarta"
+      },
+      "land": {
+        "no": "Indonesia",
+        "da": "Indonesien",
+        "sv": "Indonesien",
+        "en": "Indonesia",
+        "de": "Indonesien"
+      },
+      "lat": -6.2,
+      "lon": 106.83,
+      "ord": [
+        "Jakarta"
+      ],
+      "kilder": [
+        "viva-jakarta-2017",
+        "agheelz-singer-2016"
+      ]
+    },
+    {
+      "id": "surabaya",
+      "type": "by",
+      "navn": {
+        "no": "Surabaya",
+        "da": "Surabaya",
+        "sv": "Surabaya",
+        "en": "Surabaya",
+        "de": "Surabaya"
+      },
+      "land": {
+        "no": "Indonesia",
+        "da": "Indonesien",
+        "sv": "Indonesien",
+        "en": "Indonesia",
+        "de": "Indonesien"
+      },
+      "lat": -7.25,
+      "lon": 112.75,
+      "ord": [
+        "Surabaya"
+      ],
+      "kilder": [
+        "radarsurabaya-singer-2023"
+      ]
+    },
+    {
+      "id": "bandung",
+      "type": "by",
+      "navn": {
+        "no": "Bandung",
+        "da": "Bandung",
+        "sv": "Bandung",
+        "en": "Bandung",
+        "de": "Bandung"
+      },
+      "land": {
+        "no": "Indonesia",
+        "da": "Indonesien",
+        "sv": "Indonesien",
+        "en": "Indonesia",
+        "de": "Indonesien"
+      },
+      "lat": -6.92,
+      "lon": 107.61,
+      "ord": [
+        "Bandung"
+      ],
+      "kilder": [
+        "mitrapenjahit-bandung-2007",
+        "diaryoftraveler-bandung-2015"
+      ]
+    },
+    {
+      "id": "bogor",
+      "type": "by",
+      "navn": {
+        "no": "Bogor",
+        "da": "Bogor",
+        "sv": "Bogor",
+        "en": "Bogor",
+        "de": "Bogor"
+      },
+      "land": {
+        "no": "Indonesia",
+        "da": "Indonesien",
+        "sv": "Indonesien",
+        "en": "Indonesia",
+        "de": "Indonesien"
+      },
+      "lat": -6.6,
+      "lon": 106.8,
+      "ord": [
+        "Bogor"
+      ],
+      "kilder": [
+        "isroi-bogor-2015"
+      ]
+    },
+    {
+      "id": "padang-panjang",
+      "type": "by",
+      "navn": {
+        "no": "Padang Panjang",
+        "da": "Padang Panjang",
+        "sv": "Padang Panjang",
+        "en": "Padang Panjang",
+        "de": "Padang Panjang"
+      },
+      "land": {
+        "no": "Indonesia",
+        "da": "Indonesien",
+        "sv": "Indonesien",
+        "en": "Indonesia",
+        "de": "Indonesien"
+      },
+      "lat": -0.46,
+      "lon": 100.4,
+      "ord": [
+        "Padang Panjang"
+      ],
+      "kilder": [
+        "beritaminang-reparator-2021"
+      ]
+    },
+    {
+      "id": "land-malaysia",
+      "type": "land",
+      "navn": {
+        "no": "Malaysia",
+        "da": "Malaysia",
+        "sv": "Malaysia",
+        "en": "Malaysia",
+        "de": "Malaysia"
+      },
+      "land": {
+        "no": "Malaysia",
+        "da": "Malaysia",
+        "sv": "Malaysia",
+        "en": "Malaysia",
+        "de": "Malaysia"
+      },
+      "lat": 4,
+      "lon": 102,
+      "ord": [
+        "Malaysia"
+      ],
+      "kilder": [
+        "cari-singer-malaysia-2009"
+      ]
+    },
+    {
+      "id": "land-filippinene",
+      "type": "land",
+      "navn": {
+        "no": "Filippinene",
+        "da": "Filippinerne",
+        "sv": "Filippinerna",
+        "en": "Philippines",
+        "de": "Philippinen"
+      },
+      "land": {
+        "no": "Filippinene",
+        "da": "Filippinerne",
+        "sv": "Filippinerna",
+        "en": "Philippines",
+        "de": "Philippinen"
+      },
+      "lat": 12.5,
+      "lon": 122.5,
+      "ord": [
+        "Filippinene",
+        "Filippinerna",
+        "Filippinerne",
+        "Philippinen",
+        "Philippines"
+      ],
+      "kilder": [
+        "philstar-singer-2024",
+        "larawanismo-syersker-2025"
+      ]
+    },
+    {
+      "id": "pampanga",
+      "type": "by",
+      "navn": {
+        "no": "Pampanga",
+        "da": "Pampanga",
+        "sv": "Pampanga",
+        "en": "Pampanga",
+        "de": "Pampanga"
+      },
+      "land": {
+        "no": "Filippinene",
+        "da": "Filippinerne",
+        "sv": "Filippinerna",
+        "en": "Philippines",
+        "de": "Philippinen"
+      },
+      "lat": 15.07,
+      "lon": 120.65,
+      "ord": [
+        "Pampanga"
+      ],
+      "kilder": [
+        "pampang-stitch-2007"
+      ]
+    },
+    {
+      "id": "phetchaburi",
+      "type": "by",
+      "navn": {
+        "no": "Phetchaburi",
+        "da": "Phetchaburi",
+        "sv": "Phetchaburi",
+        "en": "Phetchaburi",
+        "de": "Phetchaburi"
+      },
+      "land": {
+        "no": "Thailand",
+        "da": "Thailand",
+        "sv": "Thailand",
+        "en": "Thailand",
+        "de": "Thailand"
+      },
+      "lat": 13.11,
+      "lon": 99.94,
+      "ord": [
+        "Phetchaburi"
+      ],
+      "kilder": [
+        "jirasatitporn-thai-2018"
+      ]
+    },
+    {
+      "id": "bangkok",
+      "type": "by",
+      "navn": {
+        "no": "Bangkok",
+        "da": "Bangkok",
+        "sv": "Bangkok",
+        "en": "Bangkok",
+        "de": "Bangkok"
+      },
+      "land": {
+        "no": "Thailand",
+        "da": "Thailand",
+        "sv": "Thailand",
+        "en": "Thailand",
+        "de": "Thailand"
+      },
+      "lat": 13.75,
+      "lon": 100.5,
+      "ord": [
+        "Bangkok"
+      ],
+      "kilder": [
+        "jirasatitporn-thai-2018",
+        "rmutk-symaskinmuseum-2017"
       ]
     }
   ]

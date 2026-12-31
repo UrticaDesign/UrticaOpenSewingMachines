@@ -28,7 +28,8 @@ class Data(unittest.TestCase):
         d, logg = usm.last(), json.loads(fil.read_text("utf-8"))
         sider = {s for s in usm.TEMASIDER if d.get(s, {}).get("fortelling")} | {"maskin-" + m["id"] for m in d["maskiner"] if m.get("artikkel")}
         personer = {s for s in usm.TEMASIDER if d.get(s, {}).get("person")}
-        self.assertEqual(set(logg) - personer, sider)
+        self.assertEqual(sider - set(logg), set())
+        self.assertTrue(set(logg) - sider - personer <= {*usm.TEMASIDER, "sytips"})
         self.assertNotIn("logg", d)
         self.assertTrue('"logg":' in usm.html(d, "redaktor"))
         for utgave in ("utkast", "offentlig"):
@@ -103,6 +104,27 @@ class Data(unittest.TestCase):
         self.assertEqual((usm.sytipsliste(s), s["kursboker"]["liste"]), ([], []))
         self.d["sytips"]["deler"][0]["avsnitt"][0]["kilder"] = ["finnes-ikke"]
         self.assertTrue(any("sytips" in x for x in usm.kontroller(self.d)))
+
+    def test_punktene_i_stillbildene_finnes_i_ordlisten(self):
+        ord_ = {g["id"] for g in self.d["ordliste"]}
+        for x in self.d["virker"]["steg"]:
+            self.assertTrue(x["punkter"] and {p["del"] for p in x["punkter"]} <= ord_, x["tittel"]["no"])
+
+    def test_menylinjen_ligger_utenfor_toppen(self):
+        """Den må være et eget element rett i body for å følge med når siden rulles."""
+        self.assertRegex((ROT / "web/mal.html").read_text("utf-8"), r'</header>\n<div id="linje"></div>\n<main')
+        self.assertIn("#linje{position:sticky;top:0", (ROT / "web/stil.css").read_text("utf-8"))
+
+    def test_appsiden_har_like_mange_trinn_paa_alle_spraak(self):
+        ui = usm.les("web/ui.json")
+        for k in [k for k in ui if re.match(r"app_\w+_l$|hl_(ios|android|mac|win)$", k)]:
+            self.assertEqual(len({x.count("|") for x in ui[k]}), 1, k)
+
+    def test_leselisten_er_bare_for_redaktoren(self):
+        ut = usm.html(usm.last(), "utkast")
+        data = ut[ut.index('id="data"'):]
+        for x in ('"kl_be":', '"kl_liste":', '"app_privat":'):
+            self.assertNotIn(x, data[:data.index("</script>")])
 
     def test_virker_viser_bare_godkjente_kilder(self):
         ukontrollert(self.d["kilder"])
@@ -257,6 +279,21 @@ class Data(unittest.TestCase):
         rad = next(y["maal"]["rader"][0] for x in self.d["arbeidstid"]["deler"] for y in x["avsnitt"] if "maal" in y)
         rad["antall"] += 1
         self.assertTrue(any("pris delt på lønn" in x for x in usm.kontroller(self.d)))
+
+    def test_digitale_utgaver_har_ord_og_bare_en_lenke_hver(self):
+        ord_ = json.loads((usm.ROT / "web/ui.json").read_text(encoding="utf-8"))
+        for k in self.d["kilder"]:
+            b = k.get("bok") or {}
+            alle = ([b["digital"]] if "digital" in b else []) + b.get("digital_flere", [])
+            self.assertEqual(len({x["url"] for x in alle}), len(alle), k["id"])
+            for x in alle:
+                self.assertEqual(len(ord_["dig_" + x["tilgang"]]), 5)
+
+    def test_begreper_har_fem_sprak_og_kjente_sider(self):
+        historie = {"historie-" + x["id"] for x in self.d["historie"]["deler"]}
+        for b in json.loads((usm.ROT / "data/begreper.json").read_text(encoding="utf-8")):
+            self.assertEqual(list(b["ord"]), ["no", "da", "sv", "en", "de"], b["id"])
+            self.assertTrue(b["side"] in usm.TEMASIDER or b["side"] in historie, b["side"])
 
     def test_ingen_tekst_bygger_paa_uleste_papirboker(self):
         bok = next(k["id"] for k in self.d["kilder"] if k.get("bok") and k["tilgang"] == "ikke_lest")
@@ -537,6 +574,15 @@ class Kommandoer(unittest.TestCase):
         data = ut[ut.index('id="data"'):]
         for x in ('"rid":"', '"bl_endre":', '"mine":', '"egne":'):
             self.assertNotIn(x, data)
+
+    def test_forsiden_har_fast_lenke_til_historien(self):
+        """Lenken legges inn utenfor alle forsidevalgene, så ingen av dem kan ta den bort."""
+        js, ui = (usm.ROT / "web/app.js").read_text("utf-8"), usm.les("web/ui.json")
+        self.assertIn("legg(inh, [erForside() ? fsHistorie() : null,", js)
+        self.assertIn('inn("historie", t("hist_t"))', js)
+        self.assertEqual(js.count("fsHistorie()"), 2)
+        self.assertEqual(ui["hist_t"][0], "Historie om symaskiner")
+        self.assertEqual(ui["hist_t"], ui["historie"])
 
     def test_godkjenn_forst_er_bare_for_redaktoren(self):
         d = usm.last()

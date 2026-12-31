@@ -1,0 +1,704 @@
+{
+ "tittel": {
+  "no": "Isaac Singer",
+  "da": "Isaac Singer",
+  "sv": "Isaac Singer",
+  "en": "Isaac Singer",
+  "de": "Isaac Singer"
+ },
+ "ingress": {
+  "no": "Amerikansk skuespiller, mekaniker og oppfinner, 1811–1875",
+  "da": "Amerikansk skuespiller, mekaniker og opfinder, 1811–1875",
+  "sv": "Amerikansk skådespelare, mekaniker och uppfinnare, 1811–1875",
+  "en": "American actor, mechanic and inventor, 1811–1875",
+  "de": "Amerikanischer Schauspieler, Mechaniker und Erfinder, 1811–1875"
+ },
+ "person": true,
+ "bilde": {
+  "fil": "privat/singer.png",
+  "aapen": false,
+  "alt": {
+   "no": "Kulltegning av Isaac Singer, brystbilde med helskjegg",
+   "da": "Kultegning af Isaac Singer, brystbillede med fuldskæg",
+   "sv": "Kolteckning av Isaac Singer, bröstbild med helskägg",
+   "en": "Charcoal drawing of Isaac Singer, head and shoulders, with a full beard",
+   "de": "Kohlezeichnung von Isaac Singer, Brustbild mit Vollbart"
+  },
+  "tekst": {
+   "no": "Isaac Merritt Singer. Kulltegning som tilhørte Singer Manufacturing Company. Bildet er hentet fra Coopers bok.",
+   "da": "Isaac Merritt Singer. Kultegning, der tilhørte Singer Manufacturing Company. Billedet er hentet fra Coopers bog.",
+   "sv": "Isaac Merritt Singer. Kolteckning som tillhörde Singer Manufacturing Company. Bilden är hämtad från Coopers bok.",
+   "en": "Isaac Merritt Singer. Charcoal drawing that belonged to the Singer Manufacturing Company. The picture is taken from Cooper’s book.",
+   "de": "Isaac Merritt Singer. Kohlezeichnung aus dem Besitz der Singer Manufacturing Company. Das Bild stammt aus Coopers Buch."
+  },
+  "kilder": [
+   "cooper-invention"
+  ]
+ },
+ "deler": [
+  {
+   "id": "fakta",
+   "tittel": {
+    "no": "Kort om",
+    "da": "Kort om",
+    "sv": "Kort om",
+    "en": "At a glance",
+    "de": "Kurz gefasst"
+   },
+   "avsnitt": [
+    {
+     "id": "fodt",
+     "tittel": {
+      "no": "Født",
+      "da": "Født",
+      "sv": "Född",
+      "en": "Born",
+      "de": "Geboren"
+     },
+     "tekst": {
+      "no": "27. oktober 1811 i Pittstown, New York, USA",
+      "da": "27. oktober 1811 i Pittstown, New York, USA",
+      "sv": "27 oktober 1811 i Pittstown, New York, USA",
+      "en": "27 October 1811 in Pittstown, New York, USA",
+      "de": "27. Oktober 1811 in Pittstown, New York, USA"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "dod",
+     "tittel": {
+      "no": "Død",
+      "da": "Død",
+      "sv": "Död",
+      "en": "Died",
+      "de": "Gestorben"
+     },
+     "tekst": {
+      "no": "23. juli 1875 i England, 63 år gammel",
+      "da": "23. juli 1875 i England, 63 år gammel",
+      "sv": "23 juli 1875 i England, 63 år gammal",
+      "en": "23 July 1875 in England, aged 63",
+      "de": "23. Juli 1875 in England, mit 63 Jahren"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "fullt-navn",
+     "tittel": {
+      "no": "Fullt navn",
+      "da": "Fulde navn",
+      "sv": "Fullständigt namn",
+      "en": "Full name",
+      "de": "Vollständiger Name"
+     },
+     "tekst": {
+      "no": "Isaac Merritt Singer",
+      "da": "Isaac Merritt Singer",
+      "sv": "Isaac Merritt Singer",
+      "en": "Isaac Merritt Singer",
+      "de": "Isaac Merritt Singer"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "yrke",
+     "tittel": {
+      "no": "Yrke",
+      "da": "Erhverv",
+      "sv": "Yrke",
+      "en": "Occupation",
+      "de": "Beruf"
+     },
+     "tekst": {
+      "no": "Mekaniker, skuespiller og oppfinner",
+      "da": "Mekaniker, skuespiller og opfinder",
+      "sv": "Mekaniker, skådespelare och uppfinnare",
+      "en": "Mechanic, actor and inventor",
+      "de": "Mechaniker, Schauspieler und Erfinder"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "bodde",
+     "tittel": {
+      "no": "Bodde i",
+      "da": "Boede i",
+      "sv": "Bodde i",
+      "en": "Lived in",
+      "de": "Lebte in"
+     },
+     "tekst": {
+      "no": "Oswego, Rochester, Fredericksburg og New York i USA, Paris i Frankrike og Paignton i England",
+      "da": "Oswego, Rochester, Fredericksburg og New York i USA, Paris i Frankrig og Paignton i England",
+      "sv": "Oswego, Rochester, Fredericksburg och New York i USA, Paris i Frankrike och Paignton i England",
+      "en": "Oswego, Rochester, Fredericksburg and New York in the USA, Paris in France and Paignton in England",
+      "de": "Oswego, Rochester, Fredericksburg und New York in den USA, Paris in Frankreich und Paignton in England"
+     },
+     "kilder": [
+      "cooper-invention",
+      "lyon-heritage-1958"
+     ]
+    },
+    {
+     "id": "kjent",
+     "tittel": {
+      "no": "Kjent for",
+      "da": "Kendt for",
+      "sv": "Känd för",
+      "en": "Known for",
+      "de": "Bekannt für"
+     },
+     "tekst": {
+      "no": "Symaskinen han fikk patent på 12. august 1851, og firmaet I. M. Singer & Co.",
+      "da": "Symaskinen, han fik patent på 12. august 1851, og firmaet I. M. Singer & Co.",
+      "sv": "Symaskinen han fick patent på den 12 augusti 1851 och företaget I. M. Singer & Co.",
+      "en": "The sewing machine he patented on 12 August 1851, and the firm I. M. Singer & Co.",
+      "de": "Die am 12. August 1851 patentierte Nähmaschine und die Firma I. M. Singer & Co."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "symaskiner",
+     "tittel": {
+      "no": "Symaskiner",
+      "da": "Symaskiner",
+      "sv": "Symaskiner",
+      "en": "Sewing machines",
+      "de": "Nähmaschinen"
+     },
+     "tekst": {
+      "no": "[[maskin-singer-family-1858|Singers første familiesymaskin, 1858]], fra firmaet",
+      "da": "[[maskin-singer-family-1858|Singers første familiesymaskine, 1858]], fra firmaet",
+      "sv": "[[maskin-singer-family-1858|Singers första familjesymaskin, 1858]], från företaget",
+      "en": "[[maskin-singer-family-1858|Singer’s first family sewing machine, 1858]], from the firm",
+      "de": "[[maskin-singer-family-1858|Singers erste Familiennähmaschine, 1858]], von der Firma"
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inn",
+   "tittel": {
+    "no": "Innledning",
+    "da": "Indledning",
+    "sv": "Inledning",
+    "en": "Introduction",
+    "de": "Einleitung"
+   },
+   "avsnitt": [
+    {
+     "id": "innledning-1",
+     "tekst": {
+      "no": "Isaac Singer forbedret i 1850 en symaskin som stadig gikk i stykker, sammen med Orson Phelps, George Zieber og arbeiderne i Phelps’ verksted i Boston i USA. Året etter fikk han patent på den.",
+      "da": "Isaac Singer forbedrede i 1850 en symaskine, der hele tiden gik i stykker, sammen med Orson Phelps, George Zieber og arbejderne i Phelps’ værksted i Boston i USA. Året efter fik han patent på den.",
+      "sv": "Isaac Singer förbättrade 1850 en symaskin som ständigt gick sönder, tillsammans med Orson Phelps, George Zieber och arbetarna i Phelps verkstad i Boston i USA. Året därpå fick han patent på den.",
+      "en": "In 1850 Isaac Singer improved a sewing machine that kept breaking down, together with Orson Phelps, George Zieber and the workers in Phelps’s workshop in Boston, USA. The following year he patented it.",
+      "de": "Isaac Singer verbesserte 1850 eine Nähmaschine, die ständig kaputtging, zusammen mit Orson Phelps, George Zieber und den Arbeitern in Phelps’ Werkstatt in Boston in den USA. Im Jahr darauf erhielt er ein Patent darauf."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "innledning-2",
+     "tekst": {
+      "no": "Firmaet som bærer navnet hans, ble bygd opp sammen med advokaten Edward Clark. Singer trakk seg ut i 1863. Denne siden handler om mennesket. Om firmaet etter hans tid, se [[singersystemet|Slik fungerte Singer]].",
+      "da": "Firmaet, der bærer hans navn, blev bygget op sammen med advokaten Edward Clark. Singer trak sig ud i 1863. Denne side handler om mennesket. Om firmaet efter hans tid, se [[singersystemet|Sådan fungerede Singer]].",
+      "sv": "Företaget som bär hans namn byggdes upp tillsammans med advokaten Edward Clark. Singer drog sig ur 1863. Den här sidan handlar om människan. Om företaget efter hans tid, se [[singersystemet|Så fungerade Singer]].",
+      "en": "The firm that bears his name was built up together with the lawyer Edward Clark. Singer withdrew in 1863. This page is about the man. For the firm after his time, see [[singersystemet|How Singer worked]].",
+      "de": "Die Firma, die seinen Namen trägt, baute er gemeinsam mit dem Anwalt Edward Clark auf. 1863 zog sich Singer zurück. Diese Seite handelt vom Menschen. Zur Firma nach seiner Zeit siehe [[singersystemet|So funktionierte Singer]]."
+     },
+     "kilder": [
+      "cooper-invention",
+      "lyon-heritage-1958"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "liv",
+   "tittel": {
+    "no": "Liv og bakgrunn",
+    "da": "Liv og baggrund",
+    "sv": "Liv och bakgrund",
+    "en": "Life and background",
+    "de": "Leben und Herkunft"
+   },
+   "avsnitt": [
+    {
+     "id": "barndommen",
+     "tekst": {
+      "no": "Singer var det åttende barnet i en fattig familie som hadde innvandret fra Tyskland. Faren bygde møller. Tolv år gammel dro Isaac hjemmefra og kom i lære hos en mekaniker i Rochester. Han fikk lite skolegang og hadde vondt for å lese og skrive.",
+      "da": "Singer var det ottende barn i en fattig familie, der var indvandret fra Tyskland. Faren byggede møller. Tolv år gammel tog Isaac hjemmefra og kom i lære hos en mekaniker i Rochester. Han fik kun lidt skolegang og havde svært ved at læse og skrive.",
+      "sv": "Singer var det åttonde barnet i en fattig familj som hade invandrat från Tyskland. Fadern byggde kvarnar. Tolv år gammal lämnade Isaac hemmet och kom i lära hos en mekaniker i Rochester. Han fick lite skolgång och hade svårt att läsa och skriva.",
+      "en": "Singer was the eighth child in a poor family that had immigrated from Germany. His father built mills. At the age of twelve Isaac left home and was apprenticed to a mechanic in Rochester. He had little schooling and found reading and writing hard.",
+      "de": "Singer war das achte Kind einer armen, aus Deutschland eingewanderten Familie. Der Vater baute Mühlen. Mit zwölf Jahren verließ Isaac das Elternhaus und ging bei einem Mechaniker in Rochester in die Lehre. Er besuchte kaum die Schule und tat sich mit Lesen und Schreiben schwer."
+     },
+     "kilder": [
+      "cooper-invention",
+      "lyon-heritage-1958"
+     ]
+    },
+    {
+     "id": "teateret",
+     "tekst": {
+      "no": "Teateret betydde mest for ham. Han lærte store deler av Shakespeare utenat og reiste som skuespiller under navnet Isaac Merritt. Når teateret ikke ga inntekt, arbeidet han som mekaniker og snekker.",
+      "da": "Teatret betød mest for ham. Han lærte store dele af Shakespeare udenad og rejste som skuespiller under navnet Isaac Merritt. Når teatret ikke gav indtægt, arbejdede han som mekaniker og snedker.",
+      "sv": "Teatern betydde mest för honom. Han lärde sig stora delar av Shakespeare utantill och reste som skådespelare under namnet Isaac Merritt. När teatern inte gav inkomst arbetade han som mekaniker och snickare.",
+      "en": "The theatre meant most to him. He learned large parts of Shakespeare by heart and toured as an actor under the name Isaac Merritt. When the theatre brought in no income, he worked as a mechanic and carpenter.",
+      "de": "Das Theater bedeutete ihm am meisten. Er lernte große Teile von Shakespeare auswendig und reiste als Schauspieler unter dem Namen Isaac Merritt. Wenn das Theater nichts einbrachte, arbeitete er als Mechaniker und Tischler."
+     },
+     "kilder": [
+      "cooper-invention",
+      "lyon-heritage-1958"
+     ]
+    },
+    {
+     "id": "truppen",
+     "tekst": {
+      "no": "I 1839 fikk han patent på en boremaskin for fjell og solgte det for 2000 dollar. Pengene gikk til en egen teatertrupp, The Merritt Players. Truppen gikk tom for penger i Fredericksburg i Ohio i USA.",
+      "da": "I 1839 fik han patent på en boremaskine til fjeld og solgte det for 2000 dollar. Pengene gik til hans egen teatertrup, The Merritt Players. Truppen løb tør for penge i Fredericksburg i Ohio i USA.",
+      "sv": "1839 fick han patent på en bergborrmaskin och sålde det för 2000 dollar. Pengarna gick till en egen teatertrupp, The Merritt Players. Truppen fick slut på pengar i Fredericksburg i Ohio i USA.",
+      "en": "In 1839 he patented a rock-drilling machine and sold the patent for 2,000 dollars. The money went into a theatre company of his own, The Merritt Players. The company ran out of money in Fredericksburg, Ohio, USA.",
+      "de": "1839 erhielt er ein Patent auf eine Gesteinsbohrmaschine und verkaufte es für 2000 Dollar. Das Geld floss in eine eigene Theatertruppe, The Merritt Players. In Fredericksburg in Ohio in den USA ging der Truppe das Geld aus."
+     },
+     "kilder": [
+      "cooper-invention",
+      "lyon-heritage-1958"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "symaskinen",
+   "tittel": {
+    "no": "Arbeidet med symaskinen",
+    "da": "Arbejdet med symaskinen",
+    "sv": "Arbetet med symaskinen",
+    "en": "Work on the sewing machine",
+    "de": "Die Arbeit an der Nähmaschine"
+   },
+   "avsnitt": [
+    {
+     "id": "trykkbokstaver",
+     "tekst": {
+      "no": "I Fredericksburg fant Singer opp en maskin som skar trykkbokstaver i tre. Bokhandleren George Zieber betalte for en ny modell, og i 1850 viste de den fram i verkstedet til Orson Phelps i Boston. Nesten ingen ville ha den.",
+      "da": "I Fredericksburg opfandt Singer en maskine, der skar trykbogstaver i træ. Boghandleren George Zieber betalte for en ny model, og i 1850 viste de den frem på Orson Phelps’ værksted i Boston. Næsten ingen ville have den.",
+      "sv": "I Fredericksburg uppfann Singer en maskin som skar tryckbokstäver i trä. Bokhandlaren George Zieber betalade för en ny modell, och 1850 visade de upp den i Orson Phelps verkstad i Boston. Nästan ingen ville ha den.",
+      "en": "In Fredericksburg Singer invented a machine that carved printing letters in wood. The bookseller George Zieber paid for a new model, and in 1850 they exhibited it in Orson Phelps’s workshop in Boston. Hardly anyone wanted it.",
+      "de": "In Fredericksburg erfand Singer eine Maschine, die Druckbuchstaben aus Holz schnitt. Der Buchhändler George Zieber bezahlte ein neues Modell, und 1850 führten sie es in Orson Phelps’ Werkstatt in Boston vor. Fast niemand wollte es haben."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "forslaget",
+     "tekst": {
+      "no": "I verkstedet ble det også produsert symaskiner etter patentet til Lerow og Blodgett. Mange kom tilbake til reparasjon. Singer foreslo at skyttelen skulle gå fram og tilbake i rett linje, og at en rett nål skulle gå opp og ned.",
+      "da": "På værkstedet blev der også produceret symaskiner efter Lerow og Blodgetts patent. Mange kom tilbage til reparation. Singer foreslog, at skytten skulle gå frem og tilbage i lige linje, og at en lige nål skulle gå op og ned.",
+      "sv": "I verkstaden tillverkades också symaskiner efter Lerows och Blodgetts patent. Många kom tillbaka för reparation. Singer föreslog att skytteln skulle gå fram och tillbaka i rak linje och att en rak nål skulle gå upp och ner.",
+      "en": "The workshop also produced sewing machines under the patent of Lerow and Blodgett. Many came back for repair. Singer proposed that the shuttle should move back and forth in a straight line and that a straight needle should move up and down.",
+      "de": "In der Werkstatt wurden auch Nähmaschinen nach dem Patent von Lerow und Blodgett produziert. Viele kamen zur Reparatur zurück. Singer schlug vor, das Schiffchen in gerader Linie hin und her und eine gerade Nadel auf und ab zu bewegen."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "elleve-dager",
+     "tekst": {
+      "no": "18. september 1850 skrev de tre en avtale. Zieber skulle betale 40 dollar, Singer sto for ideene og Phelps for arbeidet på verkstedet. Ifølge Singer selv var symaskinen ferdig på elleve dager. Den sydde ikke skikkelig før de oppdaget at de hadde glemt å stramme overtråden.",
+      "da": "18. september 1850 skrev de tre en aftale. Zieber skulle betale 40 dollar, Singer stod for ideerne og Phelps for arbejdet på værkstedet. Ifølge Singer selv var symaskinen færdig på elleve dage. Den syede ikke ordentligt, før de opdagede, at de havde glemt at stramme overtråden.",
+      "sv": "Den 18 september 1850 skrev de tre ett avtal. Zieber skulle betala 40 dollar, Singer stod för idéerna och Phelps för arbetet i verkstaden. Enligt Singer själv var symaskinen färdig på elva dagar. Den sydde inte ordentligt förrän de upptäckte att de hade glömt att spänna övertråden.",
+      "en": "On 18 September 1850 the three drew up an agreement. Zieber was to pay 40 dollars, Singer supplied the ideas and Phelps the workshop labour. According to Singer himself the sewing machine was finished in eleven days. It did not sew properly until they discovered that they had forgotten to tighten the upper thread.",
+      "de": "Am 18. September 1850 schlossen die drei eine Vereinbarung. Zieber sollte 40 Dollar zahlen, Singer lieferte die Ideen und Phelps die Arbeit in der Werkstatt. Laut Singer selbst war die Nähmaschine in elf Tagen fertig. Sie nähte erst richtig, als sie merkten, dass sie vergessen hatten, den Oberfaden zu spannen."
+     },
+     "kilder": [
+      "lyon-heritage-1958",
+      "cooper-invention"
+     ]
+    },
+    {
+     "id": "patentet",
+     "tekst": {
+      "no": "[[https://patentimages.storage.googleapis.com/00/a9/a5/8bf8c0781483e7/US8294.pdf|Patentet]] (US 8,294) kom 12. august 1851 og er gitt til Singer alene. Det vannrette bordet, foten som holder stoffet, og den rette nålen var kjent fra andre. Ifølge journalisten Peter Lyon var to av de ti viktigste delene Singers egne. Det nye var at alt virket sammen.",
+      "da": "[[https://patentimages.storage.googleapis.com/00/a9/a5/8bf8c0781483e7/US8294.pdf|Patentet]] (US 8,294) kom 12. august 1851 og er givet til Singer alene. Det vandrette bord, foden, der holder stoffet, og den lige nål var kendt fra andre. Ifølge journalisten Peter Lyon var to af de ti vigtigste dele Singers egne. Det nye var, at det hele virkede sammen.",
+      "sv": "[[https://patentimages.storage.googleapis.com/00/a9/a5/8bf8c0781483e7/US8294.pdf|Patentet]] (US 8,294) kom den 12 augusti 1851 och är beviljat Singer ensam. Det vågräta bordet, foten som håller tyget och den raka nålen var kända från andra. Enligt journalisten Peter Lyon var två av de tio viktigaste delarna Singers egna. Det nya var att allt fungerade tillsammans.",
+      "en": "[[https://patentimages.storage.googleapis.com/00/a9/a5/8bf8c0781483e7/US8294.pdf|The patent]] (US 8,294) was granted on 12 August 1851, to Singer alone. The horizontal table, the foot that holds the fabric and the straight needle were known from others. According to the journalist Peter Lyon, two of the ten most important parts were Singer’s own. What was new was that everything worked together.",
+      "de": "[[https://patentimages.storage.googleapis.com/00/a9/a5/8bf8c0781483e7/US8294.pdf|Das Patent]] (US 8,294) wurde am 12. August 1851 erteilt, und zwar Singer allein. Der waagerechte Tisch, der Fuß, der den Stoff hält, und die gerade Nadel waren von anderen bekannt. Laut dem Journalisten Peter Lyon stammten zwei der zehn wichtigsten Teile von Singer selbst. Neu war, dass alles zusammenwirkte."
+     },
+     "kilder": [
+      "cooper-invention",
+      "lyon-heritage-1958"
+     ],
+     "enkel": {
+      "no": [
+       "Ifølge journalisten Peter Lyon var to av de ti viktigste delene Singers egne.",
+       "To av de ti viktigste delene skal ha vært Singers egne."
+      ],
+      "da": [
+       "Ifølge journalisten Peter Lyon var to af de ti vigtigste dele Singers egne.",
+       "To af de ti vigtigste dele skal have været Singers egne."
+      ],
+      "sv": [
+       "Enligt journalisten Peter Lyon var två av de tio viktigaste delarna Singers egna.",
+       "Två av de tio viktigaste delarna ska ha varit Singers egna."
+      ],
+      "en": [
+       "According to the journalist Peter Lyon, two of the ten most important parts were Singer’s own.",
+       "Two of the ten most important parts are said to have been Singer’s own."
+      ],
+      "de": [
+       "Laut dem Journalisten Peter Lyon stammten zwei der zehn wichtigsten Teile von Singer selbst.",
+       "Zwei der zehn wichtigsten Teile sollen von Singer selbst stammen."
+      ]
+     }
+    },
+    {
+     "id": "fotpedalen",
+     "tekst": {
+      "no": "Singer likte å vise fram symaskinen, både i kirker, i foreninger og på sirkus. Han laget også en fotpedal, så den som sydde, fikk begge hendene fri. Den ble aldri patentert.",
+      "da": "Singer kunne lide at vise symaskinen frem, både i kirker, i foreninger og i cirkus. Han lavede også en fodpedal, så den, der syede, fik begge hænder fri. Den blev aldrig patenteret.",
+      "sv": "Singer tyckte om att visa upp symaskinen, både i kyrkor, i föreningar och på cirkus. Han gjorde också en fotpedal så att den som sydde fick båda händerna fria. Den patenterades aldrig.",
+      "en": "Singer enjoyed demonstrating the sewing machine, in churches, at societies and at circuses. He also made a foot treadle, so that the person sewing had both hands free. It was never patented.",
+      "de": "Singer führte die Nähmaschine gern vor, in Kirchen, in Vereinen und im Zirkus. Er baute auch ein Fußpedal, damit beim Nähen beide Hände frei blieben. Es wurde nie patentiert."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "partnerne",
+   "tittel": {
+    "no": "Partnerne",
+    "da": "Partnerne",
+    "sv": "Partnerna",
+    "en": "The partners",
+    "de": "Die Partner"
+   },
+   "avsnitt": [
+    {
+     "id": "phelps-zieber",
+     "tekst": {
+      "no": "Phelps ble kjøpt ut alt i desember 1850. George Zieber, som hadde betalt for den første symaskinen, solgte sin del for 6000 dollar mens han var syk. Han mente senere at han var blitt ranet.",
+      "da": "Phelps blev købt ud allerede i december 1850. George Zieber, der havde betalt for den første symaskine, solgte sin del for 6000 dollar, mens han var syg. Han mente senere, at han var blevet røvet.",
+      "sv": "Phelps köptes ut redan i december 1850. George Zieber, som hade betalat för den första symaskinen, sålde sin del för 6000 dollar medan han var sjuk. Han ansåg senare att han hade blivit rånad.",
+      "en": "Phelps was bought out as early as December 1850. George Zieber, who had paid for the first sewing machine, sold his share for 6,000 dollars while he was ill. He later felt that he had been robbed.",
+      "de": "Phelps wurde schon im Dezember 1850 ausgezahlt. George Zieber, der die erste Nähmaschine bezahlt hatte, verkaufte seinen Anteil für 6000 Dollar, während er krank war. Später fand er, er sei beraubt worden."
+     },
+     "kilder": [
+      "cooper-invention",
+      "lyon-heritage-1958"
+     ]
+    },
+    {
+     "id": "clark",
+     "tekst": {
+      "no": "Edward Clark kom inn som advokat da [[elias-howe|Elias Howe]] krevde 25 000 dollar for bruk av patentet sitt. I 1851 ble Clark medeier. Han tok seg av jus, reklame og salg, og Singer av teknikken og produksjonen. Firmaet tapte striden med Howe i 1854, men vokste videre.",
+      "da": "Edward Clark kom ind som advokat, da [[elias-howe|Elias Howe]] krævede 25.000 dollar for brug af sit patent. I 1851 blev Clark medejer. Han tog sig af jura, reklame og salg, og Singer af teknikken og produktionen. Firmaet tabte striden med Howe i 1854, men voksede videre.",
+      "sv": "Edward Clark kom in som advokat när [[elias-howe|Elias Howe]] krävde 25 000 dollar för användningen av sitt patent. 1851 blev Clark delägare. Han skötte juridik, reklam och försäljning, och Singer tekniken och produktionen. Företaget förlorade striden med Howe 1854 men fortsatte att växa.",
+      "en": "Edward Clark came in as a lawyer when [[elias-howe|Elias Howe]] demanded 25,000 dollars for the use of his patent. In 1851 Clark became a partner. He took care of legal matters, advertising and sales, and Singer of the engineering and production. The firm lost the dispute with Howe in 1854 but kept growing.",
+      "de": "Edward Clark kam als Anwalt dazu, als [[elias-howe|Elias Howe]] 25.000 Dollar für die Nutzung seines Patents verlangte. 1851 wurde Clark Teilhaber. Er kümmerte sich um Recht, Werbung und Verkauf, Singer um Technik und Produktion. Die Firma verlor 1854 den Streit mit Howe, wuchs aber weiter."
+     },
+     "kilder": [
+      "cooper-invention",
+      "lyon-heritage-1958"
+     ]
+    },
+    {
+     "id": "opploest-1863",
+     "tekst": {
+      "no": "Samarbeidet var anstrengt. I 1863 oppløste de to kompaniskapet, og firmaet ble til Singer Manufacturing Company. De beholdt like mange aksjer hver, og ingen av dem skulle være president så lenge den andre levde.",
+      "da": "Samarbejdet var anstrengt. I 1863 opløste de to kompagniskabet, og firmaet blev til Singer Manufacturing Company. De beholdt lige mange aktier hver, og ingen af dem skulle være præsident, så længe den anden levede.",
+      "sv": "Samarbetet var ansträngt. 1863 upplöste de två kompanjonskapet, och företaget blev Singer Manufacturing Company. De behöll lika många aktier var, och ingen av dem skulle vara president så länge den andre levde.",
+      "en": "The partnership was strained. In 1863 the two dissolved it, and the firm became the Singer Manufacturing Company. They kept the same number of shares each, and neither was to be president as long as the other lived.",
+      "de": "Die Zusammenarbeit war angespannt. 1863 lösten die beiden die Partnerschaft auf, und aus der Firma wurde die Singer Manufacturing Company. Beide behielten gleich viele Aktien, und keiner sollte Präsident sein, solange der andere lebte."
+     },
+     "kilder": [
+      "lyon-heritage-1958"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "familien",
+   "tittel": {
+    "no": "Familien",
+    "da": "Familien",
+    "sv": "Familjen",
+    "en": "The family",
+    "de": "Die Familie"
+   },
+   "avsnitt": [
+    {
+     "id": "ekteskapene",
+     "tekst": {
+      "no": "Singer var gift to ganger, først med Catharine Maria Haley og fra 1863 med Isabella Boyer fra Paris. Han fikk også barn med Mary Ann Sponsler, Mary Eastwood Walters og Mary McGonigal. Peter Lyon regner 24 barn i alt, født mellom 1834 og 1870.",
+      "da": "Singer var gift to gange, først med Catharine Maria Haley og fra 1863 med Isabella Boyer fra Paris. Han fik også børn med Mary Ann Sponsler, Mary Eastwood Walters og Mary McGonigal. Peter Lyon regner 24 børn i alt, født mellem 1834 og 1870.",
+      "sv": "Singer var gift två gånger, först med Catharine Maria Haley och från 1863 med Isabella Boyer från Paris. Han fick också barn med Mary Ann Sponsler, Mary Eastwood Walters och Mary McGonigal. Peter Lyon räknar till 24 barn i allt, födda mellan 1834 och 1870.",
+      "en": "Singer was married twice, first to Catharine Maria Haley and from 1863 to Isabella Boyer from Paris. He also had children with Mary Ann Sponsler, Mary Eastwood Walters and Mary McGonigal. Peter Lyon counts 24 children in all, born between 1834 and 1870.",
+      "de": "Singer war zweimal verheiratet, zuerst mit Catharine Maria Haley und ab 1863 mit Isabella Boyer aus Paris. Er hatte auch Kinder mit Mary Ann Sponsler, Mary Eastwood Walters und Mary McGonigal. Peter Lyon zählt insgesamt 24 Kinder, geboren zwischen 1834 und 1870."
+     },
+     "kilder": [
+      "lyon-heritage-1958"
+     ],
+     "enkel": {
+      "no": [
+       "Peter Lyon regner 24 barn i alt",
+       "Det skal ha vært 24 barn i alt"
+      ],
+      "da": [
+       "Peter Lyon regner 24 børn i alt",
+       "Der skal have været 24 børn i alt"
+      ],
+      "sv": [
+       "Peter Lyon räknar till 24 barn i allt",
+       "Det ska ha varit 24 barn i allt"
+      ],
+      "en": [
+       "Peter Lyon counts 24 children in all",
+       "There are said to have been 24 children in all"
+      ],
+      "de": [
+       "Peter Lyon zählt insgesamt 24 Kinder",
+       "Insgesamt sollen es 24 Kinder gewesen sein"
+      ]
+     }
+    },
+    {
+     "id": "sponsler",
+     "tekst": {
+      "no": "Mary Ann Sponsler levde sammen med ham i mange år og fikk omkring ti av barna. Hun fortalte at han hadde lovet å gifte seg med henne, men det gjorde han aldri.",
+      "da": "Mary Ann Sponsler levede sammen med ham i mange år og fik omkring ti af børnene. Hun fortalte, at han havde lovet at gifte sig med hende, men det gjorde han aldrig.",
+      "sv": "Mary Ann Sponsler levde tillsammans med honom i många år och fick omkring tio av barnen. Hon berättade att han hade lovat att gifta sig med henne, men det gjorde han aldrig.",
+      "en": "Mary Ann Sponsler lived with him for many years and had about ten of the children. She said that he had promised to marry her, but he never did.",
+      "de": "Mary Ann Sponsler lebte viele Jahre mit ihm zusammen und bekam etwa zehn der Kinder. Sie erzählte, er habe ihr die Ehe versprochen, doch er heiratete sie nie."
+     },
+     "kilder": [
+      "lyon-heritage-1958"
+     ]
+    },
+    {
+     "id": "august-1860",
+     "tekst": {
+      "no": "7. august 1860 møtte hun ham på gaten i New York sammen med Mary McGonigal. Det endte med slag, og politiet ble tilkalt. Kort etter reiste Singer til Europa.",
+      "da": "7. august 1860 mødte hun ham på gaden i New York sammen med Mary McGonigal. Det endte med slag, og politiet blev tilkaldt. Kort efter rejste Singer til Europa.",
+      "sv": "Den 7 augusti 1860 mötte hon honom på gatan i New York tillsammans med Mary McGonigal. Det slutade med slag, och polisen tillkallades. Kort därefter reste Singer till Europa.",
+      "en": "On 7 August 1860 she met him in the street in New York with Mary McGonigal. It ended in blows, and the police were called. Shortly afterwards Singer left for Europe.",
+      "de": "Am 7. August 1860 traf sie ihn in New York auf der Straße mit Mary McGonigal. Es endete mit Schlägen, und die Polizei wurde gerufen. Kurz darauf reiste Singer nach Europa."
+     },
+     "kilder": [
+      "lyon-heritage-1958"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ettertid",
+   "tittel": {
+    "no": "Senere liv og ettertid",
+    "da": "Senere liv og eftertid",
+    "sv": "Senare liv och eftermäle",
+    "en": "Later life and legacy",
+    "de": "Spätes Leben und Nachwirkung"
+   },
+   "avsnitt": [
+    {
+     "id": "paignton",
+     "tekst": {
+      "no": "Singer bodde en tid i Paris og flyttet omkring 1872 til Paignton i England. Der lot han bygge et stort hus med 115 rom, som han kalte The Wigwam. Han døde 23. juli 1875, før det var ferdig. Omkring 2000 mennesker fulgte ham til graven.",
+      "da": "Singer boede en tid i Paris og flyttede omkring 1872 til Paignton i England. Der lod han bygge et stort hus med 115 rum, som han kaldte The Wigwam. Han døde 23. juli 1875, før det var færdigt. Omkring 2000 mennesker fulgte ham til graven.",
+      "sv": "Singer bodde en tid i Paris och flyttade omkring 1872 till Paignton i England. Där lät han bygga ett stort hus med 115 rum, som han kallade The Wigwam. Han dog den 23 juli 1875, innan det var färdigt. Omkring 2000 människor följde honom till graven.",
+      "en": "Singer lived in Paris for a time and moved to Paignton in England around 1872. There he had a large house with 115 rooms built, which he called The Wigwam. He died on 23 July 1875, before it was finished. About 2,000 people followed him to the grave.",
+      "de": "Singer lebte eine Zeit lang in Paris und zog um 1872 nach Paignton in England. Dort ließ er ein großes Haus mit 115 Zimmern bauen, das er The Wigwam nannte. Er starb am 23. Juli 1875, bevor es fertig war. Etwa 2000 Menschen begleiteten ihn zu Grabe."
+     },
+     "kilder": [
+      "cooper-invention",
+      "lyon-heritage-1958"
+     ]
+    },
+    {
+     "id": "arven",
+     "tekst": {
+      "no": "Arven førte til rettssak. Mary Ann Sponsler krevde en million dollar og godtok til slutt 75 000.",
+      "da": "Arven førte til retssag. Mary Ann Sponsler krævede en million dollar og accepterede til sidst 75.000.",
+      "sv": "Arvet ledde till rättegång. Mary Ann Sponsler krävde en miljon dollar och godtog till slut 75 000.",
+      "en": "The inheritance led to a lawsuit. Mary Ann Sponsler demanded one million dollars and in the end accepted 75,000.",
+      "de": "Um das Erbe kam es zum Prozess. Mary Ann Sponsler forderte eine Million Dollar und nahm schließlich 75.000 an."
+     },
+     "kilder": [
+      "lyon-heritage-1958"
+     ]
+    },
+    {
+     "id": "firmaet-etter",
+     "tekst": {
+      "no": "Firmaet fortsatte å vokse uten ham. Symaskinene som ble produsert etter 1863, kom fra firmaet og arbeiderne i fabrikkene, ikke fra Isaac Singer selv.",
+      "da": "Firmaet fortsatte med at vokse uden ham. Symaskinerne, der blev produceret efter 1863, kom fra firmaet og arbejderne på fabrikkerne, ikke fra Isaac Singer selv.",
+      "sv": "Företaget fortsatte att växa utan honom. Symaskinerna som tillverkades efter 1863 kom från företaget och arbetarna i fabrikerna, inte från Isaac Singer själv.",
+      "en": "The firm kept growing without him. The sewing machines produced after 1863 came from the firm and the workers in its factories, not from Isaac Singer himself.",
+      "de": "Die Firma wuchs ohne ihn weiter. Die nach 1863 produzierten Nähmaschinen kamen von der Firma und den Arbeiterinnen und Arbeitern in den Fabriken, nicht von Isaac Singer selbst."
+     },
+     "kilder": [
+      "cooper-invention",
+      "lyon-heritage-1958"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usikkert",
+   "tittel": {
+    "no": "Usikkert eller ukjent",
+    "da": "Usikkert eller ukendt",
+    "sv": "Osäkert eller okänt",
+    "en": "Uncertain or unknown",
+    "de": "Ungewiss oder unbekannt"
+   },
+   "avsnitt": [
+    {
+     "id": "elleve-dager-sant",
+     "tittel": {
+      "no": "Tok det virkelig elleve dager?",
+      "da": "Tog det virkelig elleve dage?",
+      "sv": "Tog det verkligen elva dagar?",
+      "en": "Did it really take eleven days?",
+      "de": "Dauerte es wirklich elf Tage?"
+     },
+     "tekst": {
+      "no": "Fortellingen kommer fra Singer selv. Peter Lyon mener at den versjonen som ble kjent, er pyntet på av firmaet. Zieber ga en annen framstilling av hvem som gjorde hva, men heller ikke han var nøytral.",
+      "da": "Fortællingen kommer fra Singer selv. Peter Lyon mener, at den version, der blev kendt, er pyntet på af firmaet. Zieber gav en anden fremstilling af, hvem der gjorde hvad, men heller ikke han var neutral.",
+      "sv": "Berättelsen kommer från Singer själv. Peter Lyon menar att den version som blev känd är förskönad av företaget. Zieber gav en annan bild av vem som gjorde vad, men inte heller han var neutral.",
+      "en": "The story comes from Singer himself. Peter Lyon believes that the version that became known was embellished by the firm. Zieber gave a different account of who did what, but he was not neutral either.",
+      "de": "Die Geschichte stammt von Singer selbst. Peter Lyon meint, die bekannt gewordene Fassung sei von der Firma ausgeschmückt worden. Zieber schilderte anders, wer was getan hatte, doch auch er war nicht neutral."
+     },
+     "kilder": [
+      "cooper-invention",
+      "lyon-heritage-1958"
+     ],
+     "enkel": {
+      "no": [
+       "Peter Lyon mener at den versjonen som ble kjent, er pyntet på av firmaet.",
+       "Den versjonen som ble kjent, kan være pyntet på av firmaet."
+      ],
+      "da": [
+       "Peter Lyon mener, at den version, der blev kendt, er pyntet på af firmaet.",
+       "Den version, der blev kendt, kan være pyntet på af firmaet."
+      ],
+      "sv": [
+       "Peter Lyon menar att den version som blev känd är förskönad av företaget.",
+       "Den version som blev känd kan vara förskönad av företaget."
+      ],
+      "en": [
+       "Peter Lyon believes that the version that became known was embellished by the firm.",
+       "The version that became known may have been embellished by the firm."
+      ],
+      "de": [
+       "Peter Lyon meint, die bekannt gewordene Fassung sei von der Firma ausgeschmückt worden.",
+       "Die bekannt gewordene Fassung könnte von der Firma ausgeschmückt worden sein."
+      ]
+     }
+    },
+    {
+     "id": "howe-1854",
+     "tittel": {
+      "no": "Hvor mye fikk Howe i 1854?",
+      "da": "Hvor meget fik Howe i 1854?",
+      "sv": "Hur mycket fick Howe 1854?",
+      "en": "How much did Howe receive in 1854?",
+      "de": "Wie viel erhielt Howe 1854?"
+     },
+     "tekst": {
+      "no": "15 000 eller 28 000 dollar.",
+      "da": "15.000 eller 28.000 dollar.",
+      "sv": "15 000 eller 28 000 dollar.",
+      "en": "15,000 or 28,000 dollars.",
+      "de": "15.000 oder 28.000 Dollar."
+     },
+     "kilder": [
+      "cooper-invention",
+      "lyon-heritage-1958"
+     ]
+    },
+    {
+     "id": "hvor-mange-barn",
+     "tittel": {
+      "no": "Hvor mange barn hadde han?",
+      "da": "Hvor mange børn havde han?",
+      "sv": "Hur många barn hade han?",
+      "en": "How many children did he have?",
+      "de": "Wie viele Kinder hatte er?"
+     },
+     "tekst": {
+      "no": "Peter Lyon regner 24 i alt. 22 levde da han døde.",
+      "da": "Peter Lyon regner 24 i alt. 22 levede, da han døde.",
+      "sv": "Peter Lyon räknar till 24 i allt. 22 levde när han dog.",
+      "en": "Peter Lyon counts 24 in all. Twenty-two were alive when he died.",
+      "de": "Peter Lyon zählt insgesamt 24. 22 lebten, als er starb."
+     },
+     "kilder": [
+      "lyon-heritage-1958"
+     ],
+     "enkel": {
+      "no": [
+       "Peter Lyon regner 24 i alt.",
+       "Det skal ha vært 24 i alt."
+      ],
+      "da": [
+       "Peter Lyon regner 24 i alt.",
+       "Der skal have været 24 i alt."
+      ],
+      "sv": [
+       "Peter Lyon räknar till 24 i allt.",
+       "Det ska ha varit 24 i allt."
+      ],
+      "en": [
+       "Peter Lyon counts 24 in all.",
+       "There are said to have been 24 in all."
+      ],
+      "de": [
+       "Peter Lyon zählt insgesamt 24.",
+       "Insgesamt sollen es 24 gewesen sein."
+      ]
+     }
+    },
+    {
+     "id": "ikke-kjent",
+     "tittel": {
+      "no": "Hva er ikke kjent?",
+      "da": "Hvad vides ikke?",
+      "sv": "Vad är inte känt?",
+      "en": "What is not known?",
+      "de": "Was ist nicht bekannt?"
+     },
+     "tekst": {
+      "no": "Navnene på arbeiderne hos Phelps som bygde den første symaskinen, og hva som ble av den.",
+      "da": "Navnene på arbejderne hos Phelps, der byggede den første symaskine, og hvad der blev af den.",
+      "sv": "Namnen på arbetarna hos Phelps som byggde den första symaskinen och vad som hände med den.",
+      "en": "The names of the workers at Phelps’s who built the first sewing machine, and what became of it.",
+      "de": "Die Namen der Arbeiter bei Phelps, die die erste Nähmaschine bauten, und was aus ihr wurde."
+     },
+     "kilder": [
+      "cooper-invention"
+     ]
+    }
+   ]
+  }
+ ]
+}

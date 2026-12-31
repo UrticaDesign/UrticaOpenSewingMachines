@@ -1,5 +1,47 @@
 # Endringslogg
 
+## 0.47.0 – 2026-12-31
+
+- Fagord, merker, steder, hendelser, personer og årstall i tekstene er lenker til ordlisten, merkesiden, kartet, tidslinjen eller artikkelen om emnet. Lenkene lages når siden vises, så nye oppføringer blir med av seg selv.
+- Kartet og tidslinjen kan åpnes rett på et sted eller et år.
+- «Sytips og øvelser» har bilder.
+- Rettet på kartet: tidligere navn på Oslo og St. Petersburg vises igjen.
+- Papirbøkene har flere lenker til digitale utgaver.
+- Nye avsnitt om Midtøsten, Asia, Det osmanske riket, krig og krise og skolen.
+- Nye kilder fra Midtøsten, Sør-Asia og Sørøst-Asia, og fra litteraturlister.
+
+## 0.46.0 – 2026-12-31
+
+- Menylinje som følger med når du ruller, med Tilbake, Forside, Innhold, Søk og Meny. Tilbake går til stedet du kom fra.
+- Lange sider har en innholdsliste øverst.
+- Løpende tekst står i én spalte.
+- Søket finner artikler, sider, fagord og symaskiner på alle fem språkene og viser svaret på språket du har valgt. Det sier fra når ingenting passer.
+- Ny side om å legge verktøyet på hjemskjermen eller skrivebordet, med personvern.
+- Tips på Om-siden om å få siden lest høyt.
+- «Oppfinnerne og patentkrigen» står i tidsrekkefølge.
+- «Slik virker symaskinen» har nye bilder steg for steg.
+- Nye kilder om kunst med symaskiner, tilpassede symaskiner og visningsmodeller, og fra litteraturlister.
+
+## 0.45.0 – 2026-12-31
+
+- Redaktørens endringer fra 30. desember er ført inn i artikkelen om håndsøm, på historiesiden og på siden med sytips.
+- Den private utgaven kan vise en liten logo øverst på alle sider.
+
+## 0.44.0 – 2026-12-29
+
+- Fast lenke øverst på forsiden til «Historie om symaskiner», uansett hvilken forside du velger.
+- To nye artikler: «Pengene som lå klare», om innkreverne, og «Ti butikker på Broadway», om salg og reklame.
+- Sju nye sider om personer: Helen Blanchard, Elias Howe, Isaac Singer, Georg Pfaff, Jane Rae, Arthur MacManus og Philipp Mees.
+- Nye kilder til disse sidene.
+
+## 0.43.0 – 2026-12-29
+
+- Tre nye artikler: «Verdt å ta vare på», «Verdt å redde» og «Verdt å stjele».
+- Landet står nå første gang et sted nevnes i hver artikkel.
+- Setninger som bare sa at merke eller modell ikke er oppgitt, er tatt ut.
+- Navn på nålevende privatpersoner er tatt ut av artikler og kildeomtaler.
+- Nye kilder til artiklene.
+
 ## 0.42.0 – 2026-12-29
 
 - Ny side om Lina Pfaff, som ledet symaskinfabrikken Pfaff fra 1917 til 1926.

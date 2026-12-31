@@ -85,7 +85,7 @@ Bærbar friarmsmaskin i beige aluminium med et bord som kan felles ned.
 
 Pfaff 332 er friarmsutgaven av Pfaff 230. Den ble laget både med og uten automatisk mønstersøm. (413)
 
-En bevart symaskin er laget i Kaiserslautern omkring 1958. (428)
+En bevart symaskin er laget i Kaiserslautern i Tyskland omkring 1958. (428)
 
 
 ## Dette er spesielt

@@ -53,7 +53,7 @@ Friarmsmaskin i aluminium med bred zigzagsøm.
 
 ## Historien
 
-R6 kom i 1953. Paul O. Rutishauser ledet utviklingen, og symaskinen ble laget på fabrikken i Schweinfurt. (476)
+R6 kom i 1953. Paul O. Rutishauser ledet utviklingen, og symaskinen ble laget på fabrikken i Schweinfurt i Tyskland. (476)
 
 
 ## Dette er spesielt
