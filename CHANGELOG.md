@@ -1,11 +1,15 @@
 # Endringslogg
 
+## 0.47.1 – 2026-12-31
+
+- Kartet viser tidligere navn på Oslo og St. Petersburg riktig.
+- Eget ikon i nettleserfanen og på hjemskjermen: en hvit symaskin foran en U.
+
 ## 0.47.0 – 2026-12-31
 
 - Fagord, merker, steder, hendelser, personer og årstall i tekstene er lenker til ordlisten, merkesiden, kartet, tidslinjen eller artikkelen om emnet. Lenkene lages når siden vises, så nye oppføringer blir med av seg selv.
 - Kartet og tidslinjen kan åpnes rett på et sted eller et år.
 - «Sytips og øvelser» har bilder.
-- Rettet på kartet: tidligere navn på Oslo og St. Petersburg vises igjen.
 - Papirbøkene har flere lenker til digitale utgaver.
 - Nye avsnitt om Midtøsten, Asia, Det osmanske riket, krig og krise og skolen.
 - Nye kilder fra Midtøsten, Sør-Asia og Sørøst-Asia, og fra litteraturlister.
