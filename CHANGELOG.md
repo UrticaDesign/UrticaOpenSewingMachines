@@ -1,19 +1,21 @@
 # Endringslogg
 
+## 0.60.0 – 2026-12-31
+
+- Rettelser om Pfaff, Necchi, Husqvarna og Universal KNB etter kildene.
+- Flere oppsummeringer og vurderinger av kilder.
+
 ## 0.59.0 – 2026-12-31
 
 - Nye artikler om Godeco, Usha, Nefertiti, Pinnock, Tikkakoski og Singers fabrikker etter 1945.
-- Flere oppsummeringer og vurderinger av kilder.
 
 ## 0.58.0 – 2026-12-31
 
 - Nye artikler om Sigma og Rápida, Borletti og Vigorelli, Helvetia, Mora og fabrikkene i Danmark, Frankrike og Belgia.
-- Flere oppsummeringer og vurderinger av kilder.
 
 ## 0.57.0 – 2026-12-31
 
 - Nye artikler om White, Wanzer, Raymond og symaskinfabrikkene i Midtvesten.
-- Flere oppsummeringer og vurderinger av kilder.
 
 ## 0.56.1 – 2026-12-31
 

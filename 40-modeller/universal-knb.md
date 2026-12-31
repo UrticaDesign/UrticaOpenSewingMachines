@@ -14,7 +14,7 @@ spolesystem: ""
 naalesystem: ""
 belegg:
   aar: "kildebelagt_utkast"
-  sted: "kildebelagt_utkast"
+  sted: "trenger_kilde"
   sting: "kildebelagt_utkast"
   spole: "kildebelagt_utkast"
   naalretning: "kildebelagt_utkast"
@@ -49,7 +49,7 @@ Japansk zigzagmaskin med automatisk knapphull, solgt under mange navn.
 
 ## Historien
 
-Universal er bare navnet som står på symaskinen. Like symaskiner ble solgt under mange andre navn. (181)
+Universal er navnet som står på symaskinen. Manualen oppgir verken land eller produsent. (181)
 
 
 ## Dette er spesielt
@@ -60,7 +60,7 @@ En egen bryter styrer knapphull og stopping. Du kan sy knapphullet i den lengden
 ## Opplysninger
 
 - **Produsert:** Årstallet er ikke bekreftet (181)
-- **Laget i:** Fabrikken er ikke bekreftet. Symaskinen er laget i Japan. (181)
+- **Laget i:** Fabrikken og landet er ikke bekreftet. (mangler kilde)
 - **Sting:** Rettsøm og zigzagsøm (181)
 - **Spole:** Løst spolehus med rund spole (181)
 - **Slik vender nålen:** Flat side mot høyre (181)
