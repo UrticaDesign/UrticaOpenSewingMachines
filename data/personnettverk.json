@@ -647,6 +647,72 @@
     {
       "id": "gasser-wien",
       "navn": "Gasser"
+    },
+    {
+      "id": "richard-wanzer",
+      "navn": "Richard Wanzer",
+      "liv": {
+        "fodt": 1818,
+        "dod": 1900,
+        "kilder": [
+          "dcb-wanzer"
+        ]
+      }
+    },
+    {
+      "id": "john-tarbox",
+      "navn": "John Tarbox"
+    },
+    {
+      "id": "charles-raymond",
+      "navn": "Charles Raymond",
+      "liv": {
+        "fodt": 1826,
+        "dod": 1904,
+        "kilder": [
+          "dcb-raymond"
+        ]
+      }
+    },
+    {
+      "id": "william-nettleton",
+      "navn": "William Nettleton"
+    },
+    {
+      "id": "auguste-hurtu",
+      "navn": "Auguste Hurtu"
+    },
+    {
+      "id": "victor-hautin",
+      "navn": "Victor Hautin"
+    },
+    {
+      "id": "hj-demant",
+      "navn": "H. J. Demant"
+    },
+    {
+      "id": "hans-demant",
+      "navn": "Hans Demant"
+    },
+    {
+      "id": "bishan-das-basil",
+      "navn": "Bishan Das Basil"
+    },
+    {
+      "id": "lala-shri-ram",
+      "navn": "Lala Shri Ram"
+    },
+    {
+      "id": "atilio-godino",
+      "navn": "Atilio Godino"
+    },
+    {
+      "id": "alfredo-demarchi",
+      "navn": "Alfredo Demarchi"
+    },
+    {
+      "id": "antonio-converso",
+      "navn": "Antonio Converso"
     }
   ],
   "deler": [
@@ -1512,6 +1578,279 @@
             "cooper-invention"
           ],
           "form": "senest"
+        }
+      ]
+    },
+    {
+      "id": "canada",
+      "tittel": {
+        "no": "Wanzer og Raymond i Canada",
+        "da": "Wanzer og Raymond i Canada",
+        "sv": "Wanzer och Raymond i Kanada",
+        "en": "Wanzer and Raymond in Canada",
+        "de": "Wanzer und Raymond in Kanada"
+      },
+      "hoyde": 270,
+      "plass": {
+        "richard-wanzer": [
+          22,
+          20
+        ],
+        "john-tarbox": [
+          78,
+          20
+        ],
+        "charles-raymond": [
+          22,
+          66
+        ],
+        "william-nettleton": [
+          78,
+          66
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "wanzer-tarbox",
+          "par": [
+            [
+              "richard-wanzer",
+              "john-tarbox"
+            ]
+          ],
+          "aar": 1860,
+          "til": 1875,
+          "ar": "1860–1875",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Tarbox var kompanjongen til Wanzer og ledet fabrikken i Hamilton i Canada da arbeiderne ble stengt ute i 1872.",
+            "da": "Tarbox var Wanzers kompagnon og ledede fabrikken i Hamilton i Canada, da arbejderne blev lukket ude i 1872.",
+            "sv": "Tarbox var Wanzers kompanjon och ledde fabriken i Hamilton i Kanada när arbetarna stängdes ute 1872.",
+            "en": "Tarbox was Wanzer's partner and ran the factory in Hamilton, Canada, when the workers were locked out in 1872.",
+            "de": "Tarbox war Wanzers Partner und leitete die Fabrik in Hamilton in Kanada, als die Arbeiter 1872 ausgesperrt wurden."
+          },
+          "kilder": [
+            "dcb-wanzer"
+          ]
+        },
+        {
+          "id": "raymond-nettleton",
+          "par": [
+            [
+              "charles-raymond",
+              "william-nettleton"
+            ]
+          ],
+          "aar": 1858,
+          "til": 1858,
+          "ar": "1858",
+          "type": "arbeid",
+          "tekst": {
+            "no": "De bygde en symaskin med kjedesting sammen i USA, før Raymond dro til Canada.",
+            "da": "De byggede en symaskine med kædesting sammen i USA, før Raymond tog til Canada.",
+            "sv": "De byggde en symaskin med kedjestygn tillsammans i USA, innan Raymond for till Kanada.",
+            "en": "They built a chain-stitch sewing machine together in the USA, before Raymond went to Canada.",
+            "de": "Sie bauten zusammen in den USA eine Nähmaschine mit Kettenstich, bevor Raymond nach Kanada ging."
+          },
+          "kilder": [
+            "dcb-raymond"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kolkata",
+      "tittel": {
+        "no": "Usha i Kolkata",
+        "da": "Usha i Kolkata",
+        "sv": "Usha i Kolkata",
+        "en": "Usha in Kolkata",
+        "de": "Usha in Kolkata"
+      },
+      "hoyde": 190,
+      "plass": {
+        "bishan-das-basil": [
+          25,
+          35
+        ],
+        "lala-shri-ram": [
+          75,
+          35
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "basil-shriram",
+          "par": [
+            [
+              "bishan-das-basil",
+              "lala-shri-ram"
+            ]
+          ],
+          "aar": 1938,
+          "til": 1943,
+          "ar": "1938–1943",
+          "type": "penger",
+          "tekst": {
+            "no": "Basil hadde lånt mye for å produsere symaskinen Usha og kom ikke videre. I 1938 kom Shri Ram inn blant de nye eierne. Basil sluttet i 1943.",
+            "da": "Basil havde lånt meget for at producere symaskinen Usha og kom ikke videre. I 1938 kom Shri Ram ind blandt de nye ejere. Basil holdt op i 1943.",
+            "sv": "Basil hade lånat mycket för att tillverka symaskinen Usha och kom inte vidare. År 1938 kom Shri Ram in bland de nya ägarna. Basil slutade 1943.",
+            "en": "Basil had borrowed heavily to produce the Usha sewing machine and could get no further. In 1938 Shri Ram came in among the new owners. Basil left in 1943.",
+            "de": "Basil hatte viel geliehen, um die Nähmaschine Usha herzustellen, und kam nicht weiter. 1938 kam Shri Ram unter den neuen Eigentümern dazu. Basil hörte 1943 auf."
+          },
+          "kilder": [
+            "theprint-usha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sanfrancisco",
+      "tittel": {
+        "no": "Godeco i San Francisco i Argentina",
+        "da": "Godeco i San Francisco i Argentina",
+        "sv": "Godeco i San Francisco i Argentina",
+        "en": "Godeco in San Francisco, Argentina",
+        "de": "Godeco in San Francisco in Argentinien"
+      },
+      "hoyde": 300,
+      "plass": {
+        "atilio-godino": [
+          25,
+          22
+        ],
+        "alfredo-demarchi": [
+          75,
+          22
+        ],
+        "antonio-converso": [
+          50,
+          72
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "godeco-tre",
+          "par": [
+            [
+              "atilio-godino",
+              "alfredo-demarchi"
+            ],
+            [
+              "alfredo-demarchi",
+              "antonio-converso"
+            ],
+            [
+              "atilio-godino",
+              "antonio-converso"
+            ]
+          ],
+          "aar": 1944,
+          "til": 1944,
+          "ar": "1944",
+          "type": "arbeid",
+          "tekst": {
+            "no": "De tre startet symaskinfabrikken sammen i 1944. Navnet Godeco er satt sammen av begynnelsen på etternavnene deres.",
+            "da": "De tre startede symaskinefabrikken sammen i 1944. Navnet Godeco er sat sammen af begyndelsen på deres efternavne.",
+            "sv": "De tre startade symaskinsfabriken tillsammans 1944. Namnet Godeco är sammansatt av början på deras efternamn.",
+            "en": "The three started the sewing machine factory together in 1944. The name Godeco is made up of the beginnings of their surnames.",
+            "de": "Die drei gründeten die Nähmaschinenfabrik 1944 gemeinsam. Der Name Godeco setzt sich aus den Anfängen ihrer Nachnamen zusammen."
+          },
+          "kilder": [
+            "sanjusto-godeco-2020"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hurtu",
+      "tittel": {
+        "no": "Hurtu i Paris",
+        "da": "Hurtu i Paris",
+        "sv": "Hurtu i Paris",
+        "en": "Hurtu in Paris",
+        "de": "Hurtu in Paris"
+      },
+      "hoyde": 190,
+      "plass": {
+        "auguste-hurtu": [
+          25,
+          35
+        ],
+        "victor-hautin": [
+          75,
+          35
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "hurtu-hautin",
+          "par": [
+            [
+              "auguste-hurtu",
+              "victor-hautin"
+            ]
+          ],
+          "aar": 1867,
+          "til": 1867,
+          "ar": "1867",
+          "type": "arbeid",
+          "tekst": {
+            "no": "De hadde vært lærlinger sammen og stelt lokomotiver. I 1867 drev de symaskinfabrikken Hurtu et Hautin.",
+            "da": "De havde været lærlinge sammen og passet lokomotiver. I 1867 drev de symaskinefabrikken Hurtu et Hautin.",
+            "sv": "De hade varit lärlingar ihop och skött lokomotiv. År 1867 drev de symaskinsfabriken Hurtu et Hautin.",
+            "en": "They had been apprentices together, tending locomotives. In 1867 they ran the sewing machine factory Hurtu et Hautin.",
+            "de": "Sie waren zusammen Lehrlinge gewesen und hatten Lokomotiven gewartet. 1867 betrieben sie die Nähmaschinenfabrik Hurtu et Hautin."
+          },
+          "kilder": [
+            "ismacs-hurtu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "odense",
+      "tittel": {
+        "no": "Demant i Odense",
+        "da": "Demant i Odense",
+        "sv": "Demant i Odense",
+        "en": "Demant in Odense",
+        "de": "Demant in Odense"
+      },
+      "hoyde": 190,
+      "plass": {
+        "hj-demant": [
+          25,
+          35
+        ],
+        "hans-demant": [
+          75,
+          35
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "demant-demant",
+          "par": [
+            [
+              "hj-demant",
+              "hans-demant"
+            ]
+          ],
+          "aar": 1897,
+          "til": 1897,
+          "ar": "1897",
+          "type": "familie",
+          "tekst": {
+            "no": "Hans Demant var nevøen og overtok firmaet da H. J. Demant døde i 1897.",
+            "da": "Hans Demant var nevøen og overtog firmaet, da H. J. Demant døde i 1897.",
+            "sv": "Hans Demant var brorson eller systerson och tog över företaget när H. J. Demant dog 1897.",
+            "en": "Hans Demant was the nephew and took over the firm when H. J. Demant died in 1897.",
+            "de": "Hans Demant war der Neffe und übernahm die Firma, als H. J. Demant 1897 starb."
+          },
+          "kilder": [
+            "odenseleksikon-demant"
+          ]
         }
       ]
     },
