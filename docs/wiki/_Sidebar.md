@@ -1,4 +1,8 @@
-**[Til generatoren / To the generator](https://urticadesign.github.io/UrticaOpenSewingMachines/)**
+**[Åpne verktøyet / Open the tool](https://urticadesign.github.io/UrticaOpenSewingMachines/)**
+
+**[Last ned / Download](https://urticadesign.github.io/UrticaOpenSewingMachines/app.html#lastned)**
+
+**[Hjemskjerm / Home Screen](https://urticadesign.github.io/UrticaOpenSewingMachines/app.html#hjem)**
 
 **Norsk**
 

@@ -2,7 +2,7 @@
 
 [Norsk](Kilder-og-godkjenning) · **English** · [Dansk](Kilder-og-godkendelse) · [Svenska](Källor-och-godkännande) · [Deutsch](Quellen-und-Freigabe)
 
-Every fact about a machine points to its sources. AI has registered the sources, and a human approves or rejects them. AI never approves a source.
+Every fact about a sewing machine points to its sources. AI has registered the sources, and a human approves or rejects them. AI never approves a source.
 
 - **Approved:** a human has read and checked the source.
 - **Not checked:** the source is waiting to be checked. The information may be wrong.
