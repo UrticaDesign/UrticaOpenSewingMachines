@@ -476,7 +476,8 @@ class Offentlig(unittest.TestCase):
     def test_omtale_krever_godkjente_kilder(self):
         def elna(*ider):
             return next(m for m in usm.bare_godkjent(self.godkjent(*ider))["maskiner"] if m["id"] == "elna-1-grasshopper")["omtale"]
-        self.assertEqual(len(elna("needlebar-elna")["historie"]), 3)
+        self.assertEqual(len(elna("needlebar-elna", "fulls-casas-2024")["historie"]), 3)
+        self.assertEqual(len(elna("needlebar-elna")["historie"]), 2)
         self.assertEqual(elna("ismacs-elna-1"), {"historie": [], "spesielt": []})
         d = copy.deepcopy(usm.last())
         next(m for m in d["maskiner"] if m["omtale"]["historie"])["omtale"]["historie"][0]["kilder"] = ["ssi-15"]

@@ -7,7 +7,7 @@
     "411G",
     "431G"
   ],
-  "aar_fra": 1959,
+  "aar_fra": 1964,
   "aar_til": 1965,
   "datering_type": "produksjonsaar",
   "dato_presisjon": "intervall",
@@ -57,14 +57,15 @@
   "belegg": {
     "aar": {
       "tekst": {
-        "no": "Singer 431G fra 1959, Singer 411G 1964–1965",
-        "da": "Singer 431G fra 1959, Singer 411G 1964–1965",
-        "sv": "Singer 431G från 1959, Singer 411G 1964–1965",
-        "en": "Singer 431G from 1959, Singer 411G 1964–1965",
-        "de": "Singer 431G ab 1959, Singer 411G 1964–1965"
+        "no": "1964–1965",
+        "da": "1964–1965",
+        "sv": "1964–1965",
+        "en": "1964–1965",
+        "de": "1964–1965"
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
+        "ssi-411-431",
         "ismacs-singer-400"
       ]
     },
@@ -78,7 +79,7 @@
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
-        "ismacs-singer-400"
+        "ssi-411-431"
       ]
     },
     "sting": {
@@ -204,8 +205,7 @@
           "de": "Sie wurden in Singers Werk in Karlsruhe in Deutschland gebaut und beruhen auf derselben Idee wie die 401."
         },
         "kilder": [
-          "ssi-411-431",
-          "ismacs-singer-400"
+          "ssi-411-431"
         ]
       }
     ],

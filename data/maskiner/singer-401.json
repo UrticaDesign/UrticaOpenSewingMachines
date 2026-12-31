@@ -97,11 +97,11 @@
     },
     "drivverk": {
       "tekst": {
-        "no": "Elektrisk motor. Plasseringen er ikke bekreftet.",
-        "da": "Elektrisk motor. Placeringen er ikke bekræftet.",
-        "sv": "Elektrisk motor. Placeringen är inte bekräftad.",
-        "en": "Electric motor. Its position is not confirmed.",
-        "de": "Elektromotor. Seine Lage ist nicht bestätigt."
+        "no": "Elektrisk motor eller tråkke. Motorens plassering er ikke bekreftet.",
+        "da": "Elektrisk motor eller fodtræk. Motorens placering er ikke bekræftet.",
+        "sv": "Elektrisk motor eller tramp. Motorns placering är inte bekräftad.",
+        "en": "Electric motor or treadle. The position of the motor is not confirmed.",
+        "de": "Elektromotor oder Tretantrieb. Die Lage des Motors ist nicht bestätigt."
       },
       "nivaa": "kildebelagt_utkast",
       "kilder": [
@@ -207,6 +207,18 @@
         },
         "kilder": [
           "ismacs-singer-400"
+        ]
+      },
+      {
+        "tekst": {
+          "no": "Tannhjulene skal ha eget fett for symaskiner, ikke olje.",
+          "da": "Tandhjulene skal have særligt fedt til symaskiner, ikke olie.",
+          "sv": "Kugghjulen ska ha särskilt fett för symaskiner, inte olja.",
+          "en": "The gears need special sewing machine grease, not oil.",
+          "de": "Die Zahnräder brauchen spezielles Nähmaschinenfett, kein Öl."
+        },
+        "kilder": [
+          "singer-401-manual"
         ]
       }
     ]

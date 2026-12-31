@@ -1,5 +1,21 @@
 # Endringslogg
 
+## 0.56.1 – 2026-12-31
+
+- Rettet: Electrina ble startet i Monaco, og Singer 411G og 431G ble laget i 1964 og 1965.
+- Flere oppsummeringer og vurderinger av kilder.
+
+## 0.56.0 – 2026-12-31
+
+- Nye artikler om symaskinfabrikker i Øst-Europa.
+- Flere oppsummeringer og vurderinger av kilder.
+
+## 0.55.0 – 2026-12-31
+
+- Nye artikler om Jones, Rast & Gasser og Jax, Łucznik og Oliva.
+- Singer 401 fantes også med tråkke, og eieren av Necchi er oppdatert.
+- Flere oppsummeringer og vurderinger av kilder.
+
 ## 0.54.0 – 2026-12-31
 
 - Nye artikler om Janome, Brother, Riccar, og Juki, Toyota og Pine.
