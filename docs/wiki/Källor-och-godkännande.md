@@ -2,7 +2,7 @@
 
 [Norsk](Kilder-og-godkjenning) · [English](Sources-and-approval) · [Dansk](Kilder-og-godkendelse) · **Svenska** · [Deutsch](Quellen-und-Freigabe)
 
-Varje uppgift om en maskin pekar på sina källor. AI har registrerat källorna, och en människa godkänner eller avvisar dem. AI godkänner aldrig en källa.
+Varje uppgift om en symaskin pekar på sina källor. AI har registrerat källorna, och en människa godkänner eller avvisar dem. AI godkänner aldrig en källa.
 
 - **Godkänd:** en människa har läst och kontrollerat källan.
 - **Ej kontrollerad:** källan väntar på kontroll. Uppgiften kan vara fel.

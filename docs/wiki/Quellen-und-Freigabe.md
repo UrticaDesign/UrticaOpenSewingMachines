@@ -2,7 +2,7 @@
 
 [Norsk](Kilder-og-godkjenning) · [English](Sources-and-approval) · [Dansk](Kilder-og-godkendelse) · [Svenska](Källor-och-godkännande) · **Deutsch**
 
-Jede Angabe zu einer Maschine verweist auf ihre Quellen. KI hat die Quellen erfasst, und ein Mensch gibt sie frei oder lehnt sie ab. KI gibt niemals eine Quelle frei.
+Jede Angabe zu einer Nähmaschine verweist auf ihre Quellen. KI hat die Quellen erfasst, und ein Mensch gibt sie frei oder lehnt sie ab. KI gibt niemals eine Quelle frei.
 
 - **Freigegeben:** Ein Mensch hat die Quelle gelesen und geprüft.
 - **Nicht geprüft:** Die Quelle wartet auf die Prüfung. Die Angabe kann falsch sein.

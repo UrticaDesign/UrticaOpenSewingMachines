@@ -2,7 +2,7 @@
 
 [Norsk](Kilder-og-godkjenning) · [English](Sources-and-approval) · **Dansk** · [Svenska](Källor-och-godkännande) · [Deutsch](Quellen-und-Freigabe)
 
-Hver oplysning om en maskine peger på sine kilder. AI har registreret kilderne, og et menneske godkender eller afviser dem. AI godkender aldrig en kilde.
+Hver oplysning om en symaskine peger på sine kilder. AI har registreret kilderne, og et menneske godkender eller afviser dem. AI godkender aldrig en kilde.
 
 - **Godkendt:** et menneske har læst og kontrolleret kilden.
 - **Ikke tjekket:** kilden venter på kontrol. Oplysningen kan være forkert.
