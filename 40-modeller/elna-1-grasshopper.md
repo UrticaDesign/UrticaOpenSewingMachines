@@ -93,6 +93,17 @@ sources:
     sosial_kilde: true
     rettigheter: "vernet"
     hva_kilden_skrev: "Eieren av en symaskin fra 1950 skriver at den bruker nålesystem 15x1 og vanlig Elna-spole."
+  - nr: 3513
+    id: "fulls-casas-2024"
+    tittel: "L’inventor desconegut"
+    url: "https://www.fullsdenginyeria.cat/linventor-desconegut"
+    ressurstype: "nettside"
+    status: "approved"
+    lenkestatus: "virker"
+    kontrollert_dato: "2026-12-29"
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Livet til Ramon Casas Robert, født i Barcelona i 1905 og død i Genève i 1993. Artikkelen forteller om patentet fra 1935, eksilet i 1936, selskapene Electrina og Elna, Mefinas kjøp i 1940 og patentene bak Supermatic. Bilder og skisser kommer fra familien."
 ---
 
 # Elna 1 «Grasshopper»
@@ -111,7 +122,7 @@ Liten grønn symaskin med friarm og en metallkoffert som blir sybord.
 
 Ideen kom i 1933. Den spanske ingeniøren Ramón Casas Robert la merke til at mange spesialmaskiner i industrien hadde en smal, rund arm. Han ville lage noe lignende til hjemmet, og skal ha hatt en prototype klar i 1934. (402)
 
-Den spanske borgerkrigen førte ham til Sveits. Der startet han og noen forretningsmenn firmaet Electrina, som symaskinen har navnet sitt fra. Firmaet Tavaro i Genève overtok rettighetene og produserte symaskinen. Tavaro laget fra før presise tidsmekanismer for våpenindustrien. (402)
+Den spanske borgerkrigen førte ham til Sveits. Sammen med noen forretningsmenn startet han firmaet Electrina i Monaco, som symaskinen har navnet sitt fra. Firmaet Tavaro i Genève overtok rettighetene og produserte symaskinen. Tavaro laget fra før presise tidsmekanismer for våpenindustrien. (402, 3513)
 
 De første symaskinene ble solgt i Sveits i 1940. På grunn av andre verdenskrig startet ikke eksporten før i 1948. Produksjonen tok slutt i 1952, da Elna Supermatic kom. (402)
 
@@ -130,7 +141,7 @@ Du starter den med kneet. Jo mer du trykker på spaken, desto fortere går den. 
 ## Opplysninger
 
 - **Produsert:** 1940–1952 (401, 402)
-- **Laget i:** Tavaro S.A., Genève, Sveits (402, 416)
+- **Laget i:** Tavaro S.A., Genève, Sveits (402, 416, 3513)
 - **Sting:** Rettsøm (402)
 - **Drivverk:** Innebygd motor (101, 402, 416)
 - **Betjening:** Knespak (113, 401)

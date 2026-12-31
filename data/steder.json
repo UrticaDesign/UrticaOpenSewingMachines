@@ -14631,6 +14631,58 @@
       "kilder": [
         "wikipedia-riccar"
       ]
+    },
+    {
+      "id": "innsbruck",
+      "type": "by",
+      "navn": {
+        "no": "Innsbruck",
+        "da": "Innsbruck",
+        "sv": "Innsbruck",
+        "en": "Innsbruck",
+        "de": "Innsbruck"
+      },
+      "land": {
+        "no": "Østerrike",
+        "da": "Østrig",
+        "sv": "Österrike",
+        "en": "Austria",
+        "de": "Österreich"
+      },
+      "lat": 47.27,
+      "lon": 11.39,
+      "ord": [
+        "Innsbruck"
+      ],
+      "kilder": [
+        "nmv-jax-geschichte"
+      ]
+    },
+    {
+      "id": "roma",
+      "type": "by",
+      "navn": {
+        "no": "Roma",
+        "da": "Rom",
+        "sv": "Rom",
+        "en": "Rome",
+        "de": "Rom"
+      },
+      "land": {
+        "no": "Italia",
+        "da": "Italien",
+        "sv": "Italien",
+        "en": "Italy",
+        "de": "Italien"
+      },
+      "lat": 41.89,
+      "lon": 12.48,
+      "ord": [
+        "Roma"
+      ],
+      "kilder": [
+        "wikipedia-necchi"
+      ]
     }
   ]
 }

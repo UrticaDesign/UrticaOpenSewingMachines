@@ -79,13 +79,15 @@ Singer 401A ble laget på fabrikken i Anderson i USA fra 1957 til 1961. Navnet S
 
 Den har mønstre innebygd, og tar løse skiver i tillegg. (469)
 
+Tannhjulene skal ha eget fett for symaskiner, ikke olje. (156)
+
 
 ## Opplysninger
 
 - **Produsert:** 1957–1961 (470)
 - **Laget i:** Anderson, South Carolina, USA (470)
 - **Sting:** Rettsøm, zigzagsøm og pyntesting (156, 469)
-- **Drivverk:** Elektrisk motor. Plasseringen er ikke bekreftet. (156)
+- **Drivverk:** Elektrisk motor eller tråkke. Motorens plassering er ikke bekreftet. (156)
 - **Griper:** Roterende griper (469)
 - **Spole:** Rund spole i en kapsel som kan tas ut (156)
 - **Nål:** 15x1 (130/705 H) (156, 469)

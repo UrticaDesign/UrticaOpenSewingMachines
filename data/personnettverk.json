@@ -610,6 +610,43 @@
           "shashi-brother"
         ]
       }
+    },
+    {
+      "id": "william-jones",
+      "navn": "William Jones",
+      "liv": {
+        "fodt": 1835,
+        "dod": 1911,
+        "kilder": [
+          "wikipedia-jones"
+        ]
+      }
+    },
+    {
+      "id": "thomas-chadwick",
+      "navn": "Thomas Chadwick",
+      "liv": {
+        "fodt": 1830,
+        "dod": 1886,
+        "kilder": [
+          "wikipedia-jones"
+        ]
+      }
+    },
+    {
+      "id": "august-rast",
+      "navn": "August Rast",
+      "liv": {
+        "fodt": 1846,
+        "dod": 1922,
+        "kilder": [
+          "oebl-rast-august"
+        ]
+      }
+    },
+    {
+      "id": "gasser-wien",
+      "navn": "Gasser"
     }
   ],
   "deler": [
@@ -2609,6 +2646,98 @@
           },
           "kilder": [
             "bell-pioneering-days-1941"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guidebridge",
+      "tittel": {
+        "no": "Jones i Guide Bridge",
+        "da": "Jones i Guide Bridge",
+        "sv": "Jones i Guide Bridge",
+        "en": "Jones in Guide Bridge",
+        "de": "Jones in Guide Bridge"
+      },
+      "hoyde": 270,
+      "plass": {
+        "william-jones": [
+          25,
+          36
+        ],
+        "thomas-chadwick": [
+          75,
+          36
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "jones-chadwick",
+          "par": [
+            [
+              "william-jones",
+              "thomas-chadwick"
+            ]
+          ],
+          "aar": 1860,
+          "til": 1863,
+          "ar": "1860–1863",
+          "type": "arbeid",
+          "tekst": {
+            "no": "De bodde på leie i samme hus og begynte å bygge symaskiner sammen. Etter tre år gikk Chadwick til en konkurrent.",
+            "da": "De boede til leje i samme hus og begyndte at bygge symaskiner sammen. Efter tre år gik Chadwick til en konkurrent.",
+            "sv": "De hyrde rum i samma hus och började bygga symaskiner tillsammans. Efter tre år gick Chadwick till en konkurrent.",
+            "en": "They were lodgers in the same house and began building sewing machines together. After three years Chadwick went to a competitor.",
+            "de": "Sie wohnten zur Miete im selben Haus und begannen, zusammen Nähmaschinen zu bauen. Nach drei Jahren ging Chadwick zu einem Konkurrenten."
+          },
+          "kilder": [
+            "wikipedia-jones"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wien",
+      "tittel": {
+        "no": "Rast & Gasser i Wien",
+        "da": "Rast & Gasser i Wien",
+        "sv": "Rast & Gasser i Wien",
+        "en": "Rast & Gasser in Vienna",
+        "de": "Rast & Gasser in Wien"
+      },
+      "hoyde": 270,
+      "plass": {
+        "august-rast": [
+          25,
+          36
+        ],
+        "gasser-wien": [
+          75,
+          36
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "rast-gasser",
+          "par": [
+            [
+              "august-rast",
+              "gasser-wien"
+            ]
+          ],
+          "aar": 1877,
+          "til": 1877,
+          "ar": "1877",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Låsesmeden Rast og Gasser, fra en familie av våpensmeder, ble kompanjonger.",
+            "da": "Låsesmeden Rast og Gasser, fra en familie af våbensmede, blev kompagnoner.",
+            "sv": "Låssmeden Rast och Gasser, från en familj av vapensmeder, blev kompanjoner.",
+            "en": "The locksmith Rast and Gasser, from a family of gunsmiths, became partners.",
+            "de": "Der Schlosser Rast und Gasser, aus einer Familie von Waffenschmieden, wurden Partner."
+          },
+          "kilder": [
+            "oebl-rast-august"
           ]
         }
       ]
