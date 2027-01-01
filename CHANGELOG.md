@@ -1,5 +1,24 @@
 # Endringslogg
 
+## 0.64.0 – 2027-01-01
+
+- Ny artikkel om Minerva og Lada. Artikkelen om den siste fabrikken er dermed på plass.
+
+## 0.63.0 – 2027-01-01
+
+- Lenken til kilden står øverst når du skal godkjenne, og den neste kilden åpner seg av seg selv.
+
+## 0.62.0 – 2027-01-01
+
+- Det står nå hvor gammelt tallet om salg på avbetaling fra Huskvarna er.
+- Rettelser om lønnen til syersker i Oslo og om Japan etter andre verdenskrig, og om mønsterskiven i Riccar 104B.
+- Flere oppsummeringer og vurderinger av kilder.
+
+## 0.61.0 – 2027-01-01
+
+- Rettelser om Necchis produksjon, Singers aksjer og svensk hjemmesøm etter kildene.
+- Flere oppsummeringer og vurderinger av kilder.
+
 ## 0.60.0 – 2026-12-31
 
 - Rettelser om Pfaff, Necchi, Husqvarna og Universal KNB etter kildene.

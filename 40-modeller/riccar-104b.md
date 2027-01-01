@@ -32,7 +32,7 @@ sources:
     kontrollert_dato: "2026-12-28"
     sosial_kilde: false
     rettigheter: "ukjent"
-    hva_kilden_skrev: "Samme symaskin ble solgt som Belvedere Adler 304B og Riccar 330. Nål 15x1 med flat side mot høyre. Mønstre lages med løse skiver."
+    hva_kilden_skrev: "Samme symaskin ble solgt som Belvedere Adler 304B og Riccar 330. Nål 15x1 med flat side mot høyre. Ti mønstre lages med én skive som snus."
   - nr: 548
     id: "shashi-riccar"
     tittel: "Riccar, tidslinje over firmaet"
@@ -48,7 +48,7 @@ sources:
 
 # Riccar 104B og 330
 
-Zigzagmaskin med mønsterskiver, solgt under flere navn.
+Zigzagsymaskin med mønsterskive, solgt under flere navn.
 
 ## Stoppregel for strøm
 
@@ -65,7 +65,7 @@ Den samme symaskinen ble solgt som Riccar 330 «Grand Duchess» og som Belvedere
 
 ## Dette er spesielt
 
-Mønsterskivene er flate og ligger under en luke. En egen knapp syr begge sidene av knapphullet. (175)
+Mønsterskiven ligger i armen. Den har en sølvside og en gullside, og til sammen gir de ti mønstre. En egen knapp syr begge sidene av knapphullet. (175)
 
 
 ## Opplysninger

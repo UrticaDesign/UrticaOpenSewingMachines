@@ -292,3 +292,7 @@ a.ilenke{color:inherit;text-decoration:underline dotted;text-decoration-color:#1
 .trafikk { margin: 8px 0; } .trafikk p { margin: 0 0 4px; } .trafikk details { border: 0; padding: 0; margin: 0; }
 .lys { display: inline-block; width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid var(--ink); margin-right: 8px; vertical-align: -2px; background: #fff; } .lys-gronn { background: #2e9e4f; } .lys-gul { background: #f5c518; } .lys-rod { background: #d3281f; } .lys-ingen { border-style: dashed; border-color: var(--svak); }
 .avrad { align-items: center; margin: 10px 0; } .avrad .nivaa { flex: 1 1 16em; }
+/* Kilder som skal vurderes: lenken først, søylene under knappene når posten er åpen. */
+.kildelenke { margin: 8px 0 14px; font-size: 1.15em; font-weight: 650; } details.tilvurdering[open] > summary .lesesoyle { display: none; }
+.gfpakke.lukket > summary { font-weight: 600; } .gfpakke.lukket[open] > summary { margin-bottom: 8px; font-weight: 400; }
+@media (max-width: 700px) { .faner { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 6px; } .faner a { flex: none; } }
