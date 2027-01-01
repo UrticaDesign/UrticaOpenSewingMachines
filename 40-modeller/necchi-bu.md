@@ -81,17 +81,6 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Produsentens egen historie. Vittorio Necchi startet firmaet i 1919. BU kom i 1932 som den første husholdningssymaskinen med zigzagsøm, og kunne sy pynt, stoppe, sy i knapper og lage knapphull uten ekstrautstyr."
-  - nr: 513
-    id: "fiddlebase-necchi"
-    tittel: "Necchi"
-    url: "https://fiddlebase.com/italian-machines/necchi"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "BD kom i 1924 og BU i 1932. I 1946 laget fabrikken tusen symaskiner om dagen."
   - nr: 5576
     id: "masinskikutak-necchi-bu"
     tittel: "Necchi BU Nova, Necchi BU Mira, Necchi BF"
@@ -130,7 +119,7 @@ Tidlig husholdningssymaskin med zigzagsøm og reimdrevet motor.
 
 ## Historien
 
-BU kom i 1932, og bokstavene står for en symaskin med zigzagsøm. Senere fulgte Necchi BU Nova og Necchi BU Mira. De har navneskilt, mens de tidlige symaskinene mangler det. (507)
+Necchi BU kom i 1932, ifølge firmaet, og bokstavene står for en symaskin med zigzagsøm. Senere fulgte Necchi BU Nova og Necchi BU Mira. De har navneskilt, mens de tidlige symaskinene mangler det. (507, 510)
 
 Bokstavene BU skal stå for «Bobina Universale», ifølge en samler. «Bobina» er italiensk for spole. En annen forklaring er «bobina unica», én spole. (5576, 5577)
 
@@ -148,7 +137,7 @@ Necchi BU Mira kan sy pyntesting automatisk med et løst mønsterhjul, kalt Wond
 
 ## Opplysninger
 
-- **Produsert:** Fra 1932. Fortsatt i salg i 1951. (121, 427, 507, 510, 513)
+- **Produsert:** Fra 1932. Fortsatt i salg i 1951. (121, 427, 507, 510)
 - **Laget i:** Vittorio Necchi S.p.A., Pavia, Italia (206, 510)
 - **Sting:** Rettsøm og zigzagsøm (121, 427, 510, 5576, 5577)
 - **Drivverk:** Motor med reim, eller tråkke (121)

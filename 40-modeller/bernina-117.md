@@ -103,17 +103,15 @@ Bernina ville at den som sydde, skulle forstå griperen, for den roterer to rund
 
 ### Sømmen som følger med
 
-Rettsømmen på Bernina 105 ryker lett i jersey. Bernina 117 lar nålen svinge fra side til side, og da gir sømmen etter når stoffet strekkes. Den kom fra fabrikken i Steckborn i 1938 og var den første zigzagsymaskinen som ble produsert i Sveits. Den tyske Wikipedia-artikkelen oppgir både 1938 og 1943. (538, 5514, 1400)
+Rettsømmen på Bernina 105 ryker lett i jersey. Bernina 117 lar nålen svinge fra side til side, og da gir sømmen etter når stoffet strekkes. Den kom fra fabrikken i Steckborn i Sveits i 1938 og var Berninas første zigzagsymaskin. Den tyske Wikipedia-artikkelen oppgir både 1938 og 1943. (538, 1400, 405)
 
-De eldste bærer navnet Bernina 117K. De syr rettsøm og zigzag opptil 4 mm. Senere kom Bernina 117L, som også kan sy pyntesting. (5512, 405)
+De eldste bærer navnet Bernina 117K. De syr rettsøm og zigzag opptil 4 mm. Senere kom Bernina 117L, som også kan sy pyntesting. (405)
 
 ### Råd om tråd og knær
 
 Heftet klager over at billig tråd med knuter er blitt vanligere, og ber leseren bruke matt tråd i stedet for glansbehandlet. (1113)
 
 Symaskinen har et kneløft for trykkfoten, så du kan ha begge hendene på stoffet. Over tretti år senere var det fremdeles et av Berninas kjennetegn, blant annet på Bernina Record 830. (1113)
-
-Lyset flyttet seg med årene. De første hadde en lampe utenpå, mens den var bygd inn i 1941, ifølge en britisk samler. (5512)
 
 ### Slik kjenner du den igjen
 

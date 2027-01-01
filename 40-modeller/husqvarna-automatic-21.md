@@ -93,17 +93,6 @@ sources:
     sosial_kilde: true
     rettigheter: "vernet"
     hva_kilden_skrev: "Skriver at kraften går fra motoren gjennom to kileremmer, og at motordekselet er av plast mens resten er metall."
-  - nr: 511
-    id: "fiddlebase-husqvarna"
-    tittel: "Husqvarna"
-    url: "https://www.fiddlebase.com/swedish-machines/sewing-machines/miscellaneous/husqvarna/"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk symaskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 symaskiner i året fra 1951. Kjøpt av Electrolux i 1977."
 ---
 
 # Husqvarna Automatic 21
@@ -190,7 +179,7 @@ Var Husqvarna Automatic laget for pynt eller for nytte? Bruksanvisningen svarer 
 ## Opplysninger
 
 - **Produsert:** 1955–1966, alle varianter samlet (503, 504)
-- **Laget i:** Sverige (426, 504, 511)
+- **Laget i:** Sverige (426, 504)
 - **Sting:** Rettsøm, zigzagsøm og mønstersøm (102, 124, 504)
 - **Drivverk:** Elektrisk motor med to kileremmer (505)
 - **Betjening:** Fotpedal (102, 124)

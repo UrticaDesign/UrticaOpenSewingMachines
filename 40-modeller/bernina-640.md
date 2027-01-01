@@ -35,17 +35,6 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisning for Bernina Favorit 640-2 og 642-2 med automatisk knapphull. Bare 640 har pyntesting. Lest i deler, for skannet er dårlig."
-  - nr: 5512
-    id: "sewalot-bernina"
-    tittel: "Bernina sewing machines"
-    url: "https://sewalot.com/bernina_sewing_machines.htm"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-31"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "En britisk samler går gjennom Bernina-modellene. Minimatic 807 er oppgitt fra 1970. I 1960 var 610, 640, 642 og 644 i salg. Han forklarer også hvordan serienummeret kan vise året."
   - nr: 5519
     id: "tailororfailure-bernina-640"
     tittel: "Bernina Favorit 640-2 (1958)"
@@ -77,8 +66,6 @@ Hvorfor sto knapphullet på forsiden?
 
 Knapphull er det mange gruer seg til. De to kantene skal være like brede og like lange, og endene må holde. På Bernina Favorit 640-2 var det dette fabrikken i Steckborn i Sveits tok tak i: «med automatisk knapphull» står allerede på forsiden av manualen. (1117)
 
-I 1960 sto den øverst i rekken av flate symaskiner. En britisk oversikt kaller den helautomatisk, og viser en prisliste fra året etter. (5512)
-
 ### Noe for den som syr mye
 
 Bernina Favorit 640 bygger på Bernina Favorit 540. Begge har tolv pyntesting. Platen har samme mål som på en vanlig Singer, så den passer i mange gamle bord. Den kan drives med påbygd motor eller tråkkes, skriver en blogger som bruker sin fra 1958. (5519)
@@ -100,7 +87,7 @@ Bytt bare sting når nålen er oppe av stoffet. Velgeren går av seg selv tilbak
 
 ## Opplysninger
 
-- **Produsert:** I salg i 1958 og 1960 (5512, 5519)
+- **Produsert:** I salg i 1958 (5519)
 - **Laget i:** Steckborn, Sveits (mangler kilde)
 - **Slik vender nålen:** Hvilken vei nålen skal vende, er ikke bekreftet (mangler kilde)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)

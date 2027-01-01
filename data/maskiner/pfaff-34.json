@@ -1,229 +1,229 @@
 {
-  "id": "pfaff-34",
-  "merke": "Pfaff",
-  "modell": "34-6",
-  "klasse": "34",
-  "undermerker": [
-    "34"
-  ],
-  "aar_fra": 1941,
-  "aar_til": null,
-  "datering_type": "dokumentert_eksemplar",
-  "dato_presisjon": "aar",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Kaiserslautern",
-      "region": "",
-      "land": "Tyskland",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom"
-  ],
-  "drivverk": [
-    "ekstern_motor"
-  ],
-  "betjening": [
-    "knespak"
-  ],
-  "arm": "flat",
-  "spoleplassering": "spolehus",
-  "gripertype": "CB",
-  "spolesystem": "",
-  "naalesystem": "",
-  "naal_flat_side": "ukjent",
-  "materiale": [],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "1941",
-        "da": "1941",
-        "sv": "1941",
-        "en": "1941",
-        "de": "1941"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-pfaff",
-        "pfaff-quartier-historie"
-      ]
-    },
-    "sted": {
-      "tekst": {
-        "no": "Kaiserslautern, Tyskland",
-        "da": "Kaiserslautern, Tyskland",
-        "sv": "Kaiserslautern, Tyskland",
-        "en": "Kaiserslautern, Germany",
-        "de": "Kaiserslautern, Deutschland"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-pfaff"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm, også bakover",
-        "da": "Ligesøm, også baglæns",
-        "sv": "Raksöm, även bakåt",
-        "en": "Straight stitch, also in reverse",
-        "de": "Geradstich, auch rückwärts"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-pfaff"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Motor",
-        "da": "Motor",
-        "sv": "Motor",
-        "en": "Motor",
-        "de": "Motor"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-pfaff"
-      ]
-    },
-    "betjening": {
-      "tekst": {
-        "no": "Knespak",
-        "da": "Knæarm",
-        "sv": "Knäspak",
-        "en": "Knee lever",
-        "de": "Kniehebel"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-pfaff"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Flat plate",
-        "da": "Flad plade",
-        "sv": "Plan bädd",
-        "en": "Flat bed",
-        "de": "Flachbett"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-pfaff"
-      ]
-    },
-    "griper": {
-      "tekst": {
-        "no": "CB-griper på tvers",
-        "da": "CB-griber på tværs",
-        "sv": "CB-gripare på tvären",
-        "en": "CB hook, set crosswise",
-        "de": "Quer liegender CB-Greifer"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-pfaff"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Rund spole i spolekapsel",
-        "da": "Rund spole i spolekapsel",
-        "sv": "Rund spole i spolkapsel",
-        "en": "Round bobbin in a bobbin case",
-        "de": "Rundspule in einer Spulenkapsel"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-pfaff"
-      ]
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
-        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
-        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
-        "en": "Which way the needle faces is not confirmed",
-        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
-        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
-        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
-        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
-        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naal": {
-      "tekst": {
-        "no": "Nålesystemet er ikke bekreftet",
-        "da": "Nålesystemet er ikke bekræftet",
-        "sv": "Nålsystemet är inte bekräftat",
-        "en": "The needle system is not confirmed",
-        "de": "Das Nadelsystem ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    }
-  },
-  "kjennetegn": {
-    "no": "Rettsømsmaskin med motor og knespak, fra 1941.",
-    "da": "Ligesømsmaskine med motor og knæarm, fra 1941.",
-    "sv": "Raksömsmaskin med motor och knäspak, från 1941.",
-    "en": "Straight stitch machine with motor and knee lever, from 1941.",
-    "de": "Geradstichmaschine mit Motor und Kniehebel, von 1941."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "Pfaff 34-6 er kjent fra 1941. I krigsårene ble mange mennesker satt til tvangsarbeid på Pfaff-fabrikken.",
-          "da": "Pfaff 34-6 er kendt fra 1941. I krigsårene blev mange mennesker sat til tvangsarbejde på Pfaff-fabrikken.",
-          "sv": "Pfaff 34-6 är känd från 1941. Under krigsåren sattes många människor i tvångsarbete på Pfaff-fabriken.",
-          "en": "The Pfaff 34-6 is known from 1941. During the war many people were put to forced labour at the Pfaff factory.",
-          "de": "Die Pfaff 34-6 ist von 1941 bekannt. In den Kriegsjahren mussten viele Menschen im Pfaff-Werk Zwangsarbeit leisten."
-        },
-        "kilder": [
-          "nmv-pfaff",
-          "pfaff-quartier-historie"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "Du styrer farten med kneet, så begge føttene kan stå på gulvet.",
-          "da": "Du styrer farten med knæet, så begge fødder kan stå på gulvet.",
-          "sv": "Du styr farten med knät, så båda fötterna kan stå på golvet.",
-          "en": "You control the speed with your knee, so both feet stay on the floor.",
-          "de": "Die Geschwindigkeit steuerst du mit dem Knie, beide Füße bleiben am Boden."
-        },
-        "kilder": [
-          "nmv-pfaff"
-        ]
-      }
-    ]
+ "id": "pfaff-34",
+ "merke": "Pfaff",
+ "modell": "34-6",
+ "klasse": "34",
+ "undermerker": [
+  "34"
+ ],
+ "aar_fra": 1941,
+ "aar_til": null,
+ "datering_type": "dokumentert_eksemplar",
+ "dato_presisjon": "aar",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Kaiserslautern",
+   "region": "",
+   "land": "Tyskland",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom"
+ ],
+ "drivverk": [
+  "ekstern_motor"
+ ],
+ "betjening": [
+  "knespak"
+ ],
+ "arm": "flat",
+ "spoleplassering": "spolehus",
+ "gripertype": "CB",
+ "spolesystem": "",
+ "naalesystem": "",
+ "naal_flat_side": "ukjent",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "1941",
+    "da": "1941",
+    "sv": "1941",
+    "en": "1941",
+    "de": "1941"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-pfaff",
+    "pfaff-quartier-historie"
+   ]
+  },
+  "sted": {
+   "tekst": {
+    "no": "Kaiserslautern, Tyskland",
+    "da": "Kaiserslautern, Tyskland",
+    "sv": "Kaiserslautern, Tyskland",
+    "en": "Kaiserslautern, Germany",
+    "de": "Kaiserslautern, Deutschland"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-pfaff"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm, også bakover",
+    "da": "Ligesøm, også baglæns",
+    "sv": "Raksöm, även bakåt",
+    "en": "Straight stitch, also in reverse",
+    "de": "Geradstich, auch rückwärts"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-pfaff"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Motor",
+    "da": "Motor",
+    "sv": "Motor",
+    "en": "Motor",
+    "de": "Motor"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-pfaff"
+   ]
+  },
+  "betjening": {
+   "tekst": {
+    "no": "Knespak som løfter trykkfoten",
+    "da": "Knæarm, der løfter trykfoden",
+    "sv": "Knäspak som lyfter pressarfoten",
+    "en": "Knee lever that lifts the presser foot",
+    "de": "Kniehebel zum Heben des Nähfußes"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-pfaff"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Flat plate",
+    "da": "Flad plade",
+    "sv": "Plan bädd",
+    "en": "Flat bed",
+    "de": "Flachbett"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-pfaff"
+   ]
+  },
+  "griper": {
+   "tekst": {
+    "no": "CB-griper på tvers",
+    "da": "CB-griber på tværs",
+    "sv": "CB-gripare på tvären",
+    "en": "CB hook, set crosswise",
+    "de": "Quer liegender CB-Greifer"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-pfaff"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Rund spole i spolekapsel",
+    "da": "Rund spole i spolekapsel",
+    "sv": "Rund spole i spolkapsel",
+    "en": "Round bobbin in a bobbin case",
+    "de": "Rundspule in einer Spulenkapsel"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-pfaff"
+   ]
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+    "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+    "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+    "en": "Which way the needle faces is not confirmed",
+    "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+    "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+    "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+    "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+    "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naal": {
+   "tekst": {
+    "no": "Nålesystemet er ikke bekreftet",
+    "da": "Nålesystemet er ikke bekræftet",
+    "sv": "Nålsystemet är inte bekräftat",
+    "en": "The needle system is not confirmed",
+    "de": "Das Nadelsystem ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  }
+ },
+ "kjennetegn": {
+  "no": "Rettsømsmaskin med motor og knespak, fra 1941.",
+  "da": "Ligesømsmaskine med motor og knæarm, fra 1941.",
+  "sv": "Raksömsmaskin med motor och knäspak, från 1941.",
+  "en": "Straight stitch machine with motor and knee lever, from 1941.",
+  "de": "Geradstichmaschine mit Motor und Kniehebel, von 1941."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "Pfaff 34-6 er kjent fra 1941. I krigsårene ble mange mennesker satt til tvangsarbeid på Pfaff-fabrikken.",
+     "da": "Pfaff 34-6 er kendt fra 1941. I krigsårene blev mange mennesker sat til tvangsarbejde på Pfaff-fabrikken.",
+     "sv": "Pfaff 34-6 är känd från 1941. Under krigsåren sattes många människor i tvångsarbete på Pfaff-fabriken.",
+     "en": "The Pfaff 34-6 is known from 1941. During the war many people were put to forced labour at the Pfaff factory.",
+     "de": "Die Pfaff 34-6 ist von 1941 bekannt. In den Kriegsjahren mussten viele Menschen im Pfaff-Werk Zwangsarbeit leisten."
+    },
+    "kilder": [
+     "nmv-pfaff",
+     "pfaff-quartier-historie"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "Du løfter trykkfoten med kneet, så du kan ha begge hendene på stoffet.",
+     "da": "Du løfter trykfoden med knæet, så du kan have begge hænder på stoffet.",
+     "sv": "Du lyfter pressarfoten med knät, så att du kan ha båda händerna på tyget.",
+     "en": "You lift the presser foot with your knee, so you can keep both hands on the fabric.",
+     "de": "Du hebst den Nähfuß mit dem Knie und hast so beide Hände am Stoff frei."
+    },
+    "kilder": [
+     "nmv-pfaff"
+    ]
+   }
+  ]
+ }
 }

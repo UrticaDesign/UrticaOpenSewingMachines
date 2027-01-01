@@ -1,279 +1,278 @@
 {
-  "id": "bernina-610",
-  "merke": "Bernina",
-  "modell": "610",
-  "klasse": "610",
-  "undermerker": [],
-  "aar_fra": 1960,
-  "aar_til": null,
-  "datering_type": "dokumentert_eksemplar",
-  "dato_presisjon": "aar",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Steckborn",
-      "region": "",
-      "land": "Sveits",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [
-    "bernina-600"
-  ],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag"
-  ],
-  "drivverk": [
-    "integrert_motor"
-  ],
-  "betjening": [],
-  "arm": "flat",
-  "spoleplassering": "ukjent",
-  "gripertype": "",
-  "spolesystem": "",
-  "naalesystem": "705",
-  "naal_flat_side": "bak",
-  "materiale": [],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "I salg i 1960 og 1963",
-        "da": "I handlen i 1960 og 1963",
-        "sv": "I handeln 1960 och 1963",
-        "en": "On sale in 1960 and 1963",
-        "de": "1960 und 1963 im Verkauf"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "sewalot-bernina",
-        "bernina-manual-600-610-700"
-      ]
-    },
-    "sted": {
-      "tekst": {
-        "no": "Steckborn, Sveits",
-        "da": "Steckborn, Schweiz",
-        "sv": "Steckborn, Schweiz",
-        "en": "Steckborn, Switzerland",
-        "de": "Steckborn, Schweiz"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Flat side bak, lang rille mot deg",
-        "da": "Flad side bagtil, lang rille mod dig",
-        "sv": "Platt sida bakåt, lång ränna mot dig",
-        "en": "Flat side at the back, long groove towards you",
-        "de": "Flache Seite hinten, lange Rille zu dir"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-600-610-700"
-      ]
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
-        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
-        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
-        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
-        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naal": {
-      "tekst": {
-        "no": "705",
-        "da": "705",
-        "sv": "705",
-        "en": "705",
-        "de": "705"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-600-610-700"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Spolen er ikke bekreftet",
-        "da": "Spolen er ikke bekræftet",
-        "sv": "Spolen är inte bekräftad",
-        "en": "The bobbin is not confirmed",
-        "de": "Die Spule ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "arm": {
-      "tekst": {
-        "no": "Flat plate",
-        "da": "Flad plade",
-        "sv": "Plan platta",
-        "en": "Flat bed",
-        "de": "Flachbett"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-600-610-700"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm og zigzagsøm",
-        "da": "Ligesøm og zigzagsøm",
-        "sv": "Raksöm och sicksacksöm",
-        "en": "Straight stitch and zigzag",
-        "de": "Geradstich und Zickzack"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-600-610-700"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Motor bak",
-        "da": "Motor bagtil",
-        "sv": "Motor baktill",
-        "en": "Motor at the back",
-        "de": "Motor hinten"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-600-610-700"
-      ]
-    }
-  },
-  "kjennetegn": {
-    "no": "Symaskin fra Bernina med flat plate.",
-    "da": "Symaskine fra Bernina med flad plade.",
-    "sv": "Symaskin från Bernina med plan platta.",
-    "en": "A Bernina sewing machine with a flat bed.",
-    "de": "Nähmaschine von Bernina mit Flachbett."
-  },
-  "omtale": {
-    "historie": [],
-    "spesielt": []
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Samme symaskin på flat plate",
-      "da": "Samme symaskine på flad plade",
-      "sv": "Samma symaskin på plan platta",
-      "en": "The same sewing machine on a flat bed",
-      "de": "Dieselbe Nähmaschine mit Flachbett"
-    },
-    "sporsmal": {
-      "no": "Er Bernina 610 flat, eller har den friarm?",
-      "da": "Er Bernina 610 flad, eller har den friarm?",
-      "sv": "Är Bernina 610 plan, eller har den friarm?",
-      "en": "Is the Bernina 610 a flat bed, or does it have a free arm?",
-      "de": "Hat die Bernina 610 ein Flachbett oder einen Freiarm?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "En tegning tidlig i manualen viser Bernina 610 med alle delene nummerert. Der ser du forskjellen fra [[maskin-bernina-600|Bernina 600]] med én gang: under nålen er det en bred plate i stedet for en smal arm.",
-          "da": "En tegning tidligt i manualen viser Bernina 610 med alle delene nummereret. Der ser du forskellen fra [[maskin-bernina-600|Bernina 600]] med det samme: under nålen er der en bred plade i stedet for en smal arm.",
-          "sv": "En teckning tidigt i manualen visar Bernina 610 med alla delar numrerade. Där ser du skillnaden mot [[maskin-bernina-600|Bernina 600]] direkt: under nålen finns en bred platta i stället för en smal arm.",
-          "en": "A drawing early in the manual shows the Bernina 610 with all its parts numbered. There you see the difference from the [[maskin-bernina-600|Bernina 600]] at once: below the needle is a wide bed instead of a slim arm.",
-          "de": "Eine Zeichnung vorn in der Anleitung zeigt die Bernina 610 mit allen Teilen nummeriert. Dort siehst du den Unterschied zur [[maskin-bernina-600|Bernina 600]] sofort: Unter der Nadel liegt eine breite Platte statt eines schmalen Arms."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Resten er stort sett felles. Begge kommer fra Steckborn i Sveits, begge har motor bak, og begge bruker nåler av system 705. Trykkføttene smekkes på uten skrutrekker.",
-          "da": "Resten er stort set fælles. Begge kommer fra Steckborn i Schweiz, begge har motor bagtil, og begge bruger nåle af system 705. Trykfødderne klikkes på uden skruetrækker.",
-          "sv": "Resten är i stort sett gemensamt. Båda kommer från Steckborn i Schweiz, båda har motor baktill och båda använder nålar av system 705. Pressarfötterna snäpps på utan skruvmejsel.",
-          "en": "The rest is largely shared. Both come from Steckborn in Switzerland, both have a motor at the back, and both use system 705 needles. The presser feet snap on without a screwdriver.",
-          "de": "Der Rest ist weitgehend gemeinsam. Beide kommen aus Steckborn in der Schweiz, beide haben den Motor hinten, und beide verwenden Nadeln von System 705. Die Nähfüße werden ohne Schraubenzieher aufgesteckt."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "En oversikt over modellene fra 1960 sier noe annet. Der er Bernina 610 den eneste med friarm. Manualen fra 1963 er tydelig på at den er flat, og den veier tyngst her.",
-          "da": "En oversigt over modellerne fra 1960 siger noget andet. Der er Bernina 610 den eneste med friarm. Manualen fra 1963 er tydelig om, at den er flad, og den vejer tungest her.",
-          "sv": "En översikt över modellerna från 1960 säger något annat. Där är Bernina 610 den enda med friarm. Manualen från 1963 är tydlig med att den är plan, och den väger tyngst här.",
-          "en": "An overview of the models from 1960 says something else. There the Bernina 610 is the only one with a free arm. The manual from 1963 is clear that it is a flat bed, and it carries the most weight here.",
-          "de": "Eine Übersicht über die Modelle von 1960 sagt etwas anderes. Dort ist die Bernina 610 die einzige mit Freiarm. Die Anleitung von 1963 zeigt klar ein Flachbett, und sie wiegt hier am schwersten."
-        },
-        "kilder": [
-          "sewalot-bernina"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Skal du stoppe et hull, må transportøren senkes så du kan føre stoffet fritt. På Bernina 610 gjør du det med en spak nederst til høyre, som skyves mot venstre. På Bernina 600 er det en knapp.",
-          "da": "Skal du stoppe et hul, må transportøren sænkes, så du kan føre stoffet frit. På Bernina 610 gør du det med et håndtag nederst til højre, som skubbes mod venstre. På Bernina 600 er det en knap.",
-          "sv": "Ska du stoppa ett hål måste mataren sänkas så att du kan föra tyget fritt. På Bernina 610 gör du det med en spak längst ner till höger, som skjuts åt vänster. På Bernina 600 är det en knapp.",
-          "en": "To darn a hole, the feed dog has to be lowered so that you can move the fabric freely. On the Bernina 610 you do this with a lever at the lower right, which is pushed to the left. On the Bernina 600 it is a knob.",
-          "de": "Willst du ein Loch stopfen, muss der Transporteur versenkt werden, damit du den Stoff frei führen kannst. Bei der Bernina 610 geht das mit einem Hebel unten rechts, der nach links geschoben wird. Bei der Bernina 600 ist es ein Knopf."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "mellomtittel": {
-          "no": "Transportøren har en egen spak",
-          "da": "Transportøren har sit eget håndtag",
-          "sv": "Mataren har en egen spak",
-          "en": "The feed dog has its own lever",
-          "de": "Der Transporteur hat einen eigenen Hebel"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Træing, stell og feilsøking er de samme trinnene som på siden om [[maskin-bernina-600|Bernina 600]].",
-          "da": "Trådning, pleje og fejlsøgning er de samme trin som på siden om [[maskin-bernina-600|Bernina 600]].",
-          "sv": "Trädning, skötsel och felsökning är samma steg som på sidan om [[maskin-bernina-600|Bernina 600]].",
-          "en": "Threading, care and fault-finding follow the same steps as on the page about the [[maskin-bernina-600|Bernina 600]].",
-          "de": "Einfädeln, Pflege und Fehlersuche sind dieselben Schritte wie auf der Seite über die [[maskin-bernina-600|Bernina 600]]."
-        },
-        "kilder": [],
-        "mellomtittel": {
-          "no": "Veiledninger",
-          "da": "Vejledninger",
-          "sv": "Instruktioner",
-          "en": "Instructions",
-          "de": "Schritt für Schritt"
-        }
-      }
-    ],
-    "veier": [
-      {
-        "slag": "samtidig",
-        "til": "maskin-bernina-600",
-        "tekst": {
-          "no": "Søsteren med friarm, og veiledningene for begge.",
-          "da": "Søsteren med friarm og vejledningerne for begge.",
-          "sv": "Systern med friarm, och instruktionerna för båda.",
-          "en": "The sister with a free arm, and the instructions for both.",
-          "de": "Die Schwester mit Freiarm und die Schritte für beide."
-        }
-      }
-    ],
-    "erstatter_omtale": true
+ "id": "bernina-610",
+ "merke": "Bernina",
+ "modell": "610",
+ "klasse": "610",
+ "undermerker": [],
+ "aar_fra": 1963,
+ "aar_til": null,
+ "datering_type": "dokumentert_eksemplar",
+ "dato_presisjon": "aar",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Steckborn",
+   "region": "",
+   "land": "Sveits",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [
+  "bernina-600"
+ ],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag"
+ ],
+ "drivverk": [
+  "integrert_motor"
+ ],
+ "betjening": [],
+ "arm": "flat",
+ "spoleplassering": "ukjent",
+ "gripertype": "",
+ "spolesystem": "",
+ "naalesystem": "705",
+ "naal_flat_side": "bak",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "I salg i 1963",
+    "da": "I handlen i 1963",
+    "sv": "I handeln 1963",
+    "en": "On sale in 1963",
+    "de": "1963 im Verkauf"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-600-610-700"
+   ]
+  },
+  "sted": {
+   "tekst": {
+    "no": "Steckborn, Sveits",
+    "da": "Steckborn, Schweiz",
+    "sv": "Steckborn, Schweiz",
+    "en": "Steckborn, Switzerland",
+    "de": "Steckborn, Schweiz"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Flat side bak, lang rille mot deg",
+    "da": "Flad side bagtil, lang rille mod dig",
+    "sv": "Platt sida bakåt, lång ränna mot dig",
+    "en": "Flat side at the back, long groove towards you",
+    "de": "Flache Seite hinten, lange Rille zu dir"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-600-610-700"
+   ]
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+    "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+    "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+    "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+    "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naal": {
+   "tekst": {
+    "no": "705",
+    "da": "705",
+    "sv": "705",
+    "en": "705",
+    "de": "705"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-600-610-700"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Spolen er ikke bekreftet",
+    "da": "Spolen er ikke bekræftet",
+    "sv": "Spolen är inte bekräftad",
+    "en": "The bobbin is not confirmed",
+    "de": "Die Spule ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "arm": {
+   "tekst": {
+    "no": "Flat plate",
+    "da": "Flad plade",
+    "sv": "Plan platta",
+    "en": "Flat bed",
+    "de": "Flachbett"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-600-610-700"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm og zigzagsøm",
+    "da": "Ligesøm og zigzagsøm",
+    "sv": "Raksöm och sicksacksöm",
+    "en": "Straight stitch and zigzag",
+    "de": "Geradstich und Zickzack"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-600-610-700"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Motor bak",
+    "da": "Motor bagtil",
+    "sv": "Motor baktill",
+    "en": "Motor at the back",
+    "de": "Motor hinten"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-600-610-700"
+   ]
+  }
+ },
+ "kjennetegn": {
+  "no": "Symaskin fra Bernina med flat plate.",
+  "da": "Symaskine fra Bernina med flad plade.",
+  "sv": "Symaskin från Bernina med plan platta.",
+  "en": "A Bernina sewing machine with a flat bed.",
+  "de": "Nähmaschine von Bernina mit Flachbett."
+ },
+ "omtale": {
+  "historie": [],
+  "spesielt": []
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Samme symaskin på flat plate",
+   "da": "Samme symaskine på flad plade",
+   "sv": "Samma symaskin på plan platta",
+   "en": "The same sewing machine on a flat bed",
+   "de": "Dieselbe Nähmaschine mit Flachbett"
+  },
+  "sporsmal": {
+   "no": "Er Bernina 610 flat, eller har den friarm?",
+   "da": "Er Bernina 610 flad, eller har den friarm?",
+   "sv": "Är Bernina 610 plan, eller har den friarm?",
+   "en": "Is the Bernina 610 a flat bed, or does it have a free arm?",
+   "de": "Hat die Bernina 610 ein Flachbett oder einen Freiarm?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "En tegning tidlig i manualen viser Bernina 610 med alle delene nummerert. Der ser du forskjellen fra [[maskin-bernina-600|Bernina 600]] med én gang: under nålen er det en bred plate i stedet for en smal arm.",
+     "da": "En tegning tidligt i manualen viser Bernina 610 med alle delene nummereret. Der ser du forskellen fra [[maskin-bernina-600|Bernina 600]] med det samme: under nålen er der en bred plade i stedet for en smal arm.",
+     "sv": "En teckning tidigt i manualen visar Bernina 610 med alla delar numrerade. Där ser du skillnaden mot [[maskin-bernina-600|Bernina 600]] direkt: under nålen finns en bred platta i stället för en smal arm.",
+     "en": "A drawing early in the manual shows the Bernina 610 with all its parts numbered. There you see the difference from the [[maskin-bernina-600|Bernina 600]] at once: below the needle is a wide bed instead of a slim arm.",
+     "de": "Eine Zeichnung vorn in der Anleitung zeigt die Bernina 610 mit allen Teilen nummeriert. Dort siehst du den Unterschied zur [[maskin-bernina-600|Bernina 600]] sofort: Unter der Nadel liegt eine breite Platte statt eines schmalen Arms."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Resten er stort sett felles. Begge kommer fra Steckborn i Sveits, begge har motor bak, og begge bruker nåler av system 705. Trykkføttene smekkes på uten skrutrekker.",
+     "da": "Resten er stort set fælles. Begge kommer fra Steckborn i Schweiz, begge har motor bagtil, og begge bruger nåle af system 705. Trykfødderne klikkes på uden skruetrækker.",
+     "sv": "Resten är i stort sett gemensamt. Båda kommer från Steckborn i Schweiz, båda har motor baktill och båda använder nålar av system 705. Pressarfötterna snäpps på utan skruvmejsel.",
+     "en": "The rest is largely shared. Both come from Steckborn in Switzerland, both have a motor at the back, and both use system 705 needles. The presser feet snap on without a screwdriver.",
+     "de": "Der Rest ist weitgehend gemeinsam. Beide kommen aus Steckborn in der Schweiz, beide haben den Motor hinten, und beide verwenden Nadeln von System 705. Die Nähfüße werden ohne Schraubenzieher aufgesteckt."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "En oversikt over modellene fra 1960 sier noe annet. Der er Bernina 610 den eneste med friarm. Manualen fra 1963 er tydelig på at den er flat, og den veier tyngst her.",
+     "da": "En oversigt over modellerne fra 1960 siger noget andet. Der er Bernina 610 den eneste med friarm. Manualen fra 1963 er tydelig om, at den er flad, og den vejer tungest her.",
+     "sv": "En översikt över modellerna från 1960 säger något annat. Där är Bernina 610 den enda med friarm. Manualen från 1963 är tydlig med att den är plan, och den väger tyngst här.",
+     "en": "An overview of the models from 1960 says something else. There the Bernina 610 is the only one with a free arm. The manual from 1963 is clear that it is a flat bed, and it carries the most weight here.",
+     "de": "Eine Übersicht über die Modelle von 1960 sagt etwas anderes. Dort ist die Bernina 610 die einzige mit Freiarm. Die Anleitung von 1963 zeigt klar ein Flachbett, und sie wiegt hier am schwersten."
+    },
+    "kilder": [
+     "sewalot-bernina"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Skal du stoppe et hull, må transportøren senkes så du kan føre stoffet fritt. På Bernina 610 gjør du det med en spak nederst til høyre, som skyves mot venstre. På Bernina 600 er det en knapp.",
+     "da": "Skal du stoppe et hul, må transportøren sænkes, så du kan føre stoffet frit. På Bernina 610 gør du det med et håndtag nederst til højre, som skubbes mod venstre. På Bernina 600 er det en knap.",
+     "sv": "Ska du stoppa ett hål måste mataren sänkas så att du kan föra tyget fritt. På Bernina 610 gör du det med en spak längst ner till höger, som skjuts åt vänster. På Bernina 600 är det en knapp.",
+     "en": "To darn a hole, the feed dog has to be lowered so that you can move the fabric freely. On the Bernina 610 you do this with a lever at the lower right, which is pushed to the left. On the Bernina 600 it is a knob.",
+     "de": "Willst du ein Loch stopfen, muss der Transporteur versenkt werden, damit du den Stoff frei führen kannst. Bei der Bernina 610 geht das mit einem Hebel unten rechts, der nach links geschoben wird. Bei der Bernina 600 ist es ein Knopf."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "mellomtittel": {
+     "no": "Transportøren har en egen spak",
+     "da": "Transportøren har sit eget håndtag",
+     "sv": "Mataren har en egen spak",
+     "en": "The feed dog has its own lever",
+     "de": "Der Transporteur hat einen eigenen Hebel"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Træing, stell og feilsøking er de samme trinnene som på siden om [[maskin-bernina-600|Bernina 600]].",
+     "da": "Trådning, pleje og fejlsøgning er de samme trin som på siden om [[maskin-bernina-600|Bernina 600]].",
+     "sv": "Trädning, skötsel och felsökning är samma steg som på sidan om [[maskin-bernina-600|Bernina 600]].",
+     "en": "Threading, care and fault-finding follow the same steps as on the page about the [[maskin-bernina-600|Bernina 600]].",
+     "de": "Einfädeln, Pflege und Fehlersuche sind dieselben Schritte wie auf der Seite über die [[maskin-bernina-600|Bernina 600]]."
+    },
+    "kilder": [],
+    "mellomtittel": {
+     "no": "Veiledninger",
+     "da": "Vejledninger",
+     "sv": "Instruktioner",
+     "en": "Instructions",
+     "de": "Schritt für Schritt"
+    }
+   }
+  ],
+  "veier": [
+   {
+    "slag": "samtidig",
+    "til": "maskin-bernina-600",
+    "tekst": {
+     "no": "Søsteren med friarm, og veiledningene for begge.",
+     "da": "Søsteren med friarm og vejledningerne for begge.",
+     "sv": "Systern med friarm, och instruktionerna för båda.",
+     "en": "The sister with a free arm, and the instructions for both.",
+     "de": "Die Schwester mit Freiarm und die Schritte für beide."
+    }
+   }
+  ],
+  "erstatter_omtale": true
+ }
 }

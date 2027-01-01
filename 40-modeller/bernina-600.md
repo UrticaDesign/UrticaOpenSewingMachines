@@ -83,7 +83,7 @@ I manualen er det satt av plass til forhandlerens notater om opplæring og hjemm
 
 Bernina 600 fra Steckborn i Sveits syr rettsøm og zigzagsøm, men har ingen automatikk for pyntesting. Heftet har likevel et eget kapittel om pynt. Du senker stinglengden, og så vrir du zigzagknappen fram og tilbake mens du syr. Etter noen prøvesting blir mønsteret jevnt, lover manualen. (405, 1118)
 
-Heftet bærer trykkoden «63/7», trolig juli 1963. Samme år passerte Bernina én million symaskiner. En britisk samler daterer modellen flere år tidligere, til midten av 1950-årene. (1118, 5514, 5512)
+Heftet bærer trykkoden «63/7», trolig juli 1963. Samme år passerte Bernina én million symaskiner. (1118, 1400)
 
 Den flate søsteren heter Bernina 610. Etterfølgeren er Bernina 700.
 

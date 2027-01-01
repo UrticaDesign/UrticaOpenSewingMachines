@@ -87,7 +87,7 @@ Etter langtidsprøven sydde den fortsatt svært rett, og både manualen og træi
 
 ### Mindre pynt, mer nytte
 
-I tillegg til zigzag hadde den blindsting, slangesøm for elastisk stoff, kamzigzag og tråklesting. Det er sømmer til reparasjoner og klær mer enn til pynt. Navnet Minimatic passer godt til en liten symaskin med litt automatikk, og det ble også brukt på Bernina Minimatic 807. (3411, 5512)
+I tillegg til zigzag hadde den blindsting, slangesøm for elastisk stoff, kamzigzag og tråklesting. Det er sømmer til reparasjoner og klær mer enn til pynt. Navnet Minimatic passer godt til en liten symaskin med litt automatikk, og det ble også brukt på Bernina Minimatic 807. (3411, 1111)
 
 Et eksemplar av manualen er trykt i 1967. Symaskinen hadde altså vært i salg i flere år da nordmennene testet den. (5580)
 

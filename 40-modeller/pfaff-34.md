@@ -68,7 +68,7 @@ Pfaff 34-6 er kjent fra 1941. I krigsårene ble mange mennesker satt til tvangsa
 
 ## Dette er spesielt
 
-Du styrer farten med kneet, så begge føttene kan stå på gulvet. (429)
+Du løfter trykkfoten med kneet, så du kan ha begge hendene på stoffet. (429)
 
 
 ## Opplysninger
@@ -77,7 +77,7 @@ Du styrer farten med kneet, så begge føttene kan stå på gulvet. (429)
 - **Laget i:** Kaiserslautern, Tyskland (429)
 - **Sting:** Rettsøm, også bakover (429)
 - **Drivverk:** Motor (429)
-- **Betjening:** Knespak (429)
+- **Betjening:** Knespak som løfter trykkfoten (429)
 - **Arm:** Flat plate (429)
 - **Griper:** CB-griper på tvers (429)
 - **Spole:** Rund spole i spolekapsel (429)

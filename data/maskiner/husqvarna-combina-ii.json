@@ -1,352 +1,355 @@
 {
-  "id": "husqvarna-combina-ii",
-  "merke": "Husqvarna",
-  "modell": "Combina II (3220–3260)",
-  "klasse": "3000",
-  "undermerker": [
-    "3220",
-    "3230",
-    "3240",
-    "3260"
-  ],
-  "aar_fra": 1969,
-  "aar_til": 1979,
-  "datering_type": "produksjonsaar",
-  "dato_presisjon": "intervall",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Huskvarna",
-      "region": "",
-      "land": "Sverige",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag",
-    "kam_monster"
-  ],
-  "drivverk": [],
-  "betjening": [
-    "fotpedal"
-  ],
-  "arm": "friarm",
-  "spoleplassering": "spolehus",
-  "gripertype": "",
-  "spolesystem": "",
-  "naalesystem": "15x1",
-  "naal_flat_side": "bak",
-  "materiale": [],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "1969–1979",
-        "da": "1969–1979",
-        "sv": "1969–1979",
-        "en": "1969–1979",
-        "de": "1969–1979"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna"
-      ]
-    },
-    "sted": {
-      "tekst": {
-        "no": "Huskvarna, Sverige",
-        "da": "Huskvarna, Sverige",
-        "sv": "Huskvarna, Sverige",
-        "en": "Huskvarna, Sweden",
-        "de": "Huskvarna, Schweden"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-3230-manual-de"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm, zigzagsøm og nyttesting. Antallet varierer.",
-        "da": "Ligesøm, zigzagsøm og nyttesting. Antallet varierer.",
-        "sv": "Raksöm, sicksacksöm och nyttostygn. Antalet varierar.",
-        "en": "Straight, zigzag and utility stitches. The number varies.",
-        "de": "Geradstich, Zickzack und Nutzstiche. Die Anzahl variiert."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-3230-manual-de",
-        "husqvarna-3260-manual-en",
-        "husqvarna-3220-manual-en"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Elektrisk motor med gir",
-        "da": "Elektrisk motor med gear",
-        "sv": "Elektrisk motor med växel",
-        "en": "Electric motor with reduction gear",
-        "de": "Elektromotor mit Getriebe"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-3260-manual-en",
-        "husqvarna-3220-manual-en"
-      ]
-    },
-    "betjening": {
-      "tekst": {
-        "no": "Fotpedal",
-        "da": "Fodpedal",
-        "sv": "Fotpedal",
-        "en": "Foot control",
-        "de": "Fußanlasser"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-3230-manual-de",
-        "husqvarna-3260-manual-en",
-        "husqvarna-3220-manual-en"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Friarm",
-        "da": "Friarm",
-        "sv": "Friarm",
-        "en": "Free arm",
-        "de": "Freiarm"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-3230-manual-de",
-        "husqvarna-3260-manual-en",
-        "heltborg-husqvarna"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Spole i løst spolehus",
-        "da": "Spole i løs spolekapsel",
-        "sv": "Spole i lös spolkapsel",
-        "en": "Bobbin in a removable case",
-        "de": "Spule in loser Spulenkapsel"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-3230-manual-de",
-        "husqvarna-3260-manual-en",
-        "husqvarna-3220-manual-en"
-      ]
-    },
-    "naal": {
-      "tekst": {
-        "no": "705 H (130/705 H)",
-        "da": "705 H (130/705 H)",
-        "sv": "705 H (130/705 H)",
-        "en": "705 H (130/705 H)",
-        "de": "705 H (130/705 H)"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-3230-manual-de",
-        "husqvarna-3260-manual-en",
-        "husqvarna-3220-manual-en"
-      ]
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Flat side vender bort fra deg",
-        "da": "Flad side vender væk fra dig",
-        "sv": "Platt sida vetter bort från dig",
-        "en": "Flat side faces away from you",
-        "de": "Flache Seite von dir weg"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-3260-manual-en"
-      ]
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Voltallet står på et skilt bak på symaskinen. Sammenlign med strømnettet.",
-        "da": "Spændingen står på et skilt bag på symaskinen. Sammenlign med elnettet.",
-        "sv": "Spänningen står på en skylt på symaskinens baksida. Jämför med elnätet.",
-        "en": "The voltage is on a plate at the back of the sewing machine. Compare it with the mains.",
-        "de": "Die Spannung steht auf einem Schild hinten an der Nähmaschine. Vergleiche sie mit dem Stromnetz."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-3230-manual-de",
-        "husqvarna-3260-manual-en"
-      ]
-    }
-  },
-  "kjennetegn": {
-    "no": "Hvit friarmsmaskin med løst sybord, solgt som Husqvarna 3220, Husqvarna 3230, Husqvarna 3240 og Husqvarna 3260.",
-    "da": "Hvid friarmsmaskine med løst sybord, solgt som Husqvarna 3220, Husqvarna 3230, Husqvarna 3240 og Husqvarna 3260.",
-    "sv": "Vit friarmsmaskin med löst sybord, såld som Husqvarna 3220, Husqvarna 3230, Husqvarna 3240 och Husqvarna 3260.",
-    "en": "White free-arm machine with a separate table, sold as Husqvarna 3220, Husqvarna 3230, Husqvarna 3240 and Husqvarna 3260.",
-    "de": "Weiße Freiarmmaschine mit losem Nähtisch, verkauft als Husqvarna 3220, Husqvarna 3230, Husqvarna 3240 und Husqvarna 3260."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "Husqvarna Combina II ble laget fra 1969 til 1979, i flere utgaver med numre fra Husqvarna 3220 til Husqvarna 3260.",
-          "da": "Husqvarna Combina II blev lavet fra 1969 til 1979 i flere udgaver med numre fra Husqvarna 3220 til Husqvarna 3260.",
-          "sv": "Husqvarna Combina II tillverkades från 1969 till 1979, i flera utföranden med nummer från Husqvarna 3220 till Husqvarna 3260.",
-          "en": "The Husqvarna Combina II was made from 1969 to 1979, in several versions numbered Husqvarna 3220 to Husqvarna 3260.",
-          "de": "Die Husqvarna Combina II wurde von 1969 bis 1979 gebaut, in mehreren Ausführungen mit Nummern von Husqvarna 3220 bis Husqvarna 3260."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "Kraftgiret gjør at du kan sy sakte med full kraft. Det er nyttig i tykt stoff og når du trenger god kontroll.",
-          "da": "Kraftgearet gør, at du kan sy langsomt med fuld kraft. Det er nyttigt i tykt stof, og når du har brug for god kontrol.",
-          "sv": "Kraftväxeln gör att du kan sy långsamt med full kraft. Det är användbart i tjockt tyg och när du behöver god kontroll.",
-          "en": "The power gear lets you sew slowly with full power. That helps in thick fabric and when you need good control.",
-          "de": "Mit dem Kraftgang nähst du langsam mit voller Kraft. Das hilft bei dickem Stoff und wenn du genau arbeiten willst."
-        },
-        "kilder": [
-          "husqvarna-3260-manual-en"
-        ]
-      }
-    ]
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Tre hefter, tre søstre",
-      "da": "Tre hæfter, tre søstre",
-      "sv": "Tre häften, tre systrar",
-      "en": "Three booklets, three sisters",
-      "de": "Drei Hefte, drei Schwestern"
-    },
-    "sporsmal": {
-      "no": "Hva forandret seg fra Husqvarna 3220 til Husqvarna 3260?",
-      "da": "Hvad ændrede sig fra Husqvarna 3220 til Husqvarna 3260?",
-      "sv": "Vad förändrades från Husqvarna 3220 till Husqvarna 3260?",
-      "en": "What changed from the Husqvarna 3220 to the Husqvarna 3260?",
-      "de": "Was änderte sich von der Husqvarna 3220 zur Husqvarna 3260?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "Husqvarna Combina II er en serie hvite symaskiner med friarm og løst sybord, laget fra 1969 til 1979. Husqvarna 3220, Husqvarna 3230 og Husqvarna 3260 hører til serien, og de tre heftene viser hva som forandret seg.",
-          "da": "Husqvarna Combina II er en serie hvide symaskiner med friarm og løst sybord, lavet fra 1969 til 1979. Husqvarna 3220, Husqvarna 3230 og Husqvarna 3260 hører til serien, og de tre hæfter viser, hvad der ændrede sig.",
-          "sv": "Husqvarna Combina II är en serie vita symaskiner med friarm och löst sybord, tillverkade från 1969 till 1979. Husqvarna 3220, Husqvarna 3230 och Husqvarna 3260 hör till serien, och de tre häftena visar vad som förändrades.",
-          "en": "The Husqvarna Combina II is a series of white sewing machines with a free arm and a removable table, made from 1969 to 1979. The Husqvarna 3220, Husqvarna 3230 and Husqvarna 3260 belong to the series, and their three booklets show what changed.",
-          "de": "Husqvarna Combina II ist eine Serie weißer Nähmaschinen mit Freiarm und abnehmbarem Anschiebetisch, gebaut von 1969 bis 1979. Husqvarna 3220, Husqvarna 3230 und Husqvarna 3260 gehören dazu, und die drei Hefte zeigen, was sich änderte."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Eieren av Husqvarna 3220 må fortsatt hente oljekannen. Noen få dråper i hvert hull er nok, for ellers renner oljen ut på stoffet. Eieren av Husqvarna 3260 får en annen beskjed: Symaskinen skal rengjøres, men «need not be oiled», den trenger ikke olje.",
-          "da": "Ejeren af Husqvarna 3220 skal stadig hente oliekanden. Nogle få dråber i hvert hul er nok, for ellers løber olien ud på stoffet. Ejeren af Husqvarna 3260 får en anden besked: Symaskinen skal rengøres, men »need not be oiled«, den behøver ikke olie.",
-          "sv": "Ägaren av Husqvarna 3220 måste fortfarande hämta oljekannan. Några droppar i varje hål räcker, annars rinner oljan ut på tyget. Ägaren av Husqvarna 3260 får ett annat besked: Symaskinen ska rengöras, men ”need not be oiled”, den behöver ingen olja.",
-          "en": "The owner of a Husqvarna 3220 still has to fetch the oil can. A few drops in each hole is enough, otherwise the oil runs onto the fabric. The owner of a Husqvarna 3260 is told something else: the sewing machine must be cleaned, but “need not be oiled”.",
-          "de": "Wer eine Husqvarna 3220 hat, braucht noch das Ölkännchen. Wenige Tropfen je Loch genügen, sonst läuft das Öl auf den Stoff. Für die Husqvarna 3260 gilt etwas anderes: Sie muss gereinigt werden, aber „need not be oiled“, Öl braucht sie nicht."
-        },
-        "kilder": [
-          "husqvarna-3220-manual-en",
-          "husqvarna-3260-manual-en"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Også trykkfoten endret seg. På Husqvarna 3230 og Husqvarna 3260 klikkes den på og av i stedet for å skrus. Det høres ut som en bagatell, men den som veksler mellom glidelås, knapphull og vanlig søm, bytter fot mange ganger på en kveld.",
-          "da": "Trykfoden ændrede sig også. På Husqvarna 3230 og Husqvarna 3260 klikkes den på og af i stedet for at skrues. Det lyder som en bagatel, men den, der skifter mellem lynlås, knaphul og almindelig søm, skifter fod mange gange på en aften.",
-          "sv": "Även pressarfoten förändrades. På Husqvarna 3230 och Husqvarna 3260 klickas den på och av i stället för att skruvas. Det låter som en bagatell, men den som växlar mellan blixtlås, knapphål och vanlig söm byter fot många gånger på en kväll.",
-          "en": "The presser foot changed too. On the Husqvarna 3230 and Husqvarna 3260 it clicks on and off instead of being screwed. That sounds trivial, but anyone switching between zips, buttonholes and ordinary seams changes foot many times in an evening.",
-          "de": "Auch der Nähfuß änderte sich. Bei Husqvarna 3230 und Husqvarna 3260 wird er geklickt statt geschraubt. Das klingt nach einer Kleinigkeit, doch wer zwischen Reißverschluss, Knopfloch und normaler Naht wechselt, tauscht den Fuß an einem Abend viele Male."
-        },
-        "kilder": [
-          "husqvarna-3230-manual-de",
-          "husqvarna-3260-manual-en"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Husqvarna 3220 og Husqvarna 3260 har begge et kraftgir. Du skrur på en bryter, og symaskinen syr sakte med full styrke, ett sting av gangen om det trengs. Det er nyttig i dongeri, og godt for nybegynneren.",
-          "da": "Husqvarna 3220 og Husqvarna 3260 har begge et kraftgear. Du drejer på en kontakt, og symaskinen syr langsomt med fuld styrke, ét sting ad gangen, hvis det er nødvendigt. Det er nyttigt i denim og godt for begynderen.",
-          "sv": "Husqvarna 3220 och Husqvarna 3260 har båda en kraftväxel. Du vrider på en knapp, och symaskinen syr långsamt med full styrka, ett stygn i taget om det behövs. Det är bra i jeanstyg och för nybörjaren.",
-          "en": "The Husqvarna 3220 and Husqvarna 3260 both have a power gear. You turn a switch, and the sewing machine sews slowly at full strength, one stitch at a time if need be. That is useful in denim, and good for beginners.",
-          "de": "Husqvarna 3220 und Husqvarna 3260 haben beide einen Kraftgang. Du legst einen Schalter um, und die Nähmaschine näht langsam mit voller Kraft, bei Bedarf Stich für Stich. Das ist nützlich bei Jeansstoff und gut für alle, die anfangen."
-        },
-        "kilder": [
-          "husqvarna-3220-manual-en",
-          "husqvarna-3260-manual-en"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Jersey og frotté går igjen i alle tre heftene. Stoffene strekker seg, og da ryker en vanlig rettsøm.",
-          "da": "Jersey og frotté går igen i alle tre hæfter. Stofferne strækker sig, og så springer en almindelig ligesøm.",
-          "sv": "Jersey och frotté återkommer i alla tre häftena. Tygerna töjer sig, och då brister en vanlig raksöm.",
-          "en": "Jersey and terry cloth recur in all three booklets. These fabrics stretch, and then an ordinary straight stitch snaps.",
-          "de": "Jersey und Frottee kommen in allen drei Heften immer wieder vor. Diese Stoffe dehnen sich, und dann reißt ein gewöhnlicher Geradstich."
-        },
-        "kilder": [
-          "husqvarna-3220-manual-en",
-          "husqvarna-3230-manual-de",
-          "husqvarna-3260-manual-en"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Fra Husqvarna 3220 til Husqvarna 3260 forsvant smøringen, og trykkfoten kunne klikkes av. Husqvarna 3220 skal smøres, Husqvarna 3260 skal ikke. Husqvarna 3230 har også fot som klikkes av.",
-          "da": "Fra Husqvarna 3220 til Husqvarna 3260 forsvandt smøringen, og trykfoden kunne klikkes af. Husqvarna 3220 skal smøres, Husqvarna 3260 skal ikke. Husqvarna 3230 har også en fod, der klikkes af.",
-          "sv": "Från Husqvarna 3220 till Husqvarna 3260 försvann smörjningen, och pressarfoten kunde klickas av. Husqvarna 3220 ska smörjas, Husqvarna 3260 ska inte det. Husqvarna 3230 har också en fot som klickas av.",
-          "en": "From the Husqvarna 3220 to the Husqvarna 3260, oiling disappeared and the presser foot could be clicked off. The Husqvarna 3220 needs oil, the Husqvarna 3260 does not. The Husqvarna 3230 also has a click-off foot.",
-          "de": "Von der Husqvarna 3220 zur Husqvarna 3260 entfiel das Ölen, und der Nähfuß ließ sich abklicken. Die Husqvarna 3220 muss geölt werden, die Husqvarna 3260 nicht. Auch die Husqvarna 3230 hat einen Klickfuß."
-        },
-        "mellomtittel": {
-          "no": "Kort oppsummert",
-          "da": "Kort opsummeret",
-          "sv": "Kort sammanfattat",
-          "en": "In short",
-          "de": "Kurz zusammengefasst"
-        },
-        "kilder": [
-          "husqvarna-3220-manual-en",
-          "husqvarna-3230-manual-de",
-          "husqvarna-3260-manual-en"
-        ]
-      }
-    ],
-    "veier": [
-      {
-        "slag": "etter",
-        "til": "oljekannen",
-        "tekst": {
-          "no": "Hvordan ble symaskinen kvitt oljen?",
-          "da": "Hvordan slap symaskinen for olien?",
-          "sv": "Hur blev symaskinen av med oljan?",
-          "en": "How did the sewing machine get rid of the oil?",
-          "de": "Wie wurde die Nähmaschine das Öl los?"
-        }
-      }
-    ]
+ "id": "husqvarna-combina-ii",
+ "merke": "Husqvarna",
+ "modell": "Combina II (3220–3260)",
+ "klasse": "3000",
+ "undermerker": [
+  "3220",
+  "3230",
+  "3240",
+  "3260"
+ ],
+ "aar_fra": 1969,
+ "aar_til": 1979,
+ "datering_type": "produksjonsaar",
+ "dato_presisjon": "intervall",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Huskvarna",
+   "region": "",
+   "land": "Sverige",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag",
+  "kam_monster"
+ ],
+ "drivverk": [],
+ "betjening": [
+  "fotpedal"
+ ],
+ "arm": "friarm",
+ "spoleplassering": "spolehus",
+ "gripertype": "",
+ "spolesystem": "",
+ "naalesystem": "15x1",
+ "naal_flat_side": "bak",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "1969–1979",
+    "da": "1969–1979",
+    "sv": "1969–1979",
+    "en": "1969–1979",
+    "de": "1969–1979"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna"
+   ]
+  },
+  "sted": {
+   "tekst": {
+    "no": "Huskvarna, Sverige",
+    "da": "Huskvarna, Sverige",
+    "sv": "Huskvarna, Sverige",
+    "en": "Huskvarna, Sweden",
+    "de": "Huskvarna, Schweden"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-3230-manual-de"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm, zigzagsøm og nyttesting. Antallet varierer.",
+    "da": "Ligesøm, zigzagsøm og nyttesting. Antallet varierer.",
+    "sv": "Raksöm, sicksacksöm och nyttostygn. Antalet varierar.",
+    "en": "Straight, zigzag and utility stitches. The number varies.",
+    "de": "Geradstich, Zickzack und Nutzstiche. Die Anzahl variiert."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-3230-manual-de",
+    "husqvarna-3260-manual-en",
+    "husqvarna-3220-manual-en"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Elektrisk motor med gir",
+    "da": "Elektrisk motor med gear",
+    "sv": "Elektrisk motor med växel",
+    "en": "Electric motor with reduction gear",
+    "de": "Elektromotor mit Getriebe"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-3260-manual-en",
+    "husqvarna-3220-manual-en"
+   ]
+  },
+  "betjening": {
+   "tekst": {
+    "no": "Fotpedal",
+    "da": "Fodpedal",
+    "sv": "Fotpedal",
+    "en": "Foot control",
+    "de": "Fußanlasser"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-3230-manual-de",
+    "husqvarna-3260-manual-en",
+    "husqvarna-3220-manual-en"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Friarm",
+    "da": "Friarm",
+    "sv": "Friarm",
+    "en": "Free arm",
+    "de": "Freiarm"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-3230-manual-de",
+    "husqvarna-3260-manual-en",
+    "heltborg-husqvarna"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Spole i løst spolehus",
+    "da": "Spole i løs spolekapsel",
+    "sv": "Spole i lös spolkapsel",
+    "en": "Bobbin in a removable case",
+    "de": "Spule in loser Spulenkapsel"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-3230-manual-de",
+    "husqvarna-3260-manual-en",
+    "husqvarna-3220-manual-en"
+   ]
+  },
+  "naal": {
+   "tekst": {
+    "no": "705 H (130/705 H)",
+    "da": "705 H (130/705 H)",
+    "sv": "705 H (130/705 H)",
+    "en": "705 H (130/705 H)",
+    "de": "705 H (130/705 H)"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-3230-manual-de",
+    "husqvarna-3260-manual-en",
+    "husqvarna-3220-manual-en"
+   ]
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Flat side vender bort fra deg",
+    "da": "Flad side vender væk fra dig",
+    "sv": "Platt sida vetter bort från dig",
+    "en": "Flat side faces away from you",
+    "de": "Flache Seite von dir weg"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-3260-manual-en"
+   ]
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Voltallet står på et skilt bak på symaskinen. Sammenlign med strømnettet.",
+    "da": "Spændingen står på et skilt bag på symaskinen. Sammenlign med elnettet.",
+    "sv": "Spänningen står på en skylt på symaskinens baksida. Jämför med elnätet.",
+    "en": "The voltage is on a plate at the back of the sewing machine. Compare it with the mains.",
+    "de": "Die Spannung steht auf einem Schild hinten an der Nähmaschine. Vergleiche sie mit dem Stromnetz."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-3230-manual-de",
+    "husqvarna-3260-manual-en"
+   ]
+  }
+ },
+ "kjennetegn": {
+  "no": "Hvit friarmsmaskin med løst sybord, solgt som Husqvarna 3220, Husqvarna 3230, Husqvarna 3240 og Husqvarna 3260.",
+  "da": "Hvid friarmsmaskine med løst sybord, solgt som Husqvarna 3220, Husqvarna 3230, Husqvarna 3240 og Husqvarna 3260.",
+  "sv": "Vit friarmsmaskin med löst sybord, såld som Husqvarna 3220, Husqvarna 3230, Husqvarna 3240 och Husqvarna 3260.",
+  "en": "White free-arm machine with a separate table, sold as Husqvarna 3220, Husqvarna 3230, Husqvarna 3240 and Husqvarna 3260.",
+  "de": "Weiße Freiarmmaschine mit losem Nähtisch, verkauft als Husqvarna 3220, Husqvarna 3230, Husqvarna 3240 und Husqvarna 3260."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "Husqvarna Combina II ble laget fra 1969 til 1979, i flere utgaver med numre fra Husqvarna 3220 til Husqvarna 3260.",
+     "da": "Husqvarna Combina II blev lavet fra 1969 til 1979 i flere udgaver med numre fra Husqvarna 3220 til Husqvarna 3260.",
+     "sv": "Husqvarna Combina II tillverkades från 1969 till 1979, i flera utföranden med nummer från Husqvarna 3220 till Husqvarna 3260.",
+     "en": "The Husqvarna Combina II was made from 1969 to 1979, in several versions numbered Husqvarna 3220 to Husqvarna 3260.",
+     "de": "Die Husqvarna Combina II wurde von 1969 bis 1979 gebaut, in mehreren Ausführungen mit Nummern von Husqvarna 3220 bis Husqvarna 3260."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "Kraftgiret gjør at du kan sy sakte med full kraft. Det er nyttig i tykt stoff og når du trenger god kontroll.",
+     "da": "Kraftgearet gør, at du kan sy langsomt med fuld kraft. Det er nyttigt i tykt stof, og når du har brug for god kontrol.",
+     "sv": "Kraftväxeln gör att du kan sy långsamt med full kraft. Det är användbart i tjockt tyg och när du behöver god kontroll.",
+     "en": "The power gear lets you sew slowly with full power. That helps in thick fabric and when you need good control.",
+     "de": "Mit dem Kraftgang nähst du langsam mit voller Kraft. Das hilft bei dickem Stoff und wenn du genau arbeiten willst."
+    },
+    "kilder": [
+     "husqvarna-3260-manual-en"
+    ]
+   }
+  ]
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Tre hefter, tre søstre",
+   "da": "Tre hæfter, tre søstre",
+   "sv": "Tre häften, tre systrar",
+   "en": "Three booklets, three sisters",
+   "de": "Drei Hefte, drei Schwestern"
+  },
+  "sporsmal": {
+   "no": "Hva forandret seg fra Husqvarna 3220 til Husqvarna 3260?",
+   "da": "Hvad ændrede sig fra Husqvarna 3220 til Husqvarna 3260?",
+   "sv": "Vad förändrades från Husqvarna 3220 till Husqvarna 3260?",
+   "en": "What changed from the Husqvarna 3220 to the Husqvarna 3260?",
+   "de": "Was änderte sich von der Husqvarna 3220 zur Husqvarna 3260?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "Husqvarna Combina II er en serie hvite symaskiner med friarm og løst sybord, laget fra 1969 til 1979. Husqvarna 3220, Husqvarna 3230 og Husqvarna 3260 hører til serien, og de tre heftene viser hva som forandret seg.",
+     "da": "Husqvarna Combina II er en serie hvide symaskiner med friarm og løst sybord, lavet fra 1969 til 1979. Husqvarna 3220, Husqvarna 3230 og Husqvarna 3260 hører til serien, og de tre hæfter viser, hvad der ændrede sig.",
+     "sv": "Husqvarna Combina II är en serie vita symaskiner med friarm och löst sybord, tillverkade från 1969 till 1979. Husqvarna 3220, Husqvarna 3230 och Husqvarna 3260 hör till serien, och de tre häftena visar vad som förändrades.",
+     "en": "The Husqvarna Combina II is a series of white sewing machines with a free arm and a removable table, made from 1969 to 1979. The Husqvarna 3220, Husqvarna 3230 and Husqvarna 3260 belong to the series, and their three booklets show what changed.",
+     "de": "Husqvarna Combina II ist eine Serie weißer Nähmaschinen mit Freiarm und abnehmbarem Anschiebetisch, gebaut von 1969 bis 1979. Husqvarna 3220, Husqvarna 3230 und Husqvarna 3260 gehören dazu, und die drei Hefte zeigen, was sich änderte."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "husqvarna-3220-manual-en",
+     "husqvarna-3230-manual-de",
+     "husqvarna-3260-manual-en"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Eieren av Husqvarna 3220 må fortsatt hente oljekannen. Noen få dråper i hvert hull er nok, for ellers renner oljen ut på stoffet. Eieren av Husqvarna 3260 får en annen beskjed: Symaskinen skal rengjøres, men «need not be oiled», den trenger ikke olje.",
+     "da": "Ejeren af Husqvarna 3220 skal stadig hente oliekanden. Nogle få dråber i hvert hul er nok, for ellers løber olien ud på stoffet. Ejeren af Husqvarna 3260 får en anden besked: Symaskinen skal rengøres, men »need not be oiled«, den behøver ikke olie.",
+     "sv": "Ägaren av Husqvarna 3220 måste fortfarande hämta oljekannan. Några droppar i varje hål räcker, annars rinner oljan ut på tyget. Ägaren av Husqvarna 3260 får ett annat besked: Symaskinen ska rengöras, men ”need not be oiled”, den behöver ingen olja.",
+     "en": "The owner of a Husqvarna 3220 still has to fetch the oil can. A few drops in each hole is enough, otherwise the oil runs onto the fabric. The owner of a Husqvarna 3260 is told something else: the sewing machine must be cleaned, but “need not be oiled”.",
+     "de": "Wer eine Husqvarna 3220 hat, braucht noch das Ölkännchen. Wenige Tropfen je Loch genügen, sonst läuft das Öl auf den Stoff. Für die Husqvarna 3260 gilt etwas anderes: Sie muss gereinigt werden, aber „need not be oiled“, Öl braucht sie nicht."
+    },
+    "kilder": [
+     "husqvarna-3220-manual-en",
+     "husqvarna-3260-manual-en"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Også trykkfoten endret seg. På Husqvarna 3230 og Husqvarna 3260 klikkes den på og av i stedet for å skrus. Det høres ut som en bagatell, men den som veksler mellom glidelås, knapphull og vanlig søm, bytter fot mange ganger på en kveld.",
+     "da": "Trykfoden ændrede sig også. På Husqvarna 3230 og Husqvarna 3260 klikkes den på og af i stedet for at skrues. Det lyder som en bagatel, men den, der skifter mellem lynlås, knaphul og almindelig søm, skifter fod mange gange på en aften.",
+     "sv": "Även pressarfoten förändrades. På Husqvarna 3230 och Husqvarna 3260 klickas den på och av i stället för att skruvas. Det låter som en bagatell, men den som växlar mellan blixtlås, knapphål och vanlig söm byter fot många gånger på en kväll.",
+     "en": "The presser foot changed too. On the Husqvarna 3230 and Husqvarna 3260 it clicks on and off instead of being screwed. That sounds trivial, but anyone switching between zips, buttonholes and ordinary seams changes foot many times in an evening.",
+     "de": "Auch der Nähfuß änderte sich. Bei Husqvarna 3230 und Husqvarna 3260 wird er geklickt statt geschraubt. Das klingt nach einer Kleinigkeit, doch wer zwischen Reißverschluss, Knopfloch und normaler Naht wechselt, tauscht den Fuß an einem Abend viele Male."
+    },
+    "kilder": [
+     "husqvarna-3230-manual-de",
+     "husqvarna-3260-manual-en"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Husqvarna 3220 og Husqvarna 3260 har begge et kraftgir. Du skrur på en bryter, og symaskinen syr sakte med full styrke, ett sting av gangen om det trengs. Det er nyttig i dongeri, og godt for nybegynneren.",
+     "da": "Husqvarna 3220 og Husqvarna 3260 har begge et kraftgear. Du drejer på en kontakt, og symaskinen syr langsomt med fuld styrke, ét sting ad gangen, hvis det er nødvendigt. Det er nyttigt i denim og godt for begynderen.",
+     "sv": "Husqvarna 3220 och Husqvarna 3260 har båda en kraftväxel. Du vrider på en knapp, och symaskinen syr långsamt med full styrka, ett stygn i taget om det behövs. Det är bra i jeanstyg och för nybörjaren.",
+     "en": "The Husqvarna 3220 and Husqvarna 3260 both have a power gear. You turn a switch, and the sewing machine sews slowly at full strength, one stitch at a time if need be. That is useful in denim, and good for beginners.",
+     "de": "Husqvarna 3220 und Husqvarna 3260 haben beide einen Kraftgang. Du legst einen Schalter um, und die Nähmaschine näht langsam mit voller Kraft, bei Bedarf Stich für Stich. Das ist nützlich bei Jeansstoff und gut für alle, die anfangen."
+    },
+    "kilder": [
+     "husqvarna-3220-manual-en",
+     "husqvarna-3260-manual-en"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Jersey og frotté går igjen i alle tre heftene. Stoffene strekker seg, og da ryker en vanlig rettsøm.",
+     "da": "Jersey og frotté går igen i alle tre hæfter. Stofferne strækker sig, og så springer en almindelig ligesøm.",
+     "sv": "Jersey och frotté återkommer i alla tre häftena. Tygerna töjer sig, och då brister en vanlig raksöm.",
+     "en": "Jersey and terry cloth recur in all three booklets. These fabrics stretch, and then an ordinary straight stitch snaps.",
+     "de": "Jersey und Frottee kommen in allen drei Heften immer wieder vor. Diese Stoffe dehnen sich, und dann reißt ein gewöhnlicher Geradstich."
+    },
+    "kilder": [
+     "husqvarna-3220-manual-en",
+     "husqvarna-3230-manual-de",
+     "husqvarna-3260-manual-en"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Fra Husqvarna 3220 til Husqvarna 3260 forsvant smøringen, og trykkfoten kunne klikkes av. Husqvarna 3220 skal smøres, Husqvarna 3260 skal ikke. Husqvarna 3230 har også fot som klikkes av.",
+     "da": "Fra Husqvarna 3220 til Husqvarna 3260 forsvandt smøringen, og trykfoden kunne klikkes af. Husqvarna 3220 skal smøres, Husqvarna 3260 skal ikke. Husqvarna 3230 har også en fod, der klikkes af.",
+     "sv": "Från Husqvarna 3220 till Husqvarna 3260 försvann smörjningen, och pressarfoten kunde klickas av. Husqvarna 3220 ska smörjas, Husqvarna 3260 ska inte det. Husqvarna 3230 har också en fot som klickas av.",
+     "en": "From the Husqvarna 3220 to the Husqvarna 3260, oiling disappeared and the presser foot could be clicked off. The Husqvarna 3220 needs oil, the Husqvarna 3260 does not. The Husqvarna 3230 also has a click-off foot.",
+     "de": "Von der Husqvarna 3220 zur Husqvarna 3260 entfiel das Ölen, und der Nähfuß ließ sich abklicken. Die Husqvarna 3220 muss geölt werden, die Husqvarna 3260 nicht. Auch die Husqvarna 3230 hat einen Klickfuß."
+    },
+    "mellomtittel": {
+     "no": "Kort oppsummert",
+     "da": "Kort opsummeret",
+     "sv": "Kort sammanfattat",
+     "en": "In short",
+     "de": "Kurz zusammengefasst"
+    },
+    "kilder": [
+     "husqvarna-3220-manual-en",
+     "husqvarna-3230-manual-de",
+     "husqvarna-3260-manual-en"
+    ]
+   }
+  ],
+  "veier": [
+   {
+    "slag": "etter",
+    "til": "oljekannen",
+    "tekst": {
+     "no": "Hvordan ble symaskinen kvitt oljen?",
+     "da": "Hvordan slap symaskinen for olien?",
+     "sv": "Hur blev symaskinen av med oljan?",
+     "en": "How did the sewing machine get rid of the oil?",
+     "de": "Wie wurde die Nähmaschine das Öl los?"
+    }
+   }
+  ]
+ }
 }

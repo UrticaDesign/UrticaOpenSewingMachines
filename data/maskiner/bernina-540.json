@@ -1,522 +1,522 @@
 {
-  "id": "bernina-540",
-  "merke": "Bernina",
-  "modell": "Favorit 540",
-  "klasse": "540",
-  "undermerker": [
-    "540-2"
-  ],
-  "aar_fra": 1955,
-  "aar_til": null,
-  "datering_type": "estimat",
-  "dato_presisjon": "aar",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Steckborn",
-      "region": "",
-      "land": "Sveits",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag",
-    "kam_monster"
-  ],
-  "drivverk": [
-    "treadle",
-    "ekstern_motor"
-  ],
-  "betjening": [],
-  "arm": "flat",
-  "spoleplassering": "ukjent",
-  "gripertype": "",
-  "spolesystem": "",
-  "naalesystem": "130 (15x1)",
-  "naal_flat_side": "bak",
-  "materiale": [],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "Trolig fra 1955, etter trykkoden på manualen",
-        "da": "Sandsynligvis fra 1955, efter trykkoden på manualen",
-        "sv": "Troligen från 1955, enligt tryckkoden på manualen",
-        "en": "Probably from 1955, judging by the printing code on the manual",
-        "de": "Wahrscheinlich ab 1955, nach dem Druckcode der Anleitung"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-540-542"
-      ]
-    },
-    "sted": {
-      "tekst": {
-        "no": "Steckborn, Sveits",
-        "da": "Steckborn, Schweiz",
-        "sv": "Steckborn, Schweiz",
-        "en": "Steckborn, Switzerland",
-        "de": "Steckborn, Schweiz"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm, zigzagsøm, blindsøm og elleve pyntesting",
-        "da": "Ligesøm, zigzagsøm, blindsøm og elleve pyntesting",
-        "sv": "Raksöm, sicksacksöm, blindsöm och elva dekorstygn",
-        "en": "Straight stitch, zigzag, blind hem and eleven decorative stitches",
-        "de": "Geradstich, Zickzack, Blindstich und elf Zierstiche"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Tråkking eller motor",
-        "da": "Trædning eller motor",
-        "sv": "Trampning eller motor",
-        "en": "Treadle or motor",
-        "de": "Tretantrieb oder Motor"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-540-542"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Flat plate",
-        "da": "Flad plade",
-        "sv": "Plan bädd",
-        "en": "Flat bed",
-        "de": "Flachbett"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Berninas egen spole, som settes inn fra venstre",
-        "da": "Berninas egen spole, der sættes ind fra venstre",
-        "sv": "Berninas egen spole, som sätts in från vänster",
-        "en": "Bernina's own bobbin, inserted from the left",
-        "de": "Berninas eigene Spule, von links eingesetzt"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "materiale": {
-      "tekst": {
-        "no": "Tannhjul av plast",
-        "da": "Tandhjul af plast",
-        "sv": "Kugghjul av plast",
-        "en": "Plastic gears",
-        "de": "Zahnräder aus Kunststoff"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Flat side bak, lang rille mot deg",
-        "da": "Flad side bagtil, lang rille mod dig",
-        "sv": "Platt sida bakåt, lång ränna mot dig",
-        "en": "Flat side at the back, long groove towards you",
-        "de": "Flache Seite hinten, lange Rille zu dir"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-540-542"
-      ]
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
-        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
-        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
-        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
-        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naal": {
-      "tekst": {
-        "no": "130, også kalt 15x1",
-        "da": "130, også kaldt 15x1",
-        "sv": "130, kallas också 15x1",
-        "en": "130, also called 15x1",
-        "de": "130, auch 15x1 genannt"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-540-542"
-      ]
-    }
-  },
-  "kjennetegn": {
-    "no": "Tråkkemaskin med pyntesting, fra 1960-årene.",
-    "da": "Trædemaskine med pyntesting, fra 1960'erne.",
-    "sv": "Trampmaskin med dekorstygn, från 1960-talet.",
-    "en": "Treadle machine with decorative stitches, from the 1960s.",
-    "de": "Tretmaschine mit Zierstichen aus den 1960er-Jahren."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "Favorit 540 er fra 1960-årene. Selv da fantes det nye symaskiner som ble drevet med føttene.",
-          "da": "Favorit 540 er fra 1960'erne. Selv da fandtes der nye symaskiner, der blev drevet med fødderne.",
-          "sv": "Favorit 540 är från 1960-talet. Även då fanns det nya symaskiner som drevs med fötterna.",
-          "en": "The Favorit 540 is from the 1960s. Even then there were new sewing machines powered by foot.",
-          "de": "Die Favorit 540 stammt aus den 1960er-Jahren. Selbst damals gab es noch neue Nähmaschinen mit Fußantrieb."
-        },
-        "kilder": [
-          "nmv-bernina"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "Den syr elleve pyntesting og blindsøm uten strøm.",
-          "da": "Den syr elleve pyntesting og blindsøm uden strøm.",
-          "sv": "Den syr elva dekorstygn och blindsöm utan ström.",
-          "en": "It sews eleven decorative stitches and a blind hem without electricity.",
-          "de": "Sie näht elf Zierstiche und Blindstich ganz ohne Strom."
-        },
-        "kilder": [
-          "nmv-bernina"
-        ]
-      }
-    ]
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Den nye i det gamle bordet",
-      "da": "Den nye i det gamle bord",
-      "sv": "Den nya i det gamla bordet",
-      "en": "The new one in the old table",
-      "de": "Die Neue im alten Tisch"
-    },
-    "sporsmal": {
-      "no": "Hva gjorde man med tråkkebordet da strømmen var kommet?",
-      "da": "Hvad gjorde man med trædebordet, da strømmen var kommet?",
-      "sv": "Vad gjorde man med trampbordet när strömmen hade kommit?",
-      "en": "What did people do with the treadle table once electricity had arrived?",
-      "de": "Was machte man mit dem Tretgestell, als der Strom da war?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "I mange stuer sto det allerede et tråkkebord da den elektriske symaskinen kom. Bernina Favorit 540 passet for dem som ville beholde bordet. Den kunne settes ned i det og tråkkes, men også leveres med motor, og da styres farten med kne eller fot.",
-          "da": "I mange stuer stod der allerede et trædebord, da den elektriske symaskine kom. Bernina Favorit 540 passede til dem, der ville beholde bordet. Den kunne sættes ned i det og trædes, men også leveres med motor, og så styres farten med knæ eller fod.",
-          "sv": "I många vardagsrum stod det redan ett trampbord när den elektriska symaskinen kom. Bernina Favorit 540 passade dem som ville behålla bordet. Den kunde sättas ner i det och trampas, men också levereras med motor, och då styrs farten med knä eller fot.",
-          "en": "In many living rooms a treadle table was already standing there when the electric sewing machine came. The Bernina Favorit 540 suited those who wanted to keep the table. It could be set into it and treadled, but was also supplied with a motor, and the speed is then controlled by knee or foot.",
-          "de": "In vielen Stuben stand schon ein Tretgestell, als die elektrische Nähmaschine kam. Die Bernina Favorit 540 passte zu allen, die das Gestell behalten wollten. Sie ließ sich darin versenken und treten, wurde aber auch mit Motor geliefert, und dann wird das Tempo mit Knie oder Fuß gesteuert."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Bernina i Steckborn i Sveits ga den samme automatikk som [[maskin-bernina-530|Bernina Record 530]], men uten friarm. Tolv pyntesting ligger innebygd.",
-          "da": "Bernina i Steckborn i Schweiz gav den samme automatik som [[maskin-bernina-530|Bernina Record 530]], men uden friarm. Tolv pyntesting er indbygget.",
-          "sv": "Bernina i Steckborn i Schweiz gav den samma automatik som [[maskin-bernina-530|Bernina Record 530]], men utan friarm. Tolv dekorstygn är inbyggda.",
-          "en": "Bernina in Steckborn in Switzerland gave it the same automatic stitches as the [[maskin-bernina-530|Bernina Record 530]], but no free arm. Twelve decorative stitches are built in.",
-          "de": "Bernina in Steckborn in der Schweiz gab ihr dieselbe Automatik wie der [[maskin-bernina-530|Bernina Record 530]], aber keinen Freiarm. Zwölf Zierstiche sind eingebaut."
-        },
-        "kilder": [
-          "tailororfailure-bernina-640"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Den er oppgitt som en modell fra 1960-årene. Manualen tyder på noe annet. Bakpå står trykkoden «55/11 540/542», og det betyr trolig november 1955. Oppgaven om 1960-årene gjelder Bernina Favorit 540-2, som kan være en senere utgave.",
-          "da": "Den er angivet som en model fra 1960'erne. Manualen tyder på noget andet. Bagpå står trykkoden «55/11 540/542», og det betyder sandsynligvis november 1955. Oplysningen om 1960'erne gælder Bernina Favorit 540-2, som kan være en senere udgave.",
-          "sv": "Den uppges vara en modell från 1960-talet. Manualen tyder på något annat. På baksidan står tryckkoden «55/11 540/542», och det betyder troligen november 1955. Uppgiften om 1960-talet gäller Bernina Favorit 540-2, som kan vara en senare version.",
-          "en": "It is listed as a model from the 1960s. The manual suggests otherwise. The printing code «55/11 540/542» is on the back, and it probably means November 1955. The information about the 1960s concerns the Bernina Favorit 540-2, which may be a later version.",
-          "de": "Sie ist als Modell der 1960er-Jahre angegeben. Die Anleitung deutet auf etwas anderes hin. Hinten steht der Druckcode «55/11 540/542», und das bedeutet wahrscheinlich November 1955. Die Angabe zu den 1960er-Jahren gilt der Bernina Favorit 540-2, die eine spätere Ausführung sein kann."
-        },
-        "kilder": [
-          "nmv-bernina",
-          "bernina-manual-540-542"
-        ],
-        "mellomtittel": {
-          "no": "Eldre enn mange tror",
-          "da": "Ældre, end mange tror",
-          "sv": "Äldre än många tror",
-          "en": "Older than many think",
-          "de": "Älter, als viele glauben"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Søsteren [[maskin-bernina-542|Bernina 542]] syr zigzag, men ikke pyntesting. Senere kom [[maskin-bernina-640|Bernina Favorit 640]], som også fikk automatisk knapphull.",
-          "da": "Søsteren [[maskin-bernina-542|Bernina 542]] syr zigzag, men ikke pyntesting. Senere kom [[maskin-bernina-640|Bernina Favorit 640]], som også fik automatisk knaphul.",
-          "sv": "Systern [[maskin-bernina-542|Bernina 542]] syr sicksack men inte dekorstygn. Senare kom [[maskin-bernina-640|Bernina Favorit 640]], som också fick automatiskt knapphål.",
-          "en": "Its sister, the [[maskin-bernina-542|Bernina 542]], sews zigzag but not decorative stitches. Later came the [[maskin-bernina-640|Bernina Favorit 640]], which also gained an automatic buttonhole.",
-          "de": "Die Schwester [[maskin-bernina-542|Bernina 542]] näht Zickzack, aber keine Zierstiche. Später kam die [[maskin-bernina-640|Bernina Favorit 640]], die auch ein automatisches Knopfloch erhielt."
-        },
-        "kilder": [
-          "bernina-manual-640-642"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Den har flat plate og trykkføtter som smekkes på. Snellene står på to pinner bak på armen.",
-          "da": "Den har flad plade og trykfødder, der klikkes på. Trådrullerne står på to pinde bag på armen.",
-          "sv": "Den har plan platta och pressarfötter som snäpps på. Trådrullarna står på två pinnar baktill på armen.",
-          "en": "It has a flat bed and snap-on presser feet. The spools stand on two pins at the back of the arm.",
-          "de": "Sie hat ein Flachbett und Nähfüße zum Aufstecken. Die Garnrollen stehen auf zwei Stiften hinten am Arm."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ],
-        "mellomtittel": {
-          "no": "Slik kjenner du den igjen",
-          "da": "Sådan kender du den igen",
-          "sv": "Så känner du igen den",
-          "en": "How to recognise it",
-          "de": "So erkennst du sie"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Sett nålen og trådgiveren øverst. Nålen skal være av system 130, også kalt 15x1, med den lange rillen mot deg.",
-          "da": "Sæt nålen og trådgiveren øverst. Nålen skal være af system 130, også kaldt 15x1, med den lange rille mod dig.",
-          "sv": "Ställ nålen och trådgivaren överst. Nålen ska vara av system 130, kallas också 15x1, med den långa rännan mot dig.",
-          "en": "Raise the needle and the take-up lever to the top. The needle should be system 130, also called 15x1, with the long groove facing you.",
-          "de": "Stelle Nadel und Fadenhebel ganz nach oben. Die Nadel muss System 130 sein, auch 15x1 genannt, mit der langen Rille zu dir."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ],
-        "mellomtittel": {
-          "no": "Træ overtråden",
-          "da": "Tråd overtråden",
-          "sv": "Trä övertråden",
-          "en": "Thread the upper thread",
-          "de": "Oberfaden einfädeln"
-        },
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Sett snellen på en av pinnene bak, og før tråden gjennom det bakerste og så det fremste øyet på toppen.",
-          "da": "Sæt trådrullen på en af pindene bagtil, og før tråden gennem det bageste og så det forreste øje på toppen.",
-          "sv": "Sätt trådrullen på en av pinnarna baktill och för tråden genom den bakre och sedan den främre öglan på ovansidan.",
-          "en": "Put the spool on one of the pins at the back, and take the thread through the rear and then the front eye on the top.",
-          "de": "Setze die Garnrolle auf einen der Stifte hinten und führe den Faden oben durch die hintere und dann die vordere Öse."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Før den ned mellom spenningsskivene. Det er to spor, og med én tråd er det likegyldig hvilket du bruker.",
-          "da": "Før den ned mellem spændingsskiverne. Der er to spor, og med én tråd er det lige meget, hvilket du bruger.",
-          "sv": "För ner den mellan spänningsskivorna. Det finns två spår, och med en tråd spelar det ingen roll vilket du använder.",
-          "en": "Take it down between the tension discs. There are two slots, and with a single thread it does not matter which you use.",
-          "de": "Führe ihn zwischen den Spannungsscheiben hinunter. Es gibt zwei Schlitze, und mit einem Faden ist es gleich, welchen du nimmst."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Før den opp gjennom trådgiveren, ned bak pinnen og gjennom føringen på nålholderen.",
-          "da": "Før den op gennem trådgiveren, ned bag pinden og gennem føringen på nåleholderen.",
-          "sv": "För upp den genom trådgivaren, ner bakom pinnen och genom trådledaren på nålhållaren.",
-          "en": "Take it up through the take-up lever, down behind the pin and through the guide on the needle holder.",
-          "de": "Führe ihn durch den Fadenhebel nach oben, hinter dem Stift hinunter und durch die Führung am Nadelhalter."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Træ nålen forfra og bakover.",
-          "da": "Tråd nålen forfra og bagud.",
-          "sv": "Trä nålen framifrån och bakåt.",
-          "en": "Thread the needle from front to back.",
-          "de": "Fädle die Nadel von vorn nach hinten ein."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Griperen sitter under en skyveplate, og den skal ikke skrus ut.",
-          "da": "Griberen sidder under en skydeplade, og den skal ikke skrues ud.",
-          "sv": "Griparen sitter under en skjutplåt, och den ska inte skruvas ut.",
-          "en": "The hook sits under a slide plate, and it should not be unscrewed.",
-          "de": "Der Greifer sitzt unter einer Schiebeplatte und soll nicht herausgeschraubt werden."
-        },
-        "kilder": [],
-        "mellomtittel": {
-          "no": "Når tråden sitter fast i griperen",
-          "da": "Når tråden sidder fast i griberen",
-          "sv": "När tråden sitter fast i griparen",
-          "en": "When the thread is stuck in the hook",
-          "de": "Wenn der Faden im Greifer festsitzt"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Ta ut støpselet hvis symaskinen har motor. Ta tråden ut av nålen.",
-          "da": "Tag stikket ud, hvis symaskinen har motor. Tag tråden ud af nålen.",
-          "sv": "Dra ur kontakten om symaskinen har motor. Ta ut tråden ur nålen.",
-          "en": "Pull out the plug if the sewing machine has a motor. Take the thread out of the needle.",
-          "de": "Zieh den Stecker, falls die Nähmaschine einen Motor hat. Nimm den Faden aus der Nadel."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Vipp symaskinen bakover, og fjern trådendene du ser.",
-          "da": "Vip symaskinen bagover, og fjern de trådender, du ser.",
-          "sv": "Fäll symaskinen bakåt och ta bort trådändarna du ser.",
-          "en": "Tip the sewing machine back, and remove the thread ends you can see.",
-          "de": "Kippe die Nähmaschine nach hinten und entferne die Fadenenden, die du siehst."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Ha litt olje i sporet, og vent ett til to minutter.",
-          "da": "Kom lidt olie i sporet, og vent et til to minutter.",
-          "sv": "Droppa lite olja i spåret och vänta en till två minuter.",
-          "en": "Put a little oil in the groove, and wait one to two minutes.",
-          "de": "Gib etwas Öl in die Bahn und warte ein bis zwei Minuten."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Vri hjulet fram og tilbake til tråden er kuttet, og plukk ut bitene.",
-          "da": "Drej hjulet frem og tilbage, til tråden er klippet over, og pil stykkerne ud.",
-          "sv": "Vrid hjulet fram och tillbaka tills tråden är avskuren och plocka ut bitarna.",
-          "en": "Turn the handwheel back and forth until the thread is cut, and pick out the pieces.",
-          "de": "Drehe das Handrad hin und her, bis der Faden durchtrennt ist, und zupfe die Stücke heraus."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Bruk ikke skrutrekker eller saks. Stålet er herdet så hardt at det kan sprekke.",
-          "da": "Brug ikke skruetrækker eller saks. Stålet er hærdet så hårdt, at det kan sprænge.",
-          "sv": "Använd inte skruvmejsel eller sax. Stålet är så hårt härdat att det kan spricka.",
-          "en": "Do not use a screwdriver or scissors. The steel is hardened so much that it can crack.",
-          "de": "Nimm weder Schraubenzieher noch Schere. Der Stahl ist so stark gehärtet, dass er springen kann."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Trådspenningen er normal når den hvite ringen står rett under streken. Smør ved de hvite strekene i manualen og de røde merkene på symaskinen, og alltid før du syr. Har den stått kaldt, trenger oljen omtrent en time i et varmt rom.",
-          "da": "Trådspændingen er normal, når den hvide ring står lige under stregen. Smør ved de hvide streger i manualen og de røde mærker på symaskinen, og altid før du syr. Har den stået koldt, skal olien have omkring en time i et varmt rum.",
-          "sv": "Trådspänningen är normal när den vita ringen står mitt under strecket. Smörj vid de vita strecken i manualen och de röda märkena på symaskinen, och alltid innan du syr. Har den stått kallt behöver oljan ungefär en timme i ett varmt rum.",
-          "en": "The thread tension is normal when the white ring is directly below the line. Oil at the white lines in the manual and the red marks on the sewing machine, and always before you sew. If it has stood in the cold, the oil needs about an hour in a warm room.",
-          "de": "Die Fadenspannung ist normal, wenn der weiße Ring genau unter dem Strich steht. Öle an den weißen Strichen in der Anleitung und den roten Marken an der Nähmaschine, und immer vor dem Nähen. Hat sie kalt gestanden, braucht das Öl etwa eine Stunde in einem warmen Raum."
-        },
-        "kilder": [
-          "bernina-manual-540-542"
-        ],
-        "mellomtittel": {
-          "no": "Tips når du syr og steller den",
-          "da": "Tips, når du syr og plejer den",
-          "sv": "Tips när du syr och sköter den",
-          "en": "Tips for sewing and care",
-          "de": "Tipps zum Nähen und zur Pflege"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Går den lett for hånd, men tungt når du tråkker, er remmen for stram. Vær varsom hvis noe hugger: tannhjulene i Bernina Favorit 540-2 er av plast, og ifølge en tysk samler er symaskinen ferdig hvis ett av dem ryker.",
-          "da": "Går den let med hånden, men tungt, når du træder, er remmen for stram. Vær forsigtig, hvis noget hugger: tandhjulene i Bernina Favorit 540-2 er af plast, og ifølge en tysk samler er symaskinen færdig, hvis et af dem knækker.",
-          "sv": "Går den lätt för hand, men tungt när du trampar, är remmen för stram. Var försiktig om något hugger: kugghjulen i Bernina Favorit 540-2 är av plast, och enligt en tysk samlare är symaskinen slut om ett av dem går av.",
-          "en": "If it runs easily by hand but heavily when you treadle, the belt is too tight. Be careful if something catches: the gears in the Bernina Favorit 540-2 are plastic, and according to a German collector the sewing machine is finished if one of them breaks.",
-          "de": "Läuft sie von Hand leicht, beim Treten aber schwer, ist der Riemen zu straff. Sei vorsichtig, wenn etwas hakt: Die Zahnräder der Bernina Favorit 540-2 sind aus Kunststoff, und laut einem deutschen Sammler ist die Nähmaschine am Ende, wenn eines davon bricht."
-        },
-        "kilder": [
-          "bernina-manual-540-542",
-          "nmv-bernina"
-        ]
-      }
-    ],
-    "veier": [
-      {
-        "slag": "samtidig",
-        "til": "maskin-bernina-530",
-        "tekst": {
-          "no": "Den samme automatikken på en friarm.",
-          "da": "Den samme automatik på en friarm.",
-          "sv": "Samma automatik på en friarm.",
-          "en": "The same automatic stitches on a free arm.",
-          "de": "Dieselbe Automatik auf einem Freiarm."
-        }
-      },
-      {
-        "slag": "etter",
-        "til": "maskin-bernina-640",
-        "tekst": {
-          "no": "Favoriten med automatisk knapphull.",
-          "da": "Favoritten med automatisk knaphul.",
-          "sv": "Favoriten med automatiskt knapphål.",
-          "en": "The Favorit with an automatic buttonhole.",
-          "de": "Die Favorit mit automatischem Knopfloch."
-        }
-      }
-    ],
-    "erstatter_omtale": true
+ "id": "bernina-540",
+ "merke": "Bernina",
+ "modell": "Favorit 540",
+ "klasse": "540",
+ "undermerker": [
+  "540-2"
+ ],
+ "aar_fra": 1955,
+ "aar_til": null,
+ "datering_type": "estimat",
+ "dato_presisjon": "aar",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Steckborn",
+   "region": "",
+   "land": "Sveits",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag",
+  "kam_monster"
+ ],
+ "drivverk": [
+  "treadle",
+  "ekstern_motor"
+ ],
+ "betjening": [],
+ "arm": "flat",
+ "spoleplassering": "ukjent",
+ "gripertype": "",
+ "spolesystem": "",
+ "naalesystem": "130 (15x1)",
+ "naal_flat_side": "bak",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "Trolig fra 1955, etter trykkoden på manualen",
+    "da": "Sandsynligvis fra 1955, efter trykkoden på manualen",
+    "sv": "Troligen från 1955, enligt tryckkoden på manualen",
+    "en": "Probably from 1955, judging by the printing code on the manual",
+    "de": "Wahrscheinlich ab 1955, nach dem Druckcode der Anleitung"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-540-542"
+   ]
+  },
+  "sted": {
+   "tekst": {
+    "no": "Steckborn, Sveits",
+    "da": "Steckborn, Schweiz",
+    "sv": "Steckborn, Schweiz",
+    "en": "Steckborn, Switzerland",
+    "de": "Steckborn, Schweiz"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm, zigzagsøm, blindsøm og elleve pyntesting",
+    "da": "Ligesøm, zigzagsøm, blindsøm og elleve pyntesting",
+    "sv": "Raksöm, sicksacksöm, blindsöm och elva dekorstygn",
+    "en": "Straight stitch, zigzag, blind hem and eleven decorative stitches",
+    "de": "Geradstich, Zickzack, Blindstich und elf Zierstiche"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Tråkking eller motor",
+    "da": "Trædning eller motor",
+    "sv": "Trampning eller motor",
+    "en": "Treadle or motor",
+    "de": "Tretantrieb oder Motor"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-540-542"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Flat plate",
+    "da": "Flad plade",
+    "sv": "Plan bädd",
+    "en": "Flat bed",
+    "de": "Flachbett"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Berninas egen spole, som settes inn fra venstre",
+    "da": "Berninas egen spole, der sættes ind fra venstre",
+    "sv": "Berninas egen spole, som sätts in från vänster",
+    "en": "Bernina's own bobbin, inserted from the left",
+    "de": "Berninas eigene Spule, von links eingesetzt"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "materiale": {
+   "tekst": {
+    "no": "I utgaven 540-2 er noen av tannhjulene av plast",
+    "da": "I udgaven 540-2 er nogle af tandhjulene af plast",
+    "sv": "I utgåvan 540-2 är några av kugghjulen av plast",
+    "en": "In the 540-2 version some of the gears are plastic",
+    "de": "In der Ausführung 540-2 sind einige Zahnräder aus Kunststoff"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Flat side bak, lang rille mot deg",
+    "da": "Flad side bagtil, lang rille mod dig",
+    "sv": "Platt sida bakåt, lång ränna mot dig",
+    "en": "Flat side at the back, long groove towards you",
+    "de": "Flache Seite hinten, lange Rille zu dir"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-540-542"
+   ]
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+    "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+    "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+    "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+    "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naal": {
+   "tekst": {
+    "no": "130, også kalt 15x1",
+    "da": "130, også kaldt 15x1",
+    "sv": "130, kallas också 15x1",
+    "en": "130, also called 15x1",
+    "de": "130, auch 15x1 genannt"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-540-542"
+   ]
+  }
+ },
+ "kjennetegn": {
+  "no": "Tråkkemaskin med pyntesting, trolig fra 1955.",
+  "da": "Trædemaskine med pyntesting, sandsynligvis fra 1955.",
+  "sv": "Trampmaskin med dekorstygn, troligen från 1955.",
+  "en": "Treadle machine with decorative stitches, probably from 1955.",
+  "de": "Tretmaschine mit Zierstichen wahrscheinlich von 1955."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "Bernina Favorit 540 er trolig fra 1955. Også da fantes det nye symaskiner som ble drevet med føttene.",
+     "da": "Bernina Favorit 540 er sandsynligvis fra 1955. Også da fandtes der nye symaskiner, der blev drevet med fødderne.",
+     "sv": "Bernina Favorit 540 är troligen från 1955. Även då fanns det nya symaskiner som drevs med fötterna.",
+     "en": "The Bernina Favorit 540 is probably from 1955. Even then there were new sewing machines powered by foot.",
+     "de": "Die Bernina Favorit 540 stammt wahrscheinlich von 1955. Auch damals gab es neue Nähmaschinen mit Fußantrieb."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "Den syr elleve pyntesting og blindsøm uten strøm.",
+     "da": "Den syr elleve pyntesting og blindsøm uden strøm.",
+     "sv": "Den syr elva dekorstygn och blindsöm utan ström.",
+     "en": "It sews eleven decorative stitches and a blind hem without electricity.",
+     "de": "Sie näht elf Zierstiche und Blindstich ganz ohne Strom."
+    },
+    "kilder": [
+     "nmv-bernina"
+    ]
+   }
+  ]
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Den nye i det gamle bordet",
+   "da": "Den nye i det gamle bord",
+   "sv": "Den nya i det gamla bordet",
+   "en": "The new one in the old table",
+   "de": "Die Neue im alten Tisch"
+  },
+  "sporsmal": {
+   "no": "Hva gjorde man med tråkkebordet da strømmen var kommet?",
+   "da": "Hvad gjorde man med trædebordet, da strømmen var kommet?",
+   "sv": "Vad gjorde man med trampbordet när strömmen hade kommit?",
+   "en": "What did people do with the treadle table once electricity had arrived?",
+   "de": "Was machte man mit dem Tretgestell, als der Strom da war?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "I mange stuer sto det allerede et tråkkebord da den elektriske symaskinen kom. Bernina Favorit 540 passet for dem som ville beholde bordet. Den kunne settes ned i det og tråkkes, men også leveres med motor, og da styres farten med kne eller fot.",
+     "da": "I mange stuer stod der allerede et trædebord, da den elektriske symaskine kom. Bernina Favorit 540 passede til dem, der ville beholde bordet. Den kunne sættes ned i det og trædes, men også leveres med motor, og så styres farten med knæ eller fod.",
+     "sv": "I många vardagsrum stod det redan ett trampbord när den elektriska symaskinen kom. Bernina Favorit 540 passade dem som ville behålla bordet. Den kunde sättas ner i det och trampas, men också levereras med motor, och då styrs farten med knä eller fot.",
+     "en": "In many living rooms a treadle table was already standing there when the electric sewing machine came. The Bernina Favorit 540 suited those who wanted to keep the table. It could be set into it and treadled, but was also supplied with a motor, and the speed is then controlled by knee or foot.",
+     "de": "In vielen Stuben stand schon ein Tretgestell, als die elektrische Nähmaschine kam. Die Bernina Favorit 540 passte zu allen, die das Gestell behalten wollten. Sie ließ sich darin versenken und treten, wurde aber auch mit Motor geliefert, und dann wird das Tempo mit Knie oder Fuß gesteuert."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Bernina i Steckborn i Sveits ga den samme automatikk som [[maskin-bernina-530|Bernina Record 530]], men uten friarm. Tolv pyntesting ligger innebygd.",
+     "da": "Bernina i Steckborn i Schweiz gav den samme automatik som [[maskin-bernina-530|Bernina Record 530]], men uden friarm. Tolv pyntesting er indbygget.",
+     "sv": "Bernina i Steckborn i Schweiz gav den samma automatik som [[maskin-bernina-530|Bernina Record 530]], men utan friarm. Tolv dekorstygn är inbyggda.",
+     "en": "Bernina in Steckborn in Switzerland gave it the same automatic stitches as the [[maskin-bernina-530|Bernina Record 530]], but no free arm. Twelve decorative stitches are built in.",
+     "de": "Bernina in Steckborn in der Schweiz gab ihr dieselbe Automatik wie der [[maskin-bernina-530|Bernina Record 530]], aber keinen Freiarm. Zwölf Zierstiche sind eingebaut."
+    },
+    "kilder": [
+     "tailororfailure-bernina-640"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Den er oppgitt som en modell fra 1960-årene. Manualen tyder på noe annet. Bakpå står trykkoden «55/11 540/542», og det betyr trolig november 1955. Oppgaven om 1960-årene gjelder Bernina Favorit 540-2, som kan være en senere utgave.",
+     "da": "Den er angivet som en model fra 1960'erne. Manualen tyder på noget andet. Bagpå står trykkoden «55/11 540/542», og det betyder sandsynligvis november 1955. Oplysningen om 1960'erne gælder Bernina Favorit 540-2, som kan være en senere udgave.",
+     "sv": "Den uppges vara en modell från 1960-talet. Manualen tyder på något annat. På baksidan står tryckkoden «55/11 540/542», och det betyder troligen november 1955. Uppgiften om 1960-talet gäller Bernina Favorit 540-2, som kan vara en senare version.",
+     "en": "It is listed as a model from the 1960s. The manual suggests otherwise. The printing code «55/11 540/542» is on the back, and it probably means November 1955. The information about the 1960s concerns the Bernina Favorit 540-2, which may be a later version.",
+     "de": "Sie ist als Modell der 1960er-Jahre angegeben. Die Anleitung deutet auf etwas anderes hin. Hinten steht der Druckcode «55/11 540/542», und das bedeutet wahrscheinlich November 1955. Die Angabe zu den 1960er-Jahren gilt der Bernina Favorit 540-2, die eine spätere Ausführung sein kann."
+    },
+    "kilder": [
+     "nmv-bernina",
+     "bernina-manual-540-542"
+    ],
+    "mellomtittel": {
+     "no": "Eldre enn mange tror",
+     "da": "Ældre, end mange tror",
+     "sv": "Äldre än många tror",
+     "en": "Older than many think",
+     "de": "Älter, als viele glauben"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Søsteren [[maskin-bernina-542|Bernina 542]] syr zigzag, men ikke pyntesting. Senere kom [[maskin-bernina-640|Bernina Favorit 640]], som også fikk automatisk knapphull.",
+     "da": "Søsteren [[maskin-bernina-542|Bernina 542]] syr zigzag, men ikke pyntesting. Senere kom [[maskin-bernina-640|Bernina Favorit 640]], som også fik automatisk knaphul.",
+     "sv": "Systern [[maskin-bernina-542|Bernina 542]] syr sicksack men inte dekorstygn. Senare kom [[maskin-bernina-640|Bernina Favorit 640]], som också fick automatiskt knapphål.",
+     "en": "Its sister, the [[maskin-bernina-542|Bernina 542]], sews zigzag but not decorative stitches. Later came the [[maskin-bernina-640|Bernina Favorit 640]], which also gained an automatic buttonhole.",
+     "de": "Die Schwester [[maskin-bernina-542|Bernina 542]] näht Zickzack, aber keine Zierstiche. Später kam die [[maskin-bernina-640|Bernina Favorit 640]], die auch ein automatisches Knopfloch erhielt."
+    },
+    "kilder": [
+     "bernina-manual-640-642"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Den har flat plate og trykkføtter som smekkes på. Snellene står på to pinner bak på armen.",
+     "da": "Den har flad plade og trykfødder, der klikkes på. Trådrullerne står på to pinde bag på armen.",
+     "sv": "Den har plan platta och pressarfötter som snäpps på. Trådrullarna står på två pinnar baktill på armen.",
+     "en": "It has a flat bed and snap-on presser feet. The spools stand on two pins at the back of the arm.",
+     "de": "Sie hat ein Flachbett und Nähfüße zum Aufstecken. Die Garnrollen stehen auf zwei Stiften hinten am Arm."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ],
+    "mellomtittel": {
+     "no": "Slik kjenner du den igjen",
+     "da": "Sådan kender du den igen",
+     "sv": "Så känner du igen den",
+     "en": "How to recognise it",
+     "de": "So erkennst du sie"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Sett nålen og trådgiveren øverst. Nålen skal være av system 130, også kalt 15x1, med den lange rillen mot deg.",
+     "da": "Sæt nålen og trådgiveren øverst. Nålen skal være af system 130, også kaldt 15x1, med den lange rille mod dig.",
+     "sv": "Ställ nålen och trådgivaren överst. Nålen ska vara av system 130, kallas också 15x1, med den långa rännan mot dig.",
+     "en": "Raise the needle and the take-up lever to the top. The needle should be system 130, also called 15x1, with the long groove facing you.",
+     "de": "Stelle Nadel und Fadenhebel ganz nach oben. Die Nadel muss System 130 sein, auch 15x1 genannt, mit der langen Rille zu dir."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ],
+    "mellomtittel": {
+     "no": "Træ overtråden",
+     "da": "Tråd overtråden",
+     "sv": "Trä övertråden",
+     "en": "Thread the upper thread",
+     "de": "Oberfaden einfädeln"
+    },
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Sett snellen på en av pinnene bak, og før tråden gjennom det bakerste og så det fremste øyet på toppen.",
+     "da": "Sæt trådrullen på en af pindene bagtil, og før tråden gennem det bageste og så det forreste øje på toppen.",
+     "sv": "Sätt trådrullen på en av pinnarna baktill och för tråden genom den bakre och sedan den främre öglan på ovansidan.",
+     "en": "Put the spool on one of the pins at the back, and take the thread through the rear and then the front eye on the top.",
+     "de": "Setze die Garnrolle auf einen der Stifte hinten und führe den Faden oben durch die hintere und dann die vordere Öse."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Før den ned mellom spenningsskivene. Det er to spor, og med én tråd er det likegyldig hvilket du bruker.",
+     "da": "Før den ned mellem spændingsskiverne. Der er to spor, og med én tråd er det lige meget, hvilket du bruger.",
+     "sv": "För ner den mellan spänningsskivorna. Det finns två spår, och med en tråd spelar det ingen roll vilket du använder.",
+     "en": "Take it down between the tension discs. There are two slots, and with a single thread it does not matter which you use.",
+     "de": "Führe ihn zwischen den Spannungsscheiben hinunter. Es gibt zwei Schlitze, und mit einem Faden ist es gleich, welchen du nimmst."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Før den opp gjennom trådgiveren, ned bak pinnen og gjennom føringen på nålholderen.",
+     "da": "Før den op gennem trådgiveren, ned bag pinden og gennem føringen på nåleholderen.",
+     "sv": "För upp den genom trådgivaren, ner bakom pinnen och genom trådledaren på nålhållaren.",
+     "en": "Take it up through the take-up lever, down behind the pin and through the guide on the needle holder.",
+     "de": "Führe ihn durch den Fadenhebel nach oben, hinter dem Stift hinunter und durch die Führung am Nadelhalter."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Træ nålen forfra og bakover.",
+     "da": "Tråd nålen forfra og bagud.",
+     "sv": "Trä nålen framifrån och bakåt.",
+     "en": "Thread the needle from front to back.",
+     "de": "Fädle die Nadel von vorn nach hinten ein."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Griperen sitter under en skyveplate, og den skal ikke skrus ut.",
+     "da": "Griberen sidder under en skydeplade, og den skal ikke skrues ud.",
+     "sv": "Griparen sitter under en skjutplåt, och den ska inte skruvas ut.",
+     "en": "The hook sits under a slide plate, and it should not be unscrewed.",
+     "de": "Der Greifer sitzt unter einer Schiebeplatte und soll nicht herausgeschraubt werden."
+    },
+    "kilder": [],
+    "mellomtittel": {
+     "no": "Når tråden sitter fast i griperen",
+     "da": "Når tråden sidder fast i griberen",
+     "sv": "När tråden sitter fast i griparen",
+     "en": "When the thread is stuck in the hook",
+     "de": "Wenn der Faden im Greifer festsitzt"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Ta ut støpselet hvis symaskinen har motor. Ta tråden ut av nålen.",
+     "da": "Tag stikket ud, hvis symaskinen har motor. Tag tråden ud af nålen.",
+     "sv": "Dra ur kontakten om symaskinen har motor. Ta ut tråden ur nålen.",
+     "en": "Pull out the plug if the sewing machine has a motor. Take the thread out of the needle.",
+     "de": "Zieh den Stecker, falls die Nähmaschine einen Motor hat. Nimm den Faden aus der Nadel."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Vipp symaskinen bakover, og fjern trådendene du ser.",
+     "da": "Vip symaskinen bagover, og fjern de trådender, du ser.",
+     "sv": "Fäll symaskinen bakåt och ta bort trådändarna du ser.",
+     "en": "Tip the sewing machine back, and remove the thread ends you can see.",
+     "de": "Kippe die Nähmaschine nach hinten und entferne die Fadenenden, die du siehst."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Ha litt olje i sporet, og vent ett til to minutter.",
+     "da": "Kom lidt olie i sporet, og vent et til to minutter.",
+     "sv": "Droppa lite olja i spåret och vänta en till två minuter.",
+     "en": "Put a little oil in the groove, and wait one to two minutes.",
+     "de": "Gib etwas Öl in die Bahn und warte ein bis zwei Minuten."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Vri hjulet fram og tilbake til tråden er kuttet, og plukk ut bitene.",
+     "da": "Drej hjulet frem og tilbage, til tråden er klippet over, og pil stykkerne ud.",
+     "sv": "Vrid hjulet fram och tillbaka tills tråden är avskuren och plocka ut bitarna.",
+     "en": "Turn the handwheel back and forth until the thread is cut, and pick out the pieces.",
+     "de": "Drehe das Handrad hin und her, bis der Faden durchtrennt ist, und zupfe die Stücke heraus."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Bruk ikke skrutrekker eller saks. Stålet er herdet så hardt at det kan sprekke.",
+     "da": "Brug ikke skruetrækker eller saks. Stålet er hærdet så hårdt, at det kan sprænge.",
+     "sv": "Använd inte skruvmejsel eller sax. Stålet är så hårt härdat att det kan spricka.",
+     "en": "Do not use a screwdriver or scissors. The steel is hardened so much that it can crack.",
+     "de": "Nimm weder Schraubenzieher noch Schere. Der Stahl ist so stark gehärtet, dass er springen kann."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Trådspenningen er normal når den hvite ringen står rett under streken. Smør ved de hvite strekene i manualen og de røde merkene på symaskinen, og alltid før du syr. Har den stått kaldt, trenger oljen omtrent en time i et varmt rom.",
+     "da": "Trådspændingen er normal, når den hvide ring står lige under stregen. Smør ved de hvide streger i manualen og de røde mærker på symaskinen, og altid før du syr. Har den stået koldt, skal olien have omkring en time i et varmt rum.",
+     "sv": "Trådspänningen är normal när den vita ringen står mitt under strecket. Smörj vid de vita strecken i manualen och de röda märkena på symaskinen, och alltid innan du syr. Har den stått kallt behöver oljan ungefär en timme i ett varmt rum.",
+     "en": "The thread tension is normal when the white ring is directly below the line. Oil at the white lines in the manual and the red marks on the sewing machine, and always before you sew. If it has stood in the cold, the oil needs about an hour in a warm room.",
+     "de": "Die Fadenspannung ist normal, wenn der weiße Ring genau unter dem Strich steht. Öle an den weißen Strichen in der Anleitung und den roten Marken an der Nähmaschine, und immer vor dem Nähen. Hat sie kalt gestanden, braucht das Öl etwa eine Stunde in einem warmen Raum."
+    },
+    "kilder": [
+     "bernina-manual-540-542"
+    ],
+    "mellomtittel": {
+     "no": "Tips når du syr og steller den",
+     "da": "Tips, når du syr og plejer den",
+     "sv": "Tips när du syr och sköter den",
+     "en": "Tips for sewing and care",
+     "de": "Tipps zum Nähen und zur Pflege"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Går den lett for hånd, men tungt når du tråkker, er remmen for stram. Vær varsom hvis noe hugger: noen av tannhjulene i Bernina Favorit 540-2 er av plast, og ifølge en tysk samler er symaskinen ferdig hvis ett av dem ryker.",
+     "da": "Går den let med hånden, men tungt, når du træder, er remmen for stram. Vær forsigtig, hvis noget hugger: nogle af tandhjulene i Bernina Favorit 540-2 er af plast, og ifølge en tysk samler er symaskinen færdig, hvis et af dem knækker.",
+     "sv": "Går den lätt för hand, men tungt när du trampar, är remmen för stram. Var försiktig om något hugger: några av kugghjulen i Bernina Favorit 540-2 är av plast, och enligt en tysk samlare är symaskinen slut om ett av dem går av.",
+     "en": "If it runs easily by hand but heavily when you treadle, the belt is too tight. Be careful if something catches: some of the gears in the Bernina Favorit 540-2 are plastic, and according to a German collector the sewing machine is finished if one of them breaks.",
+     "de": "Läuft sie von Hand leicht, beim Treten aber schwer, ist der Riemen zu straff. Sei vorsichtig, wenn etwas hakt: Einige Zahnräder der Bernina Favorit 540-2 sind aus Kunststoff, und laut einem deutschen Sammler ist die Nähmaschine am Ende, wenn eines davon bricht."
+    },
+    "kilder": [
+     "bernina-manual-540-542",
+     "nmv-bernina"
+    ]
+   }
+  ],
+  "veier": [
+   {
+    "slag": "samtidig",
+    "til": "maskin-bernina-530",
+    "tekst": {
+     "no": "Den samme automatikken på en friarm.",
+     "da": "Den samme automatik på en friarm.",
+     "sv": "Samma automatik på en friarm.",
+     "en": "The same automatic stitches on a free arm.",
+     "de": "Dieselbe Automatik auf einem Freiarm."
+    }
+   },
+   {
+    "slag": "etter",
+    "til": "maskin-bernina-640",
+    "tekst": {
+     "no": "Favoriten med automatisk knapphull.",
+     "da": "Favoritten med automatisk knaphul.",
+     "sv": "Favoriten med automatiskt knapphål.",
+     "en": "The Favorit with an automatic buttonhole.",
+     "de": "Die Favorit mit automatischem Knopfloch."
+    }
+   }
+  ],
+  "erstatter_omtale": true
+ }
 }

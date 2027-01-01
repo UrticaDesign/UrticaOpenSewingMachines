@@ -53,7 +53,7 @@ Symaskin fra Bernina med flat plate.
 
 Hvorfor likte profesjonelle syere den enkleste?
 
-Profesjonelle syere over hele verden satte pris på Bernina 742, skriver en britisk samler. Det er lett å se hvorfor. Den har den samme flate platen og liggende motoren som Bernina Favorit 740, men ingen kamskiver å stille på. (5512, 1112)
+Bernina 742 har den samme flate platen og liggende motoren som Bernina Favorit 740, men ingen kamskiver å stille på. (1112)
 
 Den syr rettsøm og zigzag, og den kan sy eyelethull og navnetrekk med broderring, for stoffet føres da for hånd. I esken lå færrest trykkføtter av de tre. (1112)
 

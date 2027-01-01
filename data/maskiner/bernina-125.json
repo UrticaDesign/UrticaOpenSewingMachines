@@ -1,754 +1,753 @@
 {
-  "id": "bernina-125",
-  "merke": "Bernina",
-  "modell": "125",
-  "klasse": "125",
-  "undermerker": [
-    "125-S",
-    "125-J"
-  ],
-  "aar_fra": 1945,
-  "aar_til": 1963,
-  "datering_type": "produksjonsaar",
-  "dato_presisjon": "intervall",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Steckborn",
-      "region": "",
-      "land": "Sveits",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag"
-  ],
-  "drivverk": [
-    "integrert_motor"
-  ],
-  "betjening": [
-    "knespak"
-  ],
-  "arm": "friarm",
-  "spoleplassering": "ukjent",
-  "gripertype": "CB",
-  "spolesystem": "",
-  "naalesystem": "130/705 H",
-  "naal_flat_side": "bak",
-  "materiale": [
-    "aluminium"
-  ],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "Fra 1945 til 1957 eller 1963. Opplysningene er ulike.",
-        "da": "Fra 1945 til 1957 eller 1963. Oplysningerne er forskellige.",
-        "sv": "Från 1945 till 1957 eller 1963. Uppgifterna skiljer sig åt.",
-        "en": "From 1945 to 1957 or 1963. Accounts differ.",
-        "de": "Von 1945 bis 1957 oder 1963. Die Angaben unterscheiden sich."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina",
-        "fiddlebase-bernina",
-        "bernina-historie"
-      ],
-      "uenighet": true
-    },
-    "sted": {
-      "tekst": {
-        "no": "Steckborn, Sveits",
-        "da": "Steckborn, Schweiz",
-        "sv": "Steckborn, Schweiz",
-        "en": "Steckborn, Switzerland",
-        "de": "Steckborn, Schweiz"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina",
-        "fiddlebase-bernina"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm og zigzagsøm opptil 4 mm",
-        "da": "Ligesøm og zigzagsøm op til 4 mm",
-        "sv": "Raksöm och sicksacksöm upp till 4 mm",
-        "en": "Straight stitch and zigzag up to 4 mm",
-        "de": "Geradstich und Zickzack bis 4 mm"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Elektrisk motor med rund gummireim",
-        "da": "Elektrisk motor med rund gummirem",
-        "sv": "Elektrisk motor med rund gummirem",
-        "en": "Electric motor with a round rubber belt",
-        "de": "Elektromotor mit rundem Gummiriemen"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina",
-        "fiddlebase-bernina"
-      ]
-    },
-    "betjening": {
-      "tekst": {
-        "no": "Knespak på de nyere utgavene",
-        "da": "Knæarm på de nyere udgaver",
-        "sv": "Knäspak på de nyare utförandena",
-        "en": "Knee lever on the later versions",
-        "de": "Kniehebel bei den späteren Ausführungen"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Friarm",
-        "da": "Friarm",
-        "sv": "Friarm",
-        "en": "Free arm",
-        "de": "Freiarm"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina",
-        "fiddlebase-bernina"
-      ]
-    },
-    "griper": {
-      "tekst": {
-        "no": "Oscillerende CB-griper",
-        "da": "Oscillerende CB-griber",
-        "sv": "Oscillerande CB-gripare",
-        "en": "Oscillating CB hook",
-        "de": "Schwingender CB-Greifer"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Spolen er ikke bekreftet",
-        "da": "Spolen er ikke bekræftet",
-        "sv": "Spolen är inte bekräftad",
-        "en": "The bobbin is not confirmed",
-        "de": "Die Spule ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naal": {
-      "tekst": {
-        "no": "130/705 H (15x1)",
-        "da": "130/705 H (15x1)",
-        "sv": "130/705 H (15x1)",
-        "en": "130/705 H (15x1)",
-        "de": "130/705 H (15x1)"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Flat side bak, lang rille mot deg",
-        "da": "Flad side bagtil, lang rille mod dig",
-        "sv": "Platt sida bakåt, lång ränna mot dig",
-        "en": "Flat side at the back, long groove towards you",
-        "de": "Flache Seite hinten, lange Rille zu dir"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-125"
-      ]
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
-        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
-        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
-        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
-        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    }
-  },
-  "kjennetegn": {
-    "no": "Den første bærbare zigzagmaskinen med friarm fra Bernina.",
-    "da": "Den første bærbare zigzagmaskine med friarm fra Bernina.",
-    "sv": "Den första bärbara sicksackmaskinen med friarm från Bernina.",
-    "en": "Bernina's first portable free-arm zigzag machine.",
-    "de": "Berninas erste tragbare Zickzackmaschine mit Freiarm."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "125 kom i 1945 og var Berninas første elektriske zigzagmaskin med friarm.",
-          "da": "125 kom i 1945 og var Berninas første elektriske zigzagmaskine med friarm.",
-          "sv": "125 kom 1945 och var Berninas första elektriska sicksackmaskin med friarm.",
-          "en": "The 125 arrived in 1945 and was Bernina's first electric free-arm zigzag machine.",
-          "de": "Die 125 kam 1945 und war Berninas erste elektrische Zickzackmaschine mit Freiarm."
-        },
-        "kilder": [
-          "fiddlebase-bernina",
-          "bernina-historie"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "Med litt øvelse kan du lage omtrent femten pyntesting manuelt.",
-          "da": "Med lidt øvelse kan du lave omkring femten pyntesting manuelt.",
-          "sv": "Med lite övning kan du göra omkring femton dekorstygn manuellt.",
-          "en": "With some practice you can make about fifteen decorative stitches by hand control.",
-          "de": "Mit etwas Übung gelingen etwa fünfzehn Zierstiche von Hand gesteuert."
-        },
-        "kilder": [
-          "nmv-bernina"
-        ]
-      }
-    ]
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Symaskinen i kofferten",
-      "da": "Symaskinen i kufferten",
-      "sv": "Symaskinen i väskan",
-      "en": "The sewing machine in the case",
-      "de": "Die Nähmaschine im Koffer"
-    },
-    "sporsmal": {
-      "no": "Hva betydde det at symaskinen kunne settes bort igjen?",
-      "da": "Hvad betød det, at symaskinen kunne sættes væk igen?",
-      "sv": "Vad betydde det att symaskinen kunde ställas undan igen?",
-      "en": "What did it mean that the sewing machine could be put away again?",
-      "de": "Was bedeutete es, dass sich die Nähmaschine wieder wegräumen ließ?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "Bernina 105 og Bernina 117 sto der de sto. Bernina 125 kunne løftes ned fra skapet, settes på kjøkkenbordet og kobles til en stikkontakt. For den som sydde, var det kanskje kofferten som betydde mest.",
-          "da": "Bernina 105 og Bernina 117 stod, hvor de stod. Bernina 125 kunne løftes ned fra skabet, stilles på køkkenbordet og kobles til en stikkontakt. For den, der syede, var det måske kufferten, der betød mest.",
-          "sv": "Bernina 105 och Bernina 117 stod där de stod. Bernina 125 kunde lyftas ner från skåpet, ställas på köksbordet och kopplas till ett vägguttag. För den som sydde var det kanske väskan som betydde mest.",
-          "en": "The Bernina 105 and the Bernina 117 stayed where they were. The Bernina 125 could be lifted down from the cupboard, put on the kitchen table and plugged into a socket. For whoever was sewing, the case may have meant the most.",
-          "de": "Die Bernina 105 und die Bernina 117 standen, wo sie standen. Die Bernina 125 ließ sich vom Schrank heben, auf den Küchentisch stellen und an eine Steckdose anschließen. Für alle, die nähten, bedeutete der Koffer vielleicht am meisten."
-        },
-        "kilder": [
-          "bernina-historie",
-          "bernina-manual-125"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Fabrikken i Steckborn i Sveits var stolt av noe annet. I reklamen ble Bernina 125 omtalt som verdens første bærbare symaskin med friarm. En firmahistorie sier det mer presist: den ble vist fram i 1944 som den første med både friarm og zigzagsøm. I salg er den oppgitt fra 1945.",
-          "da": "Fabrikken i Steckborn i Schweiz var stolt af noget andet. I reklamen blev Bernina 125 omtalt som verdens første bærbare symaskine med friarm. En firmahistorie siger det mere præcist: den blev vist frem i 1944 som den første med både friarm og zigzagsøm. I handlen er den angivet fra 1945.",
-          "sv": "Fabriken i Steckborn i Schweiz var stolt över något annat. I reklamen kallades Bernina 125 världens första bärbara symaskin med friarm. En företagshistorik säger det mer exakt: den visades 1944 som den första med både friarm och sicksacksöm. Försäljningen uppges ha börjat 1945.",
-          "en": "The factory in Steckborn in Switzerland was proud of something else. The advertising called the Bernina 125 the world's first portable sewing machine with a free arm. A company history puts it more precisely: it was shown in 1944 as the first with both a free arm and zigzag. It is listed as on sale from 1945.",
-          "de": "Die Fabrik in Steckborn in der Schweiz war auf etwas anderes stolz. In der Werbung hieß die Bernina 125 die erste tragbare Nähmaschine der Welt mit Freiarm. Eine Firmengeschichte sagt es genauer: Sie wurde 1944 als erste mit Freiarm und Zickzackstich zugleich gezeigt. Als Verkaufsbeginn ist 1945 angegeben."
-        },
-        "kilder": [
-          "sewalot-bernina",
-          "fundinguniverse-bernina",
-          "fiddlebase-bernina",
-          "bernina-historie"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Husqvarna har sagt det samme om sin egen [[maskin-husqvarna-14|Husqvarna Zig-Zag]] fra 1947. Etter årstallene her var Bernina først ute.",
-          "da": "Husqvarna har sagt det samme om sin egen [[maskin-husqvarna-14|Husqvarna Zig-Zag]] fra 1947. Efter årstallene her var Bernina først ude.",
-          "sv": "Husqvarna har sagt detsamma om sin egen [[maskin-husqvarna-14|Husqvarna Zig-Zag]] från 1947. Enligt årtalen här var Bernina först ute.",
-          "en": "Husqvarna has said the same of its own [[maskin-husqvarna-14|Husqvarna Zig-Zag]] from 1947. Going by the years given here, Bernina was first.",
-          "de": "Husqvarna hat dasselbe über die eigene [[maskin-husqvarna-14|Husqvarna Zig-Zag]] von 1947 gesagt. Nach den Jahreszahlen hier war Bernina zuerst."
-        },
-        "kilder": [
-          "singer-husqvarna-historie"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "På en plakat fra 1945 lover Bernina på fransk å ligge «à l'avant-garde de la technique», altså i teknikkens fortropp. En nederlandsk utgave sier det samme med litt andre ord. Hvilken modell plakaten viser, er ikke oppgitt, men det var året Bernina 125 kom i salg.",
-          "da": "På en plakat fra 1945 lover Bernina på fransk at ligge «à l'avant-garde de la technique», altså i teknikkens fortrop. En hollandsk udgave siger det samme med lidt andre ord. Hvilken model plakaten viser, er ikke oplyst, men det var året, Bernina 125 kom i handlen.",
-          "sv": "På en affisch från 1945 lovar Bernina på franska att ligga «à l'avant-garde de la technique», alltså i teknikens förtrupp. En nederländsk version säger samma sak med lite andra ord. Vilken modell affischen visar uppges inte, men det var året då Bernina 125 började säljas.",
-          "en": "On a poster from 1945 Bernina promises in French to be «à l'avant-garde de la technique», in the vanguard of technology. A Dutch version says the same in slightly different words. Which model the poster shows is not stated, but it was the year the Bernina 125 went on sale.",
-          "de": "Auf einem Plakat von 1945 verspricht Bernina auf Französisch, «à l'avant-garde de la technique» zu sein, also an der Spitze der Technik. Eine niederländische Fassung sagt dasselbe mit etwas anderen Worten. Welches Modell das Plakat zeigt, ist nicht angegeben, aber in jenem Jahr kam die Bernina 125 in den Verkauf."
-        },
-        "kilder": [
-          "artifiche-bernina-1945"
-        ],
-        "mellomtittel": {
-          "no": "«Teknikkens fortropp»",
-          "da": "«Teknikkens fortrop»",
-          "sv": "«Teknikens förtrupp»",
-          "en": "«The vanguard of technology»",
-          "de": "«An der Spitze der Technik»"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Fem år senere hadde stemningen skiftet. På en plakat av Karl Erny fra 1950 er det fjellene som selger symaskinen.",
-          "da": "Fem år senere havde stemningen ændret sig. På en plakat af Karl Erny fra 1950 er det bjergene, der sælger symaskinen.",
-          "sv": "Fem år senare hade stämningen ändrats. På en affisch av Karl Erny från 1950 är det bergen som säljer symaskinen.",
-          "en": "Five years later the mood had changed. On a poster by Karl Erny from 1950, it is the mountains that sell the sewing machine.",
-          "de": "Fünf Jahre später war die Stimmung eine andere. Auf einem Plakat von Karl Erny von 1950 sind es die Berge, die die Nähmaschine verkaufen."
-        },
-        "kilder": [
-          "artifiche-bernina-1950"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Manualen viser hvordan den ble tenkt brukt. Trenger du en større flate, klemmer du et lite bord fast på armen. Skal du stoppe en strømpe, tar du bordet av, trer strømpen over armen og fester den med en ring.",
-          "da": "Manualen viser, hvordan den var tænkt brugt. Har du brug for en større flade, klemmer du et lille bord fast på armen. Skal du stoppe en strømpe, tager du bordet af, trækker strømpen over armen og holder den fast med en ring.",
-          "sv": "Manualen visar hur den var tänkt att användas. Behöver du en större yta klämmer du fast ett litet bord på armen. Ska du stoppa en strumpa tar du av bordet, trär strumpan över armen och fäster den med en ring.",
-          "en": "The manual shows how it was meant to be used. If you need a larger surface, you clamp a small table to the arm. To darn a stocking, you take off the table, pull the stocking over the arm and hold it in place with a ring.",
-          "de": "Die Anleitung zeigt, wie sie gedacht war. Brauchst du eine größere Fläche, klemmst du einen kleinen Tisch am Arm fest. Willst du einen Strumpf stopfen, nimmst du den Tisch ab, ziehst den Strumpf über den Arm und befestigst ihn mit einem Ring."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "mellomtittel": {
-          "no": "Bord, strømper og en lur motor",
-          "da": "Bord, strømper og en snedig motor",
-          "sv": "Bord, strumpor och en finurlig motor",
-          "en": "A table, stockings and a clever motor",
-          "de": "Tisch, Strümpfe und ein pfiffiger Motor"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Motoren sitter bak, og den har to oppgaver. Spolen settes rett på motorakselen når den skal fylles, og da kobles resten av symaskinen ut av seg selv.",
-          "da": "Motoren sidder bagtil og har to opgaver. Spolen sættes direkte på motorakslen, når den skal fyldes, og så kobles resten af symaskinen fra af sig selv.",
-          "sv": "Motorn sitter baktill och har två uppgifter. Spolen sätts direkt på motoraxeln när den ska fyllas, och då kopplas resten av symaskinen ur av sig själv.",
-          "en": "The motor sits at the back and has two jobs. The bobbin goes directly on the motor shaft when it is to be filled, and the rest of the sewing machine is then disengaged by itself.",
-          "de": "Der Motor sitzt hinten und hat zwei Aufgaben. Zum Füllen kommt die Spule direkt auf die Motorachse, und der Rest der Nähmaschine wird dabei von selbst ausgekuppelt."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Den har friarm, motor under et deksel bak og en knespak som du trykker mot høyre. Zigzagen går fra 0 til 4 mm. Serienummeret står bak på stativet, over motordekselet. En utgave fra 1953 heter Bernina 125-J, og fra 1954 kunne den få trykkføtter som smekkes på.",
-          "da": "Den har friarm, motor under et dæksel bagtil og et knæhåndtag, som du trykker mod højre. Zigzaggen går fra 0 til 4 mm. Serienummeret står bag på stativet, over motordækslet. En udgave fra 1953 hedder Bernina 125-J, og fra 1954 kunne den få trykfødder, der klikkes på.",
-          "sv": "Den har friarm, motor under ett lock baktill och en knäspak som du trycker åt höger. Sicksacken går från 0 till 4 mm. Serienumret står baktill på stativet, ovanför motorlocket. En version från 1953 heter Bernina 125-J, och från 1954 kunde den få pressarfötter som snäpps på.",
-          "en": "It has a free arm, a motor under a cover at the back and a knee lever that you press to the right. The zigzag goes from 0 to 4 mm. The serial number is on the back of the stand, above the motor cover. A version from 1953 is called the Bernina 125-J, and from 1954 it could be had with snap-on presser feet.",
-          "de": "Sie hat einen Freiarm, hinten einen Motor unter einer Abdeckung und einen Kniehebel, den du nach rechts drückst. Der Zickzack geht von 0 bis 4 mm. Die Seriennummer steht hinten am Ständer, über der Motorabdeckung. Eine Ausführung von 1953 heißt Bernina 125-J, und ab 1954 gab es sie mit Nähfüßen zum Aufstecken."
-        },
-        "kilder": [
-          "bernina-manual-125",
-          "nmv-bernina"
-        ],
-        "mellomtittel": {
-          "no": "Slik kjenner du den igjen",
-          "da": "Sådan kender du den igen",
-          "sv": "Så känner du igen den",
-          "en": "How to recognise it",
-          "de": "So erkennst du sie"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Spenningen står på det lille skiltet på motordekselet. Den skal stemme med strømnettet. Manualen advarer mot å stole på det som står på støpsler og stikkontakter. Ledningen er fra 1940- eller 1950-årene hvis den ikke er byttet, så la en fagperson se på den først.",
-          "da": "Spændingen står på det lille skilt på motordækslet. Den skal passe til elnettet. Manualen advarer mod at stole på det, der står på stik og stikkontakter. Ledningen er fra 1940'erne eller 1950'erne, hvis den ikke er skiftet, så lad en fagperson se på den først.",
-          "sv": "Spänningen står på den lilla skylten på motorlocket. Den ska stämma med elnätet. Manualen varnar för att lita på det som står på stickproppar och vägguttag. Sladden är från 1940- eller 1950-talet om den inte har bytts, så låt en fackperson titta på den först.",
-          "en": "The voltage is on the small plate on the motor cover. It must match the mains. The manual warns against trusting what is written on plugs and sockets. The cord dates from the 1940s or 1950s if it has not been replaced, so have a professional look at it first.",
-          "de": "Die Spannung steht auf dem kleinen Schild an der Motorabdeckung. Sie muss zum Stromnetz passen. Die Anleitung warnt davor, sich auf Angaben auf Steckern und Steckdosen zu verlassen. Das Kabel stammt aus den 1940er- oder 1950er-Jahren, falls es nicht ersetzt wurde. Lass es zuerst von einer Fachperson ansehen."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "mellomtittel": {
-          "no": "Før du setter i støpselet",
-          "da": "Før du sætter stikket i",
-          "sv": "Innan du sätter i kontakten",
-          "en": "Before you plug it in",
-          "de": "Bevor du den Stecker einsteckst"
-        },
-        "valgfri": true,
-        "strom": true
-      },
-      {
-        "tekst": {
-          "no": "Vri hjulet mot deg til nålen står på det høyeste. Den flate siden av nålen skal vende bakover og den lange rillen mot deg.",
-          "da": "Drej hjulet mod dig, til nålen står højest. Nålens flade side skal vende bagud og den lange rille mod dig.",
-          "sv": "Vrid hjulet mot dig tills nålen står som högst. Nålens platta sida ska vara vänd bakåt och den långa rännan mot dig.",
-          "en": "Turn the handwheel towards you until the needle is at its highest. The flat side of the needle should face the back and the long groove should face you.",
-          "de": "Drehe das Handrad zu dir, bis die Nadel ganz oben steht. Die flache Seite der Nadel zeigt nach hinten, die lange Rille zu dir."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "mellomtittel": {
-          "no": "Træ overtråden",
-          "da": "Tråd overtråden",
-          "sv": "Trä övertråden",
-          "en": "Thread the upper thread",
-          "de": "Oberfaden einfädeln"
-        },
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Sett snellen på pinnen bak på armen, og før tråden gjennom de to øverste føringene.",
-          "da": "Sæt trådrullen på pinden bag på armen, og før tråden gennem de to øverste føringer.",
-          "sv": "Sätt trådrullen på pinnen baktill på armen och för tråden genom de två översta trådledarna.",
-          "en": "Put the spool on the pin at the back of the arm, and take the thread through the two upper guides.",
-          "de": "Setze die Garnrolle auf den Stift hinten am Arm und führe den Faden durch die zwei oberen Führungen."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Før den ned på høyre side av spenningsboksen, og inn mellom skivene.",
-          "da": "Før den ned på højre side af spændingsboksen og ind mellem skiverne.",
-          "sv": "För ner den på höger sida av spänningsdosan och in mellan skivorna.",
-          "en": "Take it down on the right side of the tension box and in between the discs.",
-          "de": "Führe ihn rechts an der Spannungsdose hinunter und zwischen die Scheiben."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Før den opp i trådfjæren, ned under føringen og opp gjennom øyet.",
-          "da": "Før den op i trådfjederen, ned under føringen og op gennem øjet.",
-          "sv": "För upp den i trådfjädern, ner under trådledaren och upp genom öglan.",
-          "en": "Take it up into the thread spring, down under the guide and up through the eye.",
-          "de": "Führe ihn hinauf in die Fadenfeder, unter der Führung hindurch und durch die Öse nach oben."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Træ trådgiveren, og før tråden ned gjennom øyet igjen, bak pinnen og gjennom føringen på nålholderen.",
-          "da": "Tråd trådgiveren, og før tråden ned gennem øjet igen, bag pinden og gennem føringen på nåleholderen.",
-          "sv": "Trä trådgivaren och för tråden ner genom öglan igen, bakom pinnen och genom trådledaren på nålhållaren.",
-          "en": "Thread the take-up lever, then take the thread down through the eye again, behind the pin and through the guide on the needle holder.",
-          "de": "Fädle den Fadenhebel ein und führe den Faden wieder durch die Öse hinunter, hinter dem Stift vorbei und durch die Führung am Nadelhalter."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Træ nålen forfra og bakover.",
-          "da": "Tråd nålen forfra og bagud.",
-          "sv": "Trä nålen framifrån och bakåt.",
-          "en": "Thread the needle from front to back.",
-          "de": "Fädle die Nadel von vorn nach hinten ein."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Sett snellen på pinnen bak på armen, og skyv spolens trådfører ut.",
-          "da": "Sæt trådrullen på pinden bag på armen, og skub spolens trådfører ud.",
-          "sv": "Sätt trådrullen på pinnen baktill på armen och skjut ut spolens trådförare.",
-          "en": "Put the spool on the pin at the back of the arm, and push out the thread guide for the bobbin.",
-          "de": "Setze die Garnrolle auf den Stift hinten am Arm und schiebe den Fadenführer der Spule heraus."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "mellomtittel": {
-          "no": "Fyll spolen",
-          "da": "Fyld spolen",
-          "sv": "Fyll spolen",
-          "en": "Fill the bobbin",
-          "de": "Spule füllen"
-        },
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Sett spolen på motorakselen, og vri den litt til den smekker på plass. Nå er sømekanismen koblet ut.",
-          "da": "Sæt spolen på motorakslen, og drej den lidt, til den klikker på plads. Nu er symekanismen koblet fra.",
-          "sv": "Sätt spolen på motoraxeln och vrid den lite tills den snäpper på plats. Nu är symekanismen urkopplad.",
-          "en": "Put the bobbin on the motor shaft and turn it a little until it snaps into place. The sewing mechanism is now disengaged.",
-          "de": "Setze die Spule auf die Motorachse und drehe sie ein wenig, bis sie einrastet. Jetzt ist der Nähmechanismus ausgekuppelt."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Før tråden gjennom øyet, under kroken, gjennom den lille spenningen og ned på spolen.",
-          "da": "Før tråden gennem øjet, under krogen, gennem den lille spænding og ned på spolen.",
-          "sv": "För tråden genom öglan, under kroken, genom den lilla spänningen och ner på spolen.",
-          "en": "Take the thread through the eye, under the hook, through the small tension and down onto the bobbin.",
-          "de": "Führe den Faden durch die Öse, unter dem Haken hindurch, durch die kleine Spannung und hinunter auf die Spule."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Trykk forsiktig på knespaken.",
-          "da": "Tryk forsigtigt på knæhåndtaget.",
-          "sv": "Tryck försiktigt på knäspaken.",
-          "en": "Press gently on the knee lever.",
-          "de": "Drücke vorsichtig auf den Kniehebel."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Stopp før spolen er helt full. Ellers kan tråden gli av kanten og ryke når du syr.",
-          "da": "Stop, før spolen er helt fuld. Ellers kan tråden glide af kanten og knække, når du syr.",
-          "sv": "Stanna innan spolen är helt full. Annars kan tråden glida över kanten och gå av när du syr.",
-          "en": "Stop before the bobbin is completely full. Otherwise the thread can slip over the edge and break when you sew.",
-          "de": "Halte an, bevor die Spule ganz voll ist. Sonst kann der Faden über den Rand gleiten und beim Nähen reißen."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Ta av spolen, så kobles sømekanismen inn igjen.",
-          "da": "Tag spolen af, så kobles symekanismen til igen.",
-          "sv": "Ta av spolen, så kopplas symekanismen in igen.",
-          "en": "Take off the bobbin, and the sewing mechanism is engaged again.",
-          "de": "Nimm die Spule ab, dann wird der Nähmechanismus wieder eingekuppelt."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "La trådspenningen stå. Når viseren står på streken, er den riktig for vanlig søm, og det er sjelden nødvendig å endre den. Vil symaskinen ikke starte i tykt stoff, hjelper du den med et lite dytt på hjulet, mot deg.",
-          "da": "Lad trådspændingen være. Når viseren står på stregen, er den rigtig til almindelig søm, og det er sjældent nødvendigt at ændre den. Vil symaskinen ikke starte i tykt stof, hjælper du den med et lille skub på hjulet, mod dig.",
-          "sv": "Låt trådspänningen vara. När visaren står på strecket är den rätt för vanlig söm, och den behöver sällan ändras. Vill symaskinen inte starta i tjockt tyg hjälper du den med en liten knuff på hjulet, mot dig.",
-          "en": "Leave the thread tension alone. When the pointer is on the line, it is right for ordinary sewing, and it rarely needs changing. If the sewing machine will not start in thick fabric, help it with a little push on the handwheel, towards you.",
-          "de": "Lass die Fadenspannung, wie sie ist. Steht der Zeiger auf dem Strich, stimmt sie für normale Nähte, und sie muss selten geändert werden. Will die Nähmaschine in dickem Stoff nicht anlaufen, hilfst du ihr mit einem kleinen Schubs am Handrad, zu dir hin."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "mellomtittel": {
-          "no": "Tips når du syr",
-          "da": "Tips, når du syr",
-          "sv": "Tips när du syr",
-          "en": "Tips when you sew",
-          "de": "Tipps beim Nähen"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Er du usikker på nåltykkelsen, legger du tråden i nålens rille. Fyller den rillen, og glir den fortsatt lett fram og tilbake, passer de sammen.",
-          "da": "Er du i tvivl om nålens tykkelse, lægger du tråden i nålens rille. Fylder den rillen, og glider den stadig let frem og tilbage, passer de sammen.",
-          "sv": "Är du osäker på nålens tjocklek lägger du tråden i nålens ränna. Fyller den rännan och ändå glider lätt fram och tillbaka passar de ihop.",
-          "en": "If you are unsure about needle size, lay the thread in the groove of the needle. If it fills the groove and still slides easily back and forth, the two go together.",
-          "de": "Bist du bei der Nadelstärke unsicher, legst du den Faden in die Rille der Nadel. Füllt er die Rille und gleitet er trotzdem leicht hin und her, passen beide zusammen."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Her kan griperen åpnes uten verktøy.",
-          "da": "Her kan griberen åbnes uden værktøj.",
-          "sv": "Här kan griparen öppnas utan verktyg.",
-          "en": "Here the hook can be opened without tools.",
-          "de": "Hier lässt sich der Greifer ohne Werkzeug öffnen."
-        },
-        "kilder": [],
-        "mellomtittel": {
-          "no": "Når tråden sitter fast i griperen",
-          "da": "Når tråden sidder fast i griberen",
-          "sv": "När tråden sitter fast i griparen",
-          "en": "When the thread is stuck in the hook",
-          "de": "Wenn der Faden im Greifer festsitzt"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Trekk ut støpselet. Sett nålen øverst.",
-          "da": "Træk stikket ud. Sæt nålen øverst.",
-          "sv": "Dra ur kontakten. Ställ nålen överst.",
-          "en": "Pull out the plug. Raise the needle to the top.",
-          "de": "Zieh den Stecker. Stelle die Nadel ganz nach oben."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Trykk på den flate fjæren ved siden av griperen, og fold ned låsebøylen.",
-          "da": "Tryk på den flade fjeder ved siden af griberen, og fold låsebøjlen ned.",
-          "sv": "Tryck på den platta fjädern bredvid griparen och fäll ner låsbygeln.",
-          "en": "Press the flat spring beside the hook, and fold down the locking bar.",
-          "de": "Drücke auf die flache Feder neben dem Greifer und klappe den Verschlussbügel herunter."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Ta ut spolehuset og skyttelen.",
-          "da": "Tag spolehuset og skytten ud.",
-          "sv": "Ta ut spolkapseln och skytteln.",
-          "en": "Take out the bobbin case and the shuttle.",
-          "de": "Nimm Spulenkapsel und Greifer heraus."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Børst bort lo og trådrester. Bruk ikke skrutrekker.",
-          "da": "Børst fnug og trådrester væk. Brug ikke skruetrækker.",
-          "sv": "Borsta bort ludd och trådrester. Använd inte skruvmejsel.",
-          "en": "Brush away lint and bits of thread. Do not use a screwdriver.",
-          "de": "Bürste Flusen und Fadenreste weg. Nimm keinen Schraubenzieher."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Sett skyttelen tilbake, og lukk låsebøylen til du hører et klikk.",
-          "da": "Sæt skytten tilbage, og luk låsebøjlen, til du hører et klik.",
-          "sv": "Sätt tillbaka skytteln och stäng låsbygeln tills du hör ett klick.",
-          "en": "Put the shuttle back, and close the locking bar until you hear a click.",
-          "de": "Setze den Greifer wieder ein und schließe den Verschlussbügel, bis du ein Klicken hörst."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Sett inn spolehuset.",
-          "da": "Sæt spolehuset i.",
-          "sv": "Sätt i spolkapseln.",
-          "en": "Insert the bobbin case.",
-          "de": "Setze die Spulenkapsel ein."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Da er det trolig drivremmen. Den er av gummi og strekker seg med årene, men nye kunne fortsatt kjøpes i 2014. Manualen viser hvordan remmen skiftes.",
-          "da": "Så er det nok drivremmen. Den er af gummi og strækker sig med årene, men nye kunne stadig købes i 2014. Manualen viser, hvordan remmen skiftes.",
-          "sv": "Då är det troligen drivremmen. Den är av gummi och töjer sig med åren, men nya gick fortfarande att köpa 2014. Manualen visar hur remmen byts.",
-          "en": "Then it is probably the drive belt. It is made of rubber and stretches over the years, but new ones could still be bought in 2014. The manual shows how to change the belt.",
-          "de": "Dann ist es wahrscheinlich der Antriebsriemen. Er ist aus Gummi und dehnt sich mit den Jahren, neue waren aber 2014 noch zu kaufen. Die Anleitung zeigt, wie der Riemen gewechselt wird."
-        },
-        "kilder": [
-          "nmv-bernina",
-          "bernina-manual-125"
-        ],
-        "mellomtittel": {
-          "no": "Når motoren går, men nålen står stille",
-          "da": "Når motoren går, men nålen står stille",
-          "sv": "När motorn går men nålen står stilla",
-          "en": "When the motor runs but the needle stands still",
-          "de": "Wenn der Motor läuft, die Nadel aber stillsteht"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Går symaskinen saktere enn før, kan det være for mye olje i motoren. Det er en feil manualen nevner spesielt. Selve motoren bør du overlate til en fagperson. Resten av symaskinen smører du ofte, men med noen få dråper, og alltid før du syr.",
-          "da": "Går symaskinen langsommere end før, kan der være for meget olie i motoren. Det er en fejl, manualen nævner særskilt. Selve motoren bør du overlade til en fagperson. Resten af symaskinen smører du ofte, men med få dråber, og altid før du syr.",
-          "sv": "Går symaskinen långsammare än förr kan det vara för mycket olja i motorn. Det är ett fel som manualen nämner särskilt. Själva motorn bör du överlåta till en fackperson. Resten av symaskinen smörjer du ofta, men med några få droppar, och alltid innan du syr.",
-          "en": "If the sewing machine runs more slowly than it used to, there may be too much oil in the motor. The manual makes a point of mentioning this fault. The motor itself is best left to a professional. The rest of the sewing machine you oil often, but with only a few drops, and always before you sew.",
-          "de": "Läuft die Nähmaschine langsamer als früher, kann zu viel Öl im Motor sein. Diesen Fehler erwähnt die Anleitung eigens. Den Motor selbst solltest du einer Fachperson überlassen. Den Rest der Nähmaschine ölst du oft, aber mit wenigen Tropfen, und immer vor dem Nähen."
-        },
-        "kilder": [
-          "bernina-manual-125"
-        ]
-      }
-    ],
-    "veier": [
-      {
-        "slag": "for",
-        "til": "maskin-bernina-117",
-        "tekst": {
-          "no": "Den tunge symaskinen som brakte zigzagsømmen til Steckborn i Sveits.",
-          "da": "Den tunge symaskine, der bragte zigzagsømmen til Steckborn i Schweiz.",
-          "sv": "Den tunga symaskinen som förde sicksacksömmen till Steckborn i Schweiz.",
-          "en": "The heavy sewing machine that brought zigzag to Steckborn, Switzerland.",
-          "de": "Die schwere Nähmaschine, die den Zickzackstich nach Steckborn in der Schweiz brachte."
-        }
-      },
-      {
-        "slag": "etter",
-        "til": "maskin-bernina-530",
-        "tekst": {
-          "no": "Den første Bernina Record.",
-          "da": "Den første Bernina Record.",
-          "sv": "Den första Bernina Record.",
-          "en": "The first Bernina Record.",
-          "de": "Die erste Bernina Record."
-        }
-      }
-    ],
-    "erstatter_omtale": true
+ "id": "bernina-125",
+ "merke": "Bernina",
+ "modell": "125",
+ "klasse": "125",
+ "undermerker": [
+  "125-S",
+  "125-J"
+ ],
+ "aar_fra": 1945,
+ "aar_til": 1963,
+ "datering_type": "produksjonsaar",
+ "dato_presisjon": "intervall",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Steckborn",
+   "region": "",
+   "land": "Sveits",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag"
+ ],
+ "drivverk": [
+  "integrert_motor"
+ ],
+ "betjening": [
+  "knespak"
+ ],
+ "arm": "friarm",
+ "spoleplassering": "ukjent",
+ "gripertype": "CB",
+ "spolesystem": "",
+ "naalesystem": "130/705 H",
+ "naal_flat_side": "bak",
+ "materiale": [
+  "aluminium"
+ ],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "Fra 1945 til 1957 eller 1963. Opplysningene er ulike.",
+    "da": "Fra 1945 til 1957 eller 1963. Oplysningerne er forskellige.",
+    "sv": "Från 1945 till 1957 eller 1963. Uppgifterna skiljer sig åt.",
+    "en": "From 1945 to 1957 or 1963. Accounts differ.",
+    "de": "Von 1945 bis 1957 oder 1963. Die Angaben unterscheiden sich."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina",
+    "fiddlebase-bernina",
+    "bernina-historie"
+   ],
+   "uenighet": true
+  },
+  "sted": {
+   "tekst": {
+    "no": "Steckborn, Sveits",
+    "da": "Steckborn, Schweiz",
+    "sv": "Steckborn, Schweiz",
+    "en": "Steckborn, Switzerland",
+    "de": "Steckborn, Schweiz"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina",
+    "fiddlebase-bernina"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm og zigzagsøm opptil 4 mm",
+    "da": "Ligesøm og zigzagsøm op til 4 mm",
+    "sv": "Raksöm och sicksacksöm upp till 4 mm",
+    "en": "Straight stitch and zigzag up to 4 mm",
+    "de": "Geradstich und Zickzack bis 4 mm"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Elektrisk motor med rund gummireim",
+    "da": "Elektrisk motor med rund gummirem",
+    "sv": "Elektrisk motor med rund gummirem",
+    "en": "Electric motor with a round rubber belt",
+    "de": "Elektromotor mit rundem Gummiriemen"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina",
+    "fiddlebase-bernina"
+   ]
+  },
+  "betjening": {
+   "tekst": {
+    "no": "Knespak på de nyere utgavene",
+    "da": "Knæarm på de nyere udgaver",
+    "sv": "Knäspak på de nyare utförandena",
+    "en": "Knee lever on the later versions",
+    "de": "Kniehebel bei den späteren Ausführungen"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Friarm",
+    "da": "Friarm",
+    "sv": "Friarm",
+    "en": "Free arm",
+    "de": "Freiarm"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina",
+    "fiddlebase-bernina"
+   ]
+  },
+  "griper": {
+   "tekst": {
+    "no": "Oscillerende CB-griper",
+    "da": "Oscillerende CB-griber",
+    "sv": "Oscillerande CB-gripare",
+    "en": "Oscillating CB hook",
+    "de": "Schwingender CB-Greifer"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Spolen er ikke bekreftet",
+    "da": "Spolen er ikke bekræftet",
+    "sv": "Spolen är inte bekräftad",
+    "en": "The bobbin is not confirmed",
+    "de": "Die Spule ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naal": {
+   "tekst": {
+    "no": "130/705 H (15x1)",
+    "da": "130/705 H (15x1)",
+    "sv": "130/705 H (15x1)",
+    "en": "130/705 H (15x1)",
+    "de": "130/705 H (15x1)"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Flat side bak, lang rille mot deg",
+    "da": "Flad side bagtil, lang rille mod dig",
+    "sv": "Platt sida bakåt, lång ränna mot dig",
+    "en": "Flat side at the back, long groove towards you",
+    "de": "Flache Seite hinten, lange Rille zu dir"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-125"
+   ]
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+    "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+    "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+    "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+    "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  }
+ },
+ "kjennetegn": {
+  "no": "Den første bærbare zigzagmaskinen med friarm fra Bernina.",
+  "da": "Den første bærbare zigzagmaskine med friarm fra Bernina.",
+  "sv": "Den första bärbara sicksackmaskinen med friarm från Bernina.",
+  "en": "Bernina's first portable free-arm zigzag machine.",
+  "de": "Berninas erste tragbare Zickzackmaschine mit Freiarm."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "125 kom i 1945 og var Berninas første elektriske zigzagmaskin med friarm.",
+     "da": "125 kom i 1945 og var Berninas første elektriske zigzagmaskine med friarm.",
+     "sv": "125 kom 1945 och var Berninas första elektriska sicksackmaskin med friarm.",
+     "en": "The 125 arrived in 1945 and was Bernina's first electric free-arm zigzag machine.",
+     "de": "Die 125 kam 1945 und war Berninas erste elektrische Zickzackmaschine mit Freiarm."
+    },
+    "kilder": [
+     "fiddlebase-bernina",
+     "bernina-historie"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "Med litt øvelse kan du lage omtrent femten pyntesting manuelt.",
+     "da": "Med lidt øvelse kan du lave omkring femten pyntesting manuelt.",
+     "sv": "Med lite övning kan du göra omkring femton dekorstygn manuellt.",
+     "en": "With some practice you can make about fifteen decorative stitches by hand control.",
+     "de": "Mit etwas Übung gelingen etwa fünfzehn Zierstiche von Hand gesteuert."
+    },
+    "kilder": [
+     "nmv-bernina"
+    ]
+   }
+  ]
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Symaskinen i kofferten",
+   "da": "Symaskinen i kufferten",
+   "sv": "Symaskinen i väskan",
+   "en": "The sewing machine in the case",
+   "de": "Die Nähmaschine im Koffer"
+  },
+  "sporsmal": {
+   "no": "Hva betydde det at symaskinen kunne settes bort igjen?",
+   "da": "Hvad betød det, at symaskinen kunne sættes væk igen?",
+   "sv": "Vad betydde det att symaskinen kunde ställas undan igen?",
+   "en": "What did it mean that the sewing machine could be put away again?",
+   "de": "Was bedeutete es, dass sich die Nähmaschine wieder wegräumen ließ?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "Bernina 105 og Bernina 117 sto der de sto. Bernina 125 kunne løftes ned fra skapet, settes på kjøkkenbordet og kobles til en stikkontakt. For den som sydde, var det kanskje kofferten som betydde mest.",
+     "da": "Bernina 105 og Bernina 117 stod, hvor de stod. Bernina 125 kunne løftes ned fra skabet, stilles på køkkenbordet og kobles til en stikkontakt. For den, der syede, var det måske kufferten, der betød mest.",
+     "sv": "Bernina 105 och Bernina 117 stod där de stod. Bernina 125 kunde lyftas ner från skåpet, ställas på köksbordet och kopplas till ett vägguttag. För den som sydde var det kanske väskan som betydde mest.",
+     "en": "The Bernina 105 and the Bernina 117 stayed where they were. The Bernina 125 could be lifted down from the cupboard, put on the kitchen table and plugged into a socket. For whoever was sewing, the case may have meant the most.",
+     "de": "Die Bernina 105 und die Bernina 117 standen, wo sie standen. Die Bernina 125 ließ sich vom Schrank heben, auf den Küchentisch stellen und an eine Steckdose anschließen. Für alle, die nähten, bedeutete der Koffer vielleicht am meisten."
+    },
+    "kilder": [
+     "bernina-historie",
+     "bernina-manual-125"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Fabrikken i Steckborn i Sveits var stolt av noe annet. Bernina 125 er omtalt som verdens første bærbare symaskin med både friarm og zigzagsøm. Den er oppgitt fra 1945.",
+     "da": "Fabrikken i Steckborn i Schweiz var stolt af noget andet. Bernina 125 er omtalt som verdens første bærbare symaskine med både friarm og zigzagsøm. Den er angivet fra 1945.",
+     "sv": "Fabriken i Steckborn i Schweiz var stolt över något annat. Bernina 125 omtalas som världens första bärbara symaskin med både friarm och sicksacksöm. Den uppges vara från 1945.",
+     "en": "The factory in Steckborn in Switzerland was proud of something else. The Bernina 125 is described as the world's first portable sewing machine with both a free arm and zigzag. It is dated from 1945.",
+     "de": "Die Fabrik in Steckborn in der Schweiz war auf etwas anderes stolz. Die Bernina 125 wird als erste tragbare Nähmaschine der Welt mit Freiarm und Zickzackstich beschrieben. Sie wird ab 1945 angegeben."
+    },
+    "kilder": [
+     "fiddlebase-bernina",
+     "bernina-historie",
+     "nmv-bernina"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Husqvarna har sagt det samme om sin egen [[maskin-husqvarna-14|Husqvarna Zig-Zag]] fra 1947. Etter årstallene her var Bernina først ute.",
+     "da": "Husqvarna har sagt det samme om sin egen [[maskin-husqvarna-14|Husqvarna Zig-Zag]] fra 1947. Efter årstallene her var Bernina først ude.",
+     "sv": "Husqvarna har sagt detsamma om sin egen [[maskin-husqvarna-14|Husqvarna Zig-Zag]] från 1947. Enligt årtalen här var Bernina först ute.",
+     "en": "Husqvarna has said the same of its own [[maskin-husqvarna-14|Husqvarna Zig-Zag]] from 1947. Going by the years given here, Bernina was first.",
+     "de": "Husqvarna hat dasselbe über die eigene [[maskin-husqvarna-14|Husqvarna Zig-Zag]] von 1947 gesagt. Nach den Jahreszahlen hier war Bernina zuerst."
+    },
+    "kilder": [
+     "singer-husqvarna-historie"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "På en plakat fra 1945 lover Bernina på fransk å ligge «à l'avant-garde de la technique», altså i teknikkens fortropp. En nederlandsk utgave sier det samme med litt andre ord. Hvilken modell plakaten viser, er ikke oppgitt, men det var året Bernina 125 kom i salg.",
+     "da": "På en plakat fra 1945 lover Bernina på fransk at ligge «à l'avant-garde de la technique», altså i teknikkens fortrop. En hollandsk udgave siger det samme med lidt andre ord. Hvilken model plakaten viser, er ikke oplyst, men det var året, Bernina 125 kom i handlen.",
+     "sv": "På en affisch från 1945 lovar Bernina på franska att ligga «à l'avant-garde de la technique», alltså i teknikens förtrupp. En nederländsk version säger samma sak med lite andra ord. Vilken modell affischen visar uppges inte, men det var året då Bernina 125 började säljas.",
+     "en": "On a poster from 1945 Bernina promises in French to be «à l'avant-garde de la technique», in the vanguard of technology. A Dutch version says the same in slightly different words. Which model the poster shows is not stated, but it was the year the Bernina 125 went on sale.",
+     "de": "Auf einem Plakat von 1945 verspricht Bernina auf Französisch, «à l'avant-garde de la technique» zu sein, also an der Spitze der Technik. Eine niederländische Fassung sagt dasselbe mit etwas anderen Worten. Welches Modell das Plakat zeigt, ist nicht angegeben, aber in jenem Jahr kam die Bernina 125 in den Verkauf."
+    },
+    "kilder": [
+     "artifiche-bernina-1945"
+    ],
+    "mellomtittel": {
+     "no": "«Teknikkens fortropp»",
+     "da": "«Teknikkens fortrop»",
+     "sv": "«Teknikens förtrupp»",
+     "en": "«The vanguard of technology»",
+     "de": "«An der Spitze der Technik»"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Fem år senere hadde stemningen skiftet. På en plakat av Karl Erny fra 1950 er det fjellene som selger symaskinen.",
+     "da": "Fem år senere havde stemningen ændret sig. På en plakat af Karl Erny fra 1950 er det bjergene, der sælger symaskinen.",
+     "sv": "Fem år senare hade stämningen ändrats. På en affisch av Karl Erny från 1950 är det bergen som säljer symaskinen.",
+     "en": "Five years later the mood had changed. On a poster by Karl Erny from 1950, it is the mountains that sell the sewing machine.",
+     "de": "Fünf Jahre später war die Stimmung eine andere. Auf einem Plakat von Karl Erny von 1950 sind es die Berge, die die Nähmaschine verkaufen."
+    },
+    "kilder": [
+     "artifiche-bernina-1950"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Manualen viser hvordan den ble tenkt brukt. Trenger du en større flate, klemmer du et lite bord fast på armen. Skal du stoppe en strømpe, tar du bordet av, trer strømpen over armen og fester den med en ring.",
+     "da": "Manualen viser, hvordan den var tænkt brugt. Har du brug for en større flade, klemmer du et lille bord fast på armen. Skal du stoppe en strømpe, tager du bordet af, trækker strømpen over armen og holder den fast med en ring.",
+     "sv": "Manualen visar hur den var tänkt att användas. Behöver du en större yta klämmer du fast ett litet bord på armen. Ska du stoppa en strumpa tar du av bordet, trär strumpan över armen och fäster den med en ring.",
+     "en": "The manual shows how it was meant to be used. If you need a larger surface, you clamp a small table to the arm. To darn a stocking, you take off the table, pull the stocking over the arm and hold it in place with a ring.",
+     "de": "Die Anleitung zeigt, wie sie gedacht war. Brauchst du eine größere Fläche, klemmst du einen kleinen Tisch am Arm fest. Willst du einen Strumpf stopfen, nimmst du den Tisch ab, ziehst den Strumpf über den Arm und befestigst ihn mit einem Ring."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "mellomtittel": {
+     "no": "Bord, strømper og en lur motor",
+     "da": "Bord, strømper og en snedig motor",
+     "sv": "Bord, strumpor och en finurlig motor",
+     "en": "A table, stockings and a clever motor",
+     "de": "Tisch, Strümpfe und ein pfiffiger Motor"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Motoren sitter bak, og den har to oppgaver. Spolen settes rett på motorakselen når den skal fylles, og da kobles resten av symaskinen ut av seg selv.",
+     "da": "Motoren sidder bagtil og har to opgaver. Spolen sættes direkte på motorakslen, når den skal fyldes, og så kobles resten af symaskinen fra af sig selv.",
+     "sv": "Motorn sitter baktill och har två uppgifter. Spolen sätts direkt på motoraxeln när den ska fyllas, och då kopplas resten av symaskinen ur av sig själv.",
+     "en": "The motor sits at the back and has two jobs. The bobbin goes directly on the motor shaft when it is to be filled, and the rest of the sewing machine is then disengaged by itself.",
+     "de": "Der Motor sitzt hinten und hat zwei Aufgaben. Zum Füllen kommt die Spule direkt auf die Motorachse, und der Rest der Nähmaschine wird dabei von selbst ausgekuppelt."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Den har friarm, motor under et deksel bak og en knespak som du trykker mot høyre. Zigzagen går fra 0 til 4 mm. Serienummeret står bak på stativet, over motordekselet. En utgave fra 1953 heter Bernina 125-J, og fra 1954 kunne den få trykkføtter som smekkes på.",
+     "da": "Den har friarm, motor under et dæksel bagtil og et knæhåndtag, som du trykker mod højre. Zigzaggen går fra 0 til 4 mm. Serienummeret står bag på stativet, over motordækslet. En udgave fra 1953 hedder Bernina 125-J, og fra 1954 kunne den få trykfødder, der klikkes på.",
+     "sv": "Den har friarm, motor under ett lock baktill och en knäspak som du trycker åt höger. Sicksacken går från 0 till 4 mm. Serienumret står baktill på stativet, ovanför motorlocket. En version från 1953 heter Bernina 125-J, och från 1954 kunde den få pressarfötter som snäpps på.",
+     "en": "It has a free arm, a motor under a cover at the back and a knee lever that you press to the right. The zigzag goes from 0 to 4 mm. The serial number is on the back of the stand, above the motor cover. A version from 1953 is called the Bernina 125-J, and from 1954 it could be had with snap-on presser feet.",
+     "de": "Sie hat einen Freiarm, hinten einen Motor unter einer Abdeckung und einen Kniehebel, den du nach rechts drückst. Der Zickzack geht von 0 bis 4 mm. Die Seriennummer steht hinten am Ständer, über der Motorabdeckung. Eine Ausführung von 1953 heißt Bernina 125-J, und ab 1954 gab es sie mit Nähfüßen zum Aufstecken."
+    },
+    "kilder": [
+     "bernina-manual-125",
+     "nmv-bernina"
+    ],
+    "mellomtittel": {
+     "no": "Slik kjenner du den igjen",
+     "da": "Sådan kender du den igen",
+     "sv": "Så känner du igen den",
+     "en": "How to recognise it",
+     "de": "So erkennst du sie"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Spenningen står på det lille skiltet på motordekselet. Den skal stemme med strømnettet. Manualen advarer mot å stole på det som står på støpsler og stikkontakter. Ledningen er fra 1940- eller 1950-årene hvis den ikke er byttet, så la en fagperson se på den først.",
+     "da": "Spændingen står på det lille skilt på motordækslet. Den skal passe til elnettet. Manualen advarer mod at stole på det, der står på stik og stikkontakter. Ledningen er fra 1940'erne eller 1950'erne, hvis den ikke er skiftet, så lad en fagperson se på den først.",
+     "sv": "Spänningen står på den lilla skylten på motorlocket. Den ska stämma med elnätet. Manualen varnar för att lita på det som står på stickproppar och vägguttag. Sladden är från 1940- eller 1950-talet om den inte har bytts, så låt en fackperson titta på den först.",
+     "en": "The voltage is on the small plate on the motor cover. It must match the mains. The manual warns against trusting what is written on plugs and sockets. The cord dates from the 1940s or 1950s if it has not been replaced, so have a professional look at it first.",
+     "de": "Die Spannung steht auf dem kleinen Schild an der Motorabdeckung. Sie muss zum Stromnetz passen. Die Anleitung warnt davor, sich auf Angaben auf Steckern und Steckdosen zu verlassen. Das Kabel stammt aus den 1940er- oder 1950er-Jahren, falls es nicht ersetzt wurde. Lass es zuerst von einer Fachperson ansehen."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "mellomtittel": {
+     "no": "Før du setter i støpselet",
+     "da": "Før du sætter stikket i",
+     "sv": "Innan du sätter i kontakten",
+     "en": "Before you plug it in",
+     "de": "Bevor du den Stecker einsteckst"
+    },
+    "valgfri": true,
+    "strom": true
+   },
+   {
+    "tekst": {
+     "no": "Vri hjulet mot deg til nålen står på det høyeste. Den flate siden av nålen skal vende bakover og den lange rillen mot deg.",
+     "da": "Drej hjulet mod dig, til nålen står højest. Nålens flade side skal vende bagud og den lange rille mod dig.",
+     "sv": "Vrid hjulet mot dig tills nålen står som högst. Nålens platta sida ska vara vänd bakåt och den långa rännan mot dig.",
+     "en": "Turn the handwheel towards you until the needle is at its highest. The flat side of the needle should face the back and the long groove should face you.",
+     "de": "Drehe das Handrad zu dir, bis die Nadel ganz oben steht. Die flache Seite der Nadel zeigt nach hinten, die lange Rille zu dir."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "mellomtittel": {
+     "no": "Træ overtråden",
+     "da": "Tråd overtråden",
+     "sv": "Trä övertråden",
+     "en": "Thread the upper thread",
+     "de": "Oberfaden einfädeln"
+    },
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Sett snellen på pinnen bak på armen, og før tråden gjennom de to øverste føringene.",
+     "da": "Sæt trådrullen på pinden bag på armen, og før tråden gennem de to øverste føringer.",
+     "sv": "Sätt trådrullen på pinnen baktill på armen och för tråden genom de två översta trådledarna.",
+     "en": "Put the spool on the pin at the back of the arm, and take the thread through the two upper guides.",
+     "de": "Setze die Garnrolle auf den Stift hinten am Arm und führe den Faden durch die zwei oberen Führungen."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Før den ned på høyre side av spenningsboksen, og inn mellom skivene.",
+     "da": "Før den ned på højre side af spændingsboksen og ind mellem skiverne.",
+     "sv": "För ner den på höger sida av spänningsdosan och in mellan skivorna.",
+     "en": "Take it down on the right side of the tension box and in between the discs.",
+     "de": "Führe ihn rechts an der Spannungsdose hinunter und zwischen die Scheiben."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Før den opp i trådfjæren, ned under føringen og opp gjennom øyet.",
+     "da": "Før den op i trådfjederen, ned under føringen og op gennem øjet.",
+     "sv": "För upp den i trådfjädern, ner under trådledaren och upp genom öglan.",
+     "en": "Take it up into the thread spring, down under the guide and up through the eye.",
+     "de": "Führe ihn hinauf in die Fadenfeder, unter der Führung hindurch und durch die Öse nach oben."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Træ trådgiveren, og før tråden ned gjennom øyet igjen, bak pinnen og gjennom føringen på nålholderen.",
+     "da": "Tråd trådgiveren, og før tråden ned gennem øjet igen, bag pinden og gennem føringen på nåleholderen.",
+     "sv": "Trä trådgivaren och för tråden ner genom öglan igen, bakom pinnen och genom trådledaren på nålhållaren.",
+     "en": "Thread the take-up lever, then take the thread down through the eye again, behind the pin and through the guide on the needle holder.",
+     "de": "Fädle den Fadenhebel ein und führe den Faden wieder durch die Öse hinunter, hinter dem Stift vorbei und durch die Führung am Nadelhalter."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Træ nålen forfra og bakover.",
+     "da": "Tråd nålen forfra og bagud.",
+     "sv": "Trä nålen framifrån och bakåt.",
+     "en": "Thread the needle from front to back.",
+     "de": "Fädle die Nadel von vorn nach hinten ein."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Sett snellen på pinnen bak på armen, og skyv spolens trådfører ut.",
+     "da": "Sæt trådrullen på pinden bag på armen, og skub spolens trådfører ud.",
+     "sv": "Sätt trådrullen på pinnen baktill på armen och skjut ut spolens trådförare.",
+     "en": "Put the spool on the pin at the back of the arm, and push out the thread guide for the bobbin.",
+     "de": "Setze die Garnrolle auf den Stift hinten am Arm und schiebe den Fadenführer der Spule heraus."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "mellomtittel": {
+     "no": "Fyll spolen",
+     "da": "Fyld spolen",
+     "sv": "Fyll spolen",
+     "en": "Fill the bobbin",
+     "de": "Spule füllen"
+    },
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Sett spolen på motorakselen, og vri den litt til den smekker på plass. Nå er sømekanismen koblet ut.",
+     "da": "Sæt spolen på motorakslen, og drej den lidt, til den klikker på plads. Nu er symekanismen koblet fra.",
+     "sv": "Sätt spolen på motoraxeln och vrid den lite tills den snäpper på plats. Nu är symekanismen urkopplad.",
+     "en": "Put the bobbin on the motor shaft and turn it a little until it snaps into place. The sewing mechanism is now disengaged.",
+     "de": "Setze die Spule auf die Motorachse und drehe sie ein wenig, bis sie einrastet. Jetzt ist der Nähmechanismus ausgekuppelt."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Før tråden gjennom øyet, under kroken, gjennom den lille spenningen og ned på spolen.",
+     "da": "Før tråden gennem øjet, under krogen, gennem den lille spænding og ned på spolen.",
+     "sv": "För tråden genom öglan, under kroken, genom den lilla spänningen och ner på spolen.",
+     "en": "Take the thread through the eye, under the hook, through the small tension and down onto the bobbin.",
+     "de": "Führe den Faden durch die Öse, unter dem Haken hindurch, durch die kleine Spannung und hinunter auf die Spule."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Trykk forsiktig på knespaken.",
+     "da": "Tryk forsigtigt på knæhåndtaget.",
+     "sv": "Tryck försiktigt på knäspaken.",
+     "en": "Press gently on the knee lever.",
+     "de": "Drücke vorsichtig auf den Kniehebel."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Stopp før spolen er helt full. Ellers kan tråden gli av kanten og ryke når du syr.",
+     "da": "Stop, før spolen er helt fuld. Ellers kan tråden glide af kanten og knække, når du syr.",
+     "sv": "Stanna innan spolen är helt full. Annars kan tråden glida över kanten och gå av när du syr.",
+     "en": "Stop before the bobbin is completely full. Otherwise the thread can slip over the edge and break when you sew.",
+     "de": "Halte an, bevor die Spule ganz voll ist. Sonst kann der Faden über den Rand gleiten und beim Nähen reißen."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Ta av spolen, så kobles sømekanismen inn igjen.",
+     "da": "Tag spolen af, så kobles symekanismen til igen.",
+     "sv": "Ta av spolen, så kopplas symekanismen in igen.",
+     "en": "Take off the bobbin, and the sewing mechanism is engaged again.",
+     "de": "Nimm die Spule ab, dann wird der Nähmechanismus wieder eingekuppelt."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "La trådspenningen stå. Når viseren står på streken, er den riktig for vanlig søm, og det er sjelden nødvendig å endre den. Vil symaskinen ikke starte i tykt stoff, hjelper du den med et lite dytt på hjulet, mot deg.",
+     "da": "Lad trådspændingen være. Når viseren står på stregen, er den rigtig til almindelig søm, og det er sjældent nødvendigt at ændre den. Vil symaskinen ikke starte i tykt stof, hjælper du den med et lille skub på hjulet, mod dig.",
+     "sv": "Låt trådspänningen vara. När visaren står på strecket är den rätt för vanlig söm, och den behöver sällan ändras. Vill symaskinen inte starta i tjockt tyg hjälper du den med en liten knuff på hjulet, mot dig.",
+     "en": "Leave the thread tension alone. When the pointer is on the line, it is right for ordinary sewing, and it rarely needs changing. If the sewing machine will not start in thick fabric, help it with a little push on the handwheel, towards you.",
+     "de": "Lass die Fadenspannung, wie sie ist. Steht der Zeiger auf dem Strich, stimmt sie für normale Nähte, und sie muss selten geändert werden. Will die Nähmaschine in dickem Stoff nicht anlaufen, hilfst du ihr mit einem kleinen Schubs am Handrad, zu dir hin."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "mellomtittel": {
+     "no": "Tips når du syr",
+     "da": "Tips, når du syr",
+     "sv": "Tips när du syr",
+     "en": "Tips when you sew",
+     "de": "Tipps beim Nähen"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Er du usikker på nåltykkelsen, legger du tråden i nålens rille. Fyller den rillen, og glir den fortsatt lett fram og tilbake, passer de sammen.",
+     "da": "Er du i tvivl om nålens tykkelse, lægger du tråden i nålens rille. Fylder den rillen, og glider den stadig let frem og tilbage, passer de sammen.",
+     "sv": "Är du osäker på nålens tjocklek lägger du tråden i nålens ränna. Fyller den rännan och ändå glider lätt fram och tillbaka passar de ihop.",
+     "en": "If you are unsure about needle size, lay the thread in the groove of the needle. If it fills the groove and still slides easily back and forth, the two go together.",
+     "de": "Bist du bei der Nadelstärke unsicher, legst du den Faden in die Rille der Nadel. Füllt er die Rille und gleitet er trotzdem leicht hin und her, passen beide zusammen."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Her kan griperen åpnes uten verktøy.",
+     "da": "Her kan griberen åbnes uden værktøj.",
+     "sv": "Här kan griparen öppnas utan verktyg.",
+     "en": "Here the hook can be opened without tools.",
+     "de": "Hier lässt sich der Greifer ohne Werkzeug öffnen."
+    },
+    "kilder": [],
+    "mellomtittel": {
+     "no": "Når tråden sitter fast i griperen",
+     "da": "Når tråden sidder fast i griberen",
+     "sv": "När tråden sitter fast i griparen",
+     "en": "When the thread is stuck in the hook",
+     "de": "Wenn der Faden im Greifer festsitzt"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Trekk ut støpselet. Sett nålen øverst.",
+     "da": "Træk stikket ud. Sæt nålen øverst.",
+     "sv": "Dra ur kontakten. Ställ nålen överst.",
+     "en": "Pull out the plug. Raise the needle to the top.",
+     "de": "Zieh den Stecker. Stelle die Nadel ganz nach oben."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Trykk på den flate fjæren ved siden av griperen, og fold ned låsebøylen.",
+     "da": "Tryk på den flade fjeder ved siden af griberen, og fold låsebøjlen ned.",
+     "sv": "Tryck på den platta fjädern bredvid griparen och fäll ner låsbygeln.",
+     "en": "Press the flat spring beside the hook, and fold down the locking bar.",
+     "de": "Drücke auf die flache Feder neben dem Greifer und klappe den Verschlussbügel herunter."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Ta ut spolehuset og skyttelen.",
+     "da": "Tag spolehuset og skytten ud.",
+     "sv": "Ta ut spolkapseln och skytteln.",
+     "en": "Take out the bobbin case and the shuttle.",
+     "de": "Nimm Spulenkapsel und Greifer heraus."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Børst bort lo og trådrester. Bruk ikke skrutrekker.",
+     "da": "Børst fnug og trådrester væk. Brug ikke skruetrækker.",
+     "sv": "Borsta bort ludd och trådrester. Använd inte skruvmejsel.",
+     "en": "Brush away lint and bits of thread. Do not use a screwdriver.",
+     "de": "Bürste Flusen und Fadenreste weg. Nimm keinen Schraubenzieher."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Sett skyttelen tilbake, og lukk låsebøylen til du hører et klikk.",
+     "da": "Sæt skytten tilbage, og luk låsebøjlen, til du hører et klik.",
+     "sv": "Sätt tillbaka skytteln och stäng låsbygeln tills du hör ett klick.",
+     "en": "Put the shuttle back, and close the locking bar until you hear a click.",
+     "de": "Setze den Greifer wieder ein und schließe den Verschlussbügel, bis du ein Klicken hörst."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Sett inn spolehuset.",
+     "da": "Sæt spolehuset i.",
+     "sv": "Sätt i spolkapseln.",
+     "en": "Insert the bobbin case.",
+     "de": "Setze die Spulenkapsel ein."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Da er det trolig drivremmen. Den er av gummi og strekker seg med årene, men nye kunne fortsatt kjøpes i 2014. Manualen viser hvordan remmen skiftes.",
+     "da": "Så er det nok drivremmen. Den er af gummi og strækker sig med årene, men nye kunne stadig købes i 2014. Manualen viser, hvordan remmen skiftes.",
+     "sv": "Då är det troligen drivremmen. Den är av gummi och töjer sig med åren, men nya gick fortfarande att köpa 2014. Manualen visar hur remmen byts.",
+     "en": "Then it is probably the drive belt. It is made of rubber and stretches over the years, but new ones could still be bought in 2014. The manual shows how to change the belt.",
+     "de": "Dann ist es wahrscheinlich der Antriebsriemen. Er ist aus Gummi und dehnt sich mit den Jahren, neue waren aber 2014 noch zu kaufen. Die Anleitung zeigt, wie der Riemen gewechselt wird."
+    },
+    "kilder": [
+     "nmv-bernina",
+     "bernina-manual-125"
+    ],
+    "mellomtittel": {
+     "no": "Når motoren går, men nålen står stille",
+     "da": "Når motoren går, men nålen står stille",
+     "sv": "När motorn går men nålen står stilla",
+     "en": "When the motor runs but the needle stands still",
+     "de": "Wenn der Motor läuft, die Nadel aber stillsteht"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Går symaskinen saktere enn før, kan det være for mye olje i motoren. Det er en feil manualen nevner spesielt. Selve motoren bør du overlate til en fagperson. Resten av symaskinen smører du ofte, men med noen få dråper, og alltid før du syr.",
+     "da": "Går symaskinen langsommere end før, kan der være for meget olie i motoren. Det er en fejl, manualen nævner særskilt. Selve motoren bør du overlade til en fagperson. Resten af symaskinen smører du ofte, men med få dråber, og altid før du syr.",
+     "sv": "Går symaskinen långsammare än förr kan det vara för mycket olja i motorn. Det är ett fel som manualen nämner särskilt. Själva motorn bör du överlåta till en fackperson. Resten av symaskinen smörjer du ofta, men med några få droppar, och alltid innan du syr.",
+     "en": "If the sewing machine runs more slowly than it used to, there may be too much oil in the motor. The manual makes a point of mentioning this fault. The motor itself is best left to a professional. The rest of the sewing machine you oil often, but with only a few drops, and always before you sew.",
+     "de": "Läuft die Nähmaschine langsamer als früher, kann zu viel Öl im Motor sein. Diesen Fehler erwähnt die Anleitung eigens. Den Motor selbst solltest du einer Fachperson überlassen. Den Rest der Nähmaschine ölst du oft, aber mit wenigen Tropfen, und immer vor dem Nähen."
+    },
+    "kilder": [
+     "bernina-manual-125"
+    ]
+   }
+  ],
+  "veier": [
+   {
+    "slag": "for",
+    "til": "maskin-bernina-117",
+    "tekst": {
+     "no": "Den tunge symaskinen som brakte zigzagsømmen til Steckborn i Sveits.",
+     "da": "Den tunge symaskine, der bragte zigzagsømmen til Steckborn i Schweiz.",
+     "sv": "Den tunga symaskinen som förde sicksacksömmen till Steckborn i Schweiz.",
+     "en": "The heavy sewing machine that brought zigzag to Steckborn, Switzerland.",
+     "de": "Die schwere Nähmaschine, die den Zickzackstich nach Steckborn in der Schweiz brachte."
+    }
+   },
+   {
+    "slag": "etter",
+    "til": "maskin-bernina-530",
+    "tekst": {
+     "no": "Den første Bernina Record.",
+     "da": "Den første Bernina Record.",
+     "sv": "Den första Bernina Record.",
+     "en": "The first Bernina Record.",
+     "de": "Die erste Bernina Record."
+    }
+   }
+  ],
+  "erstatter_omtale": true
+ }
 }

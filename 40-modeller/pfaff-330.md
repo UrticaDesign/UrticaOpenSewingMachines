@@ -34,17 +34,6 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Oversikt over Pfaff-modeller. Knytter 38-6 til 1936 og omtrent 1940, med flat plate og CB-griper. 138 har roterende griper og flat plate."
-  - nr: 509
-    id: "singer-pfaff-historie"
-    tittel: "Pfaff, om oss"
-    url: "https://www.singer.com/pages/pfaff-about-us"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "Produsentens egen historie. Firmaet Pfaff ble grunnlagt i 1862, passerte én million symaskiner i 1910 og lanserte Pfaff 130 i 1932."
 ---
 
 # Pfaff 330
@@ -61,7 +50,7 @@ Friarmsmaskin med zigzagsøm og bord som kan slås ut.
 
 ## Historien
 
-Pfaff kom med sin første bærbare symaskin med friarm i 1951. Pfaff 330 er kjent fra året etter. (509, 429)
+Pfaff 330 er kjent fra 1952. (429)
 
 
 ## Dette er spesielt
@@ -71,7 +60,7 @@ Motoren er bygd inn, og bordet slås ut når du trenger større flate. (429)
 
 ## Opplysninger
 
-- **Produsert:** 1952 (429, 509)
+- **Produsert:** 1952 (429)
 - **Laget i:** Kaiserslautern, Tyskland (429)
 - **Sting:** Rettsøm og zigzagsøm (429)
 - **Drivverk:** Innebygd motor (429)

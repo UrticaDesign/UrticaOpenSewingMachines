@@ -1,414 +1,414 @@
 {
-  "id": "bernina-707",
-  "merke": "Bernina",
-  "modell": "Minimatic 707",
-  "klasse": "707",
-  "undermerker": [],
-  "aar_fra": null,
-  "aar_til": null,
-  "datering_type": "ukjent",
-  "dato_presisjon": "ukjent",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Steckborn",
-      "region": "",
-      "land": "Sveits",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [
-    "bernina-700"
-  ],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag",
-    "kam_monster"
-  ],
-  "drivverk": [
-    "ekstern_motor"
-  ],
-  "betjening": [],
-  "arm": "friarm",
-  "spoleplassering": "ukjent",
-  "gripertype": "",
-  "spolesystem": "",
-  "naalesystem": "",
-  "naal_flat_side": "ukjent",
-  "materiale": [],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "Årstallet er ikke bekreftet",
-        "da": "Årstallet er ikke bekræftet",
-        "sv": "Årtalet är inte bekräftat",
-        "en": "The year is not confirmed",
-        "de": "Das Jahr ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "sted": {
-      "tekst": {
-        "no": "Steckborn, Sveits",
-        "da": "Steckborn, Schweiz",
-        "sv": "Steckborn, Schweiz",
-        "en": "Steckborn, Switzerland",
-        "de": "Steckborn, Schweiz"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm, zigzagsøm, blindsting, slangesøm, kamzigzag og tråklesting",
-        "da": "Ligesøm, zigzagsøm, blindsting, slangesøm, kamzigzag og risting",
-        "sv": "Raksöm, sicksacksöm, blindstygn, slangsöm, trestegssicksack och tråckelstygn",
-        "en": "Straight stitch, zigzag, blind stitch, tubular seam, multi-step zigzag and basting stitch",
-        "de": "Geradstich, Zickzack, Blindstich, Schlauchnaht, genähter Zickzack und Heftstich"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "forbrukerrapporten-1971-8"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Påbygd motor",
-        "da": "Påbygget motor",
-        "sv": "Påbyggd motor",
-        "en": "Attached motor",
-        "de": "Angebauter Motor"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Friarm",
-        "da": "Friarm",
-        "sv": "Friarm",
-        "en": "Free arm",
-        "de": "Freiarm"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina",
-        "forbrukerrapporten-1971-8"
-      ]
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
-        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
-        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
-        "en": "Which way the needle faces is not confirmed",
-        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
-        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
-        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
-        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
-        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naal": {
-      "tekst": {
-        "no": "Nålesystemet er ikke bekreftet",
-        "da": "Nålesystemet er ikke bekræftet",
-        "sv": "Nålsystemet är inte bekräftat",
-        "en": "The needle system is not confirmed",
-        "de": "Das Nadelsystem ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "spole": {
-      "tekst": {
-        "no": "Spolen er ikke bekreftet",
-        "da": "Spolen er ikke bekræftet",
-        "sv": "Spolen är inte bekräftad",
-        "en": "The bobbin is not confirmed",
-        "de": "Die Spule ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    }
-  },
-  "kjennetegn": {
-    "no": "Friarmsmaskin med automatiske pyntesting.",
-    "da": "Friarmsmaskine med automatiske pyntesting.",
-    "sv": "Friarmsmaskin med automatiska dekorstygn.",
-    "en": "Free-arm machine with automatic decorative stitches.",
-    "de": "Freiarmmaschine mit automatischen Zierstichen."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "Minimatic 707 er en husholdningssymaskin fra Bernina med friarm.",
-          "da": "Minimatic 707 er en husholdningssymaskine fra Bernina med friarm.",
-          "sv": "Minimatic 707 är en hushållssymaskin från Bernina med friarm.",
-          "en": "The Minimatic 707 is a household sewing machine from Bernina with a free arm.",
-          "de": "Die Minimatic 707 ist eine Haushaltsnähmaschine von Bernina mit Freiarm."
-        },
-        "kilder": [
-          "nmv-bernina"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "I tillegg til zigzagsøm har den innebygd automatikk for pyntesting.",
-          "da": "Ud over zigzagsøm har den indbygget automatik til pyntesting.",
-          "sv": "Utöver sicksacksöm har den inbyggd automatik för dekorstygn.",
-          "en": "Besides zigzag it has built-in automatic decorative stitches.",
-          "de": "Neben Zickzack hat sie eine eingebaute Zierstichautomatik."
-        },
-        "kilder": [
-          "nmv-bernina"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Forbrukerrådet testet to nye Bernina 707 i 1971, sammen med sju andre modeller som ble solgt i Norge. Prisen var 2160 kroner.",
-          "da": "Forbrukerrådet i Norge testede to nye Bernina 707 i 1971 sammen med syv andre modeller, der blev solgt i Norge. Prisen var 2160 norske kroner.",
-          "sv": "Forbrukerrådet i Norge testade två nya Bernina 707 1971, tillsammans med sju andra modeller som såldes i Norge. Priset var 2160 norska kronor.",
-          "en": "The Norwegian Consumer Council tested two new Bernina 707 machines in 1971, along with seven other models sold in Norway. The price was 2,160 Norwegian kroner.",
-          "de": "Der norwegische Verbraucherrat prüfte 1971 zwei neue Bernina 707 zusammen mit sieben anderen in Norwegen verkauften Modellen. Der Preis betrug 2160 norwegische Kronen."
-        },
-        "kilder": [
-          "forbrukerrapporten-1971-8"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Den har tre nyttesømmer: blindsting, slangesøm og kamsiksak. Den kan også sy tråklesting.",
-          "da": "Den har tre nyttesømme: blindsting, slangesøm og kamzigzag. Den kan også sy risting.",
-          "sv": "Den har tre nyttosömmar: blindstygn, ormsöm och kamsicksack. Den kan också sy tråckelstygn.",
-          "en": "It has three utility stitches: blind stitch, serpentine stitch and a zigzag for hemming stretch fabric, called «kamsiksak» in the magazine. It can also sew basting stitches.",
-          "de": "Sie hat drei Nutzstiche: Blindstich, Bogennaht und einen Zickzack zum Säumen elastischer Stoffe, in der Zeitschrift «kamsiksak» genannt. Sie kann auch Heftstiche nähen."
-        },
-        "kilder": [
-          "forbrukerrapporten-1971-8"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Bruksanvisningen og træingen fikk beste karakter. Etter langtidsprøven på 100 timer sydde den fortsatt svært rett.",
-          "da": "Brugsanvisningen og trådningen fik bedste karakter. Efter langtidsprøven på 100 timer syede den stadig meget lige.",
-          "sv": "Bruksanvisningen och trädningen fick högsta betyg. Efter långtidsprovet på 100 timmar sydde den fortfarande mycket rakt.",
-          "en": "The manual and the threading got the top grade. After the 100-hour long-term test it still sewed very straight.",
-          "de": "Anleitung und Einfädeln bekamen die Bestnote. Nach dem Dauertest von 100 Stunden nähte sie immer noch sehr gerade."
-        },
-        "kilder": [
-          "forbrukerrapporten-1971-8"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Kraften i nålen var svært ulik på de to symaskinene, 2,0 og 5,5 kp. Prøv derfor tykt stoff på den symaskinen du har. Dette er en test fra 1971 av nye symaskiner, to av hver modell. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene.",
-          "da": "Kraften i nålen var meget forskellig på de to symaskiner, 2,0 og 5,5 kp. Prøv derfor tykt stof på den symaskine, du har. Dette er en test fra 1971 af nye symaskiner, to af hver model. En brugt symaskine i dag kan være anderledes. Bladet advarer mod at lægge karaktererne sammen.",
-          "sv": "Kraften i nålen var mycket olika på de två symaskinerna, 2,0 och 5,5 kp. Prova därför tjockt tyg på den symaskin du har. Det här är ett test från 1971 av nya symaskiner, två av varje modell. En begagnad symaskin i dag kan vara annorlunda. Tidningen varnar för att lägga ihop betygen.",
-          "en": "The needle force differed a lot between the two sewing machines, 2.0 and 5.5 kp. So try thick fabric on the sewing machine you have. This is a 1971 test of new sewing machines, two of each model. A used sewing machine today may be different. The magazine warns against adding up the grades.",
-          "de": "Die Nadelkraft war bei den beiden Nähmaschinen sehr verschieden, 2,0 und 5,5 kp. Probiere dicken Stoff deshalb an deiner eigenen Nähmaschine aus. Dies ist ein Test neuer Nähmaschinen von 1971, zwei je Modell. Eine gebrauchte Nähmaschine kann heute anders sein. Die Zeitschrift warnt davor, die Noten zusammenzuzählen."
-        },
-        "kilder": [
-          "forbrukerrapporten-1971-8"
-        ]
-      }
-    ]
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Hundre timer på prøvebenken",
-      "da": "Hundrede timer på prøvebænken",
-      "sv": "Hundra timmar på provbänken",
-      "en": "A hundred hours on the test bench",
-      "de": "Hundert Stunden auf dem Prüfstand"
-    },
-    "sporsmal": {
-      "no": "Hvor mye tålte en liten Bernina?",
-      "da": "Hvor meget kunne en lille Bernina tåle?",
-      "sv": "Hur mycket tålde en liten Bernina?",
-      "en": "How much could a small Bernina take?",
-      "de": "Wie viel hielt eine kleine Bernina aus?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "2160 kroner kostet en ny Bernina Minimatic 707 i Norge i 1971. Forbrukerrådet testet to av dem i hundre timer, sammen med sju andre modeller.",
-          "da": "2160 kroner kostede en ny Bernina Minimatic 707 i Norge i 1971. Det norske Forbrukerråd testede to af dem i hundrede timer sammen med syv andre modeller.",
-          "sv": "2160 norska kronor kostade en ny Bernina Minimatic 707 i Norge 1971. Det norska Forbrukerrådet testade två av dem i hundra timmar, tillsammans med sju andra modeller.",
-          "en": "A new Bernina Minimatic 707 cost 2,160 kroner in Norway in 1971. The Norwegian Consumer Council tested two of them for a hundred hours, together with seven other models.",
-          "de": "2160 Kronen kostete eine neue Bernina Minimatic 707 1971 in Norwegen. Der norwegische Verbraucherrat testete zwei davon hundert Stunden lang, zusammen mit sieben anderen Modellen."
-        },
-        "kilder": [
-          "forbrukerrapporten-1971-8"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Etter langtidsprøven sydde den fortsatt svært rett, og både manualen og træingen fikk beste karakter.",
-          "da": "Efter langtidsprøven syede den stadig meget lige, og både manualen og trådningen fik bedste karakter.",
-          "sv": "Efter långtidsprovet sydde den fortfarande mycket rakt, och både manualen och trädningen fick högsta betyg.",
-          "en": "After the endurance test it still sewed very straight, and both the manual and the threading were given the top mark.",
-          "de": "Nach dem Dauertest nähte sie immer noch sehr gerade, und sowohl die Anleitung als auch das Einfädeln erhielten die beste Note."
-        },
-        "kilder": [
-          "forbrukerrapporten-1971-8"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "I tillegg til zigzag hadde den blindsting, slangesøm for elastisk stoff, kamzigzag og tråklesting. Det er sømmer til reparasjoner og klær mer enn til pynt. Navnet Minimatic passer godt til en liten symaskin med litt automatikk, og det ble også brukt på [[maskin-bernina-807|Bernina Minimatic 807]].",
-          "da": "Ud over zigzag havde den blindsting, slangesøm til elastisk stof, kamzigzag og risting. Det er sømme til reparationer og tøj mere end til pynt. Navnet Minimatic passer godt til en lille symaskine med lidt automatik, og det blev også brugt på [[maskin-bernina-807|Bernina Minimatic 807]].",
-          "sv": "Utöver sicksack hade den blindstygn, slangsöm för elastiskt tyg, trestegssicksack och tråckelstygn. Det är sömmar för lagningar och kläder mer än för dekor. Namnet Minimatic passar bra på en liten symaskin med lite automatik, och det användes också på [[maskin-bernina-807|Bernina Minimatic 807]].",
-          "en": "Besides zigzag it had blind stitch, a tubular seam for stretch fabric, multi-step zigzag and basting stitch. These are stitches for repairs and clothes more than for decoration. The name Minimatic suits a small sewing machine with a little automatic help, and it was also used on the [[maskin-bernina-807|Bernina Minimatic 807]].",
-          "de": "Neben Zickzack hatte sie Blindstich, eine Schlauchnaht für elastischen Stoff, genähten Zickzack und Heftstich. Das sind eher Stiche für Reparaturen und Kleidung als für Verzierungen. Der Name Minimatic passt gut zu einer kleinen Nähmaschine mit etwas Automatik, und er wurde auch bei der [[maskin-bernina-807|Bernina Minimatic 807]] verwendet."
-        },
-        "kilder": [
-          "forbrukerrapporten-1971-8",
-          "sewalot-bernina"
-        ],
-        "mellomtittel": {
-          "no": "Mindre pynt, mer nytte",
-          "da": "Mindre pynt, mere nytte",
-          "sv": "Mindre dekor, mer nytta",
-          "en": "Less decoration, more use",
-          "de": "Weniger Zierde, mehr Nutzen"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Et eksemplar av manualen er trykt i 1967. Symaskinen hadde altså vært i salg i flere år da nordmennene testet den.",
-          "da": "Et eksemplar af manualen er trykt i 1967. Symaskinen havde altså været i handlen i flere år, da nordmændene testede den.",
-          "sv": "Ett exemplar av manualen är tryckt 1967. Symaskinen hade alltså sålts i flera år när norrmännen testade den.",
-          "en": "One copy of the manual was printed in 1967. So the sewing machine had been on sale for several years when the Norwegians tested it.",
-          "de": "Ein Exemplar der Anleitung ist 1967 gedruckt. Die Nähmaschine war also schon mehrere Jahre im Verkauf, als sie in Norwegen getestet wurde."
-        },
-        "kilder": [
-          "hobbyschneiderin-bernina-707"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "En ting skurret i testen. Kraften i nålen var 2,0 kp på den ene symaskinen og 5,5 på den andre, enda de var nye og like. Skal du kjøpe en brukt, bør du derfor ta med et stykke tykt stoff, gjerne en dongerifald, og prøve akkurat den symaskinen.",
-          "da": "Én ting skurrede i testen. Kraften i nålen var 2,0 kp på den ene symaskine og 5,5 på den anden, selv om de var nye og ens. Skal du købe en brugt, bør du derfor tage et stykke tykt stof med, gerne en cowboysøm, og prøve netop den symaskine.",
-          "sv": "En sak skar sig i testet. Kraften i nålen var 2,0 kp på den ena symaskinen och 5,5 på den andra, trots att de var nya och likadana. Ska du köpa en begagnad bör du därför ta med en bit tjockt tyg, gärna en jeansfåll, och prova just den symaskinen.",
-          "en": "One thing jarred in the test. The force at the needle was 2.0 kp on one sewing machine and 5.5 on the other, although both were new and identical. If you are buying a used one, bring a piece of thick fabric, preferably a denim hem, and try that very sewing machine.",
-          "de": "Etwas passte im Test nicht zusammen. Die Kraft an der Nadel betrug bei der einen Nähmaschine 2,0 kp und bei der anderen 5,5, obwohl beide neu und gleich waren. Willst du eine gebrauchte kaufen, nimm deshalb ein Stück dicken Stoff mit, am besten einen Jeanssaum, und probiere genau diese Nähmaschine aus."
-        },
-        "kilder": [
-          "forbrukerrapporten-1971-8"
-        ],
-        "mellomtittel": {
-          "no": "To like symaskiner, to resultater",
-          "da": "To ens symaskiner, to resultater",
-          "sv": "Två likadana symaskiner, två resultat",
-          "en": "Two identical sewing machines, two results",
-          "de": "Zwei gleiche Nähmaschinen, zwei Ergebnisse"
-        }
-      },
-      {
-        "tekst": {
-          "no": "En eier på et tysk forum fant sin etter tretti år i skapet. En mekaniker rengjorde den for 80 sveitsiske franc, og så sydde den igjen.",
-          "da": "En ejer på et tysk forum fandt sin efter tredive år i skabet. En mekaniker rensede den for 80 schweizerfranc, og så syede den igen.",
-          "sv": "En ägare på ett tyskt forum hittade sin efter trettio år i skåpet. En mekaniker rengjorde den för 80 schweiziska franc, och sedan sydde den igen.",
-          "en": "An owner on a German forum found theirs after thirty years in the cupboard. A mechanic cleaned it for 80 Swiss francs, and it sewed again.",
-          "de": "In einem deutschen Forum steht, wie eine nach dreißig Jahren im Schrank wiedergefunden wurde. Eine Werkstatt reinigte sie für 80 Schweizer Franken, und dann nähte sie wieder."
-        },
-        "kilder": [
-          "hobbyschneiderin-bernina-707"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Den har friarm, påbygd motor og automatikk for flere sømmer. [[maskin-bernina-717|Bernina 717]] deler manual med den.",
-          "da": "Den har friarm, påbygget motor og automatik til flere sømme. [[maskin-bernina-717|Bernina 717]] deler manual med den.",
-          "sv": "Den har friarm, påbyggd motor och automatik för flera sömmar. [[maskin-bernina-717|Bernina 717]] delar manual med den.",
-          "en": "It has a free arm, an attached motor and automatic settings for several stitches. The [[maskin-bernina-717|Bernina 717]] shares its manual.",
-          "de": "Sie hat einen Freiarm, einen angebauten Motor und eine Automatik für mehrere Stiche. Die [[maskin-bernina-717|Bernina 717]] teilt sich mit ihr die Anleitung."
-        },
-        "kilder": [
-          "nmv-bernina",
-          "bernina-manual-707-717"
-        ],
-        "mellomtittel": {
-          "no": "Slik kjenner du den igjen",
-          "da": "Sådan kender du den igen",
-          "sv": "Så känner du igen den",
-          "en": "How to recognise it",
-          "de": "So erkennst du sie"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Bernina i Steckborn i Sveits har manualen for Bernina 707 og 717 på nettsiden sin. Den er ikke lest ennå, og derfor står det ingen veiledning her. Innholdslisten viser at den har kapitler om blant annet knapphull, stopping, glidelås og monogrammer.",
-          "da": "Bernina i Steckborn i Schweiz har manualen til Bernina 707 og 717 på sin hjemmeside. Den er ikke læst endnu, og derfor står der ingen vejledning her. Indholdslisten viser, at den har kapitler om blandt andet knaphul, stopning, lynlås og monogrammer.",
-          "sv": "Bernina i Steckborn i Schweiz har manualen för Bernina 707 och 717 på sin webbplats. Den är inte läst ännu, och därför finns det inga instruktioner här. Innehållsförteckningen visar att den har kapitel om bland annat knapphål, stoppning, blixtlås och monogram.",
-          "en": "Bernina in Steckborn in Switzerland has the manual for the Bernina 707 and 717 on its website. It has not been read yet, so there are no instructions here. The table of contents shows chapters on buttonholes, darning, zips and monograms, among other things.",
-          "de": "Bernina in Steckborn in der Schweiz hat die Anleitung für die Bernina 707 und 717 auf der Website. Sie ist noch nicht gelesen, deshalb gibt es hier keine Schritte. Das Inhaltsverzeichnis zeigt unter anderem Kapitel über Knopfloch, Stopfen, Reißverschluss und Monogramme."
-        },
-        "kilder": [
-          "bernina-manual-707-717",
-          "manualslib-bernina-707-717"
-        ],
-        "mellomtittel": {
-          "no": "Manualen",
-          "da": "Manualen",
-          "sv": "Manualen",
-          "en": "The manual",
-          "de": "Die Anleitung"
-        }
-      }
-    ],
-    "veier": [
-      {
-        "slag": "samtidig",
-        "til": "maskin-bernina-708",
-        "tekst": {
-          "no": "Søsteren som ble testet i Norge året før.",
-          "da": "Søsteren, der blev testet i Norge året før.",
-          "sv": "Systern som testades i Norge året innan.",
-          "en": "The sister tested in Norway the year before.",
-          "de": "Die Schwester, die im Jahr davor in Norwegen getestet wurde."
-        }
-      },
-      {
-        "slag": "etter",
-        "til": "maskin-bernina-807",
-        "tekst": {
-          "no": "Den neste Minimatic.",
-          "da": "Den næste Minimatic.",
-          "sv": "Nästa Minimatic.",
-          "en": "The next Minimatic.",
-          "de": "Die nächste Minimatic."
-        }
-      }
-    ],
-    "erstatter_omtale": true
+ "id": "bernina-707",
+ "merke": "Bernina",
+ "modell": "Minimatic 707",
+ "klasse": "707",
+ "undermerker": [],
+ "aar_fra": null,
+ "aar_til": null,
+ "datering_type": "ukjent",
+ "dato_presisjon": "ukjent",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Steckborn",
+   "region": "",
+   "land": "Sveits",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [
+  "bernina-700"
+ ],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag",
+  "kam_monster"
+ ],
+ "drivverk": [
+  "ekstern_motor"
+ ],
+ "betjening": [],
+ "arm": "friarm",
+ "spoleplassering": "ukjent",
+ "gripertype": "",
+ "spolesystem": "",
+ "naalesystem": "",
+ "naal_flat_side": "ukjent",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "Årstallet er ikke bekreftet",
+    "da": "Årstallet er ikke bekræftet",
+    "sv": "Årtalet är inte bekräftat",
+    "en": "The year is not confirmed",
+    "de": "Das Jahr ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "sted": {
+   "tekst": {
+    "no": "Steckborn, Sveits",
+    "da": "Steckborn, Schweiz",
+    "sv": "Steckborn, Schweiz",
+    "en": "Steckborn, Switzerland",
+    "de": "Steckborn, Schweiz"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm, zigzagsøm, blindsting, slangesøm, kamzigzag og tråklesting",
+    "da": "Ligesøm, zigzagsøm, blindsting, slangesøm, kamzigzag og risting",
+    "sv": "Raksöm, sicksacksöm, blindstygn, slangsöm, trestegssicksack och tråckelstygn",
+    "en": "Straight stitch, zigzag, blind stitch, tubular seam, multi-step zigzag and basting stitch",
+    "de": "Geradstich, Zickzack, Blindstich, Schlauchnaht, genähter Zickzack und Heftstich"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "forbrukerrapporten-1971-8"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Påbygd motor",
+    "da": "Påbygget motor",
+    "sv": "Påbyggd motor",
+    "en": "Attached motor",
+    "de": "Angebauter Motor"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Friarm",
+    "da": "Friarm",
+    "sv": "Friarm",
+    "en": "Free arm",
+    "de": "Freiarm"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina",
+    "forbrukerrapporten-1971-8"
+   ]
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+    "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+    "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+    "en": "Which way the needle faces is not confirmed",
+    "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+    "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+    "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+    "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+    "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naal": {
+   "tekst": {
+    "no": "Nålesystemet er ikke bekreftet",
+    "da": "Nålesystemet er ikke bekræftet",
+    "sv": "Nålsystemet är inte bekräftat",
+    "en": "The needle system is not confirmed",
+    "de": "Das Nadelsystem ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "spole": {
+   "tekst": {
+    "no": "Spolen er ikke bekreftet",
+    "da": "Spolen er ikke bekræftet",
+    "sv": "Spolen är inte bekräftad",
+    "en": "The bobbin is not confirmed",
+    "de": "Die Spule ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  }
+ },
+ "kjennetegn": {
+  "no": "Friarmsmaskin med automatiske pyntesting.",
+  "da": "Friarmsmaskine med automatiske pyntesting.",
+  "sv": "Friarmsmaskin med automatiska dekorstygn.",
+  "en": "Free-arm machine with automatic decorative stitches.",
+  "de": "Freiarmmaschine mit automatischen Zierstichen."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "Minimatic 707 er en husholdningssymaskin fra Bernina med friarm.",
+     "da": "Minimatic 707 er en husholdningssymaskine fra Bernina med friarm.",
+     "sv": "Minimatic 707 är en hushållssymaskin från Bernina med friarm.",
+     "en": "The Minimatic 707 is a household sewing machine from Bernina with a free arm.",
+     "de": "Die Minimatic 707 ist eine Haushaltsnähmaschine von Bernina mit Freiarm."
+    },
+    "kilder": [
+     "nmv-bernina"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "I tillegg til zigzagsøm har den innebygd automatikk for pyntesting.",
+     "da": "Ud over zigzagsøm har den indbygget automatik til pyntesting.",
+     "sv": "Utöver sicksacksöm har den inbyggd automatik för dekorstygn.",
+     "en": "Besides zigzag it has built-in automatic decorative stitches.",
+     "de": "Neben Zickzack hat sie eine eingebaute Zierstichautomatik."
+    },
+    "kilder": [
+     "nmv-bernina"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Forbrukerrådet testet to nye Bernina 707 i 1971, sammen med sju andre modeller som ble solgt i Norge. Prisen var 2160 kroner.",
+     "da": "Forbrukerrådet i Norge testede to nye Bernina 707 i 1971 sammen med syv andre modeller, der blev solgt i Norge. Prisen var 2160 norske kroner.",
+     "sv": "Forbrukerrådet i Norge testade två nya Bernina 707 1971, tillsammans med sju andra modeller som såldes i Norge. Priset var 2160 norska kronor.",
+     "en": "The Norwegian Consumer Council tested two new Bernina 707 machines in 1971, along with seven other models sold in Norway. The price was 2,160 Norwegian kroner.",
+     "de": "Der norwegische Verbraucherrat prüfte 1971 zwei neue Bernina 707 zusammen mit sieben anderen in Norwegen verkauften Modellen. Der Preis betrug 2160 norwegische Kronen."
+    },
+    "kilder": [
+     "forbrukerrapporten-1971-8"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Den har tre nyttesømmer: blindsting, slangesøm og kamsiksak. Den kan også sy tråklesting.",
+     "da": "Den har tre nyttesømme: blindsting, slangesøm og kamzigzag. Den kan også sy risting.",
+     "sv": "Den har tre nyttosömmar: blindstygn, ormsöm och kamsicksack. Den kan också sy tråckelstygn.",
+     "en": "It has three utility stitches: blind stitch, serpentine stitch and a zigzag for hemming stretch fabric, called «kamsiksak» in the magazine. It can also sew basting stitches.",
+     "de": "Sie hat drei Nutzstiche: Blindstich, Bogennaht und einen Zickzack zum Säumen elastischer Stoffe, in der Zeitschrift «kamsiksak» genannt. Sie kann auch Heftstiche nähen."
+    },
+    "kilder": [
+     "forbrukerrapporten-1971-8"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Bruksanvisningen og træingen fikk beste karakter. Etter langtidsprøven på 100 timer sydde den fortsatt svært rett.",
+     "da": "Brugsanvisningen og trådningen fik bedste karakter. Efter langtidsprøven på 100 timer syede den stadig meget lige.",
+     "sv": "Bruksanvisningen och trädningen fick högsta betyg. Efter långtidsprovet på 100 timmar sydde den fortfarande mycket rakt.",
+     "en": "The manual and the threading got the top grade. After the 100-hour long-term test it still sewed very straight.",
+     "de": "Anleitung und Einfädeln bekamen die Bestnote. Nach dem Dauertest von 100 Stunden nähte sie immer noch sehr gerade."
+    },
+    "kilder": [
+     "forbrukerrapporten-1971-8"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Kraften i nålen var svært ulik på de to symaskinene, 2,0 og 5,5 kp. Prøv derfor tykt stoff på den symaskinen du har. Dette er en test fra 1971 av nye symaskiner, to av hver modell. En brukt symaskin i dag kan være annerledes. Bladet advarer mot å legge sammen karakterene.",
+     "da": "Kraften i nålen var meget forskellig på de to symaskiner, 2,0 og 5,5 kp. Prøv derfor tykt stof på den symaskine, du har. Dette er en test fra 1971 af nye symaskiner, to af hver model. En brugt symaskine i dag kan være anderledes. Bladet advarer mod at lægge karaktererne sammen.",
+     "sv": "Kraften i nålen var mycket olika på de två symaskinerna, 2,0 och 5,5 kp. Prova därför tjockt tyg på den symaskin du har. Det här är ett test från 1971 av nya symaskiner, två av varje modell. En begagnad symaskin i dag kan vara annorlunda. Tidningen varnar för att lägga ihop betygen.",
+     "en": "The needle force differed a lot between the two sewing machines, 2.0 and 5.5 kp. So try thick fabric on the sewing machine you have. This is a 1971 test of new sewing machines, two of each model. A used sewing machine today may be different. The magazine warns against adding up the grades.",
+     "de": "Die Nadelkraft war bei den beiden Nähmaschinen sehr verschieden, 2,0 und 5,5 kp. Probiere dicken Stoff deshalb an deiner eigenen Nähmaschine aus. Dies ist ein Test neuer Nähmaschinen von 1971, zwei je Modell. Eine gebrauchte Nähmaschine kann heute anders sein. Die Zeitschrift warnt davor, die Noten zusammenzuzählen."
+    },
+    "kilder": [
+     "forbrukerrapporten-1971-8"
+    ]
+   }
+  ]
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Hundre timer på prøvebenken",
+   "da": "Hundrede timer på prøvebænken",
+   "sv": "Hundra timmar på provbänken",
+   "en": "A hundred hours on the test bench",
+   "de": "Hundert Stunden auf dem Prüfstand"
+  },
+  "sporsmal": {
+   "no": "Hvor mye tålte en liten Bernina?",
+   "da": "Hvor meget kunne en lille Bernina tåle?",
+   "sv": "Hur mycket tålde en liten Bernina?",
+   "en": "How much could a small Bernina take?",
+   "de": "Wie viel hielt eine kleine Bernina aus?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "2160 kroner kostet en ny Bernina Minimatic 707 i Norge i 1971. Forbrukerrådet testet to av dem i hundre timer, sammen med sju andre modeller.",
+     "da": "2160 kroner kostede en ny Bernina Minimatic 707 i Norge i 1971. Det norske Forbrukerråd testede to af dem i hundrede timer sammen med syv andre modeller.",
+     "sv": "2160 norska kronor kostade en ny Bernina Minimatic 707 i Norge 1971. Det norska Forbrukerrådet testade två av dem i hundra timmar, tillsammans med sju andra modeller.",
+     "en": "A new Bernina Minimatic 707 cost 2,160 kroner in Norway in 1971. The Norwegian Consumer Council tested two of them for a hundred hours, together with seven other models.",
+     "de": "2160 Kronen kostete eine neue Bernina Minimatic 707 1971 in Norwegen. Der norwegische Verbraucherrat testete zwei davon hundert Stunden lang, zusammen mit sieben anderen Modellen."
+    },
+    "kilder": [
+     "forbrukerrapporten-1971-8"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Etter langtidsprøven sydde den fortsatt svært rett, og både manualen og træingen fikk beste karakter.",
+     "da": "Efter langtidsprøven syede den stadig meget lige, og både manualen og trådningen fik bedste karakter.",
+     "sv": "Efter långtidsprovet sydde den fortfarande mycket rakt, och både manualen och trädningen fick högsta betyg.",
+     "en": "After the endurance test it still sewed very straight, and both the manual and the threading were given the top mark.",
+     "de": "Nach dem Dauertest nähte sie immer noch sehr gerade, und sowohl die Anleitung als auch das Einfädeln erhielten die beste Note."
+    },
+    "kilder": [
+     "forbrukerrapporten-1971-8"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "I tillegg til zigzag hadde den blindsting, slangesøm for elastisk stoff, kamzigzag og tråklesting. Det er sømmer til reparasjoner og klær mer enn til pynt. Navnet Minimatic passer godt til en liten symaskin med litt automatikk, og det ble også brukt på [[maskin-bernina-807|Bernina Minimatic 807]].",
+     "da": "Ud over zigzag havde den blindsting, slangesøm til elastisk stof, kamzigzag og risting. Det er sømme til reparationer og tøj mere end til pynt. Navnet Minimatic passer godt til en lille symaskine med lidt automatik, og det blev også brugt på [[maskin-bernina-807|Bernina Minimatic 807]].",
+     "sv": "Utöver sicksack hade den blindstygn, slangsöm för elastiskt tyg, trestegssicksack och tråckelstygn. Det är sömmar för lagningar och kläder mer än för dekor. Namnet Minimatic passar bra på en liten symaskin med lite automatik, och det användes också på [[maskin-bernina-807|Bernina Minimatic 807]].",
+     "en": "Besides zigzag it had blind stitch, a tubular seam for stretch fabric, multi-step zigzag and basting stitch. These are stitches for repairs and clothes more than for decoration. The name Minimatic suits a small sewing machine with a little automatic help, and it was also used on the [[maskin-bernina-807|Bernina Minimatic 807]].",
+     "de": "Neben Zickzack hatte sie Blindstich, eine Schlauchnaht für elastischen Stoff, genähten Zickzack und Heftstich. Das sind eher Stiche für Reparaturen und Kleidung als für Verzierungen. Der Name Minimatic passt gut zu einer kleinen Nähmaschine mit etwas Automatik, und er wurde auch bei der [[maskin-bernina-807|Bernina Minimatic 807]] verwendet."
+    },
+    "kilder": [
+     "forbrukerrapporten-1971-8",
+     "bernina-manual-807-810-817"
+    ],
+    "mellomtittel": {
+     "no": "Mindre pynt, mer nytte",
+     "da": "Mindre pynt, mere nytte",
+     "sv": "Mindre dekor, mer nytta",
+     "en": "Less decoration, more use",
+     "de": "Weniger Zierde, mehr Nutzen"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Et eksemplar av manualen er trykt i 1967. Symaskinen hadde altså vært i salg i flere år da nordmennene testet den.",
+     "da": "Et eksemplar af manualen er trykt i 1967. Symaskinen havde altså været i handlen i flere år, da nordmændene testede den.",
+     "sv": "Ett exemplar av manualen är tryckt 1967. Symaskinen hade alltså sålts i flera år när norrmännen testade den.",
+     "en": "One copy of the manual was printed in 1967. So the sewing machine had been on sale for several years when the Norwegians tested it.",
+     "de": "Ein Exemplar der Anleitung ist 1967 gedruckt. Die Nähmaschine war also schon mehrere Jahre im Verkauf, als sie in Norwegen getestet wurde."
+    },
+    "kilder": [
+     "hobbyschneiderin-bernina-707"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "En ting skurret i testen. Kraften i nålen var 2,0 kp på den ene symaskinen og 5,5 på den andre, enda de var nye og like. Skal du kjøpe en brukt, bør du derfor ta med et stykke tykt stoff, gjerne en dongerifald, og prøve akkurat den symaskinen.",
+     "da": "Én ting skurrede i testen. Kraften i nålen var 2,0 kp på den ene symaskine og 5,5 på den anden, selv om de var nye og ens. Skal du købe en brugt, bør du derfor tage et stykke tykt stof med, gerne en cowboysøm, og prøve netop den symaskine.",
+     "sv": "En sak skar sig i testet. Kraften i nålen var 2,0 kp på den ena symaskinen och 5,5 på den andra, trots att de var nya och likadana. Ska du köpa en begagnad bör du därför ta med en bit tjockt tyg, gärna en jeansfåll, och prova just den symaskinen.",
+     "en": "One thing jarred in the test. The force at the needle was 2.0 kp on one sewing machine and 5.5 on the other, although both were new and identical. If you are buying a used one, bring a piece of thick fabric, preferably a denim hem, and try that very sewing machine.",
+     "de": "Etwas passte im Test nicht zusammen. Die Kraft an der Nadel betrug bei der einen Nähmaschine 2,0 kp und bei der anderen 5,5, obwohl beide neu und gleich waren. Willst du eine gebrauchte kaufen, nimm deshalb ein Stück dicken Stoff mit, am besten einen Jeanssaum, und probiere genau diese Nähmaschine aus."
+    },
+    "kilder": [
+     "forbrukerrapporten-1971-8"
+    ],
+    "mellomtittel": {
+     "no": "To like symaskiner, to resultater",
+     "da": "To ens symaskiner, to resultater",
+     "sv": "Två likadana symaskiner, två resultat",
+     "en": "Two identical sewing machines, two results",
+     "de": "Zwei gleiche Nähmaschinen, zwei Ergebnisse"
+    }
+   },
+   {
+    "tekst": {
+     "no": "En eier på et tysk forum fant sin etter tretti år i skapet. En mekaniker rengjorde den for 80 sveitsiske franc, og så sydde den igjen.",
+     "da": "En ejer på et tysk forum fandt sin efter tredive år i skabet. En mekaniker rensede den for 80 schweizerfranc, og så syede den igen.",
+     "sv": "En ägare på ett tyskt forum hittade sin efter trettio år i skåpet. En mekaniker rengjorde den för 80 schweiziska franc, och sedan sydde den igen.",
+     "en": "An owner on a German forum found theirs after thirty years in the cupboard. A mechanic cleaned it for 80 Swiss francs, and it sewed again.",
+     "de": "In einem deutschen Forum steht, wie eine nach dreißig Jahren im Schrank wiedergefunden wurde. Eine Werkstatt reinigte sie für 80 Schweizer Franken, und dann nähte sie wieder."
+    },
+    "kilder": [
+     "hobbyschneiderin-bernina-707"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Den har friarm, påbygd motor og automatikk for flere sømmer. [[maskin-bernina-717|Bernina 717]] deler manual med den.",
+     "da": "Den har friarm, påbygget motor og automatik til flere sømme. [[maskin-bernina-717|Bernina 717]] deler manual med den.",
+     "sv": "Den har friarm, påbyggd motor och automatik för flera sömmar. [[maskin-bernina-717|Bernina 717]] delar manual med den.",
+     "en": "It has a free arm, an attached motor and automatic settings for several stitches. The [[maskin-bernina-717|Bernina 717]] shares its manual.",
+     "de": "Sie hat einen Freiarm, einen angebauten Motor und eine Automatik für mehrere Stiche. Die [[maskin-bernina-717|Bernina 717]] teilt sich mit ihr die Anleitung."
+    },
+    "kilder": [
+     "nmv-bernina",
+     "bernina-manual-707-717"
+    ],
+    "mellomtittel": {
+     "no": "Slik kjenner du den igjen",
+     "da": "Sådan kender du den igen",
+     "sv": "Så känner du igen den",
+     "en": "How to recognise it",
+     "de": "So erkennst du sie"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Bernina i Steckborn i Sveits har manualen for Bernina 707 og 717 på nettsiden sin. Den er ikke lest ennå, og derfor står det ingen veiledning her. Innholdslisten viser at den har kapitler om blant annet knapphull, stopping, glidelås og monogrammer.",
+     "da": "Bernina i Steckborn i Schweiz har manualen til Bernina 707 og 717 på sin hjemmeside. Den er ikke læst endnu, og derfor står der ingen vejledning her. Indholdslisten viser, at den har kapitler om blandt andet knaphul, stopning, lynlås og monogrammer.",
+     "sv": "Bernina i Steckborn i Schweiz har manualen för Bernina 707 och 717 på sin webbplats. Den är inte läst ännu, och därför finns det inga instruktioner här. Innehållsförteckningen visar att den har kapitel om bland annat knapphål, stoppning, blixtlås och monogram.",
+     "en": "Bernina in Steckborn in Switzerland has the manual for the Bernina 707 and 717 on its website. It has not been read yet, so there are no instructions here. The table of contents shows chapters on buttonholes, darning, zips and monograms, among other things.",
+     "de": "Bernina in Steckborn in der Schweiz hat die Anleitung für die Bernina 707 und 717 auf der Website. Sie ist noch nicht gelesen, deshalb gibt es hier keine Schritte. Das Inhaltsverzeichnis zeigt unter anderem Kapitel über Knopfloch, Stopfen, Reißverschluss und Monogramme."
+    },
+    "kilder": [
+     "bernina-manual-707-717",
+     "manualslib-bernina-707-717"
+    ],
+    "mellomtittel": {
+     "no": "Manualen",
+     "da": "Manualen",
+     "sv": "Manualen",
+     "en": "The manual",
+     "de": "Die Anleitung"
+    }
+   }
+  ],
+  "veier": [
+   {
+    "slag": "samtidig",
+    "til": "maskin-bernina-708",
+    "tekst": {
+     "no": "Søsteren som ble testet i Norge året før.",
+     "da": "Søsteren, der blev testet i Norge året før.",
+     "sv": "Systern som testades i Norge året innan.",
+     "en": "The sister tested in Norway the year before.",
+     "de": "Die Schwester, die im Jahr davor in Norwegen getestet wurde."
+    }
+   },
+   {
+    "slag": "etter",
+    "til": "maskin-bernina-807",
+    "tekst": {
+     "no": "Den neste Minimatic.",
+     "da": "Den næste Minimatic.",
+     "sv": "Nästa Minimatic.",
+     "en": "The next Minimatic.",
+     "de": "Die nächste Minimatic."
+    }
+   }
+  ],
+  "erstatter_omtale": true
+ }
 }

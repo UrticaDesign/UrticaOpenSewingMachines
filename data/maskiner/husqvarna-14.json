@@ -1,589 +1,582 @@
 {
-  "id": "husqvarna-14",
-  "merke": "Husqvarna",
-  "modell": "Zig-Zag (14)",
-  "klasse": "14",
-  "undermerker": [
-    "SM 14"
-  ],
-  "aar_fra": 1947,
-  "aar_til": 1954,
-  "datering_type": "produksjonsaar",
-  "dato_presisjon": "intervall",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [],
-  "samme_plattform_som": [],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "zigzag"
-  ],
-  "drivverk": [
-    "integrert_motor"
-  ],
-  "betjening": [
-    "knespak"
-  ],
-  "arm": "friarm",
-  "spoleplassering": "ukjent",
-  "gripertype": "",
-  "spolesystem": "",
-  "naalesystem": "",
-  "naal_flat_side": "ukjent",
-  "materiale": [],
-  "tilbehor": [],
+ "id": "husqvarna-14",
+ "merke": "Husqvarna",
+ "modell": "Zig-Zag (14)",
+ "klasse": "14",
+ "undermerker": [
+  "SM 14"
+ ],
+ "aar_fra": 1947,
+ "aar_til": 1954,
+ "datering_type": "produksjonsaar",
+ "dato_presisjon": "intervall",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [],
+ "samme_plattform_som": [],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "zigzag"
+ ],
+ "drivverk": [
+  "integrert_motor"
+ ],
+ "betjening": [
+  "knespak"
+ ],
+ "arm": "friarm",
+ "spoleplassering": "ukjent",
+ "gripertype": "",
+ "spolesystem": "",
+ "naalesystem": "",
+ "naal_flat_side": "ukjent",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "1947–1954",
+    "da": "1947–1954",
+    "sv": "1947–1954",
+    "en": "1947–1954",
+    "de": "1947–1954"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna",
+    "ismacs-husqvarna"
+   ]
+  },
+  "sted": {
+   "tekst": {
+    "no": "Ikke avklart: Steckborn i Sveits eller Huskvarna i Sverige",
+    "da": "Ikke afklaret: Steckborn i Schweiz eller Huskvarna i Sverige",
+    "sv": "Inte klarlagt: Steckborn i Schweiz eller Huskvarna i Sverige",
+    "en": "Unresolved: Steckborn in Switzerland or Huskvarna in Sweden",
+    "de": "Nicht geklärt: Steckborn in der Schweiz oder Huskvarna in Schweden"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna",
+    "tekniska-husqvarna-zigzag-1952"
+   ],
+   "uenighet": true
+  },
+  "sting": {
+   "tekst": {
+    "no": "Zigzagsøm",
+    "da": "Zigzagsøm",
+    "sv": "Sicksacksöm",
+    "en": "Zigzag stitch",
+    "de": "Zickzackstich"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "ismacs-husqvarna"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Friarm",
+    "da": "Friarm",
+    "sv": "Friarm",
+    "en": "Free arm",
+    "de": "Freiarm"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "ismacs-husqvarna"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Innebygd motor",
+    "da": "Indbygget motor",
+    "sv": "Inbyggd motor",
+    "en": "Built-in motor",
+    "de": "Eingebauter Motor"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "tekniska-husqvarna-zigzag-1952"
+   ]
+  },
+  "betjening": {
+   "tekst": {
+    "no": "Knespak",
+    "da": "Knæarm",
+    "sv": "Knäspak",
+    "en": "Knee lever",
+    "de": "Kniehebel"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "tekniska-husqvarna-zigzag-1952"
+   ]
+  },
+  "naal": {
+   "tekst": {
+    "no": "Nålesystemet er ikke bekreftet",
+    "da": "Nålesystemet er ikke bekræftet",
+    "sv": "Nålsystemet är inte bekräftat",
+    "en": "The needle system is not confirmed",
+    "de": "Das Nadelsystem ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "spole": {
+   "tekst": {
+    "no": "Spoletypen er ikke bekreftet",
+    "da": "Spoletypen er ikke bekræftet",
+    "sv": "Spoltypen är inte bekräftad",
+    "en": "The bobbin type is not confirmed",
+    "de": "Der Spulentyp ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
   "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "1947–1954",
-        "da": "1947–1954",
-        "sv": "1947–1954",
-        "en": "1947–1954",
-        "de": "1947–1954"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna",
-        "singer-husqvarna-historie"
-      ]
-    },
-    "sted": {
-      "tekst": {
-        "no": "Ikke avklart: Steckborn i Sveits eller Huskvarna i Sverige",
-        "da": "Ikke afklaret: Steckborn i Schweiz eller Huskvarna i Sverige",
-        "sv": "Inte klarlagt: Steckborn i Schweiz eller Huskvarna i Sverige",
-        "en": "Unresolved: Steckborn in Switzerland or Huskvarna in Sweden",
-        "de": "Nicht geklärt: Steckborn in der Schweiz oder Huskvarna in Schweden"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna",
-        "tekniska-husqvarna-zigzag-1952"
-      ],
-      "uenighet": true
-    },
-    "sting": {
-      "tekst": {
-        "no": "Zigzagsøm",
-        "da": "Zigzagsøm",
-        "sv": "Sicksacksöm",
-        "en": "Zigzag stitch",
-        "de": "Zickzackstich"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "singer-husqvarna-historie",
-        "ismacs-husqvarna"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Friarm",
-        "da": "Friarm",
-        "sv": "Friarm",
-        "en": "Free arm",
-        "de": "Freiarm"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "singer-husqvarna-historie",
-        "fiddlebase-husqvarna",
-        "ismacs-husqvarna"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Innebygd motor",
-        "da": "Indbygget motor",
-        "sv": "Inbyggd motor",
-        "en": "Built-in motor",
-        "de": "Eingebauter Motor"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "tekniska-husqvarna-zigzag-1952"
-      ]
-    },
-    "betjening": {
-      "tekst": {
-        "no": "Knespak",
-        "da": "Knæarm",
-        "sv": "Knäspak",
-        "en": "Knee lever",
-        "de": "Kniehebel"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "tekniska-husqvarna-zigzag-1952"
-      ]
-    },
-    "naal": {
-      "tekst": {
-        "no": "Nålesystemet er ikke bekreftet",
-        "da": "Nålesystemet er ikke bekræftet",
-        "sv": "Nålsystemet är inte bekräftat",
-        "en": "The needle system is not confirmed",
-        "de": "Das Nadelsystem ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "spole": {
-      "tekst": {
-        "no": "Spoletypen er ikke bekreftet",
-        "da": "Spoletypen er ikke bekræftet",
-        "sv": "Spoltypen är inte bekräftad",
-        "en": "The bobbin type is not confirmed",
-        "de": "Der Spulentyp ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Sammenlign voltallet på symaskinens merkeplate med strømnettet",
-        "da": "Sammenlign spændingen på symaskinens mærkeplade med elnettet",
-        "sv": "Jämför spänningen på symaskinens märkplåt med elnätet",
-        "en": "Compare the voltage on the sewing machine's plate with the mains",
-        "de": "Vergleiche die Spannung auf dem Typenschild mit dem Stromnetz"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    }
-  },
-  "kjennetegn": {
-    "no": "Mørkegrønn symaskin med friarm og zigzagsøm.",
-    "da": "Mørkegrøn symaskine med friarm og zigzagsøm.",
-    "sv": "Mörkgrön symaskin med friarm och sicksacksöm.",
-    "en": "Dark green sewing machine with free arm and zigzag stitch.",
-    "de": "Dunkelgrüne Nähmaschine mit Freiarm und Zickzackstich."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "Husqvarna Zig-Zag, også kalt Husqvarna klasse 14, kom i 1947. Firmaet regner den som sin første symaskin med friarm.",
-          "da": "Husqvarna Zig-Zag, også kaldet Husqvarna klasse 14, kom i 1947. Firmaet regner den for sin første symaskine med friarm.",
-          "sv": "Husqvarna Zig-Zag, även kallad Husqvarna klass 14, kom 1947. Företaget räknar den som sin första symaskin med friarm.",
-          "en": "The Husqvarna Zig-Zag, also called Husqvarna class 14, appeared in 1947. The company regards it as its first free-arm sewing machine.",
-          "de": "Die Husqvarna Zig-Zag, auch Husqvarna Klasse 14 genannt, kam 1947 heraus. Die Firma sieht sie als ihre erste Nähmaschine mit Freiarm."
-        },
-        "kilder": [
-          "singer-husqvarna-historie",
-          "heltborg-husqvarna"
-        ]
-      }
-    ],
-    "spesielt": []
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Den grønne symaskinen med to hjemsteder",
-      "da": "Den grønne symaskine med to hjemsteder",
-      "sv": "Den gröna symaskinen med två hemorter",
-      "en": "The green sewing machine with two homes",
-      "de": "Die grüne Nähmaschine mit zwei Heimatorten"
-    },
-    "sporsmal": {
-      "no": "Det står Husqvarna på den. Men hvem bygde den?",
-      "da": "Der står Husqvarna på den. Men hvem byggede den?",
-      "sv": "Det står Husqvarna på den. Men vem byggde den?",
-      "en": "It says Husqvarna on it. But who built it?",
-      "de": "Husqvarna steht darauf. Aber wer hat sie gebaut?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "Husqvarna Zig-Zag kom i 1947. En dansk samler fører den opp som Husqvarna klasse 14, laget fram til 1954, i mørkegrønn lakk med hamret overflate. Den skilte seg fra symaskinen mange kjente fra før, [[maskin-husqvarna-12-cbn|Husqvarna 12 CB-N]], som bare sydde rettsøm.",
-          "da": "Husqvarna Zig-Zag kom i 1947. En dansk samler opfører den som Husqvarna klasse 14, lavet frem til 1954, i mørkegrøn lak med hamret overflade. Den adskilte sig fra den symaskine, mange kendte i forvejen, [[maskin-husqvarna-12-cbn|Husqvarna 12 CB-N]], som kun syede ligesøm.",
-          "sv": "Husqvarna Zig-Zag kom 1947. En dansk samlare för upp den som Husqvarna klass 14, tillverkad fram till 1954, i mörkgrön lack med hamrad yta. Den skilde sig från symaskinen som många redan kände till, [[maskin-husqvarna-12-cbn|Husqvarna 12 CB-N]], som bara sydde raksöm.",
-          "en": "The Husqvarna Zig-Zag appeared in 1947. A Danish collector lists it as Husqvarna class 14, made until 1954, in dark green paint with a hammered finish. It was different from the sewing machine many people already knew, the [[maskin-husqvarna-12-cbn|Husqvarna 12 CB-N]], which only sewed a straight stitch.",
-          "de": "Die Husqvarna Zig-Zag kam 1947 heraus. Ein dänischer Sammler führt sie als Husqvarna Klasse 14, gebaut bis 1954, in dunkelgrünem Hammerschlaglack. Sie unterschied sich von der Nähmaschine, die viele schon kannten, der [[maskin-husqvarna-12-cbn|Husqvarna 12 CB-N]], die nur Geradstich nähte."
-        },
-        "kilder": [
-          "singer-husqvarna-historie",
-          "fiddlebase-husqvarna",
-          "ismacs-husqvarna",
-          "heltborg-husqvarna",
-          "nmv-husqvarna"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "To ting var nye. Nålen kunne gå fra side til side, så symaskinen sydde zigzag. Og armen var fri under, så et erme eller bukseben kunne tres rundt den. For den som sydde klær til en familie, var det nyttig. Med zigzagsøm kan symaskinen sy knapphull som ellers må sys for hånd. Sømmen hindrer også at kanten rakner, og den kan strekke seg i trikotstoff. Slik forklarer Husqvarna det i bruksanvisningen til den senere Husqvarna 21 E.",
-          "da": "To ting var nye. Nålen kunne gå fra side til side, så symaskinen syede zigzag. Og armen var fri forneden, så et ærme eller bukseben kunne trækkes ind over den. For den, der syede tøj til en familie, var det nyttigt. Med zigzagsøm kan symaskinen sy knaphuller, som ellers skal sys i hånden. Sømmen forhindrer også, at kanten trevler, og den kan strække sig i trikotstof. Sådan forklarer Husqvarna det i brugsanvisningen til den senere Husqvarna 21 E.",
-          "sv": "Två saker var nya. Nålen kunde gå från sida till sida, så symaskinen sydde sicksack. Och armen var fri undertill, så att en ärm eller ett byxben kunde träs runt den. För den som sydde kläder åt en familj var det användbart. Med sicksacksöm kan symaskinen sy knapphål som annars måste sys för hand. Sömmen hindrar också att kanten repar upp sig, och den kan töja sig i trikåtyg. Så förklarar Husqvarna det i bruksanvisningen till den senare Husqvarna 21 E.",
-          "en": "Two things were new. The needle could move from side to side, so the sewing machine could sew zigzag. And the arm was free underneath, so a sleeve or trouser leg could be slipped around it. That was useful for anyone sewing clothes for a family. With a zigzag stitch, the sewing machine can sew buttonholes that otherwise have to be sewn by hand. The stitch also keeps the edge from fraying, and it can stretch in knitted fabric. This is how Husqvarna explains it in the manual for the later Husqvarna 21 E.",
-          "de": "Zwei Dinge waren neu. Die Nadel konnte sich zur Seite bewegen, die Nähmaschine nähte also Zickzack. Und der Arm war unten frei, sodass sich ein Ärmel oder Hosenbein darüberziehen ließ. Für alle, die Kleidung für eine Familie nähten, war das nützlich. Mit Zickzackstich kann die Nähmaschine Knopflöcher nähen, die sonst von Hand genäht werden müssen. Die Naht verhindert auch, dass die Kante ausfranst, und sie dehnt sich in Trikotstoff mit. So erklärt es Husqvarna in der Anleitung zur späteren Husqvarna 21 E."
-        },
-        "kilder": [
-          "singer-husqvarna-historie",
-          "ismacs-husqvarna",
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Ingen av delene var helt nytt i verden. I Italia hadde [[maskin-necchi-bu|Necchi BU]] sydd zigzag i hjemmene siden 1932, ifølge firmaet selv. I Sveits kom [[maskin-bernina-125|Bernina 125]] i 1945, med både friarm, zigzagsøm og elektrisk motor. I 1947 hadde også Husqvarna en symaskin med friarm og zigzagsøm.",
-          "da": "Ingen af delene var helt nyt i verden. I Italien havde [[maskin-necchi-bu|Necchi BU]] syet zigzag i hjemmene siden 1932 ifølge firmaet selv. I Schweiz kom [[maskin-bernina-125|Bernina 125]] i 1945 med både friarm, zigzagsøm og elektrisk motor. I 1947 havde også Husqvarna en symaskine med friarm og zigzagsøm.",
-          "sv": "Inget av detta var helt nytt i världen. I Italien hade [[maskin-necchi-bu|Necchi BU]] sytt sicksack i hemmen sedan 1932, enligt företaget självt. I Schweiz kom [[maskin-bernina-125|Bernina 125]] 1945, med både friarm, sicksacksöm och elmotor. 1947 hade även Husqvarna en symaskin med friarm och sicksacksöm.",
-          "en": "Neither was entirely new to the world. In Italy, the [[maskin-necchi-bu|Necchi BU]] had been sewing zigzag in homes since 1932, according to the company itself. In Switzerland, the [[maskin-bernina-125|Bernina 125]] appeared in 1945, with a free arm, zigzag stitch and an electric motor. In 1947, Husqvarna too had a sewing machine with a free arm and zigzag stitch.",
-          "de": "Beides war nicht ganz neu auf der Welt. In Italien nähte die [[maskin-necchi-bu|Necchi BU]] nach Angaben der Firma schon seit 1932 in den Haushalten Zickzack. In der Schweiz kam 1945 die [[maskin-bernina-125|Bernina 125]] heraus, mit Freiarm, Zickzackstich und Elektromotor. 1947 hatte auch Husqvarna eine Nähmaschine mit Freiarm und Zickzackstich."
-        },
-        "kilder": [
-          "necchi-historie",
-          "nmv-bernina",
-          "fiddlebase-bernina",
-          "singer-husqvarna-historie"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Hvordan gikk det så fort? Den danske samleren har et svar: Husqvarna Zig-Zag ble bygd hos Bernina i Sveits. Stemmer det, kom den altså fra fabrikken i [[bernina|Steckborn]], men med Husqvarnas navn på. Samleren skriver ikke hvor opplysningen kommer fra. Husqvarnas egen historie kaller den firmaets første symaskin med friarm, og sier ingenting om Bernina.",
-          "da": "Hvordan gik det så hurtigt? Den danske samler har et svar: Husqvarna Zig-Zag blev bygget hos Bernina i Schweiz. Hvis det passer, kom den altså fra fabrikken i [[bernina|Steckborn]], men med Husqvarnas navn på. Samleren skriver ikke, hvor oplysningen kommer fra. Husqvarnas egen historie kalder den firmaets første symaskine med friarm og siger intet om Bernina.",
-          "sv": "Hur gick det så fort? Den danske samlaren har ett svar: Husqvarna Zig-Zag byggdes hos Bernina i Schweiz. Stämmer det kom den alltså från fabriken i [[bernina|Steckborn]], men med Husqvarnas namn på. Samlaren skriver inte var uppgiften kommer ifrån. Husqvarnas egen historik kallar den företagets första symaskin med friarm och säger ingenting om Bernina.",
-          "en": "How did it happen so quickly? The Danish collector has an answer: the Husqvarna Zig-Zag was built by Bernina in Switzerland. If that is right, it came from the factory in [[bernina|Steckborn]], but with Husqvarna's name on it. The collector does not say where the information comes from. Husqvarna's own history calls it the company's first free-arm sewing machine and says nothing about Bernina.",
-          "de": "Wie ging das so schnell? Der dänische Sammler hat eine Antwort: Die Husqvarna Zig-Zag wurde bei Bernina in der Schweiz gebaut. Stimmt das, kam sie also aus der Fabrik in [[bernina|Steckborn]], trug aber den Namen Husqvarna. Woher die Angabe stammt, steht dort nicht. Husqvarnas eigene Firmengeschichte nennt sie die erste Freiarm-Nähmaschine der Firma und erwähnt Bernina nicht."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "singer-husqvarna-historie"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "En annen samler har en Husqvarna av denne typen og skriver at den er lik Bernina 125, bortsett fra fargen. Men samleren har bare hørt det, og har ingen Bernina 125 å sammenligne med.",
-          "da": "En anden samler har en Husqvarna af denne type og skriver, at den er magen til Bernina 125, bortset fra farven. Men samleren har kun hørt det og har ingen Bernina 125 at sammenligne med.",
-          "sv": "En annan samlare har en Husqvarna av den här typen och skriver att den är likadan som Bernina 125, bortsett från färgen. Men samlaren har bara hört det och har ingen Bernina 125 att jämföra med.",
-          "en": "Another collector owns a Husqvarna of this type and writes that it is identical to the Bernina 125 except for the colour. But the collector has only heard this, and has no Bernina 125 to compare it with.",
-          "de": "Eine andere Person mit einer Sammlung besitzt eine Husqvarna dieses Typs und schreibt, sie gleiche der Bernina 125 bis auf die Farbe. Das ist aber nur vom Hörensagen bekannt, und zum Vergleich fehlt dort eine Bernina 125."
-        },
-        "kilder": [
-          "eyemaozi-husqvarna-sm14"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Tekniska museet i Stockholm i Sverige forteller noe annet. Museet fikk en grønn Husqvarna Zig-Zag i juli 1952, samme år som den ble laget. Der står det at den kommer fra Husqvarnas egen fabrikk i Huskvarna. Kanskje har begge rett. De første kan ha kommet fra Sveits og de senere fra Sverige, eller delene kan ha vært laget ett sted og satt sammen et annet. Det er bare gjetning. Ingen avtale mellom firmaene er funnet.",
-          "da": "Tekniska museet i Stockholm i Sverige fortæller noget andet. Museet fik en grøn Husqvarna Zig-Zag i juli 1952, samme år som den blev lavet. Der står, at den kommer fra Husqvarnas egen fabrik i Huskvarna. Måske har begge ret. De første kan være kommet fra Schweiz og de senere fra Sverige, eller delene kan være lavet ét sted og samlet et andet. Det er kun gætteri. Der er ikke fundet nogen aftale mellem firmaerne.",
-          "sv": "Tekniska museet i Stockholm i Sverige berättar något annat. Museet fick en grön Husqvarna Zig-Zag i juli 1952, samma år som den tillverkades. Där står det att den kommer från Husqvarnas egen fabrik i Huskvarna. Kanske har båda rätt. De första kan ha kommit från Schweiz och de senare från Sverige, eller så kan delarna ha tillverkats på ett ställe och monterats på ett annat. Det är bara gissningar. Inget avtal mellan företagen har hittats.",
-          "en": "Tekniska museet in Stockholm, Sweden, says something else. The museum received a green Husqvarna Zig-Zag in July 1952, the same year it was made. It states that the sewing machine comes from Husqvarna's own factory in Huskvarna. Perhaps both are right. The first ones may have come from Switzerland and the later ones from Sweden, or the parts may have been made in one place and assembled in another. That is only a guess. No agreement between the companies has been found.",
-          "de": "Das Tekniska museet in Stockholm in Schweden sagt etwas anderes. Es erhielt im Juli 1952 eine grüne Husqvarna Zig-Zag, die im selben Jahr gebaut worden war. Dort steht, dass sie aus Husqvarnas eigener Fabrik in Huskvarna stammt. Vielleicht stimmt beides. Die ersten können aus der Schweiz gekommen sein und die späteren aus Schweden, oder die Teile wurden an einem Ort gefertigt und an einem anderen zusammengesetzt. Das ist nur eine Vermutung. Eine Vereinbarung zwischen den Firmen wurde nicht gefunden."
-        },
-        "kilder": [
-          "tekniska-husqvarna-zigzag-1952"
-        ],
-        "bilde": {
-          "fil": "modell-zigzag-14.jpg",
-          "aapen": true,
-          "alt": {
-            "no": "Mørkegrønn symaskin med friarm, brunt håndhjul og en lang metallbøyle foran.",
-            "da": "Mørkegrøn symaskine med friarm, brunt håndhjul og en lang metalbøjle foran.",
-            "sv": "Mörkgrön symaskin med friarm, brunt handhjul och en lång metallbygel framtill.",
-            "en": "Dark green sewing machine with a free arm, a brown handwheel and a long metal lever in front.",
-            "de": "Dunkelgrüne Nähmaschine mit Freiarm, braunem Handrad und einem langen Metallbügel vorn."
-          },
-          "tekst": {
-            "no": "Husqvarna Zig-Zag fra 1952, med friarm og en lang spak som styres med kneet. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Forminsket.",
-            "da": "Husqvarna Zig-Zag fra 1952, med friarm og et langt greb, der styres med knæet. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Formindsket.",
-            "sv": "Husqvarna Zig-Zag från 1952, med friarm och en lång spak som styrs med knäet. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Förminskad.",
-            "en": "Husqvarna Zig-Zag from 1952, with a free arm and a long lever worked by the knee. Photo: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Reduced in size.",
-            "de": "Husqvarna Zig-Zag von 1952 mit Freiarm und einem langen Hebel, der mit dem Knie bedient wird. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Verkleinert."
-          },
-          "kilder": [
-            "tekniska-husqvarna-zigzag-1952"
-          ]
-        }
-      },
-      {
-        "tekst": {
-          "no": "Hvorfor skulle en fabrikk som hadde laget symaskiner siden 1872, la noen andre bygge en for seg? Også her finnes bare formodninger. I 1946 laget Husqvarna 73 000 symaskiner på ett år, nesten dobbelt så mange som før andre verdenskrig. Kanskje var det mer enn nok å gjøre med symaskinene fabrikken alt laget. Og kanskje hastet det å ha en zigzagsymaskin å selge, siden andre fabrikker hadde begynt.",
-          "da": "Hvorfor skulle en fabrik, der havde lavet symaskiner siden 1872, lade andre bygge en for sig? Også her findes der kun formodninger. I 1946 lavede Husqvarna 73.000 symaskiner på ét år, næsten dobbelt så mange som før anden verdenskrig. Måske var der mere end nok at gøre med de symaskiner, fabrikken allerede lavede. Og måske hastede det med at have en zigzagsymaskine at sælge, fordi andre fabrikker var begyndt.",
-          "sv": "Varför skulle en fabrik som hade tillverkat symaskiner sedan 1872 låta någon annan bygga en åt sig? Även här finns bara förmodanden. 1946 tillverkade Husqvarna 73 000 symaskiner på ett år, nästan dubbelt så många som före andra världskriget. Kanske fanns det mer än nog att göra med symaskinerna som fabriken redan tillverkade. Och kanske var det bråttom att ha en sicksacksymaskin att sälja, eftersom andra fabriker hade börjat.",
-          "en": "Why would a factory that had made sewing machines since 1872 let someone else build one for it? Here too there are only guesses. In 1946 Husqvarna made 73,000 sewing machines in one year, almost twice as many as before the Second World War. Perhaps the factory had more than enough to do with the sewing machines it already made. And perhaps it was urgent to have a zigzag sewing machine to sell, since other factories had started.",
-          "de": "Warum sollte eine Fabrik, die seit 1872 Nähmaschinen herstellte, eine von anderen bauen lassen? Auch hier gibt es nur Vermutungen. 1946 stellte Husqvarna in einem Jahr 73.000 Nähmaschinen her, fast doppelt so viele wie vor dem Zweiten Weltkrieg. Vielleicht war die Fabrik mit den bisherigen Nähmaschinen mehr als ausgelastet. Und vielleicht eilte es, eine Zickzack-Nähmaschine anbieten zu können, weil andere Fabriken schon begonnen hatten."
-        },
-        "kilder": [
-          "fiddlebase-husqvarna"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Det er heller ikke enighet om at dette var Husqvarnas første med zigzag eller friarm. Et tysk leksikon nevner ikke modellen. Der er [[maskin-husqvarna-33|Husqvarna 33]] den første med zigzagsøm, i 1947, og friarmen kommer først med [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] i 1953. Den danske samleren mener at Husqvarna 33 kom alt i 1939. Den var laget for fabrikker, ikke for hjem.",
-          "da": "Der er heller ikke enighed om, at det var Husqvarnas første med zigzag eller friarm. Et tysk leksikon nævner ikke modellen. Der er [[maskin-husqvarna-33|Husqvarna 33]] den første med zigzagsøm, i 1947, og friarmen kommer først med [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] i 1953. Den danske samler mener, at Husqvarna 33 kom allerede i 1939. Den var lavet til fabrikker, ikke til hjem.",
-          "sv": "Det råder inte heller enighet om att detta var Husqvarnas första med sicksack eller friarm. Ett tyskt lexikon nämner inte modellen. Där är [[maskin-husqvarna-33|Husqvarna 33]] den första med sicksacksöm, 1947, och friarmen kommer först med [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] 1953. Den danske samlaren menar att Husqvarna 33 kom redan 1939. Den var gjord för fabriker, inte för hem.",
-          "en": "Nor is there agreement that this was Husqvarna's first with zigzag or a free arm. A German encyclopedia does not mention the model. There, the [[maskin-husqvarna-33|Husqvarna 33]] is the first with zigzag stitch, in 1947, and the free arm only arrives with the [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] in 1953. The Danish collector believes the Husqvarna 33 appeared as early as 1939. It was made for factories, not for homes.",
-          "de": "Uneinigkeit besteht auch darüber, ob dies Husqvarnas erste mit Zickzack oder Freiarm war. Ein deutsches Lexikon erwähnt das Modell nicht. Dort ist die [[maskin-husqvarna-33|Husqvarna 33]] von 1947 die erste mit Zickzackstich, und der Freiarm kommt erst 1953 mit der [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]]. Der dänische Sammler datiert die Husqvarna 33 schon auf 1939. Sie war für Fabriken gebaut, nicht für den Haushalt."
-        },
-        "kilder": [
-          "hobbyschneiderin-husqvarna",
-          "heltborg-husqvarna",
-          "husqvarna-33-manual-en"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Den samme samleren kaller Husqvarna 20 den første zigzagsymaskinen for private, enda Husqvarna klasse 14 står i den samme listen, seks år tidligere. Kanskje er det en forglemmelse. Eller kanskje regnes ikke Husqvarna klasse 14 med, nettopp fordi den skal være bygd av Bernina.",
-          "da": "Den samme samler kalder Husqvarna 20 den første zigzagsymaskine til private, selv om Husqvarna klasse 14 står på den samme liste, seks år tidligere. Måske er det en forglemmelse. Eller måske regnes Husqvarna klasse 14 ikke med, netop fordi den skulle være bygget af Bernina.",
-          "sv": "Samme samlare kallar Husqvarna 20 den första sicksacksymaskinen för privatpersoner, trots att Husqvarna klass 14 står i samma lista, sex år tidigare. Kanske är det en glömska. Eller så räknas Husqvarna klass 14 kanske inte med, just för att den ska vara byggd av Bernina.",
-          "en": "The same collector calls the Husqvarna 20 the first zigzag sewing machine for private use, even though Husqvarna class 14 is in the same list, six years earlier. Perhaps it is an oversight. Or perhaps Husqvarna class 14 is not counted, precisely because it is said to have been built by Bernina.",
-          "de": "Derselbe Sammler nennt die Husqvarna 20 die erste Zickzack-Nähmaschine für Privatleute, obwohl die Husqvarna Klasse 14 in derselben Liste steht, sechs Jahre früher. Vielleicht ist das ein Versehen. Oder die Husqvarna Klasse 14 zählt nicht mit, gerade weil sie von Bernina gebaut worden sein soll."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Med Husqvarna 20 er sporet tydeligere. Den kom i 1953, med kropp av støpejern i ett stykke, gir og en griper som ikke skulle sette seg fast.",
-          "da": "Med Husqvarna 20 er sporet tydeligere. Den kom i 1953 med krop af støbejern i ét stykke, gear og en griber, der ikke skulle sætte sig fast.",
-          "sv": "Med Husqvarna 20 är spåret tydligare. Den kom 1953, med kropp av gjutjärn i ett stycke, växel och en gripare som inte skulle fastna.",
-          "en": "With the Husqvarna 20 the trail is clearer. It appeared in 1953, with a one-piece cast-iron body, a gearshift and a hook designed not to jam.",
-          "de": "Bei der Husqvarna 20 ist die Spur klarer. Sie kam 1953 heraus, mit einem Gehäuse aus Gusseisen in einem Stück, einem Getriebe und einem Greifer, der nicht blockieren sollte."
-        },
-        "kilder": [
-          "singer-husqvarna-historie"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "I 1954 lanserte Husqvarna «lilla gröna», en zigzagsymaskin som ifølge en svensk forsker er blitt en klassiker fordi den er holdbar, pålitelig og nyttig. Hvilken modell det var, står det ikke. Årstallet passer best med Husqvarna 20, men navnet kunne også passet på den eldre Zig-Zag. Den som arver en liten, grønn Husqvarna, må derfor se nærmere på symaskinen selv.",
-          "da": "I 1954 lancerede Husqvarna »lilla gröna«, en zigzagsymaskine, som ifølge en svensk forsker er blevet en klassiker, fordi den er holdbar, pålidelig og nyttig. Hvilken model det var, står der ikke. Årstallet passer bedst med Husqvarna 20, men navnet kunne også have passet på den ældre Zig-Zag. Den, der arver en lille, grøn Husqvarna, må derfor se nærmere på selve symaskinen.",
-          "sv": "1954 lanserade Husqvarna ”lilla gröna”, en sicksacksymaskin som enligt en svensk forskare har blivit en klassiker för att den är hållbar, pålitlig och användbar. Vilken modell det var står det inte. Årtalet passar bäst med Husqvarna 20, men namnet kunde också ha passat på den äldre Zig-Zag. Den som ärver en liten, grön Husqvarna måste därför titta närmare på själva symaskinen.",
-          "en": "In 1954 Husqvarna launched “lilla gröna” (the little green one), a zigzag sewing machine that according to a Swedish researcher has become a classic because it is durable, reliable and useful. It is not stated which model it was. The year fits the Husqvarna 20 best, but the name could also have suited the older Zig-Zag. Anyone who inherits a small, green Husqvarna therefore has to look more closely at the sewing machine itself.",
-          "de": "1954 brachte Husqvarna „lilla gröna“ (die kleine Grüne) heraus, eine Zickzack-Nähmaschine, die laut einer Studie aus Schweden zum Klassiker wurde, weil sie haltbar, zuverlässig und nützlich ist. Welches Modell es war, steht dort nicht. Das Jahr passt am besten zur Husqvarna 20, aber der Name hätte auch zur älteren Zig-Zag gepasst. Wer eine kleine, grüne Husqvarna erbt, muss sich deshalb die Nähmaschine selbst genauer ansehen."
-        },
-        "kilder": [
-          "walden-motet-pa-marknaden"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "I 1955 fulgte [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som også hadde mønstre bygd inn. Nå gikk det i flere retninger på en gang: I annonser fra 1954 og 1955 kunne kundene velge mellom 20 modeller, med tråkke eller strøm, rettsøm eller zigzag.",
-          "da": "I 1955 fulgte [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som også havde indbyggede mønstre. Nu gik det i flere retninger på én gang: I annoncer fra 1954 og 1955 kunne kunderne vælge mellem 20 modeller, med trædeværk eller strøm, ligesøm eller zigzag.",
-          "sv": "1955 följde [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som också hade inbyggda mönster. Nu gick det åt flera håll på en gång: I annonser från 1954 och 1955 kunde kunderna välja mellan 20 modeller, med tramp eller el, raksöm eller sicksack.",
-          "en": "In 1955 came the [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], which also had built-in patterns. Things were now moving in several directions at once: in advertisements from 1954 and 1955, customers could choose between 20 models, treadle or electric, straight stitch or zigzag.",
-          "de": "1955 folgte die [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], die auch eingebaute Muster hatte. Nun ging es in mehrere Richtungen zugleich: In Anzeigen von 1954 und 1955 konnte die Kundschaft zwischen 20 Modellen wählen, mit Tretantrieb oder Strom, Geradstich oder Zickzack."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "walden-motet-pa-marknaden"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Mørkegrønn lakk med hamret overflate.",
-          "da": "Mørkegrøn lak med hamret overflade.",
-          "sv": "Mörkgrön lack med hamrad yta.",
-          "en": "Dark green paint with a hammered finish.",
-          "de": "Dunkelgrüner Hammerschlaglack."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ],
-        "mellomtittel": {
-          "no": "Slik kjenner du den igjen",
-          "da": "Sådan kender du den",
-          "sv": "Så känner du igen den",
-          "en": "How to recognise it",
-          "de": "So erkennst du sie"
-        },
-        "punkt": true
-      },
-      {
-        "tekst": {
-          "no": "Friarm og zigzagsøm.",
-          "da": "Friarm og zigzagsøm.",
-          "sv": "Friarm och sicksacksöm.",
-          "en": "Free arm and zigzag stitch.",
-          "de": "Freiarm und Zickzackstich."
-        },
-        "kilder": [
-          "singer-husqvarna-historie",
-          "ismacs-husqvarna"
-        ],
-        "punkt": true
-      },
-      {
-        "tekst": {
-          "no": "Et serienummer som begynner med D. Den danske samleren har notert D143552. Symaskinen på Tekniska museet har D 141923.",
-          "da": "Et serienummer, der begynder med D. Den danske samler har noteret D143552. Symaskinen på Tekniska museet har D 141923.",
-          "sv": "Ett serienummer som börjar med D. Den danske samlaren har antecknat D143552. Symaskinen på Tekniska museet har D 141923.",
-          "en": "A serial number beginning with D. The Danish collector has noted D143552. The sewing machine at Tekniska museet has D 141923.",
-          "de": "Eine Seriennummer, die mit D beginnt. Der dänische Sammler hat D143552 notiert. Die Nähmaschine im Tekniska museet hat D 141923."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "tekniska-husqvarna-zigzag-1952"
-        ],
-        "punkt": true
-      },
-      {
-        "tekst": {
-          "no": "Håndhjul av brun bakelitt, innebygd motor og spak som styres med kneet. Den er 34 cm lang og veier 7,8 kg.",
-          "da": "Håndhjul af brun bakelit, indbygget motor og en arm, der styres med knæet. Den er 34 cm lang og vejer 7,8 kg.",
-          "sv": "Handhjul av brun bakelit, inbyggd motor och en spak som styrs med knät. Den är 34 cm lång och väger 7,8 kg.",
-          "en": "A brown Bakelite handwheel, built-in motor and a lever worked with the knee. It is 34 cm long and weighs 7.8 kg.",
-          "de": "Handrad aus braunem Bakelit, eingebauter Motor und ein Hebel, der mit dem Knie bedient wird. Sie ist 34 cm lang und wiegt 7,8 kg."
-        },
-        "kilder": [
-          "tekniska-husqvarna-zigzag-1952"
-        ],
-        "punkt": true,
-        "bilde": {
-          "fil": "modell-zigzag-14-bak.jpg",
-          "aapen": true,
-          "alt": {
-            "no": "Baksiden av en mørkegrønn symaskin med friarm. To små skilt sitter nederst til venstre.",
-            "da": "Bagsiden af en mørkegrøn symaskine med friarm. To små skilte sidder nederst til venstre.",
-            "sv": "Baksidan av en mörkgrön symaskin med friarm. Två små skyltar sitter längst ner till vänster.",
-            "en": "The back of a dark green free-arm sewing machine. Two small plates sit at the lower left.",
-            "de": "Die Rückseite einer dunkelgrünen Freiarm-Nähmaschine. Unten links sitzen zwei kleine Schilder."
-          },
-          "tekst": {
-            "no": "Husqvarna Zig-Zag fra 1952, sett bakfra. Motoren er bygd inn, og to skilt sitter nederst. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Forminsket.",
-            "da": "Husqvarna Zig-Zag fra 1952 set bagfra. Motoren er bygget ind, og to skilte sidder nederst. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Formindsket.",
-            "sv": "Husqvarna Zig-Zag från 1952, sedd bakifrån. Motorn är inbyggd, och två skyltar sitter längst ner. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Förminskad.",
-            "en": "Husqvarna Zig-Zag from 1952, seen from the back. The motor is built in, and there are two plates at the bottom. Photo: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Reduced in size.",
-            "de": "Husqvarna Zig-Zag von 1952, von hinten gesehen. Der Motor ist eingebaut, und unten sitzen zwei Schilder. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Verkleinert."
-          },
-          "kilder": [
-            "tekniska-husqvarna-zigzag-1952"
-          ]
-        }
-      },
-      {
-        "tekst": {
-          "no": "Den kan være merket «SM Husqvarna 14».",
-          "da": "Den kan være mærket »SM Husqvarna 14«.",
-          "sv": "Den kan vara märkt ”SM Husqvarna 14”.",
-          "en": "It may be marked “SM Husqvarna 14”.",
-          "de": "Sie kann mit „SM Husqvarna 14“ gekennzeichnet sein."
-        },
-        "kilder": [
-          "eyemaozi-husqvarna-sm14"
-        ],
-        "punkt": true,
-        "bilde": {
-          "fil": "modell-zigzag-14-skilt.jpg",
-          "aapen": true,
-          "alt": {
-            "no": "Nærbilde av to små skilt på grønn lakk. På det ene står Electrolux, på det andre SM 14-220 og Husqvarna Vapenfabriks AB.",
-            "da": "Nærbillede af to små skilte på grøn lak. På det ene står Electrolux, på det andet SM 14-220 og Husqvarna Vapenfabriks AB.",
-            "sv": "Närbild av två små skyltar på grön lack. På den ena står Electrolux, på den andra SM 14-220 och Husqvarna Vapenfabriks AB.",
-            "en": "Close-up of two small plates on green paint. One reads Electrolux, the other SM 14-220 and Husqvarna Vapenfabriks AB.",
-            "de": "Nahaufnahme zweier kleiner Schilder auf grünem Lack. Auf dem einen steht Electrolux, auf dem anderen SM 14-220 und Husqvarna Vapenfabriks AB."
-          },
-          "tekst": {
-            "no": "Skiltene på en Husqvarna Zig-Zag fra 1952. Der står «SM 14-220», Husqvarna Vapenfabriks AB og Electrolux. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Utsnitt.",
-            "da": "Skiltene på en Husqvarna Zig-Zag fra 1952. Der står »SM 14-220«, Husqvarna Vapenfabriks AB og Electrolux. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Udsnit.",
-            "sv": "Skyltarna på en Husqvarna Zig-Zag från 1952. Där står ”SM 14-220”, Husqvarna Vapenfabriks AB och Electrolux. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Utsnitt.",
-            "en": "The plates on a Husqvarna Zig-Zag from 1952. They read “SM 14-220”, Husqvarna Vapenfabriks AB and Electrolux. Photo: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Cropped.",
-            "de": "Die Schilder an einer Husqvarna Zig-Zag von 1952. Darauf stehen „SM 14-220“, Husqvarna Vapenfabriks AB und Electrolux. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Ausschnitt."
-          },
-          "kilder": [
-            "tekniska-husqvarna-zigzag-1952"
-          ]
-        }
-      },
-      {
-        "tekst": {
-          "no": "Har den gir, er den trolig en Husqvarna 20. Kan du velge ferdige mønstre, er den trolig en Husqvarna Automatic 21.",
-          "da": "Har den gear, er den sandsynligvis en Husqvarna 20. Kan du vælge færdige mønstre, er den sandsynligvis en Husqvarna Automatic 21.",
-          "sv": "Har den växel är den troligen en Husqvarna 20. Kan du välja färdiga mönster är den troligen en Husqvarna Automatic 21.",
-          "en": "If it has a gearshift, it is probably a Husqvarna 20. If you can select ready-made patterns, it is probably an Husqvarna Automatic 21.",
-          "de": "Hat sie ein Getriebe, ist sie wahrscheinlich eine Husqvarna 20. Lassen sich fertige Muster wählen, ist sie wahrscheinlich eine Husqvarna Automatic 21."
-        },
-        "kilder": [
-          "singer-husqvarna-historie",
-          "heltborg-husqvarna"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Hvilken nål den skal ha, er ikke bekreftet. Se i bruksanvisningen før du kjøper nåler. Har symaskinen gammel motor og ledning, bør en fagperson se på dem før den kobles til strøm.",
-          "da": "Hvilken nål den skal have, er ikke bekræftet. Se i brugsanvisningen, før du køber nåle. Har symaskinen gammel motor og ledning, bør en fagperson se på dem, før den tilsluttes strøm.",
-          "sv": "Vilken nål den ska ha är inte bekräftat. Titta i bruksanvisningen innan du köper nålar. Har symaskinen gammal motor och sladd bör en fackperson titta på dem innan den kopplas till elnätet.",
-          "en": "Which needle it takes is not confirmed. Check the manual before you buy needles. If the sewing machine has an old motor and cord, a professional should look at them before it is plugged in.",
-          "de": "Welche Nadel sie braucht, ist nicht bestätigt. Sieh in der Anleitung nach, bevor du Nadeln kaufst. Hat die Nähmaschine einen alten Motor und ein altes Kabel, sollte eine Fachkraft beides prüfen, bevor sie ans Stromnetz kommt."
-        },
-        "kilder": []
-      },
-      {
-        "tekst": {
-          "no": "Hvem bygde den grønne symaskinen fra 1947? Det er ikke avklart. En dansk samler skriver at Husqvarna Zig-Zag ble bygd hos Bernina i Sveits, og en annen samler har hørt at den er lik [[maskin-bernina-125|Bernina 125]]. Tekniska museet i Stockholm oppgir at symaskinen deres fra 1952 ble laget i Huskvarna.",
-          "da": "Hvem byggede den grønne symaskine fra 1947? Det er ikke afklaret. En dansk samler skriver, at Husqvarna Zig-Zag blev bygget hos Bernina i Schweiz, og en anden samler har hørt, at den er magen til [[maskin-bernina-125|Bernina 125]]. Tekniska museet i Stockholm oplyser, at deres symaskine fra 1952 blev lavet i Huskvarna.",
-          "sv": "Vem byggde den gröna symaskinen från 1947? Det är inte klarlagt. En dansk samlare skriver att Husqvarna Zig-Zag byggdes hos Bernina i Schweiz, och en annan samlare har hört att den är likadan som [[maskin-bernina-125|Bernina 125]]. Tekniska museet i Stockholm uppger att deras symaskin från 1952 tillverkades i Huskvarna.",
-          "en": "Who built the green sewing machine from 1947? That is unresolved. A Danish collector writes that the Husqvarna Zig-Zag was built by Bernina in Switzerland, and another collector has heard that it is identical to the [[maskin-bernina-125|Bernina 125]]. Tekniska museet in Stockholm states that its sewing machine from 1952 was made in Huskvarna.",
-          "de": "Wer baute die grüne Nähmaschine von 1947? Das ist nicht geklärt. Ein dänischer Sammler schreibt, die Husqvarna Zig-Zag sei bei Bernina in der Schweiz gebaut worden, und an anderer Stelle heißt es vom Hörensagen, sie gleiche der [[maskin-bernina-125|Bernina 125]]. Das Tekniska museet in Stockholm gibt an, dass seine Nähmaschine von 1952 in Huskvarna gebaut wurde."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "tekniska-husqvarna-zigzag-1952",
-          "eyemaozi-husqvarna-sm14"
-        ],
-        "mellomtittel": {
-          "no": "Kort oppsummert",
-          "da": "Kort opsummeret",
-          "sv": "Kort sammanfattat",
-          "en": "In short",
-          "de": "Kurz zusammengefasst"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Firmaet selv kaller den sin første symaskin med friarm. Et tysk leksikon gir den plassen til [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] fra 1953. I 1955 fulgte [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som også kunne sy mønstre.",
-          "da": "Firmaet selv kalder den sin første symaskine med friarm. Et tysk leksikon giver den plads til [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] fra 1953. I 1955 fulgte [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som også kunne sy mønstre.",
-          "sv": "Företaget självt kallar den sin första symaskin med friarm. Ett tyskt lexikon ger den platsen till [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] från 1953. 1955 följde [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som också kunde sy mönster.",
-          "en": "The company itself calls it its first free-arm sewing machine. A German encyclopedia gives that place to the [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] from 1953. In 1955 came the [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], which could also sew patterns.",
-          "de": "Die Firma selbst nennt sie ihre erste Nähmaschine mit Freiarm. Ein deutsches Lexikon gibt diesen Platz der [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] von 1953. 1955 folgte die [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], die auch Muster nähen konnte."
-        },
-        "kilder": [
-          "singer-husqvarna-historie",
-          "hobbyschneiderin-husqvarna",
-          "heltborg-husqvarna"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Kanskje ligger svaret hos noen som har en Husqvarna Zig-Zag hjemme, på et skilt eller et stempel inne i symaskinen.",
-          "da": "Måske ligger svaret hos nogen, der har en Husqvarna Zig-Zag derhjemme, på et skilt eller et stempel inde i symaskinen.",
-          "sv": "Kanske finns svaret hos någon som har en Husqvarna Zig-Zag hemma, på en skylt eller en stämpel inne i symaskinen.",
-          "en": "Perhaps the answer lies with someone who has a Husqvarna Zig-Zag at home, on a plate or a stamp inside the sewing machine.",
-          "de": "Vielleicht liegt die Antwort bei jemandem, der eine Husqvarna Zig-Zag zu Hause hat, auf einem Schild oder einem Stempel im Inneren der Nähmaschine."
-        },
-        "kilder": []
-      }
-    ],
-    "veier": [
-      {
-        "slag": "samtidig",
-        "til": "zigzag",
-        "tekst": {
-          "no": "Hva forandret zigzagsømmen for den som sydde?",
-          "da": "Hvad ændrede zigzagsømmen for den, der syede?",
-          "sv": "Vad förändrade sicksacksömmen för den som sydde?",
-          "en": "What did the zigzag stitch change for the person sewing?",
-          "de": "Was änderte der Zickzackstich für die Nähenden?"
-        }
-      },
-      {
-        "slag": "etter",
-        "til": "ligner",
-        "tekst": {
-          "no": "Hvorfor ligner noen symaskiner så mye på hverandre?",
-          "da": "Hvorfor ligner nogle symaskiner hinanden så meget?",
-          "sv": "Varför liknar vissa symaskiner varandra så mycket?",
-          "en": "Why do some sewing machines look so much alike?",
-          "de": "Warum sehen sich manche Nähmaschinen so ähnlich?"
-        }
-      }
-    ]
+   "tekst": {
+    "no": "Sammenlign voltallet på symaskinens merkeplate med strømnettet",
+    "da": "Sammenlign spændingen på symaskinens mærkeplade med elnettet",
+    "sv": "Jämför spänningen på symaskinens märkplåt med elnätet",
+    "en": "Compare the voltage on the sewing machine's plate with the mains",
+    "de": "Vergleiche die Spannung auf dem Typenschild mit dem Stromnetz"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
   }
+ },
+ "kjennetegn": {
+  "no": "Mørkegrønn symaskin med friarm og zigzagsøm.",
+  "da": "Mørkegrøn symaskine med friarm og zigzagsøm.",
+  "sv": "Mörkgrön symaskin med friarm och sicksacksöm.",
+  "en": "Dark green sewing machine with free arm and zigzag stitch.",
+  "de": "Dunkelgrüne Nähmaschine mit Freiarm und Zickzackstich."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "Husqvarna Zig-Zag, også kalt Husqvarna klasse 14, kom i 1947. Den er omtalt som Husqvarnas første symaskin med friarm.",
+     "da": "Husqvarna Zig-Zag, også kaldet Husqvarna klasse 14, kom i 1947. Den er omtalt som Husqvarnas første symaskine med friarm.",
+     "sv": "Husqvarna Zig-Zag, även kallad Husqvarna klass 14, kom 1947. Den omtalas som Husqvarnas första symaskin med friarm.",
+     "en": "The Husqvarna Zig-Zag, also called Husqvarna class 14, appeared in 1947. It is described as Husqvarna’s first free-arm sewing machine.",
+     "de": "Die Husqvarna Zig-Zag, auch Husqvarna Klasse 14 genannt, kam 1947 heraus. Sie wird als erste Nähmaschine von Husqvarna mit Freiarm beschrieben."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "ismacs-husqvarna"
+    ]
+   }
+  ],
+  "spesielt": []
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Den grønne symaskinen med to hjemsteder",
+   "da": "Den grønne symaskine med to hjemsteder",
+   "sv": "Den gröna symaskinen med två hemorter",
+   "en": "The green sewing machine with two homes",
+   "de": "Die grüne Nähmaschine mit zwei Heimatorten"
+  },
+  "sporsmal": {
+   "no": "Det står Husqvarna på den. Men hvem bygde den?",
+   "da": "Der står Husqvarna på den. Men hvem byggede den?",
+   "sv": "Det står Husqvarna på den. Men vem byggde den?",
+   "en": "It says Husqvarna on it. But who built it?",
+   "de": "Husqvarna steht darauf. Aber wer hat sie gebaut?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "Husqvarna Zig-Zag kom i 1947. En dansk samler fører den opp som Husqvarna klasse 14, laget fram til 1954, i mørkegrønn lakk med hamret overflate. Den skilte seg fra symaskinen mange kjente fra før, [[maskin-husqvarna-12-cbn|Husqvarna 12 CB-N]], som bare sydde rettsøm.",
+     "da": "Husqvarna Zig-Zag kom i 1947. En dansk samler opfører den som Husqvarna klasse 14, lavet frem til 1954, i mørkegrøn lak med hamret overflade. Den adskilte sig fra den symaskine, mange kendte i forvejen, [[maskin-husqvarna-12-cbn|Husqvarna 12 CB-N]], som kun syede ligesøm.",
+     "sv": "Husqvarna Zig-Zag kom 1947. En dansk samlare för upp den som Husqvarna klass 14, tillverkad fram till 1954, i mörkgrön lack med hamrad yta. Den skilde sig från symaskinen som många redan kände till, [[maskin-husqvarna-12-cbn|Husqvarna 12 CB-N]], som bara sydde raksöm.",
+     "en": "The Husqvarna Zig-Zag appeared in 1947. A Danish collector lists it as Husqvarna class 14, made until 1954, in dark green paint with a hammered finish. It was different from the sewing machine many people already knew, the [[maskin-husqvarna-12-cbn|Husqvarna 12 CB-N]], which only sewed a straight stitch.",
+     "de": "Die Husqvarna Zig-Zag kam 1947 heraus. Ein dänischer Sammler führt sie als Husqvarna Klasse 14, gebaut bis 1954, in dunkelgrünem Hammerschlaglack. Sie unterschied sich von der Nähmaschine, die viele schon kannten, der [[maskin-husqvarna-12-cbn|Husqvarna 12 CB-N]], die nur Geradstich nähte."
+    },
+    "kilder": [
+     "ismacs-husqvarna",
+     "heltborg-husqvarna",
+     "nmv-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "To ting var nye. Nålen kunne gå fra side til side, så symaskinen sydde zigzag. Og armen var fri under, så et erme eller bukseben kunne tres rundt den. For den som sydde klær til en familie, var det nyttig. Med zigzagsøm kan symaskinen sy knapphull som ellers må sys for hånd. Sømmen hindrer også at kanten rakner, og den kan strekke seg i trikotstoff. Slik forklarer Husqvarna det i bruksanvisningen til den senere Husqvarna 21 E.",
+     "da": "To ting var nye. Nålen kunne gå fra side til side, så symaskinen syede zigzag. Og armen var fri forneden, så et ærme eller bukseben kunne trækkes ind over den. For den, der syede tøj til en familie, var det nyttigt. Med zigzagsøm kan symaskinen sy knaphuller, som ellers skal sys i hånden. Sømmen forhindrer også, at kanten trevler, og den kan strække sig i trikotstof. Sådan forklarer Husqvarna det i brugsanvisningen til den senere Husqvarna 21 E.",
+     "sv": "Två saker var nya. Nålen kunde gå från sida till sida, så symaskinen sydde sicksack. Och armen var fri undertill, så att en ärm eller ett byxben kunde träs runt den. För den som sydde kläder åt en familj var det användbart. Med sicksacksöm kan symaskinen sy knapphål som annars måste sys för hand. Sömmen hindrar också att kanten repar upp sig, och den kan töja sig i trikåtyg. Så förklarar Husqvarna det i bruksanvisningen till den senare Husqvarna 21 E.",
+     "en": "Two things were new. The needle could move from side to side, so the sewing machine could sew zigzag. And the arm was free underneath, so a sleeve or trouser leg could be slipped around it. That was useful for anyone sewing clothes for a family. With a zigzag stitch, the sewing machine can sew buttonholes that otherwise have to be sewn by hand. The stitch also keeps the edge from fraying, and it can stretch in knitted fabric. This is how Husqvarna explains it in the manual for the later Husqvarna 21 E.",
+     "de": "Zwei Dinge waren neu. Die Nadel konnte sich zur Seite bewegen, die Nähmaschine nähte also Zickzack. Und der Arm war unten frei, sodass sich ein Ärmel oder Hosenbein darüberziehen ließ. Für alle, die Kleidung für eine Familie nähten, war das nützlich. Mit Zickzackstich kann die Nähmaschine Knopflöcher nähen, die sonst von Hand genäht werden müssen. Die Naht verhindert auch, dass die Kante ausfranst, und sie dehnt sich in Trikotstoff mit. So erklärt es Husqvarna in der Anleitung zur späteren Husqvarna 21 E."
+    },
+    "kilder": [
+     "ismacs-husqvarna",
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Ingen av delene var helt nytt i verden. I Italia hadde [[maskin-necchi-bu|Necchi BU]] sydd zigzag i hjemmene siden 1932, ifølge firmaet selv. I Sveits kom [[maskin-bernina-125|Bernina 125]] i 1945, med både friarm, zigzagsøm og elektrisk motor. I 1947 hadde også Husqvarna en symaskin med friarm og zigzagsøm.",
+     "da": "Ingen af delene var helt nyt i verden. I Italien havde [[maskin-necchi-bu|Necchi BU]] syet zigzag i hjemmene siden 1932 ifølge firmaet selv. I Schweiz kom [[maskin-bernina-125|Bernina 125]] i 1945 med både friarm, zigzagsøm og elektrisk motor. I 1947 havde også Husqvarna en symaskine med friarm og zigzagsøm.",
+     "sv": "Inget av detta var helt nytt i världen. I Italien hade [[maskin-necchi-bu|Necchi BU]] sytt sicksack i hemmen sedan 1932, enligt företaget självt. I Schweiz kom [[maskin-bernina-125|Bernina 125]] 1945, med både friarm, sicksacksöm och elmotor. 1947 hade även Husqvarna en symaskin med friarm och sicksacksöm.",
+     "en": "Neither was entirely new to the world. In Italy, the [[maskin-necchi-bu|Necchi BU]] had been sewing zigzag in homes since 1932, according to the company itself. In Switzerland, the [[maskin-bernina-125|Bernina 125]] appeared in 1945, with a free arm, zigzag stitch and an electric motor. In 1947, Husqvarna too had a sewing machine with a free arm and zigzag stitch.",
+     "de": "Beides war nicht ganz neu auf der Welt. In Italien nähte die [[maskin-necchi-bu|Necchi BU]] nach Angaben der Firma schon seit 1932 in den Haushalten Zickzack. In der Schweiz kam 1945 die [[maskin-bernina-125|Bernina 125]] heraus, mit Freiarm, Zickzackstich und Elektromotor. 1947 hatte auch Husqvarna eine Nähmaschine mit Freiarm und Zickzackstich."
+    },
+    "kilder": [
+     "necchi-historie",
+     "nmv-bernina",
+     "fiddlebase-bernina",
+     "ismacs-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Hvordan gikk det så fort? Den danske samleren har et svar: Husqvarna Zig-Zag ble bygd hos Bernina i Sveits. Stemmer det, kom den altså fra fabrikken i [[bernina|Steckborn]], men med Husqvarnas navn på. Samleren skriver ikke hvor opplysningen kommer fra. En kort historie hos samlerforeningen ISMACS kaller den Husqvarnas første symaskin med friarm, og sier ingenting om Bernina.",
+     "da": "Hvordan gik det så hurtigt? Den danske samler har et svar: Husqvarna Zig-Zag blev bygget hos Bernina i Schweiz. Hvis det passer, kom den altså fra fabrikken i [[bernina|Steckborn]], men med Husqvarnas navn på. Samleren skriver ikke, hvor oplysningen kommer fra. En kort historie hos samlerforeningen ISMACS kalder den Husqvarnas første symaskine med friarm og siger intet om Bernina.",
+     "sv": "Hur gick det så fort? Den danske samlaren har ett svar: Husqvarna Zig-Zag byggdes hos Bernina i Schweiz. Stämmer det kom den alltså från fabriken i [[bernina|Steckborn]], men med Husqvarnas namn på. Samlaren skriver inte var uppgiften kommer ifrån. En kort historik hos samlarföreningen ISMACS kallar den Husqvarnas första symaskin med friarm och säger ingenting om Bernina.",
+     "en": "How did it happen so quickly? The Danish collector has an answer: the Husqvarna Zig-Zag was built by Bernina in Switzerland. If that is right, it came from the factory in [[bernina|Steckborn]], but with Husqvarna's name on it. The collector does not say where the information comes from. A short history from the collectors' society ISMACS calls it Husqvarna's first free-arm sewing machine and says nothing about Bernina.",
+     "de": "Wie ging das so schnell? Der dänische Sammler hat eine Antwort: Die Husqvarna Zig-Zag wurde bei Bernina in der Schweiz gebaut. Stimmt das, kam sie also aus der Fabrik in [[bernina|Steckborn]], trug aber den Namen Husqvarna. Woher die Angabe stammt, steht dort nicht. Eine kurze Geschichte beim Sammlerverein ISMACS nennt sie die erste Freiarm-Nähmaschine von Husqvarna und erwähnt Bernina nicht."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "ismacs-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "En annen samler har en Husqvarna av denne typen og skriver at den er lik Bernina 125, bortsett fra fargen. Men samleren har bare hørt det, og har ingen Bernina 125 å sammenligne med.",
+     "da": "En anden samler har en Husqvarna af denne type og skriver, at den er magen til Bernina 125, bortset fra farven. Men samleren har kun hørt det og har ingen Bernina 125 at sammenligne med.",
+     "sv": "En annan samlare har en Husqvarna av den här typen och skriver att den är likadan som Bernina 125, bortsett från färgen. Men samlaren har bara hört det och har ingen Bernina 125 att jämföra med.",
+     "en": "Another collector owns a Husqvarna of this type and writes that it is identical to the Bernina 125 except for the colour. But the collector has only heard this, and has no Bernina 125 to compare it with.",
+     "de": "Eine andere Person mit einer Sammlung besitzt eine Husqvarna dieses Typs und schreibt, sie gleiche der Bernina 125 bis auf die Farbe. Das ist aber nur vom Hörensagen bekannt, und zum Vergleich fehlt dort eine Bernina 125."
+    },
+    "kilder": [
+     "eyemaozi-husqvarna-sm14"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Tekniska museet i Stockholm i Sverige forteller noe annet. Museet fikk en grønn Husqvarna Zig-Zag i juli 1952, samme år som den ble laget. Der står det at den kommer fra Husqvarnas egen fabrikk i Huskvarna. Kanskje har begge rett. De første kan ha kommet fra Sveits og de senere fra Sverige, eller delene kan ha vært laget ett sted og satt sammen et annet. Det er bare gjetning. Ingen avtale mellom firmaene er funnet.",
+     "da": "Tekniska museet i Stockholm i Sverige fortæller noget andet. Museet fik en grøn Husqvarna Zig-Zag i juli 1952, samme år som den blev lavet. Der står, at den kommer fra Husqvarnas egen fabrik i Huskvarna. Måske har begge ret. De første kan være kommet fra Schweiz og de senere fra Sverige, eller delene kan være lavet ét sted og samlet et andet. Det er kun gætteri. Der er ikke fundet nogen aftale mellem firmaerne.",
+     "sv": "Tekniska museet i Stockholm i Sverige berättar något annat. Museet fick en grön Husqvarna Zig-Zag i juli 1952, samma år som den tillverkades. Där står det att den kommer från Husqvarnas egen fabrik i Huskvarna. Kanske har båda rätt. De första kan ha kommit från Schweiz och de senare från Sverige, eller så kan delarna ha tillverkats på ett ställe och monterats på ett annat. Det är bara gissningar. Inget avtal mellan företagen har hittats.",
+     "en": "Tekniska museet in Stockholm, Sweden, says something else. The museum received a green Husqvarna Zig-Zag in July 1952, the same year it was made. It states that the sewing machine comes from Husqvarna's own factory in Huskvarna. Perhaps both are right. The first ones may have come from Switzerland and the later ones from Sweden, or the parts may have been made in one place and assembled in another. That is only a guess. No agreement between the companies has been found.",
+     "de": "Das Tekniska museet in Stockholm in Schweden sagt etwas anderes. Es erhielt im Juli 1952 eine grüne Husqvarna Zig-Zag, die im selben Jahr gebaut worden war. Dort steht, dass sie aus Husqvarnas eigener Fabrik in Huskvarna stammt. Vielleicht stimmt beides. Die ersten können aus der Schweiz gekommen sein und die späteren aus Schweden, oder die Teile wurden an einem Ort gefertigt und an einem anderen zusammengesetzt. Das ist nur eine Vermutung. Eine Vereinbarung zwischen den Firmen wurde nicht gefunden."
+    },
+    "kilder": [
+     "tekniska-husqvarna-zigzag-1952"
+    ],
+    "bilde": {
+     "fil": "modell-zigzag-14.jpg",
+     "aapen": true,
+     "alt": {
+      "no": "Mørkegrønn symaskin med friarm, brunt håndhjul og en lang metallbøyle foran.",
+      "da": "Mørkegrøn symaskine med friarm, brunt håndhjul og en lang metalbøjle foran.",
+      "sv": "Mörkgrön symaskin med friarm, brunt handhjul och en lång metallbygel framtill.",
+      "en": "Dark green sewing machine with a free arm, a brown handwheel and a long metal lever in front.",
+      "de": "Dunkelgrüne Nähmaschine mit Freiarm, braunem Handrad und einem langen Metallbügel vorn."
+     },
+     "tekst": {
+      "no": "Husqvarna Zig-Zag fra 1952, med friarm og en lang spak som styres med kneet. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Forminsket.",
+      "da": "Husqvarna Zig-Zag fra 1952, med friarm og et langt greb, der styres med knæet. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Formindsket.",
+      "sv": "Husqvarna Zig-Zag från 1952, med friarm och en lång spak som styrs med knäet. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Förminskad.",
+      "en": "Husqvarna Zig-Zag from 1952, with a free arm and a long lever worked by the knee. Photo: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Reduced in size.",
+      "de": "Husqvarna Zig-Zag von 1952 mit Freiarm und einem langen Hebel, der mit dem Knie bedient wird. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Verkleinert."
+     },
+     "kilder": [
+      "tekniska-husqvarna-zigzag-1952"
+     ]
+    }
+   },
+   {
+    "tekst": {
+     "no": "Hvorfor skulle en fabrikk som hadde laget symaskiner siden 1872, la noen andre bygge en for seg? Også her finnes bare formodninger. Kanskje var det mer enn nok å gjøre med symaskinene fabrikken alt laget. Og kanskje hastet det å ha en zigzagsymaskin å selge, siden andre fabrikker hadde begynt.",
+     "da": "Hvorfor skulle en fabrik, der havde lavet symaskiner siden 1872, lade andre bygge en for sig? Også her findes der kun formodninger. Måske var der mere end nok at gøre med de symaskiner, fabrikken allerede lavede. Og måske hastede det med at have en zigzagsymaskine at sælge, fordi andre fabrikker var begyndt.",
+     "sv": "Varför skulle en fabrik som hade tillverkat symaskiner sedan 1872 låta någon annan bygga en åt sig? Även här finns bara förmodanden. Kanske fanns det mer än nog att göra med symaskinerna som fabriken redan tillverkade. Och kanske var det bråttom att ha en sicksacksymaskin att sälja, eftersom andra fabriker hade börjat.",
+     "en": "Why would a factory that had made sewing machines since 1872 let someone else build one for it? Here too there are only guesses. Perhaps the factory had more than enough to do with the sewing machines it already made. And perhaps it was urgent to have a zigzag sewing machine to sell, since other factories had started.",
+     "de": "Warum sollte eine Fabrik, die seit 1872 Nähmaschinen herstellte, eine von anderen bauen lassen? Auch hier gibt es nur Vermutungen. Vielleicht war die Fabrik mit den bisherigen Nähmaschinen mehr als ausgelastet. Und vielleicht eilte es, eine Zickzack-Nähmaschine anbieten zu können, weil andere Fabriken schon begonnen hatten."
+    },
+    "kilder": [
+     "ismacs-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Det er heller ikke enighet om at dette var Husqvarnas første med zigzag eller friarm. Et tysk leksikon nevner ikke modellen. Der er [[maskin-husqvarna-33|Husqvarna 33]] den første med zigzagsøm, i 1947, og friarmen kommer først med [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] i 1953. Den danske samleren mener at Husqvarna 33 kom alt i 1939. Den var laget for fabrikker, ikke for hjem.",
+     "da": "Der er heller ikke enighed om, at det var Husqvarnas første med zigzag eller friarm. Et tysk leksikon nævner ikke modellen. Der er [[maskin-husqvarna-33|Husqvarna 33]] den første med zigzagsøm, i 1947, og friarmen kommer først med [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] i 1953. Den danske samler mener, at Husqvarna 33 kom allerede i 1939. Den var lavet til fabrikker, ikke til hjem.",
+     "sv": "Det råder inte heller enighet om att detta var Husqvarnas första med sicksack eller friarm. Ett tyskt lexikon nämner inte modellen. Där är [[maskin-husqvarna-33|Husqvarna 33]] den första med sicksacksöm, 1947, och friarmen kommer först med [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] 1953. Den danske samlaren menar att Husqvarna 33 kom redan 1939. Den var gjord för fabriker, inte för hem.",
+     "en": "Nor is there agreement that this was Husqvarna's first with zigzag or a free arm. A German encyclopedia does not mention the model. There, the [[maskin-husqvarna-33|Husqvarna 33]] is the first with zigzag stitch, in 1947, and the free arm only arrives with the [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] in 1953. The Danish collector believes the Husqvarna 33 appeared as early as 1939. It was made for factories, not for homes.",
+     "de": "Uneinigkeit besteht auch darüber, ob dies Husqvarnas erste mit Zickzack oder Freiarm war. Ein deutsches Lexikon erwähnt das Modell nicht. Dort ist die [[maskin-husqvarna-33|Husqvarna 33]] von 1947 die erste mit Zickzackstich, und der Freiarm kommt erst 1953 mit der [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]]. Der dänische Sammler datiert die Husqvarna 33 schon auf 1939. Sie war für Fabriken gebaut, nicht für den Haushalt."
+    },
+    "kilder": [
+     "hobbyschneiderin-husqvarna",
+     "heltborg-husqvarna",
+     "husqvarna-33-manual-en"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Den samme samleren kaller Husqvarna 20 den første zigzagsymaskinen for private, enda Husqvarna klasse 14 står i den samme listen, seks år tidligere. Kanskje er det en forglemmelse. Eller kanskje regnes ikke Husqvarna klasse 14 med, nettopp fordi den skal være bygd av Bernina.",
+     "da": "Den samme samler kalder Husqvarna 20 den første zigzagsymaskine til private, selv om Husqvarna klasse 14 står på den samme liste, seks år tidligere. Måske er det en forglemmelse. Eller måske regnes Husqvarna klasse 14 ikke med, netop fordi den skulle være bygget af Bernina.",
+     "sv": "Samme samlare kallar Husqvarna 20 den första sicksacksymaskinen för privatpersoner, trots att Husqvarna klass 14 står i samma lista, sex år tidigare. Kanske är det en glömska. Eller så räknas Husqvarna klass 14 kanske inte med, just för att den ska vara byggd av Bernina.",
+     "en": "The same collector calls the Husqvarna 20 the first zigzag sewing machine for private use, even though Husqvarna class 14 is in the same list, six years earlier. Perhaps it is an oversight. Or perhaps Husqvarna class 14 is not counted, precisely because it is said to have been built by Bernina.",
+     "de": "Derselbe Sammler nennt die Husqvarna 20 die erste Zickzack-Nähmaschine für Privatleute, obwohl die Husqvarna Klasse 14 in derselben Liste steht, sechs Jahre früher. Vielleicht ist das ein Versehen. Oder die Husqvarna Klasse 14 zählt nicht mit, gerade weil sie von Bernina gebaut worden sein soll."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Med Husqvarna 20 er sporet tydeligere. Den kom i 1953.",
+     "da": "Med Husqvarna 20 er sporet tydeligere. Den kom i 1953.",
+     "sv": "Med Husqvarna 20 är spåret tydligare. Den kom 1953.",
+     "en": "With the Husqvarna 20 the trail is clearer. It came in 1953.",
+     "de": "Bei der Husqvarna 20 ist die Spur deutlicher. Sie kam 1953."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "I 1954 lanserte Husqvarna «lilla gröna», en zigzagsymaskin som ifølge en svensk forsker er blitt en klassiker fordi den er holdbar, pålitelig og nyttig. Hvilken modell det var, står det ikke. Årstallet passer best med Husqvarna 20, men navnet kunne også passet på den eldre Zig-Zag. Den som arver en liten, grønn Husqvarna, må derfor se nærmere på symaskinen selv.",
+     "da": "I 1954 lancerede Husqvarna »lilla gröna«, en zigzagsymaskine, som ifølge en svensk forsker er blevet en klassiker, fordi den er holdbar, pålidelig og nyttig. Hvilken model det var, står der ikke. Årstallet passer bedst med Husqvarna 20, men navnet kunne også have passet på den ældre Zig-Zag. Den, der arver en lille, grøn Husqvarna, må derfor se nærmere på selve symaskinen.",
+     "sv": "1954 lanserade Husqvarna ”lilla gröna”, en sicksacksymaskin som enligt en svensk forskare har blivit en klassiker för att den är hållbar, pålitlig och användbar. Vilken modell det var står det inte. Årtalet passar bäst med Husqvarna 20, men namnet kunde också ha passat på den äldre Zig-Zag. Den som ärver en liten, grön Husqvarna måste därför titta närmare på själva symaskinen.",
+     "en": "In 1954 Husqvarna launched “lilla gröna” (the little green one), a zigzag sewing machine that according to a Swedish researcher has become a classic because it is durable, reliable and useful. It is not stated which model it was. The year fits the Husqvarna 20 best, but the name could also have suited the older Zig-Zag. Anyone who inherits a small, green Husqvarna therefore has to look more closely at the sewing machine itself.",
+     "de": "1954 brachte Husqvarna „lilla gröna“ (die kleine Grüne) heraus, eine Zickzack-Nähmaschine, die laut einer Studie aus Schweden zum Klassiker wurde, weil sie haltbar, zuverlässig und nützlich ist. Welches Modell es war, steht dort nicht. Das Jahr passt am besten zur Husqvarna 20, aber der Name hätte auch zur älteren Zig-Zag gepasst. Wer eine kleine, grüne Husqvarna erbt, muss sich deshalb die Nähmaschine selbst genauer ansehen."
+    },
+    "kilder": [
+     "walden-motet-pa-marknaden"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "I 1955 fulgte [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som også hadde mønstre bygd inn. Nå gikk det i flere retninger på en gang: I annonser fra 1954 og 1955 kunne kundene velge mellom 20 modeller, med tråkke eller strøm, rettsøm eller zigzag.",
+     "da": "I 1955 fulgte [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som også havde indbyggede mønstre. Nu gik det i flere retninger på én gang: I annoncer fra 1954 og 1955 kunne kunderne vælge mellem 20 modeller, med trædeværk eller strøm, ligesøm eller zigzag.",
+     "sv": "1955 följde [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som också hade inbyggda mönster. Nu gick det åt flera håll på en gång: I annonser från 1954 och 1955 kunde kunderna välja mellan 20 modeller, med tramp eller el, raksöm eller sicksack.",
+     "en": "In 1955 came the [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], which also had built-in patterns. Things were now moving in several directions at once: in advertisements from 1954 and 1955, customers could choose between 20 models, treadle or electric, straight stitch or zigzag.",
+     "de": "1955 folgte die [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], die auch eingebaute Muster hatte. Nun ging es in mehrere Richtungen zugleich: In Anzeigen von 1954 und 1955 konnte die Kundschaft zwischen 20 Modellen wählen, mit Tretantrieb oder Strom, Geradstich oder Zickzack."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "walden-motet-pa-marknaden"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Mørkegrønn lakk med hamret overflate.",
+     "da": "Mørkegrøn lak med hamret overflade.",
+     "sv": "Mörkgrön lack med hamrad yta.",
+     "en": "Dark green paint with a hammered finish.",
+     "de": "Dunkelgrüner Hammerschlaglack."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ],
+    "mellomtittel": {
+     "no": "Slik kjenner du den igjen",
+     "da": "Sådan kender du den",
+     "sv": "Så känner du igen den",
+     "en": "How to recognise it",
+     "de": "So erkennst du sie"
+    },
+    "punkt": true
+   },
+   {
+    "tekst": {
+     "no": "Friarm og zigzagsøm.",
+     "da": "Friarm og zigzagsøm.",
+     "sv": "Friarm och sicksacksöm.",
+     "en": "Free arm and zigzag stitch.",
+     "de": "Freiarm und Zickzackstich."
+    },
+    "kilder": [
+     "ismacs-husqvarna"
+    ],
+    "punkt": true
+   },
+   {
+    "tekst": {
+     "no": "Et serienummer som begynner med D. Den danske samleren har notert D143552. Symaskinen på Tekniska museet har D 141923.",
+     "da": "Et serienummer, der begynder med D. Den danske samler har noteret D143552. Symaskinen på Tekniska museet har D 141923.",
+     "sv": "Ett serienummer som börjar med D. Den danske samlaren har antecknat D143552. Symaskinen på Tekniska museet har D 141923.",
+     "en": "A serial number beginning with D. The Danish collector has noted D143552. The sewing machine at Tekniska museet has D 141923.",
+     "de": "Eine Seriennummer, die mit D beginnt. Der dänische Sammler hat D143552 notiert. Die Nähmaschine im Tekniska museet hat D 141923."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "tekniska-husqvarna-zigzag-1952"
+    ],
+    "punkt": true
+   },
+   {
+    "tekst": {
+     "no": "Håndhjul av brun bakelitt, innebygd motor og spak som styres med kneet. Den er 34 cm lang og veier 7,8 kg.",
+     "da": "Håndhjul af brun bakelit, indbygget motor og en arm, der styres med knæet. Den er 34 cm lang og vejer 7,8 kg.",
+     "sv": "Handhjul av brun bakelit, inbyggd motor och en spak som styrs med knät. Den är 34 cm lång och väger 7,8 kg.",
+     "en": "A brown Bakelite handwheel, built-in motor and a lever worked with the knee. It is 34 cm long and weighs 7.8 kg.",
+     "de": "Handrad aus braunem Bakelit, eingebauter Motor und ein Hebel, der mit dem Knie bedient wird. Sie ist 34 cm lang und wiegt 7,8 kg."
+    },
+    "kilder": [
+     "tekniska-husqvarna-zigzag-1952"
+    ],
+    "punkt": true,
+    "bilde": {
+     "fil": "modell-zigzag-14-bak.jpg",
+     "aapen": true,
+     "alt": {
+      "no": "Baksiden av en mørkegrønn symaskin med friarm. To små skilt sitter nederst til venstre.",
+      "da": "Bagsiden af en mørkegrøn symaskine med friarm. To små skilte sidder nederst til venstre.",
+      "sv": "Baksidan av en mörkgrön symaskin med friarm. Två små skyltar sitter längst ner till vänster.",
+      "en": "The back of a dark green free-arm sewing machine. Two small plates sit at the lower left.",
+      "de": "Die Rückseite einer dunkelgrünen Freiarm-Nähmaschine. Unten links sitzen zwei kleine Schilder."
+     },
+     "tekst": {
+      "no": "Husqvarna Zig-Zag fra 1952, sett bakfra. Motoren er bygd inn, og to skilt sitter nederst. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Forminsket.",
+      "da": "Husqvarna Zig-Zag fra 1952 set bagfra. Motoren er bygget ind, og to skilte sidder nederst. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Formindsket.",
+      "sv": "Husqvarna Zig-Zag från 1952, sedd bakifrån. Motorn är inbyggd, och två skyltar sitter längst ner. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Förminskad.",
+      "en": "Husqvarna Zig-Zag from 1952, seen from the back. The motor is built in, and there are two plates at the bottom. Photo: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Reduced in size.",
+      "de": "Husqvarna Zig-Zag von 1952, von hinten gesehen. Der Motor ist eingebaut, und unten sitzen zwei Schilder. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Verkleinert."
+     },
+     "kilder": [
+      "tekniska-husqvarna-zigzag-1952"
+     ]
+    }
+   },
+   {
+    "tekst": {
+     "no": "Den kan være merket «SM Husqvarna 14».",
+     "da": "Den kan være mærket »SM Husqvarna 14«.",
+     "sv": "Den kan vara märkt ”SM Husqvarna 14”.",
+     "en": "It may be marked “SM Husqvarna 14”.",
+     "de": "Sie kann mit „SM Husqvarna 14“ gekennzeichnet sein."
+    },
+    "kilder": [
+     "eyemaozi-husqvarna-sm14"
+    ],
+    "punkt": true,
+    "bilde": {
+     "fil": "modell-zigzag-14-skilt.jpg",
+     "aapen": true,
+     "alt": {
+      "no": "Nærbilde av to små skilt på grønn lakk. På det ene står Electrolux, på det andre SM 14-220 og Husqvarna Vapenfabriks AB.",
+      "da": "Nærbillede af to små skilte på grøn lak. På det ene står Electrolux, på det andet SM 14-220 og Husqvarna Vapenfabriks AB.",
+      "sv": "Närbild av två små skyltar på grön lack. På den ena står Electrolux, på den andra SM 14-220 och Husqvarna Vapenfabriks AB.",
+      "en": "Close-up of two small plates on green paint. One reads Electrolux, the other SM 14-220 and Husqvarna Vapenfabriks AB.",
+      "de": "Nahaufnahme zweier kleiner Schilder auf grünem Lack. Auf dem einen steht Electrolux, auf dem anderen SM 14-220 und Husqvarna Vapenfabriks AB."
+     },
+     "tekst": {
+      "no": "Skiltene på en Husqvarna Zig-Zag fra 1952. Der står «SM 14-220», Husqvarna Vapenfabriks AB og Electrolux. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Utsnitt.",
+      "da": "Skiltene på en Husqvarna Zig-Zag fra 1952. Der står »SM 14-220«, Husqvarna Vapenfabriks AB og Electrolux. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Udsnit.",
+      "sv": "Skyltarna på en Husqvarna Zig-Zag från 1952. Där står ”SM 14-220”, Husqvarna Vapenfabriks AB och Electrolux. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Utsnitt.",
+      "en": "The plates on a Husqvarna Zig-Zag from 1952. They read “SM 14-220”, Husqvarna Vapenfabriks AB and Electrolux. Photo: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Cropped.",
+      "de": "Die Schilder an einer Husqvarna Zig-Zag von 1952. Darauf stehen „SM 14-220“, Husqvarna Vapenfabriks AB und Electrolux. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Ausschnitt."
+     },
+     "kilder": [
+      "tekniska-husqvarna-zigzag-1952"
+     ]
+    }
+   },
+   {
+    "tekst": {
+     "no": "Har den gir, er den trolig en Husqvarna 20. Kan du velge ferdige mønstre, er den trolig en Husqvarna Automatic 21.",
+     "da": "Har den gear, er den sandsynligvis en Husqvarna 20. Kan du vælge færdige mønstre, er den sandsynligvis en Husqvarna Automatic 21.",
+     "sv": "Har den växel är den troligen en Husqvarna 20. Kan du välja färdiga mönster är den troligen en Husqvarna Automatic 21.",
+     "en": "If it has a gearshift, it is probably a Husqvarna 20. If you can select ready-made patterns, it is probably an Husqvarna Automatic 21.",
+     "de": "Hat sie ein Getriebe, ist sie wahrscheinlich eine Husqvarna 20. Lassen sich fertige Muster wählen, ist sie wahrscheinlich eine Husqvarna Automatic 21."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "husqvarna-modell-n17"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Hvilken nål den skal ha, er ikke bekreftet. Se i bruksanvisningen før du kjøper nåler. Har symaskinen gammel motor og ledning, bør en fagperson se på dem før den kobles til strøm.",
+     "da": "Hvilken nål den skal have, er ikke bekræftet. Se i brugsanvisningen, før du køber nåle. Har symaskinen gammel motor og ledning, bør en fagperson se på dem, før den tilsluttes strøm.",
+     "sv": "Vilken nål den ska ha är inte bekräftat. Titta i bruksanvisningen innan du köper nålar. Har symaskinen gammal motor och sladd bör en fackperson titta på dem innan den kopplas till elnätet.",
+     "en": "Which needle it takes is not confirmed. Check the manual before you buy needles. If the sewing machine has an old motor and cord, a professional should look at them before it is plugged in.",
+     "de": "Welche Nadel sie braucht, ist nicht bestätigt. Sieh in der Anleitung nach, bevor du Nadeln kaufst. Hat die Nähmaschine einen alten Motor und ein altes Kabel, sollte eine Fachkraft beides prüfen, bevor sie ans Stromnetz kommt."
+    },
+    "kilder": []
+   },
+   {
+    "tekst": {
+     "no": "Hvem bygde den grønne symaskinen fra 1947? Det er ikke avklart. En dansk samler skriver at Husqvarna Zig-Zag ble bygd hos Bernina i Sveits, og en annen samler har hørt at den er lik [[maskin-bernina-125|Bernina 125]]. Tekniska museet i Stockholm oppgir at symaskinen deres fra 1952 ble laget i Huskvarna.",
+     "da": "Hvem byggede den grønne symaskine fra 1947? Det er ikke afklaret. En dansk samler skriver, at Husqvarna Zig-Zag blev bygget hos Bernina i Schweiz, og en anden samler har hørt, at den er magen til [[maskin-bernina-125|Bernina 125]]. Tekniska museet i Stockholm oplyser, at deres symaskine fra 1952 blev lavet i Huskvarna.",
+     "sv": "Vem byggde den gröna symaskinen från 1947? Det är inte klarlagt. En dansk samlare skriver att Husqvarna Zig-Zag byggdes hos Bernina i Schweiz, och en annan samlare har hört att den är likadan som [[maskin-bernina-125|Bernina 125]]. Tekniska museet i Stockholm uppger att deras symaskin från 1952 tillverkades i Huskvarna.",
+     "en": "Who built the green sewing machine from 1947? That is unresolved. A Danish collector writes that the Husqvarna Zig-Zag was built by Bernina in Switzerland, and another collector has heard that it is identical to the [[maskin-bernina-125|Bernina 125]]. Tekniska museet in Stockholm states that its sewing machine from 1952 was made in Huskvarna.",
+     "de": "Wer baute die grüne Nähmaschine von 1947? Das ist nicht geklärt. Ein dänischer Sammler schreibt, die Husqvarna Zig-Zag sei bei Bernina in der Schweiz gebaut worden, und an anderer Stelle heißt es vom Hörensagen, sie gleiche der [[maskin-bernina-125|Bernina 125]]. Das Tekniska museet in Stockholm gibt an, dass seine Nähmaschine von 1952 in Huskvarna gebaut wurde."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "tekniska-husqvarna-zigzag-1952",
+     "eyemaozi-husqvarna-sm14"
+    ],
+    "mellomtittel": {
+     "no": "Kort oppsummert",
+     "da": "Kort opsummeret",
+     "sv": "Kort sammanfattat",
+     "en": "In short",
+     "de": "Kurz zusammengefasst"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Samlerforeningen ISMACS kaller den Husqvarnas første symaskin med friarm. Et tysk leksikon gir den plassen til [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] fra 1953. I 1955 fulgte [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som også kunne sy mønstre.",
+     "da": "Samlerforeningen ISMACS kalder den Husqvarnas første symaskine med friarm. Et tysk leksikon giver den plads til [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] fra 1953. I 1955 fulgte [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som også kunne sy mønstre.",
+     "sv": "Samlarföreningen ISMACS kallar den Husqvarnas första symaskin med friarm. Ett tyskt lexikon ger den platsen till [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] från 1953. 1955 följde [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som också kunde sy mönster.",
+     "en": "The collectors' society ISMACS calls it Husqvarna's first free-arm sewing machine. A German encyclopedia gives that place to the [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] from 1953. In 1955 came the [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], which could also sew patterns.",
+     "de": "Der Sammlerverein ISMACS nennt sie die erste Nähmaschine von Husqvarna mit Freiarm. Ein deutsches Lexikon gibt diesen Platz der [[maskin-husqvarna-20|Husqvarna 20 Zig-Zag]] von 1953. 1955 folgte die [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], die auch Muster nähen konnte."
+    },
+    "kilder": [
+     "hobbyschneiderin-husqvarna",
+     "heltborg-husqvarna",
+     "ismacs-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Kanskje ligger svaret hos noen som har en Husqvarna Zig-Zag hjemme, på et skilt eller et stempel inne i symaskinen.",
+     "da": "Måske ligger svaret hos nogen, der har en Husqvarna Zig-Zag derhjemme, på et skilt eller et stempel inde i symaskinen.",
+     "sv": "Kanske finns svaret hos någon som har en Husqvarna Zig-Zag hemma, på en skylt eller en stämpel inne i symaskinen.",
+     "en": "Perhaps the answer lies with someone who has a Husqvarna Zig-Zag at home, on a plate or a stamp inside the sewing machine.",
+     "de": "Vielleicht liegt die Antwort bei jemandem, der eine Husqvarna Zig-Zag zu Hause hat, auf einem Schild oder einem Stempel im Inneren der Nähmaschine."
+    },
+    "kilder": []
+   }
+  ],
+  "veier": [
+   {
+    "slag": "samtidig",
+    "til": "zigzag",
+    "tekst": {
+     "no": "Hva forandret zigzagsømmen for den som sydde?",
+     "da": "Hvad ændrede zigzagsømmen for den, der syede?",
+     "sv": "Vad förändrade sicksacksömmen för den som sydde?",
+     "en": "What did the zigzag stitch change for the person sewing?",
+     "de": "Was änderte der Zickzackstich für die Nähenden?"
+    }
+   },
+   {
+    "slag": "etter",
+    "til": "ligner",
+    "tekst": {
+     "no": "Hvorfor ligner noen symaskiner så mye på hverandre?",
+     "da": "Hvorfor ligner nogle symaskiner hinanden så meget?",
+     "sv": "Varför liknar vissa symaskiner varandra så mycket?",
+     "en": "Why do some sewing machines look so much alike?",
+     "de": "Warum sehen sich manche Nähmaschinen so ähnlich?"
+    }
+   }
+  ]
+ }
 }

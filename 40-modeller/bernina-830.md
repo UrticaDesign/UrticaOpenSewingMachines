@@ -77,7 +77,7 @@ Hvorfor solgte Bernina Record 830 så godt?
 
 Med et lett tråkk på pedalen flytter du nålen opp eller ned. Slikt var ikke vanlig på en symaskin for hjemmet da Bernina Record 830 var ny, og det er noe eiere fortsatt trekker fram. (5585)
 
-Fabrikken i Steckborn i Sveits hadde tegnet symaskinen på nytt og gitt den elektronisk pedal. Den ble den mest solgte i elleve år. Bernina oppgir selv årene 1971 til 1982. (538, 5514, 5523)
+Fabrikken i Steckborn i Sveits hadde tegnet symaskinen på nytt og gitt den elektronisk pedal. Den ble den mest solgte i elleve år. Bernina oppgir selv årene 1971 til 1982. (538, 5523)
 
 ### Nytt skall, gammel kjenning
 

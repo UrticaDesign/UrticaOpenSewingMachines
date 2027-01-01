@@ -664,6 +664,23 @@ class Kommandoer(unittest.TestCase):
         usm.uten_valgfrie_i(f, lambda x: "a" not in x["kilder"])
         self.assertEqual(f["avsnitt"], [{"kilder": ["b"]}])
 
+    def test_roede_kilder_brukes_ikke_i_tekstene(self):
+        gammel = usm.roede
+        usm.roede = lambda: {"r"}
+        try:
+            d = {"kilder": [{"id": "r", "status": "approved"}, {"id": "b", "status": "approved"}],
+                 "maskiner": [{"artikkel": {"avsnitt": [{"kilder": ["r", "b"]}, {"kilder": ["b"]}]}}]}
+            usm.merk_avslaatte(d)
+            usm.uten_valgfrie_i(d["maskiner"][0]["artikkel"], lambda x: "r" not in x["kilder"])
+            self.assertEqual(d["maskiner"][0]["artikkel"]["avsnitt"], [{"kilder": ["b"]}])
+            self.assertEqual(len(d["kilder"]), 2)
+        finally:
+            usm.roede = gammel
+        d = usm.bare_godkjent(usm.last())
+        rode = usm.roede()
+        self.assertTrue(rode & {k["id"] for k in d["kilder"]}, "røde kilder skal stå i kildelisten")
+        self.assertFalse([m["id"] for m in d["maskiner"] for b in m["belegg"].values() if set(b["kilder"]) & rode])
+
     def test_oppsummering_og_trafikklys(self):
         alle = lambda s: dict.fromkeys(usm.SPRAAK, s)
         ok = {"resymeer": {"a": {"tekst": alle("ord " * 170), "ord_kilde": 900, "hele": False}}, "vurderinger": {"a": {"lys": "gul", "kommentar": alle("Uenige."), "dato": ""}}}

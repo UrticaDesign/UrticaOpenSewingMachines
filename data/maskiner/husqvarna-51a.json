@@ -1,309 +1,310 @@
 {
-  "id": "husqvarna-51a",
-  "merke": "Husqvarna",
-  "modell": "51 A Automatic",
-  "klasse": "51",
-  "undermerker": [
-    "51",
-    "51 A"
-  ],
-  "aar_fra": 1960,
-  "aar_til": 1962,
-  "datering_type": "produksjonsaar",
-  "dato_presisjon": "intervall",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Huskvarna",
-      "region": "",
-      "land": "Sverige",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [
-    "husqvarna-automatic-21"
-  ],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag",
-    "kam_monster"
-  ],
-  "drivverk": [
-    "integrert_motor"
-  ],
-  "betjening": [
-    "fotpedal"
-  ],
-  "arm": "flat",
-  "spoleplassering": "spolehus",
-  "gripertype": "",
-  "spolesystem": "",
-  "naalesystem": "15x1",
-  "naal_flat_side": "ukjent",
-  "materiale": [],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "1960–1962. Husqvarna klasse 51 samlet kom i 1957.",
-        "da": "1960–1962. Husqvarna klasse 51 samlet kom i 1957.",
-        "sv": "1960–1962. Husqvarna klass 51 som helhet kom 1957.",
-        "en": "1960–1962. Husqvarna class 51 as a whole began in 1957.",
-        "de": "1960–1962. Die Husqvarna Klasse 51 insgesamt kam 1957."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna"
-      ]
-    },
-    "sted": {
-      "tekst": {
-        "no": "Huskvarna, Sverige",
-        "da": "Huskvarna, Sverige",
-        "sv": "Huskvarna, Sverige",
-        "en": "Huskvarna, Sweden",
-        "de": "Huskvarna, Schweden"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "fiddlebase-husqvarna"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm, zigzagsøm og mønstersøm",
-        "da": "Ligesøm, zigzagsøm og mønstersøm",
-        "sv": "Raksöm, sicksacksöm och mönstersöm",
-        "en": "Straight, zigzag and pattern stitches",
-        "de": "Geradstich, Zickzack und Musterstiche"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-51a-manual-de"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Innebygd motor",
-        "da": "Indbygget motor",
-        "sv": "Inbyggd motor",
-        "en": "Built-in motor",
-        "de": "Eingebauter Motor"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna"
-      ]
-    },
-    "betjening": {
-      "tekst": {
-        "no": "Fotpedal",
-        "da": "Fodpedal",
-        "sv": "Fotpedal",
-        "en": "Foot control",
-        "de": "Fußanlasser"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-51a-manual-de"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Flat plate",
-        "da": "Flad plade",
-        "sv": "Plan bädd",
-        "en": "Flat bed",
-        "de": "Flachbett"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Spole i løst spolehus",
-        "da": "Spole i løs spolekapsel",
-        "sv": "Spole i lös spolkapsel",
-        "en": "Bobbin in a removable case",
-        "de": "Spule in loser Spulenkapsel"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-51a-manual-de"
-      ]
-    },
-    "naal": {
-      "tekst": {
-        "no": "15x1 (130/705 H)",
-        "da": "15x1 (130/705 H)",
-        "sv": "15x1 (130/705 H)",
-        "en": "15x1 (130/705 H)",
-        "de": "15x1 (130/705 H)"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-51a-manual-de"
-      ]
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Den flate siden er omtalt, men retningen er ikke bekreftet",
-        "da": "Den flade side er omtalt, men retningen er ikke bekræftet",
-        "sv": "Den platta sidan nämns, men riktningen är inte bekräftad",
-        "en": "The flat side is mentioned, but the direction is not confirmed",
-        "de": "Die flache Seite wird erwähnt, die Richtung ist aber nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Sammenlign voltallet på symaskinens merkeplate med strømnettet",
-        "da": "Sammenlign spændingen på symaskinens mærkeplade med elnettet",
-        "sv": "Jämför spänningen på symaskinens märkplåt med elnätet",
-        "en": "Compare the voltage on the sewing machine's plate with the mains",
-        "de": "Vergleiche die Spannung auf dem Typenschild mit dem Stromnetz"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    }
-  },
-  "kjennetegn": {
-    "no": "Automatic med flat plate og løse mønsterhjul.",
-    "da": "Automatic med flad plade og løse mønsterhjul.",
-    "sv": "Automatic med plan bädd och lösa mönsterhjul.",
-    "en": "Automatic with a flat bed and loose pattern wheels.",
-    "de": "Automatic mit Flachbett und losen Musterrädern."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "Husqvarna 51 A ble laget fra 1960 til 1962. Den er i slekt med 21 A, men har flat plate i stedet for friarm.",
-          "da": "Husqvarna 51 A blev lavet fra 1960 til 1962. Den er i slægt med 21 A, men har flad plade i stedet for friarm.",
-          "sv": "Husqvarna 51 A tillverkades från 1960 till 1962. Den är släkt med 21 A men har plan bädd i stället för friarm.",
-          "en": "The Husqvarna 51 A was made from 1960 to 1962. It is related to the 21 A, but has a flat bed instead of a free arm.",
-          "de": "Die Husqvarna 51 A wurde von 1960 bis 1962 gebaut. Sie ist mit der 21 A verwandt, hat aber ein Flachbett statt eines Freiarms."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "Pyntesømmene lages av mønstersatser som du bytter selv. Pedalen gir myk start, og griperen er laget for ikke å sette seg fast.",
-          "da": "Pyntesømmene laves med mønstersæt, som du selv skifter. Pedalen giver blød start, og griberen er lavet, så den ikke sætter sig fast.",
-          "sv": "Dekorsömmarna görs med mönstersatser som du själv byter. Pedalen ger mjuk start, och griparen är gjord för att inte fastna.",
-          "en": "The decorative stitches come from pattern sets that you change yourself. The pedal gives a soft start, and the hook is designed not to jam.",
-          "de": "Die Ziernähte entstehen mit Mustersätzen, die du selbst wechselst. Das Pedal lässt sie sanft anlaufen, und der Greifer ist so gebaut, dass er nicht blockiert."
-        },
-        "kilder": [
-          "husqvarna-51a-manual-de"
-        ]
-      }
-    ]
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Et møte under fire øyne",
-      "da": "Et møde under fire øjne",
-      "sv": "Ett möte mellan fyra ögon",
-      "en": "A meeting in private",
-      "de": "Unter vier Augen"
-    },
-    "sporsmal": {
-      "no": "Hva skilte Husqvarna 51 A fra Husqvarna 21 A?",
-      "da": "Hvad adskilte Husqvarna 51 A fra Husqvarna 21 A?",
-      "sv": "Vad skilde Husqvarna 51 A från Husqvarna 21 A?",
-      "en": "How did the Husqvarna 51 A differ from the Husqvarna 21 A?",
-      "de": "Was unterschied die Husqvarna 51 A von der Husqvarna 21 A?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "Husqvarna 51 A har de samme løse mønstersatsene som [[maskin-husqvarna-21a|Husqvarna 21 A]], merket A, B og C. Forskjellen ligger i armen: Husqvarna 51 A har flat plate, mens Husqvarna 21 A har friarm. Den ble laget fra 1960 til 1962.",
-          "da": "Husqvarna 51 A har de samme løse mønstersæt som [[maskin-husqvarna-21a|Husqvarna 21 A]], mærket A, B og C. Forskellen ligger i armen: Husqvarna 51 A har flad plade, mens Husqvarna 21 A har friarm. Den blev lavet fra 1960 til 1962.",
-          "sv": "Husqvarna 51 A har samma lösa mönstersatser som [[maskin-husqvarna-21a|Husqvarna 21 A]], märkta A, B och C. Skillnaden ligger i armen: Husqvarna 51 A har plan bädd, medan Husqvarna 21 A har friarm. Den tillverkades från 1960 till 1962.",
-          "en": "The Husqvarna 51 A has the same loose pattern sets as the [[maskin-husqvarna-21a|Husqvarna 21 A]], marked A, B and C. The difference is in the arm: the Husqvarna 51 A has a flat bed, while the Husqvarna 21 A has a free arm. It was made from 1960 to 1962.",
-          "de": "Die Husqvarna 51 A hat dieselben losen Mustersätze wie die [[maskin-husqvarna-21a|Husqvarna 21 A]], bezeichnet mit A, B und C. Der Unterschied liegt im Arm: Die Husqvarna 51 A hat ein Flachbett, die Husqvarna 21 A einen Freiarm. Gebaut wurde sie von 1960 bis 1962."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "husqvarna-51a-manual-de"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "For den som syr laken og gardiner, er en flat flate en fordel, for der ligger det store stoffet støtt. For den som stopper sokker eller syr ermer, er friarmen bedre. Den tyske bruksanvisningen gjør seg likevel flid med stopping og beskriver fire måter: vanlig stopping, kantstopping, hjørnestopping og pyntestopping, som gjør skaden til dekorasjon.",
-          "da": "For den, der syr lagner og gardiner, er en flad flade en fordel, for der ligger det store stof stabilt. For den, der stopper sokker eller syr ærmer, er friarmen bedre. Den tyske brugsanvisning gør sig alligevel umage med stopning og beskriver fire måder: almindelig stopning, kantstopning, hjørnestopning og pyntestopning, der gør skaden til dekoration.",
-          "sv": "För den som syr lakan och gardiner är en plan yta en fördel, för där ligger det stora tyget stadigt. För den som stoppar strumpor eller syr ärmar är friarmen bättre. Den tyska bruksanvisningen gör sig ändå besvär med stoppning och beskriver fyra sätt: vanlig stoppning, kantstoppning, hörnstoppning och prydnadsstoppning, som gör skadan till dekoration.",
-          "en": "For sewing sheets and curtains a flat surface is an advantage, as the large piece of fabric lies steady. For darning socks or sewing sleeves the free arm is better. Even so, the German instructions take trouble over darning and describe four ways: ordinary darning, edge darning, corner darning and decorative darning, which turns the damage into ornament.",
-          "de": "Wer Laken und Gardinen näht, ist mit einer ebenen Fläche im Vorteil, denn darauf liegt der große Stoff ruhig. Zum Sockenstopfen oder für Ärmel ist der Freiarm besser. Dennoch gibt sich die deutsche Anleitung mit dem Stopfen Mühe und beschreibt vier Arten: gewöhnliches Stopfen, Kanten, Ecken und das Zierstopfen, das den Schaden zum Schmuck macht."
-        },
-        "kilder": [
-          "husqvarna-51a-manual-de"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Tonen er vennlig. Heftet kaller det første møtet «unter vier Augen», under fire øyne, og mener at eieren og Husqvarna 51 A snart blir «gut Freund», gode venner. Griperen skal aldri smøres, og nettopp derfor, står det, er symaskinen lett å stelle.",
-          "da": "Tonen er venlig. Hæftet kalder det første møde »unter vier Augen«, under fire øjne, og mener, at ejeren og Husqvarna 51 A snart bliver »gut Freund«, gode venner. Griberen skal aldrig smøres, og netop derfor, står der, er symaskinen let at passe.",
-          "sv": "Tonen är vänlig. Häftet kallar det första mötet ”unter vier Augen”, mellan fyra ögon, och menar att ägaren och Husqvarna 51 A snart blir ”gut Freund”, goda vänner. Griparen ska aldrig smörjas, och just därför, står det, är symaskinen lätt att sköta.",
-          "en": "The tone is friendly. The booklet calls the first meeting “unter vier Augen”, just the two of you, and expects the owner and the Husqvarna 51 A soon to be “gut Freund”, good friends. The hook must never be oiled, and that, it says, is exactly why the sewing machine is easy to look after.",
-          "de": "Der Ton ist freundlich. Das Heft nennt die erste Begegnung ein Treffen „unter vier Augen“ und meint, man werde mit der Husqvarna 51 A bald „gut Freund“. Der Greifer wird nie geölt, und gerade deshalb, heißt es, sei die Nähmaschine leicht zu pflegen."
-        },
-        "kilder": [
-          "husqvarna-51a-manual-de"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Husqvarna 51 A er Husqvarna Automatic med flat plate i stedet for friarm. Den har løse mønstersatser i en luke. Søsteren Husqvarna 51 E er fra de samme årene.",
-          "da": "Husqvarna 51 A er Husqvarna Automatic med flad plade i stedet for friarm. Den har løse mønstersæt bag en låge. Søsteren Husqvarna 51 E er fra de samme år.",
-          "sv": "Husqvarna 51 A är Husqvarna Automatic med plan bädd i stället för friarm. Den har lösa mönstersatser bakom en lucka. Systern Husqvarna 51 E är från samma år.",
-          "en": "The Husqvarna 51 A is the Husqvarna Automatic with a flat bed instead of a free arm. It has loose pattern sets behind a door. Its sister, the Husqvarna 51 E, dates from the same years.",
-          "de": "Die Husqvarna 51 A ist die Husqvarna Automatic mit Flachbett statt Freiarm. Die losen Mustersätze sitzen hinter einer Klappe. Die Schwester Husqvarna 51 E stammt aus denselben Jahren."
-        },
-        "mellomtittel": {
-          "no": "Kort oppsummert",
-          "da": "Kort opsummeret",
-          "sv": "Kort sammanfattat",
-          "en": "In short",
-          "de": "Kurz zusammengefasst"
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "husqvarna-51a-manual-de"
-        ]
-      }
-    ],
-    "veier": [
-      {
-        "slag": "samtidig",
-        "til": "maskin-husqvarna-21a",
-        "tekst": {
-          "no": "Hva kunne søsteren med friarm?",
-          "da": "Hvad kunne søsteren med friarm?",
-          "sv": "Vad kunde systern med friarm?",
-          "en": "What could its free-arm sister do?",
-          "de": "Was konnte die Schwester mit Freiarm?"
-        }
-      }
-    ]
+ "id": "husqvarna-51a",
+ "merke": "Husqvarna",
+ "modell": "51 A Automatic",
+ "klasse": "51",
+ "undermerker": [
+  "51",
+  "51 A"
+ ],
+ "aar_fra": 1960,
+ "aar_til": 1962,
+ "datering_type": "produksjonsaar",
+ "dato_presisjon": "intervall",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Huskvarna",
+   "region": "",
+   "land": "Sverige",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [
+  "husqvarna-automatic-21"
+ ],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag",
+  "kam_monster"
+ ],
+ "drivverk": [
+  "integrert_motor"
+ ],
+ "betjening": [
+  "fotpedal"
+ ],
+ "arm": "flat",
+ "spoleplassering": "spolehus",
+ "gripertype": "",
+ "spolesystem": "",
+ "naalesystem": "15x1",
+ "naal_flat_side": "ukjent",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "1960–1962. Husqvarna klasse 51 samlet kom i 1957.",
+    "da": "1960–1962. Husqvarna klasse 51 samlet kom i 1957.",
+    "sv": "1960–1962. Husqvarna klass 51 som helhet kom 1957.",
+    "en": "1960–1962. Husqvarna class 51 as a whole began in 1957.",
+    "de": "1960–1962. Die Husqvarna Klasse 51 insgesamt kam 1957."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna"
+   ]
+  },
+  "sted": {
+   "tekst": {
+    "no": "Huskvarna, Sverige",
+    "da": "Huskvarna, Sverige",
+    "sv": "Huskvarna, Sverige",
+    "en": "Huskvarna, Sweden",
+    "de": "Huskvarna, Schweden"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "ismacs-husqvarna",
+    "snl-husqvarna"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm, zigzagsøm og mønstersøm",
+    "da": "Ligesøm, zigzagsøm og mønstersøm",
+    "sv": "Raksöm, sicksacksöm och mönstersöm",
+    "en": "Straight, zigzag and pattern stitches",
+    "de": "Geradstich, Zickzack und Musterstiche"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-51a-manual-de"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Innebygd motor",
+    "da": "Indbygget motor",
+    "sv": "Inbyggd motor",
+    "en": "Built-in motor",
+    "de": "Eingebauter Motor"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna"
+   ]
+  },
+  "betjening": {
+   "tekst": {
+    "no": "Fotpedal",
+    "da": "Fodpedal",
+    "sv": "Fotpedal",
+    "en": "Foot control",
+    "de": "Fußanlasser"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-51a-manual-de"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Flat plate",
+    "da": "Flad plade",
+    "sv": "Plan bädd",
+    "en": "Flat bed",
+    "de": "Flachbett"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Spole i løst spolehus",
+    "da": "Spole i løs spolekapsel",
+    "sv": "Spole i lös spolkapsel",
+    "en": "Bobbin in a removable case",
+    "de": "Spule in loser Spulenkapsel"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-51a-manual-de"
+   ]
+  },
+  "naal": {
+   "tekst": {
+    "no": "15x1 (130/705 H)",
+    "da": "15x1 (130/705 H)",
+    "sv": "15x1 (130/705 H)",
+    "en": "15x1 (130/705 H)",
+    "de": "15x1 (130/705 H)"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-51a-manual-de"
+   ]
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Den flate siden er omtalt, men retningen er ikke bekreftet",
+    "da": "Den flade side er omtalt, men retningen er ikke bekræftet",
+    "sv": "Den platta sidan nämns, men riktningen är inte bekräftad",
+    "en": "The flat side is mentioned, but the direction is not confirmed",
+    "de": "Die flache Seite wird erwähnt, die Richtung ist aber nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Sammenlign voltallet på symaskinens merkeplate med strømnettet",
+    "da": "Sammenlign spændingen på symaskinens mærkeplade med elnettet",
+    "sv": "Jämför spänningen på symaskinens märkplåt med elnätet",
+    "en": "Compare the voltage on the sewing machine's plate with the mains",
+    "de": "Vergleiche die Spannung auf dem Typenschild mit dem Stromnetz"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  }
+ },
+ "kjennetegn": {
+  "no": "Automatic med flat plate og løse mønsterhjul.",
+  "da": "Automatic med flad plade og løse mønsterhjul.",
+  "sv": "Automatic med plan bädd och lösa mönsterhjul.",
+  "en": "Automatic with a flat bed and loose pattern wheels.",
+  "de": "Automatic mit Flachbett und losen Musterrädern."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "Husqvarna 51 A ble laget fra 1960 til 1962. Den er i slekt med 21 A, men har flat plate i stedet for friarm.",
+     "da": "Husqvarna 51 A blev lavet fra 1960 til 1962. Den er i slægt med 21 A, men har flad plade i stedet for friarm.",
+     "sv": "Husqvarna 51 A tillverkades från 1960 till 1962. Den är släkt med 21 A men har plan bädd i stället för friarm.",
+     "en": "The Husqvarna 51 A was made from 1960 to 1962. It is related to the 21 A, but has a flat bed instead of a free arm.",
+     "de": "Die Husqvarna 51 A wurde von 1960 bis 1962 gebaut. Sie ist mit der 21 A verwandt, hat aber ein Flachbett statt eines Freiarms."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "Pyntesømmene lages av mønstersatser som du bytter selv. Pedalen gir myk start, og griperen er laget for ikke å sette seg fast.",
+     "da": "Pyntesømmene laves med mønstersæt, som du selv skifter. Pedalen giver blød start, og griberen er lavet, så den ikke sætter sig fast.",
+     "sv": "Dekorsömmarna görs med mönstersatser som du själv byter. Pedalen ger mjuk start, och griparen är gjord för att inte fastna.",
+     "en": "The decorative stitches come from pattern sets that you change yourself. The pedal gives a soft start, and the hook is designed not to jam.",
+     "de": "Die Ziernähte entstehen mit Mustersätzen, die du selbst wechselst. Das Pedal lässt sie sanft anlaufen, und der Greifer ist so gebaut, dass er nicht blockiert."
+    },
+    "kilder": [
+     "husqvarna-51a-manual-de"
+    ]
+   }
+  ]
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Et møte under fire øyne",
+   "da": "Et møde under fire øjne",
+   "sv": "Ett möte mellan fyra ögon",
+   "en": "A meeting in private",
+   "de": "Unter vier Augen"
+  },
+  "sporsmal": {
+   "no": "Hva skilte Husqvarna 51 A fra Husqvarna 21 A?",
+   "da": "Hvad adskilte Husqvarna 51 A fra Husqvarna 21 A?",
+   "sv": "Vad skilde Husqvarna 51 A från Husqvarna 21 A?",
+   "en": "How did the Husqvarna 51 A differ from the Husqvarna 21 A?",
+   "de": "Was unterschied die Husqvarna 51 A von der Husqvarna 21 A?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "Husqvarna 51 A har de samme løse mønstersatsene som [[maskin-husqvarna-21a|Husqvarna 21 A]], merket A, B og C. Forskjellen ligger i armen: Husqvarna 51 A har flat plate, mens Husqvarna 21 A har friarm. Den ble laget fra 1960 til 1962.",
+     "da": "Husqvarna 51 A har de samme løse mønstersæt som [[maskin-husqvarna-21a|Husqvarna 21 A]], mærket A, B og C. Forskellen ligger i armen: Husqvarna 51 A har flad plade, mens Husqvarna 21 A har friarm. Den blev lavet fra 1960 til 1962.",
+     "sv": "Husqvarna 51 A har samma lösa mönstersatser som [[maskin-husqvarna-21a|Husqvarna 21 A]], märkta A, B och C. Skillnaden ligger i armen: Husqvarna 51 A har plan bädd, medan Husqvarna 21 A har friarm. Den tillverkades från 1960 till 1962.",
+     "en": "The Husqvarna 51 A has the same loose pattern sets as the [[maskin-husqvarna-21a|Husqvarna 21 A]], marked A, B and C. The difference is in the arm: the Husqvarna 51 A has a flat bed, while the Husqvarna 21 A has a free arm. It was made from 1960 to 1962.",
+     "de": "Die Husqvarna 51 A hat dieselben losen Mustersätze wie die [[maskin-husqvarna-21a|Husqvarna 21 A]], bezeichnet mit A, B und C. Der Unterschied liegt im Arm: Die Husqvarna 51 A hat ein Flachbett, die Husqvarna 21 A einen Freiarm. Gebaut wurde sie von 1960 bis 1962."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "husqvarna-51a-manual-de"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "For den som syr laken og gardiner, er en flat flate en fordel, for der ligger det store stoffet støtt. For den som stopper sokker eller syr ermer, er friarmen bedre. Den tyske bruksanvisningen gjør seg likevel flid med stopping og beskriver fire måter: vanlig stopping, kantstopping, hjørnestopping og pyntestopping, som gjør skaden til dekorasjon.",
+     "da": "For den, der syr lagner og gardiner, er en flad flade en fordel, for der ligger det store stof stabilt. For den, der stopper sokker eller syr ærmer, er friarmen bedre. Den tyske brugsanvisning gør sig alligevel umage med stopning og beskriver fire måder: almindelig stopning, kantstopning, hjørnestopning og pyntestopning, der gør skaden til dekoration.",
+     "sv": "För den som syr lakan och gardiner är en plan yta en fördel, för där ligger det stora tyget stadigt. För den som stoppar strumpor eller syr ärmar är friarmen bättre. Den tyska bruksanvisningen gör sig ändå besvär med stoppning och beskriver fyra sätt: vanlig stoppning, kantstoppning, hörnstoppning och prydnadsstoppning, som gör skadan till dekoration.",
+     "en": "For sewing sheets and curtains a flat surface is an advantage, as the large piece of fabric lies steady. For darning socks or sewing sleeves the free arm is better. Even so, the German instructions take trouble over darning and describe four ways: ordinary darning, edge darning, corner darning and decorative darning, which turns the damage into ornament.",
+     "de": "Wer Laken und Gardinen näht, ist mit einer ebenen Fläche im Vorteil, denn darauf liegt der große Stoff ruhig. Zum Sockenstopfen oder für Ärmel ist der Freiarm besser. Dennoch gibt sich die deutsche Anleitung mit dem Stopfen Mühe und beschreibt vier Arten: gewöhnliches Stopfen, Kanten, Ecken und das Zierstopfen, das den Schaden zum Schmuck macht."
+    },
+    "kilder": [
+     "husqvarna-51a-manual-de"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Tonen er vennlig. Heftet kaller det første møtet «unter vier Augen», under fire øyne, og mener at eieren og Husqvarna 51 A snart blir «gut Freund», gode venner. Griperen skal aldri smøres, og nettopp derfor, står det, er symaskinen lett å stelle.",
+     "da": "Tonen er venlig. Hæftet kalder det første møde »unter vier Augen«, under fire øjne, og mener, at ejeren og Husqvarna 51 A snart bliver »gut Freund«, gode venner. Griberen skal aldrig smøres, og netop derfor, står der, er symaskinen let at passe.",
+     "sv": "Tonen är vänlig. Häftet kallar det första mötet ”unter vier Augen”, mellan fyra ögon, och menar att ägaren och Husqvarna 51 A snart blir ”gut Freund”, goda vänner. Griparen ska aldrig smörjas, och just därför, står det, är symaskinen lätt att sköta.",
+     "en": "The tone is friendly. The booklet calls the first meeting “unter vier Augen”, just the two of you, and expects the owner and the Husqvarna 51 A soon to be “gut Freund”, good friends. The hook must never be oiled, and that, it says, is exactly why the sewing machine is easy to look after.",
+     "de": "Der Ton ist freundlich. Das Heft nennt die erste Begegnung ein Treffen „unter vier Augen“ und meint, man werde mit der Husqvarna 51 A bald „gut Freund“. Der Greifer wird nie geölt, und gerade deshalb, heißt es, sei die Nähmaschine leicht zu pflegen."
+    },
+    "kilder": [
+     "husqvarna-51a-manual-de"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Husqvarna 51 A er Husqvarna Automatic med flat plate i stedet for friarm. Den har løse mønstersatser i en luke. Søsteren Husqvarna 51 E er fra de samme årene.",
+     "da": "Husqvarna 51 A er Husqvarna Automatic med flad plade i stedet for friarm. Den har løse mønstersæt bag en låge. Søsteren Husqvarna 51 E er fra de samme år.",
+     "sv": "Husqvarna 51 A är Husqvarna Automatic med plan bädd i stället för friarm. Den har lösa mönstersatser bakom en lucka. Systern Husqvarna 51 E är från samma år.",
+     "en": "The Husqvarna 51 A is the Husqvarna Automatic with a flat bed instead of a free arm. It has loose pattern sets behind a door. Its sister, the Husqvarna 51 E, dates from the same years.",
+     "de": "Die Husqvarna 51 A ist die Husqvarna Automatic mit Flachbett statt Freiarm. Die losen Mustersätze sitzen hinter einer Klappe. Die Schwester Husqvarna 51 E stammt aus denselben Jahren."
+    },
+    "mellomtittel": {
+     "no": "Kort oppsummert",
+     "da": "Kort opsummeret",
+     "sv": "Kort sammanfattat",
+     "en": "In short",
+     "de": "Kurz zusammengefasst"
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "husqvarna-51a-manual-de"
+    ]
+   }
+  ],
+  "veier": [
+   {
+    "slag": "samtidig",
+    "til": "maskin-husqvarna-21a",
+    "tekst": {
+     "no": "Hva kunne søsteren med friarm?",
+     "da": "Hvad kunne søsteren med friarm?",
+     "sv": "Vad kunde systern med friarm?",
+     "en": "What could its free-arm sister do?",
+     "de": "Was konnte die Schwester mit Freiarm?"
+    }
+   }
+  ]
+ }
 }

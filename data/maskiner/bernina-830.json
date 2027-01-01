@@ -1,453 +1,452 @@
 {
-  "id": "bernina-830",
-  "merke": "Bernina",
-  "modell": "Record 830",
-  "klasse": "830",
-  "undermerker": [],
-  "aar_fra": 1971,
-  "aar_til": null,
-  "datering_type": "introduksjon",
-  "dato_presisjon": "aar",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Steckborn",
-      "region": "",
-      "land": "Sveits",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [
-    "bernina-record-730"
-  ],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag",
-    "kam_monster"
-  ],
-  "drivverk": [
-    "integrert_motor"
-  ],
-  "betjening": [
-    "fotpedal"
-  ],
-  "arm": "friarm",
-  "spoleplassering": "ukjent",
-  "gripertype": "CB",
-  "spolesystem": "",
-  "naalesystem": "",
-  "naal_flat_side": "ukjent",
-  "materiale": [],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "Fra 1971, bestselger i elleve år",
-        "da": "Fra 1971, bestseller i elleve år",
-        "sv": "Från 1971, storsäljare i elva år",
-        "en": "From 1971, best seller for eleven years",
-        "de": "Ab 1971, elf Jahre lang Verkaufsschlager"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-historie",
-        "nmv-bernina"
-      ]
-    },
-    "sted": {
-      "tekst": {
-        "no": "Steckborn, Sveits",
-        "da": "Steckborn, Schweiz",
-        "sv": "Steckborn, Schweiz",
-        "en": "Steckborn, Switzerland",
-        "de": "Steckborn, Schweiz"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-historie",
-        "nmv-bernina"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm, zigzagsøm og pyntesting",
-        "da": "Ligesøm, zigzagsøm og pyntesting",
-        "sv": "Raksöm, sicksacksöm och dekorstygn",
-        "en": "Straight stitch, zigzag and decorative stitches",
-        "de": "Geradstich, Zickzack und Zierstiche"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Innebygd motor",
-        "da": "Indbygget motor",
-        "sv": "Inbyggd motor",
-        "en": "Built-in motor",
-        "de": "Eingebauter Motor"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "betjening": {
-      "tekst": {
-        "no": "Elektronisk fotpedal. Knespaken løfter trykkfoten.",
-        "da": "Elektronisk fodpedal. Knæarmen løfter trykfoden.",
-        "sv": "Elektronisk fotpedal. Knäspaken lyfter pressarfoten.",
-        "en": "Electronic foot control. The knee lever lifts the presser foot.",
-        "de": "Elektronischer Fußanlasser. Der Kniehebel hebt den Nähfuß."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-historie",
-        "nmv-bernina"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Friarm",
-        "da": "Friarm",
-        "sv": "Friarm",
-        "en": "Free arm",
-        "de": "Freiarm"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "griper": {
-      "tekst": {
-        "no": "Oscillerende CB-griper",
-        "da": "Oscillerende CB-griber",
-        "sv": "Oscillerande CB-gripare",
-        "en": "Oscillating CB hook",
-        "de": "Schwingender CB-Greifer"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
-        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
-        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
-        "en": "Which way the needle faces is not confirmed",
-        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
-        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
-        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
-        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
-        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naal": {
-      "tekst": {
-        "no": "Nålesystemet er ikke bekreftet",
-        "da": "Nålesystemet er ikke bekræftet",
-        "sv": "Nålsystemet är inte bekräftat",
-        "en": "The needle system is not confirmed",
-        "de": "Das Nadelsystem ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "spole": {
-      "tekst": {
-        "no": "Spolen er ikke bekreftet",
-        "da": "Spolen er ikke bekræftet",
-        "sv": "Spolen är inte bekräftad",
-        "en": "The bobbin is not confirmed",
-        "de": "Die Spule ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    }
-  },
-  "kjennetegn": {
-    "no": "Friarmsmaskin med mange sting, på markedet fra 1971.",
-    "da": "Friarmsmaskine med mange sting, på markedet fra 1971.",
-    "sv": "Friarmsmaskin med många stygn, på marknaden från 1971.",
-    "en": "Free-arm machine with many stitches, on the market from 1971.",
-    "de": "Freiarmmaschine mit vielen Stichen, ab 1971 auf dem Markt."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "830 kom i 1971 med ny form. Den var firmaets mest solgte symaskin i elleve år.",
-          "da": "830 kom i 1971 med ny form. Den var firmaets mest solgte symaskine i elleve år.",
-          "sv": "830 kom 1971 med ny form. Den var företagets mest sålda symaskin i elva år.",
-          "en": "The 830 arrived in 1971 with a new shape. It was the company's best seller for eleven years.",
-          "de": "Die 830 kam 1971 in neuer Form. Elf Jahre lang war sie das meistverkaufte Modell der Firma."
-        },
-        "kilder": [
-          "bernina-historie",
-          "nmv-bernina"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "Knespaken løfter trykkfoten, så du har begge hendene fri til stoffet. Med tilbehør veier den omtrent 15 kg.",
-          "da": "Knæarmen løfter trykfoden, så du har begge hænder fri til stoffet. Med tilbehør vejer den omkring 15 kg.",
-          "sv": "Knäspaken lyfter pressarfoten så att du har båda händerna fria för tyget. Med tillbehör väger den omkring 15 kg.",
-          "en": "The knee lever lifts the presser foot, leaving both hands free for the fabric. With accessories it weighs about 15 kg.",
-          "de": "Der Kniehebel hebt den Nähfuß, so bleiben beide Hände für den Stoff frei. Mit Zubehör wiegt sie etwa 15 kg."
-        },
-        "kilder": [
-          "nmv-bernina"
-        ]
-      }
-    ]
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Elleve år på topp",
-      "da": "Elleve år på toppen",
-      "sv": "Elva år i topp",
-      "en": "Eleven years at the top",
-      "de": "Elf Jahre an der Spitze"
-    },
-    "sporsmal": {
-      "no": "Hvorfor solgte Bernina Record 830 så godt?",
-      "da": "Hvorfor solgte Bernina Record 830 så godt?",
-      "sv": "Varför sålde Bernina Record 830 så bra?",
-      "en": "Why did the Bernina Record 830 sell so well?",
-      "de": "Warum verkaufte sich die Bernina Record 830 so gut?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "Med et lett tråkk på pedalen flytter du nålen opp eller ned. Slikt var ikke vanlig på en symaskin for hjemmet da Bernina Record 830 var ny, og det er noe eiere fortsatt trekker fram.",
-          "da": "Med et let tryk på pedalen flytter du nålen op eller ned. Det var ikke almindeligt på en symaskine til hjemmet, da Bernina Record 830 var ny, og det er noget, ejere stadig fremhæver.",
-          "sv": "Med ett lätt tramp på pedalen flyttar du nålen upp eller ner. Sådant var inte vanligt på en symaskin för hemmet när Bernina Record 830 var ny, och det är något ägare fortfarande lyfter fram.",
-          "en": "With a light tap on the pedal you move the needle up or down. That was not common on a sewing machine for the home when the Bernina Record 830 was new, and owners still single it out.",
-          "de": "Mit einem leichten Tritt auf das Pedal bewegst du die Nadel nach oben oder unten. An einer Nähmaschine für den Haushalt war das nicht üblich, als die Bernina Record 830 neu war, und noch heute wird es gern hervorgehoben."
-        },
-        "kilder": [
-          "ashley-bernina-830"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Fabrikken i Steckborn i Sveits hadde tegnet symaskinen på nytt og gitt den elektronisk pedal. Den ble den mest solgte i elleve år. Bernina oppgir selv årene 1971 til 1982.",
-          "da": "Fabrikken i Steckborn i Schweiz havde tegnet symaskinen om og givet den elektronisk pedal. Den blev den mest solgte i elleve år. Bernina oplyser selv årene 1971 til 1982.",
-          "sv": "Fabriken i Steckborn i Schweiz hade ritat om symaskinen och gett den elektronisk pedal. Den blev den mest sålda i elva år. Bernina uppger själv åren 1971 till 1982.",
-          "en": "The factory in Steckborn in Switzerland had redesigned the sewing machine and given it an electronic pedal. It was the best seller for eleven years. Bernina itself gives the years 1971 to 1982.",
-          "de": "Die Fabrik in Steckborn in der Schweiz hatte die Nähmaschine neu gestaltet und ihr ein elektronisches Pedal gegeben. Elf Jahre lang war sie die meistverkaufte. Bernina selbst nennt die Jahre 1971 bis 1982."
-        },
-        "kilder": [
-          "bernina-historie",
-          "fundinguniverse-bernina",
-          "bernina-manualliste"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Under skallet er mye kjent fra [[maskin-bernina-record-730|Bernina Record 730]]: friarm, pyntesting og en spak ved kneet. Foten styrer farten, og kneet løfter trykkfoten, så du kan ha begge hendene på stoffet.",
-          "da": "Under skallen er meget kendt fra [[maskin-bernina-record-730|Bernina Record 730]]: friarm, pyntesting og et håndtag ved knæet. Foden styrer farten, og knæet løfter trykfoden, så du kan have begge hænder på stoffet.",
-          "sv": "Under skalet är mycket bekant från [[maskin-bernina-record-730|Bernina Record 730]]: friarm, dekorstygn och en spak vid knät. Foten styr farten, och knät lyfter pressarfoten, så att du kan ha båda händerna på tyget.",
-          "en": "Beneath the shell much is familiar from the [[maskin-bernina-record-730|Bernina Record 730]]: free arm, decorative stitches and a lever at the knee. The foot controls the speed, and the knee lifts the presser foot, so you can keep both hands on the fabric.",
-          "de": "Unter der Hülle ist vieles von der [[maskin-bernina-record-730|Bernina Record 730]] bekannt: Freiarm, Zierstiche und ein Hebel am Knie. Der Fuß steuert das Tempo, und das Knie hebt den Nähfuß, sodass du beide Hände am Stoff lassen kannst."
-        },
-        "kilder": [
-          "nmv-bernina",
-          "bernina-historie"
-        ],
-        "mellomtittel": {
-          "no": "Nytt skall, gammel kjenning",
-          "da": "Ny skal, gammel kending",
-          "sv": "Nytt skal, gammal bekant",
-          "en": "New shell, old acquaintance",
-          "de": "Neue Hülle, alte Bekannte"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Den har tjue pyntesting og et knapphull i fem trinn, og den syr omtrent tusen sting i minuttet. Senere utgaver er merket Electronic og har litt kraftigere motor.",
-          "da": "Den har tyve pyntesting og et knaphul i fem trin, og den syr omkring tusind sting i minuttet. Senere udgaver er mærket Electronic og har lidt kraftigere motor.",
-          "sv": "Den har tjugo dekorstygn och ett knapphål i fem steg, och den syr ungefär tusen stygn i minuten. Senare versioner är märkta Electronic och har lite kraftigare motor.",
-          "en": "It has twenty decorative stitches and a five-step buttonhole, and it sews about a thousand stitches a minute. Later versions are marked Electronic and have a slightly more powerful motor.",
-          "de": "Sie hat zwanzig Zierstiche und ein Knopfloch in fünf Schritten, und sie näht etwa tausend Stiche in der Minute. Spätere Ausführungen tragen die Aufschrift Electronic und haben einen etwas stärkeren Motor."
-        },
-        "kilder": [
-          "ashley-bernina-830"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Etterfølgeren, [[maskin-bernina-930|Bernina Record 930]], ligner så mye at en reparatør bare finner få forskjeller. Den viktigste nyheten der er stretchsømmen.",
-          "da": "Efterfølgeren, [[maskin-bernina-930|Bernina Record 930]], ligner så meget, at en reparatør kun finder få forskelle. Den vigtigste nyhed der er stretchsømmen.",
-          "sv": "Efterföljaren, [[maskin-bernina-930|Bernina Record 930]], är så lik att en reparatör bara hittar få skillnader. Den viktigaste nyheten där är stretchsömmen.",
-          "en": "Its successor, the [[maskin-bernina-930|Bernina Record 930]], is so similar that one repairer finds only a few differences. The most important novelty there is the stretch stitch.",
-          "de": "Die Nachfolgerin, die [[maskin-bernina-930|Bernina Record 930]], ist so ähnlich, dass eine Reparaturwerkstatt nur wenige Unterschiede findet. Die wichtigste Neuheit dort ist der Stretchstich."
-        },
-        "kilder": [
-          "sewingmachineman-bernina"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Den har friarm, innebygd motor og elektronisk pedal. Med tilbehør veier den omtrent 15 kg. Plastdelene kan gulne med årene.",
-          "da": "Den har friarm, indbygget motor og elektronisk pedal. Med tilbehør vejer den omkring 15 kg. Plastdelene kan gulne med årene.",
-          "sv": "Den har friarm, inbyggd motor och elektronisk pedal. Med tillbehör väger den ungefär 15 kg. Plastdelarna kan gulna med åren.",
-          "en": "It has a free arm, a built-in motor and an electronic pedal. With accessories it weighs about 15 kg. The plastic parts can yellow over the years.",
-          "de": "Sie hat einen Freiarm, einen eingebauten Motor und ein elektronisches Pedal. Mit Zubehör wiegt sie etwa 15 kg. Die Kunststoffteile können mit den Jahren vergilben."
-        },
-        "kilder": [
-          "nmv-bernina",
-          "bernina-historie",
-          "ashley-bernina-830"
-        ],
-        "mellomtittel": {
-          "no": "Slik kjenner du den igjen",
-          "da": "Sådan kender du den igen",
-          "sv": "Så känner du igen den",
-          "en": "How to recognise it",
-          "de": "So erkennst du sie"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Bernina har senere solgt en datastyrt Bernina 830. De to manualene gjelder ikke for hverandre.",
-          "da": "Bernina har senere solgt en computerstyret Bernina 830. De to manualer gælder ikke for hinanden.",
-          "sv": "Bernina har senare sålt en datorstyrd Bernina 830. De två manualerna gäller inte för varandra.",
-          "en": "Bernina later sold a computerised Bernina 830. The two manuals do not apply to each other.",
-          "de": "Bernina hat später eine computergesteuerte Bernina 830 verkauft. Die beiden Anleitungen gelten nicht füreinander."
-        },
-        "kilder": []
-      },
-      {
-        "tekst": {
-          "no": "Trekk ut støpselet med én gang. Kondensatoren i en gammel Bernina Record 830 kan svelle, sprekke og til slutt gå i stykker med røyk. La en fagperson bytte delen før symaskinen brukes igjen.",
-          "da": "Træk stikket ud med det samme. Kondensatoren i en gammel Bernina Record 830 kan svulme op, revne og til sidst gå i stykker med røg. Lad en fagperson skifte delen, før symaskinen bruges igen.",
-          "sv": "Dra ur kontakten genast. Kondensatorn i en gammal Bernina Record 830 kan svälla, spricka och till slut gå sönder med rök. Låt en fackperson byta delen innan symaskinen används igen.",
-          "en": "Pull out the plug at once. The capacitor in an old Bernina Record 830 can swell, crack and finally fail with smoke. Have a professional replace the part before the sewing machine is used again.",
-          "de": "Zieh sofort den Stecker. Der Kondensator in einer alten Bernina Record 830 kann anschwellen, reißen und schließlich unter Rauch kaputtgehen. Lass das Teil von einer Fachperson ersetzen, bevor die Nähmaschine wieder benutzt wird."
-        },
-        "kilder": [
-          "tailororfailure-bernina-830"
-        ],
-        "mellomtittel": {
-          "no": "Når det lukter brent eller kommer røyk",
-          "da": "Når det lugter brændt, eller der kommer røg",
-          "sv": "När det luktar bränt eller kommer rök",
-          "en": "When there is a smell of burning or smoke",
-          "de": "Wenn es verbrannt riecht oder raucht"
-        },
-        "valgfri": true,
-        "strom": true
-      },
-      {
-        "tekst": {
-          "no": "En Bernina Record 830 som har stått ubrukt i mange år, kan være helt låst. Ikke tving hjulet eller stingvelgeren rundt. Trolig er gammel olje og smuss blitt til lim, og det må løses opp før delene smøres på nytt. Den beste medisinen er å bruke den: en symaskin som går litt innimellom, låser seg sjeldnere.",
-          "da": "En Bernina Record 830, der har stået ubrugt i mange år, kan være helt låst. Tving ikke hjulet eller stingvælgeren rundt. Sandsynligvis er gammel olie og snavs blevet til lim, og det skal løses op, før delene smøres igen. Den bedste medicin er at bruge den: en symaskine, der går lidt ind imellem, låser sig sjældnere.",
-          "sv": "En Bernina Record 830 som har stått oanvänd i många år kan vara helt låst. Tvinga inte runt hjulet eller stygnväljaren. Troligen har gammal olja och smuts blivit till lim, och det måste lösas upp innan delarna smörjs på nytt. Den bästa medicinen är att använda den: en symaskin som går lite då och då låser sig mer sällan.",
-          "en": "A Bernina Record 830 that has stood unused for many years can be completely locked. Do not force the handwheel or the stitch selector round. Old oil and dirt have probably turned to glue, and it has to be dissolved before the parts are oiled again. The best medicine is to use it: a sewing machine that runs a little now and then seizes less often.",
-          "de": "Eine Bernina Record 830, die viele Jahre unbenutzt gestanden hat, kann völlig blockiert sein. Drehe Handrad und Stichwähler nicht mit Gewalt. Wahrscheinlich sind altes Öl und Schmutz zu Leim geworden, und der muss gelöst werden, bevor die Teile neu geölt werden. Die beste Medizin ist der Gebrauch: Eine Nähmaschine, die ab und zu ein wenig läuft, blockiert seltener."
-        },
-        "kilder": [
-          "sewingmachineman-to-830"
-        ],
-        "mellomtittel": {
-          "no": "Når alt sitter fast",
-          "da": "Når alt sidder fast",
-          "sv": "När allt sitter fast",
-          "en": "When everything is stuck",
-          "de": "Wenn alles festsitzt"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Tannhjulet som driver mønstrene, er av nylon. Nylonet krymper med tiårene, og hjulet kan sprekke. Da må det byttes, og det er arbeid for et verksted.",
-          "da": "Tandhjulet, der driver mønstrene, er af nylon. Nylonet krymper med årtierne, og hjulet kan revne. Så skal det skiftes, og det er arbejde for et værksted.",
-          "sv": "Kugghjulet som driver mönstren är av nylon. Nylonet krymper med årtiondena, och hjulet kan spricka. Då måste det bytas, och det är arbete för en verkstad.",
-          "en": "The gear that drives the patterns is made of nylon. The nylon shrinks over the decades, and the gear can crack. It then has to be replaced, and that is work for a workshop.",
-          "de": "Das Zahnrad, das die Muster antreibt, ist aus Nylon. Das Nylon schrumpft mit den Jahrzehnten, und das Rad kann springen. Dann muss es ersetzt werden, und das ist Arbeit für eine Werkstatt."
-        },
-        "kilder": [
-          "tailororfailure-bernina-830"
-        ],
-        "mellomtittel": {
-          "no": "Når pyntestingene blir feil",
-          "da": "Når pyntestingene bliver forkerte",
-          "sv": "När dekorstygnen blir fel",
-          "en": "When the decorative stitches go wrong",
-          "de": "Wenn die Zierstiche misslingen"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Bernina har manualen på nettsiden sin, men den er ikke lest ennå. Veiledninger for træing og nål kommer når den er det.",
-          "da": "Bernina har manualen på sin hjemmeside, men den er ikke læst endnu. Vejledninger til trådning og nål kommer, når den er det.",
-          "sv": "Bernina har manualen på sin webbplats, men den är inte läst ännu. Instruktioner för trädning och nål kommer när den är det.",
-          "en": "Bernina has the manual on its website, but it has not been read yet. Instructions for threading and the needle will come when it has.",
-          "de": "Bernina hat die Anleitung auf der Website, aber sie ist noch nicht gelesen. Schritte zu Einfädeln und Nadel folgen, sobald das geschehen ist."
-        },
-        "kilder": [
-          "bernina-manual-830"
-        ],
-        "mellomtittel": {
-          "no": "Manualen",
-          "da": "Manualen",
-          "sv": "Manualen",
-          "en": "The manual",
-          "de": "Die Anleitung"
-        }
-      }
-    ],
-    "veier": [
-      {
-        "slag": "for",
-        "til": "maskin-bernina-record-730",
-        "tekst": {
-          "no": "Forgjengeren i Record-rekken.",
-          "da": "Forgængeren i Record-rækken.",
-          "sv": "Föregångaren i Record-serien.",
-          "en": "Its predecessor in the Record line.",
-          "de": "Die Vorgängerin in der Record-Reihe."
-        }
-      },
-      {
-        "slag": "etter",
-        "til": "maskin-bernina-930",
-        "tekst": {
-          "no": "Etterfølgeren med stretchsøm.",
-          "da": "Efterfølgeren med stretchsøm.",
-          "sv": "Efterföljaren med stretchsöm.",
-          "en": "The successor with stretch stitch.",
-          "de": "Die Nachfolgerin mit Stretchstich."
-        }
-      }
-    ],
-    "erstatter_omtale": true
+ "id": "bernina-830",
+ "merke": "Bernina",
+ "modell": "Record 830",
+ "klasse": "830",
+ "undermerker": [],
+ "aar_fra": 1971,
+ "aar_til": null,
+ "datering_type": "introduksjon",
+ "dato_presisjon": "aar",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Steckborn",
+   "region": "",
+   "land": "Sveits",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [
+  "bernina-record-730"
+ ],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag",
+  "kam_monster"
+ ],
+ "drivverk": [
+  "integrert_motor"
+ ],
+ "betjening": [
+  "fotpedal"
+ ],
+ "arm": "friarm",
+ "spoleplassering": "ukjent",
+ "gripertype": "CB",
+ "spolesystem": "",
+ "naalesystem": "",
+ "naal_flat_side": "ukjent",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "Fra 1971, bestselger i elleve år",
+    "da": "Fra 1971, bestseller i elleve år",
+    "sv": "Från 1971, storsäljare i elva år",
+    "en": "From 1971, best seller for eleven years",
+    "de": "Ab 1971, elf Jahre lang Verkaufsschlager"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-historie",
+    "nmv-bernina"
+   ]
+  },
+  "sted": {
+   "tekst": {
+    "no": "Steckborn, Sveits",
+    "da": "Steckborn, Schweiz",
+    "sv": "Steckborn, Schweiz",
+    "en": "Steckborn, Switzerland",
+    "de": "Steckborn, Schweiz"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-historie",
+    "nmv-bernina"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm, zigzagsøm og pyntesting",
+    "da": "Ligesøm, zigzagsøm og pyntesting",
+    "sv": "Raksöm, sicksacksöm och dekorstygn",
+    "en": "Straight stitch, zigzag and decorative stitches",
+    "de": "Geradstich, Zickzack und Zierstiche"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Innebygd motor",
+    "da": "Indbygget motor",
+    "sv": "Inbyggd motor",
+    "en": "Built-in motor",
+    "de": "Eingebauter Motor"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "betjening": {
+   "tekst": {
+    "no": "Elektronisk fotpedal. Knespaken løfter trykkfoten.",
+    "da": "Elektronisk fodpedal. Knæarmen løfter trykfoden.",
+    "sv": "Elektronisk fotpedal. Knäspaken lyfter pressarfoten.",
+    "en": "Electronic foot control. The knee lever lifts the presser foot.",
+    "de": "Elektronischer Fußanlasser. Der Kniehebel hebt den Nähfuß."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-historie",
+    "nmv-bernina"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Friarm",
+    "da": "Friarm",
+    "sv": "Friarm",
+    "en": "Free arm",
+    "de": "Freiarm"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "griper": {
+   "tekst": {
+    "no": "Oscillerende CB-griper",
+    "da": "Oscillerende CB-griber",
+    "sv": "Oscillerande CB-gripare",
+    "en": "Oscillating CB hook",
+    "de": "Schwingender CB-Greifer"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+    "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+    "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+    "en": "Which way the needle faces is not confirmed",
+    "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+    "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+    "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+    "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+    "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naal": {
+   "tekst": {
+    "no": "Nålesystemet er ikke bekreftet",
+    "da": "Nålesystemet er ikke bekræftet",
+    "sv": "Nålsystemet är inte bekräftat",
+    "en": "The needle system is not confirmed",
+    "de": "Das Nadelsystem ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "spole": {
+   "tekst": {
+    "no": "Spolen er ikke bekreftet",
+    "da": "Spolen er ikke bekræftet",
+    "sv": "Spolen är inte bekräftad",
+    "en": "The bobbin is not confirmed",
+    "de": "Die Spule ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  }
+ },
+ "kjennetegn": {
+  "no": "Friarmsmaskin med mange sting, på markedet fra 1971.",
+  "da": "Friarmsmaskine med mange sting, på markedet fra 1971.",
+  "sv": "Friarmsmaskin med många stygn, på marknaden från 1971.",
+  "en": "Free-arm machine with many stitches, on the market from 1971.",
+  "de": "Freiarmmaschine mit vielen Stichen, ab 1971 auf dem Markt."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "830 kom i 1971 med ny form. Den var firmaets mest solgte symaskin i elleve år.",
+     "da": "830 kom i 1971 med ny form. Den var firmaets mest solgte symaskine i elleve år.",
+     "sv": "830 kom 1971 med ny form. Den var företagets mest sålda symaskin i elva år.",
+     "en": "The 830 arrived in 1971 with a new shape. It was the company's best seller for eleven years.",
+     "de": "Die 830 kam 1971 in neuer Form. Elf Jahre lang war sie das meistverkaufte Modell der Firma."
+    },
+    "kilder": [
+     "bernina-historie",
+     "nmv-bernina"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "Knespaken løfter trykkfoten, så du har begge hendene fri til stoffet. Med tilbehør veier den omtrent 15 kg.",
+     "da": "Knæarmen løfter trykfoden, så du har begge hænder fri til stoffet. Med tilbehør vejer den omkring 15 kg.",
+     "sv": "Knäspaken lyfter pressarfoten så att du har båda händerna fria för tyget. Med tillbehör väger den omkring 15 kg.",
+     "en": "The knee lever lifts the presser foot, leaving both hands free for the fabric. With accessories it weighs about 15 kg.",
+     "de": "Der Kniehebel hebt den Nähfuß, so bleiben beide Hände für den Stoff frei. Mit Zubehör wiegt sie etwa 15 kg."
+    },
+    "kilder": [
+     "nmv-bernina"
+    ]
+   }
+  ]
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Elleve år på topp",
+   "da": "Elleve år på toppen",
+   "sv": "Elva år i topp",
+   "en": "Eleven years at the top",
+   "de": "Elf Jahre an der Spitze"
+  },
+  "sporsmal": {
+   "no": "Hvorfor solgte Bernina Record 830 så godt?",
+   "da": "Hvorfor solgte Bernina Record 830 så godt?",
+   "sv": "Varför sålde Bernina Record 830 så bra?",
+   "en": "Why did the Bernina Record 830 sell so well?",
+   "de": "Warum verkaufte sich die Bernina Record 830 so gut?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "Med et lett tråkk på pedalen flytter du nålen opp eller ned. Slikt var ikke vanlig på en symaskin for hjemmet da Bernina Record 830 var ny, og det er noe eiere fortsatt trekker fram.",
+     "da": "Med et let tryk på pedalen flytter du nålen op eller ned. Det var ikke almindeligt på en symaskine til hjemmet, da Bernina Record 830 var ny, og det er noget, ejere stadig fremhæver.",
+     "sv": "Med ett lätt tramp på pedalen flyttar du nålen upp eller ner. Sådant var inte vanligt på en symaskin för hemmet när Bernina Record 830 var ny, och det är något ägare fortfarande lyfter fram.",
+     "en": "With a light tap on the pedal you move the needle up or down. That was not common on a sewing machine for the home when the Bernina Record 830 was new, and owners still single it out.",
+     "de": "Mit einem leichten Tritt auf das Pedal bewegst du die Nadel nach oben oder unten. An einer Nähmaschine für den Haushalt war das nicht üblich, als die Bernina Record 830 neu war, und noch heute wird es gern hervorgehoben."
+    },
+    "kilder": [
+     "ashley-bernina-830"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Fabrikken i Steckborn i Sveits hadde tegnet symaskinen på nytt og gitt den elektronisk pedal. Den ble den mest solgte i elleve år. Bernina oppgir selv årene 1971 til 1982.",
+     "da": "Fabrikken i Steckborn i Schweiz havde tegnet symaskinen om og givet den elektronisk pedal. Den blev den mest solgte i elleve år. Bernina oplyser selv årene 1971 til 1982.",
+     "sv": "Fabriken i Steckborn i Schweiz hade ritat om symaskinen och gett den elektronisk pedal. Den blev den mest sålda i elva år. Bernina uppger själv åren 1971 till 1982.",
+     "en": "The factory in Steckborn in Switzerland had redesigned the sewing machine and given it an electronic pedal. It was the best seller for eleven years. Bernina itself gives the years 1971 to 1982.",
+     "de": "Die Fabrik in Steckborn in der Schweiz hatte die Nähmaschine neu gestaltet und ihr ein elektronisches Pedal gegeben. Elf Jahre lang war sie die meistverkaufte. Bernina selbst nennt die Jahre 1971 bis 1982."
+    },
+    "kilder": [
+     "bernina-historie",
+     "bernina-manualliste"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Under skallet er mye kjent fra [[maskin-bernina-record-730|Bernina Record 730]]: friarm, pyntesting og en spak ved kneet. Foten styrer farten, og kneet løfter trykkfoten, så du kan ha begge hendene på stoffet.",
+     "da": "Under skallen er meget kendt fra [[maskin-bernina-record-730|Bernina Record 730]]: friarm, pyntesting og et håndtag ved knæet. Foden styrer farten, og knæet løfter trykfoden, så du kan have begge hænder på stoffet.",
+     "sv": "Under skalet är mycket bekant från [[maskin-bernina-record-730|Bernina Record 730]]: friarm, dekorstygn och en spak vid knät. Foten styr farten, och knät lyfter pressarfoten, så att du kan ha båda händerna på tyget.",
+     "en": "Beneath the shell much is familiar from the [[maskin-bernina-record-730|Bernina Record 730]]: free arm, decorative stitches and a lever at the knee. The foot controls the speed, and the knee lifts the presser foot, so you can keep both hands on the fabric.",
+     "de": "Unter der Hülle ist vieles von der [[maskin-bernina-record-730|Bernina Record 730]] bekannt: Freiarm, Zierstiche und ein Hebel am Knie. Der Fuß steuert das Tempo, und das Knie hebt den Nähfuß, sodass du beide Hände am Stoff lassen kannst."
+    },
+    "kilder": [
+     "nmv-bernina",
+     "bernina-historie"
+    ],
+    "mellomtittel": {
+     "no": "Nytt skall, gammel kjenning",
+     "da": "Ny skal, gammel kending",
+     "sv": "Nytt skal, gammal bekant",
+     "en": "New shell, old acquaintance",
+     "de": "Neue Hülle, alte Bekannte"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Den har tjue pyntesting og et knapphull i fem trinn, og den syr omtrent tusen sting i minuttet. Senere utgaver er merket Electronic og har litt kraftigere motor.",
+     "da": "Den har tyve pyntesting og et knaphul i fem trin, og den syr omkring tusind sting i minuttet. Senere udgaver er mærket Electronic og har lidt kraftigere motor.",
+     "sv": "Den har tjugo dekorstygn och ett knapphål i fem steg, och den syr ungefär tusen stygn i minuten. Senare versioner är märkta Electronic och har lite kraftigare motor.",
+     "en": "It has twenty decorative stitches and a five-step buttonhole, and it sews about a thousand stitches a minute. Later versions are marked Electronic and have a slightly more powerful motor.",
+     "de": "Sie hat zwanzig Zierstiche und ein Knopfloch in fünf Schritten, und sie näht etwa tausend Stiche in der Minute. Spätere Ausführungen tragen die Aufschrift Electronic und haben einen etwas stärkeren Motor."
+    },
+    "kilder": [
+     "ashley-bernina-830"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Etterfølgeren, [[maskin-bernina-930|Bernina Record 930]], ligner så mye at en reparatør bare finner få forskjeller. Den viktigste nyheten der er stretchsømmen.",
+     "da": "Efterfølgeren, [[maskin-bernina-930|Bernina Record 930]], ligner så meget, at en reparatør kun finder få forskelle. Den vigtigste nyhed der er stretchsømmen.",
+     "sv": "Efterföljaren, [[maskin-bernina-930|Bernina Record 930]], är så lik att en reparatör bara hittar få skillnader. Den viktigaste nyheten där är stretchsömmen.",
+     "en": "Its successor, the [[maskin-bernina-930|Bernina Record 930]], is so similar that one repairer finds only a few differences. The most important novelty there is the stretch stitch.",
+     "de": "Die Nachfolgerin, die [[maskin-bernina-930|Bernina Record 930]], ist so ähnlich, dass eine Reparaturwerkstatt nur wenige Unterschiede findet. Die wichtigste Neuheit dort ist der Stretchstich."
+    },
+    "kilder": [
+     "sewingmachineman-bernina"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Den har friarm, innebygd motor og elektronisk pedal. Med tilbehør veier den omtrent 15 kg. Plastdelene kan gulne med årene.",
+     "da": "Den har friarm, indbygget motor og elektronisk pedal. Med tilbehør vejer den omkring 15 kg. Plastdelene kan gulne med årene.",
+     "sv": "Den har friarm, inbyggd motor och elektronisk pedal. Med tillbehör väger den ungefär 15 kg. Plastdelarna kan gulna med åren.",
+     "en": "It has a free arm, a built-in motor and an electronic pedal. With accessories it weighs about 15 kg. The plastic parts can yellow over the years.",
+     "de": "Sie hat einen Freiarm, einen eingebauten Motor und ein elektronisches Pedal. Mit Zubehör wiegt sie etwa 15 kg. Die Kunststoffteile können mit den Jahren vergilben."
+    },
+    "kilder": [
+     "nmv-bernina",
+     "bernina-historie",
+     "ashley-bernina-830"
+    ],
+    "mellomtittel": {
+     "no": "Slik kjenner du den igjen",
+     "da": "Sådan kender du den igen",
+     "sv": "Så känner du igen den",
+     "en": "How to recognise it",
+     "de": "So erkennst du sie"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Bernina har senere solgt en datastyrt Bernina 830. De to manualene gjelder ikke for hverandre.",
+     "da": "Bernina har senere solgt en computerstyret Bernina 830. De to manualer gælder ikke for hinanden.",
+     "sv": "Bernina har senare sålt en datorstyrd Bernina 830. De två manualerna gäller inte för varandra.",
+     "en": "Bernina later sold a computerised Bernina 830. The two manuals do not apply to each other.",
+     "de": "Bernina hat später eine computergesteuerte Bernina 830 verkauft. Die beiden Anleitungen gelten nicht füreinander."
+    },
+    "kilder": []
+   },
+   {
+    "tekst": {
+     "no": "Trekk ut støpselet med én gang. Kondensatoren i en gammel Bernina Record 830 kan svelle, sprekke og til slutt gå i stykker med røyk. La en fagperson bytte delen før symaskinen brukes igjen.",
+     "da": "Træk stikket ud med det samme. Kondensatoren i en gammel Bernina Record 830 kan svulme op, revne og til sidst gå i stykker med røg. Lad en fagperson skifte delen, før symaskinen bruges igen.",
+     "sv": "Dra ur kontakten genast. Kondensatorn i en gammal Bernina Record 830 kan svälla, spricka och till slut gå sönder med rök. Låt en fackperson byta delen innan symaskinen används igen.",
+     "en": "Pull out the plug at once. The capacitor in an old Bernina Record 830 can swell, crack and finally fail with smoke. Have a professional replace the part before the sewing machine is used again.",
+     "de": "Zieh sofort den Stecker. Der Kondensator in einer alten Bernina Record 830 kann anschwellen, reißen und schließlich unter Rauch kaputtgehen. Lass das Teil von einer Fachperson ersetzen, bevor die Nähmaschine wieder benutzt wird."
+    },
+    "kilder": [
+     "tailororfailure-bernina-830"
+    ],
+    "mellomtittel": {
+     "no": "Når det lukter brent eller kommer røyk",
+     "da": "Når det lugter brændt, eller der kommer røg",
+     "sv": "När det luktar bränt eller kommer rök",
+     "en": "When there is a smell of burning or smoke",
+     "de": "Wenn es verbrannt riecht oder raucht"
+    },
+    "valgfri": true,
+    "strom": true
+   },
+   {
+    "tekst": {
+     "no": "En Bernina Record 830 som har stått ubrukt i mange år, kan være helt låst. Ikke tving hjulet eller stingvelgeren rundt. Trolig er gammel olje og smuss blitt til lim, og det må løses opp før delene smøres på nytt. Den beste medisinen er å bruke den: en symaskin som går litt innimellom, låser seg sjeldnere.",
+     "da": "En Bernina Record 830, der har stået ubrugt i mange år, kan være helt låst. Tving ikke hjulet eller stingvælgeren rundt. Sandsynligvis er gammel olie og snavs blevet til lim, og det skal løses op, før delene smøres igen. Den bedste medicin er at bruge den: en symaskine, der går lidt ind imellem, låser sig sjældnere.",
+     "sv": "En Bernina Record 830 som har stått oanvänd i många år kan vara helt låst. Tvinga inte runt hjulet eller stygnväljaren. Troligen har gammal olja och smuts blivit till lim, och det måste lösas upp innan delarna smörjs på nytt. Den bästa medicinen är att använda den: en symaskin som går lite då och då låser sig mer sällan.",
+     "en": "A Bernina Record 830 that has stood unused for many years can be completely locked. Do not force the handwheel or the stitch selector round. Old oil and dirt have probably turned to glue, and it has to be dissolved before the parts are oiled again. The best medicine is to use it: a sewing machine that runs a little now and then seizes less often.",
+     "de": "Eine Bernina Record 830, die viele Jahre unbenutzt gestanden hat, kann völlig blockiert sein. Drehe Handrad und Stichwähler nicht mit Gewalt. Wahrscheinlich sind altes Öl und Schmutz zu Leim geworden, und der muss gelöst werden, bevor die Teile neu geölt werden. Die beste Medizin ist der Gebrauch: Eine Nähmaschine, die ab und zu ein wenig läuft, blockiert seltener."
+    },
+    "kilder": [
+     "sewingmachineman-to-830"
+    ],
+    "mellomtittel": {
+     "no": "Når alt sitter fast",
+     "da": "Når alt sidder fast",
+     "sv": "När allt sitter fast",
+     "en": "When everything is stuck",
+     "de": "Wenn alles festsitzt"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Tannhjulet som driver mønstrene, er av nylon. Nylonet krymper med tiårene, og hjulet kan sprekke. Da må det byttes, og det er arbeid for et verksted.",
+     "da": "Tandhjulet, der driver mønstrene, er af nylon. Nylonet krymper med årtierne, og hjulet kan revne. Så skal det skiftes, og det er arbejde for et værksted.",
+     "sv": "Kugghjulet som driver mönstren är av nylon. Nylonet krymper med årtiondena, och hjulet kan spricka. Då måste det bytas, och det är arbete för en verkstad.",
+     "en": "The gear that drives the patterns is made of nylon. The nylon shrinks over the decades, and the gear can crack. It then has to be replaced, and that is work for a workshop.",
+     "de": "Das Zahnrad, das die Muster antreibt, ist aus Nylon. Das Nylon schrumpft mit den Jahrzehnten, und das Rad kann springen. Dann muss es ersetzt werden, und das ist Arbeit für eine Werkstatt."
+    },
+    "kilder": [
+     "tailororfailure-bernina-830"
+    ],
+    "mellomtittel": {
+     "no": "Når pyntestingene blir feil",
+     "da": "Når pyntestingene bliver forkerte",
+     "sv": "När dekorstygnen blir fel",
+     "en": "When the decorative stitches go wrong",
+     "de": "Wenn die Zierstiche misslingen"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Bernina har manualen på nettsiden sin, men den er ikke lest ennå. Veiledninger for træing og nål kommer når den er det.",
+     "da": "Bernina har manualen på sin hjemmeside, men den er ikke læst endnu. Vejledninger til trådning og nål kommer, når den er det.",
+     "sv": "Bernina har manualen på sin webbplats, men den är inte läst ännu. Instruktioner för trädning och nål kommer när den är det.",
+     "en": "Bernina has the manual on its website, but it has not been read yet. Instructions for threading and the needle will come when it has.",
+     "de": "Bernina hat die Anleitung auf der Website, aber sie ist noch nicht gelesen. Schritte zu Einfädeln und Nadel folgen, sobald das geschehen ist."
+    },
+    "kilder": [
+     "bernina-manual-830"
+    ],
+    "mellomtittel": {
+     "no": "Manualen",
+     "da": "Manualen",
+     "sv": "Manualen",
+     "en": "The manual",
+     "de": "Die Anleitung"
+    }
+   }
+  ],
+  "veier": [
+   {
+    "slag": "for",
+    "til": "maskin-bernina-record-730",
+    "tekst": {
+     "no": "Forgjengeren i Record-rekken.",
+     "da": "Forgængeren i Record-rækken.",
+     "sv": "Föregångaren i Record-serien.",
+     "en": "Its predecessor in the Record line.",
+     "de": "Die Vorgängerin in der Record-Reihe."
+    }
+   },
+   {
+    "slag": "etter",
+    "til": "maskin-bernina-930",
+    "tekst": {
+     "no": "Etterfølgeren med stretchsøm.",
+     "da": "Efterfølgeren med stretchsøm.",
+     "sv": "Efterföljaren med stretchsöm.",
+     "en": "The successor with stretch stitch.",
+     "de": "Die Nachfolgerin mit Stretchstich."
+    }
+   }
+  ],
+  "erstatter_omtale": true
+ }
 }

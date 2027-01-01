@@ -1,496 +1,491 @@
 {
-  "id": "husqvarna-2000",
-  "merke": "Husqvarna",
-  "modell": "2000 Colormatic",
-  "klasse": "2000",
-  "undermerker": [
-    "Colormatic",
-    "Viking"
-  ],
-  "aar_fra": 1961,
-  "aar_til": 1966,
-  "datering_type": "produksjonsaar",
-  "dato_presisjon": "intervall",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "produksjonsland",
-      "by": "",
-      "region": "",
-      "land": "Sverige",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "land"
-    }
-  ],
-  "samme_plattform_som": [],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag",
-    "kam_monster"
-  ],
-  "drivverk": [],
-  "betjening": [
-    "fotpedal"
-  ],
-  "arm": "friarm",
-  "spoleplassering": "spolehus",
-  "gripertype": "",
-  "spolesystem": "",
-  "naalesystem": "15x1",
-  "naal_flat_side": "bak",
-  "materiale": [],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "1961–1966",
-        "da": "1961–1966",
-        "sv": "1961–1966",
-        "en": "1961–1966",
-        "de": "1961–1966"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna",
-        "singer-husqvarna-historie"
-      ],
-      "kildemerknad": {
-        "no": "Produsentens egen historie oppgir 1960 som første år. Den danske modellisten oppgir 1961.",
-        "da": "Producentens egen historie angiver 1960 som første år. Den danske modelliste angiver 1961.",
-        "sv": "Tillverkarens egen historik uppger 1960 som första år. Den danska modellistan uppger 1961.",
-        "en": "The maker's own history gives 1960 as the first year. The Danish model list gives 1961.",
-        "de": "Die Firmengeschichte des Herstellers nennt 1960 als erstes Jahr. Die dänische Modellliste nennt 1961."
-      }
-    },
-    "sted": {
-      "tekst": {
-        "no": "Sverige",
-        "da": "Sverige",
-        "sv": "Sverige",
-        "en": "Sweden",
-        "de": "Schweden"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-2000-manual-nl",
-        "ismacs-husqvarna",
-        "fiddlebase-husqvarna"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm, zigzagsøm og pyntesting",
-        "da": "Ligesøm, zigzagsøm og pyntesting",
-        "sv": "Raksöm, sicksacksöm och dekorstygn",
-        "en": "Straight, zigzag and decorative stitches",
-        "de": "Geradstich, Zickzack und Zierstiche"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-2000-manual-nl",
-        "singer-husqvarna-historie"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Elektrisk motor",
-        "da": "Elektrisk motor",
-        "sv": "Elektrisk motor",
-        "en": "Electric motor",
-        "de": "Elektromotor"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-2000-manual-nl"
-      ],
-      "merknad": {
-        "no": "Hvor motoren sitter, er ikke bekreftet.",
-        "da": "Hvor motoren sidder, er ikke bekræftet.",
-        "sv": "Var motorn sitter är inte bekräftat.",
-        "en": "Where the motor sits is not confirmed.",
-        "de": "Wo der Motor sitzt, ist nicht bestätigt."
-      }
-    },
-    "betjening": {
-      "tekst": {
-        "no": "Fotpedal",
-        "da": "Fodpedal",
-        "sv": "Fotpedal",
-        "en": "Foot control",
-        "de": "Fußanlasser"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-2000-manual-nl"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Friarm",
-        "da": "Friarm",
-        "sv": "Friarm",
-        "en": "Free arm",
-        "de": "Freiarm"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-2000-manual-nl",
-        "heltborg-husqvarna"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Spole i løst spolehus",
-        "da": "Spole i løs spolekapsel",
-        "sv": "Spole i lös spolkapsel",
-        "en": "Bobbin in a removable case",
-        "de": "Spule in loser Spulenkapsel"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-2000-manual-nl"
-      ]
-    },
-    "naal": {
-      "tekst": {
-        "no": "15x1 (130/705 H)",
-        "da": "15x1 (130/705 H)",
-        "sv": "15x1 (130/705 H)",
-        "en": "15x1 (130/705 H)",
-        "de": "15x1 (130/705 H)"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-2000-manual-nl"
-      ],
-      "merknad": {
-        "no": "Nålesystemet står på et skilt bak på symaskinen.",
-        "da": "Nålesystemet står på et skilt bag på symaskinen.",
-        "sv": "Nålsystemet står på en skylt på symaskinens baksida.",
-        "en": "The needle system is shown on a plate at the back of the sewing machine.",
-        "de": "Das Nadelsystem steht auf einem Schild hinten an der Nähmaschine."
-      }
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Flat side vender bort fra deg, lang rille mot deg",
-        "da": "Flad side vender væk fra dig, lang rille mod dig",
-        "sv": "Platt sida vetter bort från dig, lång ränna mot dig",
-        "en": "Flat side faces away from you, long groove towards you",
-        "de": "Flache Seite von dir weg, lange Rille zu dir"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-2000-manual-nl"
-      ]
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Varierer. Spenningen står på et skilt bak på symaskinen.",
-        "da": "Varierer. Spændingen står på et skilt bag på symaskinen.",
-        "sv": "Varierar. Spänningen står på en skylt på symaskinens baksida.",
-        "en": "Varies. The voltage is on a plate at the back of the sewing machine.",
-        "de": "Unterschiedlich. Die Spannung steht auf einem Schild hinten an der Nähmaschine."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-2000-manual-nl"
-      ]
-    }
-  },
-  "kjennetegn": {
-    "no": "Friarmsmaskin med automatiske pyntesting, laget i grønt og gull.",
-    "da": "Friarmsmaskine med automatiske pyntesting, lavet i grøn og guld.",
-    "sv": "Friarmsmaskin med automatiska dekorstygn, tillverkad i grönt och guld.",
-    "en": "Free-arm machine with automatic decorative stitches, made in green and gold.",
-    "de": "Freiarmmaschine mit automatischen Zierstichen, in Grün und Gold gebaut."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "Husqvarna modell 2000 ble laget fra 1961 til 1966. Den vanlige utgaven var grønn, mens utgaven Husqvarna Colormatic var gullfarget. Navnet 2000 ble brukt igjen på hvite symaskiner fra 1966, og de er andre modeller.",
-          "da": "Husqvarna model 2000 blev lavet fra 1961 til 1966. Den almindelige udgave var grøn, mens udgaven Husqvarna Colormatic var guldfarvet. Navnet 2000 blev brugt igen på hvide symaskiner fra 1966, og de er andre modeller.",
-          "sv": "Husqvarna modell 2000 tillverkades från 1961 till 1966. Det vanliga utförandet var grönt, medan Husqvarna Colormatic var guldfärgad. Namnet 2000 användes igen på vita symaskiner från 1966, och de är andra modeller.",
-          "en": "The Husqvarna model 2000 was made from 1961 to 1966. The ordinary version was green, while the Husqvarna Colormatic version was gold. The name 2000 was used again on white sewing machines from 1966, and those are different models.",
-          "de": "Das Husqvarna Modell 2000 wurde von 1961 bis 1966 gebaut. Die normale Ausführung war grün, die Husqvarna Colormatic goldfarben. Der Name 2000 wurde ab 1966 für weiße Nähmaschinen wiederverwendet, das sind andere Modelle."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "Innstillingene er fargekodet. Du finner fargen til stinget du vil ha, og stiller inn tre hjul på samme farge.",
-          "da": "Indstillingerne er farvekodede. Du finder farven til det sting, du vil have, og indstiller tre hjul på samme farve.",
-          "sv": "Inställningarna är färgkodade. Du hittar färgen för stygnet du vill ha och ställer in tre hjul på samma färg.",
-          "en": "The settings are colour-coded. You find the colour of the stitch you want and set three dials to the same colour.",
-          "de": "Die Einstellungen sind farbcodiert. Du suchst die Farbe des gewünschten Stichs und stellst drei Räder auf dieselbe Farbe."
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Mønstrene ligger i løse pakker som settes inn bak på symaskinen. Med den rette pakken syr den også en nesten usynlig fald.",
-          "da": "Mønstrene ligger i løse pakker, som sættes ind bag på symaskinen. Med den rette pakke syr den også en næsten usynlig søm.",
-          "sv": "Mönstren ligger i lösa paket som sätts in på symaskinens baksida. Med rätt paket syr den också en nästan osynlig fåll.",
-          "en": "The patterns come in removable packs inserted at the back of the sewing machine. With the right pack it also sews a nearly invisible hem.",
-          "de": "Die Muster stecken in losen Paketen, die hinten in die Nähmaschine kommen. Mit dem richtigen Paket näht sie auch einen fast unsichtbaren Saum."
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Friarmen er praktisk til stopping. Du trekker sokken over armen, så hullet ligger under foten.",
-          "da": "Friarmen er praktisk til stopning. Du trækker sokken over armen, så hullet ligger under foden.",
-          "sv": "Friarmen är praktisk för stoppning. Du drar sockan över armen så att hålet ligger under foten.",
-          "en": "The free arm is handy for darning. You pull the sock over the arm so the hole lies under the foot.",
-          "de": "Der Freiarm ist praktisch zum Stopfen. Du ziehst die Socke über den Arm, sodass das Loch unter dem Fuß liegt."
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl"
-        ]
-      }
-    ]
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Farger i stedet for tall",
-      "da": "Farver i stedet for tal",
-      "sv": "Färger i stället för siffror",
-      "en": "Colours instead of numbers",
-      "de": "Farben statt Zahlen"
-    },
-    "sporsmal": {
-      "no": "Hvordan skulle Husqvarna 2000 Colormatic gjøre bruksanvisningen overflødig?",
-      "da": "Hvordan skulle Husqvarna 2000 Colormatic gøre brugsanvisningen overflødig?",
-      "sv": "Hur skulle Husqvarna 2000 Colormatic göra bruksanvisningen överflödig?",
-      "en": "How was the Husqvarna 2000 Colormatic supposed to make instructions unnecessary?",
-      "de": "Wie sollte die Husqvarna 2000 Colormatic die Anleitung überflüssig machen?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "Egentlig trenger du ikke denne boken, skriver Husqvarna i den nederlandske bruksanvisningen. Husqvarna 2000 er så enkel at ingen forklaring er nødvendig. Men noen spørsmål er det alltid, og derfor kom det et hefte likevel.",
-          "da": "Egentlig behøver du ikke denne bog, skriver Husqvarna i den hollandske brugsanvisning. Husqvarna 2000 er så enkel, at ingen forklaring er nødvendig. Men nogle spørgsmål er der altid, og derfor kom der alligevel et hæfte.",
-          "sv": "Egentligen behöver du inte den här boken, skriver Husqvarna i den nederländska bruksanvisningen. Husqvarna 2000 är så enkel att ingen förklaring behövs. Men några frågor finns det alltid, och därför kom det ändå ett häfte.",
-          "en": "You do not really need this book, writes Husqvarna in the Dutch instructions. The Husqvarna 2000 is so simple that no explanation is necessary. But there are always some questions, and so there was a booklet after all.",
-          "de": "Eigentlich brauche man dieses Buch nicht, schreibt Husqvarna in der niederländischen Anleitung. Die Husqvarna 2000 sei so einfach, dass keine Erklärung nötig ist. Ein paar Fragen gebe es aber immer, und deshalb kam doch ein Heft."
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Det var fargene som skulle gjøre det enkelt. Hvert mønster har sin: gult, grønt, rødt eller blått, og lilla for den usynlige falden. Du finner fargen, stiller tre knapper på den og syr. På [[maskin-husqvarna-21e|Husqvarna 21 E]] måtte du i stedet lese tall av en nøkkel av plast.",
-          "da": "Det var farverne, der skulle gøre det enkelt. Hvert mønster har sin: gul, grøn, rød eller blå, og lilla til den usynlige oplægning. Du finder farven, stiller tre knapper på den og syr. På [[maskin-husqvarna-21e|Husqvarna 21 E]] skulle du i stedet læse tal på en nøgle af plast.",
-          "sv": "Det var färgerna som skulle göra det enkelt. Varje mönster har sin: gult, grönt, rött eller blått, och lila för den osynliga fållen. Du hittar färgen, ställer tre knappar på den och syr. På [[maskin-husqvarna-21e|Husqvarna 21 E]] fick du i stället läsa siffror på en nyckel av plast.",
-          "en": "Colours were to make it simple. Each pattern has its own: yellow, green, red or blue, and purple for the invisible hem. You find the colour, set three knobs to it and sew. On the [[maskin-husqvarna-21e|Husqvarna 21 E]] you had to read numbers off a plastic key instead.",
-          "de": "Die Farben sollten es einfach machen. Jedes Muster hat seine: Gelb, Grün, Rot oder Blau, und Lila für den unsichtbaren Saum. Du suchst die Farbe, stellst drei Knöpfe darauf ein und nähst. Bei der [[maskin-husqvarna-21e|Husqvarna 21 E]] musste man dagegen Zahlen von einem Kunststoffschlüssel ablesen."
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl",
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Navnet pekte framover. I 1960-årene lå år 2000 langt unna, og ordet kan ha klingt av framtid. Det er en gjetning, for firmaet forklarer det ikke. Selv daterer firmaet modellen til 1960, mens en dansk modelliste sier 1961.",
-          "da": "Navnet pegede fremad. I 1960'erne lå år 2000 langt væk, og ordet kan have klinget af fremtid. Det er et gæt, for firmaet forklarer det ikke. Selv daterer firmaet modellen til 1960, mens en dansk modelliste siger 1961.",
-          "sv": "Namnet pekade framåt. På 1960-talet låg år 2000 långt bort, och ordet kan ha klingat av framtid. Det är en gissning, för företaget förklarar det inte. Självt daterar företaget modellen till 1960, medan en dansk modellista säger 1961.",
-          "en": "The name pointed ahead. In the 1960s the year 2000 was far away, and the word may have sounded like the future. That is a guess, as the firm does not explain it. The firm itself dates the model to 1960, while a Danish model list says 1961.",
-          "de": "Der Name wies nach vorn. In den 1960er-Jahren lag das Jahr 2000 weit weg, und das Wort klang vielleicht nach Zukunft. Das ist eine Vermutung, denn die Firma erklärt es nicht. Sie selbst datiert das Modell auf 1960, eine dänische Modellliste auf 1961."
-        },
-        "kilder": [
-          "singer-husqvarna-historie",
-          "heltborg-husqvarna"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Ikke alt var like framtidsrettet. Nye syntetiske stoffer burde sys med syntetisk tråd, men den ga «nog geen bevredigend resultaat», ennå ikke tilfredsstillende resultat. Heftet anbefalte derfor bomullstråd inntil videre. Det er uvanlig ærlig i et hefte som skal gjøre kjøperen fornøyd.",
-          "da": "Ikke alt var lige så fremtidsrettet. Nye syntetiske stoffer burde sys med syntetisk tråd, men den gav »nog geen bevredigend resultaat«, endnu ikke et tilfredsstillende resultat. Hæftet anbefalede derfor bomuldstråd indtil videre. Det er usædvanligt ærligt i et hæfte, der skal gøre køberen tilfreds.",
-          "sv": "Allt var inte lika framtidsinriktat. Nya syntetiska tyger borde sys med syntetisk tråd, men den gav ”nog geen bevredigend resultaat”, ännu inte tillfredsställande resultat. Häftet rekommenderade därför bomullstråd tills vidare. Det är ovanligt ärligt i ett häfte som ska göra köparen nöjd.",
-          "en": "Not everything looked so far ahead. New synthetic fabrics should be sewn with synthetic thread, but this gave “nog geen bevredigend resultaat”, not yet a satisfactory result. The booklet therefore recommended cotton thread for the time being. That is unusually honest for a booklet meant to please the buyer.",
-          "de": "Nicht alles war so zukunftsweisend. Neue Kunstfaserstoffe sollten eigentlich mit Kunstfaserfaden genäht werden, doch der ergab „nog geen bevredigend resultaat“, noch kein befriedigendes Ergebnis. Das Heft empfahl deshalb vorerst Baumwollgarn. Das ist ungewöhnlich ehrlich für ein Heft, das zufrieden machen soll."
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "I USA ble den trolig solgt som «2000 Viking». En rubrikkannonse i Montana i 1963 nevnte ikke fargene. Der var argumentet at den kunne sy knapphull uten at du snudde stoffet.",
-          "da": "I USA blev den nok solgt som »2000 Viking«. En rubrikannonce i Montana i 1963 nævnte ikke farverne. Der var argumentet, at den kunne sy knaphuller, uden at du vendte stoffet.",
-          "sv": "I USA såldes den troligen som ”2000 Viking”. En radannons i Montana 1963 nämnde inte färgerna. Där var argumentet att den kunde sy knapphål utan att du vände tyget.",
-          "en": "In the USA it was probably sold as the “2000 Viking”. A classified advertisement in Montana in 1963 did not mention the colours. Its argument was that the sewing machine could sew buttonholes without your turning the fabric.",
-          "de": "In den USA wurde sie wahrscheinlich als „2000 Viking“ verkauft. Eine Kleinanzeige in Montana von 1963 erwähnte die Farben nicht. Dort war das Argument, dass sie Knopflöcher näht, ohne dass man den Stoff wendet."
-        },
-        "kilder": [
-          "husqvarna-modell-n11"
-        ],
-        "valgfri": true
-      },
-      {
-        "tekst": {
-          "no": "Husqvarna 2000 Colormatic har friarm og er grønn eller gullfarget. De senere symaskinene med navnet Husqvarna 2000 er hvite.",
-          "da": "Husqvarna 2000 Colormatic har friarm og er grøn eller guldfarvet. De senere symaskiner med navnet Husqvarna 2000 er hvide.",
-          "sv": "Husqvarna 2000 Colormatic har friarm och är grön eller guldfärgad. De senare symaskinerna med namnet Husqvarna 2000 är vita.",
-          "en": "The Husqvarna 2000 Colormatic has a free arm and is green or gold. The later sewing machines named Husqvarna 2000 are white.",
-          "de": "Die Husqvarna 2000 Colormatic hat einen Freiarm und ist grün oder goldfarben. Die späteren Nähmaschinen mit dem Namen Husqvarna 2000 sind weiß."
-        },
-        "mellomtittel": {
-          "no": "Slik kjenner du den igjen",
-          "da": "Sådan kender du den igen",
-          "sv": "Så känner du igen den",
-          "en": "How to recognise it",
-          "de": "So erkennst du sie"
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Bytt til broderfoten.",
-          "da": "Skift til broderfoden.",
-          "sv": "Byt till broderfoten.",
-          "en": "Change to the embroidery foot.",
-          "de": "Setze den Stickfuß ein."
-        },
-        "mellomtittel": {
-          "no": "Sy et mønster",
-          "da": "Sy et mønster",
-          "sv": "Sy ett mönster",
-          "en": "Sew a pattern",
-          "de": "Ein Muster nähen"
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Finn mønsteret og fargen på skalaen.",
-          "da": "Find mønstret og farven på skalaen.",
-          "sv": "Leta upp mönstret och färgen på skalan.",
-          "en": "Find the pattern and its colour on the scale.",
-          "de": "Suche Muster und Farbe auf der Skala."
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Se at riktig mønsterpakke, A til D, sitter bak på symaskinen.",
-          "da": "Se efter, at den rigtige mønsterpakke, A til D, sidder bag på symaskinen.",
-          "sv": "Se till att rätt mönsterpaket, A till D, sitter bak på symaskinen.",
-          "en": "Check that the right pattern pack, A to D, is fitted at the back of the sewing machine.",
-          "de": "Prüfe, ob hinten das richtige Musterpaket, A bis D, eingesetzt ist."
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Still nålen øverst.",
-          "da": "Stil nålen øverst.",
-          "sv": "Ställ nålen i översta läget.",
-          "en": "Bring the needle to its highest point.",
-          "de": "Bringe die Nadel in die höchste Stellung."
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Still stingvelgeren, så stinglengden og til slutt stingbredden på fargen.",
-          "da": "Stil stingvælgeren, så stinglængden og til sidst stingbredden på farven.",
-          "sv": "Ställ stygnväljaren, sedan stygnlängden och till sist stygnbredden på färgen.",
-          "en": "Set the stitch selector, then the stitch length and finally the stitch width to the colour.",
-          "de": "Stelle den Stichwähler, dann die Stichlänge und zuletzt die Stichbreite auf die Farbe."
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Smør de merkede hullene annenhver uke når symaskinen er jevnlig i bruk. Bruker du den sjelden, smører du den helst hver gang.",
-          "da": "Smør de mærkede huller hver anden uge, når symaskinen er jævnligt i brug. Bruger du den sjældent, smører du den helst hver gang.",
-          "sv": "Smörj de märkta hålen varannan vecka när symaskinen används regelbundet. Använder du den sällan smörjer du den helst varje gång.",
-          "en": "Oil the marked holes every other week when the sewing machine is in regular use. If you rarely use it, preferably oil it every time.",
-          "de": "Öle die markierten Löcher bei regelmäßigem Gebrauch alle zwei Wochen. Benutzt du sie selten, öle sie am besten jedes Mal."
-        },
-        "mellomtittel": {
-          "no": "Stell",
-          "da": "Pleje",
-          "sv": "Skötsel",
-          "en": "Care",
-          "de": "Pflege"
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Med farger i stedet for tall skulle Husqvarna 2000 Colormatic være så enkel at du klarte deg uten bruksanvisning. Den kom i 1960 eller 1961 og ble laget til 1966.",
-          "da": "Med farver i stedet for tal skulle Husqvarna 2000 Colormatic være så enkel, at du klarede dig uden brugsanvisning. Den kom i 1960 eller 1961 og blev lavet til 1966.",
-          "sv": "Med färger i stället för siffror skulle Husqvarna 2000 Colormatic vara så enkel att du klarade dig utan bruksanvisning. Den kom 1960 eller 1961 och tillverkades till 1966.",
-          "en": "With colours instead of numbers, the Husqvarna 2000 Colormatic was meant to be so simple that you could manage without instructions. It appeared in 1960 or 1961 and was made until 1966.",
-          "de": "Mit Farben statt Zahlen sollte die Husqvarna 2000 Colormatic so einfach sein, dass man ohne Anleitung auskam. Sie kam 1960 oder 1961 heraus und wurde bis 1966 gebaut."
-        },
-        "mellomtittel": {
-          "no": "Kort oppsummert",
-          "da": "Kort opsummeret",
-          "sv": "Kort sammanfattat",
-          "en": "In short",
-          "de": "Kurz zusammengefasst"
-        },
-        "kilder": [
-          "husqvarna-2000-manual-nl",
-          "singer-husqvarna-historie",
-          "heltborg-husqvarna"
-        ]
-      }
-    ],
-    "veier": [
-      {
-        "slag": "etter",
-        "til": "maskin-viking-6000",
-        "tekst": {
-          "no": "Hva het den hvite etterfølgeren i USA?",
-          "da": "Hvad hed den hvide efterfølger i USA?",
-          "sv": "Vad hette den vita efterföljaren i USA?",
-          "en": "What was its white successor called in the USA?",
-          "de": "Wie hieß die weiße Nachfolgerin in den USA?"
-        }
-      }
-    ]
+ "id": "husqvarna-2000",
+ "merke": "Husqvarna",
+ "modell": "2000 Colormatic",
+ "klasse": "2000",
+ "undermerker": [
+  "Colormatic",
+  "Viking"
+ ],
+ "aar_fra": 1961,
+ "aar_til": 1966,
+ "datering_type": "produksjonsaar",
+ "dato_presisjon": "intervall",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "produksjonsland",
+   "by": "",
+   "region": "",
+   "land": "Sverige",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "land"
   }
+ ],
+ "samme_plattform_som": [],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag",
+  "kam_monster"
+ ],
+ "drivverk": [],
+ "betjening": [
+  "fotpedal"
+ ],
+ "arm": "friarm",
+ "spoleplassering": "spolehus",
+ "gripertype": "",
+ "spolesystem": "",
+ "naalesystem": "15x1",
+ "naal_flat_side": "bak",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "1961–1966",
+    "da": "1961–1966",
+    "sv": "1961–1966",
+    "en": "1961–1966",
+    "de": "1961–1966"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna"
+   ],
+   "kildemerknad": {
+    "no": "Produsentens egen historie oppgir 1960 som første år. Den danske modellisten oppgir 1961.",
+    "da": "Producentens egen historie angiver 1960 som første år. Den danske modelliste angiver 1961.",
+    "sv": "Tillverkarens egen historik uppger 1960 som första år. Den danska modellistan uppger 1961.",
+    "en": "The maker's own history gives 1960 as the first year. The Danish model list gives 1961.",
+    "de": "Die Firmengeschichte des Herstellers nennt 1960 als erstes Jahr. Die dänische Modellliste nennt 1961."
+   }
+  },
+  "sted": {
+   "tekst": {
+    "no": "Sverige",
+    "da": "Sverige",
+    "sv": "Sverige",
+    "en": "Sweden",
+    "de": "Schweden"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-2000-manual-nl",
+    "ismacs-husqvarna"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm, zigzagsøm og pyntesting",
+    "da": "Ligesøm, zigzagsøm og pyntesting",
+    "sv": "Raksöm, sicksacksöm och dekorstygn",
+    "en": "Straight, zigzag and decorative stitches",
+    "de": "Geradstich, Zickzack und Zierstiche"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-2000-manual-nl"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Elektrisk motor",
+    "da": "Elektrisk motor",
+    "sv": "Elektrisk motor",
+    "en": "Electric motor",
+    "de": "Elektromotor"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-2000-manual-nl"
+   ],
+   "merknad": {
+    "no": "Hvor motoren sitter, er ikke bekreftet.",
+    "da": "Hvor motoren sidder, er ikke bekræftet.",
+    "sv": "Var motorn sitter är inte bekräftat.",
+    "en": "Where the motor sits is not confirmed.",
+    "de": "Wo der Motor sitzt, ist nicht bestätigt."
+   }
+  },
+  "betjening": {
+   "tekst": {
+    "no": "Fotpedal",
+    "da": "Fodpedal",
+    "sv": "Fotpedal",
+    "en": "Foot control",
+    "de": "Fußanlasser"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-2000-manual-nl"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Friarm",
+    "da": "Friarm",
+    "sv": "Friarm",
+    "en": "Free arm",
+    "de": "Freiarm"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-2000-manual-nl",
+    "heltborg-husqvarna"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Spole i løst spolehus",
+    "da": "Spole i løs spolekapsel",
+    "sv": "Spole i lös spolkapsel",
+    "en": "Bobbin in a removable case",
+    "de": "Spule in loser Spulenkapsel"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-2000-manual-nl"
+   ]
+  },
+  "naal": {
+   "tekst": {
+    "no": "15x1 (130/705 H)",
+    "da": "15x1 (130/705 H)",
+    "sv": "15x1 (130/705 H)",
+    "en": "15x1 (130/705 H)",
+    "de": "15x1 (130/705 H)"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-2000-manual-nl"
+   ],
+   "merknad": {
+    "no": "Nålesystemet står på et skilt bak på symaskinen.",
+    "da": "Nålesystemet står på et skilt bag på symaskinen.",
+    "sv": "Nålsystemet står på en skylt på symaskinens baksida.",
+    "en": "The needle system is shown on a plate at the back of the sewing machine.",
+    "de": "Das Nadelsystem steht auf einem Schild hinten an der Nähmaschine."
+   }
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Flat side vender bort fra deg, lang rille mot deg",
+    "da": "Flad side vender væk fra dig, lang rille mod dig",
+    "sv": "Platt sida vetter bort från dig, lång ränna mot dig",
+    "en": "Flat side faces away from you, long groove towards you",
+    "de": "Flache Seite von dir weg, lange Rille zu dir"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-2000-manual-nl"
+   ]
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Varierer. Spenningen står på et skilt bak på symaskinen.",
+    "da": "Varierer. Spændingen står på et skilt bag på symaskinen.",
+    "sv": "Varierar. Spänningen står på en skylt på symaskinens baksida.",
+    "en": "Varies. The voltage is on a plate at the back of the sewing machine.",
+    "de": "Unterschiedlich. Die Spannung steht auf einem Schild hinten an der Nähmaschine."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-2000-manual-nl"
+   ]
+  }
+ },
+ "kjennetegn": {
+  "no": "Friarmsmaskin med automatiske pyntesting, laget i grønt og gull.",
+  "da": "Friarmsmaskine med automatiske pyntesting, lavet i grøn og guld.",
+  "sv": "Friarmsmaskin med automatiska dekorstygn, tillverkad i grönt och guld.",
+  "en": "Free-arm machine with automatic decorative stitches, made in green and gold.",
+  "de": "Freiarmmaschine mit automatischen Zierstichen, in Grün und Gold gebaut."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "Husqvarna modell 2000 ble laget fra 1961 til 1966. Den vanlige utgaven var grønn, mens utgaven Husqvarna Colormatic var gullfarget. Navnet 2000 ble brukt igjen på hvite symaskiner fra 1966, og de er andre modeller.",
+     "da": "Husqvarna model 2000 blev lavet fra 1961 til 1966. Den almindelige udgave var grøn, mens udgaven Husqvarna Colormatic var guldfarvet. Navnet 2000 blev brugt igen på hvide symaskiner fra 1966, og de er andre modeller.",
+     "sv": "Husqvarna modell 2000 tillverkades från 1961 till 1966. Det vanliga utförandet var grönt, medan Husqvarna Colormatic var guldfärgad. Namnet 2000 användes igen på vita symaskiner från 1966, och de är andra modeller.",
+     "en": "The Husqvarna model 2000 was made from 1961 to 1966. The ordinary version was green, while the Husqvarna Colormatic version was gold. The name 2000 was used again on white sewing machines from 1966, and those are different models.",
+     "de": "Das Husqvarna Modell 2000 wurde von 1961 bis 1966 gebaut. Die normale Ausführung war grün, die Husqvarna Colormatic goldfarben. Der Name 2000 wurde ab 1966 für weiße Nähmaschinen wiederverwendet, das sind andere Modelle."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "Innstillingene er fargekodet. Du finner fargen til stinget du vil ha, og stiller inn tre hjul på samme farge.",
+     "da": "Indstillingerne er farvekodede. Du finder farven til det sting, du vil have, og indstiller tre hjul på samme farve.",
+     "sv": "Inställningarna är färgkodade. Du hittar färgen för stygnet du vill ha och ställer in tre hjul på samma färg.",
+     "en": "The settings are colour-coded. You find the colour of the stitch you want and set three dials to the same colour.",
+     "de": "Die Einstellungen sind farbcodiert. Du suchst die Farbe des gewünschten Stichs und stellst drei Räder auf dieselbe Farbe."
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Mønstrene ligger i løse pakker som settes inn bak på symaskinen. Med den rette pakken syr den også en nesten usynlig fald.",
+     "da": "Mønstrene ligger i løse pakker, som sættes ind bag på symaskinen. Med den rette pakke syr den også en næsten usynlig søm.",
+     "sv": "Mönstren ligger i lösa paket som sätts in på symaskinens baksida. Med rätt paket syr den också en nästan osynlig fåll.",
+     "en": "The patterns come in removable packs inserted at the back of the sewing machine. With the right pack it also sews a nearly invisible hem.",
+     "de": "Die Muster stecken in losen Paketen, die hinten in die Nähmaschine kommen. Mit dem richtigen Paket näht sie auch einen fast unsichtbaren Saum."
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Friarmen er praktisk til stopping. Du trekker sokken over armen, så hullet ligger under foten.",
+     "da": "Friarmen er praktisk til stopning. Du trækker sokken over armen, så hullet ligger under foden.",
+     "sv": "Friarmen är praktisk för stoppning. Du drar sockan över armen så att hålet ligger under foten.",
+     "en": "The free arm is handy for darning. You pull the sock over the arm so the hole lies under the foot.",
+     "de": "Der Freiarm ist praktisch zum Stopfen. Du ziehst die Socke über den Arm, sodass das Loch unter dem Fuß liegt."
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl"
+    ]
+   }
+  ]
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Farger i stedet for tall",
+   "da": "Farver i stedet for tal",
+   "sv": "Färger i stället för siffror",
+   "en": "Colours instead of numbers",
+   "de": "Farben statt Zahlen"
+  },
+  "sporsmal": {
+   "no": "Hvordan skulle Husqvarna 2000 Colormatic gjøre bruksanvisningen overflødig?",
+   "da": "Hvordan skulle Husqvarna 2000 Colormatic gøre brugsanvisningen overflødig?",
+   "sv": "Hur skulle Husqvarna 2000 Colormatic göra bruksanvisningen överflödig?",
+   "en": "How was the Husqvarna 2000 Colormatic supposed to make instructions unnecessary?",
+   "de": "Wie sollte die Husqvarna 2000 Colormatic die Anleitung überflüssig machen?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "Egentlig trenger du ikke denne boken, skriver Husqvarna i den nederlandske bruksanvisningen. Husqvarna 2000 er så enkel at ingen forklaring er nødvendig. Men noen spørsmål er det alltid, og derfor kom det et hefte likevel.",
+     "da": "Egentlig behøver du ikke denne bog, skriver Husqvarna i den hollandske brugsanvisning. Husqvarna 2000 er så enkel, at ingen forklaring er nødvendig. Men nogle spørgsmål er der altid, og derfor kom der alligevel et hæfte.",
+     "sv": "Egentligen behöver du inte den här boken, skriver Husqvarna i den nederländska bruksanvisningen. Husqvarna 2000 är så enkel att ingen förklaring behövs. Men några frågor finns det alltid, och därför kom det ändå ett häfte.",
+     "en": "You do not really need this book, writes Husqvarna in the Dutch instructions. The Husqvarna 2000 is so simple that no explanation is necessary. But there are always some questions, and so there was a booklet after all.",
+     "de": "Eigentlich brauche man dieses Buch nicht, schreibt Husqvarna in der niederländischen Anleitung. Die Husqvarna 2000 sei so einfach, dass keine Erklärung nötig ist. Ein paar Fragen gebe es aber immer, und deshalb kam doch ein Heft."
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Det var fargene som skulle gjøre det enkelt. Hvert mønster har sin: gult, grønt, rødt eller blått, og lilla for den usynlige falden. Du finner fargen, stiller tre knapper på den og syr. På [[maskin-husqvarna-21e|Husqvarna 21 E]] måtte du i stedet lese tall av en nøkkel av plast.",
+     "da": "Det var farverne, der skulle gøre det enkelt. Hvert mønster har sin: gul, grøn, rød eller blå, og lilla til den usynlige oplægning. Du finder farven, stiller tre knapper på den og syr. På [[maskin-husqvarna-21e|Husqvarna 21 E]] skulle du i stedet læse tal på en nøgle af plast.",
+     "sv": "Det var färgerna som skulle göra det enkelt. Varje mönster har sin: gult, grönt, rött eller blått, och lila för den osynliga fållen. Du hittar färgen, ställer tre knappar på den och syr. På [[maskin-husqvarna-21e|Husqvarna 21 E]] fick du i stället läsa siffror på en nyckel av plast.",
+     "en": "Colours were to make it simple. Each pattern has its own: yellow, green, red or blue, and purple for the invisible hem. You find the colour, set three knobs to it and sew. On the [[maskin-husqvarna-21e|Husqvarna 21 E]] you had to read numbers off a plastic key instead.",
+     "de": "Die Farben sollten es einfach machen. Jedes Muster hat seine: Gelb, Grün, Rot oder Blau, und Lila für den unsichtbaren Saum. Du suchst die Farbe, stellst drei Knöpfe darauf ein und nähst. Bei der [[maskin-husqvarna-21e|Husqvarna 21 E]] musste man dagegen Zahlen von einem Kunststoffschlüssel ablesen."
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl",
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Navnet pekte framover. I 1960-årene lå år 2000 langt unna, og ordet kan ha klingt av framtid. Det er en gjetning, for ingen forklaring er funnet. En dansk modelliste daterer modellen til 1961.",
+     "da": "Navnet pegede fremad. I 1960'erne lå år 2000 langt væk, og ordet kan have klinget af fremtid. Det er et gæt, for der er ikke fundet nogen forklaring. En dansk modelliste daterer modellen til 1961.",
+     "sv": "Namnet pekade framåt. På 1960-talet låg år 2000 långt bort, och ordet kan ha klingat av framtid. Det är en gissning, för ingen förklaring har hittats. En dansk modellista daterar modellen till 1961.",
+     "en": "The name pointed ahead. In the 1960s the year 2000 was far away, and the word may have sounded like the future. That is a guess, as no explanation has been found. A Danish model list dates the model to 1961.",
+     "de": "Der Name wies nach vorn. In den 1960er-Jahren lag das Jahr 2000 weit weg, und das Wort klang vielleicht nach Zukunft. Das ist eine Vermutung, denn eine Erklärung wurde nicht gefunden. Eine dänische Modellliste datiert das Modell auf 1961."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Ikke alt var like framtidsrettet. Nye syntetiske stoffer burde sys med syntetisk tråd, men den ga «nog geen bevredigend resultaat», ennå ikke tilfredsstillende resultat. Heftet anbefalte derfor bomullstråd inntil videre. Det er uvanlig ærlig i et hefte som skal gjøre kjøperen fornøyd.",
+     "da": "Ikke alt var lige så fremtidsrettet. Nye syntetiske stoffer burde sys med syntetisk tråd, men den gav »nog geen bevredigend resultaat«, endnu ikke et tilfredsstillende resultat. Hæftet anbefalede derfor bomuldstråd indtil videre. Det er usædvanligt ærligt i et hæfte, der skal gøre køberen tilfreds.",
+     "sv": "Allt var inte lika framtidsinriktat. Nya syntetiska tyger borde sys med syntetisk tråd, men den gav ”nog geen bevredigend resultaat”, ännu inte tillfredsställande resultat. Häftet rekommenderade därför bomullstråd tills vidare. Det är ovanligt ärligt i ett häfte som ska göra köparen nöjd.",
+     "en": "Not everything looked so far ahead. New synthetic fabrics should be sewn with synthetic thread, but this gave “nog geen bevredigend resultaat”, not yet a satisfactory result. The booklet therefore recommended cotton thread for the time being. That is unusually honest for a booklet meant to please the buyer.",
+     "de": "Nicht alles war so zukunftsweisend. Neue Kunstfaserstoffe sollten eigentlich mit Kunstfaserfaden genäht werden, doch der ergab „nog geen bevredigend resultaat“, noch kein befriedigendes Ergebnis. Das Heft empfahl deshalb vorerst Baumwollgarn. Das ist ungewöhnlich ehrlich für ein Heft, das zufrieden machen soll."
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "I USA ble den trolig solgt som «2000 Viking». En rubrikkannonse i Montana i 1963 nevnte ikke fargene. Der var argumentet at den kunne sy knapphull uten at du snudde stoffet.",
+     "da": "I USA blev den nok solgt som »2000 Viking«. En rubrikannonce i Montana i 1963 nævnte ikke farverne. Der var argumentet, at den kunne sy knaphuller, uden at du vendte stoffet.",
+     "sv": "I USA såldes den troligen som ”2000 Viking”. En radannons i Montana 1963 nämnde inte färgerna. Där var argumentet att den kunde sy knapphål utan att du vände tyget.",
+     "en": "In the USA it was probably sold as the “2000 Viking”. A classified advertisement in Montana in 1963 did not mention the colours. Its argument was that the sewing machine could sew buttonholes without your turning the fabric.",
+     "de": "In den USA wurde sie wahrscheinlich als „2000 Viking“ verkauft. Eine Kleinanzeige in Montana von 1963 erwähnte die Farben nicht. Dort war das Argument, dass sie Knopflöcher näht, ohne dass man den Stoff wendet."
+    },
+    "kilder": [
+     "husqvarna-modell-n11"
+    ],
+    "valgfri": true
+   },
+   {
+    "tekst": {
+     "no": "Husqvarna 2000 Colormatic har friarm og er grønn eller gullfarget. De senere symaskinene med navnet Husqvarna 2000 er hvite.",
+     "da": "Husqvarna 2000 Colormatic har friarm og er grøn eller guldfarvet. De senere symaskiner med navnet Husqvarna 2000 er hvide.",
+     "sv": "Husqvarna 2000 Colormatic har friarm och är grön eller guldfärgad. De senare symaskinerna med namnet Husqvarna 2000 är vita.",
+     "en": "The Husqvarna 2000 Colormatic has a free arm and is green or gold. The later sewing machines named Husqvarna 2000 are white.",
+     "de": "Die Husqvarna 2000 Colormatic hat einen Freiarm und ist grün oder goldfarben. Die späteren Nähmaschinen mit dem Namen Husqvarna 2000 sind weiß."
+    },
+    "mellomtittel": {
+     "no": "Slik kjenner du den igjen",
+     "da": "Sådan kender du den igen",
+     "sv": "Så känner du igen den",
+     "en": "How to recognise it",
+     "de": "So erkennst du sie"
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Bytt til broderfoten.",
+     "da": "Skift til broderfoden.",
+     "sv": "Byt till broderfoten.",
+     "en": "Change to the embroidery foot.",
+     "de": "Setze den Stickfuß ein."
+    },
+    "mellomtittel": {
+     "no": "Sy et mønster",
+     "da": "Sy et mønster",
+     "sv": "Sy ett mönster",
+     "en": "Sew a pattern",
+     "de": "Ein Muster nähen"
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Finn mønsteret og fargen på skalaen.",
+     "da": "Find mønstret og farven på skalaen.",
+     "sv": "Leta upp mönstret och färgen på skalan.",
+     "en": "Find the pattern and its colour on the scale.",
+     "de": "Suche Muster und Farbe auf der Skala."
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Se at riktig mønsterpakke, A til D, sitter bak på symaskinen.",
+     "da": "Se efter, at den rigtige mønsterpakke, A til D, sidder bag på symaskinen.",
+     "sv": "Se till att rätt mönsterpaket, A till D, sitter bak på symaskinen.",
+     "en": "Check that the right pattern pack, A to D, is fitted at the back of the sewing machine.",
+     "de": "Prüfe, ob hinten das richtige Musterpaket, A bis D, eingesetzt ist."
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Still nålen øverst.",
+     "da": "Stil nålen øverst.",
+     "sv": "Ställ nålen i översta läget.",
+     "en": "Bring the needle to its highest point.",
+     "de": "Bringe die Nadel in die höchste Stellung."
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Still stingvelgeren, så stinglengden og til slutt stingbredden på fargen.",
+     "da": "Stil stingvælgeren, så stinglængden og til sidst stingbredden på farven.",
+     "sv": "Ställ stygnväljaren, sedan stygnlängden och till sist stygnbredden på färgen.",
+     "en": "Set the stitch selector, then the stitch length and finally the stitch width to the colour.",
+     "de": "Stelle den Stichwähler, dann die Stichlänge und zuletzt die Stichbreite auf die Farbe."
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Smør de merkede hullene annenhver uke når symaskinen er jevnlig i bruk. Bruker du den sjelden, smører du den helst hver gang.",
+     "da": "Smør de mærkede huller hver anden uge, når symaskinen er jævnligt i brug. Bruger du den sjældent, smører du den helst hver gang.",
+     "sv": "Smörj de märkta hålen varannan vecka när symaskinen används regelbundet. Använder du den sällan smörjer du den helst varje gång.",
+     "en": "Oil the marked holes every other week when the sewing machine is in regular use. If you rarely use it, preferably oil it every time.",
+     "de": "Öle die markierten Löcher bei regelmäßigem Gebrauch alle zwei Wochen. Benutzt du sie selten, öle sie am besten jedes Mal."
+    },
+    "mellomtittel": {
+     "no": "Stell",
+     "da": "Pleje",
+     "sv": "Skötsel",
+     "en": "Care",
+     "de": "Pflege"
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Med farger i stedet for tall skulle Husqvarna 2000 Colormatic være så enkel at du klarte deg uten bruksanvisning. Den kom i 1961 og ble laget til 1966.",
+     "da": "Med farver i stedet for tal skulle Husqvarna 2000 Colormatic være så enkel, at du klarede dig uden brugsanvisning. Den kom i 1961 og blev lavet til 1966.",
+     "sv": "Med färger i stället för siffror skulle Husqvarna 2000 Colormatic vara så enkel att du klarade dig utan bruksanvisning. Den kom 1961 och tillverkades till 1966.",
+     "en": "With colours instead of numbers, the Husqvarna 2000 Colormatic was meant to be so simple that you could manage without instructions. It appeared in 1961 and was made until 1966.",
+     "de": "Mit Farben statt Zahlen sollte die Husqvarna 2000 Colormatic so einfach sein, dass man ohne Anleitung auskam. Sie kam 1961 heraus und wurde bis 1966 gebaut."
+    },
+    "mellomtittel": {
+     "no": "Kort oppsummert",
+     "da": "Kort opsummeret",
+     "sv": "Kort sammanfattat",
+     "en": "In short",
+     "de": "Kurz zusammengefasst"
+    },
+    "kilder": [
+     "husqvarna-2000-manual-nl",
+     "heltborg-husqvarna"
+    ]
+   }
+  ],
+  "veier": [
+   {
+    "slag": "etter",
+    "til": "maskin-viking-6000",
+    "tekst": {
+     "no": "Hva het den hvite etterfølgeren i USA?",
+     "da": "Hvad hed den hvide efterfølger i USA?",
+     "sv": "Vad hette den vita efterföljaren i USA?",
+     "en": "What was its white successor called in the USA?",
+     "de": "Wie hieß die weiße Nachfolgerin in den USA?"
+    }
+   }
+  ]
+ }
 }

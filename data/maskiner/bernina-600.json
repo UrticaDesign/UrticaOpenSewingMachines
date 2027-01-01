@@ -1,534 +1,533 @@
 {
-  "id": "bernina-600",
-  "merke": "Bernina",
-  "modell": "600",
-  "klasse": "600",
-  "undermerker": [],
-  "aar_fra": 1963,
-  "aar_til": null,
-  "datering_type": "dokumentert_eksemplar",
-  "dato_presisjon": "aar",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Steckborn",
-      "region": "",
-      "land": "Sveits",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [
-    "bernina-610"
-  ],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag"
-  ],
-  "drivverk": [
-    "integrert_motor"
-  ],
-  "betjening": [
-    "fotpedal"
-  ],
-  "arm": "friarm",
-  "spoleplassering": "ukjent",
-  "gripertype": "CB",
-  "spolesystem": "",
-  "naalesystem": "705",
-  "naal_flat_side": "bak",
-  "materiale": [],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "I salg i 1963",
-        "da": "I handlen i 1963",
-        "sv": "I handeln 1963",
-        "en": "On sale in 1963",
-        "de": "1963 im Verkauf"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-600-610-700"
-      ]
-    },
-    "sted": {
-      "tekst": {
-        "no": "Steckborn, Sveits",
-        "da": "Steckborn, Schweiz",
-        "sv": "Steckborn, Schweiz",
-        "en": "Steckborn, Switzerland",
-        "de": "Steckborn, Schweiz"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Flat side bak, lang rille mot deg",
-        "da": "Flad side bagtil, lang rille mod dig",
-        "sv": "Platt sida bakåt, lång ränna mot dig",
-        "en": "Flat side at the back, long groove towards you",
-        "de": "Flache Seite hinten, lange Rille zu dir"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-600-610-700"
-      ]
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
-        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
-        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
-        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
-        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naal": {
-      "tekst": {
-        "no": "705",
-        "da": "705",
-        "sv": "705",
-        "en": "705",
-        "de": "705"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-600-610-700"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Spolen er ikke bekreftet",
-        "da": "Spolen er ikke bekræftet",
-        "sv": "Spolen är inte bekräftad",
-        "en": "The bobbin is not confirmed",
-        "de": "Die Spule ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "arm": {
-      "tekst": {
-        "no": "Friarm",
-        "da": "Friarm",
-        "sv": "Friarm",
-        "en": "Free arm",
-        "de": "Freiarm"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina",
-        "bernina-manual-600-610-700"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm og zigzagsøm",
-        "da": "Ligesøm og zigzagsøm",
-        "sv": "Raksöm och sicksacksöm",
-        "en": "Straight stitch and zigzag",
-        "de": "Geradstich und Zickzack"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Motor bak",
-        "da": "Motor bagtil",
-        "sv": "Motor baktill",
-        "en": "Motor at the back",
-        "de": "Motor hinten"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-600-610-700"
-      ]
-    },
-    "betjening": {
-      "tekst": {
-        "no": "Pedal",
-        "da": "Pedal",
-        "sv": "Pedal",
-        "en": "Pedal",
-        "de": "Pedal"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-600-610-700"
-      ]
-    },
-    "griper": {
-      "tekst": {
-        "no": "Svinger fram og tilbake. Kan åpnes uten verktøy",
-        "da": "Svinger frem og tilbage. Kan åbnes uden værktøj",
-        "sv": "Svänger fram och tillbaka. Kan öppnas utan verktyg",
-        "en": "Oscillates. Can be opened without tools",
-        "de": "Schwingt hin und her. Lässt sich ohne Werkzeug öffnen"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina",
-        "bernina-manual-600-610-700"
-      ]
-    }
-  },
-  "kjennetegn": {
-    "no": "Symaskin fra Bernina med friarm.",
-    "da": "Symaskine fra Bernina med friarm.",
-    "sv": "Symaskin från Bernina med friarm.",
-    "en": "A Bernina sewing machine with a free arm.",
-    "de": "Nähmaschine von Bernina mit Freiarm."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "600 og 700 er enkle husholdningssymaskiner med friarm.",
-          "da": "600 og 700 er enkle husholdningssymaskiner med friarm.",
-          "sv": "600 och 700 är enkla hushållssymaskiner med friarm.",
-          "en": "The 600 and 700 are simple free-arm household sewing machines.",
-          "de": "Die 600 und die 700 sind einfache Haushaltsnähmaschinen mit Freiarm."
-        },
-        "kilder": [
-          "nmv-bernina"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "På 600 kan transportøren senkes, og trykket på trykkfoten kan justeres.",
-          "da": "På 600 kan transportøren sænkes, og trykket på trykfoden kan justeres.",
-          "sv": "På 600 kan mataren sänkas och trycket på pressarfoten justeras.",
-          "en": "On the 600 the feed dogs can be lowered and the presser foot pressure adjusted.",
-          "de": "Bei der 600 lässt sich der Transporteur versenken und der Nähfußdruck einstellen."
-        },
-        "kilder": [
-          "nmv-bernina"
-        ]
-      }
-    ]
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Pynt med hånden på knappen",
-      "da": "Pynt med hånden på knappen",
-      "sv": "Dekor med handen på ratten",
-      "en": "Decoration with a hand on the knob",
-      "de": "Verzieren mit der Hand am Knopf"
-    },
-    "sporsmal": {
-      "no": "Hvordan pynter du på en symaskin uten pyntesting?",
-      "da": "Hvordan pynter du på en symaskine uden pyntesting?",
-      "sv": "Hur dekorerar du på en symaskin utan dekorstygn?",
-      "en": "How do you decorate on a sewing machine without decorative stitches?",
-      "de": "Wie verzierst du auf einer Nähmaschine ohne Zierstiche?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "Garantibeviset i en gammel manual er fylt ut i januar 1964. Da fikk en kunde sin nye Bernina 600 levert, med fem års garanti på symaskinen og to på motoren. Garantien gjaldt bare hvis kunden brukte god symaskinolje og nåler av system 705.",
-          "da": "Garantibeviset i en gammel manual er udfyldt i januar 1964. Da fik en kunde sin nye Bernina 600 leveret med fem års garanti på symaskinen og to på motoren. Garantien gjaldt kun, hvis kunden brugte god symaskineolie og nåle af system 705.",
-          "sv": "Garantibeviset i en gammal manual är ifyllt i januari 1964. Då fick en kund sin nya Bernina 600 levererad, med fem års garanti på symaskinen och två på motorn. Garantin gällde bara om kunden använde bra symaskinsolja och nålar av system 705.",
-          "en": "The guarantee certificate in an old manual was filled in in January 1964. A customer then received a new Bernina 600, with a five-year guarantee on the sewing machine and two on the motor. The guarantee applied only if the customer used good sewing machine oil and system 705 needles.",
-          "de": "Der Garantieschein in einer alten Anleitung ist im Januar 1964 ausgefüllt. Damals wurde eine neue Bernina 600 geliefert, mit fünf Jahren Garantie auf die Nähmaschine und zwei auf den Motor. Die Garantie galt nur bei gutem Nähmaschinenöl und Nadeln von System 705."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "I manualen er det satt av plass til forhandlerens notater om opplæring og hjemmebesøk. Kjøpet var altså ikke slutt i butikken.",
-          "da": "I manualen er der sat plads af til forhandlerens noter om oplæring og hjemmebesøg. Købet var altså ikke slut i butikken.",
-          "sv": "I manualen finns plats för handlarens anteckningar om undervisning och hembesök. Köpet var alltså inte slut i butiken.",
-          "en": "The manual leaves space for the dealer's notes on lessons and home visits. The purchase did not end in the shop, then.",
-          "de": "In der Anleitung ist Platz für die Notizen des Händlers zu Unterricht und Hausbesuchen. Der Kauf war im Laden also nicht zu Ende."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Bernina 600 fra Steckborn i Sveits syr rettsøm og zigzagsøm, men har ingen automatikk for pyntesting. Heftet har likevel et eget kapittel om pynt. Du senker stinglengden, og så vrir du zigzagknappen fram og tilbake mens du syr. Etter noen prøvesting blir mønsteret jevnt, lover manualen.",
-          "da": "Bernina 600 fra Steckborn i Schweiz syr ligesøm og zigzagsøm, men har ingen automatik til pyntesting. Hæftet har alligevel et eget kapitel om pynt. Du sætter stinglængden ned, og så drejer du zigzagknappen frem og tilbage, mens du syr. Efter nogle prøvesting bliver mønstret jævnt, lover manualen.",
-          "sv": "Bernina 600 från Steckborn i Schweiz syr raksöm och sicksacksöm men har ingen automatik för dekorstygn. Häftet har ändå ett eget kapitel om dekor. Du minskar stygnlängden, och sedan vrider du sicksackratten fram och tillbaka medan du syr. Efter några provstygn blir mönstret jämnt, lovar manualen.",
-          "en": "The Bernina 600 from Steckborn in Switzerland sews straight stitch and zigzag but has no automatic decorative stitches. Even so, the booklet has a chapter of its own on decoration. You reduce the stitch length, and then turn the zigzag knob back and forth as you sew. After a few practice stitches the pattern becomes even, the manual promises.",
-          "de": "Die Bernina 600 aus Steckborn in der Schweiz näht Geradstich und Zickzack, hat aber keine Automatik für Zierstiche. Das Heft hat trotzdem ein eigenes Kapitel über Verzierungen. Du verkürzt die Stichlänge und drehst dann beim Nähen den Zickzackknopf hin und her. Nach einigen Probestichen wird das Muster gleichmäßig, verspricht die Anleitung."
-        },
-        "kilder": [
-          "nmv-bernina",
-          "bernina-manual-600-610-700"
-        ],
-        "mellomtittel": {
-          "no": "Pynt for hånd",
-          "da": "Pynt med håndkraft",
-          "sv": "Dekor för hand",
-          "en": "Decorating by hand",
-          "de": "Zierde von Hand"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Heftet bærer trykkoden «63/7», trolig juli 1963. Samme år passerte Bernina én million symaskiner. En britisk samler daterer modellen flere år tidligere, til midten av 1950-årene.",
-          "da": "Hæftet bærer trykkoden «63/7», sandsynligvis juli 1963. Samme år passerede Bernina én million symaskiner. En britisk samler daterer modellen flere år tidligere, til midten af 1950'erne.",
-          "sv": "Häftet bär tryckkoden «63/7», troligen juli 1963. Samma år passerade Bernina en miljon symaskiner. En brittisk samlare daterar modellen flera år tidigare, till mitten av 1950-talet.",
-          "en": "The booklet carries the printing code «63/7», probably July 1963. In the same year Bernina passed one million sewing machines. A British collector dates the model several years earlier, to the mid-1950s.",
-          "de": "Das Heft trägt den Druckcode «63/7», wahrscheinlich Juli 1963. Im selben Jahr überschritt Bernina eine Million Nähmaschinen. Ein britischer Sammler datiert das Modell mehrere Jahre früher, auf die Mitte der 1950er-Jahre."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700",
-          "fundinguniverse-bernina",
-          "sewalot-bernina"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Den flate søsteren heter [[maskin-bernina-610|Bernina 610]]. Etterfølgeren er [[maskin-bernina-700|Bernina 700]].",
-          "da": "Den flade søster hedder [[maskin-bernina-610|Bernina 610]]. Efterfølgeren er [[maskin-bernina-700|Bernina 700]].",
-          "sv": "Den plana systern heter [[maskin-bernina-610|Bernina 610]]. Efterföljaren är [[maskin-bernina-700|Bernina 700]].",
-          "en": "Its flat-bed sister is the [[maskin-bernina-610|Bernina 610]]. Its successor is the [[maskin-bernina-700|Bernina 700]].",
-          "de": "Die flache Schwester heißt [[maskin-bernina-610|Bernina 610]]. Die Nachfolgerin ist die [[maskin-bernina-700|Bernina 700]]."
-        },
-        "kilder": []
-      },
-      {
-        "tekst": {
-          "no": "Friarm, motor bak og zigzagknapp. På toppen av armen går tråden gjennom to små øyne. Et langt spor der betyr at det er en Bernina 700.",
-          "da": "Friarm, motor bagtil og zigzagknap. På toppen af armen går tråden gennem to små øjne. Et langt spor der betyder, at det er en Bernina 700.",
-          "sv": "Friarm, motor baktill och sicksackratt. På armens ovansida går tråden genom två små öglor. Ett långt spår där betyder att det är en Bernina 700.",
-          "en": "Free arm, motor at the back and zigzag knob. On top of the arm the thread passes through two small eyes. A long slot there means it is a Bernina 700.",
-          "de": "Freiarm, Motor hinten und Zickzackknopf. Oben auf dem Arm läuft der Faden durch zwei kleine Ösen. Ein langer Schlitz dort bedeutet, dass es eine Bernina 700 ist."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "mellomtittel": {
-          "no": "Slik kjenner du den igjen",
-          "da": "Sådan kender du den igen",
-          "sv": "Så känner du igen den",
-          "en": "How to recognise it",
-          "de": "So erkennst du sie"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Sett nålen og trådgiveren øverst.",
-          "da": "Sæt nålen og trådgiveren øverst.",
-          "sv": "Ställ nålen och trådgivaren överst.",
-          "en": "Raise the needle and the take-up lever to the top.",
-          "de": "Stelle Nadel und Fadenhebel ganz nach oben."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "mellomtittel": {
-          "no": "Træ overtråden",
-          "da": "Tråd overtråden",
-          "sv": "Trä övertråden",
-          "en": "Thread the upper thread",
-          "de": "Oberfaden einfädeln"
-        },
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Før tråden fra snellen gjennom det bakerste og så det fremste øyet på toppen.",
-          "da": "Før tråden fra trådrullen gennem det bageste og så det forreste øje på toppen.",
-          "sv": "För tråden från trådrullen genom den bakre och sedan den främre öglan på ovansidan.",
-          "en": "Take the thread from the spool through the rear and then the front eye on the top.",
-          "de": "Führe den Faden von der Garnrolle oben durch die hintere und dann die vordere Öse."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Før den ned mellom spenningsskivene og opp til trådgiveren.",
-          "da": "Før den ned mellem spændingsskiverne og op til trådgiveren.",
-          "sv": "För ner den mellan spänningsskivorna och upp till trådgivaren.",
-          "en": "Take it down between the tension discs and up to the take-up lever.",
-          "de": "Führe ihn zwischen den Spannungsscheiben hinunter und hinauf zum Fadenhebel."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Før den ned bak pinnen og gjennom føringen på nålholderen, og træ nålen forfra og bakover.",
-          "da": "Før den ned bag pinden og gennem føringen på nåleholderen, og tråd nålen forfra og bagud.",
-          "sv": "För ner den bakom pinnen och genom trådledaren på nålhållaren, och trä nålen framifrån och bakåt.",
-          "en": "Take it down behind the pin and through the guide on the needle holder, and thread the needle from front to back.",
-          "de": "Führe ihn hinter dem Stift hinunter und durch die Führung am Nadelhalter, und fädle die Nadel von vorn nach hinten ein."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Går Bernina 600 verken fram eller tilbake, eller lager den en uvanlig høy lyd, sitter det trolig tråd i griperen.",
-          "da": "Går Bernina 600 hverken frem eller tilbage, eller laver den en usædvanlig høj lyd, sidder der nok tråd i griberen.",
-          "sv": "Går Bernina 600 varken framåt eller bakåt, eller låter den ovanligt högt, sitter det troligen tråd i griparen.",
-          "en": "If the Bernina 600 goes neither forwards nor backwards, or makes an unusually loud noise, there is probably thread in the hook.",
-          "de": "Läuft die Bernina 600 weder vorwärts noch rückwärts oder macht sie ungewöhnlich laute Geräusche, sitzt wahrscheinlich ein Faden im Greifer."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "mellomtittel": {
-          "no": "Når den bråker eller står fast",
-          "da": "Når den larmer eller står fast",
-          "sv": "När den låter illa eller står fast",
-          "en": "When it is noisy or stuck",
-          "de": "Wenn sie laut ist oder feststeckt"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Trekk ut støpselet, og sett nålen øverst.",
-          "da": "Træk stikket ud, og sæt nålen øverst.",
-          "sv": "Dra ur kontakten och ställ nålen överst.",
-          "en": "Pull out the plug, and raise the needle to the top.",
-          "de": "Zieh den Stecker und stelle die Nadel ganz nach oben."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Trykk ned fjærspaken til venstre for griperen med venstre tommel. Da svinger låsebøylen ned.",
-          "da": "Tryk fjederhåndtaget til venstre for griberen ned med venstre tommelfinger. Så svinger låsebøjlen ned.",
-          "sv": "Tryck ner fjäderspaken till vänster om griparen med vänster tumme. Då svänger låsbygeln ner.",
-          "en": "Press down the spring lever to the left of the hook with your left thumb. The locking bar then swings down.",
-          "de": "Drücke den Federhebel links vom Greifer mit dem linken Daumen hinunter. Dann klappt der Verschlussbügel herunter."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Ta ut spolehuset og skyttelen, og børst bort tråd og støv.",
-          "da": "Tag spolehuset og skytten ud, og børst tråd og støv væk.",
-          "sv": "Ta ut spolkapseln och skytteln och borsta bort tråd och damm.",
-          "en": "Take out the bobbin case and the shuttle, and brush away thread and dust.",
-          "de": "Nimm Spulenkapsel und Greifer heraus und bürste Fäden und Staub weg."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Sett inn skyttelen, lukk låsebøylen og kontroller at den har låst seg.",
-          "da": "Sæt skytten i, luk låsebøjlen, og kontrollér, at den har låst sig.",
-          "sv": "Sätt i skytteln, stäng låsbygeln och kontrollera att den har låst sig.",
-          "en": "Insert the shuttle, close the locking bar and check that it has locked.",
-          "de": "Setze den Greifer ein, schließe den Verschlussbügel und prüfe, ob er eingerastet ist."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Sett inn spolehuset.",
-          "da": "Sæt spolehuset i.",
-          "sv": "Sätt i spolkapseln.",
-          "en": "Insert the bobbin case.",
-          "de": "Setze die Spulenkapsel ein."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Spaken som løfter trykkfoten, er også trådkutter. Kjøp god tråd: én knute kan brekke nålen og i verste fall skade stingplaten, og den reparasjonen koster mer enn tråden.",
-          "da": "Håndtaget, der løfter trykfoden, er også trådkniv. Køb god tråd: én knude kan knække nålen og i værste fald skade stingpladen, og den reparation koster mere end tråden.",
-          "sv": "Spaken som lyfter pressarfoten är också trådkniv. Köp bra tråd: en enda knut kan bryta av nålen och i värsta fall skada stygnplåten, och den reparationen kostar mer än tråden.",
-          "en": "The lever that lifts the presser foot is also a thread cutter. Buy good thread: a single knot can break the needle and at worst damage the needle plate, and that repair costs more than the thread.",
-          "de": "Der Hebel, der den Nähfuß hebt, ist auch Fadenabschneider. Kaufe guten Faden: Ein einziger Knoten kann die Nadel brechen und schlimmstenfalls die Stichplatte beschädigen, und diese Reparatur kostet mehr als der Faden."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ],
-        "mellomtittel": {
-          "no": "Tips når du syr",
-          "da": "Tips, når du syr",
-          "sv": "Tips när du syr",
-          "en": "Tips when you sew",
-          "de": "Tipps beim Nähen"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Går den tregt etter å ha stått, kan oljen være kald, gammel eller borte. La den stå varmt en time, og smør så ved de røde merkene.",
-          "da": "Går den trægt efter at have stået, kan olien være kold, gammel eller væk. Lad den stå varmt en time, og smør så ved de røde mærker.",
-          "sv": "Går den trögt efter att ha stått kan oljan vara kall, gammal eller borta. Låt den stå varmt en timme och smörj sedan vid de röda märkena.",
-          "en": "If it runs stiffly after standing, the oil may be cold, old or gone. Leave it somewhere warm for an hour, then oil at the red marks.",
-          "de": "Läuft sie nach langem Stehen träge, kann das Öl kalt, alt oder verschwunden sein. Lass sie eine Stunde warm stehen und öle dann an den roten Marken."
-        },
-        "kilder": [
-          "bernina-manual-600-610-700"
-        ]
-      }
-    ],
-    "veier": [
-      {
-        "slag": "samtidig",
-        "til": "maskin-bernina-610",
-        "tekst": {
-          "no": "Den samme symaskinen med flat plate.",
-          "da": "Den samme symaskine med flad plade.",
-          "sv": "Samma symaskin med plan platta.",
-          "en": "The same sewing machine with a flat bed.",
-          "de": "Dieselbe Nähmaschine mit Flachbett."
-        }
-      },
-      {
-        "slag": "etter",
-        "til": "maskin-bernina-700",
-        "tekst": {
-          "no": "Etterfølgeren, der tråden legges i et spor.",
-          "da": "Efterfølgeren, hvor tråden lægges i et spor.",
-          "sv": "Efterföljaren, där tråden läggs i ett spår.",
-          "en": "The successor, where the thread is laid in a slot.",
-          "de": "Die Nachfolgerin, bei der der Faden in einen Schlitz gelegt wird."
-        }
-      }
-    ],
-    "erstatter_omtale": true
+ "id": "bernina-600",
+ "merke": "Bernina",
+ "modell": "600",
+ "klasse": "600",
+ "undermerker": [],
+ "aar_fra": 1963,
+ "aar_til": null,
+ "datering_type": "dokumentert_eksemplar",
+ "dato_presisjon": "aar",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Steckborn",
+   "region": "",
+   "land": "Sveits",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [
+  "bernina-610"
+ ],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag"
+ ],
+ "drivverk": [
+  "integrert_motor"
+ ],
+ "betjening": [
+  "fotpedal"
+ ],
+ "arm": "friarm",
+ "spoleplassering": "ukjent",
+ "gripertype": "CB",
+ "spolesystem": "",
+ "naalesystem": "705",
+ "naal_flat_side": "bak",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "I salg i 1963",
+    "da": "I handlen i 1963",
+    "sv": "I handeln 1963",
+    "en": "On sale in 1963",
+    "de": "1963 im Verkauf"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-600-610-700"
+   ]
+  },
+  "sted": {
+   "tekst": {
+    "no": "Steckborn, Sveits",
+    "da": "Steckborn, Schweiz",
+    "sv": "Steckborn, Schweiz",
+    "en": "Steckborn, Switzerland",
+    "de": "Steckborn, Schweiz"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Flat side bak, lang rille mot deg",
+    "da": "Flad side bagtil, lang rille mod dig",
+    "sv": "Platt sida bakåt, lång ränna mot dig",
+    "en": "Flat side at the back, long groove towards you",
+    "de": "Flache Seite hinten, lange Rille zu dir"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-600-610-700"
+   ]
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+    "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+    "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+    "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+    "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naal": {
+   "tekst": {
+    "no": "705",
+    "da": "705",
+    "sv": "705",
+    "en": "705",
+    "de": "705"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-600-610-700"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Spolen er ikke bekreftet",
+    "da": "Spolen er ikke bekræftet",
+    "sv": "Spolen är inte bekräftad",
+    "en": "The bobbin is not confirmed",
+    "de": "Die Spule ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "arm": {
+   "tekst": {
+    "no": "Friarm",
+    "da": "Friarm",
+    "sv": "Friarm",
+    "en": "Free arm",
+    "de": "Freiarm"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina",
+    "bernina-manual-600-610-700"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm og zigzagsøm",
+    "da": "Ligesøm og zigzagsøm",
+    "sv": "Raksöm och sicksacksöm",
+    "en": "Straight stitch and zigzag",
+    "de": "Geradstich und Zickzack"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Motor bak",
+    "da": "Motor bagtil",
+    "sv": "Motor baktill",
+    "en": "Motor at the back",
+    "de": "Motor hinten"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-600-610-700"
+   ]
+  },
+  "betjening": {
+   "tekst": {
+    "no": "Pedal",
+    "da": "Pedal",
+    "sv": "Pedal",
+    "en": "Pedal",
+    "de": "Pedal"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-600-610-700"
+   ]
+  },
+  "griper": {
+   "tekst": {
+    "no": "Svinger fram og tilbake. Kan åpnes uten verktøy",
+    "da": "Svinger frem og tilbage. Kan åbnes uden værktøj",
+    "sv": "Svänger fram och tillbaka. Kan öppnas utan verktyg",
+    "en": "Oscillates. Can be opened without tools",
+    "de": "Schwingt hin und her. Lässt sich ohne Werkzeug öffnen"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina",
+    "bernina-manual-600-610-700"
+   ]
+  }
+ },
+ "kjennetegn": {
+  "no": "Symaskin fra Bernina med friarm.",
+  "da": "Symaskine fra Bernina med friarm.",
+  "sv": "Symaskin från Bernina med friarm.",
+  "en": "A Bernina sewing machine with a free arm.",
+  "de": "Nähmaschine von Bernina mit Freiarm."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "600 og 700 er enkle husholdningssymaskiner med friarm.",
+     "da": "600 og 700 er enkle husholdningssymaskiner med friarm.",
+     "sv": "600 och 700 är enkla hushållssymaskiner med friarm.",
+     "en": "The 600 and 700 are simple free-arm household sewing machines.",
+     "de": "Die 600 und die 700 sind einfache Haushaltsnähmaschinen mit Freiarm."
+    },
+    "kilder": [
+     "nmv-bernina"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "På 600 kan transportøren senkes, og trykket på trykkfoten kan justeres.",
+     "da": "På 600 kan transportøren sænkes, og trykket på trykfoden kan justeres.",
+     "sv": "På 600 kan mataren sänkas och trycket på pressarfoten justeras.",
+     "en": "On the 600 the feed dogs can be lowered and the presser foot pressure adjusted.",
+     "de": "Bei der 600 lässt sich der Transporteur versenken und der Nähfußdruck einstellen."
+    },
+    "kilder": [
+     "nmv-bernina"
+    ]
+   }
+  ]
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Pynt med hånden på knappen",
+   "da": "Pynt med hånden på knappen",
+   "sv": "Dekor med handen på ratten",
+   "en": "Decoration with a hand on the knob",
+   "de": "Verzieren mit der Hand am Knopf"
+  },
+  "sporsmal": {
+   "no": "Hvordan pynter du på en symaskin uten pyntesting?",
+   "da": "Hvordan pynter du på en symaskine uden pyntesting?",
+   "sv": "Hur dekorerar du på en symaskin utan dekorstygn?",
+   "en": "How do you decorate on a sewing machine without decorative stitches?",
+   "de": "Wie verzierst du auf einer Nähmaschine ohne Zierstiche?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "Garantibeviset i en gammel manual er fylt ut i januar 1964. Da fikk en kunde sin nye Bernina 600 levert, med fem års garanti på symaskinen og to på motoren. Garantien gjaldt bare hvis kunden brukte god symaskinolje og nåler av system 705.",
+     "da": "Garantibeviset i en gammel manual er udfyldt i januar 1964. Da fik en kunde sin nye Bernina 600 leveret med fem års garanti på symaskinen og to på motoren. Garantien gjaldt kun, hvis kunden brugte god symaskineolie og nåle af system 705.",
+     "sv": "Garantibeviset i en gammal manual är ifyllt i januari 1964. Då fick en kund sin nya Bernina 600 levererad, med fem års garanti på symaskinen och två på motorn. Garantin gällde bara om kunden använde bra symaskinsolja och nålar av system 705.",
+     "en": "The guarantee certificate in an old manual was filled in in January 1964. A customer then received a new Bernina 600, with a five-year guarantee on the sewing machine and two on the motor. The guarantee applied only if the customer used good sewing machine oil and system 705 needles.",
+     "de": "Der Garantieschein in einer alten Anleitung ist im Januar 1964 ausgefüllt. Damals wurde eine neue Bernina 600 geliefert, mit fünf Jahren Garantie auf die Nähmaschine und zwei auf den Motor. Die Garantie galt nur bei gutem Nähmaschinenöl und Nadeln von System 705."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "I manualen er det satt av plass til forhandlerens notater om opplæring og hjemmebesøk. Kjøpet var altså ikke slutt i butikken.",
+     "da": "I manualen er der sat plads af til forhandlerens noter om oplæring og hjemmebesøg. Købet var altså ikke slut i butikken.",
+     "sv": "I manualen finns plats för handlarens anteckningar om undervisning och hembesök. Köpet var alltså inte slut i butiken.",
+     "en": "The manual leaves space for the dealer's notes on lessons and home visits. The purchase did not end in the shop, then.",
+     "de": "In der Anleitung ist Platz für die Notizen des Händlers zu Unterricht und Hausbesuchen. Der Kauf war im Laden also nicht zu Ende."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Bernina 600 fra Steckborn i Sveits syr rettsøm og zigzagsøm, men har ingen automatikk for pyntesting. Heftet har likevel et eget kapittel om pynt. Du senker stinglengden, og så vrir du zigzagknappen fram og tilbake mens du syr. Etter noen prøvesting blir mønsteret jevnt, lover manualen.",
+     "da": "Bernina 600 fra Steckborn i Schweiz syr ligesøm og zigzagsøm, men har ingen automatik til pyntesting. Hæftet har alligevel et eget kapitel om pynt. Du sætter stinglængden ned, og så drejer du zigzagknappen frem og tilbage, mens du syr. Efter nogle prøvesting bliver mønstret jævnt, lover manualen.",
+     "sv": "Bernina 600 från Steckborn i Schweiz syr raksöm och sicksacksöm men har ingen automatik för dekorstygn. Häftet har ändå ett eget kapitel om dekor. Du minskar stygnlängden, och sedan vrider du sicksackratten fram och tillbaka medan du syr. Efter några provstygn blir mönstret jämnt, lovar manualen.",
+     "en": "The Bernina 600 from Steckborn in Switzerland sews straight stitch and zigzag but has no automatic decorative stitches. Even so, the booklet has a chapter of its own on decoration. You reduce the stitch length, and then turn the zigzag knob back and forth as you sew. After a few practice stitches the pattern becomes even, the manual promises.",
+     "de": "Die Bernina 600 aus Steckborn in der Schweiz näht Geradstich und Zickzack, hat aber keine Automatik für Zierstiche. Das Heft hat trotzdem ein eigenes Kapitel über Verzierungen. Du verkürzt die Stichlänge und drehst dann beim Nähen den Zickzackknopf hin und her. Nach einigen Probestichen wird das Muster gleichmäßig, verspricht die Anleitung."
+    },
+    "kilder": [
+     "nmv-bernina",
+     "bernina-manual-600-610-700"
+    ],
+    "mellomtittel": {
+     "no": "Pynt for hånd",
+     "da": "Pynt med håndkraft",
+     "sv": "Dekor för hand",
+     "en": "Decorating by hand",
+     "de": "Zierde von Hand"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Heftet bærer trykkoden «63/7», trolig juli 1963. Samme år passerte Bernina én million symaskiner.",
+     "da": "Hæftet bærer trykkoden «63/7», sandsynligvis juli 1963. Samme år passerede Bernina én million symaskiner.",
+     "sv": "Häftet bär tryckkoden «63/7», troligen juli 1963. Samma år passerade Bernina en miljon symaskiner.",
+     "en": "The booklet carries the printing code «63/7», probably July 1963. In the same year Bernina passed one million sewing machines.",
+     "de": "Das Heft trägt den Druckcode «63/7», wahrscheinlich Juli 1963. Im selben Jahr überschritt Bernina eine Million Nähmaschinen."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700",
+     "wikipedia-bernina-de"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Den flate søsteren heter [[maskin-bernina-610|Bernina 610]]. Etterfølgeren er [[maskin-bernina-700|Bernina 700]].",
+     "da": "Den flade søster hedder [[maskin-bernina-610|Bernina 610]]. Efterfølgeren er [[maskin-bernina-700|Bernina 700]].",
+     "sv": "Den plana systern heter [[maskin-bernina-610|Bernina 610]]. Efterföljaren är [[maskin-bernina-700|Bernina 700]].",
+     "en": "Its flat-bed sister is the [[maskin-bernina-610|Bernina 610]]. Its successor is the [[maskin-bernina-700|Bernina 700]].",
+     "de": "Die flache Schwester heißt [[maskin-bernina-610|Bernina 610]]. Die Nachfolgerin ist die [[maskin-bernina-700|Bernina 700]]."
+    },
+    "kilder": []
+   },
+   {
+    "tekst": {
+     "no": "Friarm, motor bak og zigzagknapp. På toppen av armen går tråden gjennom to små øyne. Et langt spor der betyr at det er en Bernina 700.",
+     "da": "Friarm, motor bagtil og zigzagknap. På toppen af armen går tråden gennem to små øjne. Et langt spor der betyder, at det er en Bernina 700.",
+     "sv": "Friarm, motor baktill och sicksackratt. På armens ovansida går tråden genom två små öglor. Ett långt spår där betyder att det är en Bernina 700.",
+     "en": "Free arm, motor at the back and zigzag knob. On top of the arm the thread passes through two small eyes. A long slot there means it is a Bernina 700.",
+     "de": "Freiarm, Motor hinten und Zickzackknopf. Oben auf dem Arm läuft der Faden durch zwei kleine Ösen. Ein langer Schlitz dort bedeutet, dass es eine Bernina 700 ist."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "mellomtittel": {
+     "no": "Slik kjenner du den igjen",
+     "da": "Sådan kender du den igen",
+     "sv": "Så känner du igen den",
+     "en": "How to recognise it",
+     "de": "So erkennst du sie"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Sett nålen og trådgiveren øverst.",
+     "da": "Sæt nålen og trådgiveren øverst.",
+     "sv": "Ställ nålen och trådgivaren överst.",
+     "en": "Raise the needle and the take-up lever to the top.",
+     "de": "Stelle Nadel und Fadenhebel ganz nach oben."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "mellomtittel": {
+     "no": "Træ overtråden",
+     "da": "Tråd overtråden",
+     "sv": "Trä övertråden",
+     "en": "Thread the upper thread",
+     "de": "Oberfaden einfädeln"
+    },
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Før tråden fra snellen gjennom det bakerste og så det fremste øyet på toppen.",
+     "da": "Før tråden fra trådrullen gennem det bageste og så det forreste øje på toppen.",
+     "sv": "För tråden från trådrullen genom den bakre och sedan den främre öglan på ovansidan.",
+     "en": "Take the thread from the spool through the rear and then the front eye on the top.",
+     "de": "Führe den Faden von der Garnrolle oben durch die hintere und dann die vordere Öse."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Før den ned mellom spenningsskivene og opp til trådgiveren.",
+     "da": "Før den ned mellem spændingsskiverne og op til trådgiveren.",
+     "sv": "För ner den mellan spänningsskivorna och upp till trådgivaren.",
+     "en": "Take it down between the tension discs and up to the take-up lever.",
+     "de": "Führe ihn zwischen den Spannungsscheiben hinunter und hinauf zum Fadenhebel."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Før den ned bak pinnen og gjennom føringen på nålholderen, og træ nålen forfra og bakover.",
+     "da": "Før den ned bag pinden og gennem føringen på nåleholderen, og tråd nålen forfra og bagud.",
+     "sv": "För ner den bakom pinnen och genom trådledaren på nålhållaren, och trä nålen framifrån och bakåt.",
+     "en": "Take it down behind the pin and through the guide on the needle holder, and thread the needle from front to back.",
+     "de": "Führe ihn hinter dem Stift hinunter und durch die Führung am Nadelhalter, und fädle die Nadel von vorn nach hinten ein."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Går Bernina 600 verken fram eller tilbake, eller lager den en uvanlig høy lyd, sitter det trolig tråd i griperen.",
+     "da": "Går Bernina 600 hverken frem eller tilbage, eller laver den en usædvanlig høj lyd, sidder der nok tråd i griberen.",
+     "sv": "Går Bernina 600 varken framåt eller bakåt, eller låter den ovanligt högt, sitter det troligen tråd i griparen.",
+     "en": "If the Bernina 600 goes neither forwards nor backwards, or makes an unusually loud noise, there is probably thread in the hook.",
+     "de": "Läuft die Bernina 600 weder vorwärts noch rückwärts oder macht sie ungewöhnlich laute Geräusche, sitzt wahrscheinlich ein Faden im Greifer."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "mellomtittel": {
+     "no": "Når den bråker eller står fast",
+     "da": "Når den larmer eller står fast",
+     "sv": "När den låter illa eller står fast",
+     "en": "When it is noisy or stuck",
+     "de": "Wenn sie laut ist oder feststeckt"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Trekk ut støpselet, og sett nålen øverst.",
+     "da": "Træk stikket ud, og sæt nålen øverst.",
+     "sv": "Dra ur kontakten och ställ nålen överst.",
+     "en": "Pull out the plug, and raise the needle to the top.",
+     "de": "Zieh den Stecker und stelle die Nadel ganz nach oben."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Trykk ned fjærspaken til venstre for griperen med venstre tommel. Da svinger låsebøylen ned.",
+     "da": "Tryk fjederhåndtaget til venstre for griberen ned med venstre tommelfinger. Så svinger låsebøjlen ned.",
+     "sv": "Tryck ner fjäderspaken till vänster om griparen med vänster tumme. Då svänger låsbygeln ner.",
+     "en": "Press down the spring lever to the left of the hook with your left thumb. The locking bar then swings down.",
+     "de": "Drücke den Federhebel links vom Greifer mit dem linken Daumen hinunter. Dann klappt der Verschlussbügel herunter."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Ta ut spolehuset og skyttelen, og børst bort tråd og støv.",
+     "da": "Tag spolehuset og skytten ud, og børst tråd og støv væk.",
+     "sv": "Ta ut spolkapseln och skytteln och borsta bort tråd och damm.",
+     "en": "Take out the bobbin case and the shuttle, and brush away thread and dust.",
+     "de": "Nimm Spulenkapsel und Greifer heraus und bürste Fäden und Staub weg."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Sett inn skyttelen, lukk låsebøylen og kontroller at den har låst seg.",
+     "da": "Sæt skytten i, luk låsebøjlen, og kontrollér, at den har låst sig.",
+     "sv": "Sätt i skytteln, stäng låsbygeln och kontrollera att den har låst sig.",
+     "en": "Insert the shuttle, close the locking bar and check that it has locked.",
+     "de": "Setze den Greifer ein, schließe den Verschlussbügel und prüfe, ob er eingerastet ist."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Sett inn spolehuset.",
+     "da": "Sæt spolehuset i.",
+     "sv": "Sätt i spolkapseln.",
+     "en": "Insert the bobbin case.",
+     "de": "Setze die Spulenkapsel ein."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Spaken som løfter trykkfoten, er også trådkutter. Kjøp god tråd: én knute kan brekke nålen og i verste fall skade stingplaten, og den reparasjonen koster mer enn tråden.",
+     "da": "Håndtaget, der løfter trykfoden, er også trådkniv. Køb god tråd: én knude kan knække nålen og i værste fald skade stingpladen, og den reparation koster mere end tråden.",
+     "sv": "Spaken som lyfter pressarfoten är också trådkniv. Köp bra tråd: en enda knut kan bryta av nålen och i värsta fall skada stygnplåten, och den reparationen kostar mer än tråden.",
+     "en": "The lever that lifts the presser foot is also a thread cutter. Buy good thread: a single knot can break the needle and at worst damage the needle plate, and that repair costs more than the thread.",
+     "de": "Der Hebel, der den Nähfuß hebt, ist auch Fadenabschneider. Kaufe guten Faden: Ein einziger Knoten kann die Nadel brechen und schlimmstenfalls die Stichplatte beschädigen, und diese Reparatur kostet mehr als der Faden."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ],
+    "mellomtittel": {
+     "no": "Tips når du syr",
+     "da": "Tips, når du syr",
+     "sv": "Tips när du syr",
+     "en": "Tips when you sew",
+     "de": "Tipps beim Nähen"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Går den tregt etter å ha stått, kan oljen være kald, gammel eller borte. La den stå varmt en time, og smør så ved de røde merkene.",
+     "da": "Går den trægt efter at have stået, kan olien være kold, gammel eller væk. Lad den stå varmt en time, og smør så ved de røde mærker.",
+     "sv": "Går den trögt efter att ha stått kan oljan vara kall, gammal eller borta. Låt den stå varmt en timme och smörj sedan vid de röda märkena.",
+     "en": "If it runs stiffly after standing, the oil may be cold, old or gone. Leave it somewhere warm for an hour, then oil at the red marks.",
+     "de": "Läuft sie nach langem Stehen träge, kann das Öl kalt, alt oder verschwunden sein. Lass sie eine Stunde warm stehen und öle dann an den roten Marken."
+    },
+    "kilder": [
+     "bernina-manual-600-610-700"
+    ]
+   }
+  ],
+  "veier": [
+   {
+    "slag": "samtidig",
+    "til": "maskin-bernina-610",
+    "tekst": {
+     "no": "Den samme symaskinen med flat plate.",
+     "da": "Den samme symaskine med flad plade.",
+     "sv": "Samma symaskin med plan platta.",
+     "en": "The same sewing machine with a flat bed.",
+     "de": "Dieselbe Nähmaschine mit Flachbett."
+    }
+   },
+   {
+    "slag": "etter",
+    "til": "maskin-bernina-700",
+    "tekst": {
+     "no": "Etterfølgeren, der tråden legges i et spor.",
+     "da": "Efterfølgeren, hvor tråden lægges i et spor.",
+     "sv": "Efterföljaren, där tråden läggs i ett spår.",
+     "en": "The successor, where the thread is laid in a slot.",
+     "de": "Die Nachfolgerin, bei der der Faden in einen Schlitz gelegt wird."
+    }
+   }
+  ],
+  "erstatter_omtale": true
+ }
 }

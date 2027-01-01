@@ -79,17 +79,6 @@ sources:
     sosial_kilde: false
     rettigheter: "aapen_lisens"
     hva_kilden_skrev: "Pfaff 130 laget i Kaiserslautern i 1951, serienummer 4582238. Senkbar i skap, med fottråkke. Zigzagsøm og sying med tvillingnål. Nesten uten pynt."
-  - nr: 509
-    id: "singer-pfaff-historie"
-    tittel: "Pfaff, om oss"
-    url: "https://www.singer.com/pages/pfaff-about-us"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "Produsentens egen historie. Firmaet Pfaff ble grunnlagt i 1862, passerte én million symaskiner i 1910 og lanserte Pfaff 130 i 1932."
 ---
 
 # Pfaff 130
@@ -122,7 +111,7 @@ Du kan lage egne pyntesømmer ved å veksle mellom rettsøm og zigzagsøm i ulik
 
 ## Opplysninger
 
-- **Produsert:** Omtrent 1934–1954 (103, 404, 413, 418, 421, 509)
+- **Produsert:** Omtrent 1934–1954 (103, 404, 413, 418, 421)
 - **Laget i:** Kaiserslautern, Tyskland (404, 418, 421)
 - **Sting:** Rettsøm og zigzagsøm, forover og bakover (103, 404, 418, 421)
 - **Drivverk:** Tråkke eller påbygd motor (103, 404, 418, 421)

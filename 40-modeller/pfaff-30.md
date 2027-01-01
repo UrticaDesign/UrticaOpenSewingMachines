@@ -68,17 +68,6 @@ sources:
     sosial_kilde: false
     rettigheter: "fri"
     hva_kilden_skrev: "Oppgir at modell 30 ble laget fra 1933 til 1950. Denne er fra 1950, serienummer 4035015, en av de siste. Flat seng, syr forover og bakover, tråkke med lærreim, i skap av finert tre."
-  - nr: 509
-    id: "singer-pfaff-historie"
-    tittel: "Pfaff, om oss"
-    url: "https://www.singer.com/pages/pfaff-about-us"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "Produsentens egen historie. Firmaet Pfaff ble grunnlagt i 1862, passerte én million symaskiner i 1910 og lanserte Pfaff 130 i 1932."
 ---
 
 # Pfaff 30
@@ -108,7 +97,7 @@ Skyttelen på Pfaff 30 kan tas rett ut, og det gjør rengjøringen enklere. Elle
 ## Opplysninger
 
 - **Produsert:** Omtrent 1933 til 1950-årene (413, 419, 420)
-- **Laget i:** Kaiserslautern, Tyskland (116, 420, 509)
+- **Laget i:** Kaiserslautern, Tyskland (116, 420)
 - **Sting:** Rettsøm (116, 419)
 - **Drivverk:** Tråkke. Motor kan være ettermontert. (116, 419, 420)
 - **Arm:** Flat plate (419, 420)

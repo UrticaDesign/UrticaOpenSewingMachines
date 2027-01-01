@@ -57,28 +57,6 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Oppgir klasse 21-1 og 21-2 til 1955–1961 og 21 A og 21 E til 1961–1966. A og E har løse mønsterhjul."
-  - nr: 508
-    id: "singer-husqvarna-historie"
-    tittel: "Husqvarna Viking, vår historie"
-    url: "https://www.singer.com/pages/husqvarna-viking-our-history"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "ikke_testet"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "Produsentens egen historie. Første friarm med zigzagsøm i 1947. Klasse 20 kom i 1953 med gir og griper som ikke setter seg fast. Modell 2000 kom i 1960 med fargekodede innstillinger og automatisk mating for elastiske sting."
-  - nr: 511
-    id: "fiddlebase-husqvarna"
-    tittel: "Husqvarna"
-    url: "https://www.fiddlebase.com/swedish-machines/sewing-machines/miscellaneous/husqvarna/"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk symaskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 symaskiner i året fra 1951. Kjøpt av Electrolux i 1977."
 ---
 
 # Husqvarna 2000 Colormatic
@@ -115,7 +93,7 @@ Egentlig trenger du ikke denne boken, skriver Husqvarna i den nederlandske bruks
 
 Det var fargene som skulle gjøre det enkelt. Hvert mønster har sin: gult, grønt, rødt eller blått, og lilla for den usynlige falden. Du finner fargen, stiller tre knapper på den og syr. På Husqvarna 21 E måtte du i stedet lese tall av en nøkkel av plast. (115, 124)
 
-Navnet pekte framover. I 1960-årene lå år 2000 langt unna, og ordet kan ha klingt av framtid. Det er en gjetning, for firmaet forklarer det ikke. Selv daterer firmaet modellen til 1960, mens en dansk modelliste sier 1961. (508, 503)
+Navnet pekte framover. I 1960-årene lå år 2000 langt unna, og ordet kan ha klingt av framtid. Det er en gjetning, for ingen forklaring er funnet. En dansk modelliste daterer modellen til 1961. (503)
 
 Ikke alt var like framtidsrettet. Nye syntetiske stoffer burde sys med syntetisk tråd, men den ga «nog geen bevredigend resultaat», ennå ikke tilfredsstillende resultat. Heftet anbefalte derfor bomullstråd inntil videre. Det er uvanlig ærlig i et hefte som skal gjøre kjøperen fornøyd. (115)
 
@@ -141,14 +119,14 @@ Smør de merkede hullene annenhver uke når symaskinen er jevnlig i bruk. Bruker
 
 ### Kort oppsummert
 
-Med farger i stedet for tall skulle Husqvarna 2000 Colormatic være så enkel at du klarte deg uten bruksanvisning. Den kom i 1960 eller 1961 og ble laget til 1966. (115, 508, 503)
+Med farger i stedet for tall skulle Husqvarna 2000 Colormatic være så enkel at du klarte deg uten bruksanvisning. Den kom i 1961 og ble laget til 1966. (115, 503)
 
 
 ## Opplysninger
 
-- **Produsert:** 1961–1966 (503, 508)
-- **Laget i:** Sverige (115, 426, 511)
-- **Sting:** Rettsøm, zigzagsøm og pyntesting (115, 508)
+- **Produsert:** 1961–1966 (503)
+- **Laget i:** Sverige (115, 426)
+- **Sting:** Rettsøm, zigzagsøm og pyntesting (115)
 - **Drivverk:** Elektrisk motor (115). Hvor motoren sitter, er ikke bekreftet.
 - **Betjening:** Fotpedal (115)
 - **Arm:** Friarm (115, 503)
