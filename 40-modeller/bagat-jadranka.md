@@ -49,9 +49,9 @@ sources:
     tittel: "Jadranka"
     url: "https://www.bagat.hr/jadranka"
     ressurstype: "nettside"
-    status: "approved"
+    status: "unchecked"
     lenkestatus: "virker"
-    kontrollert_dato: "2026-12-31"
+    kontrollert_dato: ""
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Produktside for symaskinen Jadranka som selges i dag. Skriver at den har navn etter Adriaterhavet. KI har lest et sammendrag."
@@ -72,8 +72,6 @@ Jugoslavisk rettsømsmaskin fra Zadar.
 ## Historien
 
 Mekanikeren Šime Pavić gjorde konstruksjonen ferdig i Zadar i Kroatia i 1955. Serieproduksjonen på fabrikken begynte i 1958, med lisens fra Necchi. I 1969 var over 100 000 symaskiner laget. (596)
-
-Bagat selger i dag en symaskin med samme navn og forklarer det med Adriaterhavet, Jadransko more på kroatisk. Om det også var grunnen den gangen, er ikke kjent. (5578)
 
 
 ## Dette er spesielt

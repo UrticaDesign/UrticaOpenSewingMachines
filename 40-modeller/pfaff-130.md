@@ -40,9 +40,9 @@ sources:
     tittel: "Pfaff 130-6 mit Anbaumotor"
     url: "https://rlp.museum-digital.de/object/131657"
     ressurstype: "museum"
-    status: "approved"
+    status: "unchecked"
     lenkestatus: "virker"
-    kontrollert_dato: "2026-12-29"
+    kontrollert_dato: ""
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Symaskin med serienummer 3737071, laget i Kaiserslautern i 1942. Flat seng, zigzagsøm, sying forover og bakover, drevet med tråkke eller påbygd motor. Inventarnummer RKF 3178."
