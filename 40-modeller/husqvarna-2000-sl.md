@@ -56,6 +56,10 @@ Kunne en symaskin lages slik at den aldri ble foreldet?
 
 Husqvarna 2000 SL er en hvit og brun symaskin fra årene 1973 til 1982. Mønstrene sitter på løse hjul, fire til åtte etter utgaven. Numrene 6430 til 6460 hører til her. (503)
 
+Den «will never become obsolete», skrev en reklameomtale i avisen The Press i Christchurch på New Zealand i oktober 1979: Den ville aldri bli foreldet. Mønstrene klikkes inn som løse programmer, så nye kunne komme til uten at symaskinen måtte byttes. Kanskje var det det løftet bygde på. (6501)
+
+Omtalen nevner også en flytende skyttel, lavgir og smøring som varer. Prisen var over 700 newzealandske dollar, og teksten sier rett ut at dette ikke er en symaskin for nybegynnere. (6501)
+
 ### Kort oppsummert
 
 Mønstrene på Husqvarna 2000 SL er løse deler, og de kan bli borte. Kjøper du en brukt, er det derfor lurt å sjekke at alle hjulene følger med. (503)

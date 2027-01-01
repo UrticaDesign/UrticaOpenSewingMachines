@@ -122,6 +122,8 @@ Husqvarna 20 er en symaskin med friarm og zigzag, laget fra 1953 til 1955. Den k
 
 Bruksanvisningen minner eieren om hva symaskinen kostet. Den er «a considerable investment», en betydelig investering, og skal behandles deretter. Dette er «precision made machinery», et presisjonsverk. (133)
 
+En Husqvarna-forhandler har laget en tidslinje over symaskinene gjennom 140 år. Den trekker fram at Husqvarna klasse 20 hadde gir for sakte søm og en griper som ikke trengte olje. (6503)
+
 Husqvarna 20 hadde ingen mønstre. Det hadde Husqvarna Automatic, som kom i 1955. Kanskje var det derfor Husqvarna 20 ble laget så kort: Den var ikke dårlig, men den ble raskt forbigått. (503)
 
 ### Kort oppsummert

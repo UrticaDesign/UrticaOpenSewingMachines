@@ -36,9 +36,9 @@ sources:
     tittel: "Viking Vanessa 5610, bruksanvisning"
     url: "https://archive.org/details/husqvarna-viking-5610-vanessa-operating-manual"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2027-01-01"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Bruksanvisningen til Viking Vanessa 5610. Om elastiske sømmer og rengjøring. Den skal ikke smøres."
@@ -55,6 +55,42 @@ Symaskin med elastiske sømmer, som ikke skal smøres.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Husqvarna Vanessa 5610 ble solgt som Viking Vanessa i USA. (1131)
+
+
+## Symaskinen som fikk et fornavn
+
+Hva var nytt da Husqvarna Vanessa kom til USA?
+
+Husqvarna Vanessa er en serie symaskiner som oppgis til 1972–1982, med mange numre. Husqvarna 5610 og Husqvarna 5710 hører til årene 1976–1982. (503)
+
+Navn hadde Husqvarna brukt før. Husqvarna Freja har navn etter en gudinne. Vanessa er et fornavn, og også navnet på en slekt av sommerfugler. Hvilken av dem firmaet tenkte på, er ikke kjent. (306, 503)
+
+I USA sto det Viking Vanessa 5610 på heftet. Fabrikkens datterselskap lå i New Jersey og salgskontoret i Minneapolis i Minnesota. I heftet til Viking 5710 er bare Minneapolis igjen. (1131, 1132)
+
+Også denne gangen viser bildene navnet Husqvarna i stedet for Viking, «for practical reasons», av praktiske grunner. (1131)
+
+Heftet lærer bort en søm av gangen, og stoffene er dobbeltstrikket jersey, badetøy og frotté. Overlocksømmen syr sammen og gjør kanten ferdig i én omgang. Den passer best der sømmen skal være smal og myk, for eksempel på krager og mansjetter. (1131)
+
+Det var også slutt på oljekannen. Viking Vanessa 5610 skal rengjøres, men trenger ikke smøring. Hvordan det gikk til, står i artikkelen om oljekannen som ble borte. (1131)
+
+### Hold den ren
+
+1. Ta av stingplaten og børst tennene på transportøren. (1131)
+
+1. Børst spolehuset og skyttelen. (1131)
+
+1. Se etter trådrester rundt tappen skyttelen sitter på, og fjern dem. (1131)
+
+1. Ikke smør den. (1131)
+
+### Kort oppsummert
+
+Viking Vanessa 5610 er en Husqvarna Vanessa solgt i USA. Den har elastiske sømmer til jersey og badetøy, og den skal ikke smøres. (1131)
+
 
 ## Opplysninger
 

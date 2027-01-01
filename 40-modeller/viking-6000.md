@@ -36,9 +36,9 @@ sources:
     tittel: "Viking 6000 Series, bruksanvisning"
     url: "https://archive.org/details/viking-6000-archive"
     ressurstype: "user_manual"
-    status: "unchecked"
+    status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: ""
+    kontrollert_dato: "2027-01-01"
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Bruksanvisningen til Viking 6000 Series, som het Husqvarna 2000 i andre land. Om farger, elastiske sømmer og smøring."
@@ -55,6 +55,11 @@ Hvit symaskin der farger viser innstillingen for hvert mønster.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
+
+## Historien
+
+Viking 6000 Series er navnet Husqvarna 2000 fikk i USA og Storbritannia. (1130)
+
 
 ## Opplysninger
 

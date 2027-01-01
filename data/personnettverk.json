@@ -713,6 +713,14 @@
     {
       "id": "antonio-converso",
       "navn": "Antonio Converso"
+    },
+    {
+      "id": "emil-rezler",
+      "navn": "Emil Rezler"
+    },
+    {
+      "id": "josef-komarek",
+      "navn": "Josef Komárek"
     }
   ],
   "deler": [
@@ -1654,6 +1662,53 @@
           },
           "kilder": [
             "dcb-raymond"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minerva",
+      "tittel": {
+        "no": "Minerva i Wien",
+        "da": "Minerva i Wien",
+        "sv": "Minerva i Wien",
+        "en": "Minerva in Vienna",
+        "de": "Minerva in Wien"
+      },
+      "hoyde": 190,
+      "plass": {
+        "emil-rezler": [
+          25,
+          35
+        ],
+        "josef-komarek": [
+          75,
+          35
+        ]
+      },
+      "avsnitt": [
+        {
+          "id": "rezler-komarek",
+          "par": [
+            [
+              "emil-rezler",
+              "josef-komarek"
+            ]
+          ],
+          "aar": 1881,
+          "til": 1881,
+          "ar": "1881",
+          "type": "arbeid",
+          "tekst": {
+            "no": "Rezler og Komárek startet symaskinfabrikken i Wien sammen i 1881. Senere fikk symaskinene navnet Minerva.",
+            "da": "Rezler og Komárek startede symaskinefabrikken i Wien sammen i 1881. Senere fik symaskinerne navnet Minerva.",
+            "sv": "Rezler och Komárek startade symaskinsfabriken i Wien tillsammans 1881. Senare fick symaskinerna namnet Minerva.",
+            "en": "Rezler and Komárek started the sewing machine factory in Vienna together in 1881. The sewing machines were later given the name Minerva.",
+            "de": "Rezler und Komárek gründeten 1881 gemeinsam die Nähmaschinenfabrik in Wien. Später bekamen die Nähmaschinen den Namen Minerva."
+          },
+          "kilder": [
+            "fiddlebase-minerva",
+            "ohlasy-minerva-140-2021"
           ]
         }
       ]
