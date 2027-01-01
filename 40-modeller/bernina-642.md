@@ -3,9 +3,9 @@ id: "bernina-642"
 merke: "Bernina"
 modell: "642"
 klasse: "642"
-aar_fra: 1960
+aar_fra: null
 aar_til: null
-dato_presisjon: "aar"
+dato_presisjon: "ukjent"
 stingtype: ["rettsom", "zigzag"]
 drivverk: ["ekstern_motor"]
 betjening: ["knespak", "fotpedal"]
@@ -13,7 +13,7 @@ gripertype: ""
 spolesystem: ""
 naalesystem: "130 (15x1)"
 belegg:
-  aar: "kildebelagt_utkast"
+  aar: "trenger_kilde"
   sted: "trenger_kilde"
   naalretning: "trenger_kilde"
   spenning: "trenger_kilde"
@@ -35,17 +35,6 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisning for Bernina Favorit 640-2 og 642-2 med automatisk knapphull. Bare 640 har pyntesting. Lest i deler, for skannet er dårlig."
-  - nr: 5512
-    id: "sewalot-bernina"
-    tittel: "Bernina sewing machines"
-    url: "https://sewalot.com/bernina_sewing_machines.htm"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-31"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "En britisk samler går gjennom Bernina-modellene. Minimatic 807 er oppgitt fra 1970. I 1960 var 610, 640, 642 og 644 i salg. Han forklarer også hvordan serienummeret kan vise året."
 ---
 
 # Bernina 642
@@ -64,9 +53,7 @@ Symaskin fra Bernina med flat plate.
 
 Hva var viktigst å få automatisk?
 
-I rekken fra 1960 kom Bernina 642 rett etter Bernina Favorit 640. Den ene ble kalt helautomatisk, den andre en zigzagsymaskin. (5512)
-
-Forskjellen er mindre enn det høres ut som. Bernina 642-2 fra Steckborn i Sveits har også automatisk knapphull. Det den mangler, er pyntestingene. (1117)
+Bernina 642-2 fra Steckborn i Sveits har automatisk knapphull, som Bernina Favorit 640. Det den mangler, er pyntestingene. (1117)
 
 For mange var det kanskje et klokt bytte. Knapphull trengs i skjorter og sengetøy, mens en bord av små blad eller bølger hører til finstasen.
 
@@ -79,7 +66,7 @@ Rådene om knapphull på siden om Bernina Favorit 640 gjelder også her. Hopp ov
 
 ## Opplysninger
 
-- **Produsert:** I salg i 1960 (5512)
+- **Produsert:** Årstallet er ikke bekreftet (mangler kilde)
 - **Laget i:** Steckborn, Sveits (mangler kilde)
 - **Slik vender nålen:** Hvilken vei nålen skal vende, er ikke bekreftet (mangler kilde)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)

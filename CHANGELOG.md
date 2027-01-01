@@ -1,5 +1,11 @@
 # Endringslogg
 
+## 0.65.0 – 2027-01-01
+
+- Kilder med rødt lys for faktafeil står i kildelisten, men brukes ikke lenger i artiklene.
+- Hver kilde viser hva slags kilde det er, for eksempel original, forskning eller samler.
+- Rettelser etter kontroll av hva kildene faktisk sier.
+
 ## 0.64.0 – 2027-01-01
 
 - Ny artikkel om Minerva og Lada. Artikkelen om den siste fabrikken er dermed på plass.

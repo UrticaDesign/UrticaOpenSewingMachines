@@ -1,676 +1,675 @@
 {
-  "id": "husqvarna-automatic-21",
-  "merke": "Husqvarna",
-  "modell": "Automatic 21",
-  "klasse": "21",
-  "undermerker": [
-    "21-1",
-    "21-2",
-    "21A",
-    "21E",
-    "Viking"
-  ],
-  "aar_fra": 1955,
-  "aar_til": 1966,
-  "datering_type": "produksjonsaar",
-  "dato_presisjon": "intervall",
-  "usikkerhetsintervall": "Kildene er uenige om når 21A kom (1958 eller 1961).",
-  "lokaliteter": [
-    {
-      "rolle": "produksjonsland",
-      "by": "",
-      "region": "",
-      "land": "Sverige",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "land"
-    }
-  ],
-  "samme_plattform_som": [],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag",
-    "kam_monster"
-  ],
-  "drivverk": [
-    "integrert_motor"
-  ],
-  "betjening": [
-    "fotpedal"
-  ],
-  "arm": "friarm",
-  "spoleplassering": "spolehus",
-  "gripertype": "roterende",
-  "spolesystem": "",
-  "naalesystem": "15x1",
-  "naal_flat_side": "bak",
-  "materiale": [
-    "metall"
-  ],
-  "tilbehor": [
-    "5 nåler",
-    "tvillingnål",
-    "6 spoler",
-    "knapphullsfot",
-    "stoppefot",
-    "mønsterhjul"
-  ],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "1955–1966, alle varianter samlet",
-        "da": "1955–1966, alle varianter samlet",
-        "sv": "1955–1966, alla varianter tillsammans",
-        "en": "1955–1966, all variants together",
-        "de": "1955–1966, alle Varianten zusammen"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna",
-        "ermanarik-21"
-      ],
-      "kildemerknad": {
-        "no": "Kildene er uenige: Husqvarna 21A oppgis både til 1958–61 og 1961–66. En dansk verkstedslogg omtaler en Husqvarna 21A fra 1951.",
-        "da": "Kilderne er uenige: Husqvarna 21A angives både til 1958–61 og 1961–66. En dansk værkstedslog omtaler en Husqvarna 21A fra 1951.",
-        "sv": "Källorna är oense: Husqvarna 21A uppges både till 1958–61 och 1961–66. En dansk verkstadslogg nämner en Husqvarna 21A från 1951.",
-        "en": "The sources disagree: Husqvarna 21A is given as both 1958–61 and 1961–66. A Danish workshop log mentions a Husqvarna 21A from 1951.",
-        "de": "Die Quellen sind uneinig: Die Husqvarna 21A wird mit 1958–61 und mit 1961–66 angegeben. Ein dänisches Werkstattblog erwähnt eine Husqvarna 21A von 1951."
-      }
-    },
-    "sted": {
-      "tekst": {
-        "no": "Sverige",
-        "da": "Sverige",
-        "sv": "Sverige",
-        "en": "Sweden",
-        "de": "Schweden"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "ermanarik-21",
-        "ismacs-husqvarna",
-        "fiddlebase-husqvarna"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm, zigzagsøm og mønstersøm",
-        "da": "Ligesøm, zigzagsøm og mønstersøm",
-        "sv": "Raksöm, sicksacksöm och mönstersöm",
-        "en": "Straight, zigzag and pattern stitches",
-        "de": "Geradstich, Zickzack und Musterstiche"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-21a-manual",
-        "ermanarik-21",
-        "husqvarna-21e-manual-no"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Elektrisk motor med to kileremmer",
-        "da": "Elektrisk motor med to kileremme",
-        "sv": "Elektrisk motor med två kilremmar",
-        "en": "Electric motor with two V-belts",
-        "de": "Elektromotor mit zwei Keilriemen"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "kutak-21"
-      ]
-    },
-    "betjening": {
-      "tekst": {
-        "no": "Fotpedal",
-        "da": "Fodpedal",
-        "sv": "Fotpedal",
-        "en": "Foot control",
-        "de": "Fußanlasser"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-21a-manual",
-        "husqvarna-21e-manual-no"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Friarm",
-        "da": "Friarm",
-        "sv": "Friarm",
-        "en": "Free arm",
-        "de": "Freiarm"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "ermanarik-21",
-        "heltborg-husqvarna"
-      ]
-    },
-    "materiale": {
-      "tekst": {
-        "no": "Metall, med motordeksel av plast",
-        "da": "Metal, med motordæksel af plast",
-        "sv": "Metall, med motorkåpa av plast",
-        "en": "Metal, with a plastic motor housing",
-        "de": "Metall, mit Motorabdeckung aus Kunststoff"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "kutak-21"
-      ]
-    },
-    "griper": {
-      "tekst": {
-        "no": "Roterende griper",
-        "da": "Roterende griber",
-        "sv": "Roterande gripare",
-        "en": "Rotary hook",
-        "de": "Umlaufender Greifer"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "ermanarik-21"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Spole i løst spolehus",
-        "da": "Spole i løs spolekapsel",
-        "sv": "Spole i lös spolkapsel",
-        "en": "Bobbin in a removable case",
-        "de": "Spule in loser Spulenkapsel"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-21e-manual-no"
-      ],
-      "kildemerknad": {
-        "no": "Gjelder 21E. De andre utgavene er ikke kontrollert.",
-        "da": "Gælder 21E. De andre udgaver er ikke kontrolleret.",
-        "sv": "Gäller 21E. De andra utförandena är inte kontrollerade.",
-        "en": "Applies to the 21E. The other versions have not been checked.",
-        "de": "Gilt für die 21E. Die anderen Ausführungen sind nicht geprüft."
-      }
-    },
-    "naal": {
-      "tekst": {
-        "no": "15x1 (130/705 H)",
-        "da": "15x1 (130/705 H)",
-        "sv": "15x1 (130/705 H)",
-        "en": "15x1 (130/705 H)",
-        "de": "15x1 (130/705 H)"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-21e-manual-no"
-      ],
-      "kildemerknad": {
-        "no": "Gjelder 21E. De andre utgavene er ikke kontrollert.",
-        "da": "Gælder 21E. De andre udgaver er ikke kontrolleret.",
-        "sv": "Gäller 21E. De andra utförandena är inte kontrollerade.",
-        "en": "Applies to the 21E. The other versions have not been checked.",
-        "de": "Gilt für die 21E. Die anderen Ausführungen sind nicht geprüft."
-      }
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Flat side vender bort fra deg, lang rille mot deg",
-        "da": "Flad side vender væk fra dig, lang rille mod dig",
-        "sv": "Platt sida vetter bort från dig, lång ränna mot dig",
-        "en": "Flat side away from you, long groove towards you",
-        "de": "Flache Seite von dir weg, lange Rille zu dir"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-21e-manual-no"
-      ],
-      "kildemerknad": {
-        "no": "Gjelder 21E. De andre utgavene er ikke kontrollert.",
-        "da": "Gælder 21E. De andre udgaver er ikke kontrolleret.",
-        "sv": "Gäller 21E. De andra utförandena är inte kontrollerade.",
-        "en": "Applies to the 21E. The other versions have not been checked.",
-        "de": "Gilt für die 21E. Die anderen Ausführungen sind nicht geprüft."
-      }
-    },
-    "tilbehor": {
-      "tekst": {
-        "no": "Mønsterhjul på Husqvarna 21A og Husqvarna 21E. Dessuten nåler, spoler og spesialføtter.",
-        "da": "Mønsterhjul på Husqvarna 21A og Husqvarna 21E. Desuden nåle, spoler og specialfødder.",
-        "sv": "Mönsterhjul på Husqvarna 21A och Husqvarna 21E. Dessutom nålar, spolar och specialfötter.",
-        "en": "Pattern wheels on Husqvarna 21A and Husqvarna 21E. Also needles, bobbins and special feet.",
-        "de": "Musterräder bei Husqvarna 21A und Husqvarna 21E. Außerdem Nadeln, Spulen und Spezialfüße."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna",
-        "husqvarna-21a-manual",
-        "kutak-21"
-      ]
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Varierer. Les av merkeplaten på din symaskin.",
-        "da": "Varierer. Aflæs mærkepladen på din symaskine.",
-        "sv": "Varierar. Läs av märkplåten på din symaskin.",
-        "en": "Varies. Read the rating plate on your sewing machine.",
-        "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine."
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    }
-  },
-  "kjennetegn": {
-    "no": "Grønn friarmsmaskin i metall med zigzagsøm og mønstersøm.",
-    "da": "Grøn friarmsmaskine i metal med zigzagsøm og mønstersøm.",
-    "sv": "Grön friarmsmaskin i metall med sicksacksöm och mönstersöm.",
-    "en": "Green metal free-arm machine with zigzag and pattern stitches.",
-    "de": "Grüne Freiarmmaschine aus Metall mit Zickzack und Musterstichen."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "Husqvarna klasse 21 kom i 1955. De to første utgavene, Husqvarna 21-1 og Husqvarna 21-2, hadde mønstrene bygd inn. I 1961 tok Husqvarna 21A og Husqvarna 21E over, og de ble laget til 1966. Årene er ikke helt sikre.",
-          "da": "Husqvarna klasse 21 kom i 1955. De to første udgaver, Husqvarna 21-1 og Husqvarna 21-2, havde mønstrene indbygget. I 1961 tog Husqvarna 21A og Husqvarna 21E over, og de blev lavet til 1966. Årene er ikke helt sikre.",
-          "sv": "Husqvarna klass 21 kom 1955. De två första utförandena, Husqvarna 21-1 och Husqvarna 21-2, hade mönstren inbyggda. 1961 tog Husqvarna 21A och Husqvarna 21E över, och de tillverkades till 1966. Åren är inte helt säkra.",
-          "en": "Husqvarna class 21 came in 1955. The first two versions, Husqvarna 21-1 and Husqvarna 21-2, had the patterns built in. The Husqvarna 21A and Husqvarna 21E took over in 1961 and were made until 1966. The years are not quite certain.",
-          "de": "Die Husqvarna Klasse 21 kam 1955. Bei den ersten beiden Ausführungen, Husqvarna 21-1 und Husqvarna 21-2, waren die Muster eingebaut. 1961 folgten Husqvarna 21A und Husqvarna 21E, gebaut bis 1966. Die Jahre sind nicht ganz sicher."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "Husqvarna 21A og Husqvarna 21E har løse mønsterhjul, merket A, B og C. Hvert hjul gir fem ulike sting.",
-          "da": "Husqvarna 21A og Husqvarna 21E har løse mønsterhjul, mærket A, B og C. Hvert hjul giver fem forskellige sting.",
-          "sv": "Husqvarna 21A och Husqvarna 21E har lösa mönsterhjul, märkta A, B och C. Varje hjul ger fem olika stygn.",
-          "en": "The Husqvarna 21A and Husqvarna 21E have removable pattern wheels, marked A, B and C. Each wheel gives five different stitches.",
-          "de": "Husqvarna 21A und Husqvarna 21E haben lose Musterräder mit den Buchstaben A, B und C. Jedes Rad ergibt fünf verschiedene Stiche."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "kutak-21"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Nesten hele symaskinen er av metall. Den er tung, og står derfor støtt. Bare motordekselet er av plast.",
-          "da": "Næsten hele symaskinen er af metal. Den er tung og står derfor stabilt. Kun motordækslet er af plast.",
-          "sv": "Nästan hela symaskinen är av metall. Den är tung och står därför stadigt. Bara motorkåpan är av plast.",
-          "en": "Nearly the whole sewing machine is metal. It is heavy and therefore stands firmly. Only the motor housing is plastic.",
-          "de": "Fast die ganze Nähmaschine ist aus Metall. Sie ist schwer und steht daher fest. Nur die Motorabdeckung ist aus Kunststoff."
-        },
-        "kilder": [
-          "kutak-21"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Transportøren kan senkes når du vil styre stoffet selv.",
-          "da": "Transportøren kan sænkes, når du vil styre stoffet selv.",
-          "sv": "Mataren kan sänkas när du vill styra tyget själv.",
-          "en": "The feed can be lowered when you want to guide the fabric yourself.",
-          "de": "Der Transporteur lässt sich versenken, wenn du den Stoff selbst führen willst."
-        },
-        "kilder": [
-          "husqvarna-21a-manual"
-        ]
-      }
-    ]
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Til nytte og glede",
-      "da": "Til nytte og glæde",
-      "sv": "Till nytta och glädje",
-      "en": "For use and for pleasure",
-      "de": "Zu Nutzen und Freude"
-    },
-    "sporsmal": {
-      "no": "Var Husqvarna Automatic laget for pynt eller for nytte?",
-      "da": "Var Husqvarna Automatic lavet til pynt eller til nytte?",
-      "sv": "Var Husqvarna Automatic gjord för prydnad eller för nytta?",
-      "en": "Was the Husqvarna Automatic made for decoration or for everyday use?",
-      "de": "War die Husqvarna Automatic für Zierde oder für den Alltag gebaut?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "«De er kanskje allerede vel fortrolig med maskinsøm og synes at De kan spare Dem å lese bruksanvisningen. Men gjør ikke det.» Slik begynner det norske heftet til [[maskin-husqvarna-21e|Husqvarna 21 E]]. Leseren blir bedt om å ha symaskinen foran seg, for dette er «Deres første møte på tomannshånd».",
-          "da": "»De er måske allerede godt fortrolig med maskinsyning og synes, at De kan spare Dem at læse brugsanvisningen. Men gør det ikke.« Sådan begynder det norske hæfte til [[maskin-husqvarna-21e|Husqvarna 21 E]], her oversat. Læseren bliver bedt om at have symaskinen foran sig, for dette er »Deres første møde på tomandshånd«.",
-          "sv": "”Ni är kanske redan väl förtrogen med maskinsömnad och tycker att Ni kan låta bli att läsa bruksanvisningen. Men gör inte det.” Så börjar det norska häftet till [[maskin-husqvarna-21e|Husqvarna 21 E]], här översatt. Läsaren ombeds ha symaskinen framför sig, för detta är ”Ert första möte på tu man hand”.",
-          "en": "“You may already be quite at home with machine sewing and feel you can skip the instructions. But don't.” So begins the Norwegian booklet for the [[maskin-husqvarna-21e|Husqvarna 21 E]], translated here. Readers are asked to have the sewing machine in front of them, because this is “your first meeting, just the two of you”.",
-          "de": "„Vielleicht sind Sie mit dem Maschinennähen schon gut vertraut und meinen, Sie könnten sich die Anleitung sparen. Aber tun Sie das nicht.“ So beginnt das norwegische Heft zur [[maskin-husqvarna-21e|Husqvarna 21 E]], hier übersetzt. Man soll die Nähmaschine vor sich haben, denn dies sei „Ihre erste Begegnung unter vier Augen“."
-        },
-        "kilder": [
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Heftet omtaler symaskinen som en ny bekjent, ikke som et redskap. «Det lønner seg å bli god venn med Husqvarna Automatic», står det, og ønsket til slutt er «mange glade syår».",
-          "da": "Hæftet omtaler symaskinen som et nyt bekendtskab, ikke som et redskab. »Det betaler sig at blive gode venner med Husqvarna Automatic«, står der, og ønsket til sidst er »mange glade syår«.",
-          "sv": "Häftet talar om symaskinen som en ny bekantskap, inte som ett redskap. ”Det lönar sig att bli god vän med Husqvarna Automatic”, står det, och önskan på slutet är ”många glada syår”.",
-          "en": "The booklet treats the sewing machine as a new acquaintance, not as a tool. “It pays to become good friends with the Husqvarna Automatic,” it says, and its closing wish is for “many happy years of sewing”.",
-          "de": "Das Heft behandelt die Nähmaschine wie eine neue Bekanntschaft, nicht wie ein Gerät. „Es lohnt sich, sich mit der Husqvarna Automatic anzufreunden“, heißt es, und zum Schluss werden „viele frohe Nähjahre“ gewünscht."
-        },
-        "kilder": [
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Navnet Automatic gjelder flere symaskiner i Husqvarnas klasse 21, laget fra 1955 til 1966. Alle kunne sy mønstre av seg selv når du stilte inn en knapp. Heftet viser femten slike mønstre, og nesten like mye plass går til å reparere hullete lakener.",
-          "da": "Navnet Automatic gælder flere symaskiner i Husqvarnas klasse 21, lavet fra 1955 til 1966. Alle kunne sy mønstre af sig selv, når du indstillede en knap. Hæftet viser femten sådanne mønstre, og næsten lige så meget plads går til at reparere hullede lagner.",
-          "sv": "Namnet Automatic gäller flera symaskiner i Husqvarnas klass 21, tillverkade från 1955 till 1966. Alla kunde sy mönster av sig själva när du ställde in en knapp. Häftet visar femton sådana mönster, och nästan lika mycket plats går till att laga trasiga lakan.",
-          "en": "The name Automatic covers several sewing machines in Husqvarna's class 21, made from 1955 to 1966. All of them could sew patterns by themselves once you had set a dial. The booklet shows fifteen such patterns, and gives almost as much space to mending worn sheets.",
-          "de": "Der Name Automatic steht für mehrere Nähmaschinen der Husqvarna Klasse 21, gebaut von 1955 bis 1966. Alle konnten Muster von selbst nähen, sobald man einen Knopf eingestellt hatte. Das Heft zeigt fünfzehn solche Muster und widmet dem Flicken löchriger Laken fast ebenso viel Platz."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "I mars 1956 sto det en annonse i en lokalavis i Columbus i Ohio i USA. Enhver kvinne som syr, måtte se «the amazing new Viking AUTOMATIC», den utrolige nye Viking Automatic, mente en symaskinforretning i byen. Viking var navnet Husqvarna-symaskinene hadde i USA.",
-          "da": "I marts 1956 stod der en annonce i en lokalavis i Columbus i Ohio i USA. Enhver kvinde, der syr, måtte se »the amazing new Viking AUTOMATIC«, den utrolige nye Viking Automatic, mente en symaskineforretning i byen. Viking var det navn, Husqvarna-symaskinerne havde i USA.",
-          "sv": "I mars 1956 stod en annons i en lokaltidning i Columbus i Ohio i USA. Varje kvinna som syr måste se ”the amazing new Viking AUTOMATIC”, den otroliga nya Viking Automatic, ansåg en symaskinsaffär i staden. Viking var det namn Husqvarnas symaskiner hade i USA.",
-          "en": "In March 1956 an advertisement appeared in a local paper in Columbus, Ohio, in the USA. Every woman who sews had to see “the amazing new Viking AUTOMATIC”, according to a sewing machine shop in the city. Viking was the name Husqvarna sewing machines had in the USA.",
-          "de": "Im März 1956 stand in einer Lokalzeitung in Columbus in Ohio in den USA eine Anzeige. Jede Frau, die näht, müsse „the amazing new Viking AUTOMATIC“ sehen, die erstaunliche neue Viking Automatic, fand ein Nähmaschinengeschäft der Stadt. Viking hießen die Nähmaschinen von Husqvarna in den USA."
-        },
-        "mellomtittel": {
-          "no": "Mirakelet i Ohio",
-          "da": "Miraklet i Ohio",
-          "sv": "Miraklet i Ohio",
-          "en": "The miracle in Ohio",
-          "de": "Das Wunder in Ohio"
-        },
-        "kilder": [
-          "husqvarna-modell-n5",
-          "husqvarna-1310-manual-en"
-        ],
-        "valgfri": true
-      },
-      {
-        "tekst": {
-          "no": "Annonsen lovet at den sydde mønstrene «AUTOMAGICALLY», et ord satt sammen av automatisk og magisk. Hemmeligheten ble kalt «The MIRACLE CAMSTACK», mirakelstabelen. Med ett knips skiftet du mønster, og med ett vri på et hjul skiftet du bredden.",
-          "da": "Annoncen lovede, at den syede mønstrene »AUTOMAGICALLY«, et ord sat sammen af automatisk og magisk. Hemmeligheden blev kaldt »The MIRACLE CAMSTACK«, mirakelstablen. Med ét knips skiftede du mønster, og med ét drej på et hjul skiftede du bredden.",
-          "sv": "Annonsen lovade att den sydde mönstren ”AUTOMAGICALLY”, ett ord sammansatt av automatisk och magisk. Hemligheten kallades ”The MIRACLE CAMSTACK”, mirakelstapeln. Med en knäpp bytte du mönster, och med en vridning på ett hjul ändrade du bredden.",
-          "en": "The advertisement promised that it sewed the patterns “AUTOMAGICALLY”. The secret was called “The MIRACLE CAMSTACK”. One flick changed the pattern, and one turn of a wheel changed the width.",
-          "de": "Die Anzeige versprach, sie nähe die Muster „AUTOMAGICALLY“, ein Wort aus automatisch und magisch. Das Geheimnis hieß „The MIRACLE CAMSTACK“, der Wunderstapel. Ein Schnipsen wechselte das Muster, eine Drehung am Rad die Breite."
-        },
-        "kilder": [
-          "husqvarna-modell-n5"
-        ],
-        "valgfri": true
-      },
-      {
-        "tekst": {
-          "no": "Mirakelet var en stabel med kammer, altså skiver med bølgete kant. Når skiven går rundt, følger en arm kanten og fører nålen til siden. Formen på kanten blir formen på sømmen. I de to første utgavene, [[maskin-husqvarna-21-1-21-2|Husqvarna 21-1 og Husqvarna 21-2]], var mønstrene bygd inn.",
-          "da": "Miraklet var en stabel knaster, altså skiver med bølget kant. Når skiven drejer rundt, følger en arm kanten og fører nålen til siden. Kantens form bliver til sømmens form. I de to første udgaver, [[maskin-husqvarna-21-1-21-2|Husqvarna 21-1 og Husqvarna 21-2]], var mønstrene indbygget.",
-          "sv": "Miraklet var en stapel kammar, alltså skivor med vågig kant. När skivan går runt följer en arm kanten och för nålen åt sidan. Kantens form blir sömmens form. I de två första utförandena, [[maskin-husqvarna-21-1-21-2|Husqvarna 21-1 och Husqvarna 21-2]], var mönstren inbyggda.",
-          "en": "The miracle was a stack of cams, that is, discs with a wavy edge. As the disc turns, an arm follows the edge and moves the needle sideways. The shape of the edge becomes the shape of the stitch. In the first two versions, the [[maskin-husqvarna-21-1-21-2|Husqvarna 21-1 and Husqvarna 21-2]], the patterns were built in.",
-          "de": "Das Wunder war ein Stapel Kurvenscheiben, also Scheiben mit welligem Rand. Dreht sich die Scheibe, folgt ein Arm dem Rand und führt die Nadel zur Seite. Aus der Form des Randes wird die Form der Naht. Bei den ersten beiden Ausführungen, [[maskin-husqvarna-21-1-21-2|Husqvarna 21-1 und Husqvarna 21-2]], waren die Muster eingebaut."
-        },
-        "mellomtittel": {
-          "no": "Skivene bak mønstrene",
-          "da": "Skiverne bag mønstrene",
-          "sv": "Skivorna bakom mönstren",
-          "en": "The discs behind the patterns",
-          "de": "Die Scheiben hinter den Mustern"
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Modellen var ny også hjemme i Sverige. Husqvarna Automatic ble lansert året etter 1954, og kunden kunne da velge mellom symaskiner på svært ulike tekniske trinn, ifølge en svensk forsker. Den som bare trengte rettsøm, fikk fortsatt kjøpt det.",
-          "da": "Modellen var også ny hjemme i Sverige. Husqvarna Automatic blev lanceret året efter 1954, og kunden kunne da vælge mellem symaskiner på meget forskellige tekniske trin, ifølge en svensk forsker. Den, der kun havde brug for ligesøm, kunne stadig købe det.",
-          "sv": "Modellen var ny också hemma i Sverige. Husqvarna Automatic lanserades året efter 1954, och kunden kunde då välja mellan symaskiner på mycket olika tekniska nivåer, enligt en svensk forskare. Den som bara behövde raksöm kunde fortfarande köpa det.",
-          "en": "The model was new at home in Sweden too. The Husqvarna Automatic was launched the year after 1954, and customers could then choose between sewing machines at very different technical levels, according to a Swedish researcher. Anyone who only needed a straight stitch could still buy one.",
-          "de": "Auch zu Hause in Schweden war das Modell neu. Die Husqvarna Automatic kam im Jahr nach 1954 heraus, und man konnte laut einer schwedischen Forschungsarbeit zwischen Nähmaschinen auf sehr unterschiedlichem technischem Stand wählen. Wer nur Geradstich brauchte, bekam auch das weiterhin."
-        },
-        "kilder": [
-          "walden-motet-pa-marknaden"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Med [[maskin-husqvarna-21a|Husqvarna 21 A]] og [[maskin-husqvarna-21e|Husqvarna 21 E]] kom mønstrene ut av symaskinen. Nå lå de i løse satser, merket A, B og C. De to modellene oppgis til 1961–1966.",
-          "da": "Med [[maskin-husqvarna-21a|Husqvarna 21 A]] og [[maskin-husqvarna-21e|Husqvarna 21 E]] kom mønstrene ud af symaskinen. Nu lå de i løse sæt, mærket A, B og C. De to modeller angives til 1961–1966.",
-          "sv": "Med [[maskin-husqvarna-21a|Husqvarna 21 A]] och [[maskin-husqvarna-21e|Husqvarna 21 E]] kom mönstren ut ur symaskinen. Nu låg de i lösa satser, märkta A, B och C. De två modellerna uppges till 1961–1966.",
-          "en": "With the [[maskin-husqvarna-21a|Husqvarna 21 A]] and the [[maskin-husqvarna-21e|Husqvarna 21 E]], the patterns came out of the sewing machine. They were now in loose sets, marked A, B and C. The two models are dated to 1961–1966.",
-          "de": "Mit der [[maskin-husqvarna-21a|Husqvarna 21 A]] und der [[maskin-husqvarna-21e|Husqvarna 21 E]] kamen die Muster aus der Nähmaschine heraus. Nun lagen sie in losen Sätzen, gekennzeichnet mit A, B und C. Die beiden Modelle werden auf 1961–1966 datiert."
-        },
-        "mellomtittel": {
-          "no": "Mønstre du kunne holde i hånden",
-          "da": "Mønstre, du kunne holde i hånden",
-          "sv": "Mönster du kunde hålla i handen",
-          "en": "Patterns you could hold in your hand",
-          "de": "Muster, die man in der Hand halten konnte"
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Hver sats har fem mønstre. Tre satser gir femten, og med litt lengre eller kortere sting kan de varieres «i det uendelige», lover heftet. Flere satser kunne kjøpes i tillegg.",
-          "da": "Hvert sæt har fem mønstre. Tre sæt giver femten, og med lidt længere eller kortere sting kan de varieres »i det uendelige«, lover hæftet. Flere sæt kunne købes ved siden af.",
-          "sv": "Varje sats har fem mönster. Tre satser ger femton, och med lite längre eller kortare stygn kan de varieras ”i det oändliga”, lovar häftet. Fler satser kunde köpas till.",
-          "en": "Each set has five patterns. Three sets give fifteen, and with slightly longer or shorter stitches they can be varied “endlessly”, the booklet promises. More sets could be bought separately.",
-          "de": "Jeder Satz enthält fünf Muster. Drei Sätze ergeben fünfzehn, und mit etwas längeren oder kürzeren Stichen lassen sie sich „bis ins Unendliche“ abwandeln, verspricht das Heft. Weitere Sätze gab es dazu zu kaufen."
-        },
-        "kilder": [
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "For å holde styr på alt fikk kjøperen en mønsternøkkel av plast. Den ene siden viser mønstrene sydd med én nål, den andre med to. Nøkkelen er lett å miste, så den er verdt å spørre etter hvis du finner en brukt Husqvarna 21 E.",
-          "da": "For at holde styr på det hele fik køberen en mønsternøgle af plast. Den ene side viser mønstrene syet med én nål, den anden med to. Nøglen er let at miste, så den er værd at spørge efter, hvis du finder en brugt Husqvarna 21 E.",
-          "sv": "För att hålla reda på allt fick köparen en mönsternyckel av plast. Ena sidan visar mönstren sydda med en nål, den andra med två. Nyckeln är lätt att tappa bort, så den är värd att fråga efter om du hittar en begagnad Husqvarna 21 E.",
-          "en": "To keep track of it all, the buyer was given a plastic pattern key. One side shows the patterns sewn with one needle, the other with two. The key is easily lost, so it is worth asking for if you find a second-hand Husqvarna 21 E.",
-          "de": "Damit man den Überblick behielt, lag ein Musterschlüssel aus Kunststoff bei. Eine Seite zeigt die Muster mit einer Nadel genäht, die andere mit zwei. Der Schlüssel geht leicht verloren. Frag also danach, wenn du eine gebrauchte Husqvarna 21 E findest."
-        },
-        "kilder": [
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "I første halvdel av heftet er det pynten som får plass. «Veslas kjole blir enda fiksere med den søte borden på krave og bærestykke», står det, og Vesla er den lille jenta i huset. Et kapittel om broderi har overskriften «La fantasien råde!».",
-          "da": "I første halvdel af hæftet er det pynten, der får plads. Lillepigens kjole bliver endnu smartere med den søde bort på krave og bærestykke, står der. Et kapitel om broderi har overskriften »Lad fantasien råde!«.",
-          "sv": "I häftets första halva är det prydnaden som får plats. Lillflickans klänning blir ännu sötare med den fina bården på krage och ok, står det. Ett kapitel om broderi har rubriken ”Låt fantasin råda!”.",
-          "en": "In the first half of the booklet, decoration takes centre stage. The little girl's dress will look even smarter with the sweet border on collar and yoke, it says. A chapter on embroidery is headed “Let your imagination rule!”.",
-          "de": "In der ersten Hälfte des Heftes geht es um Verzierungen. Das Kleid der Kleinen werde mit der hübschen Borte an Kragen und Passe noch schicker, heißt es. Ein Kapitel über Stickerei trägt die Überschrift „Lass die Fantasie walten!“."
-        },
-        "mellomtittel": {
-          "no": "Pynten først",
-          "da": "Pynten først",
-          "sv": "Prydnaden först",
-          "en": "Decoration first",
-          "de": "Zuerst die Zierde"
-        },
-        "kilder": [
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Bak pynten ligger et løfte om spart tid. Bordene er «lekende lett» sydd, og en fald som ellers måtte sys for hånd, kan gjøres usynlig med symaskinen.",
-          "da": "Bag pynten ligger et løfte om sparet tid. Borterne er »legende let« syet, og en søm, der ellers skulle lægges op i hånden, kan gøres usynlig med symaskinen.",
-          "sv": "Bakom prydnaden ligger ett löfte om sparad tid. Bårderna sys ”lekande lätt”, och en fåll som annars måste sys för hand kan göras osynlig med symaskinen.",
-          "en": "Behind the decoration lies a promise of time saved. The borders are “child's play” to sew, and a hem that would otherwise be sewn by hand can be made invisible with the sewing machine.",
-          "de": "Hinter der Zierde steckt das Versprechen, Zeit zu sparen. Die Borten seien „spielend leicht“ genäht, und ein Saum, den man sonst von Hand nähen müsste, gelinge unsichtbar mit der Nähmaschine."
-        },
-        "kilder": [
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Lenger bak skifter heftet tema. Fra side 37 til side 45 handler det nesten bare om å reparere. Her er sigaretthullet i duken, riften i ulltøyet og håndklehjørnet som er slitt av. Et tynnslitt laken deles på midten og sys sammen igjen med de hele kantene innerst.",
-          "da": "Længere bagi skifter hæftet emne. Fra side 37 til side 45 handler det næsten kun om at reparere. Her er cigarethullet i dugen, flængen i uldtøjet og håndklædehjørnet, der er slidt af. Et tyndslidt lagen deles på midten og sys sammen igen med de hele kanter inderst.",
-          "sv": "Längre bak byter häftet ämne. Från sida 37 till sida 45 handlar det nästan bara om att laga. Här finns cigaretthålet i duken, revan i ylletyget och handdukshörnet som slitits av. Ett tunnslitet lakan delas på mitten och sys ihop igen med de hela kanterna innerst.",
-          "en": "Further back the booklet changes subject. Pages 37 to 45 are almost entirely about mending. Here are the cigarette burn in the tablecloth, the tear in the woollen cloth and the worn-off corner of a towel. A threadbare sheet is cut down the middle and sewn together again with the sound edges on the inside.",
-          "de": "Weiter hinten wechselt das Heft das Thema. Von Seite 37 bis 45 geht es fast nur ums Ausbessern: um das Zigarettenloch in der Tischdecke, den Riss im Wollstoff, die abgewetzte Handtuchecke. Ein dünn gewordenes Laken wird in der Mitte geteilt und mit den heilen Kanten nach innen wieder zusammengenäht."
-        },
-        "mellomtittel": {
-          "no": "Ni sider om hull",
-          "da": "Ni sider om huller",
-          "sv": "Nio sidor om hål",
-          "en": "Nine pages about holes",
-          "de": "Neun Seiten über Löcher"
-        },
-        "kilder": [
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Det viktigste verktøyet er en zigzagsøm med tre små sting til hver side. I heftet heter den Quick-stopp. Under det slitte stedet legges det tarlatan, en stivet gasvev. Stivelsen forsvinner i vask, og stoppen blir nesten usynlig.",
-          "da": "Det vigtigste værktøj er en zigzagsøm med tre små sting til hver side. I hæftet hedder den Quick-stopp. Under det slidte sted lægges tarlatan, et stivet, åbent bomuldsstof. Stivelsen forsvinder i vask, og stopningen bliver næsten usynlig.",
-          "sv": "Det viktigaste verktyget är en sicksacksöm med tre små stygn åt varje håll. I häftet heter den Quick-stopp. Under det slitna stället läggs tarlatan, en stärkt gasväv. Stärkelsen försvinner i tvätten, och lagningen blir nästan osynlig.",
-          "en": "The most important tool is a zigzag with three small stitches to each side. The booklet calls it Quick-stopp. Tarlatan, a stiffened open-weave cotton, is laid under the worn spot. The starch washes out, and the darn becomes almost invisible.",
-          "de": "Das wichtigste Werkzeug ist ein Zickzack mit drei kleinen Stichen nach jeder Seite. Im Heft heißt er Quick-stopp. Unter die dünne Stelle kommt Tarlatan, ein gestärktes, offenes Baumwollgewebe. Die Stärke wäscht sich aus, und die Stopfstelle wird fast unsichtbar."
-        },
-        "kilder": [
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Også undertøyet er med. Behåen slites under armene, strikken i hofteholderen ryker før resten, og sømmene i trikotundertøy brister «etter noen få gangers vask». Quick-stopp holder «så lenge plagget varer», lover heftet.",
-          "da": "Undertøjet er også med. Bh'en slides under armene, elastikken i hofteholderen ryger før resten, og sømmene i trikotundertøj brister »efter nogle få ganges vask«. Quick-stopp holder, »så længe plagget varer«, lover hæftet.",
-          "sv": "Underkläderna är också med. Behån slits under armarna, resåren i höfthållaren går sönder före resten och sömmarna i trikåunderkläder brister ”efter några få tvättar”. Quick-stopp håller ”så länge plagget varar”, lovar häftet.",
-          "en": "Underwear is included too. The bra wears thin under the arms, the elastic in the girdle goes before the rest, and the seams of knitted underwear split “after a few washes”. Quick-stopp lasts “as long as the garment does”, the booklet promises.",
-          "de": "Auch die Unterwäsche kommt vor. Der BH wird unter den Armen dünn, das Gummi im Hüfthalter reißt vor allem anderen, und die Nähte von Trikotwäsche platzen „nach einigen Wäschen“. Quick-stopp halte, „solange das Kleidungsstück hält“, verspricht das Heft."
-        },
-        "kilder": [
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Quick-stopp lå på plass 3 på mønstersats A. Symaskinen som pyntet barnekjolen, reparerte altså lakenet også, og du trengte bare å vri på en knapp.",
-          "da": "Quick-stopp lå på plads 3 på mønstersæt A. Symaskinen, der pyntede barnekjolen, reparerede altså også lagnet, og du skulle kun dreje på en knap.",
-          "sv": "Quick-stopp låg på plats 3 på mönstersats A. Symaskinen som prydde barnklänningen lagade alltså lakanet också, och du behövde bara vrida på en knapp.",
-          "en": "Quick-stopp was number 3 on pattern set A. So the sewing machine that decorated the child's dress also mended the sheet, and all you had to do was turn a dial.",
-          "de": "Quick-stopp lag auf Platz 3 von Mustersatz A. Die Nähmaschine, die das Kinderkleid verzierte, flickte also auch das Laken, und man musste nur einen Knopf drehen."
-        },
-        "kilder": [
-          "husqvarna-21e-manual-no"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Alle utgavene har friarm. De tidlige er grønne, og Husqvarna 21 E finnes i sølvgrått og grønt.",
-          "da": "Alle udgaverne har friarm. De tidlige er grønne, og Husqvarna 21 E findes i sølvgråt og grønt.",
-          "sv": "Alla utföranden har friarm. De tidiga är gröna, och Husqvarna 21 E finns i silvergrått och grönt.",
-          "en": "All versions have a free arm. The early ones are green, and the Husqvarna 21 E comes in silver grey and green.",
-          "de": "Alle Ausführungen haben einen Freiarm. Die frühen sind grün, die Husqvarna 21 E gibt es in Silbergrau und Grün."
-        },
-        "mellomtittel": {
-          "no": "Slik kjenner du serien igjen",
-          "da": "Sådan kender du serien igen",
-          "sv": "Så känner du igen serien",
-          "en": "How to recognise the series",
-          "de": "So erkennst du die Serie"
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ],
-        "punkt": true
-      },
-      {
-        "tekst": {
-          "no": "Nesten alt er av metall. Bare dekselet over motoren er av plast.",
-          "da": "Næsten alt er af metal. Kun dækslet over motoren er af plast.",
-          "sv": "Nästan allt är av metall. Bara kåpan över motorn är av plast.",
-          "en": "Almost everything is metal. Only the motor cover is plastic.",
-          "de": "Fast alles ist aus Metall. Nur die Abdeckung über dem Motor ist aus Kunststoff."
-        },
-        "kilder": [
-          "kutak-21"
-        ],
-        "punkt": true
-      },
-      {
-        "tekst": {
-          "no": "Har den en luke bak med løse mønstersatser, er den en Husqvarna 21 A eller Husqvarna 21 E.",
-          "da": "Har den en låge bagpå med løse mønstersæt, er den en Husqvarna 21 A eller Husqvarna 21 E.",
-          "sv": "Har den en lucka baktill med lösa mönstersatser är den en Husqvarna 21 A eller Husqvarna 21 E.",
-          "en": "If it has a door at the back with loose pattern sets, it is a Husqvarna 21 A or Husqvarna 21 E.",
-          "de": "Hat sie hinten eine Klappe mit losen Mustersätzen, ist es eine Husqvarna 21 A oder Husqvarna 21 E."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "husqvarna-21e-manual-no"
-        ],
-        "punkt": true
-      },
-      {
-        "tekst": {
-          "no": "Står det Viking på den, ble den trolig solgt i USA eller Storbritannia.",
-          "da": "Står der Viking på den, blev den sandsynligvis solgt i USA eller Storbritannien.",
-          "sv": "Står det Viking på den såldes den troligen i USA eller Storbritannien.",
-          "en": "If it says Viking, it was probably sold in the USA or the United Kingdom.",
-          "de": "Steht Viking darauf, wurde sie wahrscheinlich in den USA oder in Großbritannien verkauft."
-        },
-        "kilder": [
-          "husqvarna-1310-manual-en"
-        ],
-        "punkt": true
-      },
-      {
-        "tekst": {
-          "no": "Var Husqvarna Automatic laget for pynt eller for nytte? Bruksanvisningen svarer selv: Mønstersømmene gjør at symaskinen «blir både til nytte og glede». Heftet gir både femten mønstre og ni sider om å stoppe, lappe og forsterke. De første utgavene hadde mønstrene bygd inn, de siste hadde dem i løse satser.",
-          "da": "Var Husqvarna Automatic lavet til pynt eller til nytte? Brugsanvisningen svarer selv: Mønstersømmene gør, at symaskinen »bliver både til nytte og glæde«. Hæftet giver både femten mønstre og ni sider om at stoppe, lappe og forstærke. De første udgaver havde mønstrene indbygget, de sidste havde dem i løse sæt.",
-          "sv": "Var Husqvarna Automatic gjord för prydnad eller för nytta? Bruksanvisningen svarar själv: Mönstersömmarna gör att symaskinen ”blir både till nytta och glädje”. Häftet ger både femton mönster och nio sidor om att stoppa, lappa och förstärka. De första utförandena hade mönstren inbyggda, de sista hade dem i lösa satser.",
-          "en": "Was the Husqvarna Automatic made for decoration or for everyday use? The instructions answer for themselves: the pattern stitches make the sewing machine “both useful and a joy”. The booklet offers fifteen patterns and nine pages on darning, patching and reinforcing. The first versions had the patterns built in, the last had them in loose sets.",
-          "de": "War die Husqvarna Automatic für Zierde oder für den Alltag gebaut? Die Anleitung antwortet selbst: Durch die Musterstiche sei die Nähmaschine „sowohl nützlich als auch eine Freude“. Das Heft bietet fünfzehn Muster und neun Seiten über Stopfen, Flicken und Verstärken. Die ersten Ausführungen hatten die Muster eingebaut, die letzten in losen Sätzen."
-        },
-        "mellomtittel": {
-          "no": "Kort oppsummert",
-          "da": "Kort opsummeret",
-          "sv": "Kort sammanfattat",
-          "en": "In short",
-          "de": "Kurz zusammengefasst"
-        },
-        "kilder": [
-          "husqvarna-21e-manual-no",
-          "heltborg-husqvarna"
-        ]
-      }
-    ],
-    "veier": [
-      {
-        "slag": "samtidig",
-        "til": "viking",
-        "tekst": {
-          "no": "Hvorfor het den samme symaskinen Viking i USA?",
-          "da": "Hvorfor hed den samme symaskine Viking i USA?",
-          "sv": "Varför hette samma symaskin Viking i USA?",
-          "en": "Why was the same sewing machine called Viking in the USA?",
-          "de": "Warum hieß dieselbe Nähmaschine in den USA Viking?"
-        }
-      }
-    ]
+ "id": "husqvarna-automatic-21",
+ "merke": "Husqvarna",
+ "modell": "Automatic 21",
+ "klasse": "21",
+ "undermerker": [
+  "21-1",
+  "21-2",
+  "21A",
+  "21E",
+  "Viking"
+ ],
+ "aar_fra": 1955,
+ "aar_til": 1966,
+ "datering_type": "produksjonsaar",
+ "dato_presisjon": "intervall",
+ "usikkerhetsintervall": "Kildene er uenige om når 21A kom (1958 eller 1961).",
+ "lokaliteter": [
+  {
+   "rolle": "produksjonsland",
+   "by": "",
+   "region": "",
+   "land": "Sverige",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "land"
   }
+ ],
+ "samme_plattform_som": [],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag",
+  "kam_monster"
+ ],
+ "drivverk": [
+  "integrert_motor"
+ ],
+ "betjening": [
+  "fotpedal"
+ ],
+ "arm": "friarm",
+ "spoleplassering": "spolehus",
+ "gripertype": "roterende",
+ "spolesystem": "",
+ "naalesystem": "15x1",
+ "naal_flat_side": "bak",
+ "materiale": [
+  "metall"
+ ],
+ "tilbehor": [
+  "5 nåler",
+  "tvillingnål",
+  "6 spoler",
+  "knapphullsfot",
+  "stoppefot",
+  "mønsterhjul"
+ ],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "1955–1966, alle varianter samlet",
+    "da": "1955–1966, alle varianter samlet",
+    "sv": "1955–1966, alla varianter tillsammans",
+    "en": "1955–1966, all variants together",
+    "de": "1955–1966, alle Varianten zusammen"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna",
+    "ermanarik-21"
+   ],
+   "kildemerknad": {
+    "no": "Kildene er uenige: Husqvarna 21A oppgis både til 1958–61 og 1961–66. En dansk verkstedslogg omtaler en Husqvarna 21A fra 1951.",
+    "da": "Kilderne er uenige: Husqvarna 21A angives både til 1958–61 og 1961–66. En dansk værkstedslog omtaler en Husqvarna 21A fra 1951.",
+    "sv": "Källorna är oense: Husqvarna 21A uppges både till 1958–61 och 1961–66. En dansk verkstadslogg nämner en Husqvarna 21A från 1951.",
+    "en": "The sources disagree: Husqvarna 21A is given as both 1958–61 and 1961–66. A Danish workshop log mentions a Husqvarna 21A from 1951.",
+    "de": "Die Quellen sind uneinig: Die Husqvarna 21A wird mit 1958–61 und mit 1961–66 angegeben. Ein dänisches Werkstattblog erwähnt eine Husqvarna 21A von 1951."
+   }
+  },
+  "sted": {
+   "tekst": {
+    "no": "Sverige",
+    "da": "Sverige",
+    "sv": "Sverige",
+    "en": "Sweden",
+    "de": "Schweden"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "ermanarik-21",
+    "ismacs-husqvarna"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm, zigzagsøm og mønstersøm",
+    "da": "Ligesøm, zigzagsøm og mønstersøm",
+    "sv": "Raksöm, sicksacksöm och mönstersöm",
+    "en": "Straight, zigzag and pattern stitches",
+    "de": "Geradstich, Zickzack und Musterstiche"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-21a-manual",
+    "ermanarik-21",
+    "husqvarna-21e-manual-no"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Elektrisk motor med to kileremmer",
+    "da": "Elektrisk motor med to kileremme",
+    "sv": "Elektrisk motor med två kilremmar",
+    "en": "Electric motor with two V-belts",
+    "de": "Elektromotor mit zwei Keilriemen"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "kutak-21"
+   ]
+  },
+  "betjening": {
+   "tekst": {
+    "no": "Fotpedal",
+    "da": "Fodpedal",
+    "sv": "Fotpedal",
+    "en": "Foot control",
+    "de": "Fußanlasser"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-21a-manual",
+    "husqvarna-21e-manual-no"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Friarm",
+    "da": "Friarm",
+    "sv": "Friarm",
+    "en": "Free arm",
+    "de": "Freiarm"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "ermanarik-21",
+    "heltborg-husqvarna"
+   ]
+  },
+  "materiale": {
+   "tekst": {
+    "no": "Metall, med motordeksel av plast",
+    "da": "Metal, med motordæksel af plast",
+    "sv": "Metall, med motorkåpa av plast",
+    "en": "Metal, with a plastic motor housing",
+    "de": "Metall, mit Motorabdeckung aus Kunststoff"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "kutak-21"
+   ]
+  },
+  "griper": {
+   "tekst": {
+    "no": "Roterende griper",
+    "da": "Roterende griber",
+    "sv": "Roterande gripare",
+    "en": "Rotary hook",
+    "de": "Umlaufender Greifer"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "ermanarik-21"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Spole i løst spolehus",
+    "da": "Spole i løs spolekapsel",
+    "sv": "Spole i lös spolkapsel",
+    "en": "Bobbin in a removable case",
+    "de": "Spule in loser Spulenkapsel"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-21e-manual-no"
+   ],
+   "kildemerknad": {
+    "no": "Gjelder 21E. De andre utgavene er ikke kontrollert.",
+    "da": "Gælder 21E. De andre udgaver er ikke kontrolleret.",
+    "sv": "Gäller 21E. De andra utförandena är inte kontrollerade.",
+    "en": "Applies to the 21E. The other versions have not been checked.",
+    "de": "Gilt für die 21E. Die anderen Ausführungen sind nicht geprüft."
+   }
+  },
+  "naal": {
+   "tekst": {
+    "no": "15x1 (130/705 H)",
+    "da": "15x1 (130/705 H)",
+    "sv": "15x1 (130/705 H)",
+    "en": "15x1 (130/705 H)",
+    "de": "15x1 (130/705 H)"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-21e-manual-no"
+   ],
+   "kildemerknad": {
+    "no": "Gjelder 21E. De andre utgavene er ikke kontrollert.",
+    "da": "Gælder 21E. De andre udgaver er ikke kontrolleret.",
+    "sv": "Gäller 21E. De andra utförandena är inte kontrollerade.",
+    "en": "Applies to the 21E. The other versions have not been checked.",
+    "de": "Gilt für die 21E. Die anderen Ausführungen sind nicht geprüft."
+   }
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Flat side vender bort fra deg, lang rille mot deg",
+    "da": "Flad side vender væk fra dig, lang rille mod dig",
+    "sv": "Platt sida vetter bort från dig, lång ränna mot dig",
+    "en": "Flat side away from you, long groove towards you",
+    "de": "Flache Seite von dir weg, lange Rille zu dir"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-21e-manual-no"
+   ],
+   "kildemerknad": {
+    "no": "Gjelder 21E. De andre utgavene er ikke kontrollert.",
+    "da": "Gælder 21E. De andre udgaver er ikke kontrolleret.",
+    "sv": "Gäller 21E. De andra utförandena är inte kontrollerade.",
+    "en": "Applies to the 21E. The other versions have not been checked.",
+    "de": "Gilt für die 21E. Die anderen Ausführungen sind nicht geprüft."
+   }
+  },
+  "tilbehor": {
+   "tekst": {
+    "no": "Mønsterhjul på Husqvarna 21A og Husqvarna 21E. Dessuten nåler, spoler og spesialføtter.",
+    "da": "Mønsterhjul på Husqvarna 21A og Husqvarna 21E. Desuden nåle, spoler og specialfødder.",
+    "sv": "Mönsterhjul på Husqvarna 21A och Husqvarna 21E. Dessutom nålar, spolar och specialfötter.",
+    "en": "Pattern wheels on Husqvarna 21A and Husqvarna 21E. Also needles, bobbins and special feet.",
+    "de": "Musterräder bei Husqvarna 21A und Husqvarna 21E. Außerdem Nadeln, Spulen und Spezialfüße."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna",
+    "husqvarna-21a-manual",
+    "kutak-21"
+   ]
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Varierer. Les av merkeplaten på din symaskin.",
+    "da": "Varierer. Aflæs mærkepladen på din symaskine.",
+    "sv": "Varierar. Läs av märkplåten på din symaskin.",
+    "en": "Varies. Read the rating plate on your sewing machine.",
+    "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine."
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  }
+ },
+ "kjennetegn": {
+  "no": "Grønn friarmsmaskin i metall med zigzagsøm og mønstersøm.",
+  "da": "Grøn friarmsmaskine i metal med zigzagsøm og mønstersøm.",
+  "sv": "Grön friarmsmaskin i metall med sicksacksöm och mönstersöm.",
+  "en": "Green metal free-arm machine with zigzag and pattern stitches.",
+  "de": "Grüne Freiarmmaschine aus Metall mit Zickzack und Musterstichen."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "Husqvarna klasse 21 kom i 1955. De to første utgavene, Husqvarna 21-1 og Husqvarna 21-2, hadde mønstrene bygd inn. I 1961 tok Husqvarna 21A og Husqvarna 21E over, og de ble laget til 1966. Årene er ikke helt sikre.",
+     "da": "Husqvarna klasse 21 kom i 1955. De to første udgaver, Husqvarna 21-1 og Husqvarna 21-2, havde mønstrene indbygget. I 1961 tog Husqvarna 21A og Husqvarna 21E over, og de blev lavet til 1966. Årene er ikke helt sikre.",
+     "sv": "Husqvarna klass 21 kom 1955. De två första utförandena, Husqvarna 21-1 och Husqvarna 21-2, hade mönstren inbyggda. 1961 tog Husqvarna 21A och Husqvarna 21E över, och de tillverkades till 1966. Åren är inte helt säkra.",
+     "en": "Husqvarna class 21 came in 1955. The first two versions, Husqvarna 21-1 and Husqvarna 21-2, had the patterns built in. The Husqvarna 21A and Husqvarna 21E took over in 1961 and were made until 1966. The years are not quite certain.",
+     "de": "Die Husqvarna Klasse 21 kam 1955. Bei den ersten beiden Ausführungen, Husqvarna 21-1 und Husqvarna 21-2, waren die Muster eingebaut. 1961 folgten Husqvarna 21A und Husqvarna 21E, gebaut bis 1966. Die Jahre sind nicht ganz sicher."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "Husqvarna 21A og Husqvarna 21E har løse mønsterhjul, merket A, B og C. Hvert hjul gir fem ulike sting.",
+     "da": "Husqvarna 21A og Husqvarna 21E har løse mønsterhjul, mærket A, B og C. Hvert hjul giver fem forskellige sting.",
+     "sv": "Husqvarna 21A och Husqvarna 21E har lösa mönsterhjul, märkta A, B och C. Varje hjul ger fem olika stygn.",
+     "en": "The Husqvarna 21A and Husqvarna 21E have removable pattern wheels, marked A, B and C. Each wheel gives five different stitches.",
+     "de": "Husqvarna 21A und Husqvarna 21E haben lose Musterräder mit den Buchstaben A, B und C. Jedes Rad ergibt fünf verschiedene Stiche."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "kutak-21"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Nesten hele symaskinen er av metall. Den er tung, og står derfor støtt. Bare motordekselet er av plast.",
+     "da": "Næsten hele symaskinen er af metal. Den er tung og står derfor stabilt. Kun motordækslet er af plast.",
+     "sv": "Nästan hela symaskinen är av metall. Den är tung och står därför stadigt. Bara motorkåpan är av plast.",
+     "en": "Nearly the whole sewing machine is metal. It is heavy and therefore stands firmly. Only the motor housing is plastic.",
+     "de": "Fast die ganze Nähmaschine ist aus Metall. Sie ist schwer und steht daher fest. Nur die Motorabdeckung ist aus Kunststoff."
+    },
+    "kilder": [
+     "kutak-21"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Transportøren kan senkes når du vil styre stoffet selv.",
+     "da": "Transportøren kan sænkes, når du vil styre stoffet selv.",
+     "sv": "Mataren kan sänkas när du vill styra tyget själv.",
+     "en": "The feed can be lowered when you want to guide the fabric yourself.",
+     "de": "Der Transporteur lässt sich versenken, wenn du den Stoff selbst führen willst."
+    },
+    "kilder": [
+     "husqvarna-21a-manual"
+    ]
+   }
+  ]
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Til nytte og glede",
+   "da": "Til nytte og glæde",
+   "sv": "Till nytta och glädje",
+   "en": "For use and for pleasure",
+   "de": "Zu Nutzen und Freude"
+  },
+  "sporsmal": {
+   "no": "Var Husqvarna Automatic laget for pynt eller for nytte?",
+   "da": "Var Husqvarna Automatic lavet til pynt eller til nytte?",
+   "sv": "Var Husqvarna Automatic gjord för prydnad eller för nytta?",
+   "en": "Was the Husqvarna Automatic made for decoration or for everyday use?",
+   "de": "War die Husqvarna Automatic für Zierde oder für den Alltag gebaut?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "«De er kanskje allerede vel fortrolig med maskinsøm og synes at De kan spare Dem å lese bruksanvisningen. Men gjør ikke det.» Slik begynner det norske heftet til [[maskin-husqvarna-21e|Husqvarna 21 E]]. Leseren blir bedt om å ha symaskinen foran seg, for dette er «Deres første møte på tomannshånd».",
+     "da": "»De er måske allerede godt fortrolig med maskinsyning og synes, at De kan spare Dem at læse brugsanvisningen. Men gør det ikke.« Sådan begynder det norske hæfte til [[maskin-husqvarna-21e|Husqvarna 21 E]], her oversat. Læseren bliver bedt om at have symaskinen foran sig, for dette er »Deres første møde på tomandshånd«.",
+     "sv": "”Ni är kanske redan väl förtrogen med maskinsömnad och tycker att Ni kan låta bli att läsa bruksanvisningen. Men gör inte det.” Så börjar det norska häftet till [[maskin-husqvarna-21e|Husqvarna 21 E]], här översatt. Läsaren ombeds ha symaskinen framför sig, för detta är ”Ert första möte på tu man hand”.",
+     "en": "“You may already be quite at home with machine sewing and feel you can skip the instructions. But don't.” So begins the Norwegian booklet for the [[maskin-husqvarna-21e|Husqvarna 21 E]], translated here. Readers are asked to have the sewing machine in front of them, because this is “your first meeting, just the two of you”.",
+     "de": "„Vielleicht sind Sie mit dem Maschinennähen schon gut vertraut und meinen, Sie könnten sich die Anleitung sparen. Aber tun Sie das nicht.“ So beginnt das norwegische Heft zur [[maskin-husqvarna-21e|Husqvarna 21 E]], hier übersetzt. Man soll die Nähmaschine vor sich haben, denn dies sei „Ihre erste Begegnung unter vier Augen“."
+    },
+    "kilder": [
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Heftet omtaler symaskinen som en ny bekjent, ikke som et redskap. «Det lønner seg å bli god venn med Husqvarna Automatic», står det, og ønsket til slutt er «mange glade syår».",
+     "da": "Hæftet omtaler symaskinen som et nyt bekendtskab, ikke som et redskab. »Det betaler sig at blive gode venner med Husqvarna Automatic«, står der, og ønsket til sidst er »mange glade syår«.",
+     "sv": "Häftet talar om symaskinen som en ny bekantskap, inte som ett redskap. ”Det lönar sig att bli god vän med Husqvarna Automatic”, står det, och önskan på slutet är ”många glada syår”.",
+     "en": "The booklet treats the sewing machine as a new acquaintance, not as a tool. “It pays to become good friends with the Husqvarna Automatic,” it says, and its closing wish is for “many happy years of sewing”.",
+     "de": "Das Heft behandelt die Nähmaschine wie eine neue Bekanntschaft, nicht wie ein Gerät. „Es lohnt sich, sich mit der Husqvarna Automatic anzufreunden“, heißt es, und zum Schluss werden „viele frohe Nähjahre“ gewünscht."
+    },
+    "kilder": [
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Navnet Automatic gjelder flere symaskiner i Husqvarnas klasse 21, laget fra 1955 til 1966. Alle kunne sy mønstre av seg selv når du stilte inn en knapp. Heftet viser femten slike mønstre, og nesten like mye plass går til å reparere hullete lakener.",
+     "da": "Navnet Automatic gælder flere symaskiner i Husqvarnas klasse 21, lavet fra 1955 til 1966. Alle kunne sy mønstre af sig selv, når du indstillede en knap. Hæftet viser femten sådanne mønstre, og næsten lige så meget plads går til at reparere hullede lagner.",
+     "sv": "Namnet Automatic gäller flera symaskiner i Husqvarnas klass 21, tillverkade från 1955 till 1966. Alla kunde sy mönster av sig själva när du ställde in en knapp. Häftet visar femton sådana mönster, och nästan lika mycket plats går till att laga trasiga lakan.",
+     "en": "The name Automatic covers several sewing machines in Husqvarna's class 21, made from 1955 to 1966. All of them could sew patterns by themselves once you had set a dial. The booklet shows fifteen such patterns, and gives almost as much space to mending worn sheets.",
+     "de": "Der Name Automatic steht für mehrere Nähmaschinen der Husqvarna Klasse 21, gebaut von 1955 bis 1966. Alle konnten Muster von selbst nähen, sobald man einen Knopf eingestellt hatte. Das Heft zeigt fünfzehn solche Muster und widmet dem Flicken löchriger Laken fast ebenso viel Platz."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "I mars 1956 sto det en annonse i en lokalavis i Columbus i Ohio i USA. Enhver kvinne som syr, måtte se «the amazing new Viking AUTOMATIC», den utrolige nye Viking Automatic, mente en symaskinforretning i byen. Viking var navnet Husqvarna-symaskinene hadde i USA.",
+     "da": "I marts 1956 stod der en annonce i en lokalavis i Columbus i Ohio i USA. Enhver kvinde, der syr, måtte se »the amazing new Viking AUTOMATIC«, den utrolige nye Viking Automatic, mente en symaskineforretning i byen. Viking var det navn, Husqvarna-symaskinerne havde i USA.",
+     "sv": "I mars 1956 stod en annons i en lokaltidning i Columbus i Ohio i USA. Varje kvinna som syr måste se ”the amazing new Viking AUTOMATIC”, den otroliga nya Viking Automatic, ansåg en symaskinsaffär i staden. Viking var det namn Husqvarnas symaskiner hade i USA.",
+     "en": "In March 1956 an advertisement appeared in a local paper in Columbus, Ohio, in the USA. Every woman who sews had to see “the amazing new Viking AUTOMATIC”, according to a sewing machine shop in the city. Viking was the name Husqvarna sewing machines had in the USA.",
+     "de": "Im März 1956 stand in einer Lokalzeitung in Columbus in Ohio in den USA eine Anzeige. Jede Frau, die näht, müsse „the amazing new Viking AUTOMATIC“ sehen, die erstaunliche neue Viking Automatic, fand ein Nähmaschinengeschäft der Stadt. Viking hießen die Nähmaschinen von Husqvarna in den USA."
+    },
+    "mellomtittel": {
+     "no": "Mirakelet i Ohio",
+     "da": "Miraklet i Ohio",
+     "sv": "Miraklet i Ohio",
+     "en": "The miracle in Ohio",
+     "de": "Das Wunder in Ohio"
+    },
+    "kilder": [
+     "husqvarna-modell-n5",
+     "husqvarna-1310-manual-en"
+    ],
+    "valgfri": true
+   },
+   {
+    "tekst": {
+     "no": "Annonsen lovet at den sydde mønstrene «AUTOMAGICALLY», et ord satt sammen av automatisk og magisk. Hemmeligheten ble kalt «The MIRACLE CAMSTACK», mirakelstabelen. Med ett knips skiftet du mønster, og med ett vri på et hjul skiftet du bredden.",
+     "da": "Annoncen lovede, at den syede mønstrene »AUTOMAGICALLY«, et ord sat sammen af automatisk og magisk. Hemmeligheden blev kaldt »The MIRACLE CAMSTACK«, mirakelstablen. Med ét knips skiftede du mønster, og med ét drej på et hjul skiftede du bredden.",
+     "sv": "Annonsen lovade att den sydde mönstren ”AUTOMAGICALLY”, ett ord sammansatt av automatisk och magisk. Hemligheten kallades ”The MIRACLE CAMSTACK”, mirakelstapeln. Med en knäpp bytte du mönster, och med en vridning på ett hjul ändrade du bredden.",
+     "en": "The advertisement promised that it sewed the patterns “AUTOMAGICALLY”. The secret was called “The MIRACLE CAMSTACK”. One flick changed the pattern, and one turn of a wheel changed the width.",
+     "de": "Die Anzeige versprach, sie nähe die Muster „AUTOMAGICALLY“, ein Wort aus automatisch und magisch. Das Geheimnis hieß „The MIRACLE CAMSTACK“, der Wunderstapel. Ein Schnipsen wechselte das Muster, eine Drehung am Rad die Breite."
+    },
+    "kilder": [
+     "husqvarna-modell-n5"
+    ],
+    "valgfri": true
+   },
+   {
+    "tekst": {
+     "no": "Mirakelet var en stabel med kammer, altså skiver med bølgete kant. Når skiven går rundt, følger en arm kanten og fører nålen til siden. Formen på kanten blir formen på sømmen. I de to første utgavene, [[maskin-husqvarna-21-1-21-2|Husqvarna 21-1 og Husqvarna 21-2]], var mønstrene bygd inn.",
+     "da": "Miraklet var en stabel knaster, altså skiver med bølget kant. Når skiven drejer rundt, følger en arm kanten og fører nålen til siden. Kantens form bliver til sømmens form. I de to første udgaver, [[maskin-husqvarna-21-1-21-2|Husqvarna 21-1 og Husqvarna 21-2]], var mønstrene indbygget.",
+     "sv": "Miraklet var en stapel kammar, alltså skivor med vågig kant. När skivan går runt följer en arm kanten och för nålen åt sidan. Kantens form blir sömmens form. I de två första utförandena, [[maskin-husqvarna-21-1-21-2|Husqvarna 21-1 och Husqvarna 21-2]], var mönstren inbyggda.",
+     "en": "The miracle was a stack of cams, that is, discs with a wavy edge. As the disc turns, an arm follows the edge and moves the needle sideways. The shape of the edge becomes the shape of the stitch. In the first two versions, the [[maskin-husqvarna-21-1-21-2|Husqvarna 21-1 and Husqvarna 21-2]], the patterns were built in.",
+     "de": "Das Wunder war ein Stapel Kurvenscheiben, also Scheiben mit welligem Rand. Dreht sich die Scheibe, folgt ein Arm dem Rand und führt die Nadel zur Seite. Aus der Form des Randes wird die Form der Naht. Bei den ersten beiden Ausführungen, [[maskin-husqvarna-21-1-21-2|Husqvarna 21-1 und Husqvarna 21-2]], waren die Muster eingebaut."
+    },
+    "mellomtittel": {
+     "no": "Skivene bak mønstrene",
+     "da": "Skiverne bag mønstrene",
+     "sv": "Skivorna bakom mönstren",
+     "en": "The discs behind the patterns",
+     "de": "Die Scheiben hinter den Mustern"
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Modellen var ny også hjemme i Sverige. Husqvarna Automatic ble lansert året etter 1954, og kunden kunne da velge mellom symaskiner på svært ulike tekniske trinn, ifølge en svensk forsker. Den som bare trengte rettsøm, fikk fortsatt kjøpt det.",
+     "da": "Modellen var også ny hjemme i Sverige. Husqvarna Automatic blev lanceret året efter 1954, og kunden kunne da vælge mellem symaskiner på meget forskellige tekniske trin, ifølge en svensk forsker. Den, der kun havde brug for ligesøm, kunne stadig købe det.",
+     "sv": "Modellen var ny också hemma i Sverige. Husqvarna Automatic lanserades året efter 1954, och kunden kunde då välja mellan symaskiner på mycket olika tekniska nivåer, enligt en svensk forskare. Den som bara behövde raksöm kunde fortfarande köpa det.",
+     "en": "The model was new at home in Sweden too. The Husqvarna Automatic was launched the year after 1954, and customers could then choose between sewing machines at very different technical levels, according to a Swedish researcher. Anyone who only needed a straight stitch could still buy one.",
+     "de": "Auch zu Hause in Schweden war das Modell neu. Die Husqvarna Automatic kam im Jahr nach 1954 heraus, und man konnte laut einer schwedischen Forschungsarbeit zwischen Nähmaschinen auf sehr unterschiedlichem technischem Stand wählen. Wer nur Geradstich brauchte, bekam auch das weiterhin."
+    },
+    "kilder": [
+     "walden-motet-pa-marknaden"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Med [[maskin-husqvarna-21a|Husqvarna 21 A]] og [[maskin-husqvarna-21e|Husqvarna 21 E]] kom mønstrene ut av symaskinen. Nå lå de i løse satser, merket A, B og C. De to modellene oppgis til 1961–1966.",
+     "da": "Med [[maskin-husqvarna-21a|Husqvarna 21 A]] og [[maskin-husqvarna-21e|Husqvarna 21 E]] kom mønstrene ud af symaskinen. Nu lå de i løse sæt, mærket A, B og C. De to modeller angives til 1961–1966.",
+     "sv": "Med [[maskin-husqvarna-21a|Husqvarna 21 A]] och [[maskin-husqvarna-21e|Husqvarna 21 E]] kom mönstren ut ur symaskinen. Nu låg de i lösa satser, märkta A, B och C. De två modellerna uppges till 1961–1966.",
+     "en": "With the [[maskin-husqvarna-21a|Husqvarna 21 A]] and the [[maskin-husqvarna-21e|Husqvarna 21 E]], the patterns came out of the sewing machine. They were now in loose sets, marked A, B and C. The two models are dated to 1961–1966.",
+     "de": "Mit der [[maskin-husqvarna-21a|Husqvarna 21 A]] und der [[maskin-husqvarna-21e|Husqvarna 21 E]] kamen die Muster aus der Nähmaschine heraus. Nun lagen sie in losen Sätzen, gekennzeichnet mit A, B und C. Die beiden Modelle werden auf 1961–1966 datiert."
+    },
+    "mellomtittel": {
+     "no": "Mønstre du kunne holde i hånden",
+     "da": "Mønstre, du kunne holde i hånden",
+     "sv": "Mönster du kunde hålla i handen",
+     "en": "Patterns you could hold in your hand",
+     "de": "Muster, die man in der Hand halten konnte"
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Hver sats har fem mønstre. Tre satser gir femten, og med litt lengre eller kortere sting kan de varieres «i det uendelige», lover heftet. Flere satser kunne kjøpes i tillegg.",
+     "da": "Hvert sæt har fem mønstre. Tre sæt giver femten, og med lidt længere eller kortere sting kan de varieres »i det uendelige«, lover hæftet. Flere sæt kunne købes ved siden af.",
+     "sv": "Varje sats har fem mönster. Tre satser ger femton, och med lite längre eller kortare stygn kan de varieras ”i det oändliga”, lovar häftet. Fler satser kunde köpas till.",
+     "en": "Each set has five patterns. Three sets give fifteen, and with slightly longer or shorter stitches they can be varied “endlessly”, the booklet promises. More sets could be bought separately.",
+     "de": "Jeder Satz enthält fünf Muster. Drei Sätze ergeben fünfzehn, und mit etwas längeren oder kürzeren Stichen lassen sie sich „bis ins Unendliche“ abwandeln, verspricht das Heft. Weitere Sätze gab es dazu zu kaufen."
+    },
+    "kilder": [
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "For å holde styr på alt fikk kjøperen en mønsternøkkel av plast. Den ene siden viser mønstrene sydd med én nål, den andre med to. Nøkkelen er lett å miste, så den er verdt å spørre etter hvis du finner en brukt Husqvarna 21 E.",
+     "da": "For at holde styr på det hele fik køberen en mønsternøgle af plast. Den ene side viser mønstrene syet med én nål, den anden med to. Nøglen er let at miste, så den er værd at spørge efter, hvis du finder en brugt Husqvarna 21 E.",
+     "sv": "För att hålla reda på allt fick köparen en mönsternyckel av plast. Ena sidan visar mönstren sydda med en nål, den andra med två. Nyckeln är lätt att tappa bort, så den är värd att fråga efter om du hittar en begagnad Husqvarna 21 E.",
+     "en": "To keep track of it all, the buyer was given a plastic pattern key. One side shows the patterns sewn with one needle, the other with two. The key is easily lost, so it is worth asking for if you find a second-hand Husqvarna 21 E.",
+     "de": "Damit man den Überblick behielt, lag ein Musterschlüssel aus Kunststoff bei. Eine Seite zeigt die Muster mit einer Nadel genäht, die andere mit zwei. Der Schlüssel geht leicht verloren. Frag also danach, wenn du eine gebrauchte Husqvarna 21 E findest."
+    },
+    "kilder": [
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "I første halvdel av heftet er det pynten som får plass. «Veslas kjole blir enda fiksere med den søte borden på krave og bærestykke», står det, og Vesla er den lille jenta i huset. Et kapittel om broderi har overskriften «La fantasien råde!».",
+     "da": "I første halvdel af hæftet er det pynten, der får plads. Lillepigens kjole bliver endnu smartere med den søde bort på krave og bærestykke, står der. Et kapitel om broderi har overskriften »Lad fantasien råde!«.",
+     "sv": "I häftets första halva är det prydnaden som får plats. Lillflickans klänning blir ännu sötare med den fina bården på krage och ok, står det. Ett kapitel om broderi har rubriken ”Låt fantasin råda!”.",
+     "en": "In the first half of the booklet, decoration takes centre stage. The little girl's dress will look even smarter with the sweet border on collar and yoke, it says. A chapter on embroidery is headed “Let your imagination rule!”.",
+     "de": "In der ersten Hälfte des Heftes geht es um Verzierungen. Das Kleid der Kleinen werde mit der hübschen Borte an Kragen und Passe noch schicker, heißt es. Ein Kapitel über Stickerei trägt die Überschrift „Lass die Fantasie walten!“."
+    },
+    "mellomtittel": {
+     "no": "Pynten først",
+     "da": "Pynten først",
+     "sv": "Prydnaden först",
+     "en": "Decoration first",
+     "de": "Zuerst die Zierde"
+    },
+    "kilder": [
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Bak pynten ligger et løfte om spart tid. Bordene er «lekende lett» sydd, og en fald som ellers måtte sys for hånd, kan gjøres usynlig med symaskinen.",
+     "da": "Bag pynten ligger et løfte om sparet tid. Borterne er »legende let« syet, og en søm, der ellers skulle lægges op i hånden, kan gøres usynlig med symaskinen.",
+     "sv": "Bakom prydnaden ligger ett löfte om sparad tid. Bårderna sys ”lekande lätt”, och en fåll som annars måste sys för hand kan göras osynlig med symaskinen.",
+     "en": "Behind the decoration lies a promise of time saved. The borders are “child's play” to sew, and a hem that would otherwise be sewn by hand can be made invisible with the sewing machine.",
+     "de": "Hinter der Zierde steckt das Versprechen, Zeit zu sparen. Die Borten seien „spielend leicht“ genäht, und ein Saum, den man sonst von Hand nähen müsste, gelinge unsichtbar mit der Nähmaschine."
+    },
+    "kilder": [
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Lenger bak skifter heftet tema. Fra side 37 til side 45 handler det nesten bare om å reparere. Her er sigaretthullet i duken, riften i ulltøyet og håndklehjørnet som er slitt av. Et tynnslitt laken deles på midten og sys sammen igjen med de hele kantene innerst.",
+     "da": "Længere bagi skifter hæftet emne. Fra side 37 til side 45 handler det næsten kun om at reparere. Her er cigarethullet i dugen, flængen i uldtøjet og håndklædehjørnet, der er slidt af. Et tyndslidt lagen deles på midten og sys sammen igen med de hele kanter inderst.",
+     "sv": "Längre bak byter häftet ämne. Från sida 37 till sida 45 handlar det nästan bara om att laga. Här finns cigaretthålet i duken, revan i ylletyget och handdukshörnet som slitits av. Ett tunnslitet lakan delas på mitten och sys ihop igen med de hela kanterna innerst.",
+     "en": "Further back the booklet changes subject. Pages 37 to 45 are almost entirely about mending. Here are the cigarette burn in the tablecloth, the tear in the woollen cloth and the worn-off corner of a towel. A threadbare sheet is cut down the middle and sewn together again with the sound edges on the inside.",
+     "de": "Weiter hinten wechselt das Heft das Thema. Von Seite 37 bis 45 geht es fast nur ums Ausbessern: um das Zigarettenloch in der Tischdecke, den Riss im Wollstoff, die abgewetzte Handtuchecke. Ein dünn gewordenes Laken wird in der Mitte geteilt und mit den heilen Kanten nach innen wieder zusammengenäht."
+    },
+    "mellomtittel": {
+     "no": "Ni sider om hull",
+     "da": "Ni sider om huller",
+     "sv": "Nio sidor om hål",
+     "en": "Nine pages about holes",
+     "de": "Neun Seiten über Löcher"
+    },
+    "kilder": [
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Det viktigste verktøyet er en zigzagsøm med tre små sting til hver side. I heftet heter den Quick-stopp. Under det slitte stedet legges det tarlatan, en stivet gasvev. Stivelsen forsvinner i vask, og stoppen blir nesten usynlig.",
+     "da": "Det vigtigste værktøj er en zigzagsøm med tre små sting til hver side. I hæftet hedder den Quick-stopp. Under det slidte sted lægges tarlatan, et stivet, åbent bomuldsstof. Stivelsen forsvinder i vask, og stopningen bliver næsten usynlig.",
+     "sv": "Det viktigaste verktyget är en sicksacksöm med tre små stygn åt varje håll. I häftet heter den Quick-stopp. Under det slitna stället läggs tarlatan, en stärkt gasväv. Stärkelsen försvinner i tvätten, och lagningen blir nästan osynlig.",
+     "en": "The most important tool is a zigzag with three small stitches to each side. The booklet calls it Quick-stopp. Tarlatan, a stiffened open-weave cotton, is laid under the worn spot. The starch washes out, and the darn becomes almost invisible.",
+     "de": "Das wichtigste Werkzeug ist ein Zickzack mit drei kleinen Stichen nach jeder Seite. Im Heft heißt er Quick-stopp. Unter die dünne Stelle kommt Tarlatan, ein gestärktes, offenes Baumwollgewebe. Die Stärke wäscht sich aus, und die Stopfstelle wird fast unsichtbar."
+    },
+    "kilder": [
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Også undertøyet er med. Behåen slites under armene, strikken i hofteholderen ryker før resten, og sømmene i trikotundertøy brister «etter noen få gangers vask». Quick-stopp holder «så lenge plagget varer», lover heftet.",
+     "da": "Undertøjet er også med. Bh'en slides under armene, elastikken i hofteholderen ryger før resten, og sømmene i trikotundertøj brister »efter nogle få ganges vask«. Quick-stopp holder, »så længe plagget varer«, lover hæftet.",
+     "sv": "Underkläderna är också med. Behån slits under armarna, resåren i höfthållaren går sönder före resten och sömmarna i trikåunderkläder brister ”efter några få tvättar”. Quick-stopp håller ”så länge plagget varar”, lovar häftet.",
+     "en": "Underwear is included too. The bra wears thin under the arms, the elastic in the girdle goes before the rest, and the seams of knitted underwear split “after a few washes”. Quick-stopp lasts “as long as the garment does”, the booklet promises.",
+     "de": "Auch die Unterwäsche kommt vor. Der BH wird unter den Armen dünn, das Gummi im Hüfthalter reißt vor allem anderen, und die Nähte von Trikotwäsche platzen „nach einigen Wäschen“. Quick-stopp halte, „solange das Kleidungsstück hält“, verspricht das Heft."
+    },
+    "kilder": [
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Quick-stopp lå på plass 3 på mønstersats A. Symaskinen som pyntet barnekjolen, reparerte altså lakenet også, og du trengte bare å vri på en knapp.",
+     "da": "Quick-stopp lå på plads 3 på mønstersæt A. Symaskinen, der pyntede barnekjolen, reparerede altså også lagnet, og du skulle kun dreje på en knap.",
+     "sv": "Quick-stopp låg på plats 3 på mönstersats A. Symaskinen som prydde barnklänningen lagade alltså lakanet också, och du behövde bara vrida på en knapp.",
+     "en": "Quick-stopp was number 3 on pattern set A. So the sewing machine that decorated the child's dress also mended the sheet, and all you had to do was turn a dial.",
+     "de": "Quick-stopp lag auf Platz 3 von Mustersatz A. Die Nähmaschine, die das Kinderkleid verzierte, flickte also auch das Laken, und man musste nur einen Knopf drehen."
+    },
+    "kilder": [
+     "husqvarna-21e-manual-no"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Alle utgavene har friarm. De tidlige er grønne, og Husqvarna 21 E finnes i sølvgrått og grønt.",
+     "da": "Alle udgaverne har friarm. De tidlige er grønne, og Husqvarna 21 E findes i sølvgråt og grønt.",
+     "sv": "Alla utföranden har friarm. De tidiga är gröna, och Husqvarna 21 E finns i silvergrått och grönt.",
+     "en": "All versions have a free arm. The early ones are green, and the Husqvarna 21 E comes in silver grey and green.",
+     "de": "Alle Ausführungen haben einen Freiarm. Die frühen sind grün, die Husqvarna 21 E gibt es in Silbergrau und Grün."
+    },
+    "mellomtittel": {
+     "no": "Slik kjenner du serien igjen",
+     "da": "Sådan kender du serien igen",
+     "sv": "Så känner du igen serien",
+     "en": "How to recognise the series",
+     "de": "So erkennst du die Serie"
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ],
+    "punkt": true
+   },
+   {
+    "tekst": {
+     "no": "Nesten alt er av metall. Bare dekselet over motoren er av plast.",
+     "da": "Næsten alt er af metal. Kun dækslet over motoren er af plast.",
+     "sv": "Nästan allt är av metall. Bara kåpan över motorn är av plast.",
+     "en": "Almost everything is metal. Only the motor cover is plastic.",
+     "de": "Fast alles ist aus Metall. Nur die Abdeckung über dem Motor ist aus Kunststoff."
+    },
+    "kilder": [
+     "kutak-21"
+    ],
+    "punkt": true
+   },
+   {
+    "tekst": {
+     "no": "Har den en luke bak med løse mønstersatser, er den en Husqvarna 21 A eller Husqvarna 21 E.",
+     "da": "Har den en låge bagpå med løse mønstersæt, er den en Husqvarna 21 A eller Husqvarna 21 E.",
+     "sv": "Har den en lucka baktill med lösa mönstersatser är den en Husqvarna 21 A eller Husqvarna 21 E.",
+     "en": "If it has a door at the back with loose pattern sets, it is a Husqvarna 21 A or Husqvarna 21 E.",
+     "de": "Hat sie hinten eine Klappe mit losen Mustersätzen, ist es eine Husqvarna 21 A oder Husqvarna 21 E."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "husqvarna-21e-manual-no"
+    ],
+    "punkt": true
+   },
+   {
+    "tekst": {
+     "no": "Står det Viking på den, ble den trolig solgt i USA eller Storbritannia.",
+     "da": "Står der Viking på den, blev den sandsynligvis solgt i USA eller Storbritannien.",
+     "sv": "Står det Viking på den såldes den troligen i USA eller Storbritannien.",
+     "en": "If it says Viking, it was probably sold in the USA or the United Kingdom.",
+     "de": "Steht Viking darauf, wurde sie wahrscheinlich in den USA oder in Großbritannien verkauft."
+    },
+    "kilder": [
+     "husqvarna-1310-manual-en"
+    ],
+    "punkt": true
+   },
+   {
+    "tekst": {
+     "no": "Var Husqvarna Automatic laget for pynt eller for nytte? Bruksanvisningen svarer selv: Mønstersømmene gjør at symaskinen «blir både til nytte og glede». Heftet gir både femten mønstre og ni sider om å stoppe, lappe og forsterke. De første utgavene hadde mønstrene bygd inn, de siste hadde dem i løse satser.",
+     "da": "Var Husqvarna Automatic lavet til pynt eller til nytte? Brugsanvisningen svarer selv: Mønstersømmene gør, at symaskinen »bliver både til nytte og glæde«. Hæftet giver både femten mønstre og ni sider om at stoppe, lappe og forstærke. De første udgaver havde mønstrene indbygget, de sidste havde dem i løse sæt.",
+     "sv": "Var Husqvarna Automatic gjord för prydnad eller för nytta? Bruksanvisningen svarar själv: Mönstersömmarna gör att symaskinen ”blir både till nytta och glädje”. Häftet ger både femton mönster och nio sidor om att stoppa, lappa och förstärka. De första utförandena hade mönstren inbyggda, de sista hade dem i lösa satser.",
+     "en": "Was the Husqvarna Automatic made for decoration or for everyday use? The instructions answer for themselves: the pattern stitches make the sewing machine “both useful and a joy”. The booklet offers fifteen patterns and nine pages on darning, patching and reinforcing. The first versions had the patterns built in, the last had them in loose sets.",
+     "de": "War die Husqvarna Automatic für Zierde oder für den Alltag gebaut? Die Anleitung antwortet selbst: Durch die Musterstiche sei die Nähmaschine „sowohl nützlich als auch eine Freude“. Das Heft bietet fünfzehn Muster und neun Seiten über Stopfen, Flicken und Verstärken. Die ersten Ausführungen hatten die Muster eingebaut, die letzten in losen Sätzen."
+    },
+    "mellomtittel": {
+     "no": "Kort oppsummert",
+     "da": "Kort opsummeret",
+     "sv": "Kort sammanfattat",
+     "en": "In short",
+     "de": "Kurz zusammengefasst"
+    },
+    "kilder": [
+     "husqvarna-21e-manual-no",
+     "heltborg-husqvarna"
+    ]
+   }
+  ],
+  "veier": [
+   {
+    "slag": "samtidig",
+    "til": "viking",
+    "tekst": {
+     "no": "Hvorfor het den samme symaskinen Viking i USA?",
+     "da": "Hvorfor hed den samme symaskine Viking i USA?",
+     "sv": "Varför hette samma symaskin Viking i USA?",
+     "en": "Why was the same sewing machine called Viking in the USA?",
+     "de": "Warum hieß dieselbe Nähmaschine in den USA Viking?"
+    }
+   }
+  ]
+ }
 }

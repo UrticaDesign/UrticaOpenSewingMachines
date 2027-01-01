@@ -1,232 +1,233 @@
 {
-  "id": "husqvarna-freja",
-  "merke": "Husqvarna",
-  "modell": "Freja",
-  "klasse": "Freja",
-  "undermerker": [],
-  "aar_fra": 1891,
-  "aar_til": 1924,
-  "datering_type": "produksjonsaar",
-  "dato_presisjon": "intervall",
-  "usikkerhetsintervall": "Gjelder utgaven med høy arm.",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Huskvarna",
-      "region": "",
-      "land": "Sverige",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom"
-  ],
-  "drivverk": [
-    "haandsveiv"
-  ],
-  "betjening": [],
-  "arm": "flat",
-  "spoleplassering": "ukjent",
-  "gripertype": "langskyttel",
-  "spolesystem": "",
-  "naalesystem": "",
-  "naal_flat_side": "ukjent",
-  "materiale": [],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "1891–1924 med høy arm. Eldre utgaver finnes.",
-        "da": "1891–1924 med høj arm. Der findes ældre udgaver.",
-        "sv": "1891–1924 med hög arm. Det finns äldre utföranden.",
-        "en": "1891–1924 with the high arm. Older versions exist.",
-        "de": "1891–1924 mit hohem Arm. Es gibt ältere Ausführungen."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna",
-        "nmv-husqvarna"
-      ]
-    },
-    "sted": {
-      "tekst": {
-        "no": "Huskvarna, Sverige",
-        "da": "Huskvarna, Sverige",
-        "sv": "Huskvarna, Sverige",
-        "en": "Huskvarna, Sweden",
-        "de": "Huskvarna, Schweden"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "fiddlebase-husqvarna"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm",
-        "da": "Ligesøm",
-        "sv": "Raksöm",
-        "en": "Straight stitch",
-        "de": "Geradstich"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-husqvarna"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Håndsveiv",
-        "da": "Håndsving",
-        "sv": "Handvev",
-        "en": "Hand crank",
-        "de": "Handkurbel"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-husqvarna"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Flat plate",
-        "da": "Flad plade",
-        "sv": "Plan bädd",
-        "en": "Flat bed",
-        "de": "Flachbett"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-husqvarna"
-      ]
-    },
-    "griper": {
-      "tekst": {
-        "no": "Langskyttel",
-        "da": "Langskyttel",
-        "sv": "Långskyttel",
-        "en": "Long shuttle",
-        "de": "Langschiffchen"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-husqvarna"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Lang spole i skyttel. Målene er ikke bekreftet.",
-        "da": "Lang spole i skyttel. Målene er ikke bekræftet.",
-        "sv": "Lång spole i skyttel. Måtten är inte bekräftade.",
-        "en": "Long bobbin in a shuttle. The size is not confirmed.",
-        "de": "Langspule im Schiffchen. Die Maße sind nicht bestätigt."
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naal": {
-      "tekst": {
-        "no": "Nålesystemet er ikke bekreftet",
-        "da": "Nålesystemet er ikke bekræftet",
-        "sv": "Nålsystemet är inte bekräftat",
-        "en": "The needle system is not confirmed",
-        "de": "Das Nadelsystem ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
-        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
-        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
-        "en": "Which way the needle faces is not confirmed",
-        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Ingen strøm. Er det satt på motor senere, gjelder motorens merkeplate.",
-        "da": "Ingen strøm. Er der sat motor på senere, gælder motorens mærkeplade.",
-        "sv": "Ingen ström. Har en motor satts på senare gäller motorns märkplåt.",
-        "en": "No electricity. If a motor was added later, go by the motor plate.",
-        "de": "Kein Strom. Ist später ein Motor angebaut worden, gilt dessen Typenschild."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-husqvarna"
-      ]
-    }
-  },
-  "kjennetegn": {
-    "no": "Rettsømsmaskin med langskyttel og håndsveiv.",
-    "da": "Ligesømsmaskine med langskyttel og håndsving.",
-    "sv": "Raksömsmaskin med långskyttel och handvev.",
-    "en": "Straight-stitch machine with long shuttle and hand crank.",
-    "de": "Geradstichmaschine mit Langschiffchen und Handkurbel."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "Freja med høy arm ble laget fra 1891 til 1924. Navnet hadde Husqvarna brukt på flere eldre utgaver også.",
-          "da": "Freja med høj arm blev lavet fra 1891 til 1924. Navnet havde Husqvarna også brugt på flere ældre udgaver.",
-          "sv": "Freja med hög arm tillverkades från 1891 till 1924. Namnet hade Husqvarna använt på flera äldre utföranden också.",
-          "en": "The high-arm Freja was made from 1891 to 1924. Husqvarna had also used the name for several older versions.",
-          "de": "Die Freja mit hohem Arm wurde von 1891 bis 1924 gebaut. Den Namen hatte Husqvarna auch für mehrere ältere Ausführungen verwendet."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ],
-        "bilde": {
-          "fil": "modell-freja-handsveiv-1885.jpg",
-          "aapen": true,
-          "alt": {
-            "no": "Strektegning av en håndsymaskin på treplate. På armen står navnet Freja.",
-            "da": "Stregtegning af en håndsymaskine på en træplade. På armen står navnet Freja.",
-            "sv": "Streckteckning av en handsymaskin på en träplatta. På armen står namnet Freja.",
-            "en": "Line drawing of a hand-cranked sewing machine on a wooden base. The arm bears the name Freja.",
-            "de": "Strichzeichnung einer Handnähmaschine auf einer Holzplatte. Auf dem Arm steht der Name Freja."
-          },
-          "tekst": {
-            "no": "En eldre utgave av Husqvarna Freja, med håndsveiv. Tegningen er fra firmaets egen prisliste fra 1885, seks år før utgaven med høy arm.",
-            "da": "En ældre udgave af Husqvarna Freja med håndsving. Tegningen er fra firmaets egen prisliste fra 1885, seks år før udgaven med høj arm.",
-            "sv": "En äldre utgåva av Husqvarna Freja, med handvev. Teckningen är ur firmans egen priskurant från 1885, sex år före utgåvan med hög arm.",
-            "en": "An older version of the Husqvarna Freja, with a hand crank. The drawing is from the company's own price list of 1885, six years before the high-arm version.",
-            "de": "Eine ältere Ausführung der Husqvarna Freja mit Handkurbel. Die Zeichnung stammt aus der firmeneigenen Preisliste von 1885, sechs Jahre vor der Ausführung mit hohem Arm."
-          },
-          "kilder": [
-            "kb-husqvarna-freja-priskurant"
-          ]
-        }
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "Undertråden ligger på en lang, smal spole i en skyttel, ikke på en rund spole som på nyere symaskiner.",
-          "da": "Undertråden ligger på en lang, smal spole i en skyttel, ikke på en rund spole som på nyere symaskiner.",
-          "sv": "Undertråden ligger på en lång, smal spole i en skyttel, inte på en rund spole som på nyare symaskiner.",
-          "en": "The lower thread sits on a long, narrow bobbin in a shuttle, not on a round bobbin as in newer sewing machines.",
-          "de": "Der Unterfaden liegt auf einer langen, schmalen Spule im Schiffchen, nicht auf einer runden wie bei neueren Nähmaschinen."
-        },
-        "kilder": [
-          "nmv-husqvarna"
-        ]
-      }
-    ]
+ "id": "husqvarna-freja",
+ "merke": "Husqvarna",
+ "modell": "Freja",
+ "klasse": "Freja",
+ "undermerker": [],
+ "aar_fra": 1891,
+ "aar_til": 1924,
+ "datering_type": "produksjonsaar",
+ "dato_presisjon": "intervall",
+ "usikkerhetsintervall": "Gjelder utgaven med høy arm.",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Huskvarna",
+   "region": "",
+   "land": "Sverige",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom"
+ ],
+ "drivverk": [
+  "haandsveiv"
+ ],
+ "betjening": [],
+ "arm": "flat",
+ "spoleplassering": "ukjent",
+ "gripertype": "langskyttel",
+ "spolesystem": "",
+ "naalesystem": "",
+ "naal_flat_side": "ukjent",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "1891–1924 med høy arm. Eldre utgaver finnes.",
+    "da": "1891–1924 med høj arm. Der findes ældre udgaver.",
+    "sv": "1891–1924 med hög arm. Det finns äldre utföranden.",
+    "en": "1891–1924 with the high arm. Older versions exist.",
+    "de": "1891–1924 mit hohem Arm. Es gibt ältere Ausführungen."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna",
+    "nmv-husqvarna"
+   ]
+  },
+  "sted": {
+   "tekst": {
+    "no": "Huskvarna, Sverige",
+    "da": "Huskvarna, Sverige",
+    "sv": "Huskvarna, Sverige",
+    "en": "Huskvarna, Sweden",
+    "de": "Huskvarna, Schweden"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "ismacs-husqvarna",
+    "snl-husqvarna"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm",
+    "da": "Ligesøm",
+    "sv": "Raksöm",
+    "en": "Straight stitch",
+    "de": "Geradstich"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-husqvarna"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Håndsveiv",
+    "da": "Håndsving",
+    "sv": "Handvev",
+    "en": "Hand crank",
+    "de": "Handkurbel"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-husqvarna"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Flat plate",
+    "da": "Flad plade",
+    "sv": "Plan bädd",
+    "en": "Flat bed",
+    "de": "Flachbett"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-husqvarna"
+   ]
+  },
+  "griper": {
+   "tekst": {
+    "no": "Langskyttel",
+    "da": "Langskyttel",
+    "sv": "Långskyttel",
+    "en": "Long shuttle",
+    "de": "Langschiffchen"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-husqvarna"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Lang spole i skyttel. Målene er ikke bekreftet.",
+    "da": "Lang spole i skyttel. Målene er ikke bekræftet.",
+    "sv": "Lång spole i skyttel. Måtten är inte bekräftade.",
+    "en": "Long bobbin in a shuttle. The size is not confirmed.",
+    "de": "Langspule im Schiffchen. Die Maße sind nicht bestätigt."
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naal": {
+   "tekst": {
+    "no": "Nålesystemet er ikke bekreftet",
+    "da": "Nålesystemet er ikke bekræftet",
+    "sv": "Nålsystemet är inte bekräftat",
+    "en": "The needle system is not confirmed",
+    "de": "Das Nadelsystem ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+    "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+    "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+    "en": "Which way the needle faces is not confirmed",
+    "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Ingen strøm. Er det satt på motor senere, gjelder motorens merkeplate.",
+    "da": "Ingen strøm. Er der sat motor på senere, gælder motorens mærkeplade.",
+    "sv": "Ingen ström. Har en motor satts på senare gäller motorns märkplåt.",
+    "en": "No electricity. If a motor was added later, go by the motor plate.",
+    "de": "Kein Strom. Ist später ein Motor angebaut worden, gilt dessen Typenschild."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-husqvarna"
+   ]
+  }
+ },
+ "kjennetegn": {
+  "no": "Rettsømsmaskin med langskyttel og håndsveiv.",
+  "da": "Ligesømsmaskine med langskyttel og håndsving.",
+  "sv": "Raksömsmaskin med långskyttel och handvev.",
+  "en": "Straight-stitch machine with long shuttle and hand crank.",
+  "de": "Geradstichmaschine mit Langschiffchen und Handkurbel."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "Freja med høy arm ble laget fra 1891 til 1924. Navnet hadde Husqvarna brukt på flere eldre utgaver også.",
+     "da": "Freja med høj arm blev lavet fra 1891 til 1924. Navnet havde Husqvarna også brugt på flere ældre udgaver.",
+     "sv": "Freja med hög arm tillverkades från 1891 till 1924. Namnet hade Husqvarna använt på flera äldre utföranden också.",
+     "en": "The high-arm Freja was made from 1891 to 1924. Husqvarna had also used the name for several older versions.",
+     "de": "Die Freja mit hohem Arm wurde von 1891 bis 1924 gebaut. Den Namen hatte Husqvarna auch für mehrere ältere Ausführungen verwendet."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ],
+    "bilde": {
+     "fil": "modell-freja-handsveiv-1885.jpg",
+     "aapen": true,
+     "alt": {
+      "no": "Strektegning av en håndsymaskin på treplate. På armen står navnet Freja.",
+      "da": "Stregtegning af en håndsymaskine på en træplade. På armen står navnet Freja.",
+      "sv": "Streckteckning av en handsymaskin på en träplatta. På armen står namnet Freja.",
+      "en": "Line drawing of a hand-cranked sewing machine on a wooden base. The arm bears the name Freja.",
+      "de": "Strichzeichnung einer Handnähmaschine auf einer Holzplatte. Auf dem Arm steht der Name Freja."
+     },
+     "tekst": {
+      "no": "En eldre utgave av Husqvarna Freja, med håndsveiv. Tegningen er fra firmaets egen prisliste fra 1885, seks år før utgaven med høy arm.",
+      "da": "En ældre udgave af Husqvarna Freja med håndsving. Tegningen er fra firmaets egen prisliste fra 1885, seks år før udgaven med høj arm.",
+      "sv": "En äldre utgåva av Husqvarna Freja, med handvev. Teckningen är ur firmans egen priskurant från 1885, sex år före utgåvan med hög arm.",
+      "en": "An older version of the Husqvarna Freja, with a hand crank. The drawing is from the company's own price list of 1885, six years before the high-arm version.",
+      "de": "Eine ältere Ausführung der Husqvarna Freja mit Handkurbel. Die Zeichnung stammt aus der firmeneigenen Preisliste von 1885, sechs Jahre vor der Ausführung mit hohem Arm."
+     },
+     "kilder": [
+      "kb-husqvarna-freja-priskurant"
+     ]
+    }
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "Undertråden ligger på en lang, smal spole i en skyttel, ikke på en rund spole som på nyere symaskiner.",
+     "da": "Undertråden ligger på en lang, smal spole i en skyttel, ikke på en rund spole som på nyere symaskiner.",
+     "sv": "Undertråden ligger på en lång, smal spole i en skyttel, inte på en rund spole som på nyare symaskiner.",
+     "en": "The lower thread sits on a long, narrow bobbin in a shuttle, not on a round bobbin as in newer sewing machines.",
+     "de": "Der Unterfaden liegt auf einer langen, schmalen Spule im Schiffchen, nicht auf einer runden wie bei neueren Nähmaschinen."
+    },
+    "kilder": [
+     "nmv-husqvarna"
+    ]
+   }
+  ]
+ }
 }

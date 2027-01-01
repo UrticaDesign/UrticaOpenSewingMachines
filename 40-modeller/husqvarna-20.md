@@ -17,7 +17,6 @@ belegg:
   sted: "kildebelagt_utkast"
   sting: "kildebelagt_utkast"
   arm: "kildebelagt_utkast"
-  materiale: "kildebelagt_utkast"
   naal: "trenger_kilde"
   naalretning: "kildebelagt_utkast"
   spenning: "trenger_kilde"
@@ -35,6 +34,17 @@ sources:
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Bruksanvisning for zigzagmaskinen i klasse 20. Skanningen er delvis dreid, så den er bare lest i utdrag."
+  - nr: 426
+    id: "ismacs-husqvarna"
+    tittel: "Kort historie om Husqvarna Viking"
+    url: "https://ismacs.net/husqvarna-viking/brief-husqvarna-viking-history.html"
+    ressurstype: "database"
+    status: "approved"
+    lenkestatus: "virker"
+    kontrollert_dato: "2026-12-28"
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Husqvarna laget sin første symaskin i 1872. I 1947 kom den første med friarm og zigzagsøm."
   - nr: 440
     id: "nmv-husqvarna"
     tittel: "Husqvarna, oversikt over modeller"
@@ -57,28 +67,6 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Oppgir klasse 21-1 og 21-2 til 1955–1961 og 21 A og 21 E til 1961–1966. A og E har løse mønsterhjul."
-  - nr: 508
-    id: "singer-husqvarna-historie"
-    tittel: "Husqvarna Viking, vår historie"
-    url: "https://www.singer.com/pages/husqvarna-viking-our-history"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "ikke_testet"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "Produsentens egen historie. Første friarm med zigzagsøm i 1947. Klasse 20 kom i 1953 med gir og griper som ikke setter seg fast. Modell 2000 kom i 1960 med fargekodede innstillinger og automatisk mating for elastiske sting."
-  - nr: 511
-    id: "fiddlebase-husqvarna"
-    tittel: "Husqvarna"
-    url: "https://www.fiddlebase.com/swedish-machines/sewing-machines/miscellaneous/husqvarna/"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk symaskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 symaskiner i året fra 1951. Kjøpt av Electrolux i 1977."
   - nr: 516
     id: "hobbyschneiderin-husqvarna"
     tittel: "Husqvarna Viking, leksikon"
@@ -90,6 +78,17 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Oppgir klasse 33 i 1947 som den første med zigzagsøm, og klasse 20 i 1953 med friarm. Lenken åpner en utskriftsside."
+  - nr: 3589
+    id: "snl-husqvarna"
+    tittel: "Husqvarna"
+    url: "https://snl.no/Husqvarna"
+    ressurstype: "nettside"
+    status: "approved"
+    lenkestatus: "virker"
+    kontrollert_dato: "2026-12-29"
+    sosial_kilde: false
+    rettigheter: "ukjent"
+    hva_kilden_skrev: "Leksikonartikkel. Det meste av våpenproduksjonen ble skilt ut i 1969 og overtatt av forsvarets fabrikker. Den siste produksjonen av jaktvåpen stoppet i 1988."
 ---
 
 # Husqvarna 20 Zig-Zag
@@ -109,16 +108,11 @@ Tidlig Husqvarna med friarm og zigzagsøm.
 Husqvarna 20 ble laget fra 1953 til 1955. Den regnes som Husqvarnas første zigzagmaskin for private. (503)
 
 
-## Dette er spesielt
-
-Symaskinen har gir, og griperen er laget for ikke å sette seg fast. (508)
-
-
 ## En stor utgift som skulle behandles pent
 
 Hvorfor ble Husqvarna 20 laget i bare tre år?
 
-Husqvarna 20 er en symaskin med friarm og zigzag, laget fra 1953 til 1955. Den kom mellom Husqvarna Zig-Zag fra 1947 og Husqvarna Automatic fra 1955. (503)
+Husqvarna 20 er en symaskin med friarm og zigzag, laget fra 1953 til 1955. Den kom mellom Husqvarna Zig-Zag fra 1947 og Husqvarna Automatic fra 1955. (503, 516)
 
 Bruksanvisningen minner eieren om hva symaskinen kostet. Den er «a considerable investment», en betydelig investering, og skal behandles deretter. Dette er «precision made machinery», et presisjonsverk. (133)
 
@@ -128,16 +122,15 @@ Husqvarna 20 hadde ingen mønstre. Det hadde Husqvarna Automatic, som kom i 1955
 
 ### Kort oppsummert
 
-Husqvarna 20 syr rett og zigzag og har friarm. Trolig ble den laget i bare tre år fordi Husqvarna Automatic kunne det samme og mønstre i tillegg. (503)
+Husqvarna 20 syr rett og zigzag og har friarm. Trolig ble den laget i bare tre år fordi Husqvarna Automatic kunne det samme og mønstre i tillegg. (503, 516)
 
 
 ## Opplysninger
 
-- **Produsert:** 1953–1955 (503, 508)
-- **Laget i:** Huskvarna, Sverige (511)
+- **Produsert:** 1953–1955 (503)
+- **Laget i:** Huskvarna, Sverige (426, 3589)
 - **Sting:** Rettsøm og zigzagsøm (133, 503)
 - **Arm:** Friarm (440, 516)
-- **Materiale:** Kropp i støpejern (508)
 - **Nål:** Nålesystemet er ikke bekreftet (mangler kilde)
 - **Slik vender nålen:** Nåløyet vender mot deg når du sitter foran symaskinen (133)
 - **Spenning:** Sammenlign voltallet på symaskinens merkeplate med strømnettet (mangler kilde)

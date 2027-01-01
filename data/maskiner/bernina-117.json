@@ -1,687 +1,686 @@
 {
-  "id": "bernina-117",
-  "merke": "Bernina",
-  "modell": "117",
-  "klasse": "117",
-  "undermerker": [
-    "117K"
-  ],
-  "aar_fra": 1938,
-  "aar_til": 1945,
-  "datering_type": "produksjonsaar",
-  "dato_presisjon": "intervall",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Steckborn",
-      "region": "",
-      "land": "Sveits",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag"
-  ],
-  "drivverk": [
-    "treadle",
-    "ekstern_motor"
-  ],
-  "betjening": [],
-  "arm": "flat",
-  "spoleplassering": "ukjent",
-  "gripertype": "roterende",
-  "spolesystem": "",
-  "naalesystem": "287 WH",
-  "naal_flat_side": "ukjent",
-  "materiale": [
-    "metall"
-  ],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "1938–1945",
-        "da": "1938–1945",
-        "sv": "1938–1945",
-        "en": "1938–1945",
-        "de": "1938–1945"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "fiddlebase-bernina",
-        "nmv-bernina",
-        "bernina-historie"
-      ]
-    },
-    "sted": {
-      "tekst": {
-        "no": "Steckborn, Sveits",
-        "da": "Steckborn, Schweiz",
-        "sv": "Steckborn, Schweiz",
-        "en": "Steckborn, Switzerland",
-        "de": "Steckborn, Schweiz"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "fiddlebase-bernina",
-        "nmv-bernina"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm og zigzagsøm opptil 4 mm",
-        "da": "Ligesøm og zigzagsøm op til 4 mm",
-        "sv": "Raksöm och sicksacksöm upp till 4 mm",
-        "en": "Straight stitch and zigzag up to 4 mm",
-        "de": "Geradstich und Zickzack bis 4 mm"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Tråkking, eller påbygd motor",
-        "da": "Trædedrift eller påbygget motor",
-        "sv": "Trampdrift eller påbyggd motor",
-        "en": "Treadle, or an attached motor",
-        "de": "Tretantrieb oder angebauter Motor"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Flat plate",
-        "da": "Flad plade",
-        "sv": "Plan bädd",
-        "en": "Flat bed",
-        "de": "Flachbett"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "griper": {
-      "tekst": {
-        "no": "Dobbeltomløpsgriper",
-        "da": "Dobbeltomløbsgriber",
-        "sv": "Dubbelvarvsgripare",
-        "en": "Double rotary hook",
-        "de": "Doppelumlaufgreifer"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Berninas egen spole, 22 mm i diameter på 117K. Vanlige spoler passer ikke.",
-        "da": "Berninas egen spole, 22 mm i diameter på 117K. Almindelige spoler passer ikke.",
-        "sv": "Berninas egen spole, 22 mm i diameter på 117K. Vanliga spolar passar inte.",
-        "en": "Bernina's own bobbin, 22 mm across on the 117K. Ordinary bobbins do not fit.",
-        "de": "Berninas eigene Spule, bei der 117K 22 mm Durchmesser. Gewöhnliche Spulen passen nicht."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "naal": {
-      "tekst": {
-        "no": "287 WH. Ikke den vanlige 130/705 H.",
-        "da": "287 WH. Ikke den almindelige 130/705 H.",
-        "sv": "287 WH. Inte den vanliga 130/705 H.",
-        "en": "287 WH. Not the ordinary 130/705 H.",
-        "de": "287 WH. Nicht die übliche 130/705 H."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "materiale": {
-      "tekst": {
-        "no": "Metall",
-        "da": "Metal",
-        "sv": "Metall",
-        "en": "Metal",
-        "de": "Metall"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-bernina"
-      ]
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Lang rille rett mot deg. Nålen har rundt skaft",
-        "da": "Lang rille lige mod dig. Nålen har rundt skaft",
-        "sv": "Lång ränna rakt mot dig. Nålen har runt skaft",
-        "en": "Long groove facing you directly. The needle has a round shank",
-        "de": "Lange Rille genau zu dir. Die Nadel hat einen runden Kolben"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "bernina-manual-117"
-      ]
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
-        "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
-        "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
-        "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
-        "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    }
-  },
-  "kjennetegn": {
-    "no": "Berninas første symaskin med zigzagsøm.",
-    "da": "Berninas første symaskine med zigzagsøm.",
-    "sv": "Berninas första symaskin med sicksacksöm.",
-    "en": "Bernina's first zigzag sewing machine.",
-    "de": "Berninas erste Zickzackmaschine."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "117 kom i 1938 og var den første zigzagmaskinen fra Bernina.",
-          "da": "117 kom i 1938 og var den første zigzagmaskine fra Bernina.",
-          "sv": "117 kom 1938 och var den första sicksackmaskinen från Bernina.",
-          "en": "The 117 arrived in 1938 and was the first zigzag machine from Bernina.",
-          "de": "Die 117 kam 1938 und war die erste Zickzackmaschine von Bernina."
-        },
-        "kilder": [
-          "fiddlebase-bernina",
-          "bernina-historie"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "Både kroppen og tannhjulene er i metall, og den veier omtrent 16 kg. Den trenger egen spole og egen nål.",
-          "da": "Både kroppen og tandhjulene er i metal, og den vejer omkring 16 kg. Den skal have egen spole og egen nål.",
-          "sv": "Både kroppen och kugghjulen är i metall, och den väger omkring 16 kg. Den behöver egen spole och egen nål.",
-          "en": "Both the body and the gears are metal, and it weighs about 16 kg. It needs its own bobbin and needle.",
-          "de": "Gehäuse und Zahnräder sind aus Metall, sie wiegt etwa 16 kg. Sie braucht eine eigene Spule und Nadel."
-        },
-        "kilder": [
-          "nmv-bernina"
-        ]
-      }
-    ]
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Læremesteren blant symaskinene",
-      "da": "Læremesteren blandt symaskinerne",
-      "sv": "Läromästaren bland symaskinerna",
-      "en": "The schoolteacher among sewing machines",
-      "de": "Die Lehrmeisterin unter den Nähmaschinen"
-    },
-    "sporsmal": {
-      "no": "Hva skjer når nålen begynner å svinge?",
-      "da": "Hvad sker der, når nålen begynder at svinge?",
-      "sv": "Vad händer när nålen börjar svänga?",
-      "en": "What happens when the needle begins to swing?",
-      "de": "Was geschieht, wenn die Nadel zu schwingen beginnt?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "Delene inne i griperen er «harde som glass», advarer manualen til Bernina 117. Bruker du skrutrekker på feil sted, kan de sprekke. Heftet er skrevet som en opplæring, og læreren er streng.",
-          "da": "Delene inde i griberen er «hårde som glas», advarer manualen til Bernina 117. Bruger du skruetrækker det forkerte sted, kan de sprænge. Hæftet er skrevet som en oplæring, og læreren er streng.",
-          "sv": "Delarna inuti griparen är «hårda som glas», varnar manualen till Bernina 117. Använder du skruvmejsel på fel ställe kan de spricka. Häftet är skrivet som en utbildning, och läraren är sträng.",
-          "en": "The parts inside the hook are «hard as glass», warns the manual for the Bernina 117. Use a screwdriver in the wrong place and they may crack. The booklet is written like a course, and the teacher is strict.",
-          "de": "Die Teile im Greifer sind «hart wie Glas», warnt die Anleitung zur Bernina 117. Setzt du an der falschen Stelle einen Schraubenzieher an, können sie springen. Das Heft ist wie ein Lehrgang geschrieben, und der Unterricht ist streng."
-        },
-        "kilder": [
-          "bernina-manual-117"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Bernina ville at den som sydde, skulle forstå griperen, for den roterer to runder for hvert sting. Derfor bruker manualen mye plass på hvordan tråden går, og på vaner som holder den på plass.",
-          "da": "Bernina ville have, at den, der syede, skulle forstå griberen, for den roterer to omgange for hvert sting. Derfor bruger manualen meget plads på, hvordan tråden går, og på vaner, der holder den på plads.",
-          "sv": "Bernina ville att den som sydde skulle förstå griparen, för den roterar två varv för varje stygn. Därför ägnar manualen mycket plats åt hur tråden går och åt vanor som håller den på plats.",
-          "en": "Bernina wanted whoever was sewing to understand the hook, because it rotates twice for every stitch. That is why the manual gives so much space to the path of the thread, and to habits that keep it in place.",
-          "de": "Bernina wollte, dass alle, die nähten, den Greifer verstehen, denn er dreht sich bei jedem Stich zweimal. Deshalb widmet die Anleitung dem Weg des Fadens viel Platz, ebenso den Gewohnheiten, die ihn an seinem Ort halten."
-        },
-        "kilder": [
-          "nmv-bernina"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Rettsømmen på [[maskin-bernina-105|Bernina 105]] ryker lett i jersey. Bernina 117 lar nålen svinge fra side til side, og da gir sømmen etter når stoffet strekkes. Den kom fra fabrikken i Steckborn i 1938 og var den første zigzagsymaskinen som ble produsert i Sveits. Den tyske Wikipedia-artikkelen oppgir både 1938 og 1943.",
-          "da": "Ligesømmen på [[maskin-bernina-105|Bernina 105]] knækker let i jersey. Bernina 117 lader nålen svinge fra side til side, og så giver sømmen efter, når stoffet strækkes. Den kom fra fabrikken i Steckborn i 1938 og var den første zigzagsymaskine, der blev produceret i Schweiz. Den tyske Wikipedia-artikel angiver både 1938 og 1943.",
-          "sv": "Raksömmen på [[maskin-bernina-105|Bernina 105]] brister lätt i jersey. Bernina 117 låter nålen svänga från sida till sida, och då ger sömmen efter när tyget sträcks. Den kom från fabriken i Steckborn 1938 och var den första sicksacksymaskinen som tillverkades i Schweiz. Den tyska Wikipediaartikeln anger både 1938 och 1943.",
-          "en": "The straight stitch of the [[maskin-bernina-105|Bernina 105]] snaps easily in jersey. The Bernina 117 lets the needle swing from side to side, and the seam then gives when the fabric is stretched. It came from the factory in Steckborn in 1938 and was the first zigzag sewing machine produced in Switzerland. The German Wikipedia article gives both 1938 and 1943.",
-          "de": "Die gerade Naht der [[maskin-bernina-105|Bernina 105]] reißt in Jersey leicht. Die Bernina 117 lässt die Nadel von Seite zu Seite schwingen, und so gibt die Naht nach, wenn der Stoff gedehnt wird. Sie kam 1938 aus der Fabrik in Steckborn und war die erste Zickzacknähmaschine, die in der Schweiz produziert wurde. Der deutsche Wikipedia-Artikel nennt sowohl 1938 als auch 1943."
-        },
-        "kilder": [
-          "bernina-historie",
-          "fundinguniverse-bernina",
-          "wikipedia-bernina-de"
-        ],
-        "mellomtittel": {
-          "no": "Sømmen som følger med",
-          "da": "Sømmen, der følger med",
-          "sv": "Sömmen som följer med",
-          "en": "The seam that gives",
-          "de": "Die Naht, die nachgibt"
-        }
-      },
-      {
-        "tekst": {
-          "no": "De eldste bærer navnet Bernina 117K. De syr rettsøm og zigzag opptil 4 mm. Senere kom [[maskin-bernina-117l|Bernina 117L]], som også kan sy pyntesting.",
-          "da": "De ældste bærer navnet Bernina 117K. De syr ligesøm og zigzag op til 4 mm. Senere kom [[maskin-bernina-117l|Bernina 117L]], som også kan sy pyntesting.",
-          "sv": "De äldsta bär namnet Bernina 117K. De syr raksöm och sicksack upp till 4 mm. Senare kom [[maskin-bernina-117l|Bernina 117L]], som också kan sy dekorstygn.",
-          "en": "The oldest carry the name Bernina 117K. They sew straight stitch and zigzag up to 4 mm. Later came the [[maskin-bernina-117l|Bernina 117L]], which can also sew decorative stitches.",
-          "de": "Die ältesten tragen den Namen Bernina 117K. Sie nähen Geradstich und Zickzack bis 4 mm. Später kam die [[maskin-bernina-117l|Bernina 117L]], die auch Zierstiche nähen kann."
-        },
-        "kilder": [
-          "sewalot-bernina",
-          "nmv-bernina"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Heftet klager over at billig tråd med knuter er blitt vanligere, og ber leseren bruke matt tråd i stedet for glansbehandlet.",
-          "da": "Hæftet klager over, at billig tråd med knuder er blevet mere almindelig, og beder læseren bruge mat tråd i stedet for glansbehandlet.",
-          "sv": "Häftet klagar över att billig tråd med knutar har blivit vanligare, och ber läsaren använda matt tråd i stället för glansbehandlad.",
-          "en": "The booklet complains that cheap thread with knots has become more common, and asks the reader to use matt thread instead of glazed.",
-          "de": "Das Heft klagt, dass billiger Faden mit Knoten häufiger geworden sei, und bittet darum, matten statt glänzend behandelten Faden zu verwenden."
-        },
-        "kilder": [
-          "bernina-manual-117"
-        ],
-        "mellomtittel": {
-          "no": "Råd om tråd og knær",
-          "da": "Råd om tråd og knæ",
-          "sv": "Råd om tråd och knän",
-          "en": "Advice on thread and knees",
-          "de": "Rat zu Faden und Knien"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Symaskinen har et kneløft for trykkfoten, så du kan ha begge hendene på stoffet. Over tretti år senere var det fremdeles et av Berninas kjennetegn, blant annet på [[maskin-bernina-830|Bernina Record 830]].",
-          "da": "Symaskinen har et knæløft til trykfoden, så du kan have begge hænder på stoffet. Over tredive år senere var det stadig et af Berninas kendetegn, blandt andet på [[maskin-bernina-830|Bernina Record 830]].",
-          "sv": "Symaskinen har ett knälyft för pressarfoten, så att du kan ha båda händerna på tyget. Över trettio år senare var det fortfarande ett av Berninas kännetecken, bland annat på [[maskin-bernina-830|Bernina Record 830]].",
-          "en": "The sewing machine has a knee lift for the presser foot, so you can keep both hands on the fabric. More than thirty years later it was still one of Bernina's hallmarks, for example on the [[maskin-bernina-830|Bernina Record 830]].",
-          "de": "Die Nähmaschine hat einen Kniehebel zum Heben des Nähfußes, sodass du beide Hände am Stoff lassen kannst. Über dreißig Jahre später war das noch immer ein Kennzeichen von Bernina, unter anderem an der [[maskin-bernina-830|Bernina Record 830]]."
-        },
-        "kilder": [
-          "bernina-manual-117"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Lyset flyttet seg med årene. De første hadde en lampe utenpå, mens den var bygd inn i 1941, ifølge en britisk samler.",
-          "da": "Lyset flyttede sig med årene. De første havde en lampe udenpå, mens den var bygget ind i 1941, ifølge en britisk samler.",
-          "sv": "Ljuset flyttade sig med åren. De första hade en lampa utanpå, medan den var inbyggd 1941, enligt en brittisk samlare.",
-          "en": "The light moved over the years. The first ones had a lamp on the outside, while by 1941 it was built in, according to a British collector.",
-          "de": "Das Licht wanderte mit den Jahren. Die ersten hatten außen eine Lampe, 1941 war sie eingebaut, so ein britischer Sammler."
-        },
-        "kilder": [
-          "sewalot-bernina"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Den har flat plate og er tung, omtrent 16 kg. En zigzagbredde på høyst 4 mm og ingen pyntesting tyder på Bernina 117K.",
-          "da": "Den har flad plade og er tung, omkring 16 kg. En zigzagbredde på højst 4 mm og ingen pyntesting tyder på Bernina 117K.",
-          "sv": "Den har plan platta och är tung, ungefär 16 kg. En sicksackbredd på högst 4 mm och inga dekorstygn tyder på Bernina 117K.",
-          "en": "It has a flat bed and is heavy, about 16 kg. A zigzag width of no more than 4 mm and no decorative stitches point to a Bernina 117K.",
-          "de": "Sie hat ein Flachbett und ist schwer, etwa 16 kg. Eine Zickzackbreite von höchstens 4 mm und keine Zierstiche deuten auf eine Bernina 117K hin."
-        },
-        "kilder": [
-          "nmv-bernina"
-        ],
-        "mellomtittel": {
-          "no": "Slik kjenner du den igjen",
-          "da": "Sådan kender du den igen",
-          "sv": "Så känner du igen den",
-          "en": "How to recognise it",
-          "de": "So erkennst du sie"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Vri hjulet mot deg til nålen står på det høyeste.",
-          "da": "Drej hjulet mod dig, til nålen står højest.",
-          "sv": "Vrid hjulet mot dig tills nålen står som högst.",
-          "en": "Turn the handwheel towards you until the needle is at its highest.",
-          "de": "Drehe das Handrad zu dir, bis die Nadel ganz oben steht."
-        },
-        "kilder": [
-          "bernina-manual-117",
-          "bernina-manual-117l"
-        ],
-        "mellomtittel": {
-          "no": "Sett inn nålen og træ den",
-          "da": "Sæt nålen i, og tråd den",
-          "sv": "Sätt i nålen och trä den",
-          "en": "Insert and thread the needle",
-          "de": "Nadel einsetzen und einfädeln"
-        },
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Bruk nål av system 287 WH. Den har rundt skaft, så det er den lange rillen du skal se etter. Den skal vende rett mot deg.",
-          "da": "Brug nål af system 287 WH. Den har rundt skaft, så det er den lange rille, du skal se efter. Den skal vende lige mod dig.",
-          "sv": "Använd nål av system 287 WH. Den har runt skaft, så det är den långa rännan du ska titta efter. Den ska vara vänd rakt mot dig.",
-          "en": "Use a system 287 WH needle. It has a round shank, so the long groove is what to look for. It should face you directly.",
-          "de": "Nimm eine Nadel von System 287 WH. Sie hat einen runden Kolben, deshalb musst du auf die lange Rille achten. Sie soll genau zu dir zeigen."
-        },
-        "kilder": [
-          "bernina-manual-117",
-          "bernina-manual-117l"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Skyv nålen helt opp, og stram skruen.",
-          "da": "Skub nålen helt op, og stram skruen.",
-          "sv": "Skjut upp nålen helt och dra åt skruven.",
-          "en": "Push the needle all the way up and tighten the screw.",
-          "de": "Schiebe die Nadel ganz nach oben und ziehe die Schraube an."
-        },
-        "kilder": [
-          "bernina-manual-117",
-          "bernina-manual-117l"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Træ nålen forfra og bakover.",
-          "da": "Tråd nålen forfra og bagud.",
-          "sv": "Trä nålen framifrån och bakåt.",
-          "en": "Thread the needle from front to back.",
-          "de": "Fädle die Nadel von vorn nach hinten ein."
-        },
-        "kilder": [
-          "bernina-manual-117",
-          "bernina-manual-117l"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Står det en vanlig nål med flat side i symaskinen, er den feil.",
-          "da": "Sidder der en almindelig nål med flad side i symaskinen, er den forkert.",
-          "sv": "Sitter det en vanlig nål med platt sida i symaskinen är den fel.",
-          "en": "If there is an ordinary needle with a flat side in the sewing machine, it is the wrong one.",
-          "de": "Sitzt eine gewöhnliche Nadel mit flacher Seite in der Nähmaschine, ist es die falsche."
-        },
-        "kilder": []
-      },
-      {
-        "tekst": {
-          "no": "Tråd i griperen skyldes nesten alltid måten symaskinen brukes på, står det i manualen. Disse fem vanene forebygger det:",
-          "da": "Tråd i griberen skyldes næsten altid måden, symaskinen bruges på, står der i manualen. Disse fem vaner forebygger det:",
-          "sv": "Tråd i griparen beror nästan alltid på hur symaskinen används, står det i manualen. De här fem vanorna förebygger det:",
-          "en": "Thread in the hook is almost always caused by the way the sewing machine is used, says the manual. These five habits prevent it:",
-          "de": "Fäden im Greifer kommen fast immer davon, wie die Nähmaschine benutzt wird, steht in der Anleitung. Diese fünf Gewohnheiten beugen vor:"
-        },
-        "kilder": [
-          "bernina-manual-117",
-          "bernina-manual-117l"
-        ],
-        "mellomtittel": {
-          "no": "Fem vaner som holder griperen fri for tråd",
-          "da": "Fem vaner, der holder griberen fri for tråd",
-          "sv": "Fem vanor som håller griparen fri från tråd",
-          "en": "Five habits that keep thread out of the hook",
-          "de": "Fünf Gewohnheiten, die den Greifer frei von Fäden halten"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Vri alltid hjulet mot deg.",
-          "da": "Drej altid hjulet mod dig.",
-          "sv": "Vrid alltid hjulet mot dig.",
-          "en": "Always turn the handwheel towards you.",
-          "de": "Drehe das Handrad immer zu dir."
-        },
-        "kilder": [],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Hent opp undertråden før du begynner. Hold begge trådene bakover mens du syr de første stingene.",
-          "da": "Hent undertråden op, før du begynder. Hold begge tråde bagud, mens du syr de første sting.",
-          "sv": "Hämta upp undertråden innan du börjar. Håll båda trådarna bakåt medan du syr de första stygnen.",
-          "en": "Bring up the lower thread before you start. Hold both threads to the back while you sew the first stitches.",
-          "de": "Hole den Unterfaden herauf, bevor du beginnst. Halte beide Fäden nach hinten, während du die ersten Stiche nähst."
-        },
-        "kilder": [],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Stopp med trådgiveren øverst.",
-          "da": "Stop med trådgiveren øverst.",
-          "sv": "Stanna med trådgivaren överst.",
-          "en": "Stop with the take-up lever at the top.",
-          "de": "Halte an, wenn der Fadenhebel oben steht."
-        },
-        "kilder": [],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Skal du svinge i et hjørne, setter du først trådgiveren øverst og nålespissen så vidt ned i stoffet. Løft så trykkfoten og snu stoffet rundt nålen.",
-          "da": "Skal du dreje i et hjørne, sætter du først trådgiveren øverst og nålespidsen lige netop ned i stoffet. Løft så trykfoden, og drej stoffet rundt om nålen.",
-          "sv": "Ska du svänga i ett hörn ställer du först trådgivaren överst och nålspetsen precis ner i tyget. Lyft sedan pressarfoten och vrid tyget runt nålen.",
-          "en": "To turn a corner, first bring the take-up lever to the top and the tip of the needle just into the fabric. Then lift the presser foot and turn the fabric around the needle.",
-          "de": "Willst du an einer Ecke wenden, stelle zuerst den Fadenhebel nach oben und die Nadelspitze gerade eben in den Stoff. Hebe dann den Nähfuß und drehe den Stoff um die Nadel."
-        },
-        "kilder": [],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Ta ut overtråden og legg en stoffbit under trykkfoten når du er ferdig.",
-          "da": "Tag overtråden ud, og læg en stofrest under trykfoden, når du er færdig.",
-          "sv": "Ta ut övertråden och lägg en tygbit under pressarfoten när du är klar.",
-          "en": "Take out the upper thread and put a scrap of fabric under the presser foot when you have finished.",
-          "de": "Nimm den Oberfaden heraus und lege ein Stück Stoff unter den Nähfuß, wenn du fertig bist."
-        },
-        "kilder": [],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Ta tråden ut av nålen, og vipp symaskinen bakover.",
-          "da": "Tag tråden ud af nålen, og vip symaskinen bagover.",
-          "sv": "Ta ut tråden ur nålen och fäll symaskinen bakåt.",
-          "en": "Take the thread out of the needle and tip the sewing machine back.",
-          "de": "Nimm den Faden aus der Nadel und kippe die Nähmaschine nach hinten."
-        },
-        "kilder": [
-          "bernina-manual-117",
-          "bernina-manual-117l"
-        ],
-        "mellomtittel": {
-          "no": "Når tråden likevel sitter fast",
-          "da": "Når tråden alligevel sidder fast",
-          "sv": "När tråden ändå sitter fast",
-          "en": "When the thread gets stuck all the same",
-          "de": "Wenn der Faden trotzdem festsitzt"
-        },
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Fjern trådendene du ser.",
-          "da": "Fjern de trådender, du ser.",
-          "sv": "Ta bort trådändarna du ser.",
-          "en": "Remove the thread ends you can see.",
-          "de": "Entferne die Fadenenden, die du siehst."
-        },
-        "kilder": [
-          "bernina-manual-117",
-          "bernina-manual-117l"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Ha litt olje i sporet der griperen går rundt, og vent ett til to minutter.",
-          "da": "Kom lidt olie i sporet, hvor griberen går rundt, og vent et til to minutter.",
-          "sv": "Droppa lite olja i spåret där griparen går runt och vänta en till två minuter.",
-          "en": "Put a little oil in the groove where the hook runs, and wait one to two minutes.",
-          "de": "Gib etwas Öl in die Bahn, in der der Greifer läuft, und warte ein bis zwei Minuten."
-        },
-        "kilder": [
-          "bernina-manual-117",
-          "bernina-manual-117l"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Vri hjulet fram og tilbake noen ganger, til tråden er kuttet.",
-          "da": "Drej hjulet frem og tilbage nogle gange, til tråden er klippet over.",
-          "sv": "Vrid hjulet fram och tillbaka några gånger tills tråden är avskuren.",
-          "en": "Turn the handwheel back and forth a few times until the thread is cut.",
-          "de": "Drehe das Handrad einige Male hin und her, bis der Faden durchtrennt ist."
-        },
-        "kilder": [
-          "bernina-manual-117",
-          "bernina-manual-117l"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Fjern bitene. Bruk aldri skrutrekker eller saks, og løsne ikke skruene som holder griperen.",
-          "da": "Fjern stykkerne. Brug aldrig skruetrækker eller saks, og løsn ikke skruerne, der holder griberen.",
-          "sv": "Ta bort bitarna. Använd aldrig skruvmejsel eller sax, och lossa inte skruvarna som håller griparen.",
-          "en": "Remove the pieces. Never use a screwdriver or scissors, and do not loosen the screws that hold the hook.",
-          "de": "Entferne die Stücke. Nimm nie Schraubenzieher oder Schere, und löse nicht die Schrauben, die den Greifer halten."
-        },
-        "kilder": [
-          "bernina-manual-117",
-          "bernina-manual-117l"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Sporet rundt griperen er det viktigste smørepunktet på hele symaskinen. Ved nålstangen holder det derimot med én dråpe.",
-          "da": "Sporet rundt om griberen er det vigtigste smørepunkt på hele symaskinen. Ved nålestangen er én dråbe derimod nok.",
-          "sv": "Spåret runt griparen är den viktigaste smörjpunkten på hela symaskinen. Vid nålstången räcker det däremot med en droppe.",
-          "en": "The groove around the hook is the most important oiling point on the whole sewing machine. At the needle bar, on the other hand, a single drop is enough.",
-          "de": "Die Bahn um den Greifer ist die wichtigste Ölstelle der ganzen Nähmaschine. An der Nadelstange genügt dagegen ein Tropfen."
-        },
-        "kilder": [
-          "bernina-manual-117"
-        ],
-        "mellomtittel": {
-          "no": "Olje, og en grundig rengjøring én gang i året",
-          "da": "Olie og en grundig rengøring én gang om året",
-          "sv": "Olja, och en grundlig rengöring en gång om året",
-          "en": "Oil, and a thorough cleaning once a year",
-          "de": "Öl und einmal im Jahr eine gründliche Reinigung"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Ifølge manualen skulle hodet børstes med parafin minst én gang i året. Ikke gjør det i dag, for dampen kan ta fyr. Børst bort støv og gamle rester med en tørr børste, tørk av med en klut, og smør på nytt. Går symaskinen fortsatt tungt, bør en symaskinmekaniker rense den.",
-          "da": "Ifølge manualen skulle hovedet børstes med petroleum mindst én gang om året. Gør det ikke i dag, for dampene kan antændes. Børst støv og gamle rester væk med en tør børste, tør af med en klud, og smør igen. Går symaskinen stadig tungt, bør en symaskinemekaniker rense den.",
-          "sv": "Enligt manualen skulle huvudet borstas med fotogen minst en gång om året. Gör inte det i dag, för ångan kan antändas. Borsta bort damm och gamla rester med en torr borste, torka av med en trasa och smörj på nytt. Går symaskinen fortfarande tungt bör en symaskinsmekaniker rengöra den.",
-          "en": "According to the manual, the head was to be brushed with paraffin (kerosene) at least once a year. Do not do this today, because the vapour can catch fire. Brush away dust and old residue with a dry brush, wipe with a cloth, and oil it again. If the sewing machine still runs heavily, a sewing machine mechanic should clean it.",
-          "de": "Laut Anleitung sollte der Kopf mindestens einmal im Jahr mit Petroleum ausgebürstet werden. Tu das heute nicht, denn die Dämpfe können sich entzünden. Bürste Staub und alte Rückstände mit einer trockenen Bürste weg, wische mit einem Tuch nach und öle neu. Läuft die Nähmaschine dann noch schwer, sollte eine Fachwerkstatt sie reinigen."
-        },
-        "kilder": [
-          "bernina-manual-117"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Prøv først å vri hjulet med hånden. Går det lett da, men tungt når du tråkker, er remmen for stram. Går det tungt også med hånden, er det trolig gammel olje.",
-          "da": "Prøv først at dreje hjulet med hånden. Går det let der, men tungt, når du træder, er remmen for stram. Går det også tungt med hånden, er det nok gammel olie.",
-          "sv": "Prova först att vrida hjulet för hand. Går det lätt då, men tungt när du trampar, är remmen för stram. Går det tungt även för hand är det troligen gammal olja.",
-          "en": "First try turning the handwheel by hand. If it moves easily then, but heavily when you treadle, the belt is too tight. If it is heavy by hand as well, old oil is the likely cause.",
-          "de": "Drehe zuerst das Handrad mit der Hand. Geht es so leicht, beim Treten aber schwer, ist der Riemen zu straff. Geht es auch mit der Hand schwer, ist wahrscheinlich altes Öl schuld."
-        },
-        "kilder": [
-          "bernina-manual-117"
-        ],
-        "mellomtittel": {
-          "no": "Når den går tungt",
-          "da": "Når den går tungt",
-          "sv": "När den går tungt",
-          "en": "When it runs heavily",
-          "de": "Wenn sie schwer läuft"
-        }
-      },
-      {
-        "tekst": {
-          "no": "Har symaskinen stått kaldt om vinteren, bør den bli romvarm før du bruker den. Tørk bort fukten som legger seg på metallet.",
-          "da": "Har symaskinen stået koldt om vinteren, bør den blive stuevarm, før du bruger den. Tør fugten af, der lægger sig på metallet.",
-          "sv": "Har symaskinen stått kallt på vintern bör den bli rumsvarm innan du använder den. Torka bort fukten som lägger sig på metallen.",
-          "en": "If the sewing machine has stood in the cold in winter, let it reach room temperature before you use it. Wipe off the moisture that settles on the metal.",
-          "de": "Hat die Nähmaschine im Winter kalt gestanden, sollte sie Zimmertemperatur annehmen, bevor du sie benutzt. Wische die Feuchtigkeit ab, die sich auf dem Metall niederschlägt."
-        },
-        "kilder": [
-          "bernina-manual-117"
-        ]
-      }
-    ],
-    "veier": [
-      {
-        "slag": "for",
-        "til": "maskin-bernina-105",
-        "tekst": {
-          "no": "Den første Bernina for hjemmet, med bare rettsøm.",
-          "da": "Den første Bernina til hjemmet, kun med ligesøm.",
-          "sv": "Den första Bernina för hemmet, med bara raksöm.",
-          "en": "The first Bernina for the home, with straight stitch only.",
-          "de": "Die erste Bernina für den Haushalt, nur mit Geradstich."
-        }
-      },
-      {
-        "slag": "etter",
-        "til": "maskin-bernina-125",
-        "tekst": {
-          "no": "Zigzagsømmen flytter inn i en koffert.",
-          "da": "Zigzagsømmen flytter ind i en kuffert.",
-          "sv": "Sicksacksömmen flyttar in i en väska.",
-          "en": "Zigzag moves into a carrying case.",
-          "de": "Der Zickzackstich zieht in einen Koffer."
-        }
-      }
-    ],
-    "erstatter_omtale": true
+ "id": "bernina-117",
+ "merke": "Bernina",
+ "modell": "117",
+ "klasse": "117",
+ "undermerker": [
+  "117K"
+ ],
+ "aar_fra": 1938,
+ "aar_til": 1945,
+ "datering_type": "produksjonsaar",
+ "dato_presisjon": "intervall",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Steckborn",
+   "region": "",
+   "land": "Sveits",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag"
+ ],
+ "drivverk": [
+  "treadle",
+  "ekstern_motor"
+ ],
+ "betjening": [],
+ "arm": "flat",
+ "spoleplassering": "ukjent",
+ "gripertype": "roterende",
+ "spolesystem": "",
+ "naalesystem": "287 WH",
+ "naal_flat_side": "ukjent",
+ "materiale": [
+  "metall"
+ ],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "1938–1945",
+    "da": "1938–1945",
+    "sv": "1938–1945",
+    "en": "1938–1945",
+    "de": "1938–1945"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "fiddlebase-bernina",
+    "nmv-bernina",
+    "bernina-historie"
+   ]
+  },
+  "sted": {
+   "tekst": {
+    "no": "Steckborn, Sveits",
+    "da": "Steckborn, Schweiz",
+    "sv": "Steckborn, Schweiz",
+    "en": "Steckborn, Switzerland",
+    "de": "Steckborn, Schweiz"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "fiddlebase-bernina",
+    "nmv-bernina"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm og zigzagsøm opptil 4 mm",
+    "da": "Ligesøm og zigzagsøm op til 4 mm",
+    "sv": "Raksöm och sicksacksöm upp till 4 mm",
+    "en": "Straight stitch and zigzag up to 4 mm",
+    "de": "Geradstich und Zickzack bis 4 mm"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Tråkking, eller påbygd motor",
+    "da": "Trædedrift eller påbygget motor",
+    "sv": "Trampdrift eller påbyggd motor",
+    "en": "Treadle, or an attached motor",
+    "de": "Tretantrieb oder angebauter Motor"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Flat plate",
+    "da": "Flad plade",
+    "sv": "Plan bädd",
+    "en": "Flat bed",
+    "de": "Flachbett"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "griper": {
+   "tekst": {
+    "no": "Dobbeltomløpsgriper",
+    "da": "Dobbeltomløbsgriber",
+    "sv": "Dubbelvarvsgripare",
+    "en": "Double rotary hook",
+    "de": "Doppelumlaufgreifer"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Berninas egen spole, 22 mm i diameter på 117K. Vanlige spoler passer ikke.",
+    "da": "Berninas egen spole, 22 mm i diameter på 117K. Almindelige spoler passer ikke.",
+    "sv": "Berninas egen spole, 22 mm i diameter på 117K. Vanliga spolar passar inte.",
+    "en": "Bernina's own bobbin, 22 mm across on the 117K. Ordinary bobbins do not fit.",
+    "de": "Berninas eigene Spule, bei der 117K 22 mm Durchmesser. Gewöhnliche Spulen passen nicht."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "naal": {
+   "tekst": {
+    "no": "287 WH. Ikke den vanlige 130/705 H.",
+    "da": "287 WH. Ikke den almindelige 130/705 H.",
+    "sv": "287 WH. Inte den vanliga 130/705 H.",
+    "en": "287 WH. Not the ordinary 130/705 H.",
+    "de": "287 WH. Nicht die übliche 130/705 H."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "materiale": {
+   "tekst": {
+    "no": "Metall",
+    "da": "Metal",
+    "sv": "Metall",
+    "en": "Metal",
+    "de": "Metall"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-bernina"
+   ]
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Lang rille rett mot deg. Nålen har rundt skaft",
+    "da": "Lang rille lige mod dig. Nålen har rundt skaft",
+    "sv": "Lång ränna rakt mot dig. Nålen har runt skaft",
+    "en": "Long groove facing you directly. The needle has a round shank",
+    "de": "Lange Rille genau zu dir. Die Nadel hat einen runden Kolben"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "bernina-manual-117"
+   ]
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen.",
+    "da": "Spændingen står på motorens mærkeplade. Den er ikke bekræftet for denne model.",
+    "sv": "Spänningen står på motorns märkplåt. Den är inte bekräftad för den här modellen.",
+    "en": "The voltage is on the motor's rating plate. It is not confirmed for this model.",
+    "de": "Die Spannung steht auf dem Typenschild des Motors. Für dieses Modell ist sie nicht bestätigt."
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  }
+ },
+ "kjennetegn": {
+  "no": "Berninas første symaskin med zigzagsøm.",
+  "da": "Berninas første symaskine med zigzagsøm.",
+  "sv": "Berninas första symaskin med sicksacksöm.",
+  "en": "Bernina's first zigzag sewing machine.",
+  "de": "Berninas erste Zickzackmaschine."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "117 kom i 1938 og var den første zigzagmaskinen fra Bernina.",
+     "da": "117 kom i 1938 og var den første zigzagmaskine fra Bernina.",
+     "sv": "117 kom 1938 och var den första sicksackmaskinen från Bernina.",
+     "en": "The 117 arrived in 1938 and was the first zigzag machine from Bernina.",
+     "de": "Die 117 kam 1938 und war die erste Zickzackmaschine von Bernina."
+    },
+    "kilder": [
+     "fiddlebase-bernina",
+     "bernina-historie"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "Både kroppen og tannhjulene er i metall, og den veier omtrent 16 kg. Den trenger egen spole og egen nål.",
+     "da": "Både kroppen og tandhjulene er i metal, og den vejer omkring 16 kg. Den skal have egen spole og egen nål.",
+     "sv": "Både kroppen och kugghjulen är i metall, och den väger omkring 16 kg. Den behöver egen spole och egen nål.",
+     "en": "Both the body and the gears are metal, and it weighs about 16 kg. It needs its own bobbin and needle.",
+     "de": "Gehäuse und Zahnräder sind aus Metall, sie wiegt etwa 16 kg. Sie braucht eine eigene Spule und Nadel."
+    },
+    "kilder": [
+     "nmv-bernina"
+    ]
+   }
+  ]
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Læremesteren blant symaskinene",
+   "da": "Læremesteren blandt symaskinerne",
+   "sv": "Läromästaren bland symaskinerna",
+   "en": "The schoolteacher among sewing machines",
+   "de": "Die Lehrmeisterin unter den Nähmaschinen"
+  },
+  "sporsmal": {
+   "no": "Hva skjer når nålen begynner å svinge?",
+   "da": "Hvad sker der, når nålen begynder at svinge?",
+   "sv": "Vad händer när nålen börjar svänga?",
+   "en": "What happens when the needle begins to swing?",
+   "de": "Was geschieht, wenn die Nadel zu schwingen beginnt?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "Delene inne i griperen er «harde som glass», advarer manualen til Bernina 117. Bruker du skrutrekker på feil sted, kan de sprekke. Heftet er skrevet som en opplæring, og læreren er streng.",
+     "da": "Delene inde i griberen er «hårde som glas», advarer manualen til Bernina 117. Bruger du skruetrækker det forkerte sted, kan de sprænge. Hæftet er skrevet som en oplæring, og læreren er streng.",
+     "sv": "Delarna inuti griparen är «hårda som glas», varnar manualen till Bernina 117. Använder du skruvmejsel på fel ställe kan de spricka. Häftet är skrivet som en utbildning, och läraren är sträng.",
+     "en": "The parts inside the hook are «hard as glass», warns the manual for the Bernina 117. Use a screwdriver in the wrong place and they may crack. The booklet is written like a course, and the teacher is strict.",
+     "de": "Die Teile im Greifer sind «hart wie Glas», warnt die Anleitung zur Bernina 117. Setzt du an der falschen Stelle einen Schraubenzieher an, können sie springen. Das Heft ist wie ein Lehrgang geschrieben, und der Unterricht ist streng."
+    },
+    "kilder": [
+     "bernina-manual-117"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Bernina ville at den som sydde, skulle forstå griperen, for den roterer to runder for hvert sting. Derfor bruker manualen mye plass på hvordan tråden går, og på vaner som holder den på plass.",
+     "da": "Bernina ville have, at den, der syede, skulle forstå griberen, for den roterer to omgange for hvert sting. Derfor bruger manualen meget plads på, hvordan tråden går, og på vaner, der holder den på plads.",
+     "sv": "Bernina ville att den som sydde skulle förstå griparen, för den roterar två varv för varje stygn. Därför ägnar manualen mycket plats åt hur tråden går och åt vanor som håller den på plats.",
+     "en": "Bernina wanted whoever was sewing to understand the hook, because it rotates twice for every stitch. That is why the manual gives so much space to the path of the thread, and to habits that keep it in place.",
+     "de": "Bernina wollte, dass alle, die nähten, den Greifer verstehen, denn er dreht sich bei jedem Stich zweimal. Deshalb widmet die Anleitung dem Weg des Fadens viel Platz, ebenso den Gewohnheiten, die ihn an seinem Ort halten."
+    },
+    "kilder": [
+     "nmv-bernina"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Rettsømmen på [[maskin-bernina-105|Bernina 105]] ryker lett i jersey. Bernina 117 lar nålen svinge fra side til side, og da gir sømmen etter når stoffet strekkes. Den kom fra fabrikken i Steckborn i Sveits i 1938 og var Berninas første zigzagsymaskin. Den tyske Wikipedia-artikkelen oppgir både 1938 og 1943.",
+     "da": "Ligesømmen på [[maskin-bernina-105|Bernina 105]] knækker let i jersey. Bernina 117 lader nålen svinge fra side til side, og så giver sømmen efter, når stoffet strækkes. Den kom fra fabrikken i Steckborn i Schweiz i 1938 og var Berninas første zigzagsymaskine. Den tyske Wikipedia-artikel angiver både 1938 og 1943.",
+     "sv": "Raksömmen på [[maskin-bernina-105|Bernina 105]] brister lätt i jersey. Bernina 117 låter nålen svänga från sida till sida, och då ger sömmen efter när tyget sträcks. Den kom från fabriken i Steckborn i Schweiz 1938 och var Berninas första sicksacksymaskin. Den tyska Wikipediaartikeln anger både 1938 och 1943.",
+     "en": "The straight stitch of the [[maskin-bernina-105|Bernina 105]] snaps easily in jersey. The Bernina 117 lets the needle swing from side to side, and the seam then gives when the fabric is stretched. It came from the factory in Steckborn, Switzerland, in 1938 and was Bernina's first zigzag sewing machine. The German Wikipedia article gives both 1938 and 1943.",
+     "de": "Die gerade Naht der [[maskin-bernina-105|Bernina 105]] reißt in Jersey leicht. Die Bernina 117 lässt die Nadel von Seite zu Seite schwingen, und so gibt die Naht nach, wenn der Stoff gedehnt wird. Sie kam 1938 aus der Fabrik in Steckborn in der Schweiz und war Berninas erste Zickzacknähmaschine. Der deutsche Wikipedia-Artikel nennt sowohl 1938 als auch 1943."
+    },
+    "kilder": [
+     "bernina-historie",
+     "wikipedia-bernina-de",
+     "nmv-bernina"
+    ],
+    "mellomtittel": {
+     "no": "Sømmen som følger med",
+     "da": "Sømmen, der følger med",
+     "sv": "Sömmen som följer med",
+     "en": "The seam that gives",
+     "de": "Die Naht, die nachgibt"
+    }
+   },
+   {
+    "tekst": {
+     "no": "De eldste bærer navnet Bernina 117K. De syr rettsøm og zigzag opptil 4 mm. Senere kom [[maskin-bernina-117l|Bernina 117L]], som også kan sy pyntesting.",
+     "da": "De ældste bærer navnet Bernina 117K. De syr ligesøm og zigzag op til 4 mm. Senere kom [[maskin-bernina-117l|Bernina 117L]], som også kan sy pyntesting.",
+     "sv": "De äldsta bär namnet Bernina 117K. De syr raksöm och sicksack upp till 4 mm. Senare kom [[maskin-bernina-117l|Bernina 117L]], som också kan sy dekorstygn.",
+     "en": "The oldest carry the name Bernina 117K. They sew straight stitch and zigzag up to 4 mm. Later came the [[maskin-bernina-117l|Bernina 117L]], which can also sew decorative stitches.",
+     "de": "Die ältesten tragen den Namen Bernina 117K. Sie nähen Geradstich und Zickzack bis 4 mm. Später kam die [[maskin-bernina-117l|Bernina 117L]], die auch Zierstiche nähen kann."
+    },
+    "kilder": [
+     "nmv-bernina"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Heftet klager over at billig tråd med knuter er blitt vanligere, og ber leseren bruke matt tråd i stedet for glansbehandlet.",
+     "da": "Hæftet klager over, at billig tråd med knuder er blevet mere almindelig, og beder læseren bruge mat tråd i stedet for glansbehandlet.",
+     "sv": "Häftet klagar över att billig tråd med knutar har blivit vanligare, och ber läsaren använda matt tråd i stället för glansbehandlad.",
+     "en": "The booklet complains that cheap thread with knots has become more common, and asks the reader to use matt thread instead of glazed.",
+     "de": "Das Heft klagt, dass billiger Faden mit Knoten häufiger geworden sei, und bittet darum, matten statt glänzend behandelten Faden zu verwenden."
+    },
+    "kilder": [
+     "bernina-manual-117"
+    ],
+    "mellomtittel": {
+     "no": "Råd om tråd og knær",
+     "da": "Råd om tråd og knæ",
+     "sv": "Råd om tråd och knän",
+     "en": "Advice on thread and knees",
+     "de": "Rat zu Faden und Knien"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Symaskinen har et kneløft for trykkfoten, så du kan ha begge hendene på stoffet. Over tretti år senere var det fremdeles et av Berninas kjennetegn, blant annet på [[maskin-bernina-830|Bernina Record 830]].",
+     "da": "Symaskinen har et knæløft til trykfoden, så du kan have begge hænder på stoffet. Over tredive år senere var det stadig et af Berninas kendetegn, blandt andet på [[maskin-bernina-830|Bernina Record 830]].",
+     "sv": "Symaskinen har ett knälyft för pressarfoten, så att du kan ha båda händerna på tyget. Över trettio år senare var det fortfarande ett av Berninas kännetecken, bland annat på [[maskin-bernina-830|Bernina Record 830]].",
+     "en": "The sewing machine has a knee lift for the presser foot, so you can keep both hands on the fabric. More than thirty years later it was still one of Bernina's hallmarks, for example on the [[maskin-bernina-830|Bernina Record 830]].",
+     "de": "Die Nähmaschine hat einen Kniehebel zum Heben des Nähfußes, sodass du beide Hände am Stoff lassen kannst. Über dreißig Jahre später war das noch immer ein Kennzeichen von Bernina, unter anderem an der [[maskin-bernina-830|Bernina Record 830]]."
+    },
+    "kilder": [
+     "bernina-manual-117"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Lyset flyttet seg med årene. De første hadde en lampe utenpå, mens den var bygd inn i 1941, ifølge en britisk samler.",
+     "da": "Lyset flyttede sig med årene. De første havde en lampe udenpå, mens den var bygget ind i 1941, ifølge en britisk samler.",
+     "sv": "Ljuset flyttade sig med åren. De första hade en lampa utanpå, medan den var inbyggd 1941, enligt en brittisk samlare.",
+     "en": "The light moved over the years. The first ones had a lamp on the outside, while by 1941 it was built in, according to a British collector.",
+     "de": "Das Licht wanderte mit den Jahren. Die ersten hatten außen eine Lampe, 1941 war sie eingebaut, so ein britischer Sammler."
+    },
+    "kilder": [
+     "sewalot-bernina"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Den har flat plate og er tung, omtrent 16 kg. En zigzagbredde på høyst 4 mm og ingen pyntesting tyder på Bernina 117K.",
+     "da": "Den har flad plade og er tung, omkring 16 kg. En zigzagbredde på højst 4 mm og ingen pyntesting tyder på Bernina 117K.",
+     "sv": "Den har plan platta och är tung, ungefär 16 kg. En sicksackbredd på högst 4 mm och inga dekorstygn tyder på Bernina 117K.",
+     "en": "It has a flat bed and is heavy, about 16 kg. A zigzag width of no more than 4 mm and no decorative stitches point to a Bernina 117K.",
+     "de": "Sie hat ein Flachbett und ist schwer, etwa 16 kg. Eine Zickzackbreite von höchstens 4 mm und keine Zierstiche deuten auf eine Bernina 117K hin."
+    },
+    "kilder": [
+     "nmv-bernina"
+    ],
+    "mellomtittel": {
+     "no": "Slik kjenner du den igjen",
+     "da": "Sådan kender du den igen",
+     "sv": "Så känner du igen den",
+     "en": "How to recognise it",
+     "de": "So erkennst du sie"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Vri hjulet mot deg til nålen står på det høyeste.",
+     "da": "Drej hjulet mod dig, til nålen står højest.",
+     "sv": "Vrid hjulet mot dig tills nålen står som högst.",
+     "en": "Turn the handwheel towards you until the needle is at its highest.",
+     "de": "Drehe das Handrad zu dir, bis die Nadel ganz oben steht."
+    },
+    "kilder": [
+     "bernina-manual-117",
+     "bernina-manual-117l"
+    ],
+    "mellomtittel": {
+     "no": "Sett inn nålen og træ den",
+     "da": "Sæt nålen i, og tråd den",
+     "sv": "Sätt i nålen och trä den",
+     "en": "Insert and thread the needle",
+     "de": "Nadel einsetzen und einfädeln"
+    },
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Bruk nål av system 287 WH. Den har rundt skaft, så det er den lange rillen du skal se etter. Den skal vende rett mot deg.",
+     "da": "Brug nål af system 287 WH. Den har rundt skaft, så det er den lange rille, du skal se efter. Den skal vende lige mod dig.",
+     "sv": "Använd nål av system 287 WH. Den har runt skaft, så det är den långa rännan du ska titta efter. Den ska vara vänd rakt mot dig.",
+     "en": "Use a system 287 WH needle. It has a round shank, so the long groove is what to look for. It should face you directly.",
+     "de": "Nimm eine Nadel von System 287 WH. Sie hat einen runden Kolben, deshalb musst du auf die lange Rille achten. Sie soll genau zu dir zeigen."
+    },
+    "kilder": [
+     "bernina-manual-117",
+     "bernina-manual-117l"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Skyv nålen helt opp, og stram skruen.",
+     "da": "Skub nålen helt op, og stram skruen.",
+     "sv": "Skjut upp nålen helt och dra åt skruven.",
+     "en": "Push the needle all the way up and tighten the screw.",
+     "de": "Schiebe die Nadel ganz nach oben und ziehe die Schraube an."
+    },
+    "kilder": [
+     "bernina-manual-117",
+     "bernina-manual-117l"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Træ nålen forfra og bakover.",
+     "da": "Tråd nålen forfra og bagud.",
+     "sv": "Trä nålen framifrån och bakåt.",
+     "en": "Thread the needle from front to back.",
+     "de": "Fädle die Nadel von vorn nach hinten ein."
+    },
+    "kilder": [
+     "bernina-manual-117",
+     "bernina-manual-117l"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Står det en vanlig nål med flat side i symaskinen, er den feil.",
+     "da": "Sidder der en almindelig nål med flad side i symaskinen, er den forkert.",
+     "sv": "Sitter det en vanlig nål med platt sida i symaskinen är den fel.",
+     "en": "If there is an ordinary needle with a flat side in the sewing machine, it is the wrong one.",
+     "de": "Sitzt eine gewöhnliche Nadel mit flacher Seite in der Nähmaschine, ist es die falsche."
+    },
+    "kilder": []
+   },
+   {
+    "tekst": {
+     "no": "Tråd i griperen skyldes nesten alltid måten symaskinen brukes på, står det i manualen. Disse fem vanene forebygger det:",
+     "da": "Tråd i griberen skyldes næsten altid måden, symaskinen bruges på, står der i manualen. Disse fem vaner forebygger det:",
+     "sv": "Tråd i griparen beror nästan alltid på hur symaskinen används, står det i manualen. De här fem vanorna förebygger det:",
+     "en": "Thread in the hook is almost always caused by the way the sewing machine is used, says the manual. These five habits prevent it:",
+     "de": "Fäden im Greifer kommen fast immer davon, wie die Nähmaschine benutzt wird, steht in der Anleitung. Diese fünf Gewohnheiten beugen vor:"
+    },
+    "kilder": [
+     "bernina-manual-117",
+     "bernina-manual-117l"
+    ],
+    "mellomtittel": {
+     "no": "Fem vaner som holder griperen fri for tråd",
+     "da": "Fem vaner, der holder griberen fri for tråd",
+     "sv": "Fem vanor som håller griparen fri från tråd",
+     "en": "Five habits that keep thread out of the hook",
+     "de": "Fünf Gewohnheiten, die den Greifer frei von Fäden halten"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Vri alltid hjulet mot deg.",
+     "da": "Drej altid hjulet mod dig.",
+     "sv": "Vrid alltid hjulet mot dig.",
+     "en": "Always turn the handwheel towards you.",
+     "de": "Drehe das Handrad immer zu dir."
+    },
+    "kilder": [],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Hent opp undertråden før du begynner. Hold begge trådene bakover mens du syr de første stingene.",
+     "da": "Hent undertråden op, før du begynder. Hold begge tråde bagud, mens du syr de første sting.",
+     "sv": "Hämta upp undertråden innan du börjar. Håll båda trådarna bakåt medan du syr de första stygnen.",
+     "en": "Bring up the lower thread before you start. Hold both threads to the back while you sew the first stitches.",
+     "de": "Hole den Unterfaden herauf, bevor du beginnst. Halte beide Fäden nach hinten, während du die ersten Stiche nähst."
+    },
+    "kilder": [],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Stopp med trådgiveren øverst.",
+     "da": "Stop med trådgiveren øverst.",
+     "sv": "Stanna med trådgivaren överst.",
+     "en": "Stop with the take-up lever at the top.",
+     "de": "Halte an, wenn der Fadenhebel oben steht."
+    },
+    "kilder": [],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Skal du svinge i et hjørne, setter du først trådgiveren øverst og nålespissen så vidt ned i stoffet. Løft så trykkfoten og snu stoffet rundt nålen.",
+     "da": "Skal du dreje i et hjørne, sætter du først trådgiveren øverst og nålespidsen lige netop ned i stoffet. Løft så trykfoden, og drej stoffet rundt om nålen.",
+     "sv": "Ska du svänga i ett hörn ställer du först trådgivaren överst och nålspetsen precis ner i tyget. Lyft sedan pressarfoten och vrid tyget runt nålen.",
+     "en": "To turn a corner, first bring the take-up lever to the top and the tip of the needle just into the fabric. Then lift the presser foot and turn the fabric around the needle.",
+     "de": "Willst du an einer Ecke wenden, stelle zuerst den Fadenhebel nach oben und die Nadelspitze gerade eben in den Stoff. Hebe dann den Nähfuß und drehe den Stoff um die Nadel."
+    },
+    "kilder": [],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Ta ut overtråden og legg en stoffbit under trykkfoten når du er ferdig.",
+     "da": "Tag overtråden ud, og læg en stofrest under trykfoden, når du er færdig.",
+     "sv": "Ta ut övertråden och lägg en tygbit under pressarfoten när du är klar.",
+     "en": "Take out the upper thread and put a scrap of fabric under the presser foot when you have finished.",
+     "de": "Nimm den Oberfaden heraus und lege ein Stück Stoff unter den Nähfuß, wenn du fertig bist."
+    },
+    "kilder": [],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Ta tråden ut av nålen, og vipp symaskinen bakover.",
+     "da": "Tag tråden ud af nålen, og vip symaskinen bagover.",
+     "sv": "Ta ut tråden ur nålen och fäll symaskinen bakåt.",
+     "en": "Take the thread out of the needle and tip the sewing machine back.",
+     "de": "Nimm den Faden aus der Nadel und kippe die Nähmaschine nach hinten."
+    },
+    "kilder": [
+     "bernina-manual-117",
+     "bernina-manual-117l"
+    ],
+    "mellomtittel": {
+     "no": "Når tråden likevel sitter fast",
+     "da": "Når tråden alligevel sidder fast",
+     "sv": "När tråden ändå sitter fast",
+     "en": "When the thread gets stuck all the same",
+     "de": "Wenn der Faden trotzdem festsitzt"
+    },
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Fjern trådendene du ser.",
+     "da": "Fjern de trådender, du ser.",
+     "sv": "Ta bort trådändarna du ser.",
+     "en": "Remove the thread ends you can see.",
+     "de": "Entferne die Fadenenden, die du siehst."
+    },
+    "kilder": [
+     "bernina-manual-117",
+     "bernina-manual-117l"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Ha litt olje i sporet der griperen går rundt, og vent ett til to minutter.",
+     "da": "Kom lidt olie i sporet, hvor griberen går rundt, og vent et til to minutter.",
+     "sv": "Droppa lite olja i spåret där griparen går runt och vänta en till två minuter.",
+     "en": "Put a little oil in the groove where the hook runs, and wait one to two minutes.",
+     "de": "Gib etwas Öl in die Bahn, in der der Greifer läuft, und warte ein bis zwei Minuten."
+    },
+    "kilder": [
+     "bernina-manual-117",
+     "bernina-manual-117l"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Vri hjulet fram og tilbake noen ganger, til tråden er kuttet.",
+     "da": "Drej hjulet frem og tilbage nogle gange, til tråden er klippet over.",
+     "sv": "Vrid hjulet fram och tillbaka några gånger tills tråden är avskuren.",
+     "en": "Turn the handwheel back and forth a few times until the thread is cut.",
+     "de": "Drehe das Handrad einige Male hin und her, bis der Faden durchtrennt ist."
+    },
+    "kilder": [
+     "bernina-manual-117",
+     "bernina-manual-117l"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Fjern bitene. Bruk aldri skrutrekker eller saks, og løsne ikke skruene som holder griperen.",
+     "da": "Fjern stykkerne. Brug aldrig skruetrækker eller saks, og løsn ikke skruerne, der holder griberen.",
+     "sv": "Ta bort bitarna. Använd aldrig skruvmejsel eller sax, och lossa inte skruvarna som håller griparen.",
+     "en": "Remove the pieces. Never use a screwdriver or scissors, and do not loosen the screws that hold the hook.",
+     "de": "Entferne die Stücke. Nimm nie Schraubenzieher oder Schere, und löse nicht die Schrauben, die den Greifer halten."
+    },
+    "kilder": [
+     "bernina-manual-117",
+     "bernina-manual-117l"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Sporet rundt griperen er det viktigste smørepunktet på hele symaskinen. Ved nålstangen holder det derimot med én dråpe.",
+     "da": "Sporet rundt om griberen er det vigtigste smørepunkt på hele symaskinen. Ved nålestangen er én dråbe derimod nok.",
+     "sv": "Spåret runt griparen är den viktigaste smörjpunkten på hela symaskinen. Vid nålstången räcker det däremot med en droppe.",
+     "en": "The groove around the hook is the most important oiling point on the whole sewing machine. At the needle bar, on the other hand, a single drop is enough.",
+     "de": "Die Bahn um den Greifer ist die wichtigste Ölstelle der ganzen Nähmaschine. An der Nadelstange genügt dagegen ein Tropfen."
+    },
+    "kilder": [
+     "bernina-manual-117"
+    ],
+    "mellomtittel": {
+     "no": "Olje, og en grundig rengjøring én gang i året",
+     "da": "Olie og en grundig rengøring én gang om året",
+     "sv": "Olja, och en grundlig rengöring en gång om året",
+     "en": "Oil, and a thorough cleaning once a year",
+     "de": "Öl und einmal im Jahr eine gründliche Reinigung"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Ifølge manualen skulle hodet børstes med parafin minst én gang i året. Ikke gjør det i dag, for dampen kan ta fyr. Børst bort støv og gamle rester med en tørr børste, tørk av med en klut, og smør på nytt. Går symaskinen fortsatt tungt, bør en symaskinmekaniker rense den.",
+     "da": "Ifølge manualen skulle hovedet børstes med petroleum mindst én gang om året. Gør det ikke i dag, for dampene kan antændes. Børst støv og gamle rester væk med en tør børste, tør af med en klud, og smør igen. Går symaskinen stadig tungt, bør en symaskinemekaniker rense den.",
+     "sv": "Enligt manualen skulle huvudet borstas med fotogen minst en gång om året. Gör inte det i dag, för ångan kan antändas. Borsta bort damm och gamla rester med en torr borste, torka av med en trasa och smörj på nytt. Går symaskinen fortfarande tungt bör en symaskinsmekaniker rengöra den.",
+     "en": "According to the manual, the head was to be brushed with paraffin (kerosene) at least once a year. Do not do this today, because the vapour can catch fire. Brush away dust and old residue with a dry brush, wipe with a cloth, and oil it again. If the sewing machine still runs heavily, a sewing machine mechanic should clean it.",
+     "de": "Laut Anleitung sollte der Kopf mindestens einmal im Jahr mit Petroleum ausgebürstet werden. Tu das heute nicht, denn die Dämpfe können sich entzünden. Bürste Staub und alte Rückstände mit einer trockenen Bürste weg, wische mit einem Tuch nach und öle neu. Läuft die Nähmaschine dann noch schwer, sollte eine Fachwerkstatt sie reinigen."
+    },
+    "kilder": [
+     "bernina-manual-117"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Prøv først å vri hjulet med hånden. Går det lett da, men tungt når du tråkker, er remmen for stram. Går det tungt også med hånden, er det trolig gammel olje.",
+     "da": "Prøv først at dreje hjulet med hånden. Går det let der, men tungt, når du træder, er remmen for stram. Går det også tungt med hånden, er det nok gammel olie.",
+     "sv": "Prova först att vrida hjulet för hand. Går det lätt då, men tungt när du trampar, är remmen för stram. Går det tungt även för hand är det troligen gammal olja.",
+     "en": "First try turning the handwheel by hand. If it moves easily then, but heavily when you treadle, the belt is too tight. If it is heavy by hand as well, old oil is the likely cause.",
+     "de": "Drehe zuerst das Handrad mit der Hand. Geht es so leicht, beim Treten aber schwer, ist der Riemen zu straff. Geht es auch mit der Hand schwer, ist wahrscheinlich altes Öl schuld."
+    },
+    "kilder": [
+     "bernina-manual-117"
+    ],
+    "mellomtittel": {
+     "no": "Når den går tungt",
+     "da": "Når den går tungt",
+     "sv": "När den går tungt",
+     "en": "When it runs heavily",
+     "de": "Wenn sie schwer läuft"
+    }
+   },
+   {
+    "tekst": {
+     "no": "Har symaskinen stått kaldt om vinteren, bør den bli romvarm før du bruker den. Tørk bort fukten som legger seg på metallet.",
+     "da": "Har symaskinen stået koldt om vinteren, bør den blive stuevarm, før du bruger den. Tør fugten af, der lægger sig på metallet.",
+     "sv": "Har symaskinen stått kallt på vintern bör den bli rumsvarm innan du använder den. Torka bort fukten som lägger sig på metallen.",
+     "en": "If the sewing machine has stood in the cold in winter, let it reach room temperature before you use it. Wipe off the moisture that settles on the metal.",
+     "de": "Hat die Nähmaschine im Winter kalt gestanden, sollte sie Zimmertemperatur annehmen, bevor du sie benutzt. Wische die Feuchtigkeit ab, die sich auf dem Metall niederschlägt."
+    },
+    "kilder": [
+     "bernina-manual-117"
+    ]
+   }
+  ],
+  "veier": [
+   {
+    "slag": "for",
+    "til": "maskin-bernina-105",
+    "tekst": {
+     "no": "Den første Bernina for hjemmet, med bare rettsøm.",
+     "da": "Den første Bernina til hjemmet, kun med ligesøm.",
+     "sv": "Den första Bernina för hemmet, med bara raksöm.",
+     "en": "The first Bernina for the home, with straight stitch only.",
+     "de": "Die erste Bernina für den Haushalt, nur mit Geradstich."
+    }
+   },
+   {
+    "slag": "etter",
+    "til": "maskin-bernina-125",
+    "tekst": {
+     "no": "Zigzagsømmen flytter inn i en koffert.",
+     "da": "Zigzagsømmen flytter ind i en kuffert.",
+     "sv": "Sicksacksömmen flyttar in i en väska.",
+     "en": "Zigzag moves into a carrying case.",
+     "de": "Der Zickzackstich zieht in einen Koffer."
+    }
+   }
+  ],
+  "erstatter_omtale": true
+ }
 }

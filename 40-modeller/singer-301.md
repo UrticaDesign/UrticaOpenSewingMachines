@@ -77,7 +77,7 @@ Singer 301 kom i 1951 og ble laget på Singers nye fabrikk i Anderson i Sør-Car
 
 ## Dette er spesielt
 
-Den var Singers første med skrå nål. (465)
+Den regnes som Singers første med skrå nål. (465)
 
 Hodet er i aluminium og veier omtrent 7 kg. (154)
 

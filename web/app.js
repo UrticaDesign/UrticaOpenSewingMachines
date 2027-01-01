@@ -20,6 +20,8 @@
   }
   function gruppe(k) { return Math.floor(k.nr / 100) % 10; }
   D.maskiner.forEach(function (m) { maskin[m.id] = m; });
+  // En opplysning som bare bygger på kilder med rødt lys, er ikke bekreftet.
+  D.maskiner.forEach(function (m) { Object.keys(m.belegg).forEach(function (f) { var b = m.belegg[f], igjen = b.kilder.filter(function (i) { return !rodt(kilde[i]); }); if (b.kilder.length && !igjen.length) { b.tekst = {}; SPRAAK.forEach(function (s1) { b.tekst[s1] = D.ui.ikke_bekreftet[UIPLASS[s1]]; }); if (f === "aar") m.aar_fra = m.aar_til = null; } b.kilder = igjen; }); });
 
   var S = { spraak: "no", teknisk: false, slash: true, husk: false, avgj: {}, navn: "" };
   // lager: "venter" mens databasen kobles til, "paa" når den svarer, "av" når den ikke finnes. ko: avgjørelser som ikke er sendt.
@@ -209,7 +211,7 @@
   function brukteKilder(m) {
     var i = {}; Object.keys(m.belegg).forEach(function (k) { m.belegg[k].kilder.forEach(function (x) { i[x] = 1; }); });
     if (m.artikkel) m.artikkel.avsnitt.forEach(function (y) { y.kilder.forEach(function (x) { i[x] = 1; }); });
-    return D.kilder.filter(function (k) { return i[k.id]; });
+    return D.kilder.filter(function (k) { return i[k.id] && !rodt(k); });
   }
   function json(ms) {
     var k = {}; ms.forEach(function (m) { brukteKilder(m).forEach(function (x) { k[x.id] = x; }); });
@@ -350,10 +352,13 @@
     }));
   }
   // Nivået følger avgjørelsene om kildene, så en godkjenning synes på maskinsidene med en gang.
-  function gyldige(b) { return b.kilder.filter(function (i) { return tydelig(kilde[i]) !== "rejected"; }); }
+  // En kilde med rødt lys står i kildelisten, men brukes ikke i tekstene. Det som bygger på den, skjules.
+  function rodt(k) { var v = D.kildeomtaler && D.kildeomtaler.vurderinger[k.id]; return !!v && v.lys === "rod"; }
+  function itekst(k) { return rodt(k) ? "rejected" : tydelig(k); }
+  function gyldige(b) { return b.kilder.filter(function (i) { return itekst(kilde[i]) !== "rejected"; }); }
   function niv(b) {
     var g = gyldige(b);
-    return !g.length ? "trenger_kilde" : g.some(function (i) { return tydelig(kilde[i]) === "approved"; }) ? "bekreftet" : "kildebelagt_utkast";
+    return !g.length ? "trenger_kilde" : g.some(function (i) { return itekst(kilde[i]) === "approved"; }) ? "bekreftet" : "kildebelagt_utkast";
   }
   function nivaa(b) {
     if (!S.teknisk) return niv(b) === "trenger_kilde" ? h("span", { class: "nivaa mangler" }, t("ikke_bekreftet")) : null;
@@ -364,7 +369,7 @@
   // Kildenumre vises bare når leseren har valgt å vise kildene.
   function numre(b) { return [noter(b), b.egen || b.rid && egenVurdering(b) ? [" ", h("span", { class: "lapp" }, t("bl_egen"))] : null, blyant(b)]; }
   function egenVurdering(b) { var d = egne[b.rid + "_" + S.spraak]; return d && !d.angret && d.valg === "egen"; }
-  function noter(b) { return S.teknisk ? b.kilder.map(function (i) { return kilde[i]; }).sort(function (a, c) { return a.nr - c.nr; }).map(function (k, i) { var l = nrLenke(k); l.className = "nr hev"; return [i ? " " : "", l]; }) : null; }
+  function noter(b) { return S.teknisk ? b.kilder.map(function (i) { return kilde[i]; }).filter(function (k) { return !rodt(k); }).sort(function (a, c) { return a.nr - c.nr; }).map(function (k, i) { var l = nrLenke(k); l.className = "nr hev"; return [i ? " " : "", l]; }) : null; }
   function punkter(l, trinn1) {
     return h(trinn1 ? "ol" : "ul", {}, l.map(function (x) {
       return h("li", {}, x.problem ? h("strong", {}, o(x.problem) + ". ") : null, o(x.tekst), numre(x), niv(x) === "trenger_kilde" ? [" ", nivaa(x)] : null);
@@ -441,7 +446,7 @@
   function fsListe() {
     var l = fnListe().map(function (x) { return { id: x.id, tittel: x.F.tittel, sp: x.F.sporsmal, aar: x.F.aar, fra: x.fra, start: x.F.avsnitt[0], bilde: fsBilde(x.id, x.F.avsnitt) }; });
     D.maskiner.forEach(function (m) {
-      var A = m.artikkel; if (!A || !A.avsnitt.length || !maa(A.avsnitt).every(histKlar)) return;
+      var A = m.artikkel; if (!A || !synlige(A.avsnitt).length || !maa(A.avsnitt).every(histKlar)) return;
       l.push({ id: "maskin-" + m.id, tittel: A.tittel, sp: A.sporsmal, aar: m.aar_fra ? String(m.aar_fra) : "", fra: m.aar_fra || 9999, start: A.avsnitt[0], bilde: fsBilde("maskin-" + m.id, A.avsnitt) });
     });
     SYSIDER.forEach(function (s1) {
@@ -552,7 +557,7 @@
   }
   // Gründer, firma og arbeidere. Avsnittene vises først når alle kildene er godkjent.
   function merkedata(x) { return (D.merker || {})[x.merke] || {}; }
-  function klareAvsnitt(x, del) { return (merkedata(x)[del] || []).filter(function (y) { return y.kilder.every(function (i) { return tydelig(kilde[i]) === "approved"; }); }); }
+  function klareAvsnitt(x, del) { return (merkedata(x)[del] || []).filter(function (y) { return y.kilder.every(function (i) { return itekst(kilde[i]) === "approved"; }); }); }
   function omMerket(x) {
     var klare = klareAvsnitt(x, "kort").concat(klareAvsnitt(x, "om"));
     var venter = x.ms.length ? [] : histVenter((merkedata(x).kort || []).concat(merkedata(x).om || []));
@@ -577,7 +582,7 @@
   }
 
   // Historien om fabrikkene, menneskene og teknikken. Et avsnitt vises først når alle kildene er godkjent.
-  function histKlar(x) { return x.kilder.every(function (i) { return tydelig(kilde[i]) === "approved"; }); }
+  function histKlar(x) { return x.kilder.every(function (i) { return itekst(kilde[i]) === "approved"; }); }
   // Teksten og fakta er de samme enten kildene vises eller ikke. S.teknisk styrer bare om kildene vises.
   // Det som bygger på kilder som ikke er godkjent, vises bare i redaktørutgaven, og er merket der.
   // Listen over kilder som venter, er for redaktøren. Ellers sier siden bare at mer tekst kommer.
@@ -585,7 +590,7 @@
   function visVenteliste() { return REDAKTOR && S.teknisk; }
   function merKommer() { if (!merVenter) return null; merVenter = false; return h("p", { class: "nivaa merkommer" }, t("mer_kommer")); }
   function histVenter(liste) {
-    var v = liste.filter(function (x) { return !histKlar(x) && x.kilder.every(function (i) { return tydelig(kilde[i]) !== "rejected"; }); });
+    var v = liste.filter(function (x) { return !histKlar(x) && x.kilder.every(function (i) { return itekst(kilde[i]) !== "rejected"; }); });
     var ks = D.kilder.filter(function (k) { return tydelig(k) === "unchecked" && v.some(function (x) { return x.kilder.indexOf(k.id) >= 0; }); });
     if (visVenteliste()) return ks;
     if (ks.length) merVenter = true;
@@ -704,14 +709,14 @@
   }
 
   // Omtalen bygger bare på godkjente kilder. Angres en godkjenning, forsvinner avsnittet.
-  function avsnitt(m, del) { return m.omtale[del].filter(function (x) { return x.kilder.every(function (i) { return tydelig(kilde[i]) === "approved"; }); }); }
+  function avsnitt(m, del) { return m.omtale[del].filter(function (x) { return x.kilder.every(function (i) { return itekst(kilde[i]) === "approved"; }); }); }
   // Bildet hører til avsnittet det står ved, på symaskinsidene og i artiklene der.
   function avsnittsbilde(b) { return b && b.data && histKlar(b) ? h("figure", { class: "fobilde" }, h("img", { src: b.data, alt: o(b.alt) }), h("figcaption", {}, fortellingstekst(o(b.tekst)), numre(b))) : null; }
   function omtale(m) {
     var hist = avsnitt(m, "historie"), spes = avsnitt(m, "spesielt");
     // Avsnitt som er skrevet, men venter på at noen av kildene skal bli sjekket.
     var alle = m.omtale.historie.concat(m.omtale.spesielt), venter = alle.filter(function (x) {
-      var st = x.kilder.map(function (i) { return tydelig(kilde[i]); });
+      var st = x.kilder.map(function (i) { return itekst(kilde[i]); });
       return st.indexOf("rejected") < 0 && st.indexOf("unchecked") >= 0;
     });
     var usjekket = (venter.length ? D.kilder.filter(function (k) { return venter.some(function (x) { return x.kilder.indexOf(k.id) >= 0; }); }) : brukteKilder(m)).filter(function (k) { return tydelig(k) === "unchecked"; });
@@ -931,7 +936,7 @@
       Object.keys(D.merker).forEach(function (m) { ta1(D.merker[m], "merke-" + m); });
       SYSIDER.concat(["historie", "sytips", "virker", "tilbehor", "sommer", "raad", "fabrikker", "singer_fabrikker"]).forEach(function (f, n, l) { if (D[f] && l.indexOf(f) === n) ta1(D[f], f); });
     }
-    var r = bruktTall[k.id]; return r ? { n: r.n, sider: Object.keys(r.sider).length } : { n: 0, sider: 0 };
+    var r = bruktTall[k.id]; return r && !rodt(k) ? { n: r.n, sider: Object.keys(r.sider).length } : { n: 0, sider: 0 };
   }
   // Fem felt: 1, 2–5, 6–15, 16–50 og flere enn 50 steder.
   function bruktsoyle(k) {
@@ -964,13 +969,14 @@
   function trafikklys(k) {
     var v = D.kildeomtaler.vurderinger[k.id], u = v ? [] : uenigheter(k), lys = v ? v.lys : u.length ? "gul" : "ingen";
     return h("div", { class: "trafikk" }, h("p", {}, h("span", { class: "lys lys-" + lys, "aria-hidden": "true" }), h("strong", {}, t("tl_t") + ": "), t("tl_" + lys)),
-      v ? h("p", { class: "nivaa" }, o(v.kommentar)) : u.length ? h("details", {}, h("summary", {}, t("tl_logg", { n: u.length })), h("ul", { lang: "no" }, u.map(function (x) { return h("li", {}, x); }))) : null);
+      v ? [v.lys === "rod" ? h("p", {}, t("rod_ut")) : null, h("p", { class: "nivaa" }, o(v.kommentar))] : u.length ? h("details", {}, h("summary", {}, t("tl_logg", { n: u.length })), h("ul", { lang: "no" }, u.map(function (x) { return h("li", {}, x); }))) : null);
   }
-  function kildestatus(k) { return [trafikklys(k), lesesoyle(k), bruktsoyle(k)]; }
+  function slags(k) { return k.kildetype ? h("p", { class: "opphav" }, h("strong", {}, t("kt_t") + ": "), t("kt_" + k.kildetype) + ". ", h("span", { class: "nivaa" }, t("ktf_" + k.kildetype) + " " + t("kt_ki"))) : null; }
+  function kildestatus(k) { return [slags(k), trafikklys(k), lesesoyle(k), bruktsoyle(k)]; }
   // En godkjent kilde kan slås av. Da skjules det som bygger på den, og den kan slås på igjen.
   var AV_GRUNN = "Slått av";
   function erAv(k) { var a = S.avgj[k.id]; return a ? a.status === "on_hold" && a.grunn === AV_GRUNN : k.status === "on_hold" && k.avvist_grunn === AV_GRUNN; }
-  function slaattAv(x) { return x.kilder.some(function (i) { return erAv(kilde[i]); }); }
+  function slaattAv(x) { return x.kilder.some(function (i) { return erAv(kilde[i]) || rodt(kilde[i]); }); }
   function avknapp(k) {
     if (!REDAKTOR) return null;
     var av = erAv(k), a = S.avgj[k.id]; if (!av && tydelig(k) !== "approved") return null;
@@ -1601,7 +1607,7 @@
   // ---------- Singers fabrikker etter krigen ----------
   // Data i data/singer_fabrikker.json. Første avsnitt bærer årstallene. Fabrikken vises når det er godkjent, i redaktørutgaven også før det, tydelig merket.
   var sf = { k: 1, x: 500, y: 250, valgt: null, aar: null }, SFTYPER = ["egen", "samarbeid", "tapt"], SFAAR = [1945, 2020];
-  function sfAvsnitt(p) { return p.avsnitt.filter(function (y) { return histKlar(y) || REDAKTOR && y.kilder.every(function (i) { return kilde[i] && tydelig(kilde[i]) !== "rejected"; }); }); }
+  function sfAvsnitt(p) { return p.avsnitt.filter(function (y) { return histKlar(y) || REDAKTOR && y.kilder.every(function (i) { return kilde[i] && itekst(kilde[i]) !== "rejected"; }); }); }
   function sfListe() { return D.singer_fabrikker.filter(function (p) { return p.avsnitt.length && sfAvsnitt(p).indexOf(p.avsnitt[0]) >= 0; }); }
   function sfAar(p) { return p.fra === null ? t("sf_ukjent") : p.fra + "–" + (p.tapt || p.til || "?"); }
   // Tilstanden et bestemt år: i drift, tapt, uvisst (sluttåret er ikke funnet) eller borte fra kartet.
@@ -1672,7 +1678,7 @@
   // Data i data/fabrikker.json, og Singers fabrikker fra data/singer_fabrikker.json. Hvert årstall har egne kilder: «fra», «til» og «sist», som er siste år vi vet at fabrikken laget symaskiner.
   // Er sluttåret ukjent, vises fabrikken som uviss i FKUVISST år etter det siste sikre året, og forsvinner så fra kartet.
   var FKAAR = [1830, 2020], FKUVISST = 20, FKUTEN = ["south-bend", "thurso", "indaiatuba", "wittenberge", "podolsk"], fk = { k: 1, x: 500, y: 250, valgt: null, aar: 1955 };
-  function fkKlar(x) { return !!x && x.kilder.every(function (i) { return kilde[i] && (tydelig(kilde[i]) === "approved" || REDAKTOR && tydelig(kilde[i]) !== "rejected"); }); }
+  function fkKlar(x) { return !!x && x.kilder.every(function (i) { return kilde[i] && (itekst(kilde[i]) === "approved" || REDAKTOR && itekst(kilde[i]) !== "rejected"); }); }
   function fkRaa() {
     // Fabrikkene som bare laget kabinetter eller nåler, er ikke med, og heller ikke de to som står med hele historien i fabrikker.json.
     return D.fabrikker.concat(D.singer_fabrikker.filter(function (p) { return p.avsnitt.length && FKUTEN.indexOf(p.id) < 0; }).map(function (p) {
@@ -1911,7 +1917,7 @@
   // Nettverket mellom produsentene og linjene for når de var i drift. Begge følger det samme årstallet.
   // I redaktørutgaven er også det som bygger på kilder som ikke er sjekket, med, men merket.
   var NVFRA = 1850, NVTIL = 2025, NVTYPER = ["kjop", "patent", "bygd", "folk"], nv = { valg: "fram", aar: NVTIL, fra: 1950, til: 1953, valgt: null, type: null };
-  function nvVis(kilder) { return histKlar({ kilder: kilder }) || REDAKTOR && kilder.every(function (i) { return kilde[i] && tydelig(kilde[i]) !== "rejected"; }); }
+  function nvVis(kilder) { return histKlar({ kilder: kilder }) || REDAKTOR && kilder.every(function (i) { return kilde[i] && itekst(kilde[i]) !== "rejected"; }); }
   function nvMerke(kilder) { return histKlar({ kilder: kilder }) ? null : [" ", h("span", { class: "lapp" }, t("sf_usjekket"))]; }
   // Det leseren har valgt å se: null når alt fram til året vises, ellers første og siste år.
   function aarstid(v) { return v.valg === "fram" ? null : v.valg === "aar" ? [v.aar, v.aar] : [v.fra, v.til]; }
@@ -3149,7 +3155,7 @@
   function gfRegn() {
     var r = { venter: [], stengt: 0, ord: 0, pakker: [] }, sett1 = {};
     gfTekster().forEach(function (x) {
-      var st = x.kilder.map(function (i) { return tydelig(kilde[i]); });
+      var st = x.kilder.map(function (i) { return itekst(kilde[i]); });
       if (st.indexOf("rejected") >= 0 || st.indexOf("on_hold") >= 0) { r.stengt++; return; }
       x.mangler = x.kilder.filter(function (i, n) { return st[n] === "unchecked"; }).sort();
       if (!x.mangler.length) return;

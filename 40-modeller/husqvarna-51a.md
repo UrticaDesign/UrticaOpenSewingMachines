@@ -35,6 +35,17 @@ sources:
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "Nål 705 (15x1), løst spolehus og fotpedal. Rettsøm, zigzagsøm og automatisk pyntesøm med utskiftbare mønstersatser. Griper som ikke setter seg fast."
+  - nr: 426
+    id: "ismacs-husqvarna"
+    tittel: "Kort historie om Husqvarna Viking"
+    url: "https://ismacs.net/husqvarna-viking/brief-husqvarna-viking-history.html"
+    ressurstype: "database"
+    status: "approved"
+    lenkestatus: "virker"
+    kontrollert_dato: "2026-12-28"
+    sosial_kilde: false
+    rettigheter: "vernet"
+    hva_kilden_skrev: "Husqvarna laget sin første symaskin i 1872. I 1947 kom den første med friarm og zigzagsøm."
   - nr: 503
     id: "heltborg-husqvarna"
     tittel: "Husqvarna-modeller"
@@ -46,17 +57,17 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Oppgir klasse 21-1 og 21-2 til 1955–1961 og 21 A og 21 E til 1961–1966. A og E har løse mønsterhjul."
-  - nr: 511
-    id: "fiddlebase-husqvarna"
+  - nr: 3589
+    id: "snl-husqvarna"
     tittel: "Husqvarna"
-    url: "https://www.fiddlebase.com/swedish-machines/sewing-machines/miscellaneous/husqvarna/"
+    url: "https://snl.no/Husqvarna"
     ressurstype: "nettside"
     status: "approved"
     lenkestatus: "virker"
-    kontrollert_dato: "2026-12-28"
+    kontrollert_dato: "2026-12-29"
     sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk symaskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 symaskiner i året fra 1951. Kjøpt av Electrolux i 1977."
+    rettigheter: "ukjent"
+    hva_kilden_skrev: "Leksikonartikkel. Det meste av våpenproduksjonen ble skilt ut i 1969 og overtatt av forsvarets fabrikker. Den siste produksjonen av jaktvåpen stoppet i 1988."
 ---
 
 # Husqvarna 51 A Automatic
@@ -99,7 +110,7 @@ Husqvarna 51 A er Husqvarna Automatic med flat plate i stedet for friarm. Den ha
 ## Opplysninger
 
 - **Produsert:** 1960–1962. Husqvarna klasse 51 samlet kom i 1957. (503)
-- **Laget i:** Huskvarna, Sverige (511)
+- **Laget i:** Huskvarna, Sverige (426, 3589)
 - **Sting:** Rettsøm, zigzagsøm og mønstersøm (140)
 - **Drivverk:** Innebygd motor (503)
 - **Betjening:** Fotpedal (140)

@@ -61,7 +61,7 @@ En rettsøm trenger ingen skive. Serviceheftet til klasse 21, skrevet for mekani
 
 ### Slik kjenner du dem igjen
 
-- Grønne, med friarm. Mønstrene velges på utsiden, og ingen løse satser følger med. (503)
+- Grønne, med friarm og innebygde mønstre. (503)
 
 ### Kort oppsummert
 

@@ -3,9 +3,9 @@ id: "bernina-807"
 merke: "Bernina"
 modell: "Minimatic 807"
 klasse: "807"
-aar_fra: 1970
+aar_fra: null
 aar_til: null
-dato_presisjon: "aar"
+dato_presisjon: "ukjent"
 stingtype: ["rettsom", "zigzag"]
 drivverk: ["integrert_motor"]
 betjening: ["fotpedal"]
@@ -13,7 +13,7 @@ gripertype: ""
 spolesystem: ""
 naalesystem: "705 B"
 belegg:
-  aar: "kildebelagt_utkast"
+  aar: "trenger_kilde"
   sted: "trenger_kilde"
   naalretning: "kildebelagt_utkast"
   spenning: "trenger_kilde"
@@ -34,17 +34,6 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Bruksanvisningen «My Bernina Guide» for Bernina 807, 810 og 817. Den viser sju sømmer, nål av system 705 B, vekt, fart, rengjøring og røde felter til egne prøver."
-  - nr: 5512
-    id: "sewalot-bernina"
-    tittel: "Bernina sewing machines"
-    url: "https://sewalot.com/bernina_sewing_machines.htm"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-31"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "En britisk samler går gjennom Bernina-modellene. Minimatic 807 er oppgitt fra 1970. I 1960 var 610, 640, 642 og 644 i salg. Han forklarer også hvordan serienummeret kan vise året."
 ---
 
 # Bernina Minimatic 807
@@ -65,7 +54,7 @@ Hva trenger en symaskin å kunne i et vanlig hjem?
 
 «Bernina: $255» sto det i en annonse i det australske bladet New Idea 29. september 1973. Den viser en hvit symaskin med friarm og en brosjyre med bilde av en kvinne som bærer en koffert. Brosjyren forklarer hvorfor symaskinen er verdt hver cent, lover teksten. (338)
 
-Annonsen lover også tretti års garanti og at du ikke betaler for funksjoner du aldri får bruk for. Modellen er ikke lett å lese, men beskrivelsen passer godt på Bernina Minimatic 807, som var kommet tre år før. (338, 5512)
+Annonsen lover også tretti års garanti og at du ikke betaler for funksjoner du aldri får bruk for. Modellen er ikke lett å lese, men beskrivelsen passer godt på Bernina Minimatic 807. (338, 1111)
 
 ### Sju sømmer
 
@@ -120,7 +109,7 @@ Har den stått kaldt, trenger oljen omtrent en time i et varmt rom før den flyt
 
 ## Opplysninger
 
-- **Produsert:** Fra 1970 (5512)
+- **Produsert:** Årstallet er ikke bekreftet (mangler kilde)
 - **Laget i:** Steckborn, Sveits (mangler kilde)
 - **Slik vender nålen:** Flat side bak, lang rille mot deg (1111)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)

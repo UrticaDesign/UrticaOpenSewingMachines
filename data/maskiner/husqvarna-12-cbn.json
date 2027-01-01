@@ -1,509 +1,506 @@
 {
-  "id": "husqvarna-12-cbn",
-  "merke": "Husqvarna",
-  "modell": "12 CB-N",
-  "klasse": "12",
-  "undermerker": [
-    "CB-N",
-    "CB-n",
-    "klasse 12"
-  ],
-  "aar_fra": 1934,
-  "aar_til": 1955,
-  "datering_type": "produksjonsaar",
-  "dato_presisjon": "intervall",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Huskvarna",
-      "region": "",
-      "land": "Sverige",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom"
-  ],
-  "drivverk": [
-    "treadle",
-    "ekstern_motor"
-  ],
-  "betjening": [],
-  "arm": "ukjent",
-  "spoleplassering": "ukjent",
-  "gripertype": "sentralspole",
-  "spolesystem": "",
-  "naalesystem": "",
-  "naal_flat_side": "ukjent",
-  "materiale": [],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "1934–1955",
-        "da": "1934–1955",
-        "sv": "1934–1955",
-        "en": "1934–1955",
-        "de": "1934–1955"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna",
-        "gamlesymaskiner-cbn",
-        "appelklyftig-cbn",
-        "nmv-husqvarna"
-      ]
-    },
-    "sted": {
-      "tekst": {
-        "no": "Huskvarna, Sverige",
-        "da": "Huskvarna, Sverige",
-        "sv": "Huskvarna, Sverige",
-        "en": "Huskvarna, Sweden",
-        "de": "Huskvarna, Schweden"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "fiddlebase-husqvarna"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm",
-        "da": "Ligesøm",
-        "sv": "Raksöm",
-        "en": "Straight stitch",
-        "de": "Geradstich"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-husqvarna"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Tråkke eller motor",
-        "da": "Trædeværk eller motor",
-        "sv": "Trampa eller motor",
-        "en": "Treadle or motor",
-        "de": "Tretantrieb oder Motor"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna",
-        "appelklyftig-cbn"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Formen på armen er ikke bekreftet",
-        "da": "Armens form er ikke bekræftet",
-        "sv": "Armens form är inte bekräftad",
-        "en": "Arm type not confirmed",
-        "de": "Die Form des Arms ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "griper": {
-      "tekst": {
-        "no": "Sentralspolegriper",
-        "da": "Centralspolegriber",
-        "sv": "Centralspolgripare",
-        "en": "Central bobbin hook",
-        "de": "Zentralspulengreifer"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-husqvarna"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Rund sentralspole. Spoletypen er ikke bekreftet.",
-        "da": "Rund centralspole. Spoletypen er ikke bekræftet.",
-        "sv": "Rund centralspole. Spoltypen är inte bekräftad.",
-        "en": "Round central bobbin. The bobbin type is not confirmed.",
-        "de": "Runde Zentralspule. Der Spulentyp ist nicht bestätigt."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "nmv-husqvarna"
-      ]
-    },
-    "naal": {
-      "tekst": {
-        "no": "Nålesystemet er ikke bekreftet",
-        "da": "Nålesystemet er ikke bekræftet",
-        "sv": "Nålsystemet är inte bekräftat",
-        "en": "The needle system is not confirmed",
-        "de": "Das Nadelsystem ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
-        "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
-        "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
-        "en": "Which way the needle faces is not confirmed",
-        "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Ingen strøm på tråkkeutgaven. Motoren kan være av et annet merke. Se på motorens merkeplate.",
-        "da": "Ingen strøm på trædeudgaven. Motoren kan være af et andet mærke. Se på motorens mærkeplade.",
-        "sv": "Ingen ström på trampmodellen. Motorn kan vara av ett annat märke. Titta på motorns märkplåt.",
-        "en": "No electricity on the treadle version. The motor may be of another make. Check the motor plate.",
-        "de": "Kein Strom bei der Tretausführung. Der Motor kann von einer anderen Marke sein. Sieh auf sein Typenschild."
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "appelklyftig-cbn"
-      ]
-    }
-  },
-  "kjennetegn": {
-    "no": "Svart eller grønn rettsømsmaskin, en av de mest utbredte fra Husqvarna.",
-    "da": "Sort eller grøn ligesømsmaskine, en af de mest udbredte fra Husqvarna.",
-    "sv": "Svart eller grön raksömsmaskin, en av de vanligaste från Husqvarna.",
-    "en": "Black or green straight-stitch machine, one of the most common from Husqvarna.",
-    "de": "Schwarze oder grüne Geradstichmaschine, eine der verbreitetsten von Husqvarna."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "Husqvarna klasse 12 CB-N ble laget fra 1934 til 1955, i over en million eksemplarer. Den regnes ofte som den første fra Husqvarna med elektrisk motor.",
-          "da": "Husqvarna klasse 12 CB-N blev lavet fra 1934 til 1955 i over en million eksemplarer. Den regnes ofte som den første fra Husqvarna med elektrisk motor.",
-          "sv": "Husqvarna klass 12 CB-N tillverkades från 1934 till 1955, i över en miljon exemplar. Den räknas ofta som den första från Husqvarna med elektrisk motor.",
-          "en": "Husqvarna class 12 CB-N was made from 1934 to 1955, in more than a million copies. It is often regarded as Husqvarna's first with an electric motor.",
-          "de": "Die Husqvarna Klasse 12 CB-N wurde von 1934 bis 1955 gebaut, in über einer Million Exemplaren. Sie gilt oft als die erste von Husqvarna mit Elektromotor."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "Den finnes i svart, i mørkegrønn hammerlakk og i blank grønn. Fargen kan hjelpe deg å anslå alderen.",
-          "da": "Den findes i sort, i mørkegrøn hammerlak og i blank grøn. Farven kan hjælpe dig med at anslå alderen.",
-          "sv": "Den finns i svart, i mörkgrön hammarlack och i blankt grönt. Färgen kan hjälpa dig att uppskatta åldern.",
-          "en": "It comes in black, dark green hammertone and gloss green. The colour can help you estimate its age.",
-          "de": "Es gibt sie in Schwarz, in dunkelgrünem Hammerschlaglack und in glänzendem Grün. Die Farbe kann beim Schätzen des Alters helfen."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      }
-    ]
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Symaskinen mellom tråkke og strøm",
-      "da": "Symaskinen mellem fodpedal og strøm",
-      "sv": "Symaskinen mellan tramp och el",
-      "en": "The sewing machine between treadle and electricity",
-      "de": "Die Nähmaschine zwischen Tretantrieb und Strom"
-    },
-    "sporsmal": {
-      "no": "Hva var den første elektriske symaskinen fra Husqvarna?",
-      "da": "Hvad var den første elektriske symaskine fra Husqvarna?",
-      "sv": "Vilken var den första elektriska symaskinen från Husqvarna?",
-      "en": "What was the first electric sewing machine from Husqvarna?",
-      "de": "Welche war die erste elektrische Nähmaschine von Husqvarna?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "Det vanlige svaret er Husqvarna 12 CB-N, som kom i 1934. Men den kunne også kjøpes uten motor. Den som ville, kunne fortsatt sy med føttene.",
-          "da": "Det almindelige svar er Husqvarna 12 CB-N, som kom i 1934. Men den kunne også købes uden motor. Den, der ville, kunne stadig sy med fødderne.",
-          "sv": "Det vanliga svaret är Husqvarna 12 CB-N, som kom 1934. Men den kunde också köpas utan motor. Den som ville kunde fortfarande sy med fötterna.",
-          "en": "The usual answer is the Husqvarna 12 CB-N, which came in 1934. But it could also be bought without a motor. Anyone who wanted to could still sew by foot.",
-          "de": "Die übliche Antwort ist die Husqvarna 12 CB-N, die 1934 herauskam. Man konnte sie aber auch ohne Motor kaufen. Wer wollte, konnte weiterhin mit den Füßen nähen."
-        },
-        "kilder": [
-          "fiddlebase-husqvarna",
-          "heltborg-husqvarna",
-          "appelklyftig-cbn"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Tekniska museet i Stockholm i Sverige har to symaskiner som viser hvor forskjellig den kunne stå i et hjem. Den ene er svart, fra 1939–1941, og står i [[stuemobel|et skap av lyst tre]]. Skapet er laget for både tråkke og strøm. Museet viser til en bruksanvisning for Husqvarna CB-N, så den er trolig av denne modellen. Den andre er grønn, fra 1940–1948, og er merket klasse 12. Den har motoren på utsiden og ligger i en hvit koffert av papp. Den ble brukt i Luleå, langt nord i Sverige.",
-          "da": "Tekniska museet i Stockholm i Sverige har to symaskiner, som viser, hvor forskelligt den kunne stå i et hjem. Den ene er sort, fra 1939–1941, og står i [[stuemobel|et skab af lyst træ]]. Skabet er lavet til både fodpedal og strøm. Museet henviser til en brugsanvisning til Husqvarna CB-N, så den er sandsynligvis af denne model. Den anden er grøn, fra 1940–1948, og er mærket klasse 12. Den har motoren på ydersiden og ligger i en hvid papkuffert. Den blev brugt i Luleå, langt mod nord i Sverige.",
-          "sv": "Tekniska museet i Stockholm i Sverige har två symaskiner som visar hur olika den kunde stå i ett hem. Den ena är svart, från 1939–1941, och står i [[stuemobel|ett skåp av ljust trä]]. Skåpet är gjort för både tramp- och eldrift. Museet hänvisar till en bruksanvisning för Husqvarna CB-N, så den är troligen av den här modellen. Den andra är grön, från 1940–1948, och är märkt klass 12. Den har motorn på utsidan och ligger i en vit pappväska. Den användes i Luleå, långt norrut i Sverige.",
-          "en": "Tekniska museet in Stockholm, Sweden, has two sewing machines that show how differently it could stand in a home. One is black, from 1939–1941, in [[stuemobel|a cabinet of light wood]]. The cabinet is made for both treadle and electric use. The museum refers to a manual for the Husqvarna CB-N, so it is probably this model. The other is green, from 1940–1948, and is labelled class 12. Its motor is on the outside, and it is kept in a white cardboard case. It was used in Luleå, in the far north of Sweden.",
-          "de": "Das Tekniska museet in Stockholm in Schweden hat zwei Nähmaschinen, die zeigen, wie unterschiedlich sie in einem Zuhause stehen konnte. Die eine ist schwarz, von 1939–1941, und steht in [[stuemobel|einem Schrank aus hellem Holz]]. Der Schrank ist für Tret- und Elektroantrieb gebaut. Das Museum verweist auf eine Anleitung für die Husqvarna CB-N, also ist es wahrscheinlich dieses Modell. Die andere ist grün, von 1940–1948, und als Husqvarna Klasse 12 bezeichnet. Ihr Motor sitzt außen, und sie liegt in einem weißen Pappkoffer. Sie wurde in Luleå benutzt, weit im Norden Schwedens."
-        },
-        "kilder": [
-          "tekniska-husqvarna-cbn-skap",
-          "tekniska-husqvarna-klasse-12-gronn"
-        ],
-        "bilde": {
-          "fil": "modell-12cbn-svart.jpg",
-          "aapen": true,
-          "alt": {
-            "no": "Svart symaskin med gullskrift og lampe, felt ned i et lyst trebord.",
-            "da": "Sort symaskine med guldskrift og lampe, sænket ned i et lyst træbord.",
-            "sv": "Svart symaskin med guldskrift och lampa, nedfälld i ett ljust träbord.",
-            "en": "Black sewing machine with gold lettering and a lamp, set into a light wooden table.",
-            "de": "Schwarze Nähmaschine mit Goldschrift und Lampe, in einen hellen Holztisch eingelassen."
-          },
-          "tekst": {
-            "no": "Husqvarna 12 CB-N i svart, fra 1939–1941. Bokstavene CB-N står nederst på armen. Foto: Per Ivar Lindekrantz / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Forminsket.",
-            "da": "Husqvarna 12 CB-N i sort, fra 1939–1941. Bogstaverne CB-N står nederst på armen. Foto: Per Ivar Lindekrantz / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Formindsket.",
-            "sv": "Husqvarna 12 CB-N i svart, från 1939–1941. Bokstäverna CB-N står längst ner på armen. Foto: Per Ivar Lindekrantz / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Förminskad.",
-            "en": "A black Husqvarna 12 CB-N from 1939–1941. The letters CB-N appear at the bottom of the arm. Photo: Per Ivar Lindekrantz / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Reduced in size.",
-            "de": "Eine schwarze Husqvarna 12 CB-N von 1939–1941. Die Buchstaben CB-N stehen unten am Arm. Foto: Per Ivar Lindekrantz / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Verkleinert."
-          },
-          "kilder": [
-            "tekniska-husqvarna-cbn-skap"
-          ]
-        }
-      },
-      {
-        "tekst": {
-          "no": "Hvorfor laget fabrikken begge deler? Kanskje fordi strømmen ikke hadde nådd alle. I 1938 hadde omtrent 65 prosent av hjemmene på landsbygda i Sverige fått strøm. Omtrent ett av tre hjem der måtte altså klare seg uten. For dem var en symaskin med tråkke ikke gammeldags. Det var den de kunne bruke. Og kom strømmen senere, kunne en motor settes på. Slik gikk det trolig med en Husqvarna 12 CB-N som en svensk blogger kjøpte for én krone. Hjulet med eiker tyder på at den først ble tråkket, og motoren er av et annet merke, Sytrix.",
-          "da": "Hvorfor lavede fabrikken begge dele? Måske fordi strømmen ikke var nået ud til alle. I 1938 havde omkring 65 procent af hjemmene på landet i Sverige fået strøm. Omkring hvert tredje hjem der måtte altså klare sig uden. For dem var en symaskine med fodpedal ikke gammeldags. Det var den, de kunne bruge. Og kom strømmen senere, kunne der sættes en motor på. Sådan gik det sandsynligvis med en Husqvarna 12 CB-N, som en svensk blogger købte for én krone. Hjulet med eger tyder på, at den først blev trådt, og motoren er af et andet mærke, Sytrix.",
-          "sv": "Varför tillverkade fabriken båda delarna? Kanske för att elen inte hade nått alla. År 1938 hade omkring 65 procent av hemmen på den svenska landsbygden fått el. Ungefär vart tredje hem där fick alltså klara sig utan. För dem var en trampsymaskin inte gammalmodig. Det var den de kunde använda. Och kom elen senare kunde en motor sättas på. Så gick det troligen med en Husqvarna 12 CB-N som en svensk bloggare köpte för en krona. Hjulet med ekrar tyder på att den först trampades, och motorn är av ett annat märke, Sytrix.",
-          "en": "Why did the factory make both? Perhaps because electricity had not reached everyone. In 1938, around 65 per cent of rural homes in Sweden had electricity. About one rural home in three therefore had to manage without. For them, a treadle sewing machine was not old-fashioned. It was the one they could use. And if electricity came later, a motor could be added. That is probably what happened to a Husqvarna 12 CB-N that a Swedish blogger bought for one krona. Its spoked wheel suggests that it was first worked by treadle, and the motor is of another make, Sytrix.",
-          "de": "Warum baute die Fabrik beides? Vielleicht, weil der Strom noch nicht alle erreicht hatte. 1938 hatten rund 65 Prozent der Haushalte auf dem Land in Schweden Strom. Etwa jeder dritte Haushalt dort musste also ohne auskommen. Für sie war eine Nähmaschine mit Tretantrieb nicht altmodisch. Es war die, die sie benutzen konnten. Und kam der Strom später, ließ sich ein Motor anbauen. So war es wahrscheinlich bei einer Husqvarna 12 CB-N, die für ein schwedisches Blog dokumentiert und für eine Krone gekauft wurde. Das Speichenrad deutet darauf hin, dass sie zuerst getreten wurde, und der Motor ist von einer anderen Marke, Sytrix."
-        },
-        "kilder": [
-          "vattenfall-landsbygda-strom",
-          "appelklyftig-cbn"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Under lakken var mye kjent fra før. Husqvarna 12 CB-N tok over etter Husqvarna CB, som hadde vært i produksjon siden 1903. CB står for «Central Bobbin», en rund spole til undertråden. Den gamle [[maskin-husqvarna-freja|Husqvarna Freja]] hadde i stedet en lang spole i en skyttel. Husqvarna 12 CB-N beholdt den runde spolen, og den syr bare rettsøm. Formen ble derimot strammere. I 1930-årene skulle ting være enkle og praktiske, og den rike pynten fra eldre symaskiner forsvant.",
-          "da": "Under lakken var meget kendt i forvejen. Husqvarna 12 CB-N afløste Husqvarna CB, som havde været i produktion siden 1903. CB står for »Central Bobbin«, en rund spole til undertråden. Den gamle [[maskin-husqvarna-freja|Husqvarna Freja]] havde i stedet en lang spole i en skytte. Husqvarna 12 CB-N beholdt den runde spole, og den syr kun ligesøm. Formen blev derimod strammere. I 1930’erne skulle ting være enkle og praktiske, og den rige udsmykning fra ældre symaskiner forsvandt.",
-          "sv": "Under lacken var mycket bekant sedan tidigare. Husqvarna 12 CB-N tog över efter Husqvarna CB, som hade tillverkats sedan 1903. CB står för ”Central Bobbin”, en rund spole för undertråden. Den gamla [[maskin-husqvarna-freja|Husqvarna Freja]] hade i stället en lång spole i en skyttel. Husqvarna 12 CB-N behöll den runda spolen, och den syr bara raksöm. Formen blev däremot stramare. På 1930-talet skulle saker vara enkla och praktiska, och den rika dekoren från äldre symaskiner försvann.",
-          "en": "Under the paint, much was familiar. The Husqvarna 12 CB-N replaced the Husqvarna CB, which had been in production since 1903. CB stands for “Central Bobbin”, a round bobbin for the lower thread. The old [[maskin-husqvarna-freja|Husqvarna Freja]] instead had a long bobbin in a shuttle. The Husqvarna 12 CB-N kept the round bobbin, and it sews only straight stitch. Its shape, however, became plainer. In the 1930s things were meant to be simple and practical, and the rich decoration of older sewing machines disappeared.",
-          "de": "Unter dem Lack war vieles schon bekannt. Die Husqvarna 12 CB-N löste die Husqvarna CB ab, die seit 1903 hergestellt worden war. CB steht für „Central Bobbin“, eine runde Spule für den Unterfaden. Die alte [[maskin-husqvarna-freja|Husqvarna Freja]] hatte stattdessen eine lange Spule in einem Schiffchen. Die Husqvarna 12 CB-N behielt die runde Spule und näht nur Geradstich. Die Form wurde dagegen strenger. In den 1930er Jahren sollten Dinge einfach und praktisch sein, und die reiche Verzierung älterer Nähmaschinen verschwand."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "syretro-husqvarna-cb",
-          "nmv-husqvarna",
-          "fiddlebase-husqvarna"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Men var den virkelig den første med motor? Her motsier opplysningene hverandre. Allerede i 1928, seks år før Husqvarna 12 CB-N, reklamerte Husqvarna for «de nye, moderne elektriske modellene». Annonsen sier ikke hvilke modeller det var. Kanskje var det eldre symaskiner som hadde fått motor. Da kan Husqvarna 12 CB-N ha vært den første som ble laget med tanke på motor fra starten. Det er en gjetning. Hva modellene fra 1928 het, er ikke funnet.",
-          "da": "Men var den virkelig den første med motor? Her modsiger oplysningerne hinanden. Allerede i 1928, seks år før Husqvarna 12 CB-N, reklamerede Husqvarna for »de nye, moderne elektriske modeller«. Annoncen siger ikke, hvilke modeller det var. Måske var det ældre symaskiner, som havde fået motor. I så fald kan Husqvarna 12 CB-N have været den første, der blev lavet med tanke på motor fra begyndelsen. Det er et gæt. Hvad modellerne fra 1928 hed, er ikke fundet.",
-          "sv": "Men var den verkligen den första med motor? Här säger uppgifterna emot varandra. Redan 1928, sex år före Husqvarna 12 CB-N, gjorde Husqvarna reklam för ”de nya moderna elektriska modellerna”. Annonsen säger inte vilka modeller det var. Kanske var det äldre symaskiner som hade fått motor. I så fall kan Husqvarna 12 CB-N ha varit den första som gjordes med tanke på motor från början. Det är en gissning. Vad modellerna från 1928 hette har inte gått att hitta.",
-          "en": "But was it really the first with a motor? Here the information conflicts. As early as 1928, six years before the Husqvarna 12 CB-N, Husqvarna advertised “the new modern electric models”. The advertisement does not say which models they were. Perhaps they were older sewing machines that had been given a motor. In that case, the Husqvarna 12 CB-N may have been the first to be made with a motor in mind from the start. That is a guess. The names of the 1928 models have not been found.",
-          "de": "Aber war sie wirklich die erste mit Motor? Hier widersprechen sich die Angaben. Schon 1928, sechs Jahre vor der Husqvarna 12 CB-N, warb Husqvarna für „die neuen modernen elektrischen Modelle“. Die Anzeige sagt nicht, welche Modelle das waren. Vielleicht waren es ältere Nähmaschinen, die einen Motor bekommen hatten. Dann könnte die Husqvarna 12 CB-N die erste gewesen sein, die von Anfang an mit Blick auf einen Motor gebaut wurde. Das ist eine Vermutung. Wie die Modelle von 1928 hießen, wurde nicht gefunden."
-        },
-        "kilder": [
-          "runeberg-husqvarna-annonse-1928"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Det ble laget over en million av den, skriver en dansk samler. Er tallet riktig, må det i snitt ha blitt laget omtrent 45 000 i året. Like før andre verdenskrig laget fabrikken 40 000 symaskiner i året, alle modeller regnet med. I 1946 var tallet 73 000, og i 1951 passerte det 100 000. De fleste Husqvarna 12 CB-N er derfor trolig laget etter 1939. De som arbeidet i fabrikken, var nesten bare menn, ifølge en svensk forsker.",
-          "da": "Der blev lavet over en million af den, skriver en dansk samler. Er tallet rigtigt, må der i gennemsnit være lavet omkring 45.000 om året. Lige før anden verdenskrig lavede fabrikken 40.000 symaskiner om året, alle modeller medregnet. I 1946 var tallet 73.000, og i 1951 passerede det 100.000. De fleste Husqvarna 12 CB-N er derfor sandsynligvis lavet efter 1939. De, der arbejdede på fabrikken, var næsten kun mænd, ifølge en svensk forsker.",
-          "sv": "Över en miljon tillverkades, skriver en dansk samlare. Stämmer siffran måste det i snitt ha tillverkats omkring 45 000 om året. Strax före andra världskriget tillverkade fabriken 40 000 symaskiner om året, alla modeller inräknade. År 1946 var siffran 73 000, och 1951 passerade den 100 000. De flesta Husqvarna 12 CB-N är därför troligen tillverkade efter 1939. De som arbetade i fabriken var nästan bara män, enligt en svensk forskare.",
-          "en": "More than a million were made, writes a Danish collector. If that figure is right, an average of about 45,000 must have been made each year. Just before the Second World War the factory made 40,000 sewing machines a year, counting all models. In 1946 the figure was 73,000, and in 1951 it passed 100,000. Most Husqvarna 12 CB-Ns were therefore probably made after 1939. Those who worked in the factory were almost all men, according to a Swedish researcher.",
-          "de": "Über eine Million wurden gebaut, heißt es auf einer dänischen Sammlerseite. Stimmt die Zahl, müssen im Schnitt rund 45.000 im Jahr gebaut worden sein. Kurz vor dem Zweiten Weltkrieg baute die Fabrik 40.000 Nähmaschinen im Jahr, alle Modelle zusammengerechnet. 1946 waren es 73.000, und 1951 wurden die 100.000 überschritten. Die meisten Husqvarna 12 CB-N wurden deshalb wahrscheinlich nach 1939 gebaut. In der Fabrik arbeiteten laut schwedischer Forschung fast nur Männer."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "fiddlebase-husqvarna",
-          "walden-motet-pa-marknaden"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Samtidig kom det symaskiner som kunne mer. I 1947 kom [[maskin-husqvarna-14|Husqvarna Zig-Zag]], ifølge firmaet selv den første med friarm og zigzagsøm, og i 1955 kom [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som også kunne sy mønstre. Likevel kunne kundene i 1954 og 1955 fortsatt velge mellom tråkke og strøm, og mellom rettsøm og zigzagsøm. Den enkle symaskinen hadde ennå en plass.",
-          "da": "Samtidig kom der symaskiner, som kunne mere. I 1947 kom [[maskin-husqvarna-14|Husqvarna Zig-Zag]], ifølge firmaet selv den første med friarm og zigzagsøm, og i 1955 kom [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som også kunne sy mønstre. Alligevel kunne kunderne i 1954 og 1955 stadig vælge mellem fodpedal og strøm og mellem ligesøm og zigzagsøm. Den enkle symaskine havde stadig en plads.",
-          "sv": "Samtidigt kom det symaskiner som kunde mer. År 1947 kom [[maskin-husqvarna-14|Husqvarna Zig-Zag]], enligt firman själv den första med friarm och sicksacksöm, och 1955 kom [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som också kunde sy mönster. Ändå kunde kunderna 1954 och 1955 fortfarande välja mellan tramp- och eldrift, och mellan raksöm och sicksacksöm. Den enkla symaskinen hade ännu en plats.",
-          "en": "Meanwhile, sewing machines that could do more arrived. In 1947 came the [[maskin-husqvarna-14|Husqvarna Zig-Zag]], according to the company itself its first with a free arm and zigzag stitch, and in 1955 the [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], which could also sew patterns. Even so, customers in 1954 and 1955 could still choose between treadle and electricity, and between straight stitch and zigzag. The simple sewing machine still had a place.",
-          "de": "Gleichzeitig kamen Nähmaschinen, die mehr konnten. 1947 kam die [[maskin-husqvarna-14|Husqvarna Zig-Zag]], laut Firma ihre erste mit Freiarm und Zickzackstich, und 1955 die [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], die auch Muster nähen konnte. Trotzdem konnte die Kundschaft 1954 und 1955 noch zwischen Tretantrieb und Strom wählen und zwischen Geradstich und Zickzackstich. Die einfache Nähmaschine hatte noch ihren Platz."
-        },
-        "kilder": [
-          "singer-husqvarna-historie",
-          "heltborg-husqvarna",
-          "walden-motet-pa-marknaden"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Når det tok slutt, er ikke sikkert. Noen oppgir 1955. En annen opplysning er at den ble laget til 1958, og at rettighetene da ble solgt til Egypt. I Egypt ble det laget en grønn symaskin som het Nefertiti, trolig fra omkring 1958 til 1971. Den hadde en Husqvarna som forbilde, ifølge en artikkel fra museet M+ i Hongkong, men hvilken modell er ikke oppgitt. Den kunne drives med hånd, fot eller motor. Om Nefertiti og Husqvarna 12 CB-N henger sammen, er ikke avklart.",
-          "da": "Hvornår det sluttede, er ikke sikkert. Nogle angiver 1955. En anden oplysning er, at den blev lavet til 1958, og at rettighederne da blev solgt til Egypten. I Egypten blev der lavet en grøn symaskine, som hed Nefertiti, sandsynligvis fra omkring 1958 til 1971. Den havde en Husqvarna som forbillede ifølge en artikel fra museet M+ i Hongkong, men hvilken model er ikke oplyst. Den kunne drives med hånd, fod eller motor. Om Nefertiti og Husqvarna 12 CB-N hænger sammen, er ikke afklaret.",
-          "sv": "När det tog slut är inte säkert. Några anger 1955. En annan uppgift är att den tillverkades till 1958, och att rättigheterna då såldes till Egypten. I Egypten tillverkades en grön symaskin som hette Nefertiti, troligen från omkring 1958 till 1971. Den hade en Husqvarna som förebild, enligt en artikel från museet M+ i Hongkong, men vilken modell anges inte. Den kunde drivas med hand, fot eller motor. Om Nefertiti och Husqvarna 12 CB-N hänger ihop är inte klarlagt.",
-          "en": "When it ended is not certain. Some give 1955. Another account is that it was made until 1958, when the rights were sold to Egypt. In Egypt, a green sewing machine called Nefertiti was made, probably from around 1958 to 1971. It was modelled on a Husqvarna, according to an article from the museum M+ in Hong Kong, but which model is not stated. It could be driven by hand, foot or motor. Whether the Nefertiti and the Husqvarna 12 CB-N are connected has not been settled.",
-          "de": "Wann es endete, ist nicht sicher. Manche nennen 1955. Nach einer anderen Angabe wurde sie bis 1958 gebaut, dann seien die Rechte nach Ägypten verkauft worden. In Ägypten wurde eine grüne Nähmaschine namens Nefertiti gebaut, wahrscheinlich von etwa 1958 bis 1971. Laut einem Artikel des Museums M+ in Hongkong hatte sie eine Husqvarna zum Vorbild, welches Modell, wird aber nicht genannt. Sie ließ sich von Hand, mit dem Fuß oder mit Motor antreiben. Ob Nefertiti und Husqvarna 12 CB-N zusammenhängen, ist nicht geklärt."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "gamlesymaskiner-cbn",
-          "fiddlebase-husqvarna",
-          "mplus-nefertiti"
-        ]
-      },
-      {
-        "mellomtittel": {
-          "no": "Slik kjenner du den igjen",
-          "da": "Sådan kender du den",
-          "sv": "Så känner du igen den",
-          "en": "How to recognise it",
-          "de": "So erkennst du sie"
-        },
-        "tekst": {
-          "no": "Den kan være svart, mørkegrønn med hamret lakk eller blank grønn.",
-          "da": "Den kan være sort, mørkegrøn med hamret lak eller blank grøn.",
-          "sv": "Den kan vara svart, mörkgrön med hammarlack eller blankt grön.",
-          "en": "It can be black, dark green with a hammered finish, or glossy green.",
-          "de": "Sie kann schwarz, dunkelgrün mit Hammerschlaglack oder glänzend grün sein."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ],
-        "punkt": true
-      },
-      {
-        "tekst": {
-          "no": "Motoren sitter utenpå. Den kan også mangle, eller være av et annet merke.",
-          "da": "Motoren sidder udenpå. Den kan også mangle eller være af et andet mærke.",
-          "sv": "Motorn sitter utanpå. Den kan också saknas eller vara av ett annat märke.",
-          "en": "The motor sits on the outside. It may also be missing, or be of another make.",
-          "de": "Der Motor sitzt außen. Er kann auch fehlen oder von einer anderen Marke sein."
-        },
-        "kilder": [
-          "tekniska-husqvarna-klasse-12-gronn",
-          "appelklyftig-cbn"
-        ],
-        "punkt": true
-      },
-      {
-        "tekst": {
-          "no": "Et hjul med eiker kan tyde på at symaskinen først ble tråkket.",
-          "da": "Et hjul med eger kan tyde på, at symaskinen først blev trådt.",
-          "sv": "Ett hjul med ekrar kan tyda på att symaskinen först trampades.",
-          "en": "A spoked wheel may suggest that the sewing machine was first worked by treadle.",
-          "de": "Ein Speichenrad kann darauf hindeuten, dass die Nähmaschine zuerst getreten wurde."
-        },
-        "kilder": [
-          "appelklyftig-cbn"
-        ],
-        "punkt": true,
-        "bilde": {
-          "fil": "modell-12-gronn.jpg",
-          "aapen": true,
-          "alt": {
-            "no": "Grønn symaskin med blankt hjul med eiker, på en sokkel av tre.",
-            "da": "Grøn symaskine med blankt hjul med eger, på en sokkel af træ.",
-            "sv": "Grön symaskin med blankt ekerhjul, på en sockel av trä.",
-            "en": "Green sewing machine with a shiny spoked wheel, on a wooden base.",
-            "de": "Grüne Nähmaschine mit blankem Speichenrad auf einem Holzsockel."
-          },
-          "tekst": {
-            "no": "Husqvarna klasse 12 i grønt, laget mellom 1940 og 1948, med et hjul med eiker. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Forminsket.",
-            "da": "Husqvarna klasse 12 i grønt, lavet mellem 1940 og 1948, med et hjul med eger. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Formindsket.",
-            "sv": "Husqvarna klass 12 i grönt, tillverkad mellan 1940 och 1948, med ett ekerhjul. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Förminskad.",
-            "en": "A green Husqvarna class 12 made between 1940 and 1948, with a spoked wheel. Photo: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Reduced in size.",
-            "de": "Eine grüne Husqvarna Klasse 12, gebaut zwischen 1940 und 1948, mit einem Speichenrad. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Verkleinert."
-          },
-          "kilder": [
-            "tekniska-husqvarna-klasse-12-gronn"
-          ]
-        }
-      },
-      {
-        "tekst": {
-          "no": "Den syr bare rettsøm og har rund spole.",
-          "da": "Den syr kun ligesøm og har rund spole.",
-          "sv": "Den syr bara raksöm och har rund spole.",
-          "en": "It sews only straight stitch and has a round bobbin.",
-          "de": "Sie näht nur Geradstich und hat eine runde Spule."
-        },
-        "kilder": [
-          "nmv-husqvarna"
-        ],
-        "punkt": true
-      },
-      {
-        "tekst": {
-          "no": "Hvilken nål den skal ha, er ikke bekreftet. Se i bruksanvisningen før du kjøper nåler. Har symaskinen gammel motor og ledning, bør en fagperson se på dem før den kobles til strøm.",
-          "da": "Hvilken nål den skal have, er ikke bekræftet. Se i brugsanvisningen, før du køber nåle. Har symaskinen gammel motor og ledning, bør en fagperson se på dem, før den sluttes til strøm.",
-          "sv": "Vilken nål den ska ha är inte bekräftat. Titta i bruksanvisningen innan du köper nålar. Har symaskinen gammal motor och sladd bör en fackkunnig person titta på dem innan den ansluts till el.",
-          "en": "Which needle it takes is not confirmed. Check the manual before buying needles. If the sewing machine has an old motor and cord, a qualified person should look at them before it is plugged in.",
-          "de": "Welche Nadel sie braucht, ist nicht bestätigt. Sieh in der Anleitung nach, bevor du Nadeln kaufst. Hat die Nähmaschine einen alten Motor und ein altes Kabel, sollte eine Fachkraft sie prüfen, bevor sie an den Strom kommt."
-        },
-        "kilder": []
-      },
-      {
-        "mellomtittel": {
-          "no": "Kort oppsummert",
-          "da": "Kort opsummeret",
-          "sv": "Kort sammanfattat",
-          "en": "In short",
-          "de": "Kurz zusammengefasst"
-        },
-        "tekst": {
-          "no": "Hva var den første elektriske symaskinen fra Husqvarna? Husqvarna 12 CB-N fra 1934 regnes ofte som den første. Men en annonse viser at firmaet solgte elektriske modeller allerede i 1928. Hva de het, er ikke funnet.",
-          "da": "Hvad var den første elektriske symaskine fra Husqvarna? Husqvarna 12 CB-N fra 1934 regnes ofte som den første. Men en annonce viser, at firmaet solgte elektriske modeller allerede i 1928. Hvad de hed, er ikke fundet.",
-          "sv": "Vilken var den första elektriska symaskinen från Husqvarna? Husqvarna 12 CB-N från 1934 räknas ofta som den första. Men en annons visar att firman sålde elektriska modeller redan 1928. Vad de hette har inte gått att hitta.",
-          "en": "What was the first electric sewing machine from Husqvarna? The Husqvarna 12 CB-N from 1934 is often regarded as the first. But an advertisement shows that the company was selling electric models as early as 1928. Their names have not been found.",
-          "de": "Welche war die erste elektrische Nähmaschine von Husqvarna? Die Husqvarna 12 CB-N von 1934 gilt oft als die erste. Eine Anzeige zeigt aber, dass die Firma schon 1928 elektrische Modelle verkaufte. Wie sie hießen, wurde nicht gefunden."
-        },
-        "kilder": [
-          "fiddlebase-husqvarna",
-          "heltborg-husqvarna",
-          "runeberg-husqvarna-annonse-1928"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Husqvarna 12 CB-N tok over etter Husqvarna CB fra 1903. Den kunne kjøpes med eller uten motor, og passet derfor både i hjem som hadde fått strøm, og i hjem som fortsatt ventet. Den sydde bare rettsøm, og det skal være laget over en million av den. Produksjonen tok slutt i 1955 eller 1958. Før det hadde Husqvarna fått symaskiner som sydde zigzag og mønstre, blant dem [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]] fra 1955.",
-          "da": "Husqvarna 12 CB-N afløste Husqvarna CB fra 1903. Den kunne købes med eller uden motor og passede derfor både i hjem, som havde fået strøm, og i hjem, som stadig ventede. Den syede kun ligesøm, og der skal være lavet over en million af den. Produktionen sluttede i 1955 eller 1958. Inden da havde Husqvarna fået symaskiner, som syede zigzag og mønstre, blandt dem [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]] fra 1955.",
-          "sv": "Husqvarna 12 CB-N tog över efter Husqvarna CB från 1903. Den kunde köpas med eller utan motor och passade därför både i hem som hade fått el och i hem som fortfarande väntade. Den sydde bara raksöm, och över en miljon ska ha tillverkats. Tillverkningen upphörde 1955 eller 1958. Innan dess hade Husqvarna fått symaskiner som sydde sicksack och mönster, bland dem [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]] från 1955.",
-          "en": "The Husqvarna 12 CB-N replaced the Husqvarna CB from 1903. It could be bought with or without a motor, and so suited both homes that had electricity and homes still waiting for it. It sewed only straight stitch, and more than a million are said to have been made. Production ended in 1955 or 1958. By then Husqvarna had sewing machines that sewed zigzag and patterns, among them the [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]] from 1955.",
-          "de": "Die Husqvarna 12 CB-N löste die Husqvarna CB von 1903 ab. Sie war mit oder ohne Motor zu kaufen und passte deshalb sowohl in Haushalte mit Strom als auch in solche, die noch darauf warteten. Sie nähte nur Geradstich, und über eine Million sollen gebaut worden sein. Die Produktion endete 1955 oder 1958. Bis dahin hatte Husqvarna Nähmaschinen, die Zickzack und Muster nähten, darunter die [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]] von 1955."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "syretro-husqvarna-cb",
-          "appelklyftig-cbn",
-          "nmv-husqvarna",
-          "fiddlebase-husqvarna"
-        ]
-      }
-    ],
-    "veier": [
-      {
-        "slag": "etter",
-        "til": "maskin-husqvarna-14",
-        "tekst": {
-          "no": "Hvem bygde den grønne Husqvarna-symaskinen fra 1947?",
-          "da": "Hvem byggede den grønne Husqvarna-symaskine fra 1947?",
-          "sv": "Vem byggde den gröna Husqvarna-symaskinen från 1947?",
-          "en": "Who built the green Husqvarna sewing machine from 1947?",
-          "de": "Wer baute die grüne Husqvarna-Nähmaschine von 1947?"
-        }
-      }
-    ]
+ "id": "husqvarna-12-cbn",
+ "merke": "Husqvarna",
+ "modell": "12 CB-N",
+ "klasse": "12",
+ "undermerker": [
+  "CB-N",
+  "CB-n",
+  "klasse 12"
+ ],
+ "aar_fra": 1934,
+ "aar_til": 1955,
+ "datering_type": "produksjonsaar",
+ "dato_presisjon": "intervall",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Huskvarna",
+   "region": "",
+   "land": "Sverige",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom"
+ ],
+ "drivverk": [
+  "treadle",
+  "ekstern_motor"
+ ],
+ "betjening": [],
+ "arm": "ukjent",
+ "spoleplassering": "ukjent",
+ "gripertype": "sentralspole",
+ "spolesystem": "",
+ "naalesystem": "",
+ "naal_flat_side": "ukjent",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "1934–1955",
+    "da": "1934–1955",
+    "sv": "1934–1955",
+    "en": "1934–1955",
+    "de": "1934–1955"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna",
+    "gamlesymaskiner-cbn",
+    "appelklyftig-cbn",
+    "nmv-husqvarna"
+   ]
+  },
+  "sted": {
+   "tekst": {
+    "no": "Huskvarna, Sverige",
+    "da": "Huskvarna, Sverige",
+    "sv": "Huskvarna, Sverige",
+    "en": "Huskvarna, Sweden",
+    "de": "Huskvarna, Schweden"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "ismacs-husqvarna",
+    "snl-husqvarna"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm",
+    "da": "Ligesøm",
+    "sv": "Raksöm",
+    "en": "Straight stitch",
+    "de": "Geradstich"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-husqvarna"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Tråkke eller motor",
+    "da": "Trædeværk eller motor",
+    "sv": "Trampa eller motor",
+    "en": "Treadle or motor",
+    "de": "Tretantrieb oder Motor"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna",
+    "appelklyftig-cbn"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Formen på armen er ikke bekreftet",
+    "da": "Armens form er ikke bekræftet",
+    "sv": "Armens form är inte bekräftad",
+    "en": "Arm type not confirmed",
+    "de": "Die Form des Arms ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "griper": {
+   "tekst": {
+    "no": "Sentralspolegriper",
+    "da": "Centralspolegriber",
+    "sv": "Centralspolgripare",
+    "en": "Central bobbin hook",
+    "de": "Zentralspulengreifer"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-husqvarna"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Rund sentralspole. Spoletypen er ikke bekreftet.",
+    "da": "Rund centralspole. Spoletypen er ikke bekræftet.",
+    "sv": "Rund centralspole. Spoltypen är inte bekräftad.",
+    "en": "Round central bobbin. The bobbin type is not confirmed.",
+    "de": "Runde Zentralspule. Der Spulentyp ist nicht bestätigt."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "nmv-husqvarna"
+   ]
+  },
+  "naal": {
+   "tekst": {
+    "no": "Nålesystemet er ikke bekreftet",
+    "da": "Nålesystemet er ikke bekræftet",
+    "sv": "Nålsystemet är inte bekräftat",
+    "en": "The needle system is not confirmed",
+    "de": "Das Nadelsystem ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Hvilken vei nålen skal vende, er ikke bekreftet",
+    "da": "Hvilken vej nålen skal vende, er ikke bekræftet",
+    "sv": "Åt vilket håll nålen ska vetta är inte bekräftat",
+    "en": "Which way the needle faces is not confirmed",
+    "de": "In welche Richtung die Nadel zeigen muss, ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Ingen strøm på tråkkeutgaven. Motoren kan være av et annet merke. Se på motorens merkeplate.",
+    "da": "Ingen strøm på trædeudgaven. Motoren kan være af et andet mærke. Se på motorens mærkeplade.",
+    "sv": "Ingen ström på trampmodellen. Motorn kan vara av ett annat märke. Titta på motorns märkplåt.",
+    "en": "No electricity on the treadle version. The motor may be of another make. Check the motor plate.",
+    "de": "Kein Strom bei der Tretausführung. Der Motor kann von einer anderen Marke sein. Sieh auf sein Typenschild."
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "appelklyftig-cbn"
+   ]
+  }
+ },
+ "kjennetegn": {
+  "no": "Svart eller grønn rettsømsmaskin, en av de mest utbredte fra Husqvarna.",
+  "da": "Sort eller grøn ligesømsmaskine, en af de mest udbredte fra Husqvarna.",
+  "sv": "Svart eller grön raksömsmaskin, en av de vanligaste från Husqvarna.",
+  "en": "Black or green straight-stitch machine, one of the most common from Husqvarna.",
+  "de": "Schwarze oder grüne Geradstichmaschine, eine der verbreitetsten von Husqvarna."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "Husqvarna klasse 12 CB-N ble laget fra 1934 til 1955, i over en million eksemplarer. Den regnes ofte som den første fra Husqvarna med elektrisk motor.",
+     "da": "Husqvarna klasse 12 CB-N blev lavet fra 1934 til 1955 i over en million eksemplarer. Den regnes ofte som den første fra Husqvarna med elektrisk motor.",
+     "sv": "Husqvarna klass 12 CB-N tillverkades från 1934 till 1955, i över en miljon exemplar. Den räknas ofta som den första från Husqvarna med elektrisk motor.",
+     "en": "Husqvarna class 12 CB-N was made from 1934 to 1955, in more than a million copies. It is often regarded as Husqvarna's first with an electric motor.",
+     "de": "Die Husqvarna Klasse 12 CB-N wurde von 1934 bis 1955 gebaut, in über einer Million Exemplaren. Sie gilt oft als die erste von Husqvarna mit Elektromotor."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "Den finnes i svart, i mørkegrønn hammerlakk og i blank grønn. Fargen kan hjelpe deg å anslå alderen.",
+     "da": "Den findes i sort, i mørkegrøn hammerlak og i blank grøn. Farven kan hjælpe dig med at anslå alderen.",
+     "sv": "Den finns i svart, i mörkgrön hammarlack och i blankt grönt. Färgen kan hjälpa dig att uppskatta åldern.",
+     "en": "It comes in black, dark green hammertone and gloss green. The colour can help you estimate its age.",
+     "de": "Es gibt sie in Schwarz, in dunkelgrünem Hammerschlaglack und in glänzendem Grün. Die Farbe kann beim Schätzen des Alters helfen."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   }
+  ]
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Symaskinen mellom tråkke og strøm",
+   "da": "Symaskinen mellem fodpedal og strøm",
+   "sv": "Symaskinen mellan tramp och el",
+   "en": "The sewing machine between treadle and electricity",
+   "de": "Die Nähmaschine zwischen Tretantrieb und Strom"
+  },
+  "sporsmal": {
+   "no": "Hva var den første elektriske symaskinen fra Husqvarna?",
+   "da": "Hvad var den første elektriske symaskine fra Husqvarna?",
+   "sv": "Vilken var den första elektriska symaskinen från Husqvarna?",
+   "en": "What was the first electric sewing machine from Husqvarna?",
+   "de": "Welche war die erste elektrische Nähmaschine von Husqvarna?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "Det vanlige svaret er Husqvarna 12 CB-N, som kom i 1934. Men den kunne også kjøpes uten motor. Den som ville, kunne fortsatt sy med føttene.",
+     "da": "Det almindelige svar er Husqvarna 12 CB-N, som kom i 1934. Men den kunne også købes uden motor. Den, der ville, kunne stadig sy med fødderne.",
+     "sv": "Det vanliga svaret är Husqvarna 12 CB-N, som kom 1934. Men den kunde också köpas utan motor. Den som ville kunde fortfarande sy med fötterna.",
+     "en": "The usual answer is the Husqvarna 12 CB-N, which came in 1934. But it could also be bought without a motor. Anyone who wanted to could still sew by foot.",
+     "de": "Die übliche Antwort ist die Husqvarna 12 CB-N, die 1934 herauskam. Man konnte sie aber auch ohne Motor kaufen. Wer wollte, konnte weiterhin mit den Füßen nähen."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "appelklyftig-cbn"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Tekniska museet i Stockholm i Sverige har to symaskiner som viser hvor forskjellig den kunne stå i et hjem. Den ene er svart, fra 1939–1941, og står i [[stuemobel|et skap av lyst tre]]. Skapet er laget for både tråkke og strøm. Museet viser til en bruksanvisning for Husqvarna CB-N, så den er trolig av denne modellen. Den andre er grønn, fra 1940–1948, og er merket klasse 12. Den har motoren på utsiden og ligger i en hvit koffert av papp. Den ble brukt i Luleå, langt nord i Sverige.",
+     "da": "Tekniska museet i Stockholm i Sverige har to symaskiner, som viser, hvor forskelligt den kunne stå i et hjem. Den ene er sort, fra 1939–1941, og står i [[stuemobel|et skab af lyst træ]]. Skabet er lavet til både fodpedal og strøm. Museet henviser til en brugsanvisning til Husqvarna CB-N, så den er sandsynligvis af denne model. Den anden er grøn, fra 1940–1948, og er mærket klasse 12. Den har motoren på ydersiden og ligger i en hvid papkuffert. Den blev brugt i Luleå, langt mod nord i Sverige.",
+     "sv": "Tekniska museet i Stockholm i Sverige har två symaskiner som visar hur olika den kunde stå i ett hem. Den ena är svart, från 1939–1941, och står i [[stuemobel|ett skåp av ljust trä]]. Skåpet är gjort för både tramp- och eldrift. Museet hänvisar till en bruksanvisning för Husqvarna CB-N, så den är troligen av den här modellen. Den andra är grön, från 1940–1948, och är märkt klass 12. Den har motorn på utsidan och ligger i en vit pappväska. Den användes i Luleå, långt norrut i Sverige.",
+     "en": "Tekniska museet in Stockholm, Sweden, has two sewing machines that show how differently it could stand in a home. One is black, from 1939–1941, in [[stuemobel|a cabinet of light wood]]. The cabinet is made for both treadle and electric use. The museum refers to a manual for the Husqvarna CB-N, so it is probably this model. The other is green, from 1940–1948, and is labelled class 12. Its motor is on the outside, and it is kept in a white cardboard case. It was used in Luleå, in the far north of Sweden.",
+     "de": "Das Tekniska museet in Stockholm in Schweden hat zwei Nähmaschinen, die zeigen, wie unterschiedlich sie in einem Zuhause stehen konnte. Die eine ist schwarz, von 1939–1941, und steht in [[stuemobel|einem Schrank aus hellem Holz]]. Der Schrank ist für Tret- und Elektroantrieb gebaut. Das Museum verweist auf eine Anleitung für die Husqvarna CB-N, also ist es wahrscheinlich dieses Modell. Die andere ist grün, von 1940–1948, und als Husqvarna Klasse 12 bezeichnet. Ihr Motor sitzt außen, und sie liegt in einem weißen Pappkoffer. Sie wurde in Luleå benutzt, weit im Norden Schwedens."
+    },
+    "kilder": [
+     "tekniska-husqvarna-cbn-skap",
+     "tekniska-husqvarna-klasse-12-gronn"
+    ],
+    "bilde": {
+     "fil": "modell-12cbn-svart.jpg",
+     "aapen": true,
+     "alt": {
+      "no": "Svart symaskin med gullskrift og lampe, felt ned i et lyst trebord.",
+      "da": "Sort symaskine med guldskrift og lampe, sænket ned i et lyst træbord.",
+      "sv": "Svart symaskin med guldskrift och lampa, nedfälld i ett ljust träbord.",
+      "en": "Black sewing machine with gold lettering and a lamp, set into a light wooden table.",
+      "de": "Schwarze Nähmaschine mit Goldschrift und Lampe, in einen hellen Holztisch eingelassen."
+     },
+     "tekst": {
+      "no": "Husqvarna 12 CB-N i svart, fra 1939–1941. Bokstavene CB-N står nederst på armen. Foto: Per Ivar Lindekrantz / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Forminsket.",
+      "da": "Husqvarna 12 CB-N i sort, fra 1939–1941. Bogstaverne CB-N står nederst på armen. Foto: Per Ivar Lindekrantz / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Formindsket.",
+      "sv": "Husqvarna 12 CB-N i svart, från 1939–1941. Bokstäverna CB-N står längst ner på armen. Foto: Per Ivar Lindekrantz / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Förminskad.",
+      "en": "A black Husqvarna 12 CB-N from 1939–1941. The letters CB-N appear at the bottom of the arm. Photo: Per Ivar Lindekrantz / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Reduced in size.",
+      "de": "Eine schwarze Husqvarna 12 CB-N von 1939–1941. Die Buchstaben CB-N stehen unten am Arm. Foto: Per Ivar Lindekrantz / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Verkleinert."
+     },
+     "kilder": [
+      "tekniska-husqvarna-cbn-skap"
+     ]
+    }
+   },
+   {
+    "tekst": {
+     "no": "Hvorfor laget fabrikken begge deler? Kanskje fordi strømmen ikke hadde nådd alle. I 1938 hadde omtrent 65 prosent av hjemmene på landsbygda i Sverige fått strøm. Omtrent ett av tre hjem der måtte altså klare seg uten. For dem var en symaskin med tråkke ikke gammeldags. Det var den de kunne bruke. Og kom strømmen senere, kunne en motor settes på. Slik gikk det trolig med en Husqvarna 12 CB-N som en svensk blogger kjøpte for én krone. Hjulet med eiker tyder på at den først ble tråkket, og motoren er av et annet merke, Sytrix.",
+     "da": "Hvorfor lavede fabrikken begge dele? Måske fordi strømmen ikke var nået ud til alle. I 1938 havde omkring 65 procent af hjemmene på landet i Sverige fået strøm. Omkring hvert tredje hjem der måtte altså klare sig uden. For dem var en symaskine med fodpedal ikke gammeldags. Det var den, de kunne bruge. Og kom strømmen senere, kunne der sættes en motor på. Sådan gik det sandsynligvis med en Husqvarna 12 CB-N, som en svensk blogger købte for én krone. Hjulet med eger tyder på, at den først blev trådt, og motoren er af et andet mærke, Sytrix.",
+     "sv": "Varför tillverkade fabriken båda delarna? Kanske för att elen inte hade nått alla. År 1938 hade omkring 65 procent av hemmen på den svenska landsbygden fått el. Ungefär vart tredje hem där fick alltså klara sig utan. För dem var en trampsymaskin inte gammalmodig. Det var den de kunde använda. Och kom elen senare kunde en motor sättas på. Så gick det troligen med en Husqvarna 12 CB-N som en svensk bloggare köpte för en krona. Hjulet med ekrar tyder på att den först trampades, och motorn är av ett annat märke, Sytrix.",
+     "en": "Why did the factory make both? Perhaps because electricity had not reached everyone. In 1938, around 65 per cent of rural homes in Sweden had electricity. About one rural home in three therefore had to manage without. For them, a treadle sewing machine was not old-fashioned. It was the one they could use. And if electricity came later, a motor could be added. That is probably what happened to a Husqvarna 12 CB-N that a Swedish blogger bought for one krona. Its spoked wheel suggests that it was first worked by treadle, and the motor is of another make, Sytrix.",
+     "de": "Warum baute die Fabrik beides? Vielleicht, weil der Strom noch nicht alle erreicht hatte. 1938 hatten rund 65 Prozent der Haushalte auf dem Land in Schweden Strom. Etwa jeder dritte Haushalt dort musste also ohne auskommen. Für sie war eine Nähmaschine mit Tretantrieb nicht altmodisch. Es war die, die sie benutzen konnten. Und kam der Strom später, ließ sich ein Motor anbauen. So war es wahrscheinlich bei einer Husqvarna 12 CB-N, die für ein schwedisches Blog dokumentiert und für eine Krone gekauft wurde. Das Speichenrad deutet darauf hin, dass sie zuerst getreten wurde, und der Motor ist von einer anderen Marke, Sytrix."
+    },
+    "kilder": [
+     "vattenfall-landsbygda-strom",
+     "appelklyftig-cbn"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Under lakken var mye kjent fra før. Husqvarna 12 CB-N tok over etter Husqvarna CB, som hadde vært i produksjon siden 1903. CB står for «Central Bobbin», en rund spole til undertråden. Den gamle [[maskin-husqvarna-freja|Husqvarna Freja]] hadde i stedet en lang spole i en skyttel. Husqvarna 12 CB-N beholdt den runde spolen, og den syr bare rettsøm. Formen ble derimot strammere. I 1930-årene skulle ting være enkle og praktiske, og den rike pynten fra eldre symaskiner forsvant.",
+     "da": "Under lakken var meget kendt i forvejen. Husqvarna 12 CB-N afløste Husqvarna CB, som havde været i produktion siden 1903. CB står for »Central Bobbin«, en rund spole til undertråden. Den gamle [[maskin-husqvarna-freja|Husqvarna Freja]] havde i stedet en lang spole i en skytte. Husqvarna 12 CB-N beholdt den runde spole, og den syr kun ligesøm. Formen blev derimod strammere. I 1930’erne skulle ting være enkle og praktiske, og den rige udsmykning fra ældre symaskiner forsvandt.",
+     "sv": "Under lacken var mycket bekant sedan tidigare. Husqvarna 12 CB-N tog över efter Husqvarna CB, som hade tillverkats sedan 1903. CB står för ”Central Bobbin”, en rund spole för undertråden. Den gamla [[maskin-husqvarna-freja|Husqvarna Freja]] hade i stället en lång spole i en skyttel. Husqvarna 12 CB-N behöll den runda spolen, och den syr bara raksöm. Formen blev däremot stramare. På 1930-talet skulle saker vara enkla och praktiska, och den rika dekoren från äldre symaskiner försvann.",
+     "en": "Under the paint, much was familiar. The Husqvarna 12 CB-N replaced the Husqvarna CB, which had been in production since 1903. CB stands for “Central Bobbin”, a round bobbin for the lower thread. The old [[maskin-husqvarna-freja|Husqvarna Freja]] instead had a long bobbin in a shuttle. The Husqvarna 12 CB-N kept the round bobbin, and it sews only straight stitch. Its shape, however, became plainer. In the 1930s things were meant to be simple and practical, and the rich decoration of older sewing machines disappeared.",
+     "de": "Unter dem Lack war vieles schon bekannt. Die Husqvarna 12 CB-N löste die Husqvarna CB ab, die seit 1903 hergestellt worden war. CB steht für „Central Bobbin“, eine runde Spule für den Unterfaden. Die alte [[maskin-husqvarna-freja|Husqvarna Freja]] hatte stattdessen eine lange Spule in einem Schiffchen. Die Husqvarna 12 CB-N behielt die runde Spule und näht nur Geradstich. Die Form wurde dagegen strenger. In den 1930er Jahren sollten Dinge einfach und praktisch sein, und die reiche Verzierung älterer Nähmaschinen verschwand."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "syretro-husqvarna-cb",
+     "nmv-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Men var den virkelig den første med motor? Her motsier opplysningene hverandre. Allerede i 1928, seks år før Husqvarna 12 CB-N, reklamerte Husqvarna for «de nye, moderne elektriske modellene». Annonsen sier ikke hvilke modeller det var. Kanskje var det eldre symaskiner som hadde fått motor. Da kan Husqvarna 12 CB-N ha vært den første som ble laget med tanke på motor fra starten. Det er en gjetning. Hva modellene fra 1928 het, er ikke funnet.",
+     "da": "Men var den virkelig den første med motor? Her modsiger oplysningerne hinanden. Allerede i 1928, seks år før Husqvarna 12 CB-N, reklamerede Husqvarna for »de nye, moderne elektriske modeller«. Annoncen siger ikke, hvilke modeller det var. Måske var det ældre symaskiner, som havde fået motor. I så fald kan Husqvarna 12 CB-N have været den første, der blev lavet med tanke på motor fra begyndelsen. Det er et gæt. Hvad modellerne fra 1928 hed, er ikke fundet.",
+     "sv": "Men var den verkligen den första med motor? Här säger uppgifterna emot varandra. Redan 1928, sex år före Husqvarna 12 CB-N, gjorde Husqvarna reklam för ”de nya moderna elektriska modellerna”. Annonsen säger inte vilka modeller det var. Kanske var det äldre symaskiner som hade fått motor. I så fall kan Husqvarna 12 CB-N ha varit den första som gjordes med tanke på motor från början. Det är en gissning. Vad modellerna från 1928 hette har inte gått att hitta.",
+     "en": "But was it really the first with a motor? Here the information conflicts. As early as 1928, six years before the Husqvarna 12 CB-N, Husqvarna advertised “the new modern electric models”. The advertisement does not say which models they were. Perhaps they were older sewing machines that had been given a motor. In that case, the Husqvarna 12 CB-N may have been the first to be made with a motor in mind from the start. That is a guess. The names of the 1928 models have not been found.",
+     "de": "Aber war sie wirklich die erste mit Motor? Hier widersprechen sich die Angaben. Schon 1928, sechs Jahre vor der Husqvarna 12 CB-N, warb Husqvarna für „die neuen modernen elektrischen Modelle“. Die Anzeige sagt nicht, welche Modelle das waren. Vielleicht waren es ältere Nähmaschinen, die einen Motor bekommen hatten. Dann könnte die Husqvarna 12 CB-N die erste gewesen sein, die von Anfang an mit Blick auf einen Motor gebaut wurde. Das ist eine Vermutung. Wie die Modelle von 1928 hießen, wurde nicht gefunden."
+    },
+    "kilder": [
+     "runeberg-husqvarna-annonse-1928"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Det ble laget over en million av den, skriver en dansk samler. Er tallet riktig, må det i snitt ha blitt laget omtrent 45 000 i året. Rundt 1918 laget fabrikken omtrent 40 000 symaskiner i året, alle modeller regnet med. De som arbeidet i fabrikken, var nesten bare menn, ifølge en svensk forsker.",
+     "da": "Der blev lavet over en million af den, skriver en dansk samler. Er tallet rigtigt, må der i gennemsnit være lavet omkring 45.000 om året. Omkring 1918 lavede fabrikken cirka 40.000 symaskiner om året, alle modeller medregnet. De, der arbejdede på fabrikken, var næsten kun mænd, ifølge en svensk forsker.",
+     "sv": "Över en miljon tillverkades, skriver en dansk samlare. Stämmer siffran måste det i snitt ha tillverkats omkring 45 000 om året. Omkring 1918 tillverkade fabriken ungefär 40 000 symaskiner om året, alla modeller inräknade. De som arbetade i fabriken var nästan bara män, enligt en svensk forskare.",
+     "en": "More than a million were made, writes a Danish collector. If that figure is right, an average of about 45,000 must have been made each year. Around 1918 the factory made about 40,000 sewing machines a year, counting all models. Those who worked in the factory were almost all men, according to a Swedish researcher.",
+     "de": "Über eine Million wurden gebaut, heißt es auf einer dänischen Sammlerseite. Stimmt die Zahl, müssen im Schnitt rund 45.000 im Jahr gebaut worden sein. Um 1918 baute die Fabrik etwa 40.000 Nähmaschinen im Jahr, alle Modelle zusammengerechnet. In der Fabrik arbeiteten laut schwedischer Forschung fast nur Männer."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "walden-motet-pa-marknaden",
+     "runeberg-nordisk-familjebok-1918"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Samtidig kom det symaskiner som kunne mer. I 1947 kom [[maskin-husqvarna-14|Husqvarna Zig-Zag]], den første fra Husqvarna med friarm og zigzagsøm, og i 1955 kom [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som også kunne sy mønstre. Likevel kunne kundene i 1954 og 1955 fortsatt velge mellom tråkke og strøm, og mellom rettsøm og zigzagsøm. Den enkle symaskinen hadde ennå en plass.",
+     "da": "Samtidig kom der symaskiner, som kunne mere. I 1947 kom [[maskin-husqvarna-14|Husqvarna Zig-Zag]], den første fra Husqvarna med friarm og zigzagsøm, og i 1955 kom [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som også kunne sy mønstre. Alligevel kunne kunderne i 1954 og 1955 stadig vælge mellem fodpedal og strøm og mellem ligesøm og zigzagsøm. Den enkle symaskine havde stadig en plads.",
+     "sv": "Samtidigt kom det symaskiner som kunde mer. År 1947 kom [[maskin-husqvarna-14|Husqvarna Zig-Zag]], den första från Husqvarna med friarm och sicksacksöm, och 1955 kom [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], som också kunde sy mönster. Ändå kunde kunderna 1954 och 1955 fortfarande välja mellan tramp- och eldrift, och mellan raksöm och sicksacksöm. Den enkla symaskinen hade ännu en plats.",
+     "en": "Meanwhile, sewing machines that could do more arrived. In 1947 came the [[maskin-husqvarna-14|Husqvarna Zig-Zag]], the first from Husqvarna with a free arm and zigzag stitch, and in 1955 the [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], which could also sew patterns. Even so, customers in 1954 and 1955 could still choose between treadle and electricity, and between straight stitch and zigzag. The simple sewing machine still had a place.",
+     "de": "Gleichzeitig kamen Nähmaschinen, die mehr konnten. 1947 kam die [[maskin-husqvarna-14|Husqvarna Zig-Zag]], die erste von Husqvarna mit Freiarm und Zickzackstich, und 1955 die [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]], die auch Muster nähen konnte. Trotzdem konnte die Kundschaft 1954 und 1955 noch zwischen Tretantrieb und Strom wählen und zwischen Geradstich und Zickzackstich. Die einfache Nähmaschine hatte noch ihren Platz."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "walden-motet-pa-marknaden",
+     "ismacs-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Når det tok slutt, er ikke sikkert. Noen oppgir 1955. En annen opplysning er at den ble laget til 1958, og at rettighetene da ble solgt til Egypt. I Egypt ble det laget en grønn symaskin som het Nefertiti, trolig fra omkring 1958 til 1971. Den hadde en Husqvarna som forbilde, ifølge en artikkel fra museet M+ i Hongkong, men hvilken modell er ikke oppgitt. Den kunne drives med hånd, fot eller motor. Om Nefertiti og Husqvarna 12 CB-N henger sammen, er ikke avklart.",
+     "da": "Hvornår det sluttede, er ikke sikkert. Nogle angiver 1955. En anden oplysning er, at den blev lavet til 1958, og at rettighederne da blev solgt til Egypten. I Egypten blev der lavet en grøn symaskine, som hed Nefertiti, sandsynligvis fra omkring 1958 til 1971. Den havde en Husqvarna som forbillede ifølge en artikel fra museet M+ i Hongkong, men hvilken model er ikke oplyst. Den kunne drives med hånd, fod eller motor. Om Nefertiti og Husqvarna 12 CB-N hænger sammen, er ikke afklaret.",
+     "sv": "När det tog slut är inte säkert. Några anger 1955. En annan uppgift är att den tillverkades till 1958, och att rättigheterna då såldes till Egypten. I Egypten tillverkades en grön symaskin som hette Nefertiti, troligen från omkring 1958 till 1971. Den hade en Husqvarna som förebild, enligt en artikel från museet M+ i Hongkong, men vilken modell anges inte. Den kunde drivas med hand, fot eller motor. Om Nefertiti och Husqvarna 12 CB-N hänger ihop är inte klarlagt.",
+     "en": "When it ended is not certain. Some give 1955. Another account is that it was made until 1958, when the rights were sold to Egypt. In Egypt, a green sewing machine called Nefertiti was made, probably from around 1958 to 1971. It was modelled on a Husqvarna, according to an article from the museum M+ in Hong Kong, but which model is not stated. It could be driven by hand, foot or motor. Whether the Nefertiti and the Husqvarna 12 CB-N are connected has not been settled.",
+     "de": "Wann es endete, ist nicht sicher. Manche nennen 1955. Nach einer anderen Angabe wurde sie bis 1958 gebaut, dann seien die Rechte nach Ägypten verkauft worden. In Ägypten wurde eine grüne Nähmaschine namens Nefertiti gebaut, wahrscheinlich von etwa 1958 bis 1971. Laut einem Artikel des Museums M+ in Hongkong hatte sie eine Husqvarna zum Vorbild, welches Modell, wird aber nicht genannt. Sie ließ sich von Hand, mit dem Fuß oder mit Motor antreiben. Ob Nefertiti und Husqvarna 12 CB-N zusammenhängen, ist nicht geklärt."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "gamlesymaskiner-cbn",
+     "mplus-nefertiti"
+    ]
+   },
+   {
+    "mellomtittel": {
+     "no": "Slik kjenner du den igjen",
+     "da": "Sådan kender du den",
+     "sv": "Så känner du igen den",
+     "en": "How to recognise it",
+     "de": "So erkennst du sie"
+    },
+    "tekst": {
+     "no": "Den kan være svart, mørkegrønn med hamret lakk eller blank grønn.",
+     "da": "Den kan være sort, mørkegrøn med hamret lak eller blank grøn.",
+     "sv": "Den kan vara svart, mörkgrön med hammarlack eller blankt grön.",
+     "en": "It can be black, dark green with a hammered finish, or glossy green.",
+     "de": "Sie kann schwarz, dunkelgrün mit Hammerschlaglack oder glänzend grün sein."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ],
+    "punkt": true
+   },
+   {
+    "tekst": {
+     "no": "Motoren sitter utenpå. Den kan også mangle, eller være av et annet merke.",
+     "da": "Motoren sidder udenpå. Den kan også mangle eller være af et andet mærke.",
+     "sv": "Motorn sitter utanpå. Den kan också saknas eller vara av ett annat märke.",
+     "en": "The motor sits on the outside. It may also be missing, or be of another make.",
+     "de": "Der Motor sitzt außen. Er kann auch fehlen oder von einer anderen Marke sein."
+    },
+    "kilder": [
+     "tekniska-husqvarna-klasse-12-gronn",
+     "appelklyftig-cbn"
+    ],
+    "punkt": true
+   },
+   {
+    "tekst": {
+     "no": "Et hjul med eiker kan tyde på at symaskinen først ble tråkket.",
+     "da": "Et hjul med eger kan tyde på, at symaskinen først blev trådt.",
+     "sv": "Ett hjul med ekrar kan tyda på att symaskinen först trampades.",
+     "en": "A spoked wheel may suggest that the sewing machine was first worked by treadle.",
+     "de": "Ein Speichenrad kann darauf hindeuten, dass die Nähmaschine zuerst getreten wurde."
+    },
+    "kilder": [
+     "appelklyftig-cbn"
+    ],
+    "punkt": true,
+    "bilde": {
+     "fil": "modell-12-gronn.jpg",
+     "aapen": true,
+     "alt": {
+      "no": "Grønn symaskin med blankt hjul med eiker, på en sokkel av tre.",
+      "da": "Grøn symaskine med blankt hjul med eger, på en sokkel af træ.",
+      "sv": "Grön symaskin med blankt ekerhjul, på en sockel av trä.",
+      "en": "Green sewing machine with a shiny spoked wheel, on a wooden base.",
+      "de": "Grüne Nähmaschine mit blankem Speichenrad auf einem Holzsockel."
+     },
+     "tekst": {
+      "no": "Husqvarna klasse 12 i grønt, laget mellom 1940 og 1948, med et hjul med eiker. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Forminsket.",
+      "da": "Husqvarna klasse 12 i grønt, lavet mellem 1940 og 1948, med et hjul med eger. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Formindsket.",
+      "sv": "Husqvarna klass 12 i grönt, tillverkad mellan 1940 och 1948, med ett ekerhjul. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Förminskad.",
+      "en": "A green Husqvarna class 12 made between 1940 and 1948, with a spoked wheel. Photo: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Reduced in size.",
+      "de": "Eine grüne Husqvarna Klasse 12, gebaut zwischen 1940 und 1948, mit einem Speichenrad. Foto: Peter Häll / Tekniska museet. [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. Verkleinert."
+     },
+     "kilder": [
+      "tekniska-husqvarna-klasse-12-gronn"
+     ]
+    }
+   },
+   {
+    "tekst": {
+     "no": "Den syr bare rettsøm og har rund spole.",
+     "da": "Den syr kun ligesøm og har rund spole.",
+     "sv": "Den syr bara raksöm och har rund spole.",
+     "en": "It sews only straight stitch and has a round bobbin.",
+     "de": "Sie näht nur Geradstich und hat eine runde Spule."
+    },
+    "kilder": [
+     "nmv-husqvarna"
+    ],
+    "punkt": true
+   },
+   {
+    "tekst": {
+     "no": "Hvilken nål den skal ha, er ikke bekreftet. Se i bruksanvisningen før du kjøper nåler. Har symaskinen gammel motor og ledning, bør en fagperson se på dem før den kobles til strøm.",
+     "da": "Hvilken nål den skal have, er ikke bekræftet. Se i brugsanvisningen, før du køber nåle. Har symaskinen gammel motor og ledning, bør en fagperson se på dem, før den sluttes til strøm.",
+     "sv": "Vilken nål den ska ha är inte bekräftat. Titta i bruksanvisningen innan du köper nålar. Har symaskinen gammal motor och sladd bör en fackkunnig person titta på dem innan den ansluts till el.",
+     "en": "Which needle it takes is not confirmed. Check the manual before buying needles. If the sewing machine has an old motor and cord, a qualified person should look at them before it is plugged in.",
+     "de": "Welche Nadel sie braucht, ist nicht bestätigt. Sieh in der Anleitung nach, bevor du Nadeln kaufst. Hat die Nähmaschine einen alten Motor und ein altes Kabel, sollte eine Fachkraft sie prüfen, bevor sie an den Strom kommt."
+    },
+    "kilder": []
+   },
+   {
+    "mellomtittel": {
+     "no": "Kort oppsummert",
+     "da": "Kort opsummeret",
+     "sv": "Kort sammanfattat",
+     "en": "In short",
+     "de": "Kurz zusammengefasst"
+    },
+    "tekst": {
+     "no": "Hva var den første elektriske symaskinen fra Husqvarna? Husqvarna 12 CB-N fra 1934 regnes ofte som den første. Men en annonse viser at firmaet solgte elektriske modeller allerede i 1928. Hva de het, er ikke funnet.",
+     "da": "Hvad var den første elektriske symaskine fra Husqvarna? Husqvarna 12 CB-N fra 1934 regnes ofte som den første. Men en annonce viser, at firmaet solgte elektriske modeller allerede i 1928. Hvad de hed, er ikke fundet.",
+     "sv": "Vilken var den första elektriska symaskinen från Husqvarna? Husqvarna 12 CB-N från 1934 räknas ofta som den första. Men en annons visar att firman sålde elektriska modeller redan 1928. Vad de hette har inte gått att hitta.",
+     "en": "What was the first electric sewing machine from Husqvarna? The Husqvarna 12 CB-N from 1934 is often regarded as the first. But an advertisement shows that the company was selling electric models as early as 1928. Their names have not been found.",
+     "de": "Welche war die erste elektrische Nähmaschine von Husqvarna? Die Husqvarna 12 CB-N von 1934 gilt oft als die erste. Eine Anzeige zeigt aber, dass die Firma schon 1928 elektrische Modelle verkaufte. Wie sie hießen, wurde nicht gefunden."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "runeberg-husqvarna-annonse-1928"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Husqvarna 12 CB-N tok over etter Husqvarna CB fra 1903. Den kunne kjøpes med eller uten motor, og passet derfor både i hjem som hadde fått strøm, og i hjem som fortsatt ventet. Den sydde bare rettsøm, og det skal være laget over en million av den. Produksjonen tok slutt i 1955 eller 1958. Før det hadde Husqvarna fått symaskiner som sydde zigzag og mønstre, blant dem [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]] fra 1955.",
+     "da": "Husqvarna 12 CB-N afløste Husqvarna CB fra 1903. Den kunne købes med eller uden motor og passede derfor både i hjem, som havde fået strøm, og i hjem, som stadig ventede. Den syede kun ligesøm, og der skal være lavet over en million af den. Produktionen sluttede i 1955 eller 1958. Inden da havde Husqvarna fået symaskiner, som syede zigzag og mønstre, blandt dem [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]] fra 1955.",
+     "sv": "Husqvarna 12 CB-N tog över efter Husqvarna CB från 1903. Den kunde köpas med eller utan motor och passade därför både i hem som hade fått el och i hem som fortfarande väntade. Den sydde bara raksöm, och över en miljon ska ha tillverkats. Tillverkningen upphörde 1955 eller 1958. Innan dess hade Husqvarna fått symaskiner som sydde sicksack och mönster, bland dem [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]] från 1955.",
+     "en": "The Husqvarna 12 CB-N replaced the Husqvarna CB from 1903. It could be bought with or without a motor, and so suited both homes that had electricity and homes still waiting for it. It sewed only straight stitch, and more than a million are said to have been made. Production ended in 1955 or 1958. By then Husqvarna had sewing machines that sewed zigzag and patterns, among them the [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]] from 1955.",
+     "de": "Die Husqvarna 12 CB-N löste die Husqvarna CB von 1903 ab. Sie war mit oder ohne Motor zu kaufen und passte deshalb sowohl in Haushalte mit Strom als auch in solche, die noch darauf warteten. Sie nähte nur Geradstich, und über eine Million sollen gebaut worden sein. Die Produktion endete 1955 oder 1958. Bis dahin hatte Husqvarna Nähmaschinen, die Zickzack und Muster nähten, darunter die [[maskin-husqvarna-automatic-21|Husqvarna Automatic 21]] von 1955."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "syretro-husqvarna-cb",
+     "appelklyftig-cbn",
+     "nmv-husqvarna",
+     "gamlesymaskiner-cbn"
+    ]
+   }
+  ],
+  "veier": [
+   {
+    "slag": "etter",
+    "til": "maskin-husqvarna-14",
+    "tekst": {
+     "no": "Hvem bygde den grønne Husqvarna-symaskinen fra 1947?",
+     "da": "Hvem byggede den grønne Husqvarna-symaskine fra 1947?",
+     "sv": "Vem byggde den gröna Husqvarna-symaskinen från 1947?",
+     "en": "Who built the green Husqvarna sewing machine from 1947?",
+     "de": "Wer baute die grüne Husqvarna-Nähmaschine von 1947?"
+    }
+   }
+  ]
+ }
 }

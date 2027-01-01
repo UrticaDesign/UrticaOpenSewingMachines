@@ -3,7 +3,7 @@ id: "pfaff-1222"
 merke: "Pfaff"
 modell: "1221 og 1222"
 klasse: "1222"
-aar_fra: 1968
+aar_fra: 1972
 aar_til: null
 dato_presisjon: "aar"
 stingtype: ["rettsom", "zigzag", "kam_monster"]
@@ -36,17 +36,6 @@ sources:
     sosial_kilde: false
     rettigheter: "ukjent"
     hva_kilden_skrev: "1222 og 1221 har stoffmating også ovenfra. 1212 og 1222 har friarm, 1211 og 1221 flat plate. Vekt fra 8,35 til 10,2 kg. Bare brukt til fakta om oppbygningen."
-  - nr: 509
-    id: "singer-pfaff-historie"
-    tittel: "Pfaff, om oss"
-    url: "https://www.singer.com/pages/pfaff-about-us"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "Produsentens egen historie. Firmaet Pfaff ble grunnlagt i 1862, passerte én million symaskiner i 1910 og lanserte Pfaff 130 i 1932."
   - nr: 2460
     id: "forbrukerrapporten-1972-7"
     tittel: "Forbrukerrapporten 1972, nr. 7"
@@ -74,7 +63,7 @@ Symaskinen som mater stoffet både ovenfra og nedenfra.
 
 ## Historien
 
-Pfaff 1222 kom i 1968. Den var den første fra Pfaff som matet stoffet både ovenfra og nedenfra. (509)
+I 1972 ble Pfaff 1222 testet i et norsk forbrukerblad. Den mater stoffet både ovenfra og nedenfra. (209, 2460)
 
 
 ## Dette er spesielt
@@ -94,7 +83,7 @@ Knapphullene fikk karakteren god, lavere enn på Elna, Husqvarna og Singer. Syma
 
 ## Opplysninger
 
-- **Produsert:** Fra 1968 (509)
+- **Produsert:** I salg i 1972 (2460)
 - **Laget i:** Fabrikken er ikke bekreftet. Pfaff holdt til i Kaiserslautern. (mangler kilde)
 - **Sting:** Rettsøm, zigzagsøm og pyntesting (209, 2460)
 - **Drivverk:** Innebygd motor med elektronisk fartsstyring (209)

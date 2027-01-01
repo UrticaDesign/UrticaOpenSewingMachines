@@ -91,7 +91,7 @@ Første symaskin i Record-serien, med friarm og pyntesting.
 
 ## Dette er spesielt
 
-Den veier omtrent 13 kg. Tannhjulene er av plast. (405)
+Den veier omtrent 13 kg. Noen av tannhjulene er av plast. (405)
 
 
 ## En månedslønn for en Record
@@ -181,7 +181,7 @@ Noen av tannhjulene er av plast på en Bernina Record 530-1, og en tysk samler r
 - **Spole:** Vanlig rund spole i spolekapsel (163, 405)
 - **Nål:** 130/705 H (15x1) (163)
 - **Slik vender nålen:** Flat side bak, lang rille mot deg (163)
-- **Materiale:** Kropp av aluminium, og tannhjul av plast (405)
+- **Materiale:** Kropp av aluminium. I utgaven 530-1 er noen av tannhjulene av plast. (405)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
 
 ## Beslektede maskiner

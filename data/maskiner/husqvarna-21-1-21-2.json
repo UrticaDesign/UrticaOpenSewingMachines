@@ -1,269 +1,269 @@
 {
-  "id": "husqvarna-21-1-21-2",
-  "merke": "Husqvarna",
-  "modell": "21-1 og 21-2",
-  "klasse": "21",
-  "undermerker": [
-    "Automatic",
-    "Viking"
-  ],
-  "aar_fra": 1955,
-  "aar_til": 1961,
-  "datering_type": "produksjonsaar",
-  "dato_presisjon": "intervall",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [],
-  "samme_plattform_som": [],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag",
-    "kam_monster"
-  ],
-  "drivverk": [],
-  "betjening": [],
-  "arm": "friarm",
-  "spoleplassering": "ukjent",
-  "gripertype": "",
-  "spolesystem": "",
-  "naalesystem": "",
-  "naal_flat_side": "ukjent",
-  "materiale": [],
-  "tilbehor": [],
+ "id": "husqvarna-21-1-21-2",
+ "merke": "Husqvarna",
+ "modell": "21-1 og 21-2",
+ "klasse": "21",
+ "undermerker": [
+  "Automatic",
+  "Viking"
+ ],
+ "aar_fra": 1955,
+ "aar_til": 1961,
+ "datering_type": "produksjonsaar",
+ "dato_presisjon": "intervall",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [],
+ "samme_plattform_som": [],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag",
+  "kam_monster"
+ ],
+ "drivverk": [],
+ "betjening": [],
+ "arm": "friarm",
+ "spoleplassering": "ukjent",
+ "gripertype": "",
+ "spolesystem": "",
+ "naalesystem": "",
+ "naal_flat_side": "ukjent",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "1955–1961",
+    "da": "1955–1961",
+    "sv": "1955–1961",
+    "en": "1955–1961",
+    "de": "1955–1961"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm, zigzagsøm og mønstersøm",
+    "da": "Ligesøm, zigzagsøm og mønstersøm",
+    "sv": "Raksöm, sicksacksöm och mönstersöm",
+    "en": "Straight, zigzag and pattern stitches",
+    "de": "Geradstich, Zickzackstich und Musterstiche"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Drivverket er ikke bekreftet",
+    "da": "Drivværket er ikke bekræftet",
+    "sv": "Drivningen är inte bekräftad",
+    "en": "The drive is not confirmed",
+    "de": "Der Antrieb ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "arm": {
+   "tekst": {
+    "no": "Friarm",
+    "da": "Friarm",
+    "sv": "Friarm",
+    "en": "Free arm",
+    "de": "Freiarm"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Spoletypen er ikke bekreftet",
+    "da": "Spoletypen er ikke bekræftet",
+    "sv": "Spoltypen är inte bekräftad",
+    "en": "The bobbin type is not confirmed",
+    "de": "Der Spulentyp ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
+  "naal": {
+   "tekst": {
+    "no": "Nålesystemet er ikke bekreftet",
+    "da": "Nålesystemet er ikke bekræftet",
+    "sv": "Nålsystemet är inte bekräftat",
+    "en": "The needle system is not confirmed",
+    "de": "Das Nadelsystem ist nicht bestätigt"
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  },
   "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "1955–1961",
-        "da": "1955–1961",
-        "sv": "1955–1961",
-        "en": "1955–1961",
-        "de": "1955–1961"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm, zigzagsøm og mønstersøm",
-        "da": "Ligesøm, zigzagsøm og mønstersøm",
-        "sv": "Raksöm, sicksacksöm och mönstersöm",
-        "en": "Straight, zigzag and pattern stitches",
-        "de": "Geradstich, Zickzackstich und Musterstiche"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Drivverket er ikke bekreftet",
-        "da": "Drivværket er ikke bekræftet",
-        "sv": "Drivningen är inte bekräftad",
-        "en": "The drive is not confirmed",
-        "de": "Der Antrieb ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "arm": {
-      "tekst": {
-        "no": "Friarm",
-        "da": "Friarm",
-        "sv": "Friarm",
-        "en": "Free arm",
-        "de": "Freiarm"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Spoletypen er ikke bekreftet",
-        "da": "Spoletypen er ikke bekræftet",
-        "sv": "Spoltypen är inte bekräftad",
-        "en": "The bobbin type is not confirmed",
-        "de": "Der Spulentyp ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "naal": {
-      "tekst": {
-        "no": "Nålesystemet er ikke bekreftet",
-        "da": "Nålesystemet er ikke bekræftet",
-        "sv": "Nålsystemet är inte bekräftat",
-        "en": "The needle system is not confirmed",
-        "de": "Das Nadelsystem ist nicht bestätigt"
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Varierer. Les av merkeplaten på din symaskin.",
-        "da": "Varierer. Aflæs mærkepladen på din symaskine.",
-        "sv": "Varierar. Läs av märkplåten på din symaskin.",
-        "en": "Varies. Read the plate on your sewing machine.",
-        "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine ab."
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    }
-  },
-  "kjennetegn": {
-    "no": "Grønn friarmssymaskin med innebygde mønstre.",
-    "da": "Grøn friarmssymaskine med indbyggede mønstre.",
-    "sv": "Grön friarmssymaskin med inbyggda mönster.",
-    "en": "Green free-arm sewing machine with built-in patterns.",
-    "de": "Grüne Freiarmnähmaschine mit eingebauten Mustern."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "Husqvarna 21-1 og Husqvarna 21-2 ble laget fra 1955 til 1961. Mønstrene var bygd inn i symaskinen.",
-          "da": "Husqvarna 21-1 og Husqvarna 21-2 blev lavet fra 1955 til 1961. Mønstrene var bygget ind i symaskinen.",
-          "sv": "Husqvarna 21-1 och Husqvarna 21-2 tillverkades från 1955 till 1961. Mönstren var inbyggda i symaskinen.",
-          "en": "The Husqvarna 21-1 and Husqvarna 21-2 were made from 1955 to 1961. The patterns were built into the sewing machine.",
-          "de": "Die Husqvarna 21-1 und Husqvarna 21-2 wurden von 1955 bis 1961 gebaut. Die Muster waren in die Nähmaschine eingebaut."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      }
-    ],
-    "spesielt": []
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Mønstrene du ikke kunne ta ut",
-      "da": "Mønstrene, du ikke kunne tage ud",
-      "sv": "Mönstren du inte kunde ta ut",
-      "en": "The patterns you could not take out",
-      "de": "Die Muster, die man nicht herausnehmen konnte"
-    },
-    "sporsmal": {
-      "no": "Hva kunne de første Husqvarna Automatic-symaskinene?",
-      "da": "Hvad kunne de første Husqvarna Automatic-symaskiner?",
-      "sv": "Vad kunde de första Husqvarna Automatic-symaskinerna?",
-      "en": "What could the first Husqvarna Automatic sewing machines do?",
-      "de": "Was konnten die ersten Nähmaschinen Husqvarna Automatic?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "Husqvarna 21-1 og Husqvarna 21-2 var de første i [[maskin-husqvarna-automatic-21|Automatic-serien]] og ble laget fra 1955 til 1961. Ifølge den danske samleren bak en stor modelliste har de friarm, grønn lakk og mønstre som er bygd inn. Skivene som styrer mønstrene, ligger altså fast inni symaskinen.",
-          "da": "Husqvarna 21-1 og Husqvarna 21-2 var de første i [[maskin-husqvarna-automatic-21|Automatic-serien]] og blev lavet fra 1955 til 1961. Ifølge den danske samler bag en stor modelliste har de friarm, grøn lak og mønstre, der er indbygget. Skiverne, der styrer mønstrene, ligger altså fast inde i symaskinen.",
-          "sv": "Husqvarna 21-1 och Husqvarna 21-2 var de första i [[maskin-husqvarna-automatic-21|Automatic-serien]] och tillverkades från 1955 till 1961. Enligt den danske samlaren bakom en stor modellista har de friarm, grön lack och inbyggda mönster. Skivorna som styr mönstren sitter alltså fast inuti symaskinen.",
-          "en": "The Husqvarna 21-1 and Husqvarna 21-2 were the first in the [[maskin-husqvarna-automatic-21|Automatic series]] and were made from 1955 to 1961. According to the Danish collector behind a large model list, they have a free arm, green paint and built-in patterns. In other words, the discs that control the patterns are fixed inside the sewing machine.",
-          "de": "Husqvarna 21-1 und Husqvarna 21-2 waren die ersten der [[maskin-husqvarna-automatic-21|Automatic-Serie]] und wurden von 1955 bis 1961 gebaut. Laut der großen Modellliste eines dänischen Sammlers haben sie Freiarm, grünen Lack und eingebaute Muster. Die Scheiben, die die Muster steuern, sitzen also fest in der Nähmaschine."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Derfor kunne en symaskinforretning i Columbus i Ohio i USA forklare bruken med to bevegelser i 1956: Ett knips skifter mønster, og ett vri skifter bredde. Annonsen gjelder trolig en av disse to modellene, for bildet viser en symaskin med friarm og navnet Viking.",
-          "da": "Derfor kunne en symaskineforretning i Columbus i Ohio i USA forklare brugen med to bevægelser i 1956: Ét knips skifter mønster, og ét drej skifter bredde. Annoncen gælder sandsynligvis en af disse to modeller, for billedet viser en symaskine med friarm og navnet Viking.",
-          "sv": "Därför kunde en symaskinsaffär i Columbus i Ohio i USA förklara användningen med två rörelser 1956: En knäpp byter mönster och en vridning ändrar bredden. Annonsen gäller troligen en av dessa två modeller, för bilden visar en symaskin med friarm och namnet Viking.",
-          "en": "That is why a sewing machine shop in Columbus, Ohio, in the USA could explain its use with two movements in 1956: one flick changes the pattern, and one turn changes the width. The advertisement probably concerns one of these two models, as the picture shows a sewing machine with a free arm and the name Viking.",
-          "de": "Deshalb konnte ein Nähmaschinengeschäft in Columbus in Ohio in den USA die Bedienung 1956 mit zwei Bewegungen erklären: Ein Schnipsen wechselt das Muster, eine Drehung die Breite. Die Anzeige gilt wahrscheinlich einem dieser beiden Modelle, denn das Bild zeigt eine Nähmaschine mit Freiarm und dem Namen Viking."
-        },
-        "kilder": [
-          "husqvarna-modell-n5"
-        ],
-        "valgfri": true
-      },
-      {
-        "tekst": {
-          "no": "Forretningen viste fram noen av stingene og lovet «countless other patterns», utallige andre mønstre. Symaskinen kom komplett i en pen koffert, og kunden kunne levere inn sin gamle som en del av betalingen.",
-          "da": "Forretningen viste nogle af stingene frem og lovede »countless other patterns«, utallige andre mønstre. Symaskinen kom komplet i en pæn kuffert, og kunden kunne levere sin gamle ind som en del af betalingen.",
-          "sv": "Affären visade några av stygnen och lovade ”countless other patterns”, otaliga andra mönster. Symaskinen kom komplett i en snygg väska, och kunden kunde lämna in sin gamla som en del av betalningen.",
-          "en": "The shop showed some of the stitches and promised “countless other patterns”. The sewing machine came complete in a smart case, and customers could trade in their old one as part of the payment.",
-          "de": "Das Geschäft zeigte einige der Stiche und versprach „countless other patterns“, unzählige weitere Muster. Die Nähmaschine wurde komplett in einem hübschen Koffer geliefert, und die alte konnte man in Zahlung geben."
-        },
-        "kilder": [
-          "husqvarna-modell-n5"
-        ],
-        "valgfri": true
-      },
-      {
-        "tekst": {
-          "no": "En rettsøm trenger ingen skive. Serviceheftet til klasse 21, skrevet for mekanikere, begynner derfor med nettopp den. Zigzagbredden settes på 0, og mekanikeren justerer til armen så vidt går klar av skiven. Først når den rette sømmen er helt rett, kommer pynten.",
-          "da": "En ligesøm har ikke brug for nogen skive. Servicehæftet til klasse 21, skrevet til mekanikere, begynder derfor med netop den. Zigzagbredden sættes på 0, og mekanikeren justerer, til armen lige går fri af skiven. Først når den lige søm er helt lige, kommer pynten.",
-          "sv": "En raksöm behöver ingen skiva. Servicehäftet till klass 21, skrivet för mekaniker, börjar därför med just den. Sicksackbredden ställs på 0, och mekanikern justerar tills armen precis går fri från skivan. Först när raksömmen är helt rak kommer prydnaden.",
-          "en": "A straight stitch needs no disc. The service booklet for class 21, written for mechanics, therefore starts with exactly that. The zigzag width is set to 0, and the mechanic adjusts until the arm just clears the disc. Only when the straight stitch is perfectly straight does the decoration follow.",
-          "de": "Ein Geradstich braucht keine Scheibe. Das Serviceheft zur Klasse 21, geschrieben für Mechaniker, beginnt daher genau damit. Die Zickzackbreite wird auf 0 gestellt, dann wird justiert, bis der Arm die Scheibe gerade nicht mehr berührt. Erst wenn der Geradstich ganz gerade ist, folgt die Zierde."
-        },
-        "kilder": [
-          "husqvarna-21-service"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Grønne, med friarm. Mønstrene velges på utsiden, og ingen løse satser følger med.",
-          "da": "Grønne, med friarm. Mønstrene vælges på ydersiden, og der følger ingen løse sæt med.",
-          "sv": "Gröna, med friarm. Mönstren väljs på utsidan, och inga lösa satser följer med.",
-          "en": "Green, with a free arm. The patterns are chosen on the outside, and there are no loose sets.",
-          "de": "Grün, mit Freiarm. Die Muster werden außen gewählt, lose Sätze gibt es nicht."
-        },
-        "mellomtittel": {
-          "no": "Slik kjenner du dem igjen",
-          "da": "Sådan kender du dem igen",
-          "sv": "Så känner du igen dem",
-          "en": "How to recognise them",
-          "de": "So erkennst du sie"
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ],
-        "punkt": true
-      },
-      {
-        "tekst": {
-          "no": "Husqvarna 21-1 og Husqvarna 21-2 sydde rett, zigzag og mønster, med alle mønstrene bygd inn. De ble laget fra 1955 til 1961, til de løse satsene i [[maskin-husqvarna-21a|Husqvarna 21 A]] tok over.",
-          "da": "Husqvarna 21-1 og Husqvarna 21-2 syede ligeud, zigzag og mønster, med alle mønstrene indbygget. De blev lavet fra 1955 til 1961, til de løse sæt i [[maskin-husqvarna-21a|Husqvarna 21 A]] tog over.",
-          "sv": "Husqvarna 21-1 och Husqvarna 21-2 sydde rakt, sicksack och mönster, med alla mönster inbyggda. De tillverkades från 1955 till 1961, tills de lösa satserna i [[maskin-husqvarna-21a|Husqvarna 21 A]] tog över.",
-          "en": "The Husqvarna 21-1 and Husqvarna 21-2 sewed straight, zigzag and pattern stitches, with all the patterns built in. They were made from 1955 to 1961, until the loose sets of the [[maskin-husqvarna-21a|Husqvarna 21 A]] took over.",
-          "de": "Husqvarna 21-1 und Husqvarna 21-2 nähten gerade, Zickzack und Muster, alle Muster waren eingebaut. Gebaut wurden sie von 1955 bis 1961, dann übernahmen die losen Sätze der [[maskin-husqvarna-21a|Husqvarna 21 A]]."
-        },
-        "mellomtittel": {
-          "no": "Kort oppsummert",
-          "da": "Kort opsummeret",
-          "sv": "Kort sammanfattat",
-          "en": "In short",
-          "de": "Kurz zusammengefasst"
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      }
-    ],
-    "veier": [
-      {
-        "slag": "etter",
-        "til": "maskin-husqvarna-21a",
-        "tekst": {
-          "no": "Hva skjedde da mønstrene kunne tas ut?",
-          "da": "Hvad skete der, da mønstrene kunne tages ud?",
-          "sv": "Vad hände när mönstren kunde tas ut?",
-          "en": "What happened when the patterns could be taken out?",
-          "de": "Was geschah, als man die Muster herausnehmen konnte?"
-        }
-      }
-    ]
+   "tekst": {
+    "no": "Varierer. Les av merkeplaten på din symaskin.",
+    "da": "Varierer. Aflæs mærkepladen på din symaskine.",
+    "sv": "Varierar. Läs av märkplåten på din symaskin.",
+    "en": "Varies. Read the plate on your sewing machine.",
+    "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine ab."
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
   }
+ },
+ "kjennetegn": {
+  "no": "Grønn friarmssymaskin med innebygde mønstre.",
+  "da": "Grøn friarmssymaskine med indbyggede mønstre.",
+  "sv": "Grön friarmssymaskin med inbyggda mönster.",
+  "en": "Green free-arm sewing machine with built-in patterns.",
+  "de": "Grüne Freiarmnähmaschine mit eingebauten Mustern."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "Husqvarna 21-1 og Husqvarna 21-2 ble laget fra 1955 til 1961. Mønstrene var bygd inn i symaskinen.",
+     "da": "Husqvarna 21-1 og Husqvarna 21-2 blev lavet fra 1955 til 1961. Mønstrene var bygget ind i symaskinen.",
+     "sv": "Husqvarna 21-1 och Husqvarna 21-2 tillverkades från 1955 till 1961. Mönstren var inbyggda i symaskinen.",
+     "en": "The Husqvarna 21-1 and Husqvarna 21-2 were made from 1955 to 1961. The patterns were built into the sewing machine.",
+     "de": "Die Husqvarna 21-1 und Husqvarna 21-2 wurden von 1955 bis 1961 gebaut. Die Muster waren in die Nähmaschine eingebaut."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   }
+  ],
+  "spesielt": []
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Mønstrene du ikke kunne ta ut",
+   "da": "Mønstrene, du ikke kunne tage ud",
+   "sv": "Mönstren du inte kunde ta ut",
+   "en": "The patterns you could not take out",
+   "de": "Die Muster, die man nicht herausnehmen konnte"
+  },
+  "sporsmal": {
+   "no": "Hva kunne de første Husqvarna Automatic-symaskinene?",
+   "da": "Hvad kunne de første Husqvarna Automatic-symaskiner?",
+   "sv": "Vad kunde de första Husqvarna Automatic-symaskinerna?",
+   "en": "What could the first Husqvarna Automatic sewing machines do?",
+   "de": "Was konnten die ersten Nähmaschinen Husqvarna Automatic?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "Husqvarna 21-1 og Husqvarna 21-2 var de første i [[maskin-husqvarna-automatic-21|Automatic-serien]] og ble laget fra 1955 til 1961. Ifølge den danske samleren bak en stor modelliste har de friarm, grønn lakk og mønstre som er bygd inn. Skivene som styrer mønstrene, ligger altså fast inni symaskinen.",
+     "da": "Husqvarna 21-1 og Husqvarna 21-2 var de første i [[maskin-husqvarna-automatic-21|Automatic-serien]] og blev lavet fra 1955 til 1961. Ifølge den danske samler bag en stor modelliste har de friarm, grøn lak og mønstre, der er indbygget. Skiverne, der styrer mønstrene, ligger altså fast inde i symaskinen.",
+     "sv": "Husqvarna 21-1 och Husqvarna 21-2 var de första i [[maskin-husqvarna-automatic-21|Automatic-serien]] och tillverkades från 1955 till 1961. Enligt den danske samlaren bakom en stor modellista har de friarm, grön lack och inbyggda mönster. Skivorna som styr mönstren sitter alltså fast inuti symaskinen.",
+     "en": "The Husqvarna 21-1 and Husqvarna 21-2 were the first in the [[maskin-husqvarna-automatic-21|Automatic series]] and were made from 1955 to 1961. According to the Danish collector behind a large model list, they have a free arm, green paint and built-in patterns. In other words, the discs that control the patterns are fixed inside the sewing machine.",
+     "de": "Husqvarna 21-1 und Husqvarna 21-2 waren die ersten der [[maskin-husqvarna-automatic-21|Automatic-Serie]] und wurden von 1955 bis 1961 gebaut. Laut der großen Modellliste eines dänischen Sammlers haben sie Freiarm, grünen Lack und eingebaute Muster. Die Scheiben, die die Muster steuern, sitzen also fest in der Nähmaschine."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Derfor kunne en symaskinforretning i Columbus i Ohio i USA forklare bruken med to bevegelser i 1956: Ett knips skifter mønster, og ett vri skifter bredde. Annonsen gjelder trolig en av disse to modellene, for bildet viser en symaskin med friarm og navnet Viking.",
+     "da": "Derfor kunne en symaskineforretning i Columbus i Ohio i USA forklare brugen med to bevægelser i 1956: Ét knips skifter mønster, og ét drej skifter bredde. Annoncen gælder sandsynligvis en af disse to modeller, for billedet viser en symaskine med friarm og navnet Viking.",
+     "sv": "Därför kunde en symaskinsaffär i Columbus i Ohio i USA förklara användningen med två rörelser 1956: En knäpp byter mönster och en vridning ändrar bredden. Annonsen gäller troligen en av dessa två modeller, för bilden visar en symaskin med friarm och namnet Viking.",
+     "en": "That is why a sewing machine shop in Columbus, Ohio, in the USA could explain its use with two movements in 1956: one flick changes the pattern, and one turn changes the width. The advertisement probably concerns one of these two models, as the picture shows a sewing machine with a free arm and the name Viking.",
+     "de": "Deshalb konnte ein Nähmaschinengeschäft in Columbus in Ohio in den USA die Bedienung 1956 mit zwei Bewegungen erklären: Ein Schnipsen wechselt das Muster, eine Drehung die Breite. Die Anzeige gilt wahrscheinlich einem dieser beiden Modelle, denn das Bild zeigt eine Nähmaschine mit Freiarm und dem Namen Viking."
+    },
+    "kilder": [
+     "husqvarna-modell-n5"
+    ],
+    "valgfri": true
+   },
+   {
+    "tekst": {
+     "no": "Forretningen viste fram noen av stingene og lovet «countless other patterns», utallige andre mønstre. Symaskinen kom komplett i en pen koffert, og kunden kunne levere inn sin gamle som en del av betalingen.",
+     "da": "Forretningen viste nogle af stingene frem og lovede »countless other patterns«, utallige andre mønstre. Symaskinen kom komplet i en pæn kuffert, og kunden kunne levere sin gamle ind som en del af betalingen.",
+     "sv": "Affären visade några av stygnen och lovade ”countless other patterns”, otaliga andra mönster. Symaskinen kom komplett i en snygg väska, och kunden kunde lämna in sin gamla som en del av betalningen.",
+     "en": "The shop showed some of the stitches and promised “countless other patterns”. The sewing machine came complete in a smart case, and customers could trade in their old one as part of the payment.",
+     "de": "Das Geschäft zeigte einige der Stiche und versprach „countless other patterns“, unzählige weitere Muster. Die Nähmaschine wurde komplett in einem hübschen Koffer geliefert, und die alte konnte man in Zahlung geben."
+    },
+    "kilder": [
+     "husqvarna-modell-n5"
+    ],
+    "valgfri": true
+   },
+   {
+    "tekst": {
+     "no": "En rettsøm trenger ingen skive. Serviceheftet til klasse 21, skrevet for mekanikere, begynner derfor med nettopp den. Zigzagbredden settes på 0, og mekanikeren justerer til armen så vidt går klar av skiven. Først når den rette sømmen er helt rett, kommer pynten.",
+     "da": "En ligesøm har ikke brug for nogen skive. Servicehæftet til klasse 21, skrevet til mekanikere, begynder derfor med netop den. Zigzagbredden sættes på 0, og mekanikeren justerer, til armen lige går fri af skiven. Først når den lige søm er helt lige, kommer pynten.",
+     "sv": "En raksöm behöver ingen skiva. Servicehäftet till klass 21, skrivet för mekaniker, börjar därför med just den. Sicksackbredden ställs på 0, och mekanikern justerar tills armen precis går fri från skivan. Först när raksömmen är helt rak kommer prydnaden.",
+     "en": "A straight stitch needs no disc. The service booklet for class 21, written for mechanics, therefore starts with exactly that. The zigzag width is set to 0, and the mechanic adjusts until the arm just clears the disc. Only when the straight stitch is perfectly straight does the decoration follow.",
+     "de": "Ein Geradstich braucht keine Scheibe. Das Serviceheft zur Klasse 21, geschrieben für Mechaniker, beginnt daher genau damit. Die Zickzackbreite wird auf 0 gestellt, dann wird justiert, bis der Arm die Scheibe gerade nicht mehr berührt. Erst wenn der Geradstich ganz gerade ist, folgt die Zierde."
+    },
+    "kilder": [
+     "husqvarna-21-service"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Grønne, med friarm og innebygde mønstre.",
+     "da": "Grønne, med friarm og indbyggede mønstre.",
+     "sv": "Gröna, med friarm och inbyggda mönster.",
+     "en": "Green, with a free arm and built-in patterns.",
+     "de": "Grün, mit Freiarm und eingebauten Mustern."
+    },
+    "mellomtittel": {
+     "no": "Slik kjenner du dem igjen",
+     "da": "Sådan kender du dem igen",
+     "sv": "Så känner du igen dem",
+     "en": "How to recognise them",
+     "de": "So erkennst du sie"
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ],
+    "punkt": true
+   },
+   {
+    "tekst": {
+     "no": "Husqvarna 21-1 og Husqvarna 21-2 sydde rett, zigzag og mønster, med alle mønstrene bygd inn. De ble laget fra 1955 til 1961, til de løse satsene i [[maskin-husqvarna-21a|Husqvarna 21 A]] tok over.",
+     "da": "Husqvarna 21-1 og Husqvarna 21-2 syede ligeud, zigzag og mønster, med alle mønstrene indbygget. De blev lavet fra 1955 til 1961, til de løse sæt i [[maskin-husqvarna-21a|Husqvarna 21 A]] tog over.",
+     "sv": "Husqvarna 21-1 och Husqvarna 21-2 sydde rakt, sicksack och mönster, med alla mönster inbyggda. De tillverkades från 1955 till 1961, tills de lösa satserna i [[maskin-husqvarna-21a|Husqvarna 21 A]] tog över.",
+     "en": "The Husqvarna 21-1 and Husqvarna 21-2 sewed straight, zigzag and pattern stitches, with all the patterns built in. They were made from 1955 to 1961, until the loose sets of the [[maskin-husqvarna-21a|Husqvarna 21 A]] took over.",
+     "de": "Husqvarna 21-1 und Husqvarna 21-2 nähten gerade, Zickzack und Muster, alle Muster waren eingebaut. Gebaut wurden sie von 1955 bis 1961, dann übernahmen die losen Sätze der [[maskin-husqvarna-21a|Husqvarna 21 A]]."
+    },
+    "mellomtittel": {
+     "no": "Kort oppsummert",
+     "da": "Kort opsummeret",
+     "sv": "Kort sammanfattat",
+     "en": "In short",
+     "de": "Kurz zusammengefasst"
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   }
+  ],
+  "veier": [
+   {
+    "slag": "etter",
+    "til": "maskin-husqvarna-21a",
+    "tekst": {
+     "no": "Hva skjedde da mønstrene kunne tas ut?",
+     "da": "Hvad skete der, da mønstrene kunne tages ud?",
+     "sv": "Vad hände när mönstren kunde tas ut?",
+     "en": "What happened when the patterns could be taken out?",
+     "de": "Was geschah, als man die Muster herausnehmen konnte?"
+    }
+   }
+  ]
+ }
 }

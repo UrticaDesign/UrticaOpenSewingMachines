@@ -705,6 +705,19 @@
           "description": "Hvilke sider som er lest."
         }
       }
+    },
+    "kildetype": {
+      "enum": [
+        "original",
+        "offentlig",
+        "forskning",
+        "museum",
+        "oppslag",
+        "bok",
+        "samler",
+        "firma",
+        "presse"
+      ]
     }
   }
 }

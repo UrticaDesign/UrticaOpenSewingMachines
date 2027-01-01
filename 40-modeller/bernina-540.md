@@ -50,7 +50,7 @@ sources:
 
 # Bernina Favorit 540
 
-Tråkkemaskin med pyntesting, fra 1960-årene.
+Tråkkemaskin med pyntesting, trolig fra 1955.
 
 ## Stoppregel for strøm
 
@@ -62,7 +62,7 @@ Tråkkemaskin med pyntesting, fra 1960-årene.
 
 ## Historien
 
-Favorit 540 er fra 1960-årene. Selv da fantes det nye symaskiner som ble drevet med føttene. (405)
+Bernina Favorit 540 er trolig fra 1955. Også da fantes det nye symaskiner som ble drevet med føttene. (1116)
 
 
 ## Dette er spesielt
@@ -118,7 +118,7 @@ Bruk ikke skrutrekker eller saks. Stålet er herdet så hardt at det kan sprekke
 
 Trådspenningen er normal når den hvite ringen står rett under streken. Smør ved de hvite strekene i manualen og de røde merkene på symaskinen, og alltid før du syr. Har den stått kaldt, trenger oljen omtrent en time i et varmt rom. (1116)
 
-Går den lett for hånd, men tungt når du tråkker, er remmen for stram. Vær varsom hvis noe hugger: tannhjulene i Bernina Favorit 540-2 er av plast, og ifølge en tysk samler er symaskinen ferdig hvis ett av dem ryker. (1116, 405)
+Går den lett for hånd, men tungt når du tråkker, er remmen for stram. Vær varsom hvis noe hugger: noen av tannhjulene i Bernina Favorit 540-2 er av plast, og ifølge en tysk samler er symaskinen ferdig hvis ett av dem ryker. (1116, 405)
 
 
 ## Opplysninger
@@ -129,7 +129,7 @@ Går den lett for hånd, men tungt når du tråkker, er remmen for stram. Vær v
 - **Drivverk:** Tråkking eller motor (1116)
 - **Arm:** Flat plate (405)
 - **Spole:** Berninas egen spole, som settes inn fra venstre (405)
-- **Materiale:** Tannhjul av plast (405)
+- **Materiale:** I utgaven 540-2 er noen av tannhjulene av plast (405)
 - **Slik vender nålen:** Flat side bak, lang rille mot deg (1116)
 - **Spenning:** Voltallet står på motorens merkeplate. Det er ikke bekreftet for denne modellen. (mangler kilde)
 - **Nål:** 130, også kalt 15x1 (1116)

@@ -57,17 +57,6 @@ sources:
     sosial_kilde: false
     rettigheter: "aapen_lisens"
     hva_kilden_skrev: "Oppgir Pfaff 31 fra omtrent 1916 og Pfaff 30 fra omtrent 1933 til 1950-årene. Modellårene har ingen egen kilde der."
-  - nr: 509
-    id: "singer-pfaff-historie"
-    tittel: "Pfaff, om oss"
-    url: "https://www.singer.com/pages/pfaff-about-us"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "Produsentens egen historie. Firmaet Pfaff ble grunnlagt i 1862, passerte én million symaskiner i 1910 og lanserte Pfaff 130 i 1932."
 ---
 
 # Pfaff 31
@@ -97,7 +86,7 @@ Pfaff framhevet at den egnet seg godt til stopping og brodering. Da trengs egne 
 ## Opplysninger
 
 - **Produsert:** Fra omtrent 1916. Sluttåret er ikke kjent. (413)
-- **Laget i:** Kaiserslautern, Tyskland (117, 509)
+- **Laget i:** Kaiserslautern, Tyskland (117, 413)
 - **Sting:** Rettsøm (413)
 - **Drivverk:** Tråkke. Motor kan være ettermontert. (116)
 - **Arm:** Flat plate (mangler kilde)

@@ -994,7 +994,8 @@ def bare_godkjent(d):
     """Returnerer en kopi der alt uten godkjent kilde er fjernet."""
     d = copy.deepcopy(d)
     merk_avslaatte(d)
-    god = {k["id"] for k in d["kilder"] if k["status"] == "approved"}
+    i_listen = {k["id"] for k in d["kilder"] if k["status"] == "approved"}
+    god = i_listen - roede()  # kilder med rødt lys står i kildelisten, men brukes ikke i tekstene
 
     def silt(b):
         alle = b["kilder"]
@@ -1131,7 +1132,7 @@ def bare_godkjent(d):
     r["feil"] = [x for x in r["feil"] if silt(x)]
     for g in ("olje", "driv"):
         r[g] = {k: [x for x in v if silt(x)] for k, v in r[g].items()}
-    d["kilder"] = [k for k in d["kilder"] if k["id"] in god]
+    d["kilder"] = [k for k in d["kilder"] if k["id"] in i_listen]
     for k in d["kilder"]:
         for felt in ("avvist_grunn", "registrert_av", "registrert_dato"):
             k.pop(felt, None)
@@ -1206,9 +1207,15 @@ def med_bilder(d, utgave):
 AV_GRUNN = "Slått av"  # kilden er godkjent, men redaktøren har slått den av
 
 
+def roede():
+    """Kildene med rødt lys for faktafeil. De blir stående i kildelisten, men ingen tekst kan bygge på dem."""
+    f = ROT / "data/kildeomtaler.json"
+    return {i for i, x in les("data/kildeomtaler.json")["vurderinger"].items() if x["lys"] == "rod"} if f.exists() else set()
+
+
 def merk_avslaatte(d):
-    """Avsnitt som bygger på en kilde redaktøren har slått av, blir valgfrie. Da forsvinner bare de, ikke hele artikkelen."""
-    av = {k["id"] for k in d["kilder"] if k["status"] == "on_hold" and k.get("avvist_grunn") == AV_GRUNN}
+    """Avsnitt som bygger på en kilde redaktøren har slått av, eller som har rødt lys, blir valgfrie. Da forsvinner bare de, ikke hele artikkelen."""
+    av = {k["id"] for k in d["kilder"] if k["status"] == "on_hold" and k.get("avvist_grunn") == AV_GRUNN} | (roede() & {k["id"] for k in d["kilder"]})
     if not av:
         return
     for f in [m["artikkel"] for m in d["maskiner"] if "artikkel" in m] + [d[s]["fortelling"] for s in TEMASIDER if "fortelling" in d.get(s, {})]:
@@ -1479,13 +1486,16 @@ def notat(m, d):
     l += [f"{n}. {t['no']}" for n, t in enumerate(d["sikkerhet"]["stoppregel"], 1)]
     navn = les("web/ui.json")
     for del_, avsnitt in m["omtale"].items():
-        god = [x for x in avsnitt if all(kilder[i]["status"] == "approved" for i in x["kilder"])]
+        god = [x for x in avsnitt if all(kilder[i]["status"] == "approved" and i not in roede() for i in x["kilder"])]
         if god:
             l += ["", f"## {navn['o_' + del_][0]}", ""] + [f"{x['tekst']['no']} ({', '.join(str(kilder[i]['nr']) for i in x['kilder'])})\n" for x in god]
     a = copy.deepcopy(m.get("artikkel"))
     if a:
-        uten_valgfrie_i(a, lambda x: all(kilder[i]["status"] == "approved" for i in x["kilder"]))
-    if a and all(kilder[i]["status"] == "approved" for x in a["avsnitt"] for i in x["kilder"]):
+        for x in a["avsnitt"]:
+            if set(x["kilder"]) & roede():
+                x["valgfri"] = True
+        uten_valgfrie_i(a, lambda x: all(kilder[i]["status"] == "approved" and i not in roede() for i in x["kilder"]))
+    if a and a["avsnitt"] and all(kilder[i]["status"] == "approved" for x in a["avsnitt"] for i in x["kilder"]):
         ren = lambda s: re.sub(r"\[\[(?:maskin-)?([^|\]]+)\|([^\]]+)\]\]", r"\2", s)
         l += ["", f"## {a['tittel']['no']}", "", a["sporsmal"]["no"], ""]
         for x in a["avsnitt"]:

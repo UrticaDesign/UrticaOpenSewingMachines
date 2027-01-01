@@ -68,17 +68,6 @@ sources:
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Oppgir klasse 21-1 og 21-2 til 1955–1961 og 21 A og 21 E til 1961–1966. A og E har løse mønsterhjul."
-  - nr: 511
-    id: "fiddlebase-husqvarna"
-    tittel: "Husqvarna"
-    url: "https://www.fiddlebase.com/swedish-machines/sewing-machines/miscellaneous/husqvarna/"
-    ressurstype: "nettside"
-    status: "approved"
-    lenkestatus: "virker"
-    kontrollert_dato: "2026-12-28"
-    sosial_kilde: false
-    rettigheter: "vernet"
-    hva_kilden_skrev: "Symaskiner fra 1872, elektrisk symaskin i 1934, friarm med zigzagsøm i 1947 og over 100 000 symaskiner i året fra 1951. Kjøpt av Electrolux i 1977."
 ---
 
 # Husqvarna 19E Zigzag
@@ -143,7 +132,7 @@ Husqvarna 19 E har ingen mønstervelger. Bokstaver, broderi og applikasjon kunne
 ## Opplysninger
 
 - **Produsert:** 1962–1966 (503)
-- **Laget i:** Husqvarna Vapenfabriks AB, Huskvarna, Sverige (114, 426, 511)
+- **Laget i:** Husqvarna Vapenfabriks AB, Huskvarna, Sverige (114, 426)
 - **Sting:** Rettsøm og zigzagsøm (114)
 - **Drivverk:** Innebygd motor (114, 440)
 - **Betjening:** Fotpedal (114)

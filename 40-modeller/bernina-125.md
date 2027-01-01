@@ -99,9 +99,7 @@ Hva betydde det at symaskinen kunne settes bort igjen?
 
 Bernina 105 og Bernina 117 sto der de sto. Bernina 125 kunne løftes ned fra skapet, settes på kjøkkenbordet og kobles til en stikkontakt. For den som sydde, var det kanskje kofferten som betydde mest. (538, 1115)
 
-Fabrikken i Steckborn i Sveits var stolt av noe annet. I reklamen ble Bernina 125 omtalt som verdens første bærbare symaskin med friarm. En firmahistorie sier det mer presist: den ble vist fram i 1944 som den første med både friarm og zigzagsøm. I salg er den oppgitt fra 1945. (5512, 5514, 537, 538)
-
-Husqvarna har sagt det samme om sin egen Husqvarna Zig-Zag fra 1947. Etter årstallene her var Bernina først ute. (508)
+Fabrikken i Steckborn i Sveits var stolt av noe annet. Bernina 125 er omtalt som verdens første bærbare symaskin med både friarm og zigzagsøm. Den er oppgitt fra 1945. (537, 538, 405)
 
 ### «Teknikkens fortropp»
 

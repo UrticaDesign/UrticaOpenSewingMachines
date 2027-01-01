@@ -1,453 +1,452 @@
 {
-  "id": "husqvarna-19e",
-  "merke": "Husqvarna",
-  "modell": "19E Zigzag",
-  "klasse": "19",
-  "undermerker": [
-    "19",
-    "Viking"
-  ],
-  "aar_fra": 1962,
-  "aar_til": 1966,
-  "datering_type": "produksjonsaar",
-  "dato_presisjon": "intervall",
-  "usikkerhetsintervall": "",
-  "lokaliteter": [
-    {
-      "rolle": "fabrikk",
-      "by": "Huskvarna",
-      "region": "",
-      "land": "Sverige",
-      "lat": null,
-      "lon": null,
-      "koordinat_presisjon": "by"
-    }
-  ],
-  "samme_plattform_som": [],
-  "konstruksjon_fra": "",
-  "produksjonstall": [],
-  "prisutvikling": [],
-  "stingtype": [
-    "rettsom",
-    "zigzag"
-  ],
-  "drivverk": [
-    "integrert_motor"
-  ],
-  "betjening": [
-    "fotpedal"
-  ],
-  "arm": "friarm",
-  "spoleplassering": "spolehus",
-  "gripertype": "",
-  "spolesystem": "",
-  "naalesystem": "15x1",
-  "naal_flat_side": "bak",
-  "materiale": [],
-  "tilbehor": [],
-  "spenning": {
-    "volt": null,
-    "stromtype": "ukjent",
-    "merkeplate": ""
-  },
-  "belegg": {
-    "aar": {
-      "tekst": {
-        "no": "1962–1966",
-        "da": "1962–1966",
-        "sv": "1962–1966",
-        "en": "1962–1966",
-        "de": "1962–1966"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "heltborg-husqvarna"
-      ],
-      "kildemerknad": {
-        "no": "Husqvarna klasse 19 samlet er oppgitt til 1959–1966.",
-        "da": "Husqvarna klasse 19 samlet er oplyst til 1959–1966.",
-        "sv": "Husqvarna klass 19 som helhet uppges till 1959–1966.",
-        "en": "Husqvarna class 19 as a whole is given as 1959–1966.",
-        "de": "Für die gesamte Husqvarna Klasse 19 ist 1959–1966 angegeben."
-      }
-    },
-    "sted": {
-      "tekst": {
-        "no": "Husqvarna Vapenfabriks AB, Huskvarna, Sverige",
-        "da": "Husqvarna Vapenfabriks AB, Huskvarna, Sverige",
-        "sv": "Husqvarna Vapenfabriks AB, Huskvarna, Sverige",
-        "en": "Husqvarna Vapenfabriks AB, Huskvarna, Sweden",
-        "de": "Husqvarna Vapenfabriks AB, Huskvarna, Schweden"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-19e-manual",
-        "ismacs-husqvarna",
-        "fiddlebase-husqvarna"
-      ]
-    },
-    "sting": {
-      "tekst": {
-        "no": "Rettsøm og zigzagsøm",
-        "da": "Ligesøm og zigzagsøm",
-        "sv": "Raksöm och sicksacksöm",
-        "en": "Straight and zigzag",
-        "de": "Geradstich und Zickzack"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-19e-manual"
-      ]
-    },
-    "drivverk": {
-      "tekst": {
-        "no": "Innebygd motor",
-        "da": "Indbygget motor",
-        "sv": "Inbyggd motor",
-        "en": "Built-in motor",
-        "de": "Eingebauter Motor"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-19e-manual",
-        "nmv-husqvarna"
-      ]
-    },
-    "betjening": {
-      "tekst": {
-        "no": "Fotpedal",
-        "da": "Fodpedal",
-        "sv": "Fotpedal",
-        "en": "Foot control",
-        "de": "Fußanlasser"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-19e-manual"
-      ]
-    },
-    "arm": {
-      "tekst": {
-        "no": "Friarm",
-        "da": "Friarm",
-        "sv": "Friarm",
-        "en": "Free arm",
-        "de": "Freiarm"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-19e-manual",
-        "nmv-husqvarna"
-      ]
-    },
-    "spole": {
-      "tekst": {
-        "no": "Spole i løst spolehus",
-        "da": "Spole i løs spolekapsel",
-        "sv": "Spole i lös spolkapsel",
-        "en": "Bobbin in a removable case",
-        "de": "Spule in loser Spulenkapsel"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-19e-manual"
-      ]
-    },
-    "naal": {
-      "tekst": {
-        "no": "15x1 (130/705 H)",
-        "da": "15x1 (130/705 H)",
-        "sv": "15x1 (130/705 H)",
-        "en": "15x1 (130/705 H)",
-        "de": "15x1 (130/705 H)"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-19e-manual"
-      ],
-      "merknad": {
-        "no": "Nålesystemet står også på et skilt bak på symaskinen.",
-        "da": "Nålesystemet står også på et skilt bag på symaskinen.",
-        "sv": "Nålsystemet står också på en skylt på symaskinens baksida.",
-        "en": "The needle system is also shown on a plate at the back of the sewing machine.",
-        "de": "Das Nadelsystem steht auch auf einem Schild hinten an der Nähmaschine."
-      }
-    },
-    "naalretning": {
-      "tekst": {
-        "no": "Flat side vender bort fra deg, lang rille mot deg",
-        "da": "Flad side vender væk fra dig, lang rille mod dig",
-        "sv": "Platt sida vetter bort från dig, lång ränna mot dig",
-        "en": "Flat side faces away from you, long groove towards you",
-        "de": "Flache Seite von dir weg, lange Rille zu dir"
-      },
-      "nivaa": "kildebelagt_utkast",
-      "kilder": [
-        "husqvarna-19e-manual"
-      ]
-    },
-    "spenning": {
-      "tekst": {
-        "no": "Varierer. Les av merkeplaten på din symaskin.",
-        "da": "Varierer. Aflæs mærkepladen på din symaskine.",
-        "sv": "Varierar. Läs av märkplåten på din symaskin.",
-        "en": "Varies. Read the rating plate on your sewing machine.",
-        "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine."
-      },
-      "nivaa": "trenger_kilde",
-      "kilder": []
-    }
-  },
-  "kjennetegn": {
-    "no": "Grønn friarmsmaskin med zigzagsøm, uten automatiske mønstre.",
-    "da": "Grøn friarmsmaskine med zigzagsøm, uden automatiske mønstre.",
-    "sv": "Grön friarmsmaskin med sicksacksöm, utan automatiska mönster.",
-    "en": "Green free-arm machine with zigzag, without automatic patterns.",
-    "de": "Grüne Freiarmmaschine mit Zickzack, ohne automatische Muster."
-  },
-  "omtale": {
-    "historie": [
-      {
-        "tekst": {
-          "no": "Husqvarna 19E ble laget fra 1962 til 1966, samtidig med de mer avanserte Husqvarna 21A og Husqvarna 21E. Den syr zigzagsøm, men har ikke mønsterhjul.",
-          "da": "Husqvarna 19E blev lavet fra 1962 til 1966, samtidig med de mere avancerede Husqvarna 21A og Husqvarna 21E. Den syr zigzagsøm, men har ikke mønsterhjul.",
-          "sv": "Husqvarna 19E tillverkades från 1962 till 1966, samtidigt med de mer avancerade Husqvarna 21A och Husqvarna 21E. Den syr sicksacksöm men har inga mönsterhjul.",
-          "en": "The Husqvarna 19E was made from 1962 to 1966, alongside the more advanced Husqvarna 21A and Husqvarna 21E. It sews zigzag but has no pattern wheels.",
-          "de": "Die Husqvarna 19E wurde von 1962 bis 1966 gebaut, neben den aufwendigeren Husqvarna 21A und Husqvarna 21E. Sie näht Zickzack, hat aber keine Musterräder."
-        },
-        "kilder": [
-          "heltborg-husqvarna"
-        ]
-      }
-    ],
-    "spesielt": [
-      {
-        "tekst": {
-          "no": "Den har et eget gir for sakte sying. Det er nyttig når du broderer eller må være ekstra nøye.",
-          "da": "Den har et særligt gear til langsom syning. Det er nyttigt, når du broderer eller skal være ekstra omhyggelig.",
-          "sv": "Den har en egen växel för långsam sömnad. Det är användbart när du broderar eller måste vara extra noggrann.",
-          "en": "It has a separate gear for slow sewing. That is useful for embroidery or careful work.",
-          "de": "Sie hat einen eigenen Gang für langsames Nähen. Das hilft beim Sticken und bei genauer Arbeit."
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Friarmen er praktisk til stopping. Du trekker strømpen over armen, så hullet ligger under foten.",
-          "da": "Friarmen er praktisk til stopning. Du trækker strømpen over armen, så hullet ligger under foden.",
-          "sv": "Friarmen är praktisk för stoppning. Du drar strumpan över armen så att hålet ligger under foten.",
-          "en": "The free arm is handy for darning. You pull the stocking over the arm so the hole lies under the foot.",
-          "de": "Der Freiarm ist praktisch zum Stopfen. Du ziehst den Strumpf über den Arm, sodass das Loch unter dem Fuß liegt."
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Navnetrekk og monogrammer kan sys med zigzagsøm.",
-          "da": "Navnetræk og monogrammer kan sys med zigzagsøm.",
-          "sv": "Namn och monogram kan sys med sicksacksöm.",
-          "en": "Monograms can be sewn with the zigzag stitch.",
-          "de": "Namen und Monogramme lassen sich mit Zickzack nähen."
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ]
-      }
-    ]
-  },
-  "artikkel": {
-    "tittel": {
-      "no": "Glede uten mønstre",
-      "da": "Glæde uden mønstre",
-      "sv": "Glädje utan mönster",
-      "en": "Pleasure without patterns",
-      "de": "Freude ohne Muster"
-    },
-    "sporsmal": {
-      "no": "Hva kunne du lage med en symaskin uten mønstre?",
-      "da": "Hvad kunne du lave med en symaskine uden mønstre?",
-      "sv": "Vad kunde du göra med en symaskin utan mönster?",
-      "en": "What could you make on a sewing machine without patterns?",
-      "de": "Was ließ sich mit einer Nähmaschine ohne Muster machen?"
-    },
-    "avsnitt": [
-      {
-        "tekst": {
-          "no": "Husqvarna 19 E er en grønn symaskin med friarm som syr rett og zigzag. Den ble laget fra 1962 til 1966, samtidig med [[maskin-husqvarna-21a|Husqvarna 21 A]] og [[maskin-husqvarna-21e|Husqvarna 21 E]], som hadde mønstre i tillegg. Kundene kunne altså velge bort mønstrene.",
-          "da": "Husqvarna 19 E er en grøn symaskine med friarm, der syr ligeud og zigzag. Den blev lavet fra 1962 til 1966, samtidig med [[maskin-husqvarna-21a|Husqvarna 21 A]] og [[maskin-husqvarna-21e|Husqvarna 21 E]], der havde mønstre oveni. Kunderne kunne altså vælge mønstrene fra.",
-          "sv": "Husqvarna 19 E är en grön symaskin med friarm som syr rakt och sicksack. Den tillverkades från 1962 till 1966, samtidigt med [[maskin-husqvarna-21a|Husqvarna 21 A]] och [[maskin-husqvarna-21e|Husqvarna 21 E]], som även hade mönster. Kunderna kunde alltså välja bort mönstren.",
-          "en": "The Husqvarna 19 E is a green sewing machine with a free arm that sews straight and zigzag. It was made from 1962 to 1966, alongside the [[maskin-husqvarna-21a|Husqvarna 21 A]] and the [[maskin-husqvarna-21e|Husqvarna 21 E]], which had patterns as well. Customers could thus choose to do without the patterns.",
-          "de": "Die Husqvarna 19 E ist eine grüne Nähmaschine mit Freiarm, die gerade und Zickzack näht. Gebaut wurde sie von 1962 bis 1966, zur selben Zeit wie die [[maskin-husqvarna-21a|Husqvarna 21 A]] und die [[maskin-husqvarna-21e|Husqvarna 21 E]], die zusätzlich Muster hatten. Man konnte also auf die Muster verzichten."
-        },
-        "kilder": [
-          "heltborg-husqvarna",
-          "husqvarna-19e-manual"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Heftet vil vise at du kan pynte likevel. Vil du ha bokstaver på håndklærne, tegner du dem, legger en bomullstråd langs streken og syr zigzag over. Det går raskt og blir svært slitesterkt, står det.",
-          "da": "Hæftet vil vise, at du kan pynte alligevel. Vil du have bogstaver på håndklæderne, tegner du dem, lægger en bomuldstråd langs stregen og syr zigzag over. Det går hurtigt og bliver meget slidstærkt, står der.",
-          "sv": "Häftet vill visa att du kan pryda ändå. Vill du ha bokstäver på handdukarna ritar du dem, lägger en bomullstråd längs strecket och syr sicksack över. Det går snabbt och blir mycket slitstarkt, står det.",
-          "en": "The booklet wants to show that you can decorate all the same. If you want letters on your towels, you draw them, lay a cotton thread along the line and sew zigzag over it. It is quick and very hard-wearing, it says.",
-          "de": "Das Heft will zeigen, dass man trotzdem verzieren kann. Für Buchstaben auf Handtüchern zeichnest du sie vor, legst einen Baumwollfaden auf die Linie und nähst Zickzack darüber. Das gehe schnell und sei sehr haltbar, heißt es."
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Heftet foreslår også applikasjon, der du syr figurer av ett stoff på et annet. Det ser ut til å være funnet opp nettopp for zigzag, skriver Husqvarna, og nevner blomster, dyr og bokstaver til barneklær, puter og sengetepper.",
-          "da": "Hæftet foreslår også applikation, hvor du syr figurer af ét stof på et andet. Det ser ud til at være opfundet netop til zigzag, skriver Husqvarna og nævner blomster, dyr og bogstaver til børnetøj, puder og sengetæpper.",
-          "sv": "Häftet föreslår också applikation, där du syr figurer av ett tyg på ett annat. Det tycks vara uppfunnet just för sicksack, skriver Husqvarna, och nämner blommor, djur och bokstäver till barnkläder, kuddar och överkast.",
-          "en": "The booklet also suggests appliqué, where shapes of one fabric are sewn onto another. It seems to have been invented just for zigzag, writes Husqvarna, and mentions flowers, animals and letters for children's clothes, cushions and bedspreads.",
-          "de": "Das Heft empfiehlt auch Applikationen, bei denen Figuren aus einem Stoff auf einen anderen genäht werden. Sie seien wie für Zickzack erfunden, schreibt Husqvarna und nennt Blumen, Tiere und Buchstaben für Kinderkleidung, Kissen und Tagesdecken."
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Symaskinen ble solgt langt fra Huskvarna i Sverige. Et bevart hefte er stemplet av en butikk i Mentone i Australia.",
-          "da": "Symaskinen blev solgt langt fra Huskvarna i Sverige. Et bevaret hæfte er stemplet af en butik i Mentone i Australien.",
-          "sv": "Symaskinen såldes långt från Huskvarna i Sverige. Ett bevarat häfte är stämplat av en butik i Mentone i Australien.",
-          "en": "The sewing machine was sold far from Huskvarna in Sweden. A surviving booklet is stamped by a shop in Mentone, Australia.",
-          "de": "Verkauft wurde die Nähmaschine auch weit weg von Huskvarna in Schweden. Ein erhaltenes Heft trägt den Stempel eines Geschäfts in Mentone in Australien."
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ]
-      },
-      {
-        "tekst": {
-          "no": "Tegn omrisset på stoffet.",
-          "da": "Tegn omridset på stoffet.",
-          "sv": "Rita konturen på tyget.",
-          "en": "Draw the outline on the fabric.",
-          "de": "Zeichne den Umriss auf den Stoff."
-        },
-        "mellomtittel": {
-          "no": "Bokstaver på et håndkle",
-          "da": "Bogstaver på et håndklæde",
-          "sv": "Bokstäver på en handduk",
-          "en": "Letters on a towel",
-          "de": "Buchstaben auf einem Handtuch"
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Legg en tykk bomullstråd langs streken.",
-          "da": "Læg en tyk bomuldstråd langs stregen.",
-          "sv": "Lägg en tjock bomullstråd längs strecket.",
-          "en": "Lay a thick cotton thread along the line.",
-          "de": "Lege einen dicken Baumwollfaden auf die Linie."
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Sett stinglengden og bredden på omtrent 2 mm.",
-          "da": "Sæt stinglængden og bredden på omkring 2 mm.",
-          "sv": "Ställ stygnlängden och bredden på ungefär 2 mm.",
-          "en": "Set the stitch length and width to about 2 mm.",
-          "de": "Stelle Stichlänge und Breite auf etwa 2 mm."
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Sy zigzag over tråden.",
-          "da": "Sy zigzag over tråden.",
-          "sv": "Sy sicksack över tråden.",
-          "en": "Sew zigzag over the thread.",
-          "de": "Nähe Zickzack über den Faden."
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Gi hvert merkede hull en dråpe olje i uken når symaskinen er jevnlig i bruk.",
-          "da": "Giv hvert mærket hul en dråbe olie om ugen, når symaskinen er jævnligt i brug.",
-          "sv": "Ge varje märkt hål en droppe olja i veckan när symaskinen används regelbundet.",
-          "en": "Give each marked hole one drop of oil a week when the sewing machine is in regular use.",
-          "de": "Gib bei regelmäßigem Gebrauch jede Woche einen Tropfen Öl in jedes markierte Loch."
-        },
-        "mellomtittel": {
-          "no": "Stell",
-          "da": "Pleje",
-          "sv": "Skötsel",
-          "en": "Care",
-          "de": "Pflege"
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Smør aldri skyttelen.",
-          "da": "Smør aldrig skytten.",
-          "sv": "Smörj aldrig skytteln.",
-          "en": "Never oil the shuttle.",
-          "de": "Öle niemals das Schiffchen."
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ],
-        "steg": true
-      },
-      {
-        "tekst": {
-          "no": "Husqvarna 19 E har ingen mønstervelger. Bokstaver, broderi og applikasjon kunne du likevel lage, med zigzag og litt mer arbeid med hendene.",
-          "da": "Husqvarna 19 E har ingen mønstervælger. Bogstaver, broderi og applikation kunne du alligevel lave med zigzag og lidt mere arbejde med hænderne.",
-          "sv": "Husqvarna 19 E har ingen mönsterväljare. Bokstäver, broderi och applikation kunde du ändå göra, med sicksack och lite mer arbete med händerna.",
-          "en": "The Husqvarna 19 E has no pattern selector. You could still make letters, embroidery and appliqué, with zigzag and a little more work by hand.",
-          "de": "Die Husqvarna 19 E hat keinen Musterwähler. Buchstaben, Stickerei und Applikationen gelangen trotzdem, mit Zickzack und etwas mehr Handarbeit."
-        },
-        "mellomtittel": {
-          "no": "Kort oppsummert",
-          "da": "Kort opsummeret",
-          "sv": "Kort sammanfattat",
-          "en": "In short",
-          "de": "Kurz zusammengefasst"
-        },
-        "kilder": [
-          "husqvarna-19e-manual"
-        ]
-      }
-    ],
-    "veier": [
-      {
-        "slag": "samtidig",
-        "til": "maskin-husqvarna-automatic-21",
-        "tekst": {
-          "no": "Hva ga mønstrene i tillegg?",
-          "da": "Hvad gav mønstrene oveni?",
-          "sv": "Vad gav mönstren därutöver?",
-          "en": "What did the patterns add?",
-          "de": "Was brachten die Muster zusätzlich?"
-        }
-      }
-    ]
+ "id": "husqvarna-19e",
+ "merke": "Husqvarna",
+ "modell": "19E Zigzag",
+ "klasse": "19",
+ "undermerker": [
+  "19",
+  "Viking"
+ ],
+ "aar_fra": 1962,
+ "aar_til": 1966,
+ "datering_type": "produksjonsaar",
+ "dato_presisjon": "intervall",
+ "usikkerhetsintervall": "",
+ "lokaliteter": [
+  {
+   "rolle": "fabrikk",
+   "by": "Huskvarna",
+   "region": "",
+   "land": "Sverige",
+   "lat": null,
+   "lon": null,
+   "koordinat_presisjon": "by"
   }
+ ],
+ "samme_plattform_som": [],
+ "konstruksjon_fra": "",
+ "produksjonstall": [],
+ "prisutvikling": [],
+ "stingtype": [
+  "rettsom",
+  "zigzag"
+ ],
+ "drivverk": [
+  "integrert_motor"
+ ],
+ "betjening": [
+  "fotpedal"
+ ],
+ "arm": "friarm",
+ "spoleplassering": "spolehus",
+ "gripertype": "",
+ "spolesystem": "",
+ "naalesystem": "15x1",
+ "naal_flat_side": "bak",
+ "materiale": [],
+ "tilbehor": [],
+ "spenning": {
+  "volt": null,
+  "stromtype": "ukjent",
+  "merkeplate": ""
+ },
+ "belegg": {
+  "aar": {
+   "tekst": {
+    "no": "1962–1966",
+    "da": "1962–1966",
+    "sv": "1962–1966",
+    "en": "1962–1966",
+    "de": "1962–1966"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "heltborg-husqvarna"
+   ],
+   "kildemerknad": {
+    "no": "Husqvarna klasse 19 samlet er oppgitt til 1959–1966.",
+    "da": "Husqvarna klasse 19 samlet er oplyst til 1959–1966.",
+    "sv": "Husqvarna klass 19 som helhet uppges till 1959–1966.",
+    "en": "Husqvarna class 19 as a whole is given as 1959–1966.",
+    "de": "Für die gesamte Husqvarna Klasse 19 ist 1959–1966 angegeben."
+   }
+  },
+  "sted": {
+   "tekst": {
+    "no": "Husqvarna Vapenfabriks AB, Huskvarna, Sverige",
+    "da": "Husqvarna Vapenfabriks AB, Huskvarna, Sverige",
+    "sv": "Husqvarna Vapenfabriks AB, Huskvarna, Sverige",
+    "en": "Husqvarna Vapenfabriks AB, Huskvarna, Sweden",
+    "de": "Husqvarna Vapenfabriks AB, Huskvarna, Schweden"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-19e-manual",
+    "ismacs-husqvarna"
+   ]
+  },
+  "sting": {
+   "tekst": {
+    "no": "Rettsøm og zigzagsøm",
+    "da": "Ligesøm og zigzagsøm",
+    "sv": "Raksöm och sicksacksöm",
+    "en": "Straight and zigzag",
+    "de": "Geradstich und Zickzack"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-19e-manual"
+   ]
+  },
+  "drivverk": {
+   "tekst": {
+    "no": "Innebygd motor",
+    "da": "Indbygget motor",
+    "sv": "Inbyggd motor",
+    "en": "Built-in motor",
+    "de": "Eingebauter Motor"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-19e-manual",
+    "nmv-husqvarna"
+   ]
+  },
+  "betjening": {
+   "tekst": {
+    "no": "Fotpedal",
+    "da": "Fodpedal",
+    "sv": "Fotpedal",
+    "en": "Foot control",
+    "de": "Fußanlasser"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-19e-manual"
+   ]
+  },
+  "arm": {
+   "tekst": {
+    "no": "Friarm",
+    "da": "Friarm",
+    "sv": "Friarm",
+    "en": "Free arm",
+    "de": "Freiarm"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-19e-manual",
+    "nmv-husqvarna"
+   ]
+  },
+  "spole": {
+   "tekst": {
+    "no": "Spole i løst spolehus",
+    "da": "Spole i løs spolekapsel",
+    "sv": "Spole i lös spolkapsel",
+    "en": "Bobbin in a removable case",
+    "de": "Spule in loser Spulenkapsel"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-19e-manual"
+   ]
+  },
+  "naal": {
+   "tekst": {
+    "no": "15x1 (130/705 H)",
+    "da": "15x1 (130/705 H)",
+    "sv": "15x1 (130/705 H)",
+    "en": "15x1 (130/705 H)",
+    "de": "15x1 (130/705 H)"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-19e-manual"
+   ],
+   "merknad": {
+    "no": "Nålesystemet står også på et skilt bak på symaskinen.",
+    "da": "Nålesystemet står også på et skilt bag på symaskinen.",
+    "sv": "Nålsystemet står också på en skylt på symaskinens baksida.",
+    "en": "The needle system is also shown on a plate at the back of the sewing machine.",
+    "de": "Das Nadelsystem steht auch auf einem Schild hinten an der Nähmaschine."
+   }
+  },
+  "naalretning": {
+   "tekst": {
+    "no": "Flat side vender bort fra deg, lang rille mot deg",
+    "da": "Flad side vender væk fra dig, lang rille mod dig",
+    "sv": "Platt sida vetter bort från dig, lång ränna mot dig",
+    "en": "Flat side faces away from you, long groove towards you",
+    "de": "Flache Seite von dir weg, lange Rille zu dir"
+   },
+   "nivaa": "kildebelagt_utkast",
+   "kilder": [
+    "husqvarna-19e-manual"
+   ]
+  },
+  "spenning": {
+   "tekst": {
+    "no": "Varierer. Les av merkeplaten på din symaskin.",
+    "da": "Varierer. Aflæs mærkepladen på din symaskine.",
+    "sv": "Varierar. Läs av märkplåten på din symaskin.",
+    "en": "Varies. Read the rating plate on your sewing machine.",
+    "de": "Unterschiedlich. Lies das Typenschild deiner Nähmaschine."
+   },
+   "nivaa": "trenger_kilde",
+   "kilder": []
+  }
+ },
+ "kjennetegn": {
+  "no": "Grønn friarmsmaskin med zigzagsøm, uten automatiske mønstre.",
+  "da": "Grøn friarmsmaskine med zigzagsøm, uden automatiske mønstre.",
+  "sv": "Grön friarmsmaskin med sicksacksöm, utan automatiska mönster.",
+  "en": "Green free-arm machine with zigzag, without automatic patterns.",
+  "de": "Grüne Freiarmmaschine mit Zickzack, ohne automatische Muster."
+ },
+ "omtale": {
+  "historie": [
+   {
+    "tekst": {
+     "no": "Husqvarna 19E ble laget fra 1962 til 1966, samtidig med de mer avanserte Husqvarna 21A og Husqvarna 21E. Den syr zigzagsøm, men har ikke mønsterhjul.",
+     "da": "Husqvarna 19E blev lavet fra 1962 til 1966, samtidig med de mere avancerede Husqvarna 21A og Husqvarna 21E. Den syr zigzagsøm, men har ikke mønsterhjul.",
+     "sv": "Husqvarna 19E tillverkades från 1962 till 1966, samtidigt med de mer avancerade Husqvarna 21A och Husqvarna 21E. Den syr sicksacksöm men har inga mönsterhjul.",
+     "en": "The Husqvarna 19E was made from 1962 to 1966, alongside the more advanced Husqvarna 21A and Husqvarna 21E. It sews zigzag but has no pattern wheels.",
+     "de": "Die Husqvarna 19E wurde von 1962 bis 1966 gebaut, neben den aufwendigeren Husqvarna 21A und Husqvarna 21E. Sie näht Zickzack, hat aber keine Musterräder."
+    },
+    "kilder": [
+     "heltborg-husqvarna"
+    ]
+   }
+  ],
+  "spesielt": [
+   {
+    "tekst": {
+     "no": "Den har et eget gir for sakte sying. Det er nyttig når du broderer eller må være ekstra nøye.",
+     "da": "Den har et særligt gear til langsom syning. Det er nyttigt, når du broderer eller skal være ekstra omhyggelig.",
+     "sv": "Den har en egen växel för långsam sömnad. Det är användbart när du broderar eller måste vara extra noggrann.",
+     "en": "It has a separate gear for slow sewing. That is useful for embroidery or careful work.",
+     "de": "Sie hat einen eigenen Gang für langsames Nähen. Das hilft beim Sticken und bei genauer Arbeit."
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Friarmen er praktisk til stopping. Du trekker strømpen over armen, så hullet ligger under foten.",
+     "da": "Friarmen er praktisk til stopning. Du trækker strømpen over armen, så hullet ligger under foden.",
+     "sv": "Friarmen är praktisk för stoppning. Du drar strumpan över armen så att hålet ligger under foten.",
+     "en": "The free arm is handy for darning. You pull the stocking over the arm so the hole lies under the foot.",
+     "de": "Der Freiarm ist praktisch zum Stopfen. Du ziehst den Strumpf über den Arm, sodass das Loch unter dem Fuß liegt."
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Navnetrekk og monogrammer kan sys med zigzagsøm.",
+     "da": "Navnetræk og monogrammer kan sys med zigzagsøm.",
+     "sv": "Namn och monogram kan sys med sicksacksöm.",
+     "en": "Monograms can be sewn with the zigzag stitch.",
+     "de": "Namen und Monogramme lassen sich mit Zickzack nähen."
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ]
+   }
+  ]
+ },
+ "artikkel": {
+  "tittel": {
+   "no": "Glede uten mønstre",
+   "da": "Glæde uden mønstre",
+   "sv": "Glädje utan mönster",
+   "en": "Pleasure without patterns",
+   "de": "Freude ohne Muster"
+  },
+  "sporsmal": {
+   "no": "Hva kunne du lage med en symaskin uten mønstre?",
+   "da": "Hvad kunne du lave med en symaskine uden mønstre?",
+   "sv": "Vad kunde du göra med en symaskin utan mönster?",
+   "en": "What could you make on a sewing machine without patterns?",
+   "de": "Was ließ sich mit einer Nähmaschine ohne Muster machen?"
+  },
+  "avsnitt": [
+   {
+    "tekst": {
+     "no": "Husqvarna 19 E er en grønn symaskin med friarm som syr rett og zigzag. Den ble laget fra 1962 til 1966, samtidig med [[maskin-husqvarna-21a|Husqvarna 21 A]] og [[maskin-husqvarna-21e|Husqvarna 21 E]], som hadde mønstre i tillegg. Kundene kunne altså velge bort mønstrene.",
+     "da": "Husqvarna 19 E er en grøn symaskine med friarm, der syr ligeud og zigzag. Den blev lavet fra 1962 til 1966, samtidig med [[maskin-husqvarna-21a|Husqvarna 21 A]] og [[maskin-husqvarna-21e|Husqvarna 21 E]], der havde mønstre oveni. Kunderne kunne altså vælge mønstrene fra.",
+     "sv": "Husqvarna 19 E är en grön symaskin med friarm som syr rakt och sicksack. Den tillverkades från 1962 till 1966, samtidigt med [[maskin-husqvarna-21a|Husqvarna 21 A]] och [[maskin-husqvarna-21e|Husqvarna 21 E]], som även hade mönster. Kunderna kunde alltså välja bort mönstren.",
+     "en": "The Husqvarna 19 E is a green sewing machine with a free arm that sews straight and zigzag. It was made from 1962 to 1966, alongside the [[maskin-husqvarna-21a|Husqvarna 21 A]] and the [[maskin-husqvarna-21e|Husqvarna 21 E]], which had patterns as well. Customers could thus choose to do without the patterns.",
+     "de": "Die Husqvarna 19 E ist eine grüne Nähmaschine mit Freiarm, die gerade und Zickzack näht. Gebaut wurde sie von 1962 bis 1966, zur selben Zeit wie die [[maskin-husqvarna-21a|Husqvarna 21 A]] und die [[maskin-husqvarna-21e|Husqvarna 21 E]], die zusätzlich Muster hatten. Man konnte also auf die Muster verzichten."
+    },
+    "kilder": [
+     "heltborg-husqvarna",
+     "husqvarna-19e-manual"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Heftet vil vise at du kan pynte likevel. Vil du ha bokstaver på håndklærne, tegner du dem, legger en bomullstråd langs streken og syr zigzag over. Det går raskt og blir svært slitesterkt, står det.",
+     "da": "Hæftet vil vise, at du kan pynte alligevel. Vil du have bogstaver på håndklæderne, tegner du dem, lægger en bomuldstråd langs stregen og syr zigzag over. Det går hurtigt og bliver meget slidstærkt, står der.",
+     "sv": "Häftet vill visa att du kan pryda ändå. Vill du ha bokstäver på handdukarna ritar du dem, lägger en bomullstråd längs strecket och syr sicksack över. Det går snabbt och blir mycket slitstarkt, står det.",
+     "en": "The booklet wants to show that you can decorate all the same. If you want letters on your towels, you draw them, lay a cotton thread along the line and sew zigzag over it. It is quick and very hard-wearing, it says.",
+     "de": "Das Heft will zeigen, dass man trotzdem verzieren kann. Für Buchstaben auf Handtüchern zeichnest du sie vor, legst einen Baumwollfaden auf die Linie und nähst Zickzack darüber. Das gehe schnell und sei sehr haltbar, heißt es."
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Heftet foreslår også applikasjon, der du syr figurer av ett stoff på et annet. Det ser ut til å være funnet opp nettopp for zigzag, skriver Husqvarna, og nevner blomster, dyr og bokstaver til barneklær, puter og sengetepper.",
+     "da": "Hæftet foreslår også applikation, hvor du syr figurer af ét stof på et andet. Det ser ud til at være opfundet netop til zigzag, skriver Husqvarna og nævner blomster, dyr og bogstaver til børnetøj, puder og sengetæpper.",
+     "sv": "Häftet föreslår också applikation, där du syr figurer av ett tyg på ett annat. Det tycks vara uppfunnet just för sicksack, skriver Husqvarna, och nämner blommor, djur och bokstäver till barnkläder, kuddar och överkast.",
+     "en": "The booklet also suggests appliqué, where shapes of one fabric are sewn onto another. It seems to have been invented just for zigzag, writes Husqvarna, and mentions flowers, animals and letters for children's clothes, cushions and bedspreads.",
+     "de": "Das Heft empfiehlt auch Applikationen, bei denen Figuren aus einem Stoff auf einen anderen genäht werden. Sie seien wie für Zickzack erfunden, schreibt Husqvarna und nennt Blumen, Tiere und Buchstaben für Kinderkleidung, Kissen und Tagesdecken."
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Symaskinen ble solgt langt fra Huskvarna i Sverige. Et bevart hefte er stemplet av en butikk i Mentone i Australia.",
+     "da": "Symaskinen blev solgt langt fra Huskvarna i Sverige. Et bevaret hæfte er stemplet af en butik i Mentone i Australien.",
+     "sv": "Symaskinen såldes långt från Huskvarna i Sverige. Ett bevarat häfte är stämplat av en butik i Mentone i Australien.",
+     "en": "The sewing machine was sold far from Huskvarna in Sweden. A surviving booklet is stamped by a shop in Mentone, Australia.",
+     "de": "Verkauft wurde die Nähmaschine auch weit weg von Huskvarna in Schweden. Ein erhaltenes Heft trägt den Stempel eines Geschäfts in Mentone in Australien."
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ]
+   },
+   {
+    "tekst": {
+     "no": "Tegn omrisset på stoffet.",
+     "da": "Tegn omridset på stoffet.",
+     "sv": "Rita konturen på tyget.",
+     "en": "Draw the outline on the fabric.",
+     "de": "Zeichne den Umriss auf den Stoff."
+    },
+    "mellomtittel": {
+     "no": "Bokstaver på et håndkle",
+     "da": "Bogstaver på et håndklæde",
+     "sv": "Bokstäver på en handduk",
+     "en": "Letters on a towel",
+     "de": "Buchstaben auf einem Handtuch"
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Legg en tykk bomullstråd langs streken.",
+     "da": "Læg en tyk bomuldstråd langs stregen.",
+     "sv": "Lägg en tjock bomullstråd längs strecket.",
+     "en": "Lay a thick cotton thread along the line.",
+     "de": "Lege einen dicken Baumwollfaden auf die Linie."
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Sett stinglengden og bredden på omtrent 2 mm.",
+     "da": "Sæt stinglængden og bredden på omkring 2 mm.",
+     "sv": "Ställ stygnlängden och bredden på ungefär 2 mm.",
+     "en": "Set the stitch length and width to about 2 mm.",
+     "de": "Stelle Stichlänge und Breite auf etwa 2 mm."
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Sy zigzag over tråden.",
+     "da": "Sy zigzag over tråden.",
+     "sv": "Sy sicksack över tråden.",
+     "en": "Sew zigzag over the thread.",
+     "de": "Nähe Zickzack über den Faden."
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Gi hvert merkede hull en dråpe olje i uken når symaskinen er jevnlig i bruk.",
+     "da": "Giv hvert mærket hul en dråbe olie om ugen, når symaskinen er jævnligt i brug.",
+     "sv": "Ge varje märkt hål en droppe olja i veckan när symaskinen används regelbundet.",
+     "en": "Give each marked hole one drop of oil a week when the sewing machine is in regular use.",
+     "de": "Gib bei regelmäßigem Gebrauch jede Woche einen Tropfen Öl in jedes markierte Loch."
+    },
+    "mellomtittel": {
+     "no": "Stell",
+     "da": "Pleje",
+     "sv": "Skötsel",
+     "en": "Care",
+     "de": "Pflege"
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Smør aldri skyttelen.",
+     "da": "Smør aldrig skytten.",
+     "sv": "Smörj aldrig skytteln.",
+     "en": "Never oil the shuttle.",
+     "de": "Öle niemals das Schiffchen."
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ],
+    "steg": true
+   },
+   {
+    "tekst": {
+     "no": "Husqvarna 19 E har ingen mønstervelger. Bokstaver, broderi og applikasjon kunne du likevel lage, med zigzag og litt mer arbeid med hendene.",
+     "da": "Husqvarna 19 E har ingen mønstervælger. Bogstaver, broderi og applikation kunne du alligevel lave med zigzag og lidt mere arbejde med hænderne.",
+     "sv": "Husqvarna 19 E har ingen mönsterväljare. Bokstäver, broderi och applikation kunde du ändå göra, med sicksack och lite mer arbete med händerna.",
+     "en": "The Husqvarna 19 E has no pattern selector. You could still make letters, embroidery and appliqué, with zigzag and a little more work by hand.",
+     "de": "Die Husqvarna 19 E hat keinen Musterwähler. Buchstaben, Stickerei und Applikationen gelangen trotzdem, mit Zickzack und etwas mehr Handarbeit."
+    },
+    "mellomtittel": {
+     "no": "Kort oppsummert",
+     "da": "Kort opsummeret",
+     "sv": "Kort sammanfattat",
+     "en": "In short",
+     "de": "Kurz zusammengefasst"
+    },
+    "kilder": [
+     "husqvarna-19e-manual"
+    ]
+   }
+  ],
+  "veier": [
+   {
+    "slag": "samtidig",
+    "til": "maskin-husqvarna-automatic-21",
+    "tekst": {
+     "no": "Hva ga mønstrene i tillegg?",
+     "da": "Hvad gav mønstrene oveni?",
+     "sv": "Vad gav mönstren därutöver?",
+     "en": "What did the patterns add?",
+     "de": "Was brachten die Muster zusätzlich?"
+    }
+   }
+  ]
+ }
 }

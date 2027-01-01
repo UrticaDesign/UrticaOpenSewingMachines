@@ -96,7 +96,7 @@ Kraftgiret gjør at du kan sy sakte med full kraft. Det er nyttig i tykt stoff o
 
 Hva forandret seg fra Husqvarna 3220 til Husqvarna 3260?
 
-Husqvarna Combina II er en serie hvite symaskiner med friarm og løst sybord, laget fra 1969 til 1979. Husqvarna 3220, Husqvarna 3230 og Husqvarna 3260 hører til serien, og de tre heftene viser hva som forandret seg. (503)
+Husqvarna Combina II er en serie hvite symaskiner med friarm og løst sybord, laget fra 1969 til 1979. Husqvarna 3220, Husqvarna 3230 og Husqvarna 3260 hører til serien, og de tre heftene viser hva som forandret seg. (503, 143, 144, 145)
 
 Eieren av Husqvarna 3220 må fortsatt hente oljekannen. Noen få dråper i hvert hull er nok, for ellers renner oljen ut på stoffet. Eieren av Husqvarna 3260 får en annen beskjed: Symaskinen skal rengjøres, men «need not be oiled», den trenger ikke olje. (143, 145)
 
