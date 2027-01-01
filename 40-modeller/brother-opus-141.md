@@ -38,9 +38,9 @@ sources:
     tittel: "Brother, firmaets egen historie"
     url: "https://www.brother-usa.com/about-us/history"
     ressurstype: "nettside"
-    status: "approved"
+    status: "unchecked"
     lenkestatus: "virker"
-    kontrollert_dato: "2026-12-29"
+    kontrollert_dato: ""
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Kanekichi Yasui startet et verksted i Nagoya i 1908. Sønnene laget en japansk kjedestingsmaskin i 1928 og tok navnet Brother."
@@ -57,11 +57,6 @@ Japansk zigzagmaskin fra Brother med to stoppere for bredden.
 3. Trekk ut støpselet før rengjøring, smøring, nålebytte og remskifte.
 4. Stopp ved røyk, brent lukt, støt eller en pedal som blir varm.
 5. La en fagperson måle isolasjonen. Målingen krever utstyr og kunnskap.
-
-## Historien
-
-Brother begynte med et lite verksted i Nagoya i Japan som reparerte importerte symaskiner. Da Brother Opus 141 kom, solgte firmaet selv symaskiner til utlandet. (546, 170)
-
 
 ## Dette er spesielt
 

@@ -940,6 +940,7 @@
   }
   // Fem felt: 1, 2–5, 6–15, 16–50 og flere enn 50 steder.
   function bruktsoyle(k) {
+    if (rodt(k)) return null;
     var b = bruktSteder(k), felt = [1, 2, 6, 16, 51].filter(function (g) { return b.n >= g; }).length;
     return h("div", { class: "lesesoyle" }, h("p", {}, t("br_t") + ": " + (b.n ? t(b.n === 1 ? "br_en" : b.sider === 1 ? "br_side" : "br_n", { n: b.n, s: b.sider }) : t("br_ingen"))),
       h("div", { class: "ls brukt", "aria-hidden": "true" }, [1, 2, 3, 4, 5].map(function (i) { return h("span", { class: i <= felt ? "paa" : null }); })));
@@ -997,15 +998,19 @@
       h("div", { class: "ls" + (p === null ? " ukjent" : x[1] ? "" : " ubekreftet"), "aria-hidden": "true" }, fyll),
       h("p", { class: "nivaa" }, x ? o(D.lesning.kommentarer[x[2]]) : t("ls_mangler")));
   }
+  // Lenken står for seg selv, skilt fra tittelen og knappene, så den er lett å åpne før kilden avgjøres.
+  function apneLenke(k) {
+    return trygUrl(k.url) ? h("p", { class: "kildelenke" }, h("a", { href: k.url, target: "_blank", rel: "noopener noreferrer", "data-link-type": "external", "aria-label": t(k.bok ? "ks_apne_ref" : "ks_apne") + ": " + titt(k.tittel) }, t(k.bok ? "ks_apne_ref" : "ks_apne") + " ↗")) : null;
+  }
   function kildepost(k, skjema, kort) {
     var st = tydelig(k), a = S.avgj[k.id], r = k.rettigheter;
     var kropp = h("div", { class: "inni" });
-    function fyll() { if (!kropp.firstChild) legg(kropp, skjema ? [h("p", { class: "kildelenke" }, ut(k.url, t("ty_" + k.ressurstype) + ": " + titt(k.tittel), st)), skjema(), lesesoyle(k), bruktsoyle(k), innhold()] : innhold()); }
+    function fyll() { if (!kropp.firstChild) legg(kropp, skjema ? [apneLenke(k), skjema(), lesesoyle(k), bruktsoyle(k), innhold()] : innhold()); }
     if (kort) {
       var mer = h("details", { class: "gfmer" }, h("summary", {}, t("gf_mer")), kropp);
       mer.addEventListener("toggle", function () { if (mer.open && !kropp.firstChild) legg(kropp, [innhold()]); });
       return h("article", { class: "gfkilde", id: "kilde-" + k.nr, "aria-labelledby": "gfk-" + k.nr },
-        h("h3", { id: "gfk-" + k.nr }, trygUrl(k.url) ? h("a", { href: k.url, target: "_blank", rel: "noopener noreferrer", "data-link-type": "external" }, titt(k.tittel) + " ↗") : titt(k.tittel)),
+        h("h3", { id: "gfk-" + k.nr }, titt(k.tittel)), apneLenke(k),
         h("p", { class: "nivaa" }, "(" + k.nr + ") ", h("span", { class: "spr" }, t("spraak_paa", { s: spraakene(k) })), merkelapper(k)),
         skjema(), opphav(k), resyme(k), kildestatus(k), mer);
     }
@@ -1105,6 +1110,7 @@
       if (a.status === "approved" && !KRYSS.every(function (x) { return sj[x]; }) || a.status === "rejected" && !(a.grunn || "").trim()) throw new Error("post");
       r[a.id] = { id: a.id, status: a.status, navn: a.navn, dato: a.dato, grunn: a.grunn || "", sjekket: sj };
       if (typeof a.tid === "number" && isFinite(a.tid)) r[a.id].tid = a.tid;
+      if (typeof a.apnet === "boolean") r[a.id].apnet = a.apnet;
     });
     return r;
   }
@@ -1118,6 +1124,21 @@
     } }, t(navn1 || "angre"));
   }
   function bekreftelsen() { return h("p", { class: "nivaa" }, t("bekrefter") + " " + KRYSS.map(function (x) { return t("c_" + x); }).join("; ") + "."); }
+  // Husker på enheten hvilke lenker som er åpnet, så en kilde ikke blir godkjent uten at den er sett på.
+  var apnet = {}; try { apnet = JSON.parse(localStorage.getItem("usm-apnet")) || {}; } catch (e) { /* ikke lager */ }
+  function lagreApnet() { try { if (Object.keys(apnet).length) localStorage.setItem("usm-apnet", JSON.stringify(apnet)); else localStorage.removeItem("usm-apnet"); } catch (e) { /* ikke lager */ } }
+  function merkApnet(a) { apnet[a.getAttribute("href")] = 1; lagreApnet(); }
+  function glemApnet(k) { [k.url, k.oppforing, k.neste_side].concat(k.andre_lenker || []).forEach(function (u) { delete apnet[u]; }); lagreApnet(); }
+  var holder = 0; // et langt trykk på iPad åpner menyen for lenken, uten at siden får beskjed på annen måte
+  if (REDAKTOR) ["touchend", "touchmove", "touchcancel"].forEach(function (x) { document.addEventListener(x, function () { clearTimeout(holder); }, { capture: true, passive: true }); });
+  if (REDAKTOR) ["click", "auxclick", "contextmenu", "touchstart"].forEach(function (x) {
+    document.addEventListener(x, function (e) {
+      var a = e.target.closest && e.target.closest("a[data-link-type=external]"); if (!a) return;
+      if (x === "touchstart") { clearTimeout(holder); holder = setTimeout(merkApnet, 450, a); return; }
+      merkApnet(a);
+    }, x === "touchstart" ? { capture: true, passive: true } : true);
+  });
+  function lenkeApnet(k) { return [k.url, k.oppforing, k.neste_side].concat(k.andre_lenker || []).some(function (u) { return u && apnet[u]; }); }
   function vurdering(k, kort) {
     var n = "k-" + k.id, u = utkast[k.id] || (utkast[k.id] = { avvis: false, grunn: "" });
     var post = kildepost(k, skjema, kort); if (!kort) post.addEventListener("toggle", function () { aapne[k.id] = post.open; });
@@ -1125,24 +1146,28 @@
     function skjema() {
     var st = tydelig(k); if (st !== "unchecked" && st !== "on_hold" && !nyLenke(k)) return angreknapp(k);
     var feil = h("p", { class: "feilmelding", role: "alert", id: n + "-feil" });
+    var varsel = h("p", { class: "feilmelding apnevarsel", role: "alert" });
     var felt = h("input", { type: "text", id: n + "-navn", maxlength: 120, autocomplete: "name", value: S.navn, oninput: function (e) { S.navn = e.target.value; feil.textContent = ""; } });
     function avgjor(status, grunn) {
       var navn1 = felt.value.trim(), stopp = !navn1 ? "mangler_navn" : /\b(KI|AI|Claude|ChatGPT|GPT|Gemini|Copilot)\b/i.test(navn1) ? "ki_navn" : status === "rejected" && !grunn ? "mangler_grunn" : "";
       if (stopp) { feil.textContent = t(stopp); if (stopp !== "mangler_grunn") felt.focus(); return; }
+      // En kilde kan bare godkjennes etter at lenken er åpnet.
+      var sett1 = lenkeApnet(k);
+      if (status === "approved" && trygUrl(k.url) && !sett1) { varsel.textContent = t("ikke_apnet"); return; }
       // Den som godkjenner, bekrefter de fem punktene som står under knappene.
       var sj = {}; KRYSS.forEach(function (x) { sj[x] = status === "approved"; });
       S.navn = navn1; delete utkast[k.id]; delete aapne[k.id]; sist = k.id;
-      avgjoer({ id: k.id, status: status, navn: navn1, dato: idag(), grunn: grunn, sjekket: sj });
+      avgjoer({ id: k.id, status: status, navn: navn1, dato: idag(), grunn: grunn, sjekket: sj, apnet: sett1 }); glemApnet(k);
       gfApen = ""; tegn("sist"); aapneNeste();
     }
     // Navnet huskes. Er det skrevet før, står feltet under knappene.
     var navnefelt = h("label", { class: "felt", for: n + "-navn" }, h("span", {}, t("ditt_navn")), felt), harNavn = !!S.navn.trim();
     return h("section", { class: "vurder", "aria-label": t("vurder") }, harNavn ? null : navnefelt, feil,
-      h("div", { class: "rad" }, h("button", { type: "button", class: "hoved", id: n + "-ja", onclick: function () { avgjor("approved", ""); } }, t("godkjenn")),
+      h("div", { class: "rad" }, h("button", { type: "button", id: n + "-ja", onclick: function () { avgjor("approved", ""); } }, t("godkjenn")),
         h("button", { type: "button", id: n + "-nei", "aria-expanded": String(u.avvis), onclick: function () { u.avvis = !u.avvis; aapne[k.id] = true; tegn(n + "-nei"); } }, t("avvis")),
         st === "on_hold" ? angreknapp(k, "tilbake") : h("button", { type: "button", id: n + "-vent", onclick: function () { avgjor("on_hold", ""); } }, t("vent")),
         // En lenke som ikke virker, er en melding, ikke en avvisning. Kilden settes på vent til den får en ny lenke.
-        h("button", { type: "button", id: n + "-lenke", onclick: function () { avgjor("on_hold", t("av_lenke")); } }, t("av_lenke"))),
+        h("button", { type: "button", id: n + "-lenke", onclick: function () { avgjor("on_hold", t("av_lenke")); } }, t("av_lenke"))), varsel,
       u.avvis ? h("fieldset", { class: "avvis" }, h("legend", {}, t("hvorfor")), h("div", { class: "rad" }, ["fakta", "modell", "farlig", "rettigheter"].map(function (g) {
         return h("button", { type: "button", onclick: function () { avgjor("rejected", t("av_" + g)); } }, t("av_" + g));
       })), h("label", { class: "felt", for: n + "-grunn" }, h("span", {}, t("annen_grunn")), h("input", { type: "text", id: n + "-grunn", maxlength: 500, value: u.grunn, oninput: function (e) { u.grunn = e.target.value; feil.textContent = ""; } })),
@@ -1309,7 +1334,7 @@
       var f = e.target.files[0]; if (!f) return; if (f.size > 1000000) return si(t("feil_fil"));
       var r = new FileReader(); r.onerror = function () { si(t("feil_fil")); };
       r.onload = function () {
-        try { var d = JSON.parse(r.result); if (d.type !== "usm-avgjorelser") throw new Error("type"); var a = rensAvgj(d.avgjorelser); Object.keys(a).forEach(function (i) { avgjoer(a[i]); }); tegn(); si(t("hentet", { n: Object.keys(a).length })); } catch (x) { si(t("feil_fil")); }
+        try { var d = JSON.parse(r.result); if (d.type !== "usm-avgjorelser") throw new Error("type"); var a = rensAvgj(d.avgjorelser); Object.keys(a).forEach(function (i) { if (a[i].status === "approved" && a[i].apnet !== true && trygUrl(kilde[i].url)) delete a[i]; else avgjoer(a[i]); }); tegn(); si(t("hentet", { n: Object.keys(a).length })); } catch (x) { si(t("feil_fil")); }
       }; r.readAsText(f);
     } });
     return h("label", { class: "felt", for: "avgj-fil" }, h("span", {}, t("hent_avgj")), fil);
@@ -3735,7 +3760,7 @@
         h("button", { type: "button", id: "visning", onclick: function () { S.teknisk = !S.teknisk; lagre(); tegn("visning"); } }, t(S.teknisk ? "til_enkel" : "til_avansert")),
         h("select", { id: "spraak", "aria-label": t("spraak_velg"), onchange: function (e) { S.spraak = e.target.value; lagre(); tegn("spraak"); } }, SPRAAK.map(function (k) { return h("option", { value: k, lang: k, selected: S.spraak === k }, SPRAAKNAVN[k]); })))))]);
     legg(bunn, [h("div", { class: "bredde" }, h("label", { class: "kryss", for: "husk" }, h("input", { type: "checkbox", id: "husk", checked: S.husk, onchange: function (e) {
-      S.husk = e.target.checked; if (!lagre()) { S.husk = false; e.target.checked = false; si(t("husk_nei")); }
+      S.husk = e.target.checked; if (!S.husk) { apnet = {}; lagreApnet(); } if (!lagre()) { S.husk = false; e.target.checked = false; si(t("husk_nei")); }
     } }), t(lager === "av" ? "husk" : "husk_valg")), h("p", {}, t("om_uavh")), h("p", {}, t("bygd", { v: D.versjon, d: D.bygd })))]);
   }
   function kildeSide(k) { return erBok(k) && /^(unchecked|approved)$/.test(tydelig(k)) ? "papirboker" : !REDAKTOR || k.id === sist || tydelig(k) === "unchecked" ? "kilder" : ({ approved: "godkjent", on_hold: "venter" }[tydelig(k)] || "avvist"); }

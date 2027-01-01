@@ -1,5 +1,14 @@
 # Endringslogg
 
+## 0.67.0 – 2027-01-01
+
+- En kilde kan bare godkjennes etter at lenken er åpnet.
+
+## 0.66.0 – 2027-01-01
+
+- Lenken til en kilde som skal vurderes, står for seg selv med god avstand til knappene, og knappene er like store.
+- Er lenken ikke åpnet, må Godkjenn trykkes to ganger.
+
 ## 0.65.0 – 2027-01-01
 
 - Kilder med rødt lys for faktafeil står i kildelisten, men brukes ikke lenger i artiklene.

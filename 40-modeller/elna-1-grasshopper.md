@@ -98,9 +98,9 @@ sources:
     tittel: "L’inventor desconegut"
     url: "https://www.fullsdenginyeria.cat/linventor-desconegut"
     ressurstype: "nettside"
-    status: "approved"
+    status: "unchecked"
     lenkestatus: "virker"
-    kontrollert_dato: "2026-12-29"
+    kontrollert_dato: ""
     sosial_kilde: false
     rettigheter: "vernet"
     hva_kilden_skrev: "Livet til Ramon Casas Robert, født i Barcelona i 1905 og død i Genève i 1993. Artikkelen forteller om patentet fra 1935, eksilet i 1936, selskapene Electrina og Elna, Mefinas kjøp i 1940 og patentene bak Supermatic. Bilder og skisser kommer fra familien."
@@ -121,8 +121,6 @@ Liten grønn symaskin med friarm og en metallkoffert som blir sybord.
 ## Historien
 
 Ideen kom i 1933. Den spanske ingeniøren Ramón Casas Robert la merke til at mange spesialmaskiner i industrien hadde en smal, rund arm. Han ville lage noe lignende til hjemmet, og skal ha hatt en prototype klar i 1934. (402)
-
-Den spanske borgerkrigen førte ham til Sveits. Sammen med noen forretningsmenn startet han firmaet Electrina i Monaco, som symaskinen har navnet sitt fra. Firmaet Tavaro i Genève overtok rettighetene og produserte symaskinen. Tavaro laget fra før presise tidsmekanismer for våpenindustrien. (402, 3513)
 
 De første symaskinene ble solgt i Sveits i 1940. På grunn av andre verdenskrig startet ikke eksporten før i 1948. Produksjonen tok slutt i 1952, da Elna Supermatic kom. (402)
 
